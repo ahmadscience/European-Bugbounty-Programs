@@ -1,0 +1,431 @@
+#!/usr/bin/env python3
+"""Validate programs/*.yaml and render README.md and countries/*.md.
+
+Each file in programs/ holds the entries for one country, named by its
+lowercase ISO 3166-1 alpha-2 code (programs/de.yaml), plus programs/eu.yaml
+for EU institutions and programs/int.yaml for other international bodies
+based in Europe.
+
+Usage: render.py [--validate | --check]
+"""
+
+import re
+import subprocess
+import sys
+from pathlib import Path
+
+import yaml
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA = ROOT / "programs"
+PAGES = ROOT / "countries"
+README = ROOT / "README.md"
+START = "<!-- programs:start -->"
+END = "<!-- programs:end -->"
+
+# Every state wholly or partly in Europe, the dependencies with their own
+# ccTLD, and two pseudo-codes. Keep alphabetical by name.
+COUNTRIES = {
+    "al": "Albania", "ad": "Andorra", "am": "Armenia", "at": "Austria", "az": "Azerbaijan",
+    "by": "Belarus", "be": "Belgium", "ba": "Bosnia and Herzegovina", "bg": "Bulgaria",
+    "hr": "Croatia", "cy": "Cyprus", "cz": "Czechia", "dk": "Denmark", "ee": "Estonia",
+    "fo": "Faroe Islands", "fi": "Finland", "fr": "France", "ge": "Georgia", "de": "Germany",
+    "gi": "Gibraltar", "gr": "Greece", "gg": "Guernsey", "hu": "Hungary", "is": "Iceland",
+    "ie": "Ireland", "im": "Isle of Man", "it": "Italy", "je": "Jersey", "kz": "Kazakhstan",
+    "xk": "Kosovo", "lv": "Latvia", "li": "Liechtenstein", "lt": "Lithuania", "lu": "Luxembourg",
+    "mt": "Malta", "md": "Moldova", "mc": "Monaco", "me": "Montenegro", "nl": "Netherlands",
+    "mk": "North Macedonia", "no": "Norway", "pl": "Poland", "pt": "Portugal", "ro": "Romania",
+    "ru": "Russia", "sm": "San Marino", "rs": "Serbia", "sk": "Slovakia", "si": "Slovenia",
+    "es": "Spain", "se": "Sweden", "ch": "Switzerland", "tr": "Türkiye", "ua": "Ukraine",
+    "gb": "United Kingdom", "va": "Vatican City",
+    "eu": "European Union institutions", "int": "International organisations",
+}
+PLATFORMS = {
+    "hackerone": ("HackerOne", "https://hackerone.com"),
+    "intigriti": ("Intigriti", "https://www.intigriti.com"),
+    "bugcrowd": ("Bugcrowd", "https://bugcrowd.com"),
+    "yeswehack": ("YesWeHack", "https://www.yeswehack.com"),
+    "synack": ("Synack", "https://www.synack.com"),
+    "zerocopter": ("Zerocopter", "https://www.zerocopter.com"),
+    "hackrate": ("Hackrate", "https://hckrt.com"),
+    "hackenproof": ("HackenProof", "https://hackenproof.com"),
+    "bugbountych": ("Bug Bounty Switzerland", "https://www.bugbounty.ch"),
+    "immunefi": ("Immunefi", "https://immunefi.com"),
+    "standoff365": ("Standoff 365", "https://bugbounty.standoff365.com"),
+    "bizone": ("BI.ZONE Bug Bounty", "https://bugbounty.bi.zone"),
+    "huntr": ("huntr", "https://huntr.com"),
+    "openbugbounty": ("Open Bug Bounty", "https://www.openbugbounty.org"),
+    "none": None,
+}
+VISIBILITY = ("public", "private-known", "undisclosed")
+TYPES = ("bug-bounty", "rdp", "vdp", "contact-only")
+REWARDS = {
+    "money": ("💰", "Money"),
+    "hall-of-fame": ("🏆", "Hall of Fame"),
+    "swag": ("👕", "Swag"),
+}
+MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+STATUS = {
+    "active": None,
+    "unknown": ("⚠️", "Uncertain status"),
+    "paused": ("⏸️", "Paused"),
+    "closed": ("🔴", "Closed"),
+}
+SECTIONS = [
+    ("Public bug bounties", None,
+     lambda p: p["type"] == "bug-bounty" and p["visibility"] == "public"),
+    ("Private bug bounties", "Participation requires an invitation from the organization or the platform.",
+     lambda p: p["type"] == "bug-bounty" and p["visibility"] == "private-known"),
+    ("Disclosure policies", "Published rules for reporting vulnerabilities (VDP and responsible disclosure).",
+     lambda p: p["type"] in ("rdp", "vdp")),
+    ("Contact only", "Only a reporting channel is documented, such as a `security.txt`.",
+     lambda p: p["type"] == "contact-only"),
+]
+LAUNCHED_RE = re.compile(r"^(<= )?\d{4}(-(0[1-9]|1[0-2]))?$")
+TEXT_FIELDS = ("name", "unit", "source_name", "comment")
+URL_FIELDS = ("url", "unit_url", "program_url", "source", "security_txt")
+UNSAFE_TEXT_RE = re.compile(r"[|\[\]<>()`\\\n\r]")
+URL_RE = re.compile(r"^https://[^\s|<>()\[\]`\\]+$")
+UPDATED_RE = re.compile(r" · Last updated \d{4}-\d{2}-\d{2}")
+ALLOWED = TEXT_FIELDS + URL_FIELDS + ("platform", "visibility", "type", "rewards", "launched", "status")
+
+
+def flag(code):
+    if code == "int":
+        return "🌐"
+    return "".join(chr(0x1F1E6 + ord(c) - ord("a")) for c in code)
+
+
+def fail(where, msg):
+    sys.exit(f"{where}: {msg}")
+
+
+class ProgramLoader(yaml.SafeLoader):
+    """Reject repeated fields instead of silently keeping the last value."""
+
+    def construct_mapping(self, node, deep=False):
+        mapping = super().construct_mapping(node, deep=deep)
+        if len(mapping) != len(node.value):
+            sys.exit(f"duplicate field in mapping at line {node.start_mark.line + 1}")
+        return mapping
+
+
+def where(p, i):
+    return f"programs/{p.get('_country', '?')}.yaml entry {i + 1}" + (f" ({p['name']})" if "name" in p else "")
+
+
+def validate(programs):
+    """Validate a list of entries, each carrying a '_country' key added by load()."""
+    if not isinstance(programs, list):
+        sys.exit("programs must be a list")
+    for i, p in enumerate(programs):
+        w = where(p, p.get("_index", i))
+        if not isinstance(p, dict):
+            fail(w, "must be a mapping")
+        if p.get("_country", "no") not in COUNTRIES:
+            fail(w, f"unknown country file '{p.get('_country')}'")
+        for key in p:
+            if key not in ALLOWED and not key.startswith("_"):
+                fail(w, f"unknown field '{key}'")
+        for key in ("platform", "visibility", "type", "rewards"):
+            if key not in p:
+                fail(w, f"missing '{key}'")
+        for key in TEXT_FIELDS:
+            if key in p and (not isinstance(p[key], str) or not p[key].strip() or UNSAFE_TEXT_RE.search(p[key])):
+                fail(w, f"'{key}' must be plain text without |[]<>()` characters")
+        for key in URL_FIELDS:
+            if key in p and (not isinstance(p[key], str) or not URL_RE.match(p[key])):
+                fail(w, f"'{key}' must be a plain https:// URL")
+        if not isinstance(p["rewards"], list):
+            fail(w, "'rewards' must be a list (may be empty)")
+        if not isinstance(p["platform"], str) or p["platform"] not in PLATFORMS:
+            fail(w, f"unknown platform '{p['platform']}' (add it to PLATFORMS in scripts/render.py)")
+        if p["visibility"] not in VISIBILITY:
+            fail(w, f"unknown visibility '{p['visibility']}'")
+        if p["type"] not in TYPES:
+            fail(w, f"unknown type '{p['type']}'")
+        for r in p["rewards"]:
+            if not isinstance(r, str) or r not in REWARDS:
+                fail(w, f"unknown reward '{r}'")
+        if len(set(p["rewards"])) != len(p["rewards"]):
+            fail(w, "duplicate reward")
+        for field, required in (("unit_url", "unit"), ("source_name", "source")):
+            if field in p and required not in p:
+                fail(w, f"'{field}' requires '{required}'")
+        if p["visibility"] == "undisclosed":
+            if p["type"] != "bug-bounty" or any(k in p for k in TEXT_FIELDS + URL_FIELDS):
+                fail(w, "undisclosed entries must be anonymous bug bounties without text or links")
+        elif "name" not in p or "url" not in p:
+            fail(w, "missing 'name' or 'url'")
+        elif not any(k in p for k in ("program_url", "security_txt", "source")):
+            fail(w, "provide a program_url, security_txt or source")
+        if "launched" in p and not LAUNCHED_RE.match(str(p["launched"])):
+            fail(w, f"bad 'launched' value '{p['launched']}' (use YYYY, YYYY-MM or '<= YYYY')")
+        if not isinstance(p.get("status", "active"), str) or p.get("status", "active") not in STATUS:
+            fail(w, f"unknown status '{p['status']}'")
+        if "money" in p["rewards"] and p["type"] != "bug-bounty":
+            fail(w, "'money' reward requires type 'bug-bounty'")
+        if p["type"] == "contact-only" and p["platform"] != "none":
+            fail(w, "contact-only entries must have platform 'none' (use vdp/rdp for platform programs)")
+        if p["visibility"] == "private-known" and "source" not in p and "program_url" not in p:
+            fail(w, "private-known programs need a 'source' (or 'program_url') documenting them")
+    seen, pages = {}, {}
+    for i, p in enumerate(programs):
+        if p["visibility"] == "undisclosed":
+            continue
+        key = (p["name"].lower(), p.get("unit", "").lower(), p["platform"], p["type"], p["visibility"])
+        if key in seen:
+            fail(where(p, p.get("_index", i)), f"duplicate of {seen[key]}")
+        seen[key] = where(p, p.get("_index", i))
+        # Two entries pointing at the same program page are almost always a duplicate.
+        if "program_url" in p:
+            page = re.sub(r"^https://(www\.)?", "", p["program_url"].lower()).rstrip("/")
+            if page in pages:
+                fail(where(p, p.get("_index", i)), f"same program_url as {pages[page]}")
+            pages[page] = where(p, p.get("_index", i))
+
+
+def load():
+    """Read every programs/<code>.yaml and tag entries with their country code."""
+    programs = []
+    for path in sorted(DATA.glob("*.yaml")):
+        code = path.stem
+        if code not in COUNTRIES:
+            sys.exit(f"{path.relative_to(ROOT)}: file name must be a country code from COUNTRIES")
+        rows = yaml.load(path.read_text(encoding="utf-8"), Loader=ProgramLoader) or []
+        if not isinstance(rows, list):
+            sys.exit(f"{path.relative_to(ROOT)} must be a list")
+        for i, p in enumerate(rows):
+            if isinstance(p, dict):
+                p["_country"], p["_index"] = code, i
+            programs.append(p)
+    return programs
+
+
+def link(text, url):
+    return f"[{text}]({url})" if url else text
+
+
+def company(p):
+    out = link(p["name"], p["url"])
+    if "unit" in p:
+        out += " - " + link(p["unit"], p.get("unit_url"))
+    state = p.get("status", "active")
+    if state == "closed":
+        out = f"~~{out}~~"
+    if state != "active":
+        emoji, title = STATUS[state]
+        out += f' <span title="{title}">{emoji}</span>'
+    return out
+
+
+def platform_program(p):
+    """Link to the reporting page when known."""
+    meta = PLATFORMS[p["platform"]]
+    url = p.get("program_url")
+    label = "Contact" if p["type"] == "contact-only" else "Policy"
+    links = []
+    if meta or url:
+        links.append(link(meta[0] if meta else label, url))
+    if p.get("security_txt") and p["security_txt"] != url:
+        links.append(link("security.txt", p["security_txt"]))
+    return "<br>".join(links) or "–"
+
+
+def rewards(p):
+    if not p["rewards"]:
+        return "Unspecified" if p["type"] == "bug-bounty" else "–"
+    icons = " ".join(f'<span title="{title}">{emoji}</span>' for emoji, title in (REWARDS[r] for r in p["rewards"]))
+    return icons + " ?" if p.get("status") == "unknown" else icons
+
+
+def month_year(value):
+    prefix = ""
+    if value.startswith("<= "):
+        prefix, value = "no later than ", value[3:]
+    if "-" in value:
+        year, month = value.split("-")
+        return f"{prefix}{MONTHS[int(month) - 1]} {year}"
+    return prefix + value
+
+
+def details(p):
+    extra = []
+    if "launched" in p:
+        extra.append(f"Launched {month_year(str(p['launched']))}")
+    if "source" in p and p["source"] not in (p.get("program_url"), p.get("security_txt")):
+        extra.append(link(p.get("source_name", "Source"), p["source"]))
+    return "<br>".join(filter(None, (p.get("comment", ""), " · ".join(extra)))) or "–"
+
+
+def country_cell(p):
+    code = p["_country"]
+    return f"{flag(code)} [{COUNTRIES[code]}](countries/{code}.md)"
+
+
+def sort_key(p):
+    return (p["visibility"] == "undisclosed", p.get("name", "").lower(), p.get("unit", "").lower(), p["type"])
+
+
+COLUMNS = [
+    ("Organization", company),
+    ("Reporting", platform_program),
+    ("Rewards", rewards),
+    ("Notes and source", details),
+]
+
+
+def render_table(programs, columns=COLUMNS):
+    lines = [
+        "|" + "|".join(name for name, _ in columns) + "|",
+        "|" + "|".join("---" for _ in columns) + "|",
+    ]
+    for p in sorted(programs, key=sort_key):
+        lines.append("|" + "|".join(cell(p) for _, cell in columns) + "|")
+    return "\n".join(lines)
+
+
+def last_updated():
+    """Date of the last commit touching the data, or None outside git."""
+    try:
+        result = subprocess.run(
+            ["git", "log", "-1", "--format=%cs", "--", "programs"],
+            cwd=ROOT, capture_output=True, text=True, check=True,
+        )
+    except (OSError, subprocess.CalledProcessError):
+        return None
+    return result.stdout.strip() or None
+
+
+def is_active(p):
+    return p.get("status", "active") == "active"
+
+
+def public_cash(p):
+    return SECTIONS[0][2](p) and "money" in p["rewards"] and is_active(p)
+
+
+LEGEND = "💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed"
+
+
+def render_country(code, programs):
+    """Markdown page for one country, mirroring the Norwegian directory layout."""
+    named = [p for p in programs if p["visibility"] != "undisclosed"]
+    undisclosed = [p for p in programs if p["visibility"] == "undisclosed" and p.get("status") != "closed"]
+    counts = {s: sum(p.get("status", "active") == s for p in named) for s in STATUS}
+    stats = (f"**{len(named)} named entries** · {counts['active']} active · {counts['unknown']} uncertain"
+             f" · {counts['paused']} paused")
+    if counts["closed"]:
+        stats += f" · {counts['closed']} closed"
+    parts = [
+        f"# {flag(code)} {COUNTRIES[code]}",
+        "Generated from [`programs/{0}.yaml`](../programs/{0}.yaml). Do not edit this page by hand. "
+        "Check the organization's current terms before testing: neither this list nor a `security.txt` "
+        "grants permission to test.".format(code),
+        f"[← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)",
+        stats, LEGEND,
+    ]
+    for title, intro, match in SECTIONS:
+        rows = [p for p in named if match(p)]
+        if rows:
+            if match is SECTIONS[0][2]:
+                intro = f"Active programs with cash rewards · **{sum(public_cash(p) for p in rows)}**"
+            parts.append(f"## {title}\n\n" + (f"{intro}\n\n" if intro else "") + render_table(rows))
+        if match is SECTIONS[1][2] and undisclosed:
+            parts.append(f"A further {len(undisclosed)} private entries without a name are left out of the "
+                         "tables and counts.")
+    hof = sorted((p for p in named if "hall-of-fame" in p["rewards"] and is_active(p)), key=sort_key)
+    if hof:
+        parts.append("## Hall of Fame\n\nThese programs may credit researchers publicly. Terms vary.\n\n" + "\n".join(
+            f"- {link(p['name'] + (' / ' + p['unit'] if 'unit' in p else ''), p.get('program_url') or p.get('security_txt') or p['url'])}"
+            for p in hof))
+    return "\n\n".join(parts) + "\n"
+
+
+def country_index(by_country):
+    lines = ["| Country | Bug bounties | Disclosure policies | Contact only | Total |", "|---|---|---|---|---|"]
+    totals = [0, 0, 0, 0]
+    for code in sorted(COUNTRIES, key=lambda c: (c in ("eu", "int"), COUNTRIES[c])):
+        named = [p for p in by_country.get(code, []) if p["visibility"] != "undisclosed" and is_active(p)]
+        row = [sum(p["type"] == "bug-bounty" for p in named), sum(p["type"] in ("rdp", "vdp") for p in named),
+               sum(p["type"] == "contact-only" for p in named)]
+        row.append(sum(row))
+        totals = [a + b for a, b in zip(totals, row)]
+        name = f"[{COUNTRIES[code]}](countries/{code}.md)" if code in by_country else COUNTRIES[code]
+        lines.append(f"| {flag(code)} {name} | " + " | ".join(str(n) if n else "–" for n in row) + " |")
+    lines.append("| **Total** | " + " | ".join(f"**{n}**" for n in totals) + " |")
+    return "\n".join(lines)
+
+
+def render(programs):
+    """The generated part of README.md."""
+    named = [p for p in programs if p["visibility"] != "undisclosed"]
+    by_country = {}
+    for p in programs:
+        by_country.setdefault(p["_country"], []).append(p)
+    active = [p for p in named if is_active(p)]
+    cash = [p for p in named if public_cash(p)]
+    states = sum(1 for c in by_country if c not in ("eu", "int"))
+    stats = (f"**{len(named)} named entries** in {states} countries · {len(active)} active"
+             f" · {sum(p['type'] == 'bug-bounty' for p in active)} bug bounties"
+             f" · {sum(p['type'] in ('rdp', 'vdp') for p in active)} disclosure policies"
+             f" · {sum(p['type'] == 'contact-only' for p in active)} contact only")
+    updated = last_updated()
+    if updated:
+        stats += f" · Last updated {updated}"
+    columns = [("Organization", company), ("Country", country_cell), ("Reporting", platform_program),
+               ("Rewards", rewards), ("Notes and source", details)]
+    return "\n\n".join([
+        stats,
+        "## Countries\n\nCounts include active entries only. A dash means nothing is listed yet, "
+        "not that nothing exists.\n\n" + country_index(by_country),
+        f"## Public bug bounties with cash rewards\n\n{len(cash)} active public programs across Europe. "
+        "Each country page also lists private programs, disclosure policies and contacts.\n\n" + LEGEND
+        + "\n\n" + render_table(cash, columns),
+    ])
+
+
+def replace_between(text, start, end, body):
+    if start not in text or end not in text:
+        sys.exit(f"README.md is missing {start} / {end} markers")
+    before, rest = text.split(start, 1)
+    _, after = rest.split(end, 1)
+    return f"{before}{start}\n{body}\n{end}{after}"
+
+
+def outputs(programs):
+    """Every generated file and its expected content."""
+    by_country = {}
+    for p in programs:
+        by_country.setdefault(p["_country"], []).append(p)
+    files = {PAGES / f"{code}.md": render_country(code, rows) for code, rows in by_country.items()}
+    files[README] = replace_between(README.read_text(encoding="utf-8"), START, END, render(programs))
+    return files
+
+
+def main():
+    programs = load()
+    validate(programs)
+    if "--validate" in sys.argv:
+        print(f"programs/ is valid ({len(programs)} entries)")
+        return
+    files = outputs(programs)
+    stale = sorted(set(PAGES.glob("*.md")) - set(files))
+    if "--check" in sys.argv:
+        # The "last updated" date depends on commit timing, so it is not compared.
+        bad = [path for path, body in files.items()
+               if not path.exists() or UPDATED_RE.sub("", path.read_text(encoding="utf-8")) != UPDATED_RE.sub("", body)]
+        if bad or stale:
+            sys.exit("Out of date (run scripts/render.py): " + ", ".join(str(p.relative_to(ROOT)) for p in bad + stale))
+        print("README.md and countries/ are up to date")
+        return
+    PAGES.mkdir(exist_ok=True)
+    for path in stale:
+        path.unlink()
+    for path, body in files.items():
+        path.write_text(body, encoding="utf-8")
+    print(f"Rendered {len(programs)} entries into README.md and {len(files) - 1} country pages")
+
+
+if __name__ == "__main__":
+    main()
