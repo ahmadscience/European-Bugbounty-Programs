@@ -37,7 +37,7 @@ The [European coverage pass](docs/research-logs/coverage-2026-12.md) and [follow
 
 ## Known limitations
 
-- **Link health.** The [completed second-cleanup CI run](https://github.com/ahmadscience/European-Bugbounty-Programs/actions/runs/49627838292) checked 2,269 URLs and flagged three as unreachable. It reported issues in 110 of 545 listed `security.txt` files. A further recheck found 15 of those files valid. The Faroe Islands government record now uses its verified `www` host. Jobreg's two URLs still time out on direct checks. The [follow-up log](docs/research-logs/follow-up-2026-12.md) records the fixes and remaining issues.
+- **Link health.** The [five-country expansion CI run](https://github.com/ahmadscience/European-Bugbounty-Programs/actions/runs/49629726287) checked 2,283 URLs and classified 17 unreachable network routes as dead. Direct checks confirmed 15 of those URLs were reachable. The checker now reports unreachable routes as blocked. Of 128 flagged `security.txt` files, 34 passed direct rechecks. Jobreg's homepage and policy still time out. The [follow-up log](docs/research-logs/follow-up-2026-12.md) records the fixes and remaining issues.
 - **Bot protection.** Many large organizations return 403 to automated requests. Their entries are `status: unknown`, or were left out and noted in the logs.
 - **Rewards.** `money` was set only when the platform data or policy shows a payout. Gift cards count as money; T-shirts count as `swag`.
 - **Country of filing** is the headquarters of the entity running the program. Borderline cases (Airbus, Stellantis, groups with Dutch holding companies) are explained in the logs.

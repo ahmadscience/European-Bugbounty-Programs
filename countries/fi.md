@@ -22,5 +22,5 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
-|[Finnish Transport and Communications Agency](https://kyberturvallisuuskeskus.fi)|[Policy](https://kyberturvallisuuskeskus.fi/en/our-services/tilannekuva-ja-verkostojohtaminen/vulnerability-coordination)<br>[security.txt](https://www.kyberturvallisuuskeskus.fi/.well-known/security.txt)|–|National vulnerability coordination through NCSC-FI.|
+|[Finnish Transport and Communications Agency](https://www.kyberturvallisuuskeskus.fi/en)|[Policy](https://www.kyberturvallisuuskeskus.fi/en/our-services/tilannekuva-ja-verkostojohtaminen/vulnerability-coordination)<br>[security.txt](https://www.kyberturvallisuuskeskus.fi/.well-known/security.txt)|–|National vulnerability coordination through NCSC-FI.|
 |[Nokia](https://www.nokia.com)|[Policy](https://www.nokia.com/we-are-nokia/security/products/cvd/)<br>[security.txt](https://www.nokia.com/.well-known/security.txt)|–|–|
