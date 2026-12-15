@@ -13,7 +13,7 @@ An organization is listed under the country where the entity running the program
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
-[Data review](QA.md) · [Contribute](CONTRIBUTING.md)
+[Data review](QA.md) · [Contribute](CONTRIBUTING.md) · [Handoff guide](AGENTS.md)
 
 </details>
 
@@ -308,4 +308,4 @@ Is an entry missing or wrong? [Open an issue](../../issues/new/choose) with a li
 
 When reusing the list, credit ahmadscience and contributors and link to this repository.
 
-[Data](programs) · [Data review](QA.md) · [CC BY 4.0](LICENSE) © ahmadscience and contributors
+[Data](programs) · [Data review](QA.md) · [Handoff guide](AGENTS.md) · [CC BY 4.0](LICENSE) © ahmadscience and contributors

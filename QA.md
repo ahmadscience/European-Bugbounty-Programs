@@ -1,6 +1,6 @@
 # Data review and handoff · 2026-12-15
 
-**Status: first pass, incomplete.** 884 entries in 15 data files, all valid. Research stopped twice on usage limits, so several countries are only partly covered and 43 have no entries yet. A dash in the README's country table means *not researched yet*, not *no programs exist*. This file says what is done, what is not, and how to continue.
+**Status: first pass, incomplete.** New here? Read [AGENTS.md](AGENTS.md) first. 884 entries in 15 data files, all valid. Research stopped twice on usage limits, so several countries are only partly covered and 43 have no entries yet. A dash in the README's country table means *not researched yet*, not *no programs exist*. This file says what is done, what is not, and how to continue.
 
 ## How this edition was built
 
