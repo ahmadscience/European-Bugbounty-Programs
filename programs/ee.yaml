@@ -17,3 +17,15 @@
   program_url: https://request.ee/turvalisus/avalikustamise-poliitika/
   rewards: []
   security_txt: https://request.ee/.well-known/security.txt
+
+- name: Veriff
+  url: https://www.veriff.com
+  platform: intigriti
+  visibility: private-known
+  type: bug-bounty
+  program_url: https://app.intigriti.com/programs/veriff/veriffbugbounty/detail
+  rewards: [money, hall-of-fame]
+  security_txt: https://www.veriff.com/.well-known/security.txt
+  source: https://www.veriff.com/bug-bounty
+  source_name: Veriff bug bounty
+  comment: The platform lists the program as invitation-only.
