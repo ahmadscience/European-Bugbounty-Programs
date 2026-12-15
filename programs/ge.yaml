@@ -7,3 +7,12 @@
   type: rdp
   program_url: https://tbcinsurance.ge/static/file/202412185307-responsible-disclosure-policy.pdf#page=1
   rewards: []
+
+- name: PayProbe
+  url: https://www.payprobe.io
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.payprobe.io/security
+  rewards: []
+  comment: The company identifies Tbilisi as its headquarters.

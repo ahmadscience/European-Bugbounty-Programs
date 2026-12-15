@@ -8,3 +8,13 @@
   program_url: https://old.adilet.zan.kz/rus/docs/V2400034211
   rewards: []
   comment: "Official rules for receiving and coordinating reports from security researchers, hosted on the Adilet legacy portal."
+
+- name: Bereke Bank
+  url: https://berekebank.kz
+  platform: none
+  visibility: public
+  type: bug-bounty
+  source: https://berekebank.kz/ru/about/press_center/articles/327
+  source_name: Bereke Bank launch announcement
+  rewards: []
+  comment: The bank announced a public Tumar.One program. Its individual terms could not be verified.

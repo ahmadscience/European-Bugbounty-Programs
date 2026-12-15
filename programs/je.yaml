@@ -11,3 +11,13 @@
   rewards: []
   source: https://www.gov.je/.well-known/security.txt
   comment: "The security.txt supplies a reporting address, but its Expires timestamp could not be parsed and the linked policy was unavailable."
+
+- name: BDO
+  unit: BDO Limited
+  url: https://www.bdoci.com/en-gb
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.bdoci.com/en-gb/vulnerability-disclosure-policy
+  rewards: []
+  comment: The policy identifies BDO Limited in Jersey as the operator.

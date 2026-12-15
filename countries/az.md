@@ -4,14 +4,15 @@ Generated from [`programs/az.yaml`](../programs/az.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**1 named entries** · 0 active · 0 uncertain · 0 paused · 1 closed
+**2 named entries** · 1 active · 0 uncertain · 0 paused · 1 closed
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
 ## Public bug bounties
 
-Active programs with cash rewards · **0**
+Active programs with cash rewards · **1**
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
+|[Odlar Yurdu University](https://oyu.edu.az)|[Policy](https://bugbounty.oyu.edu.az/en)|<span title="Money">💰</span>|The university lists 31 December 2026 as the end date of this round.|
 |~~[Special Communication and Information Security State Service](https://www.scis.gov.az)~~ <span title="Closed">🔴</span>|[Policy](https://www.scis.gov.az/az/news/view/385/xususi-rabite-ve-informasiya-tehlukesizliyi-dovlet-xidmeti-quot-bug-bounty-quot-proqramina-start-verir)|<span title="Money">💰</span>|The published event ran from 20 October to 15 November 2026.|

@@ -4,9 +4,17 @@ Generated from [`programs/je.yaml`](../programs/je.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**1 named entries** · 0 active · 1 uncertain · 0 paused
+**2 named entries** · 1 active · 1 uncertain · 0 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
+
+## Disclosure policies
+
+Published rules for reporting vulnerabilities (VDP and responsible disclosure).
+
+|Organization|Reporting|Rewards|Notes and source|
+|---|---|---|---|
+|[BDO](https://www.bdoci.com/en-gb) - BDO Limited|[Policy](https://www.bdoci.com/en-gb/vulnerability-disclosure-policy)|–|The policy identifies BDO Limited in Jersey as the operator.|
 
 ## Contact only
 

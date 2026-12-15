@@ -16,3 +16,13 @@
   type: vdp
   program_url: https://www.viva.com/en-gr/responsible-vulnerability-disclosure
   rewards: []
+
+- name: GLP Law
+  url: https://glplaw.gr
+  platform: none
+  visibility: public
+  type: vdp
+  status: unknown
+  program_url: https://glplaw.gr/vulnerability-disclosure-policy/
+  rewards: []
+  comment: The policy was readable through web search. The direct automated check returned a gateway error.

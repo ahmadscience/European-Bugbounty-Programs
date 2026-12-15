@@ -7,3 +7,13 @@
   type: bug-bounty
   program_url: https://yandex.com/bugbounty/
   rewards: [money]
+
+- name: VK
+  unit: VKontakte
+  url: https://vk.company
+  unit_url: https://vk.com
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/vkontakte_vk
+  rewards: [money]
