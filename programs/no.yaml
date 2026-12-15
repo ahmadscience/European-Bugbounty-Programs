@@ -344,7 +344,7 @@
   comment: Manages the Government Pension Fund Global, known as the Oil Fund.
 
 - name: Infront
-  url: https://oslomarketsolutions.no
+  url: https://www.infront.co/global/en.html
   unit: Oslo Market Solutions
   platform: none
   visibility: public
@@ -352,7 +352,7 @@
   status: unknown
   program_url: https://oslomarketsolutions.no/en/responsibledisclosure/
   rewards: []
-  comment: An expired TLS certificate prevented verification of the policy page.
+  comment: The OMS site redirects to Infront. The original policy and its indexed copy both failed TLS verification on recheck.
 
 - name: Opera Software
   url: https://www.opera.com
@@ -449,9 +449,10 @@
   visibility: public
   type: rdp
   status: unknown
-  program_url: https://vdp.yara.com/
   rewards: [hall-of-fame]
-  comment: The TLS certificate did not match the policy domain during review.
+  source: https://firebounty.com/9474-yaranl/
+  source_name: Historical FireBounty listing
+  comment: The listing documents the historical policy. Its former reporting site fails TLS verification, and a current channel could not be confirmed.
 
 - name: Bane NOR
   url: https://www.banenor.no

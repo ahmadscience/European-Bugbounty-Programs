@@ -68,7 +68,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Handelsbanken](https://www.handelsbanken.no)|[HackerOne](https://hackerone.com/handelsbanken)|–|Nordic group, covers Handelsbanken Norge.|
 |[Helse Sør-Øst](https://helse-sorost.no)|[security.txt](https://helse-sorost.no/.well-known/security.txt)|–|Same policy as Sykehuspartner.<br>[Sykehuspartner HF](https://www.sykehuspartner.no/4a7d73/siteassets/documents/sikkerhet/sikkerhet---regionale-bruksvilkar/en-38-responsible-disclosure-policy.pdf)|
 |[Horde](https://horde.no)|[Policy](https://horde.no/responsible-disclosure/)<br>[security.txt](https://horde.no/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|–|
-|[Infront](https://oslomarketsolutions.no) - Oslo Market Solutions <span title="Uncertain status">⚠️</span>|[Policy](https://oslomarketsolutions.no/en/responsibledisclosure/)|–|An expired TLS certificate prevented verification of the policy page.|
+|[Infront](https://www.infront.co/global/en.html) - Oslo Market Solutions <span title="Uncertain status">⚠️</span>|[Policy](https://oslomarketsolutions.no/en/responsibledisclosure/)|–|The OMS site redirects to Infront. The original policy and its indexed copy both failed TLS verification on recheck.|
 |[ITX Norge](https://itxuc.com)|[Policy](https://itxuc.com/vulnerability-disclosure-policy/)|<span title="Hall of Fame">🏆</span>|Public credit, no cash reward.|
 |[Jobreg](https://jobreg.no) <span title="Uncertain status">⚠️</span>|[Policy](https://www.jobreg.no/security.php?lang=en)|<span title="Hall of Fame">🏆</span> ?|A published policy was found, but the page timed out on recheck.|
 |[Jotron](https://www.jotron.com)|[Policy](https://www.jotron.com/about-us/security-and-safety/responsible-disclosure-policy)<br>[security.txt](https://www.jotron.com/.well-known/security.txt)|–|–|
@@ -110,7 +110,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Voss herad](https://voss.herad.no)|[Policy](https://voss.herad.no/security/policy)<br>[security.txt](https://voss.herad.no/.well-known/security.txt)|–|–|
 |[Vy](https://www.vy.no)|[Policy](https://www.vy.no/en/conditions-and-privacy/vulnerability-disclosure-policy)<br>[security.txt](https://www.vy.no/.well-known/security.txt)|–|Formerly NSB.|
 |[Whereby](https://whereby.com)|[Policy](https://whereby.com/information/security/vdp/)|<span title="Hall of Fame">🏆</span>|Compensation is discretionary.|
-|[Yara](https://www.yara.com) <span title="Uncertain status">⚠️</span>|[Policy](https://vdp.yara.com/)|<span title="Hall of Fame">🏆</span> ?|The TLS certificate did not match the policy domain during review.|
+|[Yara](https://www.yara.com) <span title="Uncertain status">⚠️</span>|–|<span title="Hall of Fame">🏆</span> ?|The listing documents the historical policy. Its former reporting site fails TLS verification, and a current channel could not be confirmed.<br>[Historical FireBounty listing](https://firebounty.com/9474-yaranl/)|
 
 ## Contact only
 
