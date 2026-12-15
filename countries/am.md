@@ -4,7 +4,7 @@ Generated from [`programs/am.yaml`](../programs/am.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**1 named entries** · 0 active · 0 uncertain · 0 paused · 1 closed
+**2 named entries** · 1 active · 0 uncertain · 0 paused · 1 closed
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -15,3 +15,11 @@ Active programs with cash rewards · **0**
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
 |~~[Ardshinbank](https://ardshinbank.am)~~ <span title="Closed">🔴</span>|[Policy](https://ardshinbank.am/News/sponsor-and-participant-of-bugbounty-2025?lang=en)|Unspecified|Time-limited BugBounty 2025 event held in June 2025.|
+
+## Disclosure policies
+
+Published rules for reporting vulnerabilities (VDP and responsible disclosure).
+
+|Organization|Reporting|Rewards|Notes and source|
+|---|---|---|---|
+|[Remotely.am](https://remotely.am)|[Policy](https://remotely.am/security.php)|–|The Armenian service publishes a direct contact for reports and asks researchers to allow time for remediation.|

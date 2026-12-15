@@ -17,3 +17,13 @@
   program_url: https://www.sebo.md/pagina/raporteaza-o-vulnerabilitate
   rewards: []
   comment: SEBO's indexed policy describes email submission. Automated requests returned HTTP 403.
+
+- name: Web Direct
+  url: https://webdirect.md
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://webdirect.md/en/responsible-disclosure
+  security_txt: https://webdirect.md/.well-known/security.txt
+  rewards: []
+  comment: The terms identify Web Direct SRL in Chișinău as the operator.

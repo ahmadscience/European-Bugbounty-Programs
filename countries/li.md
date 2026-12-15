@@ -4,9 +4,17 @@ Generated from [`programs/li.yaml`](../programs/li.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**1 named entries** · 1 active · 0 uncertain · 0 paused
+**2 named entries** · 2 active · 0 uncertain · 0 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
+
+## Public bug bounties
+
+Active programs with cash rewards · **1**
+
+|Organization|Reporting|Rewards|Notes and source|
+|---|---|---|---|
+|[LCX](https://lcx.li)|[HackenProof](https://hackenproof.com/programs/lcx)|<span title="Money">💰</span>|[LCX bug bounty overview](https://lcx.com/en/bug-bounty)|
 
 ## Disclosure policies
 

@@ -8,3 +8,13 @@
   program_url: https://legal.xapobank.com/misc/responsible-disclosure-policy
   rewards: [hall-of-fame]
   security_txt: https://www.xapobank.com/.well-known/security.txt
+
+- name: FINBPM
+  url: https://finbpm.tech
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://finbpm.tech/security.html
+  rewards: []
+  comment: The published policy identifies FINBPM Limited in Gibraltar and gives its vulnerability reporting
+    address.

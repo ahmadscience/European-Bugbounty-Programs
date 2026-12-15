@@ -76,3 +76,13 @@ The [next CI recheck](https://github.com/ahmadscience/European-Bugbounty-Program
 ## Temporary DNS failure in CI
 
 The [canonical batch CI run](https://github.com/ahmadscience/European-Bugbounty-Programs/actions/runs/49668527955) could not resolve Cegeka's host temporarily. All three affected URLs returned HTTP 200 on direct recheck. The checker now classifies temporary DNS failures as blocked and continues to classify a definitively unknown hostname as dead. NeoCore's old bounty page returned HTTP 404 again. Its existing historical entry is marked unknown and no published replacement was verified.
+
+## Follow-up on jurisdictions with zero or one active entry · 2026-12-16
+
+The follow-up reviewed Vatican City and the 16 other jurisdictions with zero or one active entry at the start.
+
+- Armenia: [Remotely.am](https://remotely.am/security.php) publishes instructions for sending vulnerability reports. Its [terms](https://remotely.am/terms.php) identify Yerevan and Armenian jurisdiction. SESSION Vault's terms name a US operator.
+- Azerbaijan: [CyberStar](https://cyberstar.az/en/security-txt) accepts vulnerability reports and offers optional credit. Its [contact page](https://cyberstar.az/en/contact) and [terms](https://cyberstar.az/az/sertler) identify Baku.
+- Gibraltar: [FINBPM's disclosure policy](https://finbpm.tech/security.html) and [company information](https://www.finbpm.tech/company.html) identify the local company and a direct reporting channel.
+- Liechtenstein: [LCX's public HackenProof program](https://hackenproof.com/programs/lcx) accepts reports, and its [Vaduz imprint](https://lcx.li/imprint) identifies LCX AG as operator.
+- Moldova: [Web Direct's disclosure policy](https://webdirect.md/en/responsible-disclosure) and [contact file](https://webdirect.md/.well-known/security.txt) were reachable. Its [terms](https://webdirect.md/ro/terms) identify Web Direct SRL in Chișinău. The e-Vinietă policy names a Dutch operator.

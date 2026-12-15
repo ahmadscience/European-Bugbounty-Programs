@@ -18,7 +18,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**994 named entries** in 55 countries · 890 active · 227 bug bounties · 455 disclosure policies · 208 contact only · Last updated 2026-12-15
+**999 named entries** in 55 countries · 895 active · 228 bug bounties · 459 disclosure policies · 208 contact only · Last updated 2026-12-15
 
 ## Countries
 
@@ -28,9 +28,9 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |---|---|---|---|---|
 | 🇦🇱 [Albania](countries/al.md) | – | 2 | – | 2 |
 | 🇦🇩 [Andorra](countries/ad.md) | – | – | 1 | 1 |
-| 🇦🇲 [Armenia](countries/am.md) | – | – | – | – |
+| 🇦🇲 [Armenia](countries/am.md) | – | 1 | – | 1 |
 | 🇦🇹 [Austria](countries/at.md) | 1 | 1 | – | 2 |
-| 🇦🇿 [Azerbaijan](countries/az.md) | 1 | – | – | 1 |
+| 🇦🇿 [Azerbaijan](countries/az.md) | 1 | 1 | – | 2 |
 | 🇧🇾 [Belarus](countries/by.md) | – | – | 1 | 1 |
 | 🇧🇪 [Belgium](countries/be.md) | 36 | 25 | 3 | 64 |
 | 🇧🇦 [Bosnia and Herzegovina](countries/ba.md) | – | 1 | – | 1 |
@@ -45,7 +45,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇫🇷 [France](countries/fr.md) | 25 | 42 | 30 | 97 |
 | 🇬🇪 [Georgia](countries/ge.md) | – | 2 | – | 2 |
 | 🇩🇪 [Germany](countries/de.md) | 4 | 6 | 1 | 11 |
-| 🇬🇮 [Gibraltar](countries/gi.md) | – | 1 | – | 1 |
+| 🇬🇮 [Gibraltar](countries/gi.md) | – | 2 | – | 2 |
 | 🇬🇷 [Greece](countries/gr.md) | – | 2 | – | 2 |
 | 🇬🇬 [Guernsey](countries/gg.md) | – | 1 | 1 | 2 |
 | 🇭🇺 [Hungary](countries/hu.md) | – | 2 | – | 2 |
@@ -57,11 +57,11 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇰🇿 [Kazakhstan](countries/kz.md) | 1 | 1 | – | 2 |
 | 🇽🇰 [Kosovo](countries/xk.md) | – | – | 1 | 1 |
 | 🇱🇻 [Latvia](countries/lv.md) | – | 3 | – | 3 |
-| 🇱🇮 [Liechtenstein](countries/li.md) | – | 1 | – | 1 |
+| 🇱🇮 [Liechtenstein](countries/li.md) | 1 | 1 | – | 2 |
 | 🇱🇹 [Lithuania](countries/lt.md) | 2 | – | – | 2 |
 | 🇱🇺 [Luxembourg](countries/lu.md) | – | 2 | 1 | 3 |
 | 🇲🇹 [Malta](countries/mt.md) | – | 3 | – | 3 |
-| 🇲🇩 [Moldova](countries/md.md) | – | 1 | – | 1 |
+| 🇲🇩 [Moldova](countries/md.md) | – | 2 | – | 2 |
 | 🇲🇨 [Monaco](countries/mc.md) | – | – | 1 | 1 |
 | 🇲🇪 [Montenegro](countries/me.md) | – | 1 | – | 1 |
 | 🇳🇱 [Netherlands](countries/nl.md) | 22 | 82 | 17 | 121 |
@@ -84,11 +84,11 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇻🇦 Vatican City | – | – | – | – |
 | 🇪🇺 [European Union institutions](countries/eu.md) | – | 4 | – | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 3 | 13 |
-| **Total** | **227** | **455** | **208** | **890** |
+| **Total** | **228** | **459** | **208** | **895** |
 
 ## Public bug bounties with cash rewards
 
-194 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
+195 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -196,6 +196,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Klarna](https://www.klarna.com)|🇸🇪 [Sweden](countries/se.md)|[HackerOne](https://hackerone.com/klarna)|<span title="Money">💰</span>|–|
 |[KU Leuven](https://www.kuleuven.be) - Housing application|🇧🇪 [Belgium](countries/be.md)|[Intigriti](https://www.intigriti.com/programs/kuleuven/huisvesting/detail)|<span title="Money">💰</span>|–|
 |[KU Leuven](https://www.kuleuven.be) - Online enrollment application|🇧🇪 [Belgium](countries/be.md)|[Intigriti](https://www.intigriti.com/programs/kuleuven/onlineinschrijvingenbetalingstoepassing/detail)|<span title="Money">💰</span>|–|
+|[LCX](https://lcx.li)|🇱🇮 [Liechtenstein](countries/li.md)|[HackenProof](https://hackenproof.com/programs/lcx)|<span title="Money">💰</span>|[LCX bug bounty overview](https://lcx.com/en/bug-bounty)|
 |[Ledger](https://www.ledger.com)|🇫🇷 [France](countries/fr.md)|[Policy](https://donjon.ledger.com/bounty/)|<span title="Money">💰</span>|Run by the Ledger Donjon security team; covers devices, Ledger Wallet apps and web services.|
 |[Logitech](https://www.logitech.com)|🇨🇭 [Switzerland](countries/ch.md)|[HackerOne](https://hackerone.com/logitech)<br>[security.txt](https://www.logitech.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|–|
 |[Louis Vuitton](https://www.louisvuitton.com)|🇫🇷 [France](countries/fr.md)|[YesWeHack](https://yeswehack.com/programs/louis-vuitton-malletier-public-bug-bounty-program)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Louis Vuitton Malletier, part of LVMH.|

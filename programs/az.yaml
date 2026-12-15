@@ -18,3 +18,12 @@
   program_url: https://bugbounty.oyu.edu.az/en
   rewards: [money]
   comment: The university lists 31 December 2026 as the end date of this round.
+
+- name: CyberStar
+  url: https://cyberstar.az
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://cyberstar.az/en/security-txt
+  rewards: [hall-of-fame]
+  comment: The Baku operator offers optional public credit for confirmed reports.
