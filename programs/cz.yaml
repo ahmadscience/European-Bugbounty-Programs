@@ -140,11 +140,10 @@
   platform: none
   visibility: public
   type: rdp
-  status: unknown
-  program_url: https://www.notino.com/acknowledgements/
+  program_url: https://www.notino.com/vulnerability-disclosure/
   rewards: [hall-of-fame]
-  security_txt: https://notino.cz/.well-known/security.txt
-  comment: The security.txt expired in April 2025. Its bug bounty policy URL now redirects to an acknowledgements page.
+  source: https://www.notino.com/acknowledgements/
+  source_name: Notino acknowledgements
 
 - name: NÚKIB
   url: https://nukib.gov.cz

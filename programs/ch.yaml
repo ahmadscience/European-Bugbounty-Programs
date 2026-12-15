@@ -90,7 +90,8 @@
   type: contact-only
   status: unknown
   rewards: []
-  security_txt: https://www.bs.ch/.well-known/security.txt
+  source: https://www.bs.ch/.well-known/security.txt
+  source_name: Expired security.txt
   comment: security.txt expired on 2025-12-31.
 
 - name: Swiss Post
@@ -1159,7 +1160,8 @@
   type: contact-only
   status: unknown
   rewards: []
-  security_txt: https://www.srf.ch/.well-known/security.txt
+  source: https://www.srf.ch/.well-known/security.txt
+  source_name: Expired security.txt
   comment: security.txt expired on 2026-11-30.
 
 - name: Helsana
@@ -1169,7 +1171,8 @@
   type: contact-only
   status: unknown
   rewards: []
-  security_txt: https://www.helsana.ch/.well-known/security.txt
+  source: https://www.helsana.ch/.well-known/security.txt
+  source_name: Expired security.txt
   comment: security.txt expired on 2025-12-31.
 
 - name: University of Bern
@@ -1177,7 +1180,6 @@
   platform: none
   visibility: public
   type: contact-only
-  status: unknown
   rewards: []
-  security_txt: https://www.unibe.ch/.well-known/security.txt
-  comment: security.txt expired on 2026-09-30.
+  source: https://www.unibesecure.unibe.ch/reporting_incidents/index_eng.html
+  source_name: University of Bern vulnerability reporting

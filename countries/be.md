@@ -97,7 +97,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Stad Gent](https://stad.gent) <span title="Uncertain status">⚠️</span>|[Policy](https://stad.gent/en/responsible-disclosure)|–|City of Ghent. The page blocked automated checks.|
 |[SWIFT](https://www.swift.com) <span title="Uncertain status">⚠️</span>|[Policy](https://www.swift.com/contact-us/security-issue-vulnerability)|–|Reports go to security.alert at swift.com per the page. The site blocked automated checks.|
 |[Telenet](https://www.telenet.be)|[Policy](https://www2.telenet.be/content/dam/www-telenet-be/assets/Pdf/responsible_disclosure_policy_en.pdf)|–|Telenet may grant a reward at its discretion. See also its Intigriti program.|
-|[UCB](https://www.ucb.com) <span title="Uncertain status">⚠️</span>|[Intigriti](https://www.intigriti.com/programs/ucb/ucbvdp/detail)<br>[security.txt](https://www.ucb.com/.well-known/security.txt)|–|The security.txt pointing to this program expired in March 2025, and the program is not in the Intigriti public listing.|
+|[UCB](https://www.ucb.com) <span title="Uncertain status">⚠️</span>|[Intigriti](https://app.intigriti.com/programs/ucb/ucbvdp/detail)|–|The platform page is readable. Current participation terms could not be confirmed.|
 |[Vivaqua](https://www.vivaqua.be)|[Policy](https://www.vivaqua.be/en/vulnerability-report/)<br>[security.txt](https://vivaqua.be/.well-known/security.txt)|–|–|
 |[Vlerick Business School](https://www.vlerick.com)|[Intigriti](https://www.intigriti.com/programs/vlerickbusinessschool/vlerickbusinessschool/detail)|–|–|
 |[VOO](https://www.voo.be) <span title="Uncertain status">⚠️</span>|[Policy](https://www.voo.be/en/responsible-divulgation)|–|The page blocked automated checks; found via search on voo.be.|
@@ -113,7 +113,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Isabel Group](https://www.isabel.eu)|[security.txt](https://www.isabel.eu/.well-known/security.txt)|–|The security.txt has no Expires field.|
 |[itsme](https://www.itsme-id.com)|[security.txt](https://www.itsme-id.com/.well-known/security.txt)|–|Belgian Mobile ID. The security.txt has no Expires field.|
 |[Lufthansa Group](https://www.lufthansagroup.com) - [Brussels Airlines](https://www.brusselsairlines.com)|[security.txt](https://www.brusselsairlines.com/.well-known/security.txt)|–|The security.txt refers to the Lufthansa Group cybersecurity policy.|
-|[Roularta Media Group](https://www.roularta.be) <span title="Uncertain status">⚠️</span>|[security.txt](https://www.roularta.com/.well-known/security.txt)|–|The security.txt expired in July 2024.|
+|[Roularta Media Group](https://www.roularta.be) <span title="Uncertain status">⚠️</span>|–|–|The security.txt expired in July 2024.<br>[Expired security.txt](https://www.roularta.com/.well-known/security.txt)|
 
 ## Hall of Fame
 

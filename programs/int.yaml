@@ -99,7 +99,8 @@
   type: contact-only
   status: unknown
   rewards: []
-  security_txt: https://pca-cpa.org/.well-known/security.txt
+  source: https://pca-cpa.org/.well-known/security.txt
+  source_name: Expired security.txt
   comment: The security.txt expired in May 2026. It states there is no bug bounty.
 
 - name: RIPE NCC

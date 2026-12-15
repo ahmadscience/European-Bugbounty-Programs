@@ -4,7 +4,7 @@ Generated from [`programs/ch.yaml`](../programs/ch.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**125 named entries** · 116 active · 8 uncertain · 1 paused
+**125 named entries** · 117 active · 7 uncertain · 1 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -145,20 +145,20 @@ Only a reporting channel is documented, such as a `security.txt`.
 |---|---|---|---|
 |[Axpo](https://www.axpo.com)|[security.txt](https://www.axpo.com/.well-known/security.txt)|–|–|
 |[BKW](https://www.bkw.ch)|[security.txt](https://www.bkw.ch/.well-known/security.txt)|–|–|
-|[Canton of Basel-Stadt](https://www.bs.ch) <span title="Uncertain status">⚠️</span>|[security.txt](https://www.bs.ch/.well-known/security.txt)|–|security.txt expired on 2025-12-31.|
+|[Canton of Basel-Stadt](https://www.bs.ch) <span title="Uncertain status">⚠️</span>|–|–|security.txt expired on 2025-12-31.<br>[Expired security.txt](https://www.bs.ch/.well-known/security.txt)|
 |[Canton of Vaud](https://www.vd.ch)|[security.txt](https://www.vd.ch/.well-known/security.txt)|–|security.txt links to a VDP form that was unavailable when checked.|
 |[CSS](https://www.css.ch)|[security.txt](https://www.css.ch/.well-known/security.txt)|–|–|
 |[cyon](https://www.cyon.ch)|[security.txt](https://www.cyon.ch/.well-known/security.txt)|–|–|
 |[green.ch](https://www.green.ch)|[security.txt](https://www.green.ch/.well-known/security.txt)|–|–|
-|[Helsana](https://www.helsana.ch) <span title="Uncertain status">⚠️</span>|[security.txt](https://www.helsana.ch/.well-known/security.txt)|–|security.txt expired on 2025-12-31.|
+|[Helsana](https://www.helsana.ch) <span title="Uncertain status">⚠️</span>|–|–|security.txt expired on 2025-12-31.<br>[Expired security.txt](https://www.helsana.ch/.well-known/security.txt)|
 |[Julius Baer](https://www.juliusbaer.com)|[security.txt](https://www.juliusbaer.com/.well-known/security.txt)|–|–|
 |[Migros](https://www.migros.ch)|[security.txt](https://www.migros.ch/.well-known/security.txt)|–|–|
 |[PostFinance](https://www.postfinance.ch)|[security.txt](https://www.postfinance.ch/.well-known/security.txt)|–|–|
-|[SRG SSR](https://www.srgssr.ch) - [SRF](https://www.srf.ch) <span title="Uncertain status">⚠️</span>|[security.txt](https://www.srf.ch/.well-known/security.txt)|–|security.txt expired on 2026-11-30.|
+|[SRG SSR](https://www.srgssr.ch) - [SRF](https://www.srf.ch) <span title="Uncertain status">⚠️</span>|–|–|security.txt expired on 2026-11-30.<br>[Expired security.txt](https://www.srf.ch/.well-known/security.txt)|
 |[Sunrise](https://www.sunrise.ch) <span title="Uncertain status">⚠️</span>|[security.txt](https://www.sunrise.ch/.well-known/security.txt)|–|security.txt has a contact but no Expires field.|
 |[SwissSign](https://www.swisssign.com)|[security.txt](https://www.swisssign.com/.well-known/security.txt)|–|–|
 |[SWITCH](https://www.switch.ch)|[security.txt](https://www.switch.ch/.well-known/security.txt)|–|SWITCH-CERT, also the .ch and .li registry.|
-|[University of Bern](https://www.unibe.ch) <span title="Uncertain status">⚠️</span>|[security.txt](https://www.unibe.ch/.well-known/security.txt)|–|security.txt expired on 2026-09-30.|
+|[University of Bern](https://www.unibe.ch)|–|–|[University of Bern vulnerability reporting](https://www.unibesecure.unibe.ch/reporting_incidents/index_eng.html)|
 |[University of Zurich](https://www.uzh.ch)|[security.txt](https://www.uzh.ch/.well-known/security.txt)|–|–|
 
 ## Hall of Fame

@@ -35,7 +35,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
-|[European External Action Service](https://www.eeas.europa.eu) <span title="Uncertain status">⚠️</span>|[security.txt](https://www.eeas.europa.eu/.well-known/security.txt)|–|The security.txt expired in April 2026.|
+|[European External Action Service](https://www.eeas.europa.eu) <span title="Uncertain status">⚠️</span>|–|–|The security.txt expired in April 2026.<br>[Expired security.txt](https://www.eeas.europa.eu/.well-known/security.txt)|
 
 ## Hall of Fame
 

@@ -77,7 +77,8 @@
   type: contact-only
   status: unknown
   rewards: []
-  security_txt: https://www.eeas.europa.eu/.well-known/security.txt
+  source: https://www.eeas.europa.eu/.well-known/security.txt
+  source_name: Expired security.txt
   comment: The security.txt expired in April 2026.
 
 - name: European Union Agency for Cybersecurity

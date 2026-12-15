@@ -76,7 +76,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[CERT-SE](https://www.cert.se)|[security.txt](https://www.cert.se/.well-known/security.txt)|–|Swedish national CSIRT.|
 |[Detectify](https://detectify.com)|[security.txt](https://detectify.com/.well-known/security.txt)|–|security.txt has no Expires field.|
 |[Domstolsverket](https://www.domstol.se)|[security.txt](https://www.domstol.se/.well-known/security.txt)|–|Swedish National Courts Administration.|
-|[Ellevio](https://www.ellevio.se) <span title="Uncertain status">⚠️</span>|[security.txt](https://www.ellevio.se/.well-known/security.txt)|–|security.txt expired in August 2026.|
+|[Ellevio](https://www.ellevio.se) <span title="Uncertain status">⚠️</span>|–|–|security.txt expired in August 2026.<br>[Expired security.txt](https://www.ellevio.se/.well-known/security.txt)|
 |[Finansinspektionen](https://www.fi.se)|[security.txt](https://fi.se/.well-known/security.txt)|–|–|
 |[Försvarsmakten](https://www.forsvarsmakten.se)|[security.txt](https://www.forsvarsmakten.se/.well-known/security.txt)|–|Swedish Armed Forces.|
 |[Göteborgs Stad](https://goteborg.se)|[security.txt](https://goteborg.se/.well-known/security.txt)|–|–|
@@ -88,13 +88,13 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Legora](https://legora.com)|[security.txt](https://legora.com/.well-known/security.txt)|–|–|
 |[Lund University](https://www.lu.se)|[security.txt](https://www.lu.se/.well-known/security.txt)|–|–|
 |[Marginalen Bank](https://www.marginalen.se)|[security.txt](https://www.marginalen.se/.well-known/security.txt)|–|The policy page linked from security.txt redirects to the home page.|
-|[Mentimeter](https://www.mentimeter.com) <span title="Uncertain status">⚠️</span>|[security.txt](https://www.mentimeter.com/.well-known/security.txt)|–|security.txt expired in October 2026.|
+|[Mentimeter](https://www.mentimeter.com) <span title="Uncertain status">⚠️</span>|–|–|security.txt expired in October 2026.<br>[Expired security.txt](https://www.mentimeter.com/.well-known/security.txt)|
 |[Myndigheten för civilt försvar](https://www.mcf.se)|[security.txt](https://www.mcf.se/.well-known/security.txt)|–|Formerly MSB. Its NCSC site ncsc.se serves a security.txt with the same expiry.|
 |[Nordnet](https://www.nordnet.se)|[security.txt](https://www.nordnet.se/.well-known/security.txt)|–|–|
 |[Pensionsmyndigheten](https://www.pensionsmyndigheten.se)|[security.txt](https://www.pensionsmyndigheten.se/.well-known/security.txt)|–|–|
 |[Polisen](https://polisen.se)|[security.txt](https://polisen.se/.well-known/security.txt)|–|Swedish Police Authority.|
 |[Prisjakt](https://www.prisjakt.nu) <span title="Uncertain status">⚠️</span>|[security.txt](https://www.prisjakt.nu/.well-known/security.txt)|–|security.txt expired in December 2025.|
-|[Riksdagen](https://www.riksdagen.se) <span title="Uncertain status">⚠️</span>|[security.txt](https://www.riksdagen.se/.well-known/security.txt)|–|Swedish Parliament. security.txt expired in October 2026.|
+|[Riksdagen](https://www.riksdagen.se) <span title="Uncertain status">⚠️</span>|–|–|Swedish Parliament. security.txt expired in October 2026.<br>[Expired security.txt](https://www.riksdagen.se/.well-known/security.txt)|
 |[Sandvik](https://www.home.sandvik)|[security.txt](https://www.home.sandvik/.well-known/security.txt)|–|–|
 |[Skatteverket](https://www.skatteverket.se)|[security.txt](https://www.skatteverket.se/.well-known/security.txt)|–|Swedish Tax Agency.|
 |[SKF](https://www.skf.com)|[security.txt](https://www.skf.com/.well-known/security.txt)|–|PSIRT contact.|

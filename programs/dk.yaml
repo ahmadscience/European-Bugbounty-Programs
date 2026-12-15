@@ -25,7 +25,6 @@
   type: vdp
   program_url: https://www.itu.dk/.well-known/security-policy.txt
   rewards: []
-  security_txt: https://itu.dk/.well-known/security.txt
   comment: No bug bounty.
 
 - name: LEGO
@@ -118,7 +117,8 @@
   type: contact-only
   status: unknown
   rewards: []
-  security_txt: https://www.al-bank.dk/.well-known/security.txt
+  source: https://www.al-bank.dk/.well-known/security.txt
+  source_name: Expired security.txt
   comment: security.txt expired in December 2025 and its policy link redirects to the home page.
 
 - name: ATP
@@ -153,7 +153,8 @@
   type: contact-only
   status: unknown
   rewards: []
-  security_txt: https://danskespil.dk/.well-known/security.txt
+  source: https://danskespil.dk/.well-known/security.txt
+  source_name: Expired security.txt
   comment: security.txt expired on 1 December 2026.
 
 - name: DR
@@ -198,7 +199,8 @@
   type: contact-only
   status: unknown
   rewards: []
-  security_txt: https://www.maersk.com/.well-known/security.txt
+  source: https://www.maersk.com/.well-known/security.txt
+  source_name: Expired security.txt
   comment: security.txt expired in June 2026.
 
 - name: Norlys

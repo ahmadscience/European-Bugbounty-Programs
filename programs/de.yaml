@@ -44,7 +44,8 @@
   type: contact-only
   status: unknown
   rewards: []
-  security_txt: https://fair-center.eu/.well-known/security.txt
+  source: https://fair-center.eu/.well-known/security.txt
+  source_name: Expired security.txt
   comment: The security.txt expired on 2026-12-01.
 
 - name: Federal Office for Information Security
