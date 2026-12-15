@@ -1,0 +1,11 @@
+# Montenegro. Field reference: CONTRIBUTING.md#fields
+
+- name: ABIIS
+  url: https://abiis.me
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://abiis.me/en/povjerenje-i-bezbjednost
+  rewards: []
+  security_txt: https://abiis.me/.well-known/security.txt
+  comment: The Cybersecurity Association of Montenegro accepts vulnerability reports concerning its own website.
