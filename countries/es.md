@@ -1,0 +1,62 @@
+# 🇪🇸 Spain
+
+Generated from [`programs/es.yaml`](../programs/es.yaml). Do not edit this page by hand. Check the organization's current terms before testing: neither this list nor a `security.txt` grants permission to test.
+
+[← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
+
+**19 named entries** · 15 active · 3 uncertain · 1 paused
+
+💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
+
+## Public bug bounties
+
+Active programs with cash rewards · **4**
+
+|Organization|Reporting|Rewards|Notes and source|
+|---|---|---|---|
+|[Cabify](https://cabify.com) <span title="Paused">⏸️</span>|[Policy](https://cabify.com/.well-known/bounty.txt)<br>[security.txt](https://cabify.com/.well-known/security.txt)|Unspecified|Paused from November 2026 until the end of Q1 2027 because of a flood of LLM-generated reports.|
+|[Excentia](https://www.excentia.es)|[Bugcrowd](https://bugcrowd.com/engagements/excentia)|<span title="Money">💰</span>|Atlassian Marketplace bug bounty covering its Jira apps.|
+|[Inditex](https://www.inditex.com)|[HackerOne](https://hackerone.com/inditex)|<span title="Money">💰</span>|–|
+|[Marketplace Expert SL](https://marketplace.atlassian.com/vendors/1210926)|[Bugcrowd](https://bugcrowd.com/engagements/marketplaceexpert)|<span title="Money">💰</span>|Madrid-based Atlassian Marketplace vendor, also known as Kintosoft. Covers its Jira apps.|
+|[Wallbox](https://wallbox.com)|[Policy](https://wallbox.com/.well-known/security-policy.html)<br>[security.txt](https://wallbox.com/.well-known/security.txt)|<span title="Money">💰</span>|–|
+
+## Private bug bounties
+
+Participation requires an invitation from the organization or the platform.
+
+|Organization|Reporting|Rewards|Notes and source|
+|---|---|---|---|
+|[Fotocasa](https://www.fotocasa.es)|[security.txt](https://www.fotocasa.es/.well-known/security.txt)|<span title="Money">💰</span>|Invite-only. Researchers who report via the security.txt contact may be invited.<br>[Fotocasa](https://www.fotocasa.es/es/security-vulnerability)|
+|[TravelPerk](https://www.travelperk.com) <span title="Uncertain status">⚠️</span>|Intigriti|Unspecified|security.txt names an Intigriti program but expired on 2025-12-31.<br>[security.txt](https://www.travelperk.com/.well-known/security.txt)|
+|[Typeform](https://www.typeform.com) <span title="Uncertain status">⚠️</span>|HackerOne|Unspecified|Help page describes a HackerOne VDP and an invite-only bug bounty. The page blocked automated access, so it was checked via search results only.<br>[Typeform Help Center](https://help.typeform.com/hc/en-us/articles/360029314532-How-to-report-a-security-vulnerability-to-Typeform)|
+
+## Disclosure policies
+
+Published rules for reporting vulnerabilities (VDP and responsible disclosure).
+
+|Organization|Reporting|Rewards|Notes and source|
+|---|---|---|---|
+|[Banco de España](https://www.bde.es)|[Policy](https://www.bde.es/wbe/en/punto-informacion/contenidos/csirt/divulgacion-coordinada-de-vulnerabilidades-cvd.html)<br>[security.txt](https://www.bde.es/.well-known/security.txt)|–|–|
+|[BBVA](https://www.bbva.com)|[Policy](https://vdp.bbva.com)|–|Hosted on YesWeHack VDP infrastructure.|
+|[Freepik Company](https://www.freepik.com) - [Magnific](https://magnific.ai)|[Intigriti](https://www.intigriti.com/programs/freepik/freepikcompany/detail)|–|–|
+|[Iberdrola](https://www.iberdrola.com) <span title="Uncertain status">⚠️</span>|[Policy](https://www.iberdrola.com/contact/responsible-disclosure-vulnerabilities)|–|Group vulnerability mailbox covering its subsidiaries. The page blocked automated access, so it was checked via search results only.|
+|[INCIBE](https://www.incibe.es) - [INCIBE-CERT](https://www.incibe.es/en/incibe-cert)|[Policy](https://www.incibe.es/en/incibe-cert/about-us/vulnerability-disclosure-policy)|<span title="Hall of Fame">🏆</span>|National CSIRT and CVE CNA. Coordinates disclosure for third-party vulnerabilities.|
+|[Jobandtalent](https://www.jobandtalent.com)|[Policy](https://www.jobandtalent.com/legal/vulnerability-disclosure-policy)<br>[security.txt](https://www.jobandtalent.com/.well-known/security.txt)|–|–|
+|[Salto Systems](https://saltosystems.com)|[Intigriti](https://www.intigriti.com/programs/saltosystems/saltovulnerabilitydisclosure/detail)|–|Scope includes group brands such as Danalock and Cognitec.|
+|[Telefónica](https://www.telefonica.com)|[Policy](https://vdp.digitalsec.telefonica.com)<br>[security.txt](https://www.telefonica.com/.well-known/security.txt)|–|Hosted on YesWeHack VDP infrastructure.|
+
+## Contact only
+
+Only a reporting channel is documented, such as a `security.txt`.
+
+|Organization|Reporting|Rewards|Notes and source|
+|---|---|---|---|
+|[Amadeus](https://amadeus.com)|[security.txt](https://amadeus.com/.well-known/security.txt)|–|security.txt points to a VDP portal at vdp.amadeus.com, which blocked automated access on check.|
+|[Delivery Hero](https://www.deliveryhero.com) - [Glovo](https://glovoapp.com)|–|–|Glovo's security.txt lists a security contact and refers to Delivery Hero's group disclosure policy. It has no Expires field.<br>[security.txt](https://glovoapp.com/.well-known/security.txt)|
+|[PcComponentes](https://www.pccomponentes.com)|[security.txt](https://www.pccomponentes.com/.well-known/security.txt)|–|–|
+
+## Hall of Fame
+
+These programs may credit researchers publicly. Terms vary.
+
+- [INCIBE / INCIBE-CERT](https://www.incibe.es/en/incibe-cert/about-us/vulnerability-disclosure-policy)

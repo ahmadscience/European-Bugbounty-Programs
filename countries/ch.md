@@ -1,0 +1,168 @@
+# 🇨🇭 Switzerland
+
+Generated from [`programs/ch.yaml`](../programs/ch.yaml). Do not edit this page by hand. Check the organization's current terms before testing: neither this list nor a `security.txt` grants permission to test.
+
+[← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
+
+**124 named entries** · 115 active · 8 uncertain · 1 paused
+
+💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
+
+## Public bug bounties
+
+Active programs with cash rewards · **31**
+
+|Organization|Reporting|Rewards|Notes and source|
+|---|---|---|---|
+|[Abacus Research](https://www.abacus.ch)|[Policy](https://app.gobugfree.com/public/engagements/abacus/abacus-research)<br>[security.txt](https://www.abacus.ch/.well-known/security.txt)|<span title="Money">💰</span>|Hosted on GObugfree, a Swiss bug bounty platform.|
+|[Acronis](https://www.acronis.com)|[HackerOne](https://hackerone.com/acronis)|<span title="Money">💰</span>|–|
+|[advact](https://www.advact.ch) <span title="Paused">⏸️</span>|[Policy](https://app.gobugfree.com/public/engagements/advact-ch-ml8nua/advact-ag-bug-bounty)<br>[security.txt](https://www.advact.ch/.well-known/security.txt)|<span title="Money">💰</span>|Suspended since 2 September 2026 per the policy page. Hosted on GObugfree.|
+|[BDO Switzerland](https://www.bdo.ch)|[Policy](https://app.gobugfree.com/public/engagements/bdo/bdo)<br>[security.txt](https://www.bdo.ch/.well-known/security.txt)|<span title="Money">💰</span>|Hosted on GObugfree, a Swiss bug bounty platform.|
+|[Cappsule](https://cappsule.io)|[Bugcrowd](https://bugcrowd.com/engagements/cappsule-sarl)|<span title="Money">💰</span>|Atlassian Marketplace partner programme.|
+|[Exoscale](https://www.exoscale.com)|[Intigriti](https://www.intigriti.com/programs/exoscale/excoscalebugbounty/detail)<br>[security.txt](https://www.exoscale.com/.well-known/security.txt)|<span title="Money">💰</span>|Part of A1 Digital.|
+|[fidentity](https://fidentity.ch)|[Policy](https://app.gobugfree.com/public/engagements/fidentity-org/fidentity)<br>[security.txt](https://www.fidentity.ch/.well-known/security.txt)|<span title="Money">💰</span>|Hosted on GObugfree, a Swiss bug bounty platform.|
+|[GObugfree](https://gobugfree.com)|[Policy](https://app.gobugfree.com/public/engagements/gobugfree-org/bbh)<br>[security.txt](https://gobugfree.com/.well-known/security.txt)|<span title="Money">💰</span>|The platform's own programme.|
+|[Health Info Net](https://www.hin.ch)|[Policy](https://app.gobugfree.com/public/engagements/health-info-net/health-info-net)|<span title="Money">💰</span>|Hosted on GObugfree, a Swiss bug bounty platform.|
+|[Hostpoint](https://www.hostpoint.ch)|[Policy](https://www.hostpoint.ch/bugbounty/)<br>[security.txt](https://www.hostpoint.ch/.well-known/security.txt)|<span title="Money">💰</span>|–|
+|[Infomaniak](https://www.infomaniak.com)|[YesWeHack](https://yeswehack.com/programs/infomaniak-bug-bounty-program)|<span title="Money">💰</span>|–|
+|[Logitech](https://www.logitech.com)|[HackerOne](https://hackerone.com/logitech)<br>[security.txt](https://www.logitech.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|–|
+|[Meetical](https://meetical.io)|[Bugcrowd](https://bugcrowd.com/engagements/meetical)|<span title="Money">💰</span>|Atlassian Marketplace partner programme.|
+|[netplus.ch](https://www.netplus.ch)|[Policy](https://app.gobugfree.com/public/engagements/netplus-ch-sa-org/netplus)<br>[security.txt](https://www.netplus.ch/.well-known/security.txt)|<span title="Money">💰</span>|Part of the SUISSEDIGITAL bug bounty programme on GObugfree, a Swiss platform.|
+|[OneDoc](https://www.onedoc.ch)|[YesWeHack](https://yeswehack.com/programs/onedoc-sa-bug-bounty-program)|<span title="Money">💰</span>|–|
+|[Proton](https://proton.me)|[Policy](https://proton.me/security/bug-bounty)<br>[security.txt](https://proton.me/.well-known/security.txt)|<span title="Money">💰</span>|–|
+|[Raiffeisen Switzerland](https://www.raiffeisen.ch)|[Policy](https://app.gobugfree.com/public/engagements/raiffeisen-org/raiffeisen-bb)<br>[security.txt](https://www.raiffeisen.ch/.well-known/security.txt)|<span title="Money">💰</span>|Hosted on GObugfree, a Swiss bug bounty platform.|
+|[RaiseNow](https://www.raisenow.com)|[Policy](https://app.gobugfree.com/public/engagements/raisenow/raise-now-bb)|<span title="Money">💰</span>|Hosted on GObugfree, a Swiss bug bounty platform.|
+|[SBB](https://www.sbb.ch)|[Intigriti](https://www.intigriti.com/programs/sbb/sbbglobal/detail)<br>[security.txt](https://www.sbb.ch/.well-known/security.txt)|<span title="Money">💰</span>|–|
+|[Shift Crypto](https://bitbox.swiss) <span title="Uncertain status">⚠️</span>|[Policy](https://bitbox.swiss/policies/bug-bounty-policy/)<br>[security.txt](https://bitbox.swiss/.well-known/security.txt)|Unspecified|Maker of the BitBox wallet. The policy page returned 403 when checked.|
+|[SIX Group](https://www.six-group.com)|[HackerOne](https://hackerone.com/six-group)|<span title="Money">💰</span>|security.txt expired on 2025-12-31.|
+|[Suva](https://www.suva.ch)|[Policy](https://app.gobugfree.com/public/engagements/suva/suva)<br>[security.txt](https://www.suva.ch/.well-known/security.txt)|<span title="Money">💰</span>|Hosted on GObugfree, a Swiss bug bounty platform.|
+|[Swiss Bankers](https://www.swissbankers.ch)|[Policy](https://app.gobugfree.com/public/engagements/swissb-org/swissb)<br>[security.txt](https://www.swissbankers.ch/.well-known/security.txt)|<span title="Money">💰</span>|Hosted on GObugfree, a Swiss bug bounty platform.|
+|[Swiss National Science Foundation](https://www.snf.ch)|[Policy](https://app.gobugfree.com/public/engagements/snf/snf-bb-23)<br>[security.txt](https://www.snf.ch/.well-known/security.txt)|<span title="Money">💰</span>|Hosted on GObugfree, a Swiss bug bounty platform.|
+|[Swiss Post](https://www.post.ch)|[YesWeHack](https://yeswehack.com/programs/swiss-post)<br>[security.txt](https://www.post.ch/.well-known/security.txt)|<span title="Money">💰</span>|–|
+|[Swiss Post](https://www.post.ch) - E-Voting|[YesWeHack](https://yeswehack.com/programs/swiss-post-evoting)<br>[security.txt](https://www.post.ch/.well-known/security.txt)|<span title="Money">💰</span>|E-voting system programme.|
+|[Swisscom](https://www.swisscom.ch)|[Policy](https://www.swisscom.ch/en/about/security/bug-bounty.html)<br>[security.txt](https://www.swisscom.ch/.well-known/security.txt)|<span title="Money">💰</span>|Also covers Swisscom subsidiaries such as local.ch and search.ch.|
+|[Threema](https://threema.com)|[Policy](https://app.gobugfree.com/public/engagements/threema-org/threema)<br>[security.txt](https://threema.com/.well-known/security.txt)|<span title="Money">💰</span>|Hosted on GObugfree, a Swiss bug bounty platform.|
+|[Thurgauer Kantonalbank](https://www.tkb.ch)|[Policy](https://app.gobugfree.com/public/engagements/thurgauer-kantonalbank/thurgauer-kantonalbank)<br>[security.txt](https://www.tkb.ch/.well-known/security.txt)|<span title="Money">💰</span>|Hosted on GObugfree, a Swiss bug bounty platform.|
+|[TX Group](https://tx.group) - [20 Minuten](https://www.20min.ch)|[Bugcrowd](https://bugcrowd.com/engagements/twentyminuten)|<span title="Money">💰</span>|–|
+|[TX Group](https://tx.group) - [Tamedia](https://www.tamedia.ch)|[Bugcrowd](https://bugcrowd.com/engagements/tamedia)|<span title="Money">💰</span>|–|
+|[Unique AI](https://www.unique.ai)|[Policy](https://app.gobugfree.com/public/engagements/unique-ag-org/unique-1)|<span title="Money">💰</span>|Hosted on GObugfree, a Swiss bug bounty platform.|
+|[VIACAR](https://www.viacar.ch) <span title="Uncertain status">⚠️</span>|[Policy](https://app.gobugfree.com/public/engagements/viacar-org/viacar)|<span title="Money">💰</span> ?|Hosted on GObugfree, a Swiss bug bounty platform. The company website failed TLS validation in December 2026.|
+|[Zürcher Kantonalbank](https://www.zkb.ch)|[Policy](https://www.zkb.ch/reporting-security-vulnerabilities)<br>[security.txt](https://www.zkb.ch/.well-known/security.txt)|<span title="Money">💰</span>|–|
+
+## Private bug bounties
+
+Participation requires an invitation from the organization or the platform.
+
+|Organization|Reporting|Rewards|Notes and source|
+|---|---|---|---|
+|[Swiss Federal Administration](https://www.admin.ch) - [National Cyber Security Centre](https://www.bacs.admin.ch)|Bug Bounty Switzerland|<span title="Money">💰</span>|Invite-only federal bug bounty programmes run by the NCSC with Bug Bounty Switzerland, now SignalFisher.<br>Launched May 2021 · [NCSC](https://www.bacs.admin.ch/en/bericht-bb-en)|
+
+## Disclosure policies
+
+Published rules for reporting vulnerabilities (VDP and responsible disclosure).
+
+|Organization|Reporting|Rewards|Notes and source|
+|---|---|---|---|
+|[Aargau Verkehr](https://www.aargauverkehr.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/cb21619f-715b-430a-8858-059ebc646ea7)<br>[security.txt](https://www.aargauverkehr.ch/.well-known/security.txt)|–|Launched Mar 2025|
+|[ABB](https://www.abb.com)|[HackerOne](https://hackerone.com/abb)<br>[security.txt](https://www.abb.com/.well-known/security.txt)|–|–|
+|[Abraxas Informatik](https://www.abraxas.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/dd5761e8-104c-408b-8588-365b6b2fb2b5)<br>[security.txt](https://www.abraxas.ch/.well-known/security.txt)|–|Launched Feb 2024|
+|[Adcubum](https://www.adcubum.com)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/a1ab667b-4229-44d3-82da-d79b3cd528ff)|–|Launched Nov 2024|
+|[Aequivalent](https://www.aequivalent.ch)|[Policy](https://app.gobugfree.com/public/engagements/aequivalent/aequivalent-vdp-eqht2f0ueamoia)<br>[security.txt](https://www.aequivalent.ch/.well-known/security.txt)|–|Hosted on GObugfree, a Swiss bug bounty platform.|
+|[Alohi](https://www.alohi.com)|[HackerOne](https://hackerone.com/alohi)|–|Maker of Fax.Plus and Sign.Plus.|
+|[Alters- und Pflegeheime Binningen](https://aph-binningen.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/d4996d43-20c3-4ad8-8702-14c62e507cb5)<br>[security.txt](https://www.aph-binningen.ch/.well-known/security.txt)|–|Launched Oct 2026|
+|[Arbonia](https://www.arbonia.com)|[Intigriti](https://www.intigriti.com/programs/arbonia/arboniavdpprogram/detail)|–|–|
+|[Atupri](https://www.atupri.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/a7b2e7e1-a5f0-41e6-98fe-7a9d1dfa4014)|–|Launched Nov 2025|
+|[Baloise](https://www.baloise.com)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/568e2d99-380c-433b-86fd-8ee6063fc141)<br>[security.txt](https://www.baloise.com/.well-known/security.txt)|–|Listed as Helvetia Baloise VDP.<br>Launched Feb 2025|
+|[Banque Cantonale Neuchâteloise](https://www.bcn.ch)|[Policy](https://app.gobugfree.com/public/engagements/bcn/bcn-vdp)<br>[security.txt](https://www.bcn.ch/.well-known/security.txt)|–|Hosted on GObugfree, a Swiss bug bounty platform.|
+|[Bern University of Applied Sciences](https://www.bfh.ch)|[Policy](https://www.bfh.ch/de/rechtliches/rechtliche-hinweise/vulnerability-disclosure-management/)<br>[security.txt](https://www.bfh.ch/.well-known/security.txt)|–|–|
+|[bexio](https://www.bexio.com)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/fdd8a99f-b6ae-403a-9811-80a03e5542e3)<br>[security.txt](https://www.bexio.com/.well-known/security.txt)|–|Launched May 2024|
+|[Bühler Group](https://www.buhlergroup.com)|[Intigriti](https://www.intigriti.com/programs/buhlergroup/buhlergroupvdp/detail)<br>[security.txt](https://www.buhlergroup.com/.well-known/security.txt)|–|–|
+|[Calenso](https://calenso.com)|[Policy](https://app.gobugfree.com/public/engagements/calenso/calenso-vdp)|–|Hosted on GObugfree, a Swiss bug bounty platform.|
+|[Canton of Aargau](https://www.ag.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/c1788598-bb0b-4e93-8812-27f5712d7aaf)<br>[security.txt](https://www.ag.ch/.well-known/security.txt)|–|Launched Apr 2024|
+|[Canton of Geneva](https://www.ge.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/677a659f-ae2d-433c-a533-a320dc2616c6)<br>[security.txt](https://www.ge.ch/.well-known/security.txt)|–|Launched Sep 2024|
+|[Canton of Jura](https://www.jura.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/e9d09507-886e-4a6d-8808-883033d824e9)<br>[security.txt](https://www.jura.ch/.well-known/security.txt)|–|Launched Aug 2024|
+|[Canton of Zurich](https://www.zh.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/43f98579-7afc-400e-a5fa-f64c15e2bb90)<br>[security.txt](https://www.zh.ch/.well-known/security.txt)|–|Launched Mar 2025|
+|[City of Zurich](https://www.stadt-zuerich.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/9c2f5e93-58e7-4b9a-aa16-59f3c8150565)|–|Launched Mar 2026|
+|[Cyberunity](https://cyberunity.io)|[Policy](https://app.gobugfree.com/public/engagements/cyberunity-ag/cyberunity-vdp)<br>[security.txt](https://www.cyberunity.io/.well-known/security.txt)|–|Hosted on GObugfree, a Swiss bug bounty platform.|
+|[EKT Energie Thurgau](https://www.ekt.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/7c6f9d41-44eb-4fdb-a046-dd742cfb661c)<br>[security.txt](https://www.ekt.ch/.well-known/security.txt)|–|Launched May 2024|
+|[Energie Wasser Bern](https://www.ewb.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/60614891-2c06-4dca-9aa5-b2309136b8ac)<br>[security.txt](https://www.ewb.ch/.well-known/security.txt)|–|Launched Feb 2026|
+|[ETH Zurich](https://ethz.ch)|[Policy](https://www.ethz.ch/content/dam/ethz/associates/services/Service/IT-Services/files/documents/eth-disclosure-policy-en.pdf)<br>[security.txt](https://ethz.ch/.well-known/security.txt)|–|–|
+|[FHNW University of Applied Sciences and Arts Northwestern Switzerland](https://www.fhnw.ch)|[Policy](https://app.gobugfree.com/public/engagements/fhnw-org/fhnw-vdp)|–|Hosted on GObugfree, a Swiss bug bounty platform.|
+|[fortControl](https://www.fortcontrol.ch)|[Policy](https://app.gobugfree.com/public/engagements/fortit-org/fortcontrol-vdp)|–|Hosted on GObugfree, a Swiss bug bounty platform.|
+|[gibb Berufsfachschule Bern](https://www.gibb.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/62a21a99-6a44-4569-bbc7-dea6cfa9e3e0)<br>[security.txt](https://www.gibb.ch/.well-known/security.txt)|–|Launched May 2025|
+|[Gmelius](https://gmelius.com)|[HackerOne](https://hackerone.com/gmelius)|–|–|
+|[GObugfree](https://gobugfree.com)|[Policy](https://app.gobugfree.com/public/engagements/gobugfree-org/gobugfree-vdp)<br>[security.txt](https://gobugfree.com/.well-known/security.txt)|–|The platform's own VDP.|
+|[Gösgen-Däniken Nuclear Power Plant](https://www.kkg.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/3b8277b1-4b39-41ad-b7d8-74c6a5ec78cf)|–|Launched Apr 2025|
+|[Health Info Net](https://www.hin.ch)|[Policy](https://app.gobugfree.com/public/engagements/health-info-net/health-info-net-vdp)|–|Hosted on GObugfree, a Swiss bug bounty platform.|
+|[Hypotheke.ch](https://www.hypotheke.ch)|[Policy](https://app.gobugfree.com/public/engagements/hypotheke/hypotheke-ch-vdp)<br>[security.txt](https://www.hypotheke.ch/.well-known/security.txt)|–|Hosted on GObugfree, a Swiss bug bounty platform.|
+|[Infomaniak](https://www.infomaniak.com)|[Policy](https://infomaniak.vulnerability-disclosure.com)|–|–|
+|[Jungfrau Railways](https://www.jungfrau.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/cc9f13b5-5568-4cc6-8f83-6ca747751b1a)<br>[security.txt](https://www.jungfrau.ch/.well-known/security.txt)|–|Launched Mar 2025|
+|[KPT](https://www.kpt.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/291c747e-d690-45bd-9aa3-54990d75e265)<br>[security.txt](https://www.kpt.ch/.well-known/security.txt)|–|Launched Feb 2024|
+|[Kudelski Group](https://www.kudelski.com)|[Policy](https://vdp.kudelski.com)<br>[security.txt](https://www.kudelski.com/.well-known/security.txt)|–|–|
+|[Kudelski Group](https://www.kudelski.com) - [Nagra](https://www.nagra.com)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/13237a73-75c3-49a9-ab0d-26655f0fcf31)<br>[security.txt](https://www.nagra.com/.well-known/security.txt)|–|Launched Oct 2025|
+|[Landqart](https://www.landqart.com)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/e0a9f8fe-ef96-45c9-99e7-f6d4453dfbff)|–|Launched Oct 2026|
+|[Lienhardt & Partner Privatbank](https://www.lienhardt.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/9aaae401-7099-4ba7-88a6-fc949eb567ad)|–|Launched Jun 2025|
+|[MediData](https://www.medidata.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/28963724-45a6-43e5-8906-4fc1075550aa)|–|Launched Feb 2026|
+|[Mobiliar](https://www.mobiliar.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/470451ae-a71a-4b88-b86e-7d66601b3536)<br>[security.txt](https://www.mobiliar.ch/.well-known/security.txt)|–|Launched Mar 2025|
+|[Mobiliar](https://www.mobiliar.ch) - XpertCenter|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/065351e2-2766-4169-aab9-dc4abaca3cb1)|–|Launched Apr 2026|
+|[Nestlé](https://www.nestle.com)|[Intigriti](https://www.intigriti.com/programs/nestl%C3%A9/nestl%C3%A9vdp/detail)|–|–|
+|[Neue Zürcher Zeitung](https://www.nzz.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/fec64995-e81c-493b-92ee-f68149a27ab4)<br>[security.txt](https://www.nzz.ch/.well-known/security.txt)|–|Launched May 2025|
+|[Nexthink](https://www.nexthink.com)|[Policy](https://www.nexthink.com/responsible-disclosure-policy/)|–|–|
+|[On](https://www.on.com)|[HackerOne](https://hackerone.com/on)|–|–|
+|[placeB](https://www.placeb.ch)|[Policy](https://app.gobugfree.com/public/engagements/placeb-ag-org/placeb-vdp)|–|Hosted on GObugfree, a Swiss bug bounty platform.|
+|[Puzzle ITC](https://www.puzzle.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/2d63f8dd-fc5f-482a-bc3e-c4c4ee60f624)<br>[security.txt](https://www.puzzle.ch/.well-known/security.txt)|–|Launched Jan 2024|
+|[Raiffeisen Switzerland](https://www.raiffeisen.ch)|[Policy](https://www.raiffeisen.ch/vdp)<br>[security.txt](https://www.raiffeisen.ch/.well-known/security.txt)|–|A VDP is also hosted on GObugfree.|
+|[RaiseNow](https://www.raisenow.com)|[Policy](https://app.gobugfree.com/public/engagements/raisenow/raise-now-vdp-agardpstze8uiq)|–|Hosted on GObugfree, a Swiss bug bounty platform.|
+|[Rieter](https://www.rieter.com)|[Policy](https://app.gobugfree.com/public/engagements/rieter/rieter-vdp)|–|Hosted on GObugfree, a Swiss bug bounty platform.|
+|[Roche](https://www.roche.com) <span title="Uncertain status">⚠️</span>|HackerOne|–|security.txt points to a HackerOne policy, but the programme is not in the public HackerOne directory and the file has no Expires.<br>[security.txt](https://www.roche.com/.well-known/security.txt)|
+|[Schwyzer Kantonalbank](https://www.szkb.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/8e0b15d5-9916-497d-ae1f-639e78a772fd)<br>[security.txt](https://www.szkb.ch/.well-known/security.txt)|–|Also covers the cantonal pension fund of Schwyz.<br>Launched Apr 2024|
+|[Sensirion](https://sensirion.com)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/1783d3b1-7d98-4971-8dd0-0754c08b053a)|–|Launched Sep 2026|
+|[SignalFisher](https://signalfisher.com)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/de64822a-60a2-45be-96ba-cd24a48bca24)<br>[security.txt](https://signalfisher.com/.well-known/security.txt)|–|Formerly Bug Bounty Switzerland.<br>Launched Jan 2023|
+|[SonarSource](https://www.sonarsource.com)|[Policy](https://community.sonarsource.com/t/responsible-vulnerability-disclosure/9317)<br>[security.txt](https://www.sonarsource.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|–|
+|[St. Gallisch-Appenzellische Kraftwerke](https://www.sak.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/1a3bae31-f20f-43fe-a3ce-ff4f59595076)|–|Launched Mar 2025|
+|[Stadler Rail](https://www.stadlerrail.com)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/815cf11b-5835-4f8c-94f7-1cfb11f9943f)<br>[security.txt](https://www.stadlerrail.com/.well-known/security.txt)|–|Launched Jun 2026|
+|[Sulzer](https://www.sulzer.com)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/b1830ea9-e387-4778-9364-97a05576c3f0)<br>[security.txt](https://www.sulzer.com/.well-known/security.txt)|–|Launched Apr 2025|
+|[SWICA](https://www.swica.ch)|[Policy](https://www.swica.ch/en/about-swica/portrait/overview/data-privacy/vdp)|–|–|
+|[Swiss Federal Administration](https://www.admin.ch) - [National Cyber Security Centre](https://www.bacs.admin.ch)|[Policy](https://www.bacs.admin.ch/en/reporting-a-vulnerability)<br>[security.txt](https://www.bacs.admin.ch/.well-known/security.txt)|–|The Federal Office for Cyber Security handles reports on federal systems and coordinates other Swiss disclosures.|
+|[Swiss Marketplace Group](https://swissmarketplace.group)|[Policy](https://swissmarketplace.group/vulnerability-disclosure-program/)<br>[security.txt](https://www.homegate.ch/.well-known/security.txt)|–|Covers Homegate, ImmoScout24 and other SMG marketplaces.|
+|[Swiss Post](https://www.post.ch)|[Policy](https://vdp.post.ch/p/Information-Security)<br>[security.txt](https://www.post.ch/.well-known/security.txt)|–|–|
+|[Talus Informatik](https://www.talus.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/4311aa09-78ed-44f4-8005-f4dc6a0e4e3d)<br>[security.txt](https://www.talus.ch/.well-known/security.txt)|–|Launched Mar 2024|
+|[Threema](https://threema.com)|[Policy](https://app.gobugfree.com/public/engagements/threema-org/threema-vdp-kmszpichxhd9)<br>[security.txt](https://threema.com/.well-known/security.txt)|–|Hosted on GObugfree, a Swiss bug bounty platform.|
+|[Thurgauer Kantonalbank](https://www.tkb.ch)|[Policy](https://app.gobugfree.com/public/engagements/thurgauer-kantonalbank/thurgauer-kantonalbank-vdp)<br>[security.txt](https://www.tkb.ch/.well-known/security.txt)|–|Hosted on GObugfree, a Swiss bug bounty platform.|
+|[University Hospital Zurich](https://www.usz.ch)|[Intigriti](https://www.intigriti.com/programs/universitatsspitalzurich/usz-vdp/detail)|–|–|
+|[University of Basel](https://www.unibas.ch)|[Intigriti](https://www.intigriti.com/programs/universityofbasel/universityofbaselvdp/detail)|–|–|
+|[univote](https://univote.ch)|[Policy](https://app.gobugfree.com/public/engagements/univote/univote-vdp)|–|Hosted on GObugfree, a Swiss bug bounty platform.|
+|[Valiant Bank](https://www.valiant.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/26ed354b-a1b8-4180-9668-71c58f419812)<br>[security.txt](https://www.valiant.ch/.well-known/security.txt)|–|Launched Jul 2024|
+|[ylah](https://ylah.ch)|[Policy](https://app.gobugfree.com/public/engagements/ylah/ylah-vdp)<br>[security.txt](https://www.ylah.ch/.well-known/security.txt)|–|Hosted on GObugfree, a Swiss bug bounty platform.|
+|[Zurich Insurance](https://www.zurich.com)|[HackerOne](https://hackerone.com/zurich-insurance)|–|–|
+
+## Contact only
+
+Only a reporting channel is documented, such as a `security.txt`.
+
+|Organization|Reporting|Rewards|Notes and source|
+|---|---|---|---|
+|[Axpo](https://www.axpo.com)|[security.txt](https://www.axpo.com/.well-known/security.txt)|–|–|
+|[BKW](https://www.bkw.ch)|[security.txt](https://www.bkw.ch/.well-known/security.txt)|–|–|
+|[Canton of Basel-Stadt](https://www.bs.ch) <span title="Uncertain status">⚠️</span>|[security.txt](https://www.bs.ch/.well-known/security.txt)|–|security.txt expired on 2025-12-31.|
+|[Canton of Vaud](https://www.vd.ch)|[security.txt](https://www.vd.ch/.well-known/security.txt)|–|security.txt links to a VDP form that was unavailable when checked.|
+|[CSS](https://www.css.ch)|[security.txt](https://www.css.ch/.well-known/security.txt)|–|–|
+|[cyon](https://www.cyon.ch)|[security.txt](https://www.cyon.ch/.well-known/security.txt)|–|–|
+|[green.ch](https://www.green.ch)|[security.txt](https://www.green.ch/.well-known/security.txt)|–|–|
+|[Helsana](https://www.helsana.ch) <span title="Uncertain status">⚠️</span>|[security.txt](https://www.helsana.ch/.well-known/security.txt)|–|security.txt expired on 2025-12-31.|
+|[Julius Baer](https://www.juliusbaer.com)|[security.txt](https://www.juliusbaer.com/.well-known/security.txt)|–|–|
+|[Migros](https://www.migros.ch)|[security.txt](https://www.migros.ch/.well-known/security.txt)|–|–|
+|[PostFinance](https://www.postfinance.ch)|[security.txt](https://www.postfinance.ch/.well-known/security.txt)|–|–|
+|[SRG SSR](https://www.srgssr.ch) - [SRF](https://www.srf.ch) <span title="Uncertain status">⚠️</span>|[security.txt](https://www.srf.ch/.well-known/security.txt)|–|security.txt expired on 2026-11-30.|
+|[Sunrise](https://www.sunrise.ch) <span title="Uncertain status">⚠️</span>|[security.txt](https://www.sunrise.ch/.well-known/security.txt)|–|security.txt has a contact but no Expires field.|
+|[SwissSign](https://www.swisssign.com)|[security.txt](https://www.swisssign.com/.well-known/security.txt)|–|–|
+|[SWITCH](https://www.switch.ch)|[security.txt](https://www.switch.ch/.well-known/security.txt)|–|SWITCH-CERT, also the .ch and .li registry.|
+|[University of Bern](https://www.unibe.ch) <span title="Uncertain status">⚠️</span>|[security.txt](https://www.unibe.ch/.well-known/security.txt)|–|security.txt expired on 2026-09-30.|
+|[University of Zurich](https://www.uzh.ch)|[security.txt](https://www.uzh.ch/.well-known/security.txt)|–|–|
+
+## Hall of Fame
+
+These programs may credit researchers publicly. Terms vary.
+
+- [Logitech](https://hackerone.com/logitech)
+- [SonarSource](https://community.sonarsource.com/t/responsible-vulnerability-disclosure/9317)

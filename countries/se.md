@@ -1,0 +1,122 @@
+# 🇸🇪 Sweden
+
+Generated from [`programs/se.yaml`](../programs/se.yaml). Do not edit this page by hand. Check the organization's current terms before testing: neither this list nor a `security.txt` grants permission to test.
+
+[← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
+
+**73 named entries** · 66 active · 7 uncertain · 0 paused
+
+💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
+
+## Public bug bounties
+
+Active programs with cash rewards · **11**
+
+|Organization|Reporting|Rewards|Notes and source|
+|---|---|---|---|
+|[55 Degrees](https://55degrees.se)|[Bugcrowd](https://bugcrowd.com/engagements/fiftyfivedegrees)|<span title="Money">💰</span>|Atlassian Marketplace apps such as ActionableAgile.|
+|[ATG](https://www.atg.se)|[YesWeHack](https://yeswehack.com/programs/atg-public-bug-bounty-program)<br>[security.txt](https://www.atg.se/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|KYC verification on YesWeHack is required.|
+|[BOJA Consulting](https://bojaconsulting.com)|[Bugcrowd](https://bugcrowd.com/engagements/boja)|<span title="Money">💰</span>|Atlassian Marketplace apps.|
+|[BookBeat](https://www.bookbeat.com)|[YesWeHack](https://yeswehack.com/programs/bookbeat)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|–|
+|[Boozt](https://www.boozt.com)|[HackerOne](https://hackerone.com/boozt)<br>[security.txt](https://www.boozt.com/.well-known/security.txt)|<span title="Money">💰</span>|–|
+|[Canon](https://global.canon) - [Axis Communications](https://www.axis.com)|[Bugcrowd](https://bugcrowd.com/engagements/axis-os-public)<br>[security.txt](https://www.axis.com/.well-known/security.txt)|<span title="Money">💰</span>|Covers AXIS OS-based products.|
+|[FindOut InfoVis](https://www.dependency-map.com)|[Bugcrowd](https://bugcrowd.com/engagements/FindOut-infovis)|<span title="Money">💰</span>|Atlassian Marketplace apps such as Dependency Map for Jira.|
+|[Klarna](https://www.klarna.com)|[HackerOne](https://hackerone.com/klarna)|<span title="Money">💰</span>|–|
+|[Securitas](https://www.securitas.com)|[Policy](https://www.securitas.com/sv/om-oss/ansvarsfull-redovisning/)|<span title="Money">💰</span>|Responsible disclosure program whose terms provide for possible rewards.|
+|[Spotify](https://www.spotify.com)|[HackerOne](https://hackerone.com/spotify)<br>[security.txt](https://www.spotify.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|[Spotify](https://www.spotify.com/us/bounty/)|
+|[Telenor](https://www.telenor.com) - [Telenor Sweden](https://www.telenor.se)|[YesWeHack](https://yeswehack.com/programs/telenor-sweden-public-bug-bounty-program)<br>[security.txt](https://www.telenor.se/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Scope includes Telenor, Bredbandsbolaget, Vimla and Ownit.|
+
+## Private bug bounties
+
+Participation requires an invitation from the organization or the platform.
+
+|Organization|Reporting|Rewards|Notes and source|
+|---|---|---|---|
+|[Fortnox](https://www.fortnox.se)|Intigriti<br>[security.txt](https://www.fortnox.se/.well-known/security.txt)|<span title="Money">💰</span>|Fortnox points researchers seeking rewards to its Intigriti program.<br>[Fortnox](https://www.fortnox.se/integritet-och-sakerhet/bug-bounty)|
+
+## Disclosure policies
+
+Published rules for reporting vulnerabilities (VDP and responsible disclosure).
+
+|Organization|Reporting|Rewards|Notes and source|
+|---|---|---|---|
+|[BankID](https://www.bankid.com)|[Policy](https://www.bankid.com/en/disclosure)<br>[security.txt](https://www.bankid.com/.well-known/security.txt)|–|Swedish BankID. The policy page is rendered client-side.|
+|[Canon](https://global.canon) - [Axis Communications](https://www.axis.com)|[Policy](https://help.axis.com/en-us/axis-vulnerability-management-policy)<br>[security.txt](https://www.axis.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|–|
+|[curl](https://curl.se)|[HackerOne](https://hackerone.com/curl)<br>[security.txt](https://curl.se/.well-known/security.txt)|–|Open-source project led from Sweden. The project states it offers no bug bounty.<br>[curl](https://curl.se/dev/vuln-disclosure.html)|
+|[Einride](https://www.einride.tech)|[Policy](https://www.einride.tech/security/vulnerability-disclosure-policy)|–|–|
+|[Ericsson](https://www.ericsson.com) - Enterprise IT <span title="Uncertain status">⚠️</span>|[Policy](https://www.ericsson.com/en/about-us/security/enterprise-it-vulnerability-disclosure-program)|–|Enterprise IT program. Found via search on ericsson.com; the page blocked automated access in December 2026.|
+|[Ericsson](https://www.ericsson.com) - Product security <span title="Uncertain status">⚠️</span>|[Policy](https://www.ericsson.com/en/about-us/security/ericsson-product-security-and-vulnerability-disclosure-policy)|<span title="Hall of Fame">🏆</span> ?|Product PSIRT policy. Found via search on ericsson.com; the page blocked automated access in December 2026.<br>[Ericsson acknowledgements](https://www.ericsson.com/en/about-us/security/vulnerability-reporting-form/acknowledgements)|
+|[Essity](https://www.essity.com)|[HackerOne](https://hackerone.com/essity)|–|–|
+|[Evolution](https://www.evolution.com)|[Policy](https://www.evolution.com/legal/vdp-policy)<br>[security.txt](https://www.evolution.com/.well-known/security.txt)|–|The policy has a Rewards section whose terms could not be read.|
+|[Glesys](https://www.glesys.com)|[Policy](https://docs.glesys.com/security/security-overview/responsible-disclosure-and-vulnerability-reporting)<br>[security.txt](https://www.glesys.com/.well-known/security.txt)|–|No formal bounty or hall of fame; a small discretionary token of appreciation is possible.|
+|[Hemnet](https://www.hemnet.se) <span title="Uncertain status">⚠️</span>|[Policy](https://www.hemnet.se/responsible-disclosure)<br>[security.txt](https://www.hemnet.se/.well-known/security.txt)|–|Policy linked from a current security.txt, but the page blocked automated access in December 2026.|
+|[Hexagon](https://hexagon.com)|[HackerOne](https://hackerone.com/hexagon_vdp)|–|–|
+|[Lovable](https://lovable.dev)|[HackerOne](https://hackerone.com/lovable-vdp)<br>[security.txt](https://lovable.dev/.well-known/security.txt)|–|–|
+|[Lysa](https://www.lysa.se)|[Policy](https://www.lysa.se/.well-known/security.txt)|–|The disclosure policy is written inside security.txt. No bug bounty.|
+|[Mullvad VPN](https://mullvad.net)|[Policy](https://mullvad.net/en/help/how-report-bug-or-vulnerability/)<br>[security.txt](https://mullvad.net/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|No bug bounty. Reporters are named on request when the fix is published.|
+|[SBAB](https://www.sbab.se)|[Policy](https://www.sbab.se/1/sidfotsmeny_2/sakerhet/responsible_disclosure.html)<br>[security.txt](https://sbab.se/.well-known/security.txt)|–|–|
+|[Skandia](https://www.skandia.se)|[Policy](https://www.skandia.se/responsible-disclosure/)<br>[security.txt](https://www.skandia.se/.well-known/security.txt)|–|–|
+|[Storytel](https://www.storytel.com)|[Policy](https://security.storytel.com/)|–|Generally no cash rewards. The site's security.txt expired in August 2025.|
+|[Swedbank](https://www.swedbank.se)|[Policy](https://www.swedbank.se/bedrageri-och-sakerhet/report-a-security-flaw.html)<br>[security.txt](https://www.swedbank.se/.well-known/security.txt)|–|–|
+|[Telenor](https://www.telenor.com) - [Telenor Sweden](https://www.telenor.se)|[YesWeHack](https://vdp.telenor.se/)<br>[security.txt](https://www.telenor.se/.well-known/security.txt)|–|–|
+|[TV4](https://www.tv4.se)|[Policy](https://responsible-disclosure.tv4.se/01-policy.html)<br>[security.txt](https://www.tv4.se/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|No money or swag.|
+|[Voi](https://www.voi.com)|[Intigriti](https://www.intigriti.com/programs/voi/voivulnerabilitydisclosureprogram/detail)|–|–|
+|[Yubico](https://www.yubico.com)|[Policy](https://www.yubico.com/support/issue-rating-system/)<br>[security.txt](https://www.yubico.com/.well-known/security.txt)|–|–|
+
+## Contact only
+
+Only a reporting channel is documented, such as a `security.txt`.
+
+|Organization|Reporting|Rewards|Notes and source|
+|---|---|---|---|
+|[Apoteket](https://www.apoteket.se)|[security.txt](https://www.apoteket.se/.well-known/security.txt)|–|–|
+|[Avanza](https://www.avanza.se)|[security.txt](https://www.avanza.se/.well-known/security.txt)|–|The security page linked as policy is rendered client-side; security.txt has no Expires field.|
+|[Blekinge Institute of Technology](https://www.bth.se)|[security.txt](https://www.bth.se/.well-known/security.txt)|–|–|
+|[Bonnier News](https://www.bonniernews.se)|[security.txt](https://www.dn.se/.well-known/security.txt)|–|Same contact for Dagens Nyheter and Expressen.|
+|[CERT-SE](https://www.cert.se)|[security.txt](https://www.cert.se/.well-known/security.txt)|–|Swedish national CSIRT.|
+|[Detectify](https://detectify.com)|[security.txt](https://detectify.com/.well-known/security.txt)|–|security.txt has no Expires field.|
+|[Domstolsverket](https://www.domstol.se)|[security.txt](https://www.domstol.se/.well-known/security.txt)|–|Swedish National Courts Administration.|
+|[Ellevio](https://www.ellevio.se) <span title="Uncertain status">⚠️</span>|[security.txt](https://www.ellevio.se/.well-known/security.txt)|–|security.txt expired in August 2026.|
+|[Finansinspektionen](https://www.fi.se)|[security.txt](https://fi.se/.well-known/security.txt)|–|–|
+|[Försvarsmakten](https://www.forsvarsmakten.se)|[security.txt](https://www.forsvarsmakten.se/.well-known/security.txt)|–|Swedish Armed Forces.|
+|[Göteborgs Stad](https://goteborg.se)|[security.txt](https://goteborg.se/.well-known/security.txt)|–|–|
+|[Handelsbanken](https://www.handelsbanken.se)|[security.txt](https://www.handelsbanken.se/.well-known/security.txt)|–|–|
+|[Inera](https://www.inera.se) - [1177](https://www.1177.se)|[security.txt](https://www.1177.se/.well-known/security.txt)|–|–|
+|[Kronofogden](https://www.kronofogden.se)|[security.txt](https://kronofogden.se/.well-known/security.txt)|–|–|
+|[KTH Royal Institute of Technology](https://www.kth.se)|[security.txt](https://www.kth.se/.well-known/security.txt)|–|–|
+|[Lantmäteriet](https://www.lantmateriet.se)|[security.txt](https://www.lantmateriet.se/.well-known/security.txt)|–|Reports via a vulnerability form.|
+|[Legora](https://legora.com)|[security.txt](https://legora.com/.well-known/security.txt)|–|–|
+|[Lund University](https://www.lu.se)|[security.txt](https://www.lu.se/.well-known/security.txt)|–|–|
+|[Marginalen Bank](https://www.marginalen.se)|[security.txt](https://www.marginalen.se/.well-known/security.txt)|–|The policy page linked from security.txt redirects to the home page.|
+|[Mentimeter](https://www.mentimeter.com) <span title="Uncertain status">⚠️</span>|[security.txt](https://www.mentimeter.com/.well-known/security.txt)|–|security.txt expired in October 2026.|
+|[Myndigheten för civilt försvar](https://www.mcf.se)|[security.txt](https://www.mcf.se/.well-known/security.txt)|–|Formerly MSB. Its NCSC site ncsc.se serves a security.txt with the same expiry.|
+|[Nordnet](https://www.nordnet.se)|[security.txt](https://www.nordnet.se/.well-known/security.txt)|–|–|
+|[Pensionsmyndigheten](https://www.pensionsmyndigheten.se)|[security.txt](https://www.pensionsmyndigheten.se/.well-known/security.txt)|–|–|
+|[Polisen](https://polisen.se)|[security.txt](https://polisen.se/.well-known/security.txt)|–|Swedish Police Authority.|
+|[Prisjakt](https://www.prisjakt.nu) <span title="Uncertain status">⚠️</span>|[security.txt](https://www.prisjakt.nu/.well-known/security.txt)|–|security.txt expired in December 2025.|
+|[Riksdagen](https://www.riksdagen.se) <span title="Uncertain status">⚠️</span>|[security.txt](https://www.riksdagen.se/.well-known/security.txt)|–|Swedish Parliament. security.txt expired in October 2026.|
+|[Sandvik](https://www.home.sandvik)|[security.txt](https://www.home.sandvik/.well-known/security.txt)|–|–|
+|[Skatteverket](https://www.skatteverket.se)|[security.txt](https://www.skatteverket.se/.well-known/security.txt)|–|Swedish Tax Agency.|
+|[SKF](https://www.skf.com)|[security.txt](https://www.skf.com/.well-known/security.txt)|–|PSIRT contact.|
+|[Svenska Spel](https://www.svenskaspel.se)|[security.txt](https://www.svenskaspel.se/.well-known/security.txt)|–|–|
+|[SVT](https://www.svt.se)|[security.txt](https://www.svt.se/.well-known/security.txt)|–|Public broadcaster. security.txt points to a general contact form and has no Expires field.|
+|[Swedish University of Agricultural Sciences](https://www.slu.se)|[security.txt](https://www.slu.se/.well-known/security.txt)|–|–|
+|[Systembolaget](https://www.systembolaget.se)|[security.txt](https://www.systembolaget.se/.well-known/security.txt)|–|–|
+|[Tele2](https://www.tele2.com)|[security.txt](https://www.tele2.se/.well-known/security.txt)|–|The group site's own security.txt expired in July 2026; the Swedish one is current.|
+|[Trafikverket](https://www.trafikverket.se)|[security.txt](https://www.trafikverket.se/.well-known/security.txt)|–|Swedish Transport Administration.|
+|[Transportstyrelsen](https://www.transportstyrelsen.se)|[security.txt](https://transportstyrelsen.se/.well-known/security.txt)|–|Swedish Transport Agency.|
+|[TRATON](https://traton.com) - [Scania](https://www.scania.com)|[security.txt](https://www.scania.com/.well-known/security.txt)|–|Contact is the Scania PSIRT page.|
+|[Truecaller](https://www.truecaller.com)|[security.txt](https://www.truecaller.com/.well-known/security.txt)|–|security.txt has no Expires field.|
+|[Umeå University](https://www.umu.se)|[security.txt](https://www.umu.se/.well-known/security.txt)|–|–|
+
+## Hall of Fame
+
+These programs may credit researchers publicly. Terms vary.
+
+- [ATG](https://yeswehack.com/programs/atg-public-bug-bounty-program)
+- [BookBeat](https://yeswehack.com/programs/bookbeat)
+- [Canon / Axis Communications](https://help.axis.com/en-us/axis-vulnerability-management-policy)
+- [Mullvad VPN](https://mullvad.net/en/help/how-report-bug-or-vulnerability/)
+- [Spotify](https://hackerone.com/spotify)
+- [Telenor / Telenor Sweden](https://yeswehack.com/programs/telenor-sweden-public-bug-bounty-program)
+- [TV4](https://responsible-disclosure.tv4.se/01-policy.html)

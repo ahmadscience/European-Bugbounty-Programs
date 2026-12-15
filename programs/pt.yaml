@@ -1,0 +1,73 @@
+# Portugal. Field reference: CONTRIBUTING.md#fields
+
+- name: Altice Labs
+  url: https://www.alticelabs.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.alticelabs.com/vdp/
+  rewards: []
+  comment: R&D arm of Altice Portugal. Covers products it develops or distributes.
+
+- name: Feedzai
+  url: https://www.feedzai.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  source: https://www.feedzai.com/.well-known/security.txt
+  source_name: security.txt
+  comment: security.txt lists a CSIRT contact but has no Expires field.
+
+- name: Mindera
+  url: https://mindera.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://mindera.com/.well-known/security.txt
+
+- name: NOS Comunicações
+  url: https://www.nos.pt
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.nos.pt/en/institutional/sustainability/responsible-conduct/security-and-privacy/cybersecurity-responsible-disclosure-of-vulnerabilities
+  rewards: [hall-of-fame]
+  security_txt: https://www.nos.pt/.well-known/security.txt
+
+- name: REN
+  url: https://www.ren.pt
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.ren.pt/.well-known/security.txt
+  comment: Contact is the SOC of the national electricity and gas grid operator.
+
+- name: Sonae
+  url: https://www.sonae.pt
+  unit: Worten
+  unit_url: https://www.worten.pt
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://institucional.worten.pt/divulgacao-responsavel-de-vulnerabilidades/
+  rewards: [hall-of-fame]
+  security_txt: https://www.worten.pt/.well-known/security.txt
+
+- name: Universidade de Aveiro
+  url: https://www.ua.pt
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.ua.pt/.well-known/security.txt
+
+- name: Universidade de Coimbra
+  url: https://www.uc.pt
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.uc.pt/.well-known/security.txt

@@ -1,0 +1,970 @@
+# France. Field reference: CONTRIBUTING.md#fields
+
+- name: Accor
+  url: https://group.accor.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://app.yogosha.com/cvd/accor/4x1VTlxOId9BiSALrGT2vg
+  rewards: []
+  security_txt: https://all.accor.com/.well-known/security.txt
+  comment: Reports go through a disclosure form hosted on Yogosha, linked from security.txt.
+
+- name: AG2R La Mondiale
+  url: https://www.ag2rlamondiale.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.aidonslesnotres.fr/.well-known/security.txt
+  comment: The security.txt served for ag2rlamondiale.fr names the group CERT.
+
+- name: Air France
+  url: https://www.airfrance.com
+  platform: zerocopter
+  visibility: public
+  type: rdp
+  program_url: https://app.zerocopter.com/rd/abb086df-1f96-4912-b046-b3396b4744d7
+  rewards: []
+  security_txt: https://www.airfrance.com/.well-known/security.txt
+  comment: Responsible disclosure form on Zerocopter, linked from security.txt.
+
+- name: Airbus
+  url: https://www.airbus.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.airbus.com/en/airbus-contact-us
+  rewards: []
+  security_txt: https://www.airbus.com/.well-known/security.txt
+  comment: See Vulnerability disclosure guidelines, reports to vuln@airbus.com. Airbus SE is registered in the Netherlands, listed here for its Toulouse head office.
+
+- name: ANSSI
+  url: https://cyber.gouv.fr
+  unit: CERT-FR
+  unit_url: https://cert.cyber.gouv.fr
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://cyber.gouv.fr/signaler-une-vulnerabilite-un-incident
+  rewards: []
+  security_txt: https://cert.cyber.gouv.fr/.well-known/security.txt
+  source: https://cert.cyber.gouv.fr/uploads/CERT-FR_RFC2350_EN.pdf
+  source_name: CERT-FR RFC 2350
+  comment: National reporting channel for vulnerabilities in third-party systems, with protection of the reporter's identity.
+
+- name: Alan
+  url: https://alan.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://alan.com/.well-known/security.txt
+
+- name: Assurance Maladie
+  url: https://www.ameli.fr
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://assurance-maladie.vulnerability-disclosure.com
+  rewards: []
+  comment: VDP run by the CSIRT of the national health insurance fund CNAM.
+
+- name: Assurance Maladie
+  url: https://www.ameli.fr
+  unit: Dossier Médical Partagé
+  unit_url: https://www.dmp.fr
+  platform: yeswehack
+  visibility: public
+  type: bug-bounty
+  program_url: https://yeswehack.com/programs/dossier-medical-partage-program
+  rewards: [money, hall-of-fame]
+
+- name: Assurance Maladie
+  url: https://www.ameli.fr
+  unit: Mon Espace Santé
+  unit_url: https://www.monespacesante.fr
+  platform: yeswehack
+  visibility: public
+  type: bug-bounty
+  program_url: https://yeswehack.com/programs/mon-espace-sante-mes
+  rewards: [money, hall-of-fame]
+
+- name: Atos
+  url: https://atos.net
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.atos.ai/.well-known/security.txt
+  comment: security.txt names the Atos CERT; Eviden serves the same file.
+
+- name: Auchan
+  url: https://www.auchan.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.auchan.fr/.well-known/security.txt
+
+- name: AXA
+  url: https://www.axa.com
+  platform: none
+  visibility: public
+  type: contact-only
+  program_url: https://cert.axa/
+  rewards: []
+  security_txt: https://www.axa.fr/.well-known/security.txt
+  comment: Reports go to the AXA group CERT.
+
+- name: Back Market
+  url: https://www.backmarket.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.backmarket.com/.well-known/security.txt
+
+- name: BlaBlaCar
+  url: https://www.blablacar.com
+  platform: yeswehack
+  visibility: public
+  type: bug-bounty
+  program_url: https://yeswehack.com/programs/bug-bounty-program-blablacar
+  rewards: [money]
+  security_txt: https://www.blablacar.fr/.well-known/security.txt
+
+- name: BoursoBank
+  url: https://www.boursobank.com
+  platform: yeswehack
+  visibility: public
+  type: bug-bounty
+  program_url: https://yeswehack.com/programs/boursobank-bug-bounty-program
+  rewards: [money, hall-of-fame]
+
+- name: Bouygues Telecom
+  url: https://www.bouyguestelecom.fr
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://app.yogosha.com/cvd/bouygues-telecom/PkK9PX6Iia0Ts5ya8A5dl
+  rewards: [hall-of-fame]
+  security_txt: https://www.bouyguestelecom.fr/.well-known/security.txt
+  comment: Disclosure form hosted on Yogosha; security.txt links an acknowledgements page.
+
+- name: BPCE
+  url: https://www.groupebpce.com
+  platform: none
+  visibility: public
+  type: contact-only
+  status: unknown
+  rewards: []
+  security_txt: https://www.groupebpce.com/.well-known/security.txt
+  comment: security.txt expired on 2025-12-31.
+
+- name: Bpifrance
+  url: https://www.bpifrance.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.bpifrance.fr/.well-known/security.txt
+
+- name: Caisse des Dépôts
+  url: https://www.caissedesdepots.fr
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.caissedesdepots.fr
+  rewards: []
+
+- name: Capgemini
+  url: https://www.capgemini.com
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://capgemini.vulnerability-disclosure.com/p/Policy
+  rewards: []
+  security_txt: https://www.capgemini.com/.well-known/security.txt
+
+- name: Carrefour
+  url: https://www.carrefour.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.carrefour.com/disclosure
+  rewards: [hall-of-fame]
+  security_txt: https://www.carrefour.com/.well-known/security.txt
+
+- name: CHU de Lyon
+  url: https://www.chu-lyon.fr
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.chu-lyon.fr/security-policy.html
+  rewards: []
+  comment: Hospices Civils de Lyon. The security.txt expired on 2026-09-01, the policy page is still online.
+
+- name: Clever Cloud
+  url: https://www.clever.cloud
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://clever.cloud/.well-known/security.txt
+
+- name: Colas
+  url: https://www.colas.com
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.colas.com
+  rewards: []
+
+- name: Contentsquare
+  url: https://contentsquare.com
+  platform: yeswehack
+  visibility: private-known
+  type: bug-bounty
+  rewards: [money]
+  security_txt: https://contentsquare.com/.well-known/security.txt
+  source: https://contentsquare.com/disclosure
+  source_name: Contentsquare
+  comment: Valid reports sent by email lead to an invitation to the private YesWeHack program.
+
+- name: Criteo
+  url: https://www.criteo.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://criteo.com/.well-known/security.txt
+
+- name: Crédit Mutuel Arkéa
+  url: https://www.cm-arkea.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.cm-arkea.com/.well-known/security.txt
+  comment: security.txt points to the Arkéa CERT; Fortuneo serves the same contact.
+
+- name: Cultura
+  url: https://www.cultura.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.cultura.com/.well-known/security.txt
+
+- name: Dailymotion
+  url: https://www.dailymotion.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.dailymotion.com/.well-known/security.txt
+  comment: security.txt links a disclosure policy on the help center, which blocks automated requests.
+
+- name: Danone
+  url: https://www.danone.com
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.danone.com/
+  rewards: []
+  security_txt: https://www.danone.com/.well-known/security.txt
+
+- name: Dassault Systèmes
+  url: https://www.3ds.com
+  unit: 3DS Outscale
+  unit_url: https://www.outscale.com
+  platform: yeswehack
+  visibility: public
+  type: bug-bounty
+  program_url: https://yeswehack.com/programs/outscale
+  rewards: [money]
+
+- name: DataDome
+  url: https://datadome.co
+  platform: yeswehack
+  visibility: public
+  type: bug-bounty
+  program_url: https://yeswehack.com/programs/datadome-bug-bounty
+  rewards: [money]
+  comment: A separate public Bot Bounty program on YesWeHack rewards bypasses of the bot protection.
+
+- name: Decathlon
+  url: https://www.decathlon.com
+  platform: yeswehack
+  visibility: public
+  type: bug-bounty
+  program_url: https://yeswehack.com/programs/decathlon
+  rewards: [money, hall-of-fame]
+  security_txt: https://www.decathlon.fr/.well-known/security.txt
+
+- name: Decathlon
+  url: https://www.decathlon.com
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.decathlon.net
+  rewards: []
+  security_txt: https://www.decathlon.fr/.well-known/security.txt
+  comment: Covers connected sport products and European e-commerce sites.
+
+- name: Deezer
+  url: https://www.deezer.com
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.deezer.com/
+  rewards: []
+  comment: The security.txt expired on 2023-07-30 and still names a YesWeHack bounty that is no longer public.
+
+- name: DINUM
+  url: https://www.numerique.gouv.fr
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.numerique.gouv.fr/p/Policy
+  rewards: []
+  security_txt: https://beta.gouv.fr/.well-known/security.txt
+  comment: Interministerial digital directorate of the French state.
+
+- name: DINUM
+  url: https://www.numerique.gouv.fr
+  platform: yeswehack
+  visibility: private-known
+  type: bug-bounty
+  status: unknown
+  rewards: [money]
+  launched: "<= 2025"
+  source: https://www.yeswehack.com/news/french-government-bounty-grid-boost
+  source_name: YesWeHack
+  comment: Bounties for Tchap, FranceConnect and ProConnect, announced in 2025. The program pages are no longer publicly listed.
+
+- name: Doctolib
+  url: https://www.doctolib.fr
+  platform: yeswehack
+  visibility: public
+  type: bug-bounty
+  program_url: https://yeswehack.com/programs/doctolib-public-bug-bounty-program
+  rewards: [money, hall-of-fame]
+  security_txt: https://www.doctolib.fr/.well-known/security.txt
+
+- name: Dust
+  url: https://dust.tt
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://hackerone.com/dust
+  rewards: []
+
+- name: EDF
+  url: https://www.edf.fr
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.edf.fr
+  rewards: []
+  security_txt: https://www.edf.fr/.well-known/security.txt
+
+- name: Elements
+  url: https://elements-apps.com
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/elements
+  rewards: [money]
+  comment: Atlassian Marketplace app vendor based in Toulouse.
+
+- name: ENGIE
+  url: https://www.engie.com
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.engie.com/
+  rewards: []
+  security_txt: https://www.engie.com/.well-known/security.txt
+
+- name: EssilorLuxottica
+  url: https://www.essilorluxottica.com
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://essilorluxottica.vulnerability-disclosure.com
+  rewards: []
+  security_txt: https://www.essilorluxottica.com/.well-known/security.txt
+
+- name: France Identité
+  url: https://france-identite.gouv.fr
+  platform: yeswehack
+  visibility: private-known
+  type: bug-bounty
+  status: unknown
+  rewards: [money]
+  launched: 2022-06
+  source: https://www.yeswehack.com/news/the-french-governments-digital-identity-application-under-bug-bounty-program-on-yeswehack
+  source_name: YesWeHack
+  comment: Run by the Ministry of the Interior. A public phase was announced, but the program is not publicly listed now.
+
+- name: France Travail
+  url: https://www.francetravail.fr
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.francetravail.fr
+  rewards: []
+  comment: The security.txt still points to the old vdp.pole-emploi.fr address, which no longer resolves.
+
+- name: Gandi
+  url: https://www.gandi.net
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.gandi.net/fr/security-acknowledgements
+  rewards: [hall-of-fame]
+  security_txt: https://www.gandi.net/.well-known/security.txt
+
+- name: Gameloft
+  url: https://www.gameloft.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.gameloft.com/.well-known/security.txt
+
+- name: GitGuardian
+  url: https://www.gitguardian.com
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.gitguardian.com/
+  rewards: []
+  comment: The security.txt expired on 2025-12-31, the VDP is still online.
+
+- name: Hermès
+  url: https://www.hermes.com
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.hermes.com/
+  rewards: []
+  security_txt: https://www.hermes.com/.well-known/security.txt
+
+- name: HiPay
+  url: https://www.hipay.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.hipay.com/.well-known/security.txt
+
+- name: Iliad
+  url: https://www.iliad.fr
+  unit: Free
+  unit_url: https://www.free.fr
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.iliad-free.fr/p/Policy
+  rewards: []
+  security_txt: https://free.fr/.well-known/security.txt
+
+- name: Kering
+  url: https://www.kering.com
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.kering.com
+  rewards: []
+  security_txt: https://www.kering.com/.well-known/security.txt
+  comment: Covers Kering and all brands of the group.
+
+- name: L'Oréal
+  url: https://www.loreal.com
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.loreal.com
+  rewards: []
+  security_txt: https://loreal.com/.well-known/security.txt
+
+- name: La Poste
+  url: https://www.lapostegroupe.com
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.laposte.fr/p/Security-Information
+  rewards: []
+  security_txt: https://laposte.fr/.well-known/security.txt
+  comment: Covers La Poste S.A. and its subsidiaries, incl. La Banque Postale.
+
+- name: Ledger
+  url: https://www.ledger.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://donjon.ledger.com/bounty/
+  rewards: [money]
+  comment: Run by the Ledger Donjon security team; covers devices, Ledger Wallet apps and web services.
+
+- name: Legrand
+  url: https://www.legrand.com
+  platform: none
+  visibility: public
+  type: vdp
+  status: unknown
+  program_url: https://www.legrand.com/cybersecurity/en/cvd-policy
+  rewards: [hall-of-fame]
+  security_txt: https://www.legrand.com/.well-known/security.txt
+  comment: The signed security.txt is valid and links policy and wall of thanks, but those pages block automated requests.
+
+- name: lemlist
+  url: https://www.lemlist.com
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://hackerone.com/lemlist
+  rewards: []
+  security_txt: https://www.lemlist.com/.well-known/security.txt
+
+- name: Louis Vuitton
+  url: https://www.louisvuitton.com
+  platform: yeswehack
+  visibility: public
+  type: bug-bounty
+  program_url: https://yeswehack.com/programs/louis-vuitton-malletier-public-bug-bounty-program
+  rewards: [money, hall-of-fame]
+  comment: Louis Vuitton Malletier, part of LVMH.
+
+- name: LVMH
+  url: https://www.lvmh.com
+  platform: none
+  visibility: public
+  type: contact-only
+  status: unknown
+  rewards: []
+  security_txt: https://www.lvmh.com/.well-known/security.txt
+  comment: security.txt expired on 2025-12-31.
+
+- name: Lydia Solutions
+  url: https://lydia-app.com
+  unit: Sumeria
+  unit_url: https://sumeria.eu
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://lydia-app.com/.well-known/security.txt
+
+- name: M6 Group
+  url: https://www.groupem6.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.m6.fr/.well-known/security.txt
+  comment: Contact goes to Bedrock Streaming, the M6 streaming technology company.
+
+- name: A.S. Watson
+  url: https://www.aswatson.com
+  unit: Marionnaud
+  unit_url: https://www.marionnaud.fr
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.intigriti.com/programs/aswatson/marionnaud/detail
+  rewards: [money]
+  comment: Marionnaud is the Paris-based perfumery chain of the Hong Kong group A.S. Watson.
+
+- name: Matmut
+  url: https://www.matmut.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  status: unknown
+  rewards: []
+  security_txt: https://www.matmut.fr/.well-known/security.txt
+  comment: security.txt expired on 2024-05-05.
+
+- name: Mergify
+  url: https://mergify.com
+  platform: hackerone
+  visibility: public
+  type: bug-bounty
+  program_url: https://hackerone.com/mergify
+  rewards: [money]
+  security_txt: https://mergify.com/.well-known/security.txt
+
+- name: Michelin
+  url: https://www.michelin.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://cert.michelin.com/hall-of-fame
+  rewards: [hall-of-fame]
+  security_txt: https://www.michelin.com/.well-known/security.txt
+  comment: Reports go to the Michelin CERT, which credits researchers on its hall of fame.
+
+- name: Mirakl
+  url: https://www.mirakl.com
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.mirakl.com
+  rewards: []
+
+- name: Mistral AI
+  url: https://mistral.ai
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://hackerone.com/58acc269-165e-4d18-a2d8-61f296cdea60/embedded_submissions/new
+  rewards: []
+  security_txt: https://mistral.ai/.well-known/security.txt
+  comment: Report form hosted on HackerOne, linked as Policy in security.txt.
+
+- name: MSA
+  url: https://www.msa.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.msa.fr/.well-known/security.txt
+  comment: Agricultural social security fund; contact includes the CERT of the social security bodies.
+
+- name: Ministry of Justice
+  url: https://www.justice.gouv.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.justice.gouv.fr/.well-known/security.txt
+
+- name: Ministry of the Armed Forces
+  url: https://www.defense.gouv.fr
+  platform: yeswehack
+  visibility: private-known
+  type: bug-bounty
+  status: unknown
+  rewards: [money]
+  launched: 2019-02
+  source: https://www.yeswehack.com/news/french-armed-forces-ministry-launches-a-bug-bounty-program
+  source_name: YesWeHack
+  comment: Announced in 2019 with COMCYBER for researchers in the cyber operational reserve; current status unknown.
+
+- name: Orange
+  url: https://www.orange.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.orange.fr/.well-known/security.txt
+
+- name: OVHcloud
+  url: https://www.ovhcloud.com
+  platform: yeswehack
+  visibility: public
+  type: bug-bounty
+  program_url: https://yeswehack.com/programs/ovh
+  rewards: [money, hall-of-fame, swag]
+  security_txt: https://www.ovhcloud.com/.well-known/security.txt
+
+- name: Pluxee
+  url: https://www.pluxeegroup.com
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://pluxee.vulnerability-disclosure.com
+  rewards: []
+
+- name: Qonto
+  url: https://qonto.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://qonto.com/.well-known/security.txt
+
+- name: Qwant
+  url: https://www.qwant.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.qwant.com/.well-known/security.txt
+  comment: security.txt also links a YesWeHack program that is no longer publicly listed.
+
+- name: Radio France
+  url: https://www.radiofrance.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.radiofrance.fr/.well-known/security.txt
+
+- name: RENATER
+  url: https://www.renater.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  program_url: https://www.renater.fr/hall-of-fame.html
+  rewards: [hall-of-fame]
+  security_txt: https://www.renater.fr/.well-known/security.txt
+  comment: National research and education network.
+
+- name: Renault Group
+  url: https://www.renaultgroup.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.renaultgroup.com/en/vulnerability-disclosure-policy/
+  rewards: []
+
+- name: Requirement Yogi
+  url: https://www.requirementyogi.com
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/requirement-yogi
+  rewards: [money]
+  comment: Atlassian Marketplace app vendor based in Sophia-Antipolis.
+
+- name: Saint-Gobain
+  url: https://www.saint-gobain.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.saint-gobain.com/.well-known/security.txt
+
+- name: Santé publique France
+  url: https://www.santepubliquefrance.fr
+  platform: yeswehack
+  visibility: public
+  type: bug-bounty
+  program_url: https://yeswehack.com/programs/sante-publique-france-bugbounty-public-program
+  rewards: [money]
+
+- name: Service-Public.fr
+  url: https://www.service-public.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.service-public.fr/.well-known/security.txt
+  comment: Official public services portal; security.txt points to its bug report form.
+
+- name: SFR
+  url: https://www.sfr.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.sfr.fr/.well-known/security.txt
+
+- name: SNCF Voyageurs
+  url: https://www.sncf-voyageurs.com
+  unit: SNCF Connect
+  unit_url: https://www.sncf-connect.com
+  platform: yeswehack
+  visibility: private-known
+  type: bug-bounty
+  rewards: [money]
+  source: https://www.sncf-connect.com/aide/declaration-de-failles-securite
+  source_name: SNCF Connect
+  comment: The help page describes the YesWeHack bounty, but its program page is not publicly listed now.
+
+- name: Société Générale
+  url: https://www.societegenerale.com
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.societegenerale.com
+  rewards: []
+  security_txt: https://www.societegenerale.com/.well-known/security.txt
+
+- name: Sodexo
+  url: https://www.sodexo.com
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.sodexo.com
+  rewards: []
+  comment: The security.txt expired on 2026-01-01, the VDP is still online.
+
+- name: Sopra Steria
+  url: https://www.soprasteria.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.soprasteria.com/.well-known/security.txt
+
+- name: Sorare
+  url: https://sorare.com
+  platform: hackerone
+  visibility: public
+  type: bug-bounty
+  program_url: https://hackerone.com/sorare
+  rewards: [money]
+  security_txt: https://sorare.com/.well-known/security.txt
+
+- name: Swapcard
+  url: https://www.swapcard.com
+  platform: yeswehack
+  visibility: public
+  type: bug-bounty
+  program_url: https://yeswehack.com/programs/swapcard
+  rewards: [money, hall-of-fame]
+
+- name: Swile
+  url: https://www.swile.co
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://swile.co/security/disclosure-policy.txt
+  rewards: [hall-of-fame]
+  security_txt: https://www.swile.co/.well-known/security.txt
+
+- name: Thales
+  url: https://www.thalesgroup.com
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/imperva-mbb
+  rewards: [money]
+  security_txt: https://www.thalesgroup.com/.well-known/security.txt
+  comment: Covers Thales cyber security products, incl. Imperva.
+
+- name: Thales
+  url: https://www.thalesgroup.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.thalesgroup.com/.well-known/security.txt
+  comment: security.txt names the Thales CERT and links the group PSIRT page.
+
+- name: TotalEnergies
+  url: https://totalenergies.com
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.totalenergies.com
+  rewards: []
+  comment: Reporting form of the TotalEnergies CERT. The security.txt expired on 2025-01-01.
+
+- name: Tripadvisor
+  url: https://www.tripadvisor.com
+  unit: TheFork
+  unit_url: https://www.thefork.com
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/thefork-mbb-og
+  rewards: [money]
+  comment: TheFork is based in Paris.
+
+- name: Ubisoft
+  url: https://www.ubisoft.com
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://www.intigriti.com/programs/ubisoft/ubisoftvdp/detail
+  rewards: []
+
+- name: University of Strasbourg
+  url: https://www.unistra.fr
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://unistra.fr/.well-known/policy.txt
+  rewards: [hall-of-fame]
+  security_txt: https://www.unistra.fr/.well-known/security.txt
+
+- name: Veolia
+  url: https://www.veolia.com
+  platform: none
+  visibility: public
+  type: vdp
+  status: unknown
+  program_url: https://www.veolia.com/fr/formulaire-signalement-vulnerabilite
+  rewards: []
+  comment: Vulnerability report form found via search; the page blocks automated requests.
+
+- name: Veepee
+  url: https://www.veepee.fr
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://app.yogosha.com/cvd/veepee/2n0EdN0bx3TyqXwcxWJr40
+  rewards: []
+  security_txt: https://www.veepee.fr/.well-known/security.txt
+  comment: Disclosure form hosted on Yogosha, linked from security.txt.
+
+- name: Vestiaire Collective
+  url: https://www.vestiairecollective.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.vestiairecollective.com/.well-known/security.txt
+
+- name: VINCI
+  url: https://www.vinci.com
+  platform: yeswehack
+  visibility: public
+  type: bug-bounty
+  program_url: https://yeswehack.com/programs/vincisa-public-program
+  rewards: [money, hall-of-fame]
+
+- name: VINCI
+  url: https://www.vinci.com
+  unit: VINCI Autoroutes
+  unit_url: https://www.vinci-autoroutes.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.vinci-autoroutes.com/.well-known/security.txt
+
+- name: YesWeHack
+  url: https://www.yeswehack.com
+  platform: yeswehack
+  visibility: public
+  type: bug-bounty
+  program_url: https://yeswehack.com/programs/yes-we-hack
+  rewards: [money, hall-of-fame]
+  security_txt: https://yeswehack.com/.well-known/security.txt
+
+- name: YesWeHack
+  url: https://www.yeswehack.com
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.yeswehack.com
+  rewards: []
+  security_txt: https://yeswehack.com/.well-known/security.txt
+
+- name: YesWeHack
+  url: https://www.yeswehack.com
+  unit: Dojo
+  unit_url: https://dojo-yeswehack.com
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://yeswehack.com/programs/dojo
+  rewards: [hall-of-fame]
+  comment: Program for the Dojo training platform, without bounties.
+
+- name: Zecible
+  url: https://www.zecible.fr
+  platform: yeswehack
+  visibility: public
+  type: bug-bounty
+  program_url: https://yeswehack.com/programs/zecible-public-bug-bounty-program
+  rewards: [money, hall-of-fame]
+  security_txt: https://zecible.fr/.well-known/security.txt

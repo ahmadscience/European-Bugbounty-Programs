@@ -1,0 +1,739 @@
+# Belgium. Field reference: CONTRIBUTING.md#fields
+
+- name: 9altitudes
+  url: https://9altitudes.com
+  platform: intigriti
+  visibility: public
+  type: vdp
+  status: paused
+  program_url: https://www.intigriti.com/programs/ninealtitudes/VDP/detail
+  rewards: []
+  comment: Intigriti lists the program as suspended.
+
+- name: Aikido Security
+  url: https://www.aikido.dev
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.intigriti.com/programs/aikido/aikido/detail
+  rewards: [money]
+  security_txt: https://aikido.dev/.well-known/security.txt
+
+- name: Attentia
+  url: https://www.attentia.be
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://www.intigriti.com/programs/attentia/attentiavdp/detail
+  rewards: []
+
+- name: Belfius
+  url: https://www.belfius.be
+  platform: intigriti
+  visibility: private-known
+  type: bug-bounty
+  program_url: https://www.intigriti.com/programs/belfius/belfius/detail
+  rewards: [money]
+  comment: Researchers must apply; Intigriti states that only vetted researchers with Belgian citizenship are accepted.
+
+- name: bpost
+  url: https://www.bpost.be
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://www.intigriti.com/programs/bpost/dummy/detail
+  rewards: []
+
+- name: bpost
+  url: https://www.bpost.be
+  unit: Cross Border Fines
+  unit_url: https://www.justonweb.be
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://www.intigriti.com/programs/bpost/crossborderfines/detail
+  rewards: []
+
+- name: bpost
+  url: https://www.bpost.be
+  unit: e-tracker
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://www.intigriti.com/programs/bpost/e-tracker/detail
+  rewards: []
+
+- name: Cegeka
+  url: https://www.cegeka.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.cegeka.com/.well-known/responsibledisclosurepolicy.txt
+  rewards: []
+  security_txt: https://www.cegeka.com/.well-known/security.txt
+
+- name: Centre for Cybersecurity Belgium
+  url: https://ccb.belgium.be
+  platform: none
+  visibility: public
+  type: vdp
+  status: unknown
+  program_url: https://ccb.belgium.be/regulation/cvdp
+  rewards: []
+  comment: National reporting channel under the 2023 Belgian ethical hacking framework. The site blocked automated checks.
+
+- name: Citymesh
+  url: https://citymesh.com
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://www.intigriti.com/programs/citymesh/responsiblevulnerabilitydisclosureprogram/detail
+  rewards: []
+  security_txt: https://citymesh.com/.well-known/security.txt
+
+- name: CM
+  url: https://www.cm.be
+  platform: none
+  visibility: public
+  type: rdp
+  status: unknown
+  program_url: https://www.cm.be/en/secure-online/responsible-disclosure-program
+  rewards: []
+  comment: Christian health insurance fund. The page blocked automated checks.
+
+- name: Collibra
+  url: https://www.collibra.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.collibra.com/legal/documents/collibra-bug-bounty-program-rules
+  rewards: [money]
+  security_txt: https://www.collibra.com/.well-known/security.txt
+  comment: Rewards of 10 to 500 USD per vulnerability.
+
+- name: Colruyt Group
+  url: https://www.colruytgroup.com
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.intigriti.com/programs/colruyt/colruytgroupidcheck/detail
+  rewards: [money]
+
+- name: Colruyt Group
+  url: https://www.colruytgroup.com
+  unit: Newpharma
+  unit_url: https://www.newpharma.be
+  platform: intigriti
+  visibility: private-known
+  type: bug-bounty
+  program_url: https://www.intigriti.com/programs/colruyt/newpharma/detail
+  rewards: [money]
+  comment: Listed on Intigriti; researchers must apply to join.
+
+- name: Combell
+  url: https://www.combell.com
+  unit: Webnode
+  unit_url: https://www.webnode.com
+  platform: intigriti
+  visibility: private-known
+  type: bug-bounty
+  status: paused
+  program_url: https://www.intigriti.com/programs/combell/webnode/detail
+  rewards: [money]
+  comment: Application-only program; Intigriti lists it as suspended.
+
+- name: Cyber Security Coalition
+  url: https://www.cybersecuritycoalition.be
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://www.intigriti.com/programs/cybersecuritycoalition/cybersecuritycoalition/detail
+  rewards: []
+  comment: Covers cybersecuritycoalition.be and safeonweb.be.
+
+- name: Delen Private Bank
+  url: https://www.delen.bank
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.intigriti.com/programs/delenprivatebank/privatebankdelen/detail
+  rewards: [money]
+
+- name: DNS Belgium
+  url: https://www.dnsbelgium.be
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.dnsbelgium.be/responsible-disclosure-policy
+  rewards: []
+  security_txt: https://www.dnsbelgium.be/.well-known/security.txt
+
+- name: Doccle
+  url: https://doccle.be
+  platform: intigriti
+  visibility: private-known
+  type: bug-bounty
+  program_url: https://www.intigriti.com/programs/doccle/doccle/detail
+  rewards: [money]
+  comment: Listed on Intigriti; researchers must apply to join. Its security.txt expired in December 2025.
+
+- name: DPG Media
+  url: https://www.dpgmediagroup.com
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.intigriti.com/programs/dpgm/dpgmedia/detail
+  rewards: [money]
+  security_txt: https://www.dpgmedia.be/.well-known/security.txt
+  comment: Catch-all program for DPG Media sites without their own program.
+
+- name: DPG Media
+  url: https://www.dpgmediagroup.com
+  unit: Algemeen Dagblad
+  unit_url: https://www.ad.nl
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.intigriti.com/programs/dpgm/algemeendagblad/detail
+  rewards: [money]
+
+- name: DPG Media
+  url: https://www.dpgmediagroup.com
+  unit: De Morgen
+  unit_url: https://www.demorgen.be
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.intigriti.com/programs/dpgm/demorgen/detail
+  rewards: [money]
+  security_txt: https://demorgen.be/.well-known/security.txt
+
+- name: DPG Media
+  url: https://www.dpgmediagroup.com
+  unit: Het Laatste Nieuws
+  unit_url: https://www.hln.be
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.intigriti.com/programs/dpgm/hetlaatstenieuws/detail
+  rewards: [money]
+  security_txt: https://hln.be/.well-known/security.txt
+
+- name: DPG Media
+  url: https://www.dpgmediagroup.com
+  unit: Het Parool
+  unit_url: https://www.parool.nl
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.intigriti.com/programs/dpgm/hetparool/detail
+  rewards: [money]
+
+- name: DPG Media
+  url: https://www.dpgmediagroup.com
+  unit: Humo
+  unit_url: https://www.humo.be
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.intigriti.com/programs/dpgm/humo/detail
+  rewards: [money]
+  security_txt: https://humo.be/.well-known/security.txt
+
+- name: DPG Media
+  url: https://www.dpgmediagroup.com
+  unit: Libelle
+  unit_url: https://www.libelle.nl
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.intigriti.com/programs/dpgm/libelle/detail
+  rewards: [money]
+
+- name: DPG Media
+  url: https://www.dpgmediagroup.com
+  unit: Trouw
+  unit_url: https://www.trouw.nl
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.intigriti.com/programs/dpgm/trouw/detail
+  rewards: [money]
+
+- name: DPG Media
+  url: https://www.dpgmediagroup.com
+  unit: Tweakers
+  unit_url: https://tweakers.net
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.intigriti.com/programs/dpgm/tweakers/detail
+  rewards: [money]
+
+- name: DPG Media
+  url: https://www.dpgmediagroup.com
+  unit: VTM GO
+  unit_url: https://www.vtmgo.be
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.intigriti.com/programs/dpgm/vtmgo/detail
+  rewards: [money]
+  security_txt: https://vtmgo.be/.well-known/security.txt
+
+- name: DPG Media
+  url: https://www.dpgmediagroup.com
+  unit: de Volkskrant
+  unit_url: https://www.volkskrant.nl
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.intigriti.com/programs/dpgm/devolkskrant/detail
+  rewards: [money]
+
+- name: Dstny
+  url: https://www.dstny.com
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.intigriti.com/programs/dstny/dstnybugbounty/detail
+  rewards: [money]
+
+- name: EURid
+  url: https://eurid.eu
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.intigriti.com/programs/eurid/eurid/detail
+  rewards: [money]
+  comment: Registry of the .eu domain, a Belgian non-profit based in Diegem. Its own site blocked automated checks.
+
+- name: Fluvius
+  url: https://www.fluvius.be
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.intigriti.com/programs/fluvius/fluvius/detail
+  rewards: [money]
+
+- name: Guardsquare
+  url: https://www.guardsquare.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.guardsquare.com/disclosure-policy
+  rewards: []
+  security_txt: https://www.guardsquare.com/.well-known/security.txt
+
+- name: House of HR
+  url: https://houseofhr.com
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://www.intigriti.com/programs/houseofhr/houseofhrvulnerabilitydisclosureprogram/detail
+  rewards: []
+
+- name: Intigriti
+  url: https://www.intigriti.com
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.intigriti.com/programs/intigriti/intigriti/detail
+  rewards: [money]
+  security_txt: https://www.intigriti.com/.well-known/security.txt
+
+- name: Isabel Group
+  url: https://www.isabel.eu
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.isabel.eu/.well-known/security.txt
+  comment: The security.txt has no Expires field.
+
+- name: itsme
+  url: https://www.itsme-id.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.itsme-id.com/.well-known/security.txt
+  comment: Belgian Mobile ID. The security.txt has no Expires field.
+
+- name: KBC
+  url: https://www.kbc.be
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.kbc.be/retail/en/info/secure4u/responsible-disclosure-policy.html
+  rewards: []
+  comment: Reports go through the KBC program on Intigriti or a contact form. Rewards are at KBC discretion; the form of reward is not stated.
+
+- name: Kinepolis
+  url: https://kinepolis.com
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  status: paused
+  program_url: https://www.intigriti.com/programs/kinepolis/website/detail
+  rewards: [money]
+  comment: Intigriti lists the program as suspended.
+
+- name: KU Leuven
+  url: https://www.kuleuven.be
+  unit: Housing application
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.intigriti.com/programs/kuleuven/huisvesting/detail
+  rewards: [money]
+
+- name: KU Leuven
+  url: https://www.kuleuven.be
+  unit: Online enrollment application
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.intigriti.com/programs/kuleuven/onlineinschrijvingenbetalingstoepassing/detail
+  rewards: [money]
+
+- name: KU Leuven
+  url: https://www.kuleuven.be
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://www.intigriti.com/programs/kuleuven/kuleuvenrdp/detail
+  rewards: []
+  comment: "Policy page: admin.kuleuven.be/icts/english/responsible-disclosure. A bounty may be paid in exceptional cases."
+
+- name: Lansweeper
+  url: https://www.lansweeper.com
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  status: paused
+  program_url: https://www.intigriti.com/programs/lansweeper/lansweeper1/detail
+  rewards: [money]
+  comment: Intigriti lists the program as suspended.
+
+- name: Lansweeper
+  url: https://www.lansweeper.com
+  unit: Fing
+  unit_url: https://www.fing.com
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  status: paused
+  program_url: https://www.intigriti.com/programs/lansweeper/fing/detail
+  rewards: [money]
+  comment: Intigriti lists the program as suspended.
+
+- name: Lufthansa Group
+  url: https://www.lufthansagroup.com
+  unit: Brussels Airlines
+  unit_url: https://www.brusselsairlines.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.brusselsairlines.com/.well-known/security.txt
+  comment: The security.txt refers to the Lufthansa Group cybersecurity policy.
+
+- name: Mobile Vikings
+  url: https://mobilevikings.be
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.intigriti.com/programs/mv/mobilevikings/detail
+  rewards: [money]
+  security_txt: https://mobilevikings.be/.well-known/security.txt
+
+- name: Nexuzhealth
+  url: https://www.nexuzhealth.com
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.intigriti.com/programs/nexuzhealth/nexuzhealth/detail
+  rewards: [money]
+
+- name: Nexuzhealth
+  url: https://www.nexuzhealth.com
+  unit: Web PACS
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.intigriti.com/programs/uz%20leuven/nexuzhealthwebpacs/detail
+  rewards: [money]
+  comment: Run under the UZ Leuven account on Intigriti.
+
+- name: Nexuzhealth
+  url: https://www.nexuzhealth.com
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://www.intigriti.com/programs/nexuzhealth/nexuzhealthvdp/detail
+  rewards: []
+
+- name: Odoo
+  url: https://www.odoo.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.odoo.com/security-report
+  rewards: [hall-of-fame]
+  security_txt: https://www.odoo.com/.well-known/security.txt
+  comment: The security.txt has no Expires field.
+
+- name: Partena Professional
+  url: https://www.partena-professional.be
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://www.intigriti.com/programs/partenaprofessional/partenaprofessionalvdp/detail
+  rewards: []
+
+- name: Port of Antwerp-Bruges
+  url: https://www.portofantwerpbruges.com
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.intigriti.com/programs/portofantwerp/portofantwerp/detail
+  rewards: [money]
+  security_txt: https://portofantwerpbruges.com/.well-known/security.txt
+
+- name: Port of Antwerp-Bruges
+  url: https://www.portofantwerpbruges.com
+  unit: NxtPort
+  unit_url: https://www.nxtport.com
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://www.intigriti.com/programs/portofantwerp/nxtportvdp/detail
+  rewards: []
+  security_txt: https://portofantwerpbruges.com/.well-known/security.txt
+
+- name: Proximus
+  url: https://www.proximus.be
+  platform: none
+  visibility: public
+  type: vdp
+  status: unknown
+  program_url: https://www.proximus.com/compliance/reporting-vulnerabilities.html
+  rewards: []
+  comment: The page timed out on check; found via search on proximus.com.
+
+- name: Recruit Holdings
+  url: https://recruit-holdings.com
+  unit: RGF Staffing Belgium
+  unit_url: https://www.startpeople.be
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://www.intigriti.com/programs/rgfstaffing/rgfbe-vdp/detail
+  rewards: []
+  comment: Belgian staffing subsidiary running its own VDP, covering Start People, Unique and other brands.
+
+- name: RIZIV-INAMI
+  url: https://www.riziv.fgov.be
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.inami.fgov.be/.well-known/responsible-disclosure/index.html
+  rewards: [hall-of-fame]
+  security_txt: https://riziv.fgov.be/.well-known/security.txt
+  comment: National Institute for Health and Disability Insurance. The security.txt has no Expires field.
+
+- name: Roularta Media Group
+  url: https://www.roularta.be
+  platform: none
+  visibility: public
+  type: contact-only
+  status: unknown
+  rewards: []
+  security_txt: https://www.roularta.com/.well-known/security.txt
+  comment: The security.txt expired in July 2024.
+
+- name: RTBF
+  url: https://www.rtbf.be
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://security.rtbf.be/cvdp.txt
+  rewards: []
+  security_txt: https://www.rtbf.be/.well-known/security.txt
+
+- name: SD Worx
+  url: https://www.sdworx.com
+  platform: intigriti
+  visibility: private-known
+  type: bug-bounty
+  program_url: https://www.intigriti.com/programs/sdworx/myworkandme/detail
+  rewards: [money]
+  comment: Covers My.sdworx.com. Listed on Intigriti; researchers must apply to join.
+
+- name: Showpad
+  url: https://www.showpad.com
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://www.intigriti.com/programs/showpad/vdp/detail
+  rewards: []
+  comment: Showpad has dual headquarters in Ghent and Chicago.
+
+- name: Stad Gent
+  url: https://stad.gent
+  platform: none
+  visibility: public
+  type: rdp
+  status: unknown
+  program_url: https://stad.gent/en/responsible-disclosure
+  rewards: []
+  comment: City of Ghent. The page blocked automated checks.
+
+- name: SWIFT
+  url: https://www.swift.com
+  platform: none
+  visibility: public
+  type: rdp
+  status: unknown
+  program_url: https://www.swift.com/contact-us/security-issue-vulnerability
+  rewards: []
+  comment: Reports go to security.alert at swift.com per the page. The site blocked automated checks.
+
+- name: Telenet
+  url: https://www.telenet.be
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.intigriti.com/programs/telenet/telenetgroup/detail
+  rewards: [money]
+  comment: Covers Telenet, BASE, Wyre and Tadaam. Policy PDF on telenet.be.
+
+- name: Telenet
+  url: https://www.telenet.be
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www2.telenet.be/content/dam/www-telenet-be/assets/Pdf/responsible_disclosure_policy_en.pdf
+  rewards: []
+  comment: Telenet may grant a reward at its discretion. See also its Intigriti program.
+
+- name: Tomorrowland
+  url: https://www.tomorrowland.com
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.intigriti.com/programs/tomorrowland/tomorrowland/detail
+  rewards: [money]
+
+- name: Torfs
+  url: https://www.torfs.be
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.intigriti.com/programs/torfs/torfs/detail
+  rewards: [money]
+
+- name: UCB
+  url: https://www.ucb.com
+  platform: intigriti
+  visibility: public
+  type: vdp
+  status: unknown
+  program_url: https://www.intigriti.com/programs/ucb/ucbvdp/detail
+  rewards: []
+  security_txt: https://www.ucb.com/.well-known/security.txt
+  comment: The security.txt pointing to this program expired in March 2025, and the program is not in the Intigriti public listing.
+
+- name: UZ Leuven
+  url: https://www.uzleuven.be
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.intigriti.com/programs/uz%20leuven/uzleuven/detail
+  rewards: [money]
+  comment: Its security.txt expired in November 2026.
+
+- name: UZ Leuven
+  url: https://www.uzleuven.be
+  unit: eHealth Hub VZN KUL
+  unit_url: https://www.vznkul.be
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.intigriti.com/programs/uz%20leuven/ehealthhub%26meta-hubvznkul/detail
+  rewards: [money]
+
+- name: Venly
+  url: https://www.venly.io
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  status: paused
+  program_url: https://www.intigriti.com/programs/arkane/arkanenetwork/detail
+  rewards: [money]
+  comment: Formerly Arkane Network. Intigriti lists the program as suspended.
+
+- name: Vivaqua
+  url: https://www.vivaqua.be
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.vivaqua.be/en/vulnerability-report/
+  rewards: []
+  security_txt: https://vivaqua.be/.well-known/security.txt
+
+- name: Vlerick Business School
+  url: https://www.vlerick.com
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://www.intigriti.com/programs/vlerickbusinessschool/vlerickbusinessschool/detail
+  rewards: []
+
+- name: VOO
+  url: https://www.voo.be
+  platform: none
+  visibility: public
+  type: rdp
+  status: unknown
+  program_url: https://www.voo.be/en/responsible-divulgation
+  rewards: []
+  comment: The page blocked automated checks; found via search on voo.be.
+
+- name: VRT
+  url: https://www.vrt.be
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.intigriti.com/programs/vrtnv/vrtnv/detail
+  rewards: [money]
+  security_txt: https://www.vrt.be/.well-known/security.txt
+
+- name: VRT
+  url: https://www.vrt.be
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.vrt.be/en/responsible-disclosure-policy-english-version/
+  rewards: [hall-of-fame]
+  security_txt: https://www.vrt.be/.well-known/security.txt
+  comment: The security.txt has no Expires field.
+
+- name: Water-link
+  url: https://www.water-link.be
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  status: paused
+  program_url: https://www.intigriti.com/programs/waterlink/water-link/detail
+  rewards: [money]
+  comment: Intigriti lists the program as suspended.
+
+- name: Water-link
+  url: https://www.water-link.be
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://www.intigriti.com/programs/waterlink/water-linkvdp/detail
+  rewards: []

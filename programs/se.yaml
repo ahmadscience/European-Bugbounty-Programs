@@ -1,0 +1,675 @@
+# Sweden. Field reference: CONTRIBUTING.md#fields
+
+- name: 55 Degrees
+  url: https://55degrees.se
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/fiftyfivedegrees
+  rewards: [money]
+  comment: Atlassian Marketplace apps such as ActionableAgile.
+
+- name: ATG
+  url: https://www.atg.se
+  platform: yeswehack
+  visibility: public
+  type: bug-bounty
+  program_url: https://yeswehack.com/programs/atg-public-bug-bounty-program
+  rewards: [money, hall-of-fame]
+  security_txt: https://www.atg.se/.well-known/security.txt
+  comment: KYC verification on YesWeHack is required.
+
+- name: BOJA Consulting
+  url: https://bojaconsulting.com
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/boja
+  rewards: [money]
+  comment: Atlassian Marketplace apps.
+
+- name: BookBeat
+  url: https://www.bookbeat.com
+  platform: yeswehack
+  visibility: public
+  type: bug-bounty
+  program_url: https://yeswehack.com/programs/bookbeat
+  rewards: [money, hall-of-fame]
+
+- name: Boozt
+  url: https://www.boozt.com
+  platform: hackerone
+  visibility: public
+  type: bug-bounty
+  program_url: https://hackerone.com/boozt
+  rewards: [money]
+  security_txt: https://www.boozt.com/.well-known/security.txt
+
+- name: Canon
+  url: https://global.canon
+  unit: Axis Communications
+  unit_url: https://www.axis.com
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/axis-os-public
+  rewards: [money]
+  security_txt: https://www.axis.com/.well-known/security.txt
+  comment: Covers AXIS OS-based products.
+
+- name: Canon
+  url: https://global.canon
+  unit: Axis Communications
+  unit_url: https://www.axis.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://help.axis.com/en-us/axis-vulnerability-management-policy
+  rewards: [hall-of-fame]
+  security_txt: https://www.axis.com/.well-known/security.txt
+
+- name: curl
+  url: https://curl.se
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://hackerone.com/curl
+  rewards: []
+  security_txt: https://curl.se/.well-known/security.txt
+  source: https://curl.se/dev/vuln-disclosure.html
+  source_name: curl
+  comment: Open-source project led from Sweden. The project states it offers no bug bounty.
+
+- name: Einride
+  url: https://www.einride.tech
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.einride.tech/security/vulnerability-disclosure-policy
+  rewards: []
+
+- name: Ericsson
+  url: https://www.ericsson.com
+  unit: Product security
+  platform: none
+  visibility: public
+  type: vdp
+  status: unknown
+  program_url: https://www.ericsson.com/en/about-us/security/ericsson-product-security-and-vulnerability-disclosure-policy
+  rewards: [hall-of-fame]
+  source: https://www.ericsson.com/en/about-us/security/vulnerability-reporting-form/acknowledgements
+  source_name: Ericsson acknowledgements
+  comment: Product PSIRT policy. Found via search on ericsson.com; the page blocked automated access in December 2026.
+
+- name: Ericsson
+  url: https://www.ericsson.com
+  unit: Enterprise IT
+  platform: none
+  visibility: public
+  type: vdp
+  status: unknown
+  program_url: https://www.ericsson.com/en/about-us/security/enterprise-it-vulnerability-disclosure-program
+  rewards: []
+  comment: Enterprise IT program. Found via search on ericsson.com; the page blocked automated access in December 2026.
+
+- name: Essity
+  url: https://www.essity.com
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://hackerone.com/essity
+  rewards: []
+
+- name: Evolution
+  url: https://www.evolution.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.evolution.com/legal/vdp-policy
+  rewards: []
+  security_txt: https://www.evolution.com/.well-known/security.txt
+  comment: The policy has a Rewards section whose terms could not be read.
+
+- name: FindOut InfoVis
+  url: https://www.dependency-map.com
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/FindOut-infovis
+  rewards: [money]
+  comment: Atlassian Marketplace apps such as Dependency Map for Jira.
+
+- name: Fortnox
+  url: https://www.fortnox.se
+  platform: intigriti
+  visibility: private-known
+  type: bug-bounty
+  rewards: [money]
+  security_txt: https://www.fortnox.se/.well-known/security.txt
+  source: https://www.fortnox.se/integritet-och-sakerhet/bug-bounty
+  source_name: Fortnox
+  comment: Fortnox points researchers seeking rewards to its Intigriti program.
+
+- name: Glesys
+  url: https://www.glesys.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://docs.glesys.com/security/security-overview/responsible-disclosure-and-vulnerability-reporting
+  rewards: []
+  security_txt: https://www.glesys.com/.well-known/security.txt
+  comment: No formal bounty or hall of fame; a small discretionary token of appreciation is possible.
+
+- name: Hemnet
+  url: https://www.hemnet.se
+  platform: none
+  visibility: public
+  type: rdp
+  status: unknown
+  program_url: https://www.hemnet.se/responsible-disclosure
+  rewards: []
+  security_txt: https://www.hemnet.se/.well-known/security.txt
+  comment: Policy linked from a current security.txt, but the page blocked automated access in December 2026.
+
+- name: Hexagon
+  url: https://hexagon.com
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://hackerone.com/hexagon_vdp
+  rewards: []
+
+- name: Klarna
+  url: https://www.klarna.com
+  platform: hackerone
+  visibility: public
+  type: bug-bounty
+  program_url: https://hackerone.com/klarna
+  rewards: [money]
+
+- name: Lovable
+  url: https://lovable.dev
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://hackerone.com/lovable-vdp
+  rewards: []
+  security_txt: https://lovable.dev/.well-known/security.txt
+
+- name: Lysa
+  url: https://www.lysa.se
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.lysa.se/.well-known/security.txt
+  rewards: []
+  security_txt: https://www.lysa.se/.well-known/security.txt
+  comment: The disclosure policy is written inside security.txt. No bug bounty.
+
+- name: Mullvad VPN
+  url: https://mullvad.net
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://mullvad.net/en/help/how-report-bug-or-vulnerability/
+  rewards: [hall-of-fame]
+  security_txt: https://mullvad.net/.well-known/security.txt
+  comment: No bug bounty. Reporters are named on request when the fix is published.
+
+- name: SBAB
+  url: https://www.sbab.se
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.sbab.se/1/sidfotsmeny_2/sakerhet/responsible_disclosure.html
+  rewards: []
+  security_txt: https://sbab.se/.well-known/security.txt
+
+- name: Securitas
+  url: https://www.securitas.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.securitas.com/sv/om-oss/ansvarsfull-redovisning/
+  rewards: [money]
+  comment: Responsible disclosure program whose terms provide for possible rewards.
+
+- name: Skandia
+  url: https://www.skandia.se
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.skandia.se/responsible-disclosure/
+  rewards: []
+  security_txt: https://www.skandia.se/.well-known/security.txt
+
+- name: Spotify
+  url: https://www.spotify.com
+  platform: hackerone
+  visibility: public
+  type: bug-bounty
+  program_url: https://hackerone.com/spotify
+  rewards: [money, hall-of-fame]
+  security_txt: https://www.spotify.com/.well-known/security.txt
+  source: https://www.spotify.com/us/bounty/
+  source_name: Spotify
+
+- name: Storytel
+  url: https://www.storytel.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://security.storytel.com/
+  rewards: []
+  comment: Generally no cash rewards. The site's security.txt expired in August 2025.
+
+- name: Swedbank
+  url: https://www.swedbank.se
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.swedbank.se/bedrageri-och-sakerhet/report-a-security-flaw.html
+  rewards: []
+  security_txt: https://www.swedbank.se/.well-known/security.txt
+
+- name: Telenor
+  url: https://www.telenor.com
+  unit: Telenor Sweden
+  unit_url: https://www.telenor.se
+  platform: yeswehack
+  visibility: public
+  type: bug-bounty
+  program_url: https://yeswehack.com/programs/telenor-sweden-public-bug-bounty-program
+  rewards: [money, hall-of-fame]
+  security_txt: https://www.telenor.se/.well-known/security.txt
+  comment: Scope includes Telenor, Bredbandsbolaget, Vimla and Ownit.
+
+- name: Telenor
+  url: https://www.telenor.com
+  unit: Telenor Sweden
+  unit_url: https://www.telenor.se
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.telenor.se/
+  rewards: []
+  security_txt: https://www.telenor.se/.well-known/security.txt
+
+- name: TV4
+  url: https://www.tv4.se
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://responsible-disclosure.tv4.se/01-policy.html
+  rewards: [hall-of-fame]
+  security_txt: https://www.tv4.se/.well-known/security.txt
+  comment: No money or swag.
+
+- name: Voi
+  url: https://www.voi.com
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://www.intigriti.com/programs/voi/voivulnerabilitydisclosureprogram/detail
+  rewards: []
+
+- name: Yubico
+  url: https://www.yubico.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.yubico.com/support/issue-rating-system/
+  rewards: []
+  security_txt: https://www.yubico.com/.well-known/security.txt
+
+- name: Inera
+  url: https://www.inera.se
+  unit: "1177"
+  unit_url: https://www.1177.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.1177.se/.well-known/security.txt
+
+- name: Apoteket
+  url: https://www.apoteket.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.apoteket.se/.well-known/security.txt
+
+- name: Avanza
+  url: https://www.avanza.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.avanza.se/.well-known/security.txt
+  comment: The security page linked as policy is rendered client-side; security.txt has no Expires field.
+
+- name: BankID
+  url: https://www.bankid.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.bankid.com/en/disclosure
+  rewards: []
+  security_txt: https://www.bankid.com/.well-known/security.txt
+  comment: Swedish BankID. The policy page is rendered client-side.
+
+- name: Blekinge Institute of Technology
+  url: https://www.bth.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.bth.se/.well-known/security.txt
+
+- name: Bonnier News
+  url: https://www.bonniernews.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.dn.se/.well-known/security.txt
+  comment: Same contact for Dagens Nyheter and Expressen.
+
+- name: CERT-SE
+  url: https://www.cert.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.cert.se/.well-known/security.txt
+  comment: Swedish national CSIRT.
+
+- name: Detectify
+  url: https://detectify.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://detectify.com/.well-known/security.txt
+  comment: security.txt has no Expires field.
+
+- name: Domstolsverket
+  url: https://www.domstol.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.domstol.se/.well-known/security.txt
+  comment: Swedish National Courts Administration.
+
+- name: Ellevio
+  url: https://www.ellevio.se
+  platform: none
+  visibility: public
+  type: contact-only
+  status: unknown
+  rewards: []
+  security_txt: https://www.ellevio.se/.well-known/security.txt
+  comment: security.txt expired in August 2026.
+
+- name: Finansinspektionen
+  url: https://www.fi.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://fi.se/.well-known/security.txt
+
+- name: Försvarsmakten
+  url: https://www.forsvarsmakten.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.forsvarsmakten.se/.well-known/security.txt
+  comment: Swedish Armed Forces.
+
+- name: Göteborgs Stad
+  url: https://goteborg.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://goteborg.se/.well-known/security.txt
+
+- name: Handelsbanken
+  url: https://www.handelsbanken.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.handelsbanken.se/.well-known/security.txt
+
+- name: KTH Royal Institute of Technology
+  url: https://www.kth.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.kth.se/.well-known/security.txt
+
+- name: Kronofogden
+  url: https://www.kronofogden.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://kronofogden.se/.well-known/security.txt
+
+- name: Lantmäteriet
+  url: https://www.lantmateriet.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.lantmateriet.se/.well-known/security.txt
+  comment: Reports via a vulnerability form.
+
+- name: Legora
+  url: https://legora.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://legora.com/.well-known/security.txt
+
+- name: Lund University
+  url: https://www.lu.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.lu.se/.well-known/security.txt
+
+- name: Marginalen Bank
+  url: https://www.marginalen.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.marginalen.se/.well-known/security.txt
+  comment: The policy page linked from security.txt redirects to the home page.
+
+- name: Myndigheten för civilt försvar
+  url: https://www.mcf.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.mcf.se/.well-known/security.txt
+  comment: Formerly MSB. Its NCSC site ncsc.se serves a security.txt with the same expiry.
+
+- name: Mentimeter
+  url: https://www.mentimeter.com
+  platform: none
+  visibility: public
+  type: contact-only
+  status: unknown
+  rewards: []
+  security_txt: https://www.mentimeter.com/.well-known/security.txt
+  comment: security.txt expired in October 2026.
+
+- name: Nordnet
+  url: https://www.nordnet.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.nordnet.se/.well-known/security.txt
+
+- name: Pensionsmyndigheten
+  url: https://www.pensionsmyndigheten.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.pensionsmyndigheten.se/.well-known/security.txt
+
+- name: Polisen
+  url: https://polisen.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://polisen.se/.well-known/security.txt
+  comment: Swedish Police Authority.
+
+- name: Prisjakt
+  url: https://www.prisjakt.nu
+  platform: none
+  visibility: public
+  type: contact-only
+  status: unknown
+  rewards: []
+  security_txt: https://www.prisjakt.nu/.well-known/security.txt
+  comment: security.txt expired in December 2025.
+
+- name: Riksdagen
+  url: https://www.riksdagen.se
+  platform: none
+  visibility: public
+  type: contact-only
+  status: unknown
+  rewards: []
+  security_txt: https://www.riksdagen.se/.well-known/security.txt
+  comment: Swedish Parliament. security.txt expired in October 2026.
+
+- name: Sandvik
+  url: https://www.home.sandvik
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.home.sandvik/.well-known/security.txt
+
+- name: Skatteverket
+  url: https://www.skatteverket.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.skatteverket.se/.well-known/security.txt
+  comment: Swedish Tax Agency.
+
+- name: SKF
+  url: https://www.skf.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.skf.com/.well-known/security.txt
+  comment: PSIRT contact.
+
+- name: Swedish University of Agricultural Sciences
+  url: https://www.slu.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.slu.se/.well-known/security.txt
+
+- name: Svenska Spel
+  url: https://www.svenskaspel.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.svenskaspel.se/.well-known/security.txt
+
+- name: SVT
+  url: https://www.svt.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.svt.se/.well-known/security.txt
+  comment: Public broadcaster. security.txt points to a general contact form and has no Expires field.
+
+- name: Systembolaget
+  url: https://www.systembolaget.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.systembolaget.se/.well-known/security.txt
+
+- name: Tele2
+  url: https://www.tele2.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.tele2.se/.well-known/security.txt
+  comment: The group site's own security.txt expired in July 2026; the Swedish one is current.
+
+- name: Trafikverket
+  url: https://www.trafikverket.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.trafikverket.se/.well-known/security.txt
+  comment: Swedish Transport Administration.
+
+- name: Transportstyrelsen
+  url: https://www.transportstyrelsen.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://transportstyrelsen.se/.well-known/security.txt
+  comment: Swedish Transport Agency.
+
+- name: TRATON
+  url: https://traton.com
+  unit: Scania
+  unit_url: https://www.scania.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.scania.com/.well-known/security.txt
+  comment: Contact is the Scania PSIRT page.
+
+- name: Truecaller
+  url: https://www.truecaller.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.truecaller.com/.well-known/security.txt
+  comment: security.txt has no Expires field.
+
+- name: Umeå University
+  url: https://www.umu.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.umu.se/.well-known/security.txt

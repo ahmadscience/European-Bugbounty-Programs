@@ -1,0 +1,1168 @@
+# Netherlands. Field reference: CONTRIBUTING.md#fields
+
+- name: ABN AMRO
+  url: https://www.abnamro.nl
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://hackerone.com/abn_amro_vdp
+  rewards: []
+  security_txt: https://www.abnamro.nl/.well-known/security.txt
+
+- name: Booking.com
+  url: https://www.booking.com
+  platform: hackerone
+  visibility: public
+  type: bug-bounty
+  program_url: https://hackerone.com/bookingcom
+  rewards: [money]
+  security_txt: https://www.booking.com/.well-known/security.txt
+
+- name: Moneybird
+  url: https://www.moneybird.com
+  platform: hackerone
+  visibility: public
+  type: bug-bounty
+  program_url: https://hackerone.com/moneybird
+  rewards: [money]
+  source: https://www.moneybird.nl/security/
+  source_name: Moneybird
+
+- name: Myndr
+  url: https://www.myndr.nl
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://hackerone.com/myndr
+  rewards: []
+
+- name: TomTom
+  url: https://www.tomtom.com
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://hackerone.com/tomtom
+  rewards: [swag]
+
+- name: Nebius
+  url: https://nebius.com
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://hackerone.com/nebius_ai_vdp
+  rewards: []
+  security_txt: https://nebius.com/.well-known/security.txt
+
+- name: Siemens
+  url: https://www.siemens.com
+  unit: Mendix
+  unit_url: https://www.mendix.com
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://hackerone.com/mendix
+  rewards: []
+  security_txt: https://www.mendix.com/.well-known/security.txt
+  comment: Mendix was founded in Rotterdam and runs its own program within the Siemens group.
+
+- name: Elastic
+  url: https://www.elastic.co
+  platform: hackerone
+  visibility: public
+  type: bug-bounty
+  program_url: https://hackerone.com/elastic
+  rewards: [money]
+  comment: Elastic N.V. is incorporated in the Netherlands, with operational headquarters also in San Francisco.
+
+- name: Just Eat Takeaway.com
+  url: https://www.justeattakeaway.com
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/justeattakeaway
+  rewards: [money]
+
+- name: Prosus
+  url: https://www.prosus.com
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/prosus-og
+  rewards: [money]
+
+- name: Avisi
+  url: https://www.avisi.nl
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/avisi
+  rewards: [money]
+  comment: Covers its Atlassian Marketplace apps.
+
+- name: Marvelution
+  url: https://marvelution.com
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/marvelutionbv
+  rewards: [money]
+  comment: Covers its Atlassian Marketplace apps.
+
+- name: Bitvavo
+  url: https://bitvavo.com
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://www.intigriti.com/programs/bitvavo/bitvavovdp/detail
+  rewards: []
+
+- name: CM.com
+  url: https://www.cm.com
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.intigriti.com/programs/cmcom/cmcom/detail
+  rewards: [money]
+  security_txt: https://www.cm.com/.well-known/security.txt
+  source: https://www.cm.com/responsible-disclosure-policy/
+  source_name: CM.com
+
+- name: Driessen
+  url: https://www.driessen.nl
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://www.intigriti.com/programs/driessengroep/driessenvdp/detail
+  rewards: []
+
+- name: Nederlandse Loterij
+  url: https://www.nederlandseloterij.nl
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://www.intigriti.com/programs/nederlandseloterij/dutchlotteryvdp/detail
+  rewards: []
+  security_txt: https://www.nederlandseloterij.nl/.well-known/security.txt
+
+- name: Exact
+  url: https://www.exact.com
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://www.intigriti.com/programs/exact/exactvulnerabilitydisclosureprogram/detail
+  rewards: []
+
+- name: HERE Technologies
+  url: https://www.here.com
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.intigriti.com/programs/heretechnologies/heretechnologies/detail
+  rewards: [money]
+
+- name: ING
+  url: https://www.ing.com
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://www.intigriti.com/programs/ing/ing-responsible-disclosure/detail
+  rewards: []
+
+- name: Intergamma
+  url: https://www.intergamma.nl
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.intigriti.com/programs/intergamma/intergamma/detail
+  rewards: [money]
+  comment: Covers Gamma and Karwei.
+
+- name: Kiwa
+  url: https://www.kiwa.com
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://www.intigriti.com/programs/kiwa/kiwavdp/detail
+  rewards: []
+  source: https://www.kiwa.com/en/responsible-disclosure-policy/
+  source_name: Kiwa
+
+- name: Social Deal
+  url: https://www.socialdeal.nl
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.intigriti.com/programs/socialdeal/socialdeal/detail
+  rewards: [money]
+
+- name: Speakap
+  url: https://www.speakap.com
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://www.intigriti.com/programs/speakap/speakapresponsibledisclosure/detail
+  rewards: []
+
+- name: Sqills
+  url: https://www.sqills.com
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.intigriti.com/programs/sqills/sqillscorporatewebsite/detail
+  rewards: [money]
+
+- name: ASN Bank
+  url: https://www.asnbank.nl
+  platform: hackerone
+  visibility: private-known
+  type: bug-bounty
+  program_url: https://www.asnbank.nl/online-en-mobiel-bankieren/veilig-bankieren/meld-kwetsbaarheden.html
+  rewards: [money]
+  security_txt: https://www.asnbank.nl/.well-known/security.txt
+  source: https://www.asnbank.nl/online-en-mobiel-bankieren/veilig-bankieren/meld-kwetsbaarheden.html
+  source_name: ASN Bank
+  comment: Formerly de Volksbank, also covers SNS and RegioBank. Rewards are paid only for reports made through HackerOne.
+
+- name: Mollie
+  url: https://www.mollie.com
+  platform: hackerone
+  visibility: private-known
+  type: bug-bounty
+  program_url: https://www.mollie.com/legal/responsible-disclosure
+  rewards: [money]
+  security_txt: https://www.mollie.com/.well-known/security.txt
+  source: https://www.mollie.com/.well-known/security.txt
+  source_name: security.txt
+
+- name: Bird
+  url: https://bird.com
+  platform: hackerone
+  visibility: private-known
+  type: vdp
+  rewards: []
+  security_txt: https://bird.com/.well-known/security.txt
+  source: https://bird.com/.well-known/security.txt
+  source_name: security.txt
+  comment: Formerly MessageBird. Program type and reward terms are not public.
+
+- name: Randstad
+  url: https://www.randstad.com
+  platform: intigriti
+  visibility: private-known
+  type: vdp
+  program_url: https://www.randstad.com/report-a-security-problem/
+  rewards: []
+  security_txt: https://www.randstad.com/.well-known/security.txt
+  source: https://www.randstad.com/.well-known/security.txt
+  source_name: security.txt
+  comment: security.txt points to an Intigriti program that is not publicly listed.
+
+- name: Achmea
+  url: https://www.achmea.nl
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.achmea.nl/en/responsible-disclosure
+  rewards: [money, swag, hall-of-fame]
+  security_txt: https://www.achmea.nl/.well-known/security.txt
+  comment: Rewards range from a Hall of Fame mention and a T-shirt to gift coupons. Covers Centraal Beheer, Zilveren Kruis, Interpolis and other brands.
+
+- name: Adyen
+  url: https://www.adyen.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.adyen.com/policies-and-disclaimer/responsible-disclosure
+  rewards: [hall-of-fame]
+  security_txt: https://www.adyen.com/.well-known/security.txt
+
+- name: Adevinta
+  url: https://adevinta.com
+  unit: Marktplaats
+  unit_url: https://www.marktplaats.nl
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.marktplaats.nl/i/help/veilig-en-succesvol/responsible-disclosure-program.dot.html
+  rewards: [money]
+  security_txt: https://www.marktplaats.nl/.well-known/security.txt
+
+- name: Alliander
+  url: https://www.alliander.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.alliander.com/en/coordinated-vulnerability-disclosure/
+  rewards: [swag]
+  security_txt: https://www.alliander.com/.well-known/security.txt
+  comment: Qualifying reports receive an Alliander security hoodie.
+
+- name: Amsterdam UMC
+  url: https://www.amsterdamumc.org
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.amsterdamumc.org/en/responsible-disclosure.htm
+  rewards: []
+  security_txt: https://www.amsterdamumc.org/.well-known/security.txt
+
+- name: ANWB
+  url: https://www.anwb.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.anwb.nl/meldpunt-kwetsbaarheden
+  rewards: []
+  security_txt: https://www.anwb.nl/.well-known/security.txt
+
+- name: Antagonist
+  url: https://www.antagonist.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.antagonist.nl/security/
+  rewards: []
+  security_txt: https://www.antagonist.nl/.well-known/security.txt
+
+- name: Avans Hogeschool
+  url: https://www.avans.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.avans.nl/over-avans/responsible-disclosure
+  rewards: []
+  security_txt: https://www.avans.nl/.well-known/security.txt
+
+- name: Royal BAM Group
+  url: https://www.bam.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.bam.com/en/responsible-disclosure-policy
+  rewards: []
+  security_txt: https://www.bam.com/.well-known/security.txt
+
+- name: Belastingdienst
+  url: https://www.belastingdienst.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.belastingdienst.nl/wps/wcm/connect/bldcontenten/standaard_functies/individuals/contact/data-leak-vulnerability-abuse-computer-systems/coordinated-vulnerability-disclosure
+  rewards: [swag, hall-of-fame]
+  security_txt: https://www.belastingdienst.nl/.well-known/security.txt
+  comment: Dutch Tax and Customs Administration, also covers Douane and FIOD. Rewards include a letter or the Tax Administration Trophy.
+
+- name: bunq
+  url: https://www.bunq.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.bunq.com/responsible-disclosure
+  rewards: []
+  security_txt: https://www.bunq.com/.well-known/security.txt
+  comment: bunq may give a reward of a type and size it decides, but is not required to.
+
+- name: CBS
+  url: https://www.cbs.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.cbs.nl/en-gb/about-us/website/coordinated-vulnerability-disclosure--cvd--
+  rewards: []
+  security_txt: https://www.cbs.nl/.well-known/security.txt
+  comment: Statistics Netherlands.
+
+- name: ChipSoft
+  url: https://www.chipsoft.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.chipsoft.com/nl-NL/responsibledisclosure
+  rewards: [swag, hall-of-fame]
+  security_txt: https://www.chipsoft.com/.well-known/security.txt
+
+- name: CZ
+  url: https://www.cz.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.cz.nl/over-cz/beveiligingsprobleem-melden
+  rewards: []
+  security_txt: https://www.cz.nl/.well-known/security.txt
+
+- name: DIVD
+  url: https://www.divd.nl
+  platform: zerocopter
+  visibility: public
+  type: rdp
+  program_url: https://www.divd.nl/security/
+  rewards: []
+  security_txt: https://www.divd.nl/.well-known/security.txt
+  comment: Dutch Institute for Vulnerability Disclosure. Reports go through Zerocopter.
+
+- name: Dirk van den Broek
+  url: https://www.dirk.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://dirk.nl/meer/over-dirk/BugBountyProgram
+  rewards: []
+  security_txt: https://www.dirk.nl/.well-known/security.txt
+  comment: Despite the page name, no reward is described.
+
+- name: Eneco
+  url: https://www.eneco.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.eneco.nl/en/about-us/responsible-disclosure/
+  rewards: []
+  security_txt: https://www.eneco.nl/.well-known/security.txt
+
+- name: Enexis
+  url: https://www.enexis.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.enexis.nl/service-en-contact/beveiligingslek-melden
+  rewards: []
+  security_txt: https://www.enexis.nl/.well-known/security.txt
+  comment: Reporting form only.
+
+- name: Erasmus University Rotterdam
+  url: https://www.eur.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.eur.nl/en/campus/locations/campus-woudestein/security-safety/information-security/responsible-disclosure
+  rewards: [swag, hall-of-fame]
+  security_txt: https://www.eur.nl/.well-known/security.txt
+  comment: Rewards range from an honourable mention to a gift.
+
+- name: Freedom Internet
+  url: https://freedom.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://freedom.nl/coordinated-vulnerability-disclosure
+  rewards: [swag, hall-of-fame]
+  comment: Reward set case by case, at least an apple pie. Its security.txt expired in October 2026.
+
+- name: Guardian360
+  url: https://guardian360.net
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://guardian360.net/coordinated-vulnerability-disclosure/
+  rewards: [money, swag]
+  security_txt: https://guardian360.net/.well-known/security.txt
+  comment: Rewards range from a T-shirt to gift vouchers worth up to 300 euros.
+
+- name: HAN University of Applied Sciences
+  url: https://www.han.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.han.nl/contact/responsible-disclosure/
+  rewards: [swag]
+  security_txt: https://www.han.nl/.well-known/security.txt
+  comment: Rewards range from a thank-you to a small gift.
+
+- name: Hanze University of Applied Sciences
+  url: https://www.hanze.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.hanze.nl/en/about-hanze/organization/coordinated-vulnerability-disclosure-cvd
+  rewards: [hall-of-fame]
+  comment: Its security.txt expired in September 2026.
+
+- name: HostFact
+  url: https://www.hostfact.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.hostfact.nl/security/
+  rewards: []
+  comment: Offers a reward set by severity and report quality, form not stated.
+
+- name: Inholland
+  url: https://www.inholland.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.inholland.nl/inhollandcom/responsible-disclosure
+  rewards: [hall-of-fame]
+  security_txt: https://www.inholland.nl/.well-known/security.txt
+
+- name: Jumbo
+  url: https://www.jumbo.com
+  platform: zerocopter
+  visibility: public
+  type: rdp
+  program_url: https://www.jumbo.com/service/responsible-disclosure
+  rewards: []
+  security_txt: https://www.jumbo.com/.well-known/security.txt
+
+- name: Knab
+  url: https://www.knab.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.knab.nl/veiligheid/beveiligingslek-melden
+  rewards: []
+  comment: Its security.txt expired in December 2025.
+
+- name: KPN
+  url: https://www.kpn.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.kpn.com/algemeen/missie-en-privacy-statement/security-vulnerability/report-security-vulnerability.htm
+  rewards: [hall-of-fame]
+  security_txt: https://www.kpn.com/.well-known/security.txt
+
+- name: LUMC
+  url: https://www.lumc.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.lumc.nl/coordinated-vulnerability-disclosure-cvd/
+  rewards: [hall-of-fame]
+  security_txt: https://www.lumc.nl/.well-known/security.txt
+  comment: Leiden University Medical Center.
+
+- name: Menzis
+  url: https://www.menzis.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.menzis.nl/klantenservice/responsible-disclosure
+  rewards: []
+  security_txt: https://www.menzis.nl/.well-known/security.txt
+
+- name: Mijndomein
+  url: https://www.mijndomein.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.mijndomein.nl/over-mijndomein/ethisch-hacken
+  rewards: [hall-of-fame]
+  security_txt: https://www.mijndomein.nl/.well-known/security.txt
+
+- name: NCSC-NL
+  url: https://www.ncsc.nl
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd
+  rewards: [money, swag, hall-of-fame]
+  security_txt: https://www.ncsc.nl/.well-known/security.txt
+  comment: Central CVD desk for central government; many ministries and agencies, e.g. DigiD, Logius, Defensie and Rijkswaterstaat, refer here. Rewards range from a T-shirt to a gift voucher.
+
+- name: NHG
+  url: https://www.nhg.org
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.nhg.org/coordinatedvulnerabilitydisclosure/
+  rewards: [money]
+  security_txt: https://www.thuisarts.nl/.well-known/security.txt
+  comment: Dutch College of General Practitioners, also runs Thuisarts.nl. Minimum reward is a 50 euro voucher.
+
+- name: NLnet Labs
+  url: https://www.nlnetlabs.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.nlnetlabs.nl/security-report/
+  rewards: []
+  security_txt: https://www.nlnetlabs.nl/.well-known/security.txt
+
+- name: NN Group
+  url: https://www.nn-group.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.nn-group.com/ethical-hacking-nn-groups-responsible-disclosure-policy.htm
+  rewards: []
+  security_txt: https://www.nn-group.com/.well-known/security.txt
+
+- name: NOS
+  url: https://nos.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://over.nos.nl/organisatie/melden-zwakke-ict-plekken/
+  rewards: [swag, hall-of-fame]
+  security_txt: https://www.nos.nl/.well-known/security.txt
+  comment: Rewards include a collector's item T-shirt.
+
+- name: NPO
+  url: https://www.npo.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://npo.nl/overnpo/privacy-en-security/responsible-disclosure
+  rewards: [swag, hall-of-fame]
+  security_txt: https://www.npo.nl/.well-known/security.txt
+
+- name: NS
+  url: https://www.ns.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://ocp.ns.nl/caas/v1/media/stable/24134/data/statement-responsible-disclosure-engels.pdf
+  rewards: []
+  security_txt: https://www.ns.nl/.well-known/security.txt
+  comment: Dutch Railways.
+
+- name: Odido
+  url: https://www.odido.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://assets.odido.nl/x/70e0c93ba2/responsible_disclosure.pdf
+  rewards: []
+  security_txt: https://www.odido.nl/.well-known/security.txt
+  comment: Formerly T-Mobile Netherlands.
+
+- name: Philips
+  url: https://www.philips.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.philips.com/a-w/security/coordinated-vulnerability-disclosure.html
+  rewards: [hall-of-fame]
+  comment: Its security.txt lacks an Expires field.
+
+- name: Pixelbar
+  url: https://pixelbar.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://pixelbar.nl/responsibledisclosure/
+  rewards: [swag, hall-of-fame]
+  comment: Rotterdam hackerspace. Rewards a bottle of Club-Mate.
+
+- name: ProRail
+  url: https://www.prorail.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.prorail.nl/responsible-disclosure
+  rewards: []
+  security_txt: https://www.prorail.nl/.well-known/security.txt
+
+- name: Radboudumc
+  url: https://www.radboudumc.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.radboudumc.nl/security/responsible-disclosure
+  rewards: []
+  security_txt: https://www.radboudumc.nl/.well-known/security.txt
+  comment: May give a reward whose form is decided case by case.
+
+- name: RDW
+  url: https://www.rdw.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.rdw.nl/en/about-us/cvd
+  rewards: [swag]
+  security_txt: https://www.rdw.nl/.well-known/security.txt
+  comment: Vehicle authority. Rewards are never monetary.
+
+- name: Gemeente Rotterdam
+  url: https://www.rotterdam.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.rotterdam.nl/responsible-disclosure
+  rewards: []
+  security_txt: https://www.rotterdam.nl/.well-known/security.txt
+
+- name: University of Groningen
+  url: https://www.rug.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.rug.nl/about-ug/policy-and-strategy/privacy-and-security-at-the-ug/responsible-disclosure
+  rewards: [hall-of-fame]
+  security_txt: https://www.rug.nl/.well-known/security.txt
+
+- name: Saxion
+  url: https://www.saxion.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.saxion.nl/over-saxion/organisatie/coordinated-vulnerability-disclosure
+  rewards: [hall-of-fame]
+  security_txt: https://www.saxion.nl/.well-known/security.txt
+
+- name: Royal Schiphol Group
+  url: https://www.schiphol.nl
+  platform: none
+  visibility: public
+  type: rdp
+  status: unknown
+  program_url: https://www.schiphol.nl/en/schiphol-group/responsible-disclosure-notification/
+  rewards: [hall-of-fame]
+  security_txt: https://www.schiphol.nl/.well-known/security.txt
+  comment: The policy page blocked automated access; its current security.txt names it and an acknowledgments page.
+
+- name: SIDN
+  url: https://www.sidn.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.sidn.nl/en/cybersecurity/reporting-a-security-breach
+  rewards: []
+  security_txt: https://www.sidn.nl/.well-known/security.txt
+  comment: Registry for the .nl domain.
+
+- name: Signify
+  url: https://www.signify.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.signify.com/global/product-security/coordinated-vulnerability-disclosure
+  rewards: [hall-of-fame]
+  security_txt: https://www.signify.com/.well-known/security.txt
+
+- name: Solvinity
+  url: https://www.solvinity.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.solvinity.com/coordinated-vulnerability-disclosure/
+  rewards: []
+  security_txt: https://www.solvinity.com/.well-known/security.txt
+
+- name: SURF
+  url: https://www.surf.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.surf.nl/en/responsible-disclosure
+  rewards: [hall-of-fame]
+  security_txt: https://www.surf.nl/.well-known/security.txt
+
+- name: TicketSwap
+  url: https://www.ticketswap.com
+  platform: none
+  visibility: public
+  type: rdp
+  status: unknown
+  program_url: https://www.ticketswap.com/content/responsible-disclosure
+  rewards: []
+  security_txt: https://www.ticketswap.com/.well-known/security.txt
+  comment: The policy page blocked automated access; its current security.txt names it.
+
+- name: Gemeente Tilburg
+  url: https://www.tilburg.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.tilburg.nl/proclaimer/responsible-disclosure/
+  rewards: []
+  security_txt: https://www.tilburg.nl/.well-known/security.txt
+
+- name: Gemeente Nijmegen
+  url: https://www.nijmegen.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.nijmegen.nl/diensten/privacy/beveiligings-of-datalek-melden/
+  rewards: [hall-of-fame]
+  security_txt: https://www.nijmegen.nl/.well-known/security.txt
+
+- name: Tiqets
+  url: https://www.tiqets.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.tiqets.com/en/responsible-disclosure/
+  rewards: []
+  security_txt: https://www.tiqets.com/.well-known/security.txt
+
+- name: TU Delft
+  url: https://www.tudelft.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.tudelft.nl/en/responsible-disclosure-of-vulnerabilities
+  rewards: [hall-of-fame]
+  security_txt: https://www.tudelft.nl/.well-known/security.txt
+
+- name: team.blue
+  url: https://team.blue
+  unit: TransIP
+  unit_url: https://www.transip.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.transip.nl/legal-and-security/security/
+  rewards: []
+  security_txt: https://www.transip.nl/.well-known/security.txt
+
+- name: team.blue
+  url: https://team.blue
+  unit: Hypernode
+  unit_url: https://www.hypernode.com
+  platform: intigriti
+  visibility: private-known
+  type: bug-bounty
+  program_url: https://assets.hypernode.com/docs/rd/latest
+  rewards: [money]
+  security_txt: https://www.hypernode.com/.well-known/security.txt
+  source: https://assets.hypernode.com/docs/rd/latest
+  source_name: Hypernode
+  comment: Reports are accepted only through Intigriti; the program is not publicly listed.
+
+- name: team.blue
+  url: https://team.blue
+  unit: Vimexx
+  unit_url: https://www.vimexx.nl
+  platform: intigriti
+  visibility: private-known
+  type: bug-bounty
+  program_url: https://www.vimexx.nl/security/bug-bounty
+  rewards: [money]
+  security_txt: https://www.vimexx.nl/.well-known/security.txt
+  source: https://www.vimexx.nl/security/bug-bounty
+  source_name: Vimexx
+
+- name: TrueFullstaq
+  url: https://www.truefullstaq.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.truefullstaq.com/nl/over-ons/responsible-disclosure
+  rewards: []
+  security_txt: https://www.true.nl/.well-known/security.txt
+
+- name: Triodos Bank
+  url: https://www.triodos.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.triodos.com/en/security-contact
+  rewards: []
+  security_txt: https://www.triodos.nl/.well-known/security.txt
+
+- name: Utrecht University
+  url: https://www.uu.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.uu.nl/en/node/1599/responsible-disclosure
+  rewards: [hall-of-fame]
+  security_txt: https://www.uu.nl/.well-known/security.txt
+
+- name: University of Twente
+  url: https://www.utwente.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.utwente.nl/en/cyber-safety/responsible/
+  rewards: [hall-of-fame]
+  security_txt: https://www.utwente.nl/.well-known/security.txt
+
+- name: UWV
+  url: https://www.uwv.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.uwv.nl/en/about-this-site/vulnerability-disclosure-policy
+  rewards: [swag, hall-of-fame]
+  security_txt: https://www.uwv.nl/.well-known/security.txt
+  comment: Employee Insurance Agency. May give a small non-monetary reward.
+
+- name: VZVZ
+  url: https://www.vzvz.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.vzvz.nl/report-vulnerability
+  rewards: []
+  security_txt: https://www.vzvz.nl/.well-known/security.txt
+
+- name: Wehkamp
+  url: https://www.wehkamp.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://images.wehkamp.nl/raw/responsible_disclosure_policy_Wehkamp.pdf
+  rewards: []
+
+- name: Leiden University
+  url: https://www.universiteitleiden.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.staff.universiteitleiden.nl/binaries/content/assets/ul2staff/ict/responsible-disclosure-eng.pdf
+  rewards: []
+  comment: Its security.txt expired in November 2026.
+
+- name: Picnic
+  url: https://picnic.app
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://picnic.app/nl/responsible-disclosure/
+  rewards: []
+  security_txt: https://picnic.app/.well-known/security.txt
+
+- name: Bits of Freedom
+  url: https://www.bitsoffreedom.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.bitsoffreedom.nl/coordinated-vulnerability-disclosure/
+  rewards: []
+
+- name: University of Amsterdam
+  url: https://www.uva.nl
+  platform: zerocopter
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.uva.nl/en/about-the-university/information-for-suppliers-and-external-contacts/security-working-safely-online/coordinated-vulnerability-disclosure
+  rewards: [money, swag]
+  comment: Rewards range from a small token of appreciation to gift cards.
+
+- name: Rabobank
+  url: https://www.rabobank.nl
+  platform: none
+  visibility: public
+  type: rdp
+  status: unknown
+  program_url: https://www.rabobank.com/responsible-disclosure
+  rewards: []
+  comment: The policy page blocked automated access; verified only through a search result from rabobank.com.
+
+- name: PostNL
+  url: https://www.postnl.nl
+  platform: zerocopter
+  visibility: public
+  type: rdp
+  status: unknown
+  program_url: https://www.postnl.nl/en/responsible-disclosure/
+  rewards: [swag, hall-of-fame]
+  comment: The page timed out on fetch; a search snippet from postnl.nl describes goodies and a Hall of Fame for medium and high findings.
+
+- name: Air France-KLM
+  url: https://www.airfranceklm.com
+  unit: KLM
+  unit_url: https://www.klm.com
+  platform: zerocopter
+  visibility: public
+  type: rdp
+  status: unknown
+  program_url: https://www.klm.com/information/corporate/business-integrity/coordinated-vulnerability-disclosure
+  rewards: []
+  comment: KLM's policy page timed out on fetch; its security.txt points to a Zerocopter form but is malformed.
+
+- name: Het Juridisch Loket
+  url: https://www.juridischloket.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.juridischloket.nl/responsible-disclosure/
+  rewards: [hall-of-fame]
+  comment: Its security.txt expired in October 2024.
+
+- name: TU Eindhoven
+  url: https://www.tue.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://assets.w3.tue.nl/w/fileadmin/LIS/Security/Responsible_Disclosure_Policy.pdf
+  rewards: [hall-of-fame]
+  security_txt: https://www.tue.nl/.well-known/security.txt
+
+- name: Buckaroo
+  url: https://www.buckaroo.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.buckaroo.nl/media/2213/responsible-disclosure-policy.pdf
+  rewards: []
+  security_txt: https://buckaroo.nl/.well-known/security.txt
+  comment: May give a reward set by risk and report quality, form not stated.
+
+- name: PQR
+  url: https://pqr.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://pqr.com/en/vulnerability-disclosure/
+  rewards: []
+  security_txt: https://pqr.com/.well-known/security.txt
+
+- name: Pon
+  url: https://pon.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://pon.com/en/responsible-disclosures/
+  rewards: []
+  comment: May give a reward set by severity, form not stated.
+
+- name: Radboud University
+  url: https://www.ru.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.ru.nl/over-ons/beleid-en-regelingen/privacy-en-informatieveiligheid/kwetsbaarheid-melden
+  rewards: [hall-of-fame]
+  security_txt: https://www.ru.nl/.well-known/security.txt
+
+- name: De Rechtspraak
+  url: https://www.rechtspraak.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.rechtspraak.nl/Paginas/Meldpunt-kwetsbaarheden.aspx
+  rewards: [swag]
+  comment: Dutch judiciary. Reports go through the NCSC form; useful reports receive a small token of thanks.
+
+- name: ASML
+  url: https://www.asml.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.asml.com/.well-known/security.txt
+
+- name: Coolblue
+  url: https://www.coolblue.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.coolblue.nl/.well-known/security.txt
+
+- name: VodafoneZiggo
+  url: https://www.vodafoneziggo.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.vodafone.nl/.well-known/security.txt
+  comment: security.txt links to a reporting page that no longer shows a policy.
+
+- name: Air Miles
+  url: https://www.airmiles.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.airmiles.nl/.well-known/security.txt
+  comment: The policy page named in security.txt did not render without JavaScript.
+
+- name: Wageningen University & Research
+  url: https://www.wur.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: [hall-of-fame]
+  security_txt: https://www.wur.nl/.well-known/security.txt
+
+- name: Maastricht University
+  url: https://www.maastrichtuniversity.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.maastrichtuniversity.nl/.well-known/security.txt
+
+- name: Tilburg University
+  url: https://www.tilburguniversity.edu
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.tilburguniversity.edu/.well-known/security.txt
+
+- name: Maastricht UMC+
+  url: https://www.mumc.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.mumc.nl/.well-known/security.txt
+
+- name: Nictiz
+  url: https://www.nictiz.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.nictiz.nl/.well-known/security.txt
+
+- name: DSW Zorgverzekeraar
+  url: https://www.dsw.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.dsw.nl/.well-known/security.txt
+
+- name: Gemeente Almere
+  url: https://www.almere.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.almere.nl/.well-known/security.txt
+
+- name: Gemeente Eindhoven
+  url: https://www.eindhoven.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.eindhoven.nl/.well-known/security.txt
+
+- name: RET
+  url: https://www.ret.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.ret.nl/.well-known/security.txt
+  comment: Rotterdam public transport operator.
+
+- name: Stedin
+  url: https://www.stedin.net
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.stedin.net/.well-known/security.txt
+
+- name: TenneT
+  url: https://www.tennet.eu
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.tennet.eu/.well-known/security.txt
+
+- name: NLnet Foundation
+  url: https://nlnet.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.nlnet.nl/.well-known/security.txt
+
+- name: Sunweb Group
+  url: https://www.sunweb.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.sunweb.nl/.well-known/security.txt

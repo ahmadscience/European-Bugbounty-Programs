@@ -1,0 +1,91 @@
+# European Union institutions, bodies and agencies. Field reference: CONTRIBUTING.md#fields
+
+- name: CERT-EU
+  url: https://cert.europa.eu
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://cert.europa.eu/coordinated-vulnerability-disclosure-policy
+  rewards: [hall-of-fame]
+  security_txt: https://cert.europa.eu/.well-known/security.txt
+  comment: Cybersecurity service for all EU institutions, bodies and agencies; accepts reports about Union entities and coordinates disclosure with vendors.
+
+- name: European Central Bank
+  url: https://www.ecb.europa.eu
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.ecb.europa.eu/services/using-our-site/responsible-disclosure/html/index.en.html
+  rewards: []
+  security_txt: https://www.ecb.europa.eu/.well-known/security.txt
+  comment: Also covers the ESRB and ECB Banking Supervision websites. No reward programme is currently run.
+
+- name: European Commission
+  url: https://commission.europa.eu
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://commission.europa.eu/legal-notice/vulnerability-disclosure-policy_en
+  rewards: []
+  comment: Covers ec.europa.eu, commission.europa.eu, ASN 42848 and software published by the Commission. Reporters may be named when an issue is disclosed.
+
+- name: European Commission
+  url: https://commission.europa.eu
+  unit: EU-FOSSA 2
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  status: closed
+  rewards: [money]
+  launched: 2019-01
+  source: https://commission.europa.eu/news-and-media/news/eu-fossa-bug-bounties-full-force-2019-04-05_en
+  source_name: European Commission
+  comment: Bounties on 15 open source projects used by EU institutions, run on Intigriti and HackerOne. The project ended in 2020.
+
+- name: European Commission
+  url: https://commission.europa.eu
+  unit: EC Open Source Programme Office
+  unit_url: https://interoperable-europe.ec.europa.eu/collection/ec-ospo
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  status: closed
+  rewards: [money]
+  launched: 2021-01
+  source: https://commission.europa.eu/news-and-media/news/european-commissions-open-source-programme-office-starts-bug-bounties-2022-01-19_en
+  source_name: European Commission
+  comment: Rounds in 2021 and 2022 on open source software used by public services, such as LibreOffice, Mastodon, Odoo, CryptPad and LEOS.
+
+- name: European Commission
+  url: https://commission.europa.eu
+  unit: EC Open Source Programme Office
+  unit_url: https://interoperable-europe.ec.europa.eu/collection/ec-ospo
+  platform: yeswehack
+  visibility: public
+  type: bug-bounty
+  status: closed
+  rewards: [money]
+  launched: 2025-12
+  source: https://www.jenkins.io/blog/2025/12/10/jenkins-bug-bounty-program-yeswehack-european-commission/
+  source_name: Jenkins
+  comment: Commission-funded bounties for open source projects such as Jenkins and OpenProject, both ended in 2026. The YesWeHack framework contract signed in 2025 runs four years, so new rounds may follow.
+
+- name: European External Action Service
+  url: https://www.eeas.europa.eu
+  platform: none
+  visibility: public
+  type: contact-only
+  status: unknown
+  rewards: []
+  security_txt: https://www.eeas.europa.eu/.well-known/security.txt
+  comment: The security.txt expired in April 2026.
+
+- name: European Union Agency for Cybersecurity
+  url: https://www.enisa.europa.eu
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.enisa.europa.eu/responsible-disclosure-policy
+  rewards: [hall-of-fame]
+  security_txt: https://www.enisa.europa.eu/.well-known/security.txt
+  comment: ENISA. It also runs the EU Vulnerability Database and is a CVE root and CNA for the EU CSIRTs network.

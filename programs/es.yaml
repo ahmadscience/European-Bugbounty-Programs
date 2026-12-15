@@ -1,0 +1,186 @@
+# Spain. Field reference: CONTRIBUTING.md#fields
+
+- name: Amadeus
+  url: https://amadeus.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://amadeus.com/.well-known/security.txt
+  comment: security.txt points to a VDP portal at vdp.amadeus.com, which blocked automated access on check.
+
+- name: Banco de España
+  url: https://www.bde.es
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.bde.es/wbe/en/punto-informacion/contenidos/csirt/divulgacion-coordinada-de-vulnerabilidades-cvd.html
+  rewards: []
+  security_txt: https://www.bde.es/.well-known/security.txt
+
+- name: BBVA
+  url: https://www.bbva.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://vdp.bbva.com
+  rewards: []
+  comment: Hosted on YesWeHack VDP infrastructure.
+
+- name: Cabify
+  url: https://cabify.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  status: paused
+  program_url: https://cabify.com/.well-known/bounty.txt
+  rewards: []
+  security_txt: https://cabify.com/.well-known/security.txt
+  comment: Paused from November 2026 until the end of Q1 2027 because of a flood of LLM-generated reports.
+
+- name: Delivery Hero
+  url: https://www.deliveryhero.com
+  unit: Glovo
+  unit_url: https://glovoapp.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  source: https://glovoapp.com/.well-known/security.txt
+  source_name: security.txt
+  comment: Glovo's security.txt lists a security contact and refers to Delivery Hero's group disclosure policy. It has no Expires field.
+
+- name: Excentia
+  url: https://www.excentia.es
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/excentia
+  rewards: [money]
+  comment: Atlassian Marketplace bug bounty covering its Jira apps.
+
+- name: Fotocasa
+  url: https://www.fotocasa.es
+  platform: none
+  visibility: private-known
+  type: bug-bounty
+  rewards: [money]
+  security_txt: https://www.fotocasa.es/.well-known/security.txt
+  source: https://www.fotocasa.es/es/security-vulnerability
+  source_name: Fotocasa
+  comment: Invite-only. Researchers who report via the security.txt contact may be invited.
+
+- name: Freepik Company
+  url: https://www.freepik.com
+  unit: Magnific
+  unit_url: https://magnific.ai
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://www.intigriti.com/programs/freepik/freepikcompany/detail
+  rewards: []
+
+- name: Iberdrola
+  url: https://www.iberdrola.com
+  platform: none
+  visibility: public
+  type: vdp
+  status: unknown
+  program_url: https://www.iberdrola.com/contact/responsible-disclosure-vulnerabilities
+  rewards: []
+  comment: Group vulnerability mailbox covering its subsidiaries. The page blocked automated access, so it was checked via search results only.
+
+- name: INCIBE
+  url: https://www.incibe.es
+  unit: INCIBE-CERT
+  unit_url: https://www.incibe.es/en/incibe-cert
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.incibe.es/en/incibe-cert/about-us/vulnerability-disclosure-policy
+  rewards: [hall-of-fame]
+  comment: National CSIRT and CVE CNA. Coordinates disclosure for third-party vulnerabilities.
+
+- name: Inditex
+  url: https://www.inditex.com
+  platform: hackerone
+  visibility: public
+  type: bug-bounty
+  program_url: https://hackerone.com/inditex
+  rewards: [money]
+
+- name: Jobandtalent
+  url: https://www.jobandtalent.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.jobandtalent.com/legal/vulnerability-disclosure-policy
+  rewards: []
+  security_txt: https://www.jobandtalent.com/.well-known/security.txt
+
+- name: Marketplace Expert SL
+  url: https://marketplace.atlassian.com/vendors/1210926
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/marketplaceexpert
+  rewards: [money]
+  comment: Madrid-based Atlassian Marketplace vendor, also known as Kintosoft. Covers its Jira apps.
+
+- name: PcComponentes
+  url: https://www.pccomponentes.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.pccomponentes.com/.well-known/security.txt
+
+- name: Salto Systems
+  url: https://saltosystems.com
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://www.intigriti.com/programs/saltosystems/saltovulnerabilitydisclosure/detail
+  rewards: []
+  comment: Scope includes group brands such as Danalock and Cognitec.
+
+- name: Telefónica
+  url: https://www.telefonica.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://vdp.digitalsec.telefonica.com
+  rewards: []
+  security_txt: https://www.telefonica.com/.well-known/security.txt
+  comment: Hosted on YesWeHack VDP infrastructure.
+
+- name: TravelPerk
+  url: https://www.travelperk.com
+  platform: intigriti
+  visibility: private-known
+  type: bug-bounty
+  status: unknown
+  rewards: []
+  source: https://www.travelperk.com/.well-known/security.txt
+  source_name: security.txt
+  comment: security.txt names an Intigriti program but expired on 2025-12-31.
+
+- name: Typeform
+  url: https://www.typeform.com
+  platform: hackerone
+  visibility: private-known
+  type: bug-bounty
+  status: unknown
+  rewards: []
+  source: https://help.typeform.com/hc/en-us/articles/360029314532-How-to-report-a-security-vulnerability-to-Typeform
+  source_name: Typeform Help Center
+  comment: Help page describes a HackerOne VDP and an invite-only bug bounty. The page blocked automated access, so it was checked via search results only.
+
+- name: Wallbox
+  url: https://wallbox.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://wallbox.com/.well-known/security-policy.html
+  rewards: [money]
+  security_txt: https://wallbox.com/.well-known/security.txt

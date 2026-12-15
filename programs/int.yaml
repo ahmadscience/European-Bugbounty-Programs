@@ -1,0 +1,143 @@
+# International organizations based in Europe. Field reference: CONTRIBUTING.md#fields
+
+- name: CERN
+  url: https://home.cern
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://security.web.cern.ch/home/en/cvd.shtml
+  rewards: [hall-of-fame]
+  security_txt: https://home.cern/.well-known/security.txt
+  comment: No financial rewards; moderate and high severity findings are listed on the kudos page.
+
+- name: EMBL
+  url: https://www.embl.org
+  unit: EMBL-EBI
+  unit_url: https://www.ebi.ac.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.ebi.ac.uk/security/
+  rewards: [hall-of-fame]
+  security_txt: https://www.ebi.ac.uk/.well-known/security.txt
+  comment: European Bioinformatics Institute, the EMBL site in Hinxton, UK. Reports also accepted via Open Bug Bounty.
+
+- name: EUROCONTROL
+  url: https://www.eurocontrol.int
+  platform: bugcrowd
+  visibility: public
+  type: vdp
+  program_url: https://bugcrowd.com/engagements/eurocontrol-vdpc
+  rewards: []
+  security_txt: https://www.eurocontrol.int/.well-known/security.txt
+  launched: 2026-02
+
+- name: European Southern Observatory
+  url: https://www.eso.org
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://eso.org/.well-known/security.txt
+
+- name: European Space Agency
+  url: https://www.esa.int
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://www.intigriti.com/programs/europeanspaceagency/europeanspaceagencyvdp/detail
+  rewards: []
+
+- name: International Committee of the Red Cross
+  url: https://www.icrc.org
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.icrc.org/
+  rewards: []
+  security_txt: https://www.icrc.org/.well-known/security.txt
+  comment: Reports go through a YesWeHack-hosted VDP; the policy is also published as a PDF on the ICRC shop.
+
+- name: International Federation of Red Cross and Red Crescent Societies
+  url: https://www.ifrc.org
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.ifrc.org/.well-known/security.txt
+
+- name: International Labour Organization
+  url: https://www.ilo.org
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.ilo.org/.well-known/security.txt
+  rewards: []
+  comment: The disclosure rules are written into the security.txt, which lacks an Expires field. No bug bounty.
+
+- name: ITER Organization
+  url: https://www.iter.org
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.iter.org/vulnerability-report
+  rewards: []
+  comment: Reports are pro bono. The security.txt at iter.org/security.txt expired in October 2025.
+
+- name: Nordic Investment Bank
+  url: https://www.nib.int
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.nib.int/.well-known/security.txt
+
+- name: Permanent Court of Arbitration
+  url: https://pca-cpa.org
+  platform: none
+  visibility: public
+  type: contact-only
+  status: unknown
+  rewards: []
+  security_txt: https://pca-cpa.org/.well-known/security.txt
+  comment: The security.txt expired in May 2026. It states there is no bug bounty.
+
+- name: RIPE NCC
+  url: https://www.ripe.net
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.intigriti.com/programs/ripencc/ripencc/detail
+  rewards: [money, hall-of-fame]
+  security_txt: https://www.ripe.net/.well-known/security.txt
+  comment: Regional Internet Registry, legally an association under Dutch law in Amsterdam.
+
+- name: RIPE NCC
+  url: https://www.ripe.net
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.ripe.net/about-us/support/contact/responsible-disclosure-policy/
+  rewards: []
+  security_txt: https://www.ripe.net/.well-known/security.txt
+  comment: Direct reports by email without a bounty; reporters may be credited in published reports.
+
+- name: UNOPS
+  url: https://www.unops.org
+  platform: none
+  visibility: public
+  type: contact-only
+  status: unknown
+  rewards: []
+  source: https://unops.org/.well-known/security.txt
+  source_name: security.txt
+  comment: UN Office for Project Services, Copenhagen. Its security.txt only points to a general contact form and lacks an Expires field.
+
+- name: World Health Organization
+  url: https://www.who.int
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.who.int/about/cybersecurity/vulnerability-hall-of-fame
+  rewards: [hall-of-fame]
+  comment: Reports go to a dedicated WHO mailbox; verified reporters are listed on the ethical hacker list.

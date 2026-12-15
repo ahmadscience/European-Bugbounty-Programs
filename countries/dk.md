@@ -1,0 +1,59 @@
+# 🇩🇰 Denmark
+
+Generated from [`programs/dk.yaml`](../programs/dk.yaml). Do not edit this page by hand. Check the organization's current terms before testing: neither this list nor a `security.txt` grants permission to test.
+
+[← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
+
+**30 named entries** · 25 active · 5 uncertain · 0 paused
+
+💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
+
+## Disclosure policies
+
+Published rules for reporting vulnerabilities (VDP and responsible disclosure).
+
+|Organization|Reporting|Rewards|Notes and source|
+|---|---|---|---|
+|[Danske Bank](https://danskebank.com)|[Policy](https://danskebank.com/responsible-disclosure)|–|No monetary rewards, discounts or other compensation.|
+|[DFDS](https://www.dfds.com)|[Policy](https://www.dfds.com/en/legal/responsible-disclosure-policy)|–|No monetary rewards.|
+|[IT University of Copenhagen](https://www.itu.dk)|[Policy](https://www.itu.dk/.well-known/security-policy.txt)<br>[security.txt](https://itu.dk/.well-known/security.txt)|–|No bug bounty.|
+|[LEGO](https://www.lego.com) <span title="Uncertain status">⚠️</span>|[Policy](https://www.lego.com/en-us/legal/notices-and-policies/responsible-disclosure-policy)|–|Policy found via search on lego.com, but the page blocked automated access in December 2026.|
+|[Netcompany](https://www.netcompany.com)|[Policy](https://www.netcompany.com/responsible-disclosure)<br>[security.txt](https://netcompany.com/.well-known/security.txt)|–|No bug bounty or hall of fame.|
+|[Novo Nordisk](https://www.novonordisk.com)|[Policy](https://www.novonordisk.com/contact-us/report-a-security-vulnerability.html)|–|–|
+|[Pleo](https://www.pleo.io)|[Policy](https://www.pleo.io/en/vulnerability-disclosure-policy)<br>[security.txt](https://www.pleo.io/.well-known/security.txt)|–|–|
+|[Punktum dk](https://punktum.dk)|[Policy](https://punktum.dk/en/societal-responsibility/a-secure-dk/security-in-punktum-dk/responsible-disclosure-of-security-vulnerabilities)<br>[security.txt](https://punktum.dk/.well-known/security.txt)|–|Registry for the .dk domain, formerly DK Hostmaster.|
+|[Saxo Bank](https://www.home.saxo)|[Policy](https://www.home.saxo/legal/vulnerability-disclosure-policy/vulnerability-disclosure-policy)<br>[security.txt](https://www.home.saxo/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|–|
+|[Tryg](https://tryg.com)|[Policy](https://tryg.com/en/responsible-disclosure/)<br>[security.txt](https://tryg.dk/.well-known/security.txt)|–|–|
+|[Ørsted](https://orsted.com) <span title="Uncertain status">⚠️</span>|[Policy](https://orsted.com/.well-known/vulnerability-disclosure-policy.html)|–|Policy found via search on orsted.com, but the page blocked automated access in December 2026.|
+
+## Contact only
+
+Only a reporting channel is documented, such as a `security.txt`.
+
+|Organization|Reporting|Rewards|Notes and source|
+|---|---|---|---|
+|[A.P. Moller - Maersk](https://www.maersk.com) <span title="Uncertain status">⚠️</span>|[security.txt](https://www.maersk.com/.well-known/security.txt)|–|security.txt expired in June 2026.|
+|[Aarhus University](https://au.dk)|[security.txt](https://au.dk/.well-known/security.txt)|–|–|
+|[Arbejdernes Landsbank](https://www.al-bank.dk) <span title="Uncertain status">⚠️</span>|[security.txt](https://www.al-bank.dk/.well-known/security.txt)|–|security.txt expired in December 2025 and its policy link redirects to the home page.|
+|[ATP](https://www.atp.dk)|[security.txt](https://www.atp.dk/.well-known/security.txt)|–|–|
+|[Bang & Olufsen](https://www.bang-olufsen.com)|[security.txt](https://www.bang-olufsen.com/.well-known/security.txt)|–|security.txt has no Expires field.|
+|[Bankdata](https://www.bankdata.dk)|[security.txt](https://www.bankdata.dk/.well-known/security.txt)|–|–|
+|[Danske Spil](https://danskespil.dk) <span title="Uncertain status">⚠️</span>|[security.txt](https://danskespil.dk/.well-known/security.txt)|–|security.txt expired on 1 December 2026.|
+|[DR](https://www.dr.dk)|[security.txt](https://www.dr.dk/.well-known/security.txt)|–|Danish public broadcaster.|
+|[DSB](https://www.dsb.dk)|[security.txt](https://www.dsb.dk/.well-known/security.txt)|–|The policy page linked from security.txt returned 404 in December 2026.|
+|[JYSK](https://www.jysk.com)|[security.txt](https://www.jysk.com/.well-known/security.txt)|–|–|
+|[Københavns Kommune](https://www.kk.dk)|[security.txt](https://www.kk.dk/.well-known/security.txt)|–|City of Copenhagen.|
+|[Norlys](https://norlys.dk)|[security.txt](https://norlys.dk/.well-known/security.txt)|–|–|
+|[Nykredit](https://www.nykredit.dk)|[security.txt](https://www.nykredit.dk/.well-known/security.txt)|–|–|
+|[one.com](https://www.one.com)|[security.txt](https://www.one.com/.well-known/security.txt)|–|–|
+|[Simply.com](https://www.simply.com)|[security.txt](https://www.simply.com/.well-known/security.txt)|–|–|
+|[Too Good To Go](https://www.toogoodtogo.com)|[security.txt](https://www.toogoodtogo.com/.well-known/security.txt)|–|security.txt has no Expires field.|
+|[Trustpilot](https://www.trustpilot.com)|[security.txt](https://www.trustpilot.com/.well-known/security.txt)|–|–|
+|[TV 2 Danmark](https://tv2.dk)|[security.txt](https://tv2.dk/.well-known/security.txt)|–|The policy PDF linked from security.txt now redirects to the corporate home page.|
+|[Vestas](https://www.vestas.com)|[security.txt](https://www.vestas.com/.well-known/security.txt)|–|security.txt has no Expires field.|
+
+## Hall of Fame
+
+These programs may credit researchers publicly. Terms vary.
+
+- [Saxo Bank](https://www.home.saxo/legal/vulnerability-disclosure-policy/vulnerability-disclosure-policy)

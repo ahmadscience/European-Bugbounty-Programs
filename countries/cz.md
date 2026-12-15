@@ -1,0 +1,67 @@
+# 🇨🇿 Czechia
+
+Generated from [`programs/cz.yaml`](../programs/cz.yaml). Do not edit this page by hand. Check the organization's current terms before testing: neither this list nor a `security.txt` grants permission to test.
+
+[← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
+
+**29 named entries** · 27 active · 1 uncertain · 1 paused
+
+💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
+
+## Public bug bounties
+
+Active programs with cash rewards · **8**
+
+|Organization|Reporting|Rewards|Notes and source|
+|---|---|---|---|
+|[Active24](https://www.active24.cz)|[Policy](https://faq.active24.com/cz/933388-Hl%C3%A1%C5%A1en%C3%AD-bezpe%C4%8Dnostn%C3%ADch-zranitelnost%C3%AD)<br>[security.txt](https://active24.cz/.well-known/security.txt)|<span title="Money">💰</span>|Promises a financial reward for vulnerabilities rated serious.|
+|[Apify](https://apify.com)|[Policy](https://docs.apify.com/security/vulnerability-disclosure)<br>[security.txt](https://apify.com/.well-known/security.txt)|<span title="Money">💰</span>|Calls itself a VDP, not a bug bounty. Rewards for high or critical findings are at Apify's discretion.|
+|[CoinMate](https://coinmate.io)|[HackerOne](https://hackerone.com/coinmate)<br>[security.txt](https://coinmate.io/.well-known/security.txt)|<span title="Money">💰</span>|–|
+|[Deutsche Telekom](https://www.telekom.com) - [T-Mobile Czech Republic](https://www.t-mobile.cz)|[Policy](https://www.t-mobile.cz/bug-bounty)|<span title="Money">💰</span>|Covers www.t-mobile.cz and muj.t-mobile.cz. The security.txt has no Expires field.<br>[security.txt](https://t-mobile.cz/.well-known/security.txt)|
+|[Kiwi.com](https://www.kiwi.com)|[HackerOne](https://hackerone.com/kiwicom)|<span title="Money">💰</span> <span title="Swag">👕</span>|[Kiwi.com](https://www.kiwi.com/us/pages/security)|
+|[SatoshiLabs](https://satoshilabs.com) - [Trezor](https://trezor.io)|[Policy](https://trezor.io/security)|<span title="Money">💰</span>|Rewards up to 100,000 USD for critical issues. The security.txt has no Expires field.<br>[security.txt](https://trezor.io/.well-known/security.txt)|
+|[Seznam.cz](https://www.seznam.cz)|[Policy](https://www.seznam.cz/.well-known/security-policy.html)<br>[security.txt](https://seznam.cz/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Rewards for high or critical issues. The hall of fame lists rewards paid in CZK.|
+|[Sykora IT](https://www.sykorait.com)|[Bugcrowd](https://bugcrowd.com/engagements/sykora-it-market)|<span title="Money">💰</span>|Atlassian Marketplace app vendor.|
+|[Volkswagen Group](https://www.volkswagen-group.com) - [Škoda Auto](https://www.skoda-auto.com) <span title="Paused">⏸️</span>|[Intigriti](https://app.intigriti.com/programs/skodaauto/skodaautoprivatebugbountyprogram/detail)|<span title="Money">💰</span>|Run by Škoda Auto for the MyŠkoda app. Intigriti lists it as suspended.|
+
+## Disclosure policies
+
+Published rules for reporting vulnerabilities (VDP and responsible disclosure).
+
+|Organization|Reporting|Rewards|Notes and source|
+|---|---|---|---|
+|[CESNET](https://www.cesnet.cz)|[Policy](https://csirt.cesnet.cz/en/vulnerability_report)|–|National research and education network. The security.txt has no Expires field.<br>[security.txt](https://cesnet.cz/.well-known/security.txt)|
+|[Masaryk University](https://www.muni.cz)|[Policy](https://security.muni.cz/en/responsible_disclosure)<br>[security.txt](https://www.muni.cz/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|–|
+|[Notino](https://www.notino.cz) <span title="Uncertain status">⚠️</span>|[Policy](https://www.notino.com/acknowledgements/)<br>[security.txt](https://notino.cz/.well-known/security.txt)|<span title="Hall of Fame">🏆</span> ?|The security.txt expired in April 2025. Its bug bounty policy URL now redirects to an acknowledgements page.|
+|[NÚKIB](https://nukib.gov.cz)|[Policy](https://nukib.gov.cz/cs/kontakty/cvd-politika/)|<span title="Hall of Fame">🏆</span>|Covers nukib.gov.cz. The government CERT at NÚKIB is also the national CVD coordinator.|
+|[Raiffeisen Bank International](https://www.rbinternational.com) - [Raiffeisenbank](https://www.rb.cz)|[Policy](https://www.rb.cz/cvd-policy)<br>[security.txt](https://rb.cz/.well-known/security.txt)|–|No financial rewards. High and critical findings get personal recognition.|
+
+## Contact only
+
+Only a reporting channel is documented, such as a `security.txt`.
+
+|Organization|Reporting|Rewards|Notes and source|
+|---|---|---|---|
+|[Charles University](https://cuni.cz)|[Contact](https://csirt.cuni.cz/en/incident_reporting)<br>[security.txt](https://cuni.cz/.well-known/security.txt)|–|CSIRT-CUNI publishes an acknowledgements page.|
+|[Comgate](https://www.comgate.cz)|[security.txt](https://comgate.cz/.well-known/security.txt)|–|–|
+|[CSIRT.CZ](https://csirt.cz)|–|–|National CSIRT operated by CZ.NIC. The security.txt has no Expires field.<br>[security.txt](https://csirt.cz/.well-known/security.txt)|
+|[CZ.NIC](https://www.nic.cz)|[security.txt](https://nic.cz/.well-known/security.txt)|–|–|
+|[Erste Group](https://www.erstegroup.com) - [Česká spořitelna](https://www.csas.cz)|[security.txt](https://csas.cz/.well-known/security.txt)|–|–|
+|[KBC Group](https://www.kbc.com) - [ČSOB](https://www.csob.cz)|–|–|The security.txt has no Expires field.<br>[security.txt](https://csob.cz/.well-known/security.txt)|
+|[O2 Czech Republic](https://www.o2.cz)|[security.txt](https://o2.cz/.well-known/security.txt)|–|The security.txt contact is the web agency Etnetera.|
+|[Portál veřejné správy](https://gov.cz)|[security.txt](https://gov.cz/.well-known/security.txt)|–|–|
+|[Rohlik](https://www.rohlik.cz)|–|–|The security.txt has no Expires field.<br>[security.txt](https://rohlik.cz/.well-known/security.txt)|
+|[Rossum](https://rossum.ai)|[security.txt](https://rossum.ai/.well-known/security.txt)|–|–|
+|[Shoptet](https://www.shoptet.cz)|[security.txt](https://shoptet.cz/.well-known/security.txt)|–|–|
+|[Société Générale](https://www.societegenerale.com) - [Komerční banka](https://www.kb.cz)|[security.txt](https://kb.cz/.well-known/security.txt)|–|–|
+|[WEDOS](https://www.wedos.cz)|[security.txt](https://wedos.cz/.well-known/security.txt)|–|The policy and hall of fame URLs in the security.txt return 404.|
+|[Česká televize](https://www.ceskatelevize.cz)|[security.txt](https://ceskatelevize.cz/.well-known/security.txt)|–|–|
+|[ČSFD](https://www.csfd.cz)|–|–|The security.txt points to a developer page that is behind a bot check. It has no Expires field.<br>[security.txt](https://csfd.cz/.well-known/security.txt)|
+
+## Hall of Fame
+
+These programs may credit researchers publicly. Terms vary.
+
+- [Masaryk University](https://security.muni.cz/en/responsible_disclosure)
+- [NÚKIB](https://nukib.gov.cz/cs/kontakty/cvd-politika/)
+- [Seznam.cz](https://www.seznam.cz/.well-known/security-policy.html)

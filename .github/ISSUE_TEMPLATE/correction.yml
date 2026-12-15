@@ -1,0 +1,30 @@
+name: Correction
+description: Something in the list is wrong, outdated or closed.
+title: "Correction: "
+labels: [correction]
+body:
+  - type: input
+    id: company
+    attributes:
+      label: Organization and country
+    validations:
+      required: true
+  - type: dropdown
+    id: problem
+    attributes:
+      label: What's wrong?
+      options:
+        - The program is closed
+        - Dead or wrong link
+        - Wrong type, reward or platform
+        - Wrong country
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details and source
+      description: What should it say instead, and how do you know?
+    validations:
+      required: true

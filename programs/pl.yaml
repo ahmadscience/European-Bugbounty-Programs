@@ -1,0 +1,327 @@
+# Poland. Field reference: CONTRIBUTING.md#fields
+
+- name: Allegro
+  url: https://allegro.pl
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  program_url: https://app.intigriti.com/programs/allegro/allegrobugbounty/detail
+  rewards: [money]
+  source: https://allegro.pl/.well-known/security.txt
+  source_name: security.txt
+  comment: Covers allegro.pl, allegro.cz and allegro.sk. The security.txt has no Expires field.
+
+- name: Almarise
+  url: https://almarise.com
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/almarise-market
+  rewards: [money]
+  comment: Atlassian Marketplace app vendor.
+
+- name: AppLiger
+  url: https://appliger.com
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/appliger
+  rewards: [money]
+  comment: Atlassian Marketplace app vendor.
+
+- name: Appsvio
+  url: https://appsvio.com
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/appsvio
+  rewards: [money]
+  comment: Atlassian Marketplace app vendor.
+
+- name: Brainly
+  url: https://brainly.com
+  platform: none
+  visibility: public
+  type: rdp
+  status: unknown
+  program_url: https://brainly.com/responsible-disclosure-program
+  rewards: []
+  security_txt: https://brainly.com/.well-known/security.txt
+  comment: The security.txt points to this policy, but the page blocks automated requests, so its terms are unverified.
+
+- name: CD Projekt
+  url: https://www.cdprojekt.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  source: https://cdprojekt.com/.well-known/security.txt
+  source_name: security.txt
+  comment: Reports go through a web form. The security.txt has no Expires field.
+
+- name: CD Projekt
+  url: https://www.cdprojekt.com
+  unit: GOG
+  unit_url: https://www.gog.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  source: https://gog.com/.well-known/security.txt
+  source_name: security.txt
+  comment: The security.txt has no Expires field.
+
+- name: Ceneo
+  url: https://www.ceneo.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  status: unknown
+  rewards: []
+  security_txt: https://ceneo.pl/.well-known/security.txt
+  comment: The security.txt expired in January 2023.
+
+- name: Centralny Ośrodek Informatyki
+  url: https://www.gov.pl/web/coi
+  unit: Portal gov.pl
+  unit_url: https://www.gov.pl
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://hack.cert.pl/programs/centralny-osrodek-informatyki/portal-www-gov-pl/editions/1/
+  rewards: [money]
+  launched: 2026-11
+  comment: Run in monthly editions on CERT Polska's hack.cert.pl platform. Rewards up to 20,000 PLN.
+
+- name: CERT Polska
+  url: https://cert.pl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://cert.pl/en/cvd/
+  rewards: []
+  security_txt: https://cert.pl/.well-known/security.txt
+  comment: National CVD coordinator. The policy also routes reports to CSIRT GOV and CSIRT MON where they are responsible.
+
+- name: CERT Polska
+  url: https://cert.pl
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://hack.cert.pl/programs/cert-polska/bug-bounty-cert-polska/editions/2/
+  rewards: [money]
+  security_txt: https://cert.pl/.well-known/security.txt
+  launched: 2026-11
+  comment: Run in monthly editions on CERT Polska's own hack.cert.pl platform, which also hosts programs of other public bodies. Rewards up to 20,000 PLN.
+
+- name: Deviniti
+  url: https://deviniti.com
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/deviniti
+  rewards: [money]
+  comment: Atlassian Marketplace app vendor.
+
+- name: Docplanner
+  url: https://www.docplanner.com
+  unit: ZnanyLekarz
+  unit_url: https://www.znanylekarz.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  source: https://znanylekarz.pl/.well-known/security.txt
+  source_name: security.txt
+  comment: The security.txt has no Expires field.
+
+- name: Empik
+  url: https://www.empik.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  source: https://empik.com/.well-known/security.txt
+  source_name: security.txt
+  comment: The security.txt has no Expires field.
+
+- name: Gmina Władysławowo
+  url: https://wladyslawowo.pl
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://hack.cert.pl/programs/cciod-wladyslawowo/gmina-wladyslawowo/editions/2/
+  rewards: [money]
+  launched: 2026-11
+  comment: Municipality program run by CCIOD Władysławowo in monthly editions on CERT Polska's hack.cert.pl platform.
+
+- name: HeroCoders
+  url: https://herocoders.com
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/herocoders
+  rewards: [money]
+  comment: Atlassian Marketplace app vendor.
+
+- name: home.pl
+  url: https://home.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://home.pl/.well-known/security.txt
+
+- name: IAI
+  url: https://www.idosell.com
+  unit: IdoSell
+  unit_url: https://www.idosell.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://idosell.com/.well-known/security.txt
+
+- name: InPost
+  url: https://inpost.pl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://vdp.inpost.pl/p/Policy?lang=en-gb
+  rewards: []
+  security_txt: https://inpost.pl/.well-known/security.txt
+  comment: Self-hosted VDP portal. Reward terms could not be read, as the portal needs JavaScript.
+
+- name: Magic Apps
+  url: https://magicapps.io
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/magic-apps
+  rewards: [money]
+  comment: Atlassian Marketplace app vendor.
+
+- name: mBank
+  url: https://www.mbank.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  program_url: https://www.mbank.pl/bezpieczenstwo/cert/
+  rewards: []
+  source: https://mbank.pl/.well-known/security.txt
+  source_name: security.txt
+  comment: CERT mBank accepts reports of vulnerabilities. The security.txt has no Expires field.
+
+- name: Ministerstwo Cyfryzacji
+  url: https://www.gov.pl/web/cyfryzacja
+  unit: mSzyfr
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://hack.cert.pl/programs/mszyfr/mszyfr/editions/2/
+  rewards: [money]
+  launched: 2026-11
+  comment: Government messenger built with NASK. Run in monthly editions on CERT Polska's hack.cert.pl platform.
+
+- name: NASK
+  url: https://nask.pl
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://hack.cert.pl/programs/nask-pib/nask/editions/2/
+  rewards: [money]
+  security_txt: https://nask.pl/.well-known/security.txt
+  launched: 2026-11
+  comment: Run in monthly editions on CERT Polska's hack.cert.pl platform. Rewards up to 20,000 PLN.
+
+- name: Onet
+  url: https://www.onet.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  source: https://www.onet.pl/.well-known/security.txt
+  source_name: security.txt
+  comment: Contact is Ringier Axel Springer Polska. The security.txt has no Expires field.
+
+- name: PKO Bank Polski
+  url: https://www.pkobp.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  program_url: https://www.pkobp.pl/en/cert
+  rewards: []
+  comment: CERT PKO BP publishes an incident reporting address.
+
+- name: Release Management
+  url: https://www.releasemanagement.app
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/releasemanagement
+  rewards: [money]
+  comment: Atlassian Marketplace app vendor Y2 ENGR.
+
+- name: SaaSJet
+  url: https://saasjet.com
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/saasjet
+  rewards: [money]
+  comment: Atlassian Marketplace app vendor.
+
+- name: Shoper
+  url: https://www.shoper.pl
+  platform: none
+  visibility: public
+  type: bug-bounty
+  status: unknown
+  program_url: https://www.shoper.pl/bug-bounty/
+  rewards: []
+  comment: The page blocks automated requests. It is known only from a search result on shoper.pl, so its reward terms are unverified.
+
+- name: SolDevelo
+  url: https://www.soldevelo.com
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/soldevelo
+  rewards: [money]
+  comment: Atlassian Marketplace app vendor.
+
+- name: Terg
+  url: https://www.mediaexpert.pl
+  unit: Media Expert
+  unit_url: https://www.mediaexpert.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://mediaexpert.pl/.well-known/security.txt
+
+- name: Wirtualna Polska
+  url: https://www.wp.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://wp.pl/.well-known/security.txt
+
+- name: Xopero Software
+  url: https://xopero.com
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/xopero-software-marketplace
+  rewards: [money]
+  comment: Atlassian Marketplace apps.
+
+- name: Żabka Group
+  url: https://zabkagroup.com
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://app.intigriti.com/programs/zabkapolska/zabkagroup-vdp/detail
+  rewards: []
+  security_txt: https://zabka.pl/.well-known/security.txt

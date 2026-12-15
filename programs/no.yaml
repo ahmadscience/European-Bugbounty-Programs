@@ -1,0 +1,981 @@
+# Norway. Field reference: CONTRIBUTING.md#fields
+# Imported from https://github.com/ahmadscience/norwegian-bug-bounty-disclosure-programs (CC BY 4.0).
+
+- name: Ardoq
+  url: https://ardoq.com
+  platform: hackerone
+  visibility: private-known
+  type: bug-bounty
+  rewards: [money]
+  launched: <= 2022
+  source: https://www.ardoq.com/blog/bug-bounty-hackerone
+  source_name: Ardoq
+
+- name: Firi
+  url: https://firi.com
+  platform: hackerone
+  visibility: private-known
+  type: bug-bounty
+  program_url: https://hackerone.com/firi_as
+  rewards: [money]
+  security_txt: https://firi.com/.well-known/security.txt
+  launched: 2024-10
+  source: https://firi.com/.well-known/security.txt
+  source_name: security.txt
+
+- name: Horde
+  url: https://horde.no
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://horde.no/responsible-disclosure/
+  rewards: [hall-of-fame]
+  security_txt: https://horde.no/.well-known/security.txt
+
+- name: Jobreg
+  url: https://jobreg.no
+  platform: none
+  visibility: public
+  type: rdp
+  status: unknown
+  program_url: https://www.jobreg.no/security.php?lang=en
+  rewards: [hall-of-fame]
+  comment: A published policy was found, but the page timed out on recheck.
+
+- name: Kahoot
+  url: https://kahoot.com
+  platform: intigriti
+  visibility: private-known
+  type: bug-bounty
+  rewards: []
+  security_txt: https://kahoot.com/.well-known/security.txt
+  source: https://trust.kahoot.com/higher-education-enterprise-customers/
+  source_name: Kahoot! Trust Center
+  comment: Kahoot confirms the program. Access and reward terms are unpublished on this page.
+
+- name: Kahoot
+  url: https://kahoot.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://kahoot.com/disclosure-policy.txt
+  rewards: []
+  security_txt: https://kahoot.com/.well-known/security.txt
+
+- name: Kahoot
+  url: https://kahoot.com
+  unit: Motimate
+  unit_url: https://motimateapp.com
+  platform: intigriti
+  visibility: private-known
+  type: bug-bounty
+  rewards: [money]
+  security_txt: https://motimateapp.com/.well-known/security.txt
+  source: https://business.facebook.com/motimateapp/photos/a.1702293843419477/3049907031991478/
+  source_name: Facebook
+
+- name: Morgenbladet
+  url: https://morgenbladet.no
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.morgenbladet.no/kontakt-oss
+  rewards: []
+  comment: See “Sikkerhetsfeil og bug bounty”. Rewards depend on severity and report detail.
+
+- name: NBX
+  url: https://nbx.com
+  platform: openbugbounty
+  visibility: public
+  type: bug-bounty
+  program_url: https://openbugbounty.org/bugbounty/nbxsec/
+  rewards: [money, hall-of-fame]
+  security_txt: https://app.nbx.com/.well-known/security.txt
+  source: https://nbx.com/en/security
+  source_name: NBX
+  comment: Rewards are paid in bitcoin.
+
+- name: NRK
+  url: https://nrk.no
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://info.nrk.no/responsible-disclosure-policy/
+  rewards: [hall-of-fame]
+  security_txt: https://nrk.no/.well-known/security.txt
+
+- name: Oda
+  url: https://oda.com
+  platform: yeswehack
+  visibility: private-known
+  type: bug-bounty
+  rewards: [money]
+  security_txt: https://oda.com/.well-known/security.txt
+  launched: 2022-04
+  source: https://oda.com/.well-known/security.txt
+  source_name: security.txt
+
+- name: Schibsted
+  url: https://schibsted.com
+  platform: bugcrowd
+  visibility: private-known
+  type: bug-bounty
+  rewards: [money]
+  security_txt: https://schibsted.com/.well-known/security.txt
+  source: https://vg.no/.well-known/security.txt
+  source_name: security.txt
+  comment: Covers several Schibsted brands, incl. Aftenposten and VG.
+
+- name: Signicat
+  url: https://www.signicat.com
+  platform: intigriti
+  visibility: private-known
+  type: bug-bounty
+  rewards: [money]
+  security_txt: https://www.signicat.com/.well-known/security.txt
+  source: https://app.intigriti.com/programs/signicat/signicatresponsibledisclosure/detail
+  source_name: Intigriti
+
+- name: Signicat
+  url: https://www.signicat.com
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://app.intigriti.com/programs/signicat/signicatresponsibledisclosure/detail
+  rewards: [hall-of-fame]
+  security_txt: https://www.signicat.com/.well-known/security.txt
+
+- name: Sparebank 1
+  url: https://www.sparebank1.no
+  platform: intigriti
+  visibility: private-known
+  type: bug-bounty
+  rewards: [money]
+  security_txt: https://www.sparebank1.no/.well-known/security.txt
+  launched: 2021-11
+  source: https://www.kode24.no/artikkel/slik-blir-du-dusorjeger-for-sparebank-1/76160552
+  source_name: kode24
+
+- name: Storebrand
+  url: https://www.storebrand.no
+  platform: intigriti
+  visibility: private-known
+  type: bug-bounty
+  rewards: [money]
+  security_txt: https://www.storebrand.no/.well-known/security.txt
+  launched: 2025-02
+  source: https://www.bankshift.no/teknologi/storebrand-apne-om-angrep-i-egne-systemer-noen-hadde-tatt-over-koden-som-andre-hadde-laget/457471
+  source_name: BankShift
+
+- name: Storebrand
+  url: https://www.storebrand.no
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://app.intigriti.com/programs/spp-storebrand/storebrand-rd/detail
+  rewards: []
+  security_txt: https://www.storebrand.no/.well-known/security.txt
+  launched: 2026-01
+
+- name: Vend
+  url: https://vend.com
+  unit: FINN.no
+  unit_url: https://finn.no
+  platform: hackerone
+  visibility: private-known
+  type: bug-bounty
+  rewards: [money]
+  security_txt: https://finn.no/.well-known/security.txt
+  launched: 2019-09
+  source: https://medium.com/finn-no/one-year-with-a-private-bug-bounty-program-f928a57ad026
+  source_name: Medium
+  comment: Formerly part of Schibsted/Adevinta, now a separate company.
+
+- name: Vipps
+  url: https://vipps.no
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://vipps.no/sikkerhet/responsible-disclosure-policy/
+  rewards: [hall-of-fame]
+  security_txt: https://vipps.no/.well-known/security.txt
+
+- name: Visma
+  url: https://visma.no
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  program_url: https://app.intigriti.com/researcher/programs/visma/visma
+  rewards: [money]
+  source: https://www.visma.com/trust-centre/responsible-disclosure
+  source_name: Visma
+
+- name: Visma
+  url: https://visma.no
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://app.intigriti.com/researcher/programs/visma/VismaResponsibleDisclosure
+  rewards: [swag, hall-of-fame]
+  source: https://www.visma.com/trust-centre/responsible-disclosure
+  source_name: Visma
+
+- name: BankID Norge
+  url: https://www.bankid.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: [hall-of-fame]
+  security_txt: https://bankid.no/.well-known/security.txt
+  comment: No dedicated policy page found, only security.txt.
+
+- name: Cognite
+  url: https://www.cognite.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://docs.cognite.com/cdf/trust/vulnerability-disclosure-policy
+  rewards: []
+  security_txt: https://www.cognite.com/.well-known/security.txt
+
+- name: Digdir
+  url: https://www.digdir.no
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.digdir.no/digdir/responsible-disclosure-policy/6386
+  rewards: [hall-of-fame]
+  security_txt: https://www.digdir.no/.well-known/security.txt
+
+- name: Equinor
+  url: https://www.equinor.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.equinor.com/about-us/csirt
+  rewards: []
+  security_txt: https://www.equinor.com/.well-known/security.txt
+
+- name: Euronext Securities Oslo
+  url: https://www.euronext.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.euronext.com/en/post-trade/euronext-securities/oslo/about-us/vulnerability-reporting
+  rewards: []
+  comment: Formerly Verdipapirsentralen, abbreviated VPS.
+
+- name: Gjensidige
+  url: https://www.gjensidige.no
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://hackerone.com/gjensidige
+  rewards: [hall-of-fame]
+  security_txt: https://www.gjensidige.no/.well-known/security.txt
+
+- name: Kongsberg Gruppen
+  url: https://www.kongsberg.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.kongsberg.com/.well-known/security.txt
+  comment: Contact provided as plain text.
+
+- name: Nordea
+  url: https://www.nordea.com
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://hackerone.com/nordea
+  rewards: [hall-of-fame]
+  comment: Nordic group, also covers Norwegian operations.
+
+- name: Norsk Helsenett
+  url: https://www.nhn.no
+  unit: Helsenorge
+  unit_url: https://www.helsenorge.no
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.nhn.no/.well-known/vulnerability-disclosure.html
+  rewards: [hall-of-fame]
+  security_txt: https://www.nhn.no/.well-known/security.txt
+
+- name: Norsk Hydro
+  url: https://www.hydro.com
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://hackerone.com/norskhydroasa
+  rewards: [hall-of-fame]
+
+- name: NorgesGruppen
+  url: https://www.norgesgruppen.no
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.norgesgruppen.no/cybersikkerhet/
+  rewards: []
+
+- name: Northern.tech
+  url: https://northern.tech
+  platform: hackerone
+  visibility: private-known
+  type: bug-bounty
+  program_url: https://hackerone.com/northerntechhq
+  rewards: [money]
+  security_txt: https://northern.tech/security.txt
+  launched: 2021
+  source: https://northern.tech/blog/
+  source_name: Northern.tech
+
+- name: NBIM
+  url: https://www.nbim.no
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.nbim.no/en/responsible-disclosure-policy/
+  rewards: [hall-of-fame]
+  security_txt: https://www.nbim.no/.well-known/security.txt
+  comment: Manages the Government Pension Fund Global, known as the Oil Fund.
+
+- name: Infront
+  url: https://oslomarketsolutions.no
+  unit: Oslo Market Solutions
+  platform: none
+  visibility: public
+  type: rdp
+  status: unknown
+  program_url: https://oslomarketsolutions.no/en/responsibledisclosure/
+  rewards: []
+  comment: An expired TLS certificate prevented verification of the policy page.
+
+- name: Opera Software
+  url: https://www.opera.com
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/opera
+  rewards: [money]
+  security_txt: https://opera.com/.well-known/security.txt
+  launched: <= 2018
+  source: https://security.opera.com/en/bug-bounty/
+  source_name: Opera
+
+- name: PostNord
+  url: https://www.postnord.com
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.postnord.com/
+  rewards: [hall-of-fame]
+  security_txt: https://www.postnord.com/.well-known/security.txt
+
+- name: Promon
+  url: https://promon.io
+  platform: none
+  visibility: private-known
+  type: bug-bounty
+  program_url: https://trust.promon.io/
+  rewards: [money, hall-of-fame]
+  security_txt: https://promon.io/.well-known/security.txt
+  comment: Reward terms not public.
+
+- name: SAS
+  url: https://www.flysas.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.sasgroup.net/contact/vulnerability-disclosure-policy/
+  rewards: []
+  security_txt: https://www.flysas.com/.well-known/security.txt
+  comment: No bounty. SAS may offer recognition at its discretion.
+
+- name: Telenor
+  url: https://www.telenor.com
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://hackerone.com/telenor_group
+  rewards: [hall-of-fame]
+
+- name: Telenor
+  url: https://www.telenor.no
+  unit: Telenor Norge
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.telenor.no/.well-known/security.txt
+
+- name: TIDAL
+  url: https://tidal.com
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  status: paused
+  program_url: https://bugcrowd.com/engagements/tidal-bugbounty
+  rewards: [money]
+  security_txt: https://tidal.com/.well-known/security.txt
+  launched: 2022-07
+  comment: Bugcrowd lists the program as paused.
+
+- name: TV 2
+  url: https://www.tv2.no
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://info.tv2.no/info/artikkel/responsible-disclosure-policy
+  rewards: [hall-of-fame]
+  security_txt: https://www.tv2.no/.well-known/security.txt
+
+- name: Vy
+  url: https://www.vy.no
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.vy.no/en/conditions-and-privacy/vulnerability-disclosure-policy
+  rewards: []
+  security_txt: https://www.vy.no/.well-known/security.txt
+  comment: Formerly NSB.
+
+- name: Yara
+  url: https://www.yara.com
+  platform: none
+  visibility: public
+  type: rdp
+  status: unknown
+  program_url: https://vdp.yara.com/
+  rewards: [hall-of-fame]
+  comment: The TLS certificate did not match the policy domain during review.
+
+- name: Bane NOR
+  url: https://www.banenor.no
+  platform: none
+  visibility: public
+  type: contact-only
+  status: unknown
+  rewards: []
+  security_txt: https://www.banenor.no/.well-known/security.txt
+  comment: No contact details returned in December 2026.
+
+- name: Forsvaret
+  url: https://www.forsvaret.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.forsvaret.no/.well-known/security.txt
+
+- name: NAV
+  url: https://www.nav.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://nav.no/.well-known/security.txt
+  comment: 'Contact: soc@nav.no.'
+
+- name: Norkart
+  url: https://www.norkart.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://norkart.no/.well-known/security.txt
+
+- name: Sbanken
+  url: https://www.sbanken.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://sbanken.no/.well-known/security.txt
+  comment: Part of DNB, contact irt@dnb.no.
+
+- name: Skatteetaten
+  url: https://www.skatteetaten.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.skatteetaten.no/.well-known/security.txt
+  comment: 'Contact: csirt@skatteetaten.no.'
+
+- name: Statkraft
+  url: https://www.statkraft.com
+  platform: none
+  visibility: public
+  type: contact-only
+  program_url: https://www.statkraft.com/about-statkraft/irt/
+  rewards: []
+  security_txt: https://www.statkraft.com/.well-known/security.txt
+  comment: 'IRT contact: csirt@statkraft.com, no dedicated policy page.'
+
+- name: Valgdirektoratet
+  url: https://www.valg.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.valg.no/.well-known/security.txt
+  comment: 'Contact: sikkerhet@valg.no.'
+
+- name: Bergen kommune
+  url: https://www.bergen.kommune.no
+  platform: none
+  visibility: public
+  type: rdp
+  status: unknown
+  rewards: []
+  security_txt: https://www.bergen.kommune.no/.well-known/security.txt
+  comment: security.txt expired 2024-10-24. Confirm contact details with the municipality.
+
+- name: Handelsbanken
+  url: https://www.handelsbanken.no
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://hackerone.com/handelsbanken
+  rewards: []
+  comment: Nordic group, covers Handelsbanken Norge.
+
+- name: Helse Sør-Øst
+  url: https://helse-sorost.no
+  platform: none
+  visibility: public
+  type: rdp
+  rewards: []
+  security_txt: https://helse-sorost.no/.well-known/security.txt
+  source: https://www.sykehuspartner.no/4a7d73/siteassets/documents/sikkerhet/sikkerhet---regionale-bruksvilkar/en-38-responsible-disclosure-policy.pdf
+  source_name: Sykehuspartner HF
+  comment: Same policy as Sykehuspartner.
+
+- name: Holtålen kommune
+  url: https://holtalen.kommune.no
+  platform: none
+  visibility: public
+  type: contact-only
+  status: unknown
+  rewards: []
+  security_txt: https://holtalen.kommune.no/.well-known/security.txt
+  comment: The contact file returned HTTP 404 in December 2026.
+
+- name: JustisCERT
+  url: https://www.justiscert.no
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.justiscert.no/rapportering-av-sarbarheter
+  rewards: []
+  security_txt: https://www.justiscert.no/.well-known/security.txt
+  comment: CERT for the justice sector, incl. police and courts.
+
+- name: KLP
+  url: https://www.klp.no
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.klp.no/om-klp/personvern/slik-sikrer-vi-din-informasjon
+  rewards: []
+  security_txt: https://www.klp.no/.well-known/security.txt
+  comment: 'Contact: sikkerhet@klp.no, PGP preferred.'
+
+- name: Nordnet
+  url: https://www.nordnet.no
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.nordnet.se/security-disclosure
+  rewards: []
+  security_txt: https://www.nordnet.no/.well-known/security.txt
+  comment: Nordic platform, no Norway-specific page confirmed.
+
+- name: Oslo kommune
+  url: https://www.oslo.kommune.no
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.oslo.kommune.no/security-policy/
+  rewards: []
+  security_txt: https://www.oslo.kommune.no/.well-known/security.txt
+
+- name: Ringerike kommune
+  url: https://www.ringerike.kommune.no
+  platform: none
+  visibility: public
+  type: contact-only
+  status: unknown
+  rewards: []
+  security_txt: https://www.ringerike.kommune.no/.well-known/security.txt
+  comment: security.txt expired 2026-10-13. Confirm contact details with the municipality.
+
+- name: Statens vegvesen
+  url: https://www.vegvesen.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.vegvesen.no/.well-known/security.txt
+
+- name: Stange kommune
+  url: https://www.stange.kommune.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.stange.kommune.no/.well-known/security.txt
+
+- name: Søndre Land kommune
+  url: https://www.sondre-land.kommune.no
+  platform: none
+  visibility: public
+  type: contact-only
+  status: unknown
+  rewards: []
+  security_txt: https://www.sondre-land.kommune.no/.well-known/security.txt
+  comment: security.txt expired 2024-01-31. Confirm contact details with the municipality.
+
+- name: Sykehuspartner
+  url: https://www.sykehuspartner.no
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.sykehuspartner.no/4a7d73/siteassets/documents/sikkerhet/sikkerhet---regionale-bruksvilkar/en-38-responsible-disclosure-policy.pdf
+  rewards: []
+  security_txt: https://www.sykehuspartner.no/.well-known/security.txt
+  comment: Shared policy for Helse Sør-Øst. Letter of recognition, no cash reward.
+
+- name: Universitetet i Oslo
+  url: https://www.uio.no
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.uio.no/english/services/it/security/cert/vulnerability-disclosure-policy.html
+  rewards: []
+  security_txt: https://www.uio.no/.well-known/security.txt
+  comment: Run by UiO-CERT.
+
+- name: Dagbladet
+  url: https://www.dagbladet.no
+  platform: hackerone
+  visibility: public
+  type: vdp
+  status: unknown
+  program_url: https://hackerone.com/dagbladet
+  rewards: []
+  comment: Generic HackerOne listing, scope and terms are unclear.
+
+- name: DN
+  url: https://www.dn.no
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.dn.no/kundeservice/faq/vilkar-og-personvern/bug-bounty
+  rewards: [money]
+  comment: Dagens Næringsliv. Reward based on severity, report to sikkerhet@dn.no.
+
+- name: Dune Analytics
+  url: https://dune.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://docs.dune.com/web-app/bug-bounty
+  rewards: [money]
+  comment: Norwegian-founded, now an international company.
+
+- name: Gelato
+  url: https://www.gelato.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.gelato.com/.well-known/security.txt
+  source: https://www.gelato.com/trust
+  source_name: Gelato Trust Centre
+  comment: Report vulnerabilities to responsible.disclosure@gelato.com.
+
+- name: Kantega
+  url: https://www.kantega.no
+  unit: Kantega SSO
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/kantega
+  rewards: [money]
+  security_txt: https://www.kantega.no/.well-known/security.txt
+  launched: 2020-09
+  comment: Covers the SSO product, not necessarily all of kantega.no.
+
+- name: Nettavisen
+  url: https://www.nettavisen.no
+  unit: Nettavisen Sport
+  platform: hackerone
+  visibility: public
+  type: vdp
+  status: unknown
+  program_url: https://hackerone.com/nettavisen_sport
+  rewards: []
+  comment: Program terms and scope are unconfirmed.
+
+- name: Telia
+  url: https://www.telia.no
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://hackerone.com/teliasoneraab
+  rewards: []
+  comment: Nordic group, no Norway-specific scope confirmed.
+
+- name: reMarkable
+  url: https://remarkable.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://support.remarkable.com/s/article/Vulnerability-Disclosure-Policy
+  rewards: [hall-of-fame]
+  security_txt: https://remarkable.com/.well-known/security.txt
+  comment: security.txt expired 2025-08-01. Use the policy page.
+
+- platform: intigriti
+  visibility: undisclosed
+  type: bug-bounty
+  rewards: [money]
+  launched: 2023-01
+
+- platform: intigriti
+  visibility: undisclosed
+  type: bug-bounty
+  rewards: [money]
+  launched: 2023-12
+
+- platform: intigriti
+  visibility: undisclosed
+  type: bug-bounty
+  rewards: [money]
+  launched: 2024-01
+
+- name: AutoStore
+  url: https://www.autostoresystem.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.autostoresystem.com/legal/vulnerability-disclosure-policy-responsible-research-guidelines
+  rewards: []
+  comment: No bounty. Public credit is discretionary.
+
+- name: Kartverket
+  url: https://www.kartverket.no
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://vdp.kartverket.no/responsible-disclosure-policy.txt
+  rewards: [hall-of-fame]
+  security_txt: https://www.kartverket.no/.well-known/security.txt
+  comment: Covers all subdomains of kartverket.no and geonorge.no.
+
+- name: Nordic Semiconductor
+  url: https://www.nordicsemi.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.nordicsemi.com/Products/Technologies/Security/Vulnerability-Disclosure
+  rewards: []
+
+- name: Nordic Semiconductor
+  url: https://www.nordicsemi.com
+  platform: yeswehack
+  visibility: private-known
+  type: bug-bounty
+  rewards: [money]
+  launched: 2021-01
+  source: https://www.nordicsemi.com/Products/Technologies/Security/Vulnerability-Disclosure
+  source_name: Nordic Semiconductor
+  comment: Started on HackerOne in 2021, now on YesWeHack. Contact YesWeHack for an invite.
+
+- name: Adnuntius
+  url: https://adnuntius.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://adnuntius.com/responsible-disclosure
+  rewards: []
+
+- name: Jotron
+  url: https://www.jotron.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.jotron.com/about-us/security-and-safety/responsible-disclosure-policy
+  rewards: []
+  security_txt: https://www.jotron.com/.well-known/security.txt
+
+- name: Trøndelag fylkeskommune
+  url: https://www.trondelagfylke.no
+  platform: none
+  visibility: public
+  type: contact-only
+  status: unknown
+  rewards: []
+  security_txt: https://trondelagfylke.no/.well-known/security.txt
+  comment: Automated verification was blocked.
+
+- name: Vestland fylkeskommune
+  url: https://www.vestlandfylke.no
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.vestlandfylke.no/security-policy
+  rewards: []
+  security_txt: https://www.vestlandfylke.no/.well-known/security.txt
+  comment: security.txt expired 2025-12-13. Use the policy page.
+
+- name: Voss herad
+  url: https://voss.herad.no
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://voss.herad.no/security/policy
+  rewards: []
+  security_txt: https://voss.herad.no/.well-known/security.txt
+
+- name: Whereby
+  url: https://whereby.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://whereby.com/information/security/vdp/
+  rewards: [hall-of-fame]
+  comment: Compensation is discretionary.
+
+- name: ITX Norge
+  url: https://itxuc.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://itxuc.com/vulnerability-disclosure-policy/
+  rewards: [hall-of-fame]
+  comment: Public credit, no cash reward.
+
+- name: Xplora Technologies
+  url: https://xplora.no
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://static.myxplora.com/vdp/
+  rewards: [money]
+  comment: Xplora reviews each report and may award a bounty in euros.
+
+- name: Preppio
+  url: https://www.preppio.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.preppio.com/vulnerability-disclosure-program
+  rewards: []
+  comment: Rewards are discretionary.
+
+- name: Finago
+  url: https://finago.no
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://finago.no/trust-center/sikkerhet
+  rewards: []
+  comment: See the vulnerability reporting section.
+
+- name: Veisla Software
+  url: https://veislasoftware.no
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://veislasoftware.no/no/disclosure
+  rewards: []
+  comment: Covers Veisla. No paid bounty program.
+
+- name: Gi Effektivt
+  url: https://gieffektivt.no
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://gieffektivt.no/responsible-disclosure
+  rewards: [hall-of-fame]
+  comment: Public credit, no cash reward.
+
+- name: Postkodelotteriet
+  url: https://www.postkodelotteriet.no
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://app.intigriti.com/programs/postcodelotterygroup/postcodelotterygroupvdp/detail
+  rewards: []
+  source: https://www.postkodelotteriet.no/ovrigt/responsible-disclosure.html
+  source_name: Postkodelotteriet
+  comment: Report through the group program. No cash reward.
+
+- name: Clevo
+  url: https://clevo.no
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://clevo.no/ansvarlig-varsling
+  rewards: []
+  comment: Public credit available on request.
+
+- name: Tally
+  url: https://www.tally.no
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.tally.no/sikkerhet
+  rewards: []
+  comment: See the responsible disclosure section.
+
+- name: Klarbok
+  url: https://klarbok.no
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://klarbok.no/sikkerhet.html
+  rewards: []
+  comment: See section 10 on responsible disclosure.
+
+- name: nimly
+  url: https://nimly.no
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://nimly.no/rapportering-av-sarbarheter/
+  rewards: []
+  comment: For vulnerabilities in nimly products and services.
+
+- name: Kravklar
+  url: https://kravklar.no
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://kravklar.no/security
+  rewards: []
+  security_txt: https://kravklar.no/.well-known/security.txt
+  comment: See the vulnerability reporting section.
+
+- name: Anvist
+  url: https://anvist.no
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://anvist.no/sikkerhet
+  rewards: []
+  comment: May credit the reporter after a fix.
+
+- name: Universitetet i Oslo
+  url: https://www.uio.no
+  unit: Nettskjema
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.uio.no/tjenester/it/adm-app/nettskjema/mer-om/informasjonssikkerhet/responsible-disclosure.html
+  rewards: []
+  comment: Separate policy for Nettskjema. No bounty program.

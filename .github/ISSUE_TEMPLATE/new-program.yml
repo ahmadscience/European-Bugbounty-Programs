@@ -1,0 +1,56 @@
+name: New program
+description: Suggest a missing European bug bounty, VDP or disclosure program.
+title: "New program: "
+labels: [new-program]
+body:
+  - type: input
+    id: company
+    attributes:
+      label: Organization
+      placeholder: Swiss Post
+    validations:
+      required: true
+  - type: input
+    id: country
+    attributes:
+      label: Country where the organization is based
+      placeholder: Switzerland
+    validations:
+      required: true
+  - type: input
+    id: program_url
+    attributes:
+      label: Link to the program or security.txt
+      placeholder: https://example.eu/.well-known/security.txt
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type
+      options:
+        - Bug bounty (reward)
+        - VDP / responsible disclosure
+        - security.txt or contact only
+        - Not sure
+    validations:
+      required: true
+  - type: dropdown
+    id: visibility
+    attributes:
+      label: Visibility
+      options:
+        - Public
+        - Private, but publicly known
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source (required for private programs)
+      placeholder: https://...
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else
+      description: Platform, rewards, launch date, caveats.
