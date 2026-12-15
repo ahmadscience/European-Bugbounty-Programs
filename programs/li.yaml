@@ -8,3 +8,13 @@
   program_url: https://www.llv.li/de/landesverwaltung/amt-fuer-informatik/wissenswertes/vulnerability-disclosure-policy-vdp-
   rewards: []
   security_txt: https://www.llv.li/.well-known/security.txt
+
+- name: LCX
+  url: https://lcx.li
+  platform: hackenproof
+  visibility: public
+  type: bug-bounty
+  program_url: https://hackenproof.com/programs/lcx
+  source: https://lcx.com/en/bug-bounty
+  source_name: LCX bug bounty overview
+  rewards: [money]

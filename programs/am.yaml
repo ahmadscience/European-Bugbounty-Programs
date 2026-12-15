@@ -9,3 +9,13 @@
   program_url: https://ardshinbank.am/News/sponsor-and-participant-of-bugbounty-2025?lang=en
   rewards: []
   comment: "Time-limited BugBounty 2025 event held in June 2025."
+
+- name: Remotely.am
+  url: https://remotely.am
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://remotely.am/security.php
+  rewards: []
+  comment: The Armenian service publishes a direct contact for reports and asks researchers to allow time for
+    remediation.

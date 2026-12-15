@@ -4,7 +4,7 @@ Generated from [`programs/gi.yaml`](../programs/gi.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**1 named entries** · 1 active · 0 uncertain · 0 paused
+**2 named entries** · 2 active · 0 uncertain · 0 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -14,6 +14,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
+|[FINBPM](https://finbpm.tech)|[Policy](https://finbpm.tech/security.html)|–|The published policy identifies FINBPM Limited in Gibraltar and gives its vulnerability reporting address.|
 |[Xapo Bank](https://www.xapobank.com)|[Policy](https://legal.xapobank.com/misc/responsible-disclosure-policy)<br>[security.txt](https://www.xapobank.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|–|
 
 ## Hall of Fame
