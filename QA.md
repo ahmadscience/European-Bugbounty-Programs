@@ -1,6 +1,6 @@
 # Data review and handoff · 2026-12-15
 
-**Status: first pass, incomplete.** New here? Read [AGENTS.md](AGENTS.md) first. 952 entries in 55 validated data files. The first coverage pass reviewed every country and territory in the directory. Montenegro, San Marino and Vatican City still have no verified records. A dash in the README's country table means no active entry is listed.
+**Status: first pass, incomplete.** New here? Read [AGENTS.md](AGENTS.md) first. 953 entries in 56 validated data files. The first coverage pass reviewed every country and territory in the directory. San Marino and Vatican City still have no verified reporting channels. A dash in the README's country table means no active entry is listed.
 
 ## How this edition was built
 
@@ -31,9 +31,9 @@
 | [Nordics and Baltics](docs/research-logs/nordic-baltic.md) | dk (30), se (73), fi (2), is (2), fo (3), ee (2), lv (2), lt (2) | Sector coverage in the new countries and the Swedish `security.txt` sweep. |
 | [Southern Europe](docs/research-logs/south.md) | es (19), pt (8), it (1), mt (2), gr (1), cy (1) | **sm, va**. Further Italy, Malta, Greece and Cyprus sources. |
 | [Central and Eastern Europe](docs/research-logs/cee.md) | pl (33), cz (29), sk (2), si (1), hr (1), ro (1), bg (1), hu (1) | Sector coverage in the new countries. |
-| [East, Balkans, transcontinental](docs/research-logs/east.md) | ua (14), md (1), by (1), ru (1), rs (1), ba (1), mk (2), al (1), xk (1), tr (2), ge (1), am (1), az (1), kz (1) | **me**. Further reporting sources and platform coverage. |
+| [East, Balkans, transcontinental](docs/research-logs/east.md) | ua (14), md (1), by (1), ru (1), rs (1), ba (1), me (1), mk (2), al (1), xk (1), tr (2), ge (1), am (1), az (1), kz (1) | Further reporting sources and platform coverage. |
 
-The [European coverage pass](docs/research-logs/coverage-2026-12.md) records the primary sources and verification gaps for the newly covered countries.
+The [European coverage pass](docs/research-logs/coverage-2026-12.md) and [follow-up](docs/research-logs/follow-up-2026-12.md) record the primary sources and verification gaps.
 
 ## Known limitations
 
