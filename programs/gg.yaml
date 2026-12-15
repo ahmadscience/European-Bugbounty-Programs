@@ -9,3 +9,14 @@
   program_url: https://gfsc.gg/.well-known/security.txt
   rewards: []
   source: https://gfsc.gg/.well-known/security.txt
+
+- name: Polimimetic
+  unit: inboxy
+  url: https://inboxy.net
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://inboxy.net/help/report-vulnerability
+  security_txt: https://inboxy.net/.well-known/security.txt
+  rewards: []
+  comment: The terms identify Polimimetic Limited as the Guernsey operator.

@@ -27,5 +27,6 @@
   visibility: public
   type: rdp
   program_url: https://vendorecommerce.com/en/security/disclosure
+  security_txt: https://vendorecommerce.com/.well-known/security.txt
   rewards: [hall-of-fame]
   comment: Its terms identify the operator as Vendor DOOEL Skopje.

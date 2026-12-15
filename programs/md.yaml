@@ -7,3 +7,13 @@
   type: vdp
   program_url: https://scio.md/security
   rewards: []
+
+- name: SEBO Credit
+  url: https://www.sebo.md
+  platform: none
+  visibility: public
+  type: rdp
+  status: unknown
+  program_url: https://www.sebo.md/pagina/raporteaza-o-vulnerabilitate
+  rewards: []
+  comment: SEBO's indexed policy describes email submission. Automated requests returned HTTP 403.

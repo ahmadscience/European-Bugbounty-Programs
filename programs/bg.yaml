@@ -9,3 +9,12 @@
   program_url: https://www.siteground.com/term/92.htm
   rewards: []
   comment: "The primary source was readable through web search, but the direct automated check was blocked."
+
+- name: CyberGuardian Security
+  url: https://www.cyberguardian.bg
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.cyberguardian.bg/security
+  rewards: []
+  comment: The declaration of conformity identifies the Sofia-based operator.

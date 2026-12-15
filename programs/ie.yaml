@@ -40,3 +40,21 @@
   rewards: []
   security_txt: https://www.tines.com/.well-known/security.txt
   comment: The official policy links to the HackerOne submission form.
+
+- name: Centrica
+  unit: Bord Gáis Energy
+  url: https://www.centrica.com
+  unit_url: https://www.bordgaisenergy.ie
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.bordgaisenergy.ie/responsible-disclosure
+  rewards: []
+  comment: The Irish energy supplier publishes its own reporting form.
+- name: Wilson Hartnell
+  url: https://www.wilsonhartnell.ie
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.wilsonhartnell.ie/responsible-disclosure-policy/
+  rewards: []

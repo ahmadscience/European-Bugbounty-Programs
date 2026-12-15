@@ -15,7 +15,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
 |[MKD-CIRT](https://mkd-cirt.mk)|[Policy](https://mkd-cirt.mk/upatstvo-za-prijavuvanje/)<br>[security.txt](https://mkd-cirt.mk/.well-known/security.txt)|–|The official reporting page links to the national vulnerability reporting channel.|
-|[Vendor](https://vendorecommerce.com)|[Policy](https://vendorecommerce.com/en/security/disclosure)|<span title="Hall of Fame">🏆</span>|Its terms identify the operator as Vendor DOOEL Skopje.|
+|[Vendor](https://vendorecommerce.com)|[Policy](https://vendorecommerce.com/en/security/disclosure)<br>[security.txt](https://vendorecommerce.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|Its terms identify the operator as Vendor DOOEL Skopje.|
 
 ## Contact only
 

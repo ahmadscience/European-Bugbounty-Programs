@@ -4,7 +4,7 @@ Generated from [`programs/tr.yaml`](../programs/tr.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**2 named entries** · 1 active · 1 uncertain · 0 paused
+**3 named entries** · 2 active · 1 uncertain · 0 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -23,3 +23,4 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
 |[Mühlet](https://muhlet.com.tr)|[Policy](https://muhlet.com.tr/security/policy)|–|–|
+|[PONA Teknoloji](https://www.pona.com.tr)|[Policy](https://www.pona.com.tr/en/psirt/)|–|The product security team publishes coordinated disclosure instructions.|

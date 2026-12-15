@@ -10,11 +10,11 @@
   program_url: https://www.gov.je/.well-known/security.txt
   rewards: []
   source: https://www.gov.je/.well-known/security.txt
-  comment: "The security.txt supplies a reporting address, but its Expires timestamp could not be parsed and the linked policy was unavailable."
+  comment: "The security.txt supplies a reporting address, but its Expires timestamp is malformed and the linked policy page shows no substantive policy text."
 
 - name: BDO
   unit: BDO Limited
-  url: https://www.bdoci.com/en-gb
+  url: https://www.bdoci.com/en-gb/bdo-jersey
   platform: none
   visibility: public
   type: vdp
