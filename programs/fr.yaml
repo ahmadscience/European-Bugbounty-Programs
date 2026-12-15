@@ -606,9 +606,10 @@
   platform: none
   visibility: public
   type: rdp
-  program_url: https://cert.michelin.com/hall-of-fame
+  program_url: https://cert.michelin.com/vulnerability-disclosure-policy
   rewards: [hall-of-fame]
-  security_txt: https://www.michelin.com/.well-known/security.txt
+  source: https://cert.michelin.com/hall-of-fame
+  source_name: Michelin CERT hall of fame
   comment: Reports go to the Michelin CERT, which credits researchers on its hall of fame.
 
 - name: Mirakl

@@ -275,7 +275,6 @@
   type: rdp
   program_url: https://www.co-operativebank.co.uk/help-and-support/fraud-and-security/responsible-security-disclosure/
   rewards: []
-  security_txt: https://www.co-operativebank.co.uk/.well-known/security.txt
   comment: Also covers the smile brand.
 
 - name: Darktrace

@@ -86,3 +86,26 @@ The follow-up reviewed Vatican City and the 16 other jurisdictions with zero or 
 - Gibraltar: [FINBPM's disclosure policy](https://finbpm.tech/security.html) and [company information](https://www.finbpm.tech/company.html) identify the local company and a direct reporting channel.
 - Liechtenstein: [LCX's public HackenProof program](https://hackenproof.com/programs/lcx) accepts reports, and its [Vaduz imprint](https://lcx.li/imprint) identifies LCX AG as operator.
 - Moldova: [Web Direct's disclosure policy](https://webdirect.md/en/responsible-disclosure) and [contact file](https://webdirect.md/.well-known/security.txt) were reachable. Its [terms](https://webdirect.md/ro/terms) identify Web Direct SRL in Chișinău. The e-Vinietă policy names a Dutch operator.
+
+### Vatican City and remaining zero- or one-entry jurisdictions
+
+- Vatican City: The [Vatican Library IT office](https://www.vaticanlibrary.va/en/the-library/coordination-of-it-services.html) describes its service remit and publishes general contact information. The [Pope's Worldwide Prayer Network legal notice](https://www.popesprayer.va/legal-notice-and-conditions-of-use/) identifies the Vatican City operator and describes privacy contacts. Its well-known file returned 404. Click To Pray's well-known route returned the app's HTML shell. No source expressly accepted vulnerability reports.
+- Andorra: The [financial regulator's register](https://www.afa.ad/en/entitats-supervisades/entitats-financeres/entitats-bancaries/registre-dentitats-autoritzades) identified the local banks. Bank and telecom searches did not substantiate an additional published channel.
+- Belarus: The targeted search for Belarus-operated disclosure and bounty programs yielded generic or foreign policies and did not establish another local operator.
+- Bosnia and Herzegovina: [BH Telecom's material](https://www.bhtelecom.ba/wp-content/uploads/2024/03/Vulnerability-management-RFI.pdf) describes procurement for managing vulnerabilities. Syncode remained the verified public channel.
+- Bulgaria: The indexed Psychology 101 policy lists a reporting channel, but its policy and operator pages blocked direct checks. Its operating location could not be independently established.
+- Isle of Man: [Nema](https://nema.im/about) identifies a Cologne operator, [BELA](https://www.bela.im/privacy) identifies an Indian company and [Accountable](https://accountable.im/legal/privacy) identifies a US operation. The public-sector material describes incident or general concerns intake.
+- Jersey: The Government of Jersey's well-known file still contains a malformed expiration. Its referenced policy route still had no substantive disclosure text. BDO's Jersey policy remains listed.
+- Kosovo: Kosovo-company and government searches did not establish a distinct public vulnerability policy beyond the listed GovCERT contact.
+- Monaco: CERT-MC remains the verified channel. [Telecom Design's legal notice](https://telecomdesign.com/legal-mentions/) identifies a French operator.
+- Montenegro: [IRIS Technology](https://www.iristechnology.me/jordan) and [HexaPrime](https://www.hexaprime.me/contact) identify operations in Jordan and the UAE. The local leads did not establish an independent public reporting channel beyond ABIIS.
+- San Marino: [Strategic's cybersecurity page](https://strategic.sm/en/cybersecurity/) describes services for clients. Its already listed contact file remains the verified reporting channel.
+- Serbia: [Ras-IT's research page](https://www.ras-it.rs/research) describes the team's disclosures to other vendors. It does not publish a vulnerability intake for Ras-IT. The national CERT's incident form did not establish a distinct vulnerability reporting policy.
+
+### Security.txt follow-up
+
+The [baseline CI run](https://github.com/ahmadscience/European-Bugbounty-Programs/actions/runs/49669470927) recorded zero dead links and flagged 110 files. A direct recheck found 16 files valid. The other 94 still failed the file checks or could not be fetched. The Swedish Tax Agency file redirects to a download but expressly declares the currently listed URL as canonical.
+
+- The [Michelin CERT disclosure policy](https://cert.michelin.com/vulnerability-disclosure-policy) now links readers directly to the official reporting instructions. The [hall of fame](https://cert.michelin.com/hall-of-fame) remains linked. Michelin's former file lacked Expires and provided a bare email address instead of a Contact URI.
+- [The Co-operative Bank's official form](https://www.co-operativebank.co.uk/help-and-support/fraud-and-security/responsible-security-disclosure/) remains the reporting link. The bank's duplicate contact file lacked Expires and both of its fields pointed to that same form.
+- The candidate alternatives for La Poste and Manchester Airports Group still returned the contact file served as text/html. Thales's product-specific contact file did not establish a replacement for the group-wide file.
