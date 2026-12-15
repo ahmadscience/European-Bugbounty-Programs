@@ -1,0 +1,10 @@
+# Bosnia and Herzegovina. Field reference: CONTRIBUTING.md#fields
+
+- name: "Syncode"
+  url: https://www.syncode.ba
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.syncode.ba/security
+  rewards: []
+  security_txt: https://www.syncode.ba/.well-known/security.txt

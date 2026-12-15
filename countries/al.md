@@ -1,0 +1,17 @@
+# 🇦🇱 Albania
+
+Generated from [`programs/al.yaml`](../programs/al.yaml). Do not edit this page by hand. Check the organization's current terms before testing: neither this list nor a `security.txt` grants permission to test.
+
+[← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
+
+**1 named entries** · 1 active · 0 uncertain · 0 paused
+
+💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
+
+## Disclosure policies
+
+Published rules for reporting vulnerabilities (VDP and responsible disclosure).
+
+|Organization|Reporting|Rewards|Notes and source|
+|---|---|---|---|
+|[National Cyber Security Authority Albania](https://aksk.gov.al)|[Policy](https://aksk.gov.al/wp-content/uploads/2026/01/Evidence_19_no.-317-dated-03.11.2025_English.pdf#page=6)|–|National coordinated vulnerability disclosure policy.|

@@ -1,0 +1,11 @@
+# Kosovo. Field reference: CONTRIBUTING.md#fields
+
+- name: "GovCERT Kosovo"
+  url: https://govcert.rks-gov.net
+  platform: none
+  visibility: public
+  type: contact-only
+  security_txt: https://govcert.rks-gov.net/.well-known/security.txt
+  program_url: https://govcert.rks-gov.net/.well-known/security.txt
+  rewards: []
+  source: https://govcert.rks-gov.net/.well-known/security.txt

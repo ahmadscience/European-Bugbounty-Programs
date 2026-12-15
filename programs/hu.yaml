@@ -1,0 +1,11 @@
+# Hungary. Field reference: CONTRIBUTING.md#fields
+
+- name: "Hackrate"
+  url: https://www.hckrt.com
+  platform: none
+  visibility: public
+  type: vdp
+  security_txt: https://hckrt.com/.well-known/security.txt
+  program_url: https://www.hckrt.com/vdp
+  rewards: []
+  comment: "Disclosure policy for Hackrate itself."

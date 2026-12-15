@@ -18,7 +18,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**920 named entries** in 31 countries · 823 active · 216 bug bounties · 410 disclosure policies · 197 contact only · Last updated 2026-12-15
+**945 named entries** in 52 countries · 841 active · 217 bug bounties · 421 disclosure policies · 203 contact only · Last updated 2026-12-15
 
 ## Countries
 
@@ -26,69 +26,69 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 
 | Country | Bug bounties | Disclosure policies | Contact only | Total |
 |---|---|---|---|---|
-| 🇦🇱 Albania | – | – | – | – |
+| 🇦🇱 [Albania](countries/al.md) | – | 1 | – | 1 |
 | 🇦🇩 Andorra | – | – | – | – |
-| 🇦🇲 Armenia | – | – | – | – |
+| 🇦🇲 [Armenia](countries/am.md) | – | – | – | – |
 | 🇦🇹 [Austria](countries/at.md) | – | 1 | – | 1 |
-| 🇦🇿 Azerbaijan | – | – | – | – |
-| 🇧🇾 Belarus | – | – | – | – |
+| 🇦🇿 [Azerbaijan](countries/az.md) | – | – | – | – |
+| 🇧🇾 [Belarus](countries/by.md) | – | – | 1 | 1 |
 | 🇧🇪 [Belgium](countries/be.md) | 36 | 24 | 3 | 63 |
-| 🇧🇦 Bosnia and Herzegovina | – | – | – | – |
+| 🇧🇦 [Bosnia and Herzegovina](countries/ba.md) | – | 1 | – | 1 |
 | 🇧🇬 [Bulgaria](countries/bg.md) | – | – | – | – |
 | 🇭🇷 [Croatia](countries/hr.md) | – | 1 | – | 1 |
-| 🇨🇾 Cyprus | – | – | – | – |
+| 🇨🇾 [Cyprus](countries/cy.md) | – | 1 | – | 1 |
 | 🇨🇿 [Czechia](countries/cz.md) | 8 | 4 | 15 | 27 |
 | 🇩🇰 [Denmark](countries/dk.md) | – | 9 | 16 | 25 |
 | 🇪🇪 [Estonia](countries/ee.md) | – | 2 | – | 2 |
-| 🇫🇴 Faroe Islands | – | – | – | – |
+| 🇫🇴 [Faroe Islands](countries/fo.md) | – | – | 3 | 3 |
 | 🇫🇮 [Finland](countries/fi.md) | – | 2 | – | 2 |
 | 🇫🇷 [France](countries/fr.md) | 25 | 42 | 30 | 97 |
-| 🇬🇪 Georgia | – | – | – | – |
+| 🇬🇪 [Georgia](countries/ge.md) | – | 1 | – | 1 |
 | 🇩🇪 [Germany](countries/de.md) | 4 | 5 | 1 | 10 |
-| 🇬🇮 Gibraltar | – | – | – | – |
+| 🇬🇮 [Gibraltar](countries/gi.md) | – | 1 | – | 1 |
 | 🇬🇷 [Greece](countries/gr.md) | – | 1 | – | 1 |
-| 🇬🇬 Guernsey | – | – | – | – |
-| 🇭🇺 Hungary | – | – | – | – |
+| 🇬🇬 [Guernsey](countries/gg.md) | – | – | 1 | 1 |
+| 🇭🇺 [Hungary](countries/hu.md) | – | 1 | – | 1 |
 | 🇮🇸 [Iceland](countries/is.md) | – | 1 | – | 1 |
 | 🇮🇪 [Ireland](countries/ie.md) | – | 2 | – | 2 |
-| 🇮🇲 Isle of Man | – | – | – | – |
+| 🇮🇲 [Isle of Man](countries/im.md) | – | 1 | – | 1 |
 | 🇮🇹 [Italy](countries/it.md) | – | 1 | – | 1 |
-| 🇯🇪 Jersey | – | – | – | – |
-| 🇰🇿 Kazakhstan | – | – | – | – |
-| 🇽🇰 Kosovo | – | – | – | – |
+| 🇯🇪 [Jersey](countries/je.md) | – | – | – | – |
+| 🇰🇿 [Kazakhstan](countries/kz.md) | – | – | – | – |
+| 🇽🇰 [Kosovo](countries/xk.md) | – | – | 1 | 1 |
 | 🇱🇻 [Latvia](countries/lv.md) | – | 2 | – | 2 |
 | 🇱🇮 [Liechtenstein](countries/li.md) | – | 1 | – | 1 |
 | 🇱🇹 [Lithuania](countries/lt.md) | – | – | – | – |
 | 🇱🇺 [Luxembourg](countries/lu.md) | – | 1 | – | 1 |
 | 🇲🇹 [Malta](countries/mt.md) | – | – | – | – |
-| 🇲🇩 Moldova | – | – | – | – |
-| 🇲🇨 Monaco | – | – | – | – |
+| 🇲🇩 [Moldova](countries/md.md) | – | 1 | – | 1 |
+| 🇲🇨 [Monaco](countries/mc.md) | – | – | – | – |
 | 🇲🇪 Montenegro | – | – | – | – |
 | 🇳🇱 [Netherlands](countries/nl.md) | 22 | 82 | 17 | 121 |
-| 🇲🇰 North Macedonia | – | – | – | – |
+| 🇲🇰 [North Macedonia](countries/mk.md) | – | 1 | – | 1 |
 | 🇳🇴 [Norway](countries/no.md) | 21 | 53 | 13 | 87 |
 | 🇵🇱 [Poland](countries/pl.md) | 16 | 3 | 11 | 30 |
 | 🇵🇹 [Portugal](countries/pt.md) | – | 3 | 5 | 8 |
 | 🇷🇴 [Romania](countries/ro.md) | – | 1 | – | 1 |
-| 🇷🇺 Russia | – | – | – | – |
+| 🇷🇺 [Russia](countries/ru.md) | 1 | – | – | 1 |
 | 🇸🇲 San Marino | – | – | – | – |
-| 🇷🇸 Serbia | – | – | – | – |
+| 🇷🇸 [Serbia](countries/rs.md) | – | 1 | – | 1 |
 | 🇸🇰 [Slovakia](countries/sk.md) | – | 1 | – | 1 |
 | 🇸🇮 [Slovenia](countries/si.md) | – | 1 | – | 1 |
 | 🇪🇸 [Spain](countries/es.md) | 5 | 7 | 3 | 15 |
 | 🇸🇪 [Sweden](countries/se.md) | 12 | 19 | 35 | 66 |
 | 🇨🇭 [Switzerland](countries/ch.md) | 32 | 71 | 12 | 115 |
-| 🇹🇷 Türkiye | – | – | – | – |
+| 🇹🇷 [Türkiye](countries/tr.md) | – | 1 | – | 1 |
 | 🇺🇦 [Ukraine](countries/ua.md) | 5 | 1 | 1 | 7 |
 | 🇬🇧 [United Kingdom](countries/gb.md) | 29 | 56 | 32 | 117 |
 | 🇻🇦 Vatican City | – | – | – | – |
 | 🇪🇺 [European Union institutions](countries/eu.md) | – | 4 | – | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 3 | 13 |
-| **Total** | **216** | **410** | **197** | **823** |
+| **Total** | **217** | **421** | **203** | **841** |
 
 ## Public bug bounties with cash rewards
 
-185 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
+186 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -274,6 +274,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Wise](https://wise.com)|🇬🇧 [United Kingdom](countries/gb.md)|[Bugcrowd](https://bugcrowd.com/engagements/wise)<br>[security.txt](https://wise.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|–|
 |[Xopero Software](https://xopero.com)|🇵🇱 [Poland](countries/pl.md)|[Bugcrowd](https://bugcrowd.com/engagements/xopero-software-marketplace)|<span title="Money">💰</span>|Atlassian Marketplace apps.|
 |[Xplora Technologies](https://xplora.no)|🇳🇴 [Norway](countries/no.md)|[Policy](https://static.myxplora.com/vdp/)|<span title="Money">💰</span>|Xplora reviews each report and may award a bounty in euros.|
+|[Yandex](https://yandex.com)|🇷🇺 [Russia](countries/ru.md)|[Policy](https://yandex.com/bugbounty/)|<span title="Money">💰</span>|–|
 |[YesWeHack](https://www.yeswehack.com)|🇫🇷 [France](countries/fr.md)|[YesWeHack](https://yeswehack.com/programs/yes-we-hack)<br>[security.txt](https://yeswehack.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|–|
 |[Yoti](https://www.yoti.com)|🇬🇧 [United Kingdom](countries/gb.md)|[HackerOne](https://hackerone.com/yoti)|<span title="Money">💰</span>|–|
 |[Zecible](https://www.zecible.fr)|🇫🇷 [France](countries/fr.md)|[YesWeHack](https://yeswehack.com/programs/zecible-public-bug-bounty-program)<br>[security.txt](https://zecible.fr/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|–|

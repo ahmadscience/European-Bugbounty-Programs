@@ -1,0 +1,10 @@
+# Albania. Field reference: CONTRIBUTING.md#fields
+
+- name: "National Cyber Security Authority Albania"
+  url: https://aksk.gov.al
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://aksk.gov.al/wp-content/uploads/2026/01/Evidence_19_no.-317-dated-03.11.2025_English.pdf#page=6
+  rewards: []
+  comment: "National coordinated vulnerability disclosure policy."

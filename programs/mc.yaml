@@ -1,0 +1,11 @@
+# Monaco. Field reference: CONTRIBUTING.md#fields
+
+- name: "CERT-MC"
+  url: https://amsn.gouv.mc
+  platform: none
+  visibility: public
+  type: contact-only
+  status: unknown
+  rewards: []
+  source: https://amsn.gouv.mc/content/download/19623/file/RFC%202350.pdf?inLanguage=fre-FR&version=11#page=14
+  comment: "Section 5.3 of the national team's RFC 2350 describes vulnerability reporting by email. The indexed document was readable, but the direct check returned 404."

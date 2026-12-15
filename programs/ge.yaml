@@ -1,0 +1,9 @@
+# Georgia. Field reference: CONTRIBUTING.md#fields
+
+- name: "TBC Insurance"
+  url: https://tbcinsurance.ge
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://tbcinsurance.ge/static/file/202412185307-responsible-disclosure-policy.pdf#page=1
+  rewards: []

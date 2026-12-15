@@ -1,0 +1,11 @@
+# Azerbaijan. Field reference: CONTRIBUTING.md#fields
+
+- name: "Special Communication and Information Security State Service"
+  url: https://www.scis.gov.az
+  platform: none
+  visibility: public
+  type: bug-bounty
+  status: closed
+  program_url: https://www.scis.gov.az/az/news/view/385/xususi-rabite-ve-informasiya-tehlukesizliyi-dovlet-xidmeti-quot-bug-bounty-quot-proqramina-start-verir
+  rewards: [money]
+  comment: "The published event ran from 20 October to 15 November 2026."

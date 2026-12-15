@@ -1,0 +1,10 @@
+# Cyprus. Field reference: CONTRIBUTING.md#fields
+
+- name: "Cyprus Connect"
+  url: https://cyprusconnect.net
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://cyprusconnect.net/legal/vulnerability-disclosure
+  rewards: []
+  security_txt: https://cyprusconnect.net/.well-known/security.txt

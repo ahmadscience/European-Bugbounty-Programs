@@ -1,0 +1,9 @@
+# Serbia. Field reference: CONTRIBUTING.md#fields
+
+- name: "Serbian National Internet Domain Registry"
+  url: https://www.rnids.rs
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.rnids.rs/en/security-policy
+  rewards: []
