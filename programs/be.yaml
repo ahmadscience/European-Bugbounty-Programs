@@ -559,7 +559,8 @@
   type: contact-only
   status: unknown
   rewards: []
-  security_txt: https://www.roularta.com/.well-known/security.txt
+  source: https://www.roularta.com/.well-known/security.txt
+  source_name: Expired security.txt
   comment: The security.txt expired in July 2024.
 
 - name: RTBF
@@ -649,10 +650,9 @@
   visibility: public
   type: vdp
   status: unknown
-  program_url: https://www.intigriti.com/programs/ucb/ucbvdp/detail
+  program_url: https://app.intigriti.com/programs/ucb/ucbvdp/detail
   rewards: []
-  security_txt: https://www.ucb.com/.well-known/security.txt
-  comment: The security.txt pointing to this program expired in March 2025, and the program is not in the Intigriti public listing.
+  comment: The platform page is readable. Current participation terms could not be confirmed.
 
 - name: UZ Leuven
   url: https://www.uzleuven.be

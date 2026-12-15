@@ -113,7 +113,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Auchan](https://www.auchan.fr)|[security.txt](https://www.auchan.fr/.well-known/security.txt)|–|–|
 |[AXA](https://www.axa.com)|[Contact](https://cert.axa/)<br>[security.txt](https://www.axa.fr/.well-known/security.txt)|–|Reports go to the AXA group CERT.|
 |[Back Market](https://www.backmarket.com)|[security.txt](https://www.backmarket.com/.well-known/security.txt)|–|–|
-|[BPCE](https://www.groupebpce.com) <span title="Uncertain status">⚠️</span>|[security.txt](https://www.groupebpce.com/.well-known/security.txt)|–|security.txt expired on 2025-12-31.|
+|[BPCE](https://www.groupebpce.com) <span title="Uncertain status">⚠️</span>|–|–|security.txt expired on 2025-12-31.<br>[Expired security.txt](https://www.groupebpce.com/.well-known/security.txt)|
 |[Bpifrance](https://www.bpifrance.fr)|[security.txt](https://www.bpifrance.fr/.well-known/security.txt)|–|–|
 |[Clever Cloud](https://www.clever.cloud)|[security.txt](https://clever.cloud/.well-known/security.txt)|–|–|
 |[Criteo](https://www.criteo.com)|[security.txt](https://criteo.com/.well-known/security.txt)|–|–|
@@ -122,10 +122,10 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Dailymotion](https://www.dailymotion.com)|[security.txt](https://www.dailymotion.com/.well-known/security.txt)|–|security.txt links a disclosure policy on the help center, which blocks automated requests.|
 |[Gameloft](https://www.gameloft.com)|[security.txt](https://www.gameloft.com/.well-known/security.txt)|–|–|
 |[HiPay](https://www.hipay.com)|[security.txt](https://www.hipay.com/.well-known/security.txt)|–|–|
-|[LVMH](https://www.lvmh.com) <span title="Uncertain status">⚠️</span>|[security.txt](https://www.lvmh.com/.well-known/security.txt)|–|security.txt expired on 2025-12-31.|
+|[LVMH](https://www.lvmh.com) <span title="Uncertain status">⚠️</span>|–|–|security.txt expired on 2025-12-31.<br>[Expired security.txt](https://www.lvmh.com/.well-known/security.txt)|
 |[Lydia Solutions](https://lydia-app.com) - [Sumeria](https://sumeria.eu)|[security.txt](https://lydia-app.com/.well-known/security.txt)|–|–|
 |[M6 Group](https://www.groupem6.fr)|[security.txt](https://www.m6.fr/.well-known/security.txt)|–|Contact goes to Bedrock Streaming, the M6 streaming technology company.|
-|[Matmut](https://www.matmut.fr) <span title="Uncertain status">⚠️</span>|[security.txt](https://www.matmut.fr/.well-known/security.txt)|–|security.txt expired on 2024-05-05.|
+|[Matmut](https://www.matmut.fr) <span title="Uncertain status">⚠️</span>|–|–|security.txt expired on 2024-05-05.<br>[Expired security.txt](https://www.matmut.fr/.well-known/security.txt)|
 |[Ministry of Justice](https://www.justice.gouv.fr)|[security.txt](https://www.justice.gouv.fr/.well-known/security.txt)|–|–|
 |[MSA](https://www.msa.fr)|[security.txt](https://www.msa.fr/.well-known/security.txt)|–|Agricultural social security fund; contact includes the CERT of the social security bodies.|
 |[Orange](https://www.orange.com)|[security.txt](https://www.orange.fr/.well-known/security.txt)|–|–|

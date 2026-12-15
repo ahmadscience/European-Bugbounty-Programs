@@ -16,7 +16,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |---|---|---|---|
 |[Danske Bank](https://danskebank.com)|[Policy](https://danskebank.com/responsible-disclosure)|–|No monetary rewards, discounts or other compensation.|
 |[DFDS](https://www.dfds.com)|[Policy](https://www.dfds.com/en/legal/responsible-disclosure-policy)|–|No monetary rewards.|
-|[IT University of Copenhagen](https://www.itu.dk)|[Policy](https://www.itu.dk/.well-known/security-policy.txt)<br>[security.txt](https://itu.dk/.well-known/security.txt)|–|No bug bounty.|
+|[IT University of Copenhagen](https://www.itu.dk)|[Policy](https://www.itu.dk/.well-known/security-policy.txt)|–|No bug bounty.|
 |[LEGO](https://www.lego.com) <span title="Uncertain status">⚠️</span>|[Policy](https://www.lego.com/en-us/legal/notices-and-policies/responsible-disclosure-policy)|–|Policy found via search on lego.com, but the page blocked automated access in December 2026.|
 |[Netcompany](https://www.netcompany.com)|[Policy](https://www.netcompany.com/responsible-disclosure)<br>[security.txt](https://netcompany.com/.well-known/security.txt)|–|No bug bounty or hall of fame.|
 |[Novo Nordisk](https://www.novonordisk.com)|[Policy](https://www.novonordisk.com/contact-us/report-a-security-vulnerability.html)|–|–|
@@ -32,13 +32,13 @@ Only a reporting channel is documented, such as a `security.txt`.
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
-|[A.P. Moller - Maersk](https://www.maersk.com) <span title="Uncertain status">⚠️</span>|[security.txt](https://www.maersk.com/.well-known/security.txt)|–|security.txt expired in June 2026.|
+|[A.P. Moller - Maersk](https://www.maersk.com) <span title="Uncertain status">⚠️</span>|–|–|security.txt expired in June 2026.<br>[Expired security.txt](https://www.maersk.com/.well-known/security.txt)|
 |[Aarhus University](https://au.dk)|[security.txt](https://au.dk/.well-known/security.txt)|–|–|
-|[Arbejdernes Landsbank](https://www.al-bank.dk) <span title="Uncertain status">⚠️</span>|[security.txt](https://www.al-bank.dk/.well-known/security.txt)|–|security.txt expired in December 2025 and its policy link redirects to the home page.|
+|[Arbejdernes Landsbank](https://www.al-bank.dk) <span title="Uncertain status">⚠️</span>|–|–|security.txt expired in December 2025 and its policy link redirects to the home page.<br>[Expired security.txt](https://www.al-bank.dk/.well-known/security.txt)|
 |[ATP](https://www.atp.dk)|[security.txt](https://www.atp.dk/.well-known/security.txt)|–|–|
 |[Bang & Olufsen](https://www.bang-olufsen.com)|[security.txt](https://www.bang-olufsen.com/.well-known/security.txt)|–|security.txt has no Expires field.|
 |[Bankdata](https://www.bankdata.dk)|[security.txt](https://www.bankdata.dk/.well-known/security.txt)|–|–|
-|[Danske Spil](https://danskespil.dk) <span title="Uncertain status">⚠️</span>|[security.txt](https://danskespil.dk/.well-known/security.txt)|–|security.txt expired on 1 December 2026.|
+|[Danske Spil](https://danskespil.dk) <span title="Uncertain status">⚠️</span>|–|–|security.txt expired on 1 December 2026.<br>[Expired security.txt](https://danskespil.dk/.well-known/security.txt)|
 |[DR](https://www.dr.dk)|[security.txt](https://www.dr.dk/.well-known/security.txt)|–|Danish public broadcaster.|
 |[DSB](https://www.dsb.dk)|[security.txt](https://www.dsb.dk/.well-known/security.txt)|–|The policy page linked from security.txt returned 404 in December 2026.|
 |[JYSK](https://www.jysk.com)|[security.txt](https://www.jysk.com/.well-known/security.txt)|–|–|

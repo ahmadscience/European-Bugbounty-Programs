@@ -350,8 +350,9 @@
   visibility: public
   type: rdp
   status: unknown
-  program_url: https://oslomarketsolutions.no/en/responsibledisclosure/
   rewards: []
+  source: https://github.com/ahmadscience/norwegian-bug-bounty-disclosure-programs/blob/56a9d1a3823fdef108152d9ee694808939f71669/programs.yaml#L376
+  source_name: Historical Norwegian directory entry
   comment: The OMS site redirects to Infront. The original policy and its indexed copy both failed TLS verification on recheck.
 
 - name: Opera Software
@@ -533,7 +534,8 @@
   type: rdp
   status: unknown
   rewards: []
-  security_txt: https://www.bergen.kommune.no/.well-known/security.txt
+  source: https://www.bergen.kommune.no/.well-known/security.txt
+  source_name: Expired security.txt
   comment: security.txt expired 2024-10-24. Confirm contact details with the municipality.
 
 - name: Handelsbanken
@@ -563,7 +565,8 @@
   type: contact-only
   status: unknown
   rewards: []
-  security_txt: https://holtalen.kommune.no/.well-known/security.txt
+  source: https://github.com/ahmadscience/norwegian-bug-bounty-disclosure-programs/blob/56a9d1a3823fdef108152d9ee694808939f71669/programs.yaml#L596
+  source_name: Historical Norwegian directory entry
   comment: The contact file returned HTTP 404 in December 2026.
 
 - name: JustisCERT
@@ -612,7 +615,8 @@
   type: contact-only
   status: unknown
   rewards: []
-  security_txt: https://www.ringerike.kommune.no/.well-known/security.txt
+  source: https://www.ringerike.kommune.no/.well-known/security.txt
+  source_name: Expired security.txt
   comment: security.txt expired 2026-10-13. Confirm contact details with the municipality.
 
 - name: Statens vegvesen
@@ -638,7 +642,8 @@
   type: contact-only
   status: unknown
   rewards: []
-  security_txt: https://www.sondre-land.kommune.no/.well-known/security.txt
+  source: https://www.sondre-land.kommune.no/.well-known/security.txt
+  source_name: Expired security.txt
   comment: security.txt expired 2024-01-31. Confirm contact details with the municipality.
 
 - name: Sykehuspartner
@@ -739,8 +744,6 @@
   type: rdp
   program_url: https://support.remarkable.com/s/article/Vulnerability-Disclosure-Policy
   rewards: [hall-of-fame]
-  security_txt: https://remarkable.com/.well-known/security.txt
-  comment: security.txt expired 2025-08-01. Use the policy page.
 
 - platform: intigriti
   visibility: undisclosed
@@ -822,7 +825,8 @@
   type: contact-only
   status: unknown
   rewards: []
-  security_txt: https://trondelagfylke.no/.well-known/security.txt
+  source: https://github.com/ahmadscience/norwegian-bug-bounty-disclosure-programs/blob/56a9d1a3823fdef108152d9ee694808939f71669/programs.yaml#L874
+  source_name: Historical Norwegian directory entry
   comment: The county's indexed contact page was readable, but the published address returned 404 on recheck.
 
 - name: Vestland fylkeskommune
@@ -832,8 +836,6 @@
   type: rdp
   program_url: https://www.vestlandfylke.no/security-policy
   rewards: []
-  security_txt: https://www.vestlandfylke.no/.well-known/security.txt
-  comment: security.txt expired 2025-12-13. Use the policy page.
 
 - name: Voss herad
   url: https://voss.herad.no

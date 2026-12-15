@@ -41,7 +41,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[European Southern Observatory](https://www.eso.org)|[security.txt](https://eso.org/.well-known/security.txt)|–|–|
 |[International Federation of Red Cross and Red Crescent Societies](https://www.ifrc.org)|[security.txt](https://www.ifrc.org/.well-known/security.txt)|–|–|
 |[Nordic Investment Bank](https://www.nib.int)|[security.txt](https://www.nib.int/.well-known/security.txt)|–|–|
-|[Permanent Court of Arbitration](https://pca-cpa.org) <span title="Uncertain status">⚠️</span>|[security.txt](https://pca-cpa.org/.well-known/security.txt)|–|The security.txt expired in May 2026. It states there is no bug bounty.|
+|[Permanent Court of Arbitration](https://pca-cpa.org) <span title="Uncertain status">⚠️</span>|–|–|The security.txt expired in May 2026. It states there is no bug bounty.<br>[Expired security.txt](https://pca-cpa.org/.well-known/security.txt)|
 |[UNOPS](https://www.unops.org) <span title="Uncertain status">⚠️</span>|–|–|UN Office for Project Services, Copenhagen. Its security.txt only points to a general contact form and lacks an Expires field.<br>[security.txt](https://unops.org/.well-known/security.txt)|
 
 ## Hall of Fame

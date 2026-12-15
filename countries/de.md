@@ -47,7 +47,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
-|[FAIR GmbH](https://fair-center.eu) <span title="Uncertain status">⚠️</span>|[security.txt](https://fair-center.eu/.well-known/security.txt)|–|The security.txt expired on 2026-12-01.|
+|[FAIR GmbH](https://fair-center.eu) <span title="Uncertain status">⚠️</span>|–|–|The security.txt expired on 2026-12-01.<br>[Expired security.txt](https://fair-center.eu/.well-known/security.txt)|
 |[FRITZ!](https://fritz.com)|–|–|[FRITZ! security information](https://fritz.com/en/pages/security-information-about-updates)|
 
 ## Hall of Fame

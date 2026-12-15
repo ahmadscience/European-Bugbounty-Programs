@@ -16,8 +16,7 @@
   visibility: public
   type: contact-only
   status: unknown
-  security_txt: https://mogila.gov.mk/.well-known/security.txt
-  program_url: https://mogila.gov.mk/.well-known/security.txt
   rewards: []
   source: https://mogila.gov.mk/.well-known/security.txt
+  source_name: Expired security.txt
   comment: "The published security.txt expired on 2025-12-31. The linked policy was unavailable on recheck."

@@ -410,7 +410,8 @@
   type: contact-only
   status: unknown
   rewards: []
-  security_txt: https://www.ellevio.se/.well-known/security.txt
+  source: https://www.ellevio.se/.well-known/security.txt
+  source_name: Expired security.txt
   comment: security.txt expired in August 2026.
 
 - name: Finansinspektionen
@@ -512,7 +513,8 @@
   type: contact-only
   status: unknown
   rewards: []
-  security_txt: https://www.mentimeter.com/.well-known/security.txt
+  source: https://www.mentimeter.com/.well-known/security.txt
+  source_name: Expired security.txt
   comment: security.txt expired in October 2026.
 
 - name: Nordnet
@@ -557,7 +559,8 @@
   type: contact-only
   status: unknown
   rewards: []
-  security_txt: https://www.riksdagen.se/.well-known/security.txt
+  source: https://www.riksdagen.se/.well-known/security.txt
+  source_name: Expired security.txt
   comment: Swedish Parliament. security.txt expired in October 2026.
 
 - name: Sandvik

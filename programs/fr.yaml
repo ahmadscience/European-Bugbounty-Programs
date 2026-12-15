@@ -159,7 +159,8 @@
   type: contact-only
   status: unknown
   rewards: []
-  security_txt: https://www.groupebpce.com/.well-known/security.txt
+  source: https://www.groupebpce.com/.well-known/security.txt
+  source_name: Expired security.txt
   comment: security.txt expired on 2025-12-31.
 
 - name: Bpifrance
@@ -546,7 +547,8 @@
   type: contact-only
   status: unknown
   rewards: []
-  security_txt: https://www.lvmh.com/.well-known/security.txt
+  source: https://www.lvmh.com/.well-known/security.txt
+  source_name: Expired security.txt
   comment: security.txt expired on 2025-12-31.
 
 - name: Lydia Solutions
@@ -586,7 +588,8 @@
   type: contact-only
   status: unknown
   rewards: []
-  security_txt: https://www.matmut.fr/.well-known/security.txt
+  source: https://www.matmut.fr/.well-known/security.txt
+  source_name: Expired security.txt
   comment: security.txt expired on 2024-05-05.
 
 - name: Mergify

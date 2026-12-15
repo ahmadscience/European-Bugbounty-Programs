@@ -22,4 +22,4 @@ Only a reporting channel is documented, such as a `security.txt`.
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
-|[Municipality of Mogila](https://mogila.gov.mk) <span title="Uncertain status">⚠️</span>|[Contact](https://mogila.gov.mk/.well-known/security.txt)|–|The published security.txt expired on 2025-12-31. The linked policy was unavailable on recheck.|
+|[Municipality of Mogila](https://mogila.gov.mk) <span title="Uncertain status">⚠️</span>|–|–|The published security.txt expired on 2025-12-31. The linked policy was unavailable on recheck.<br>[Expired security.txt](https://mogila.gov.mk/.well-known/security.txt)|
