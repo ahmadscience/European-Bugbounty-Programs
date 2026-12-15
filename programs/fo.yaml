@@ -27,3 +27,11 @@
   program_url: https://fae.fo/.well-known/security.txt
   rewards: []
   source: https://fae.fo/.well-known/security.txt
+
+- name: Viti
+  url: https://www.viti.fo
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.viti.fo/en/security
+  rewards: []

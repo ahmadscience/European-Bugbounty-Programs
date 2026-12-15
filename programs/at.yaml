@@ -9,3 +9,12 @@
   rewards: []
   security_txt: https://www.cert.at/.well-known/security.txt
   comment: "Austria's national vulnerability coordination channel."
+
+- name: Bitpanda
+  url: https://www.bitpanda.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.bitpanda.com/en/legal/bug-bounty
+  rewards: [money]
+  comment: The policy describes eligibility for payments in bitcoin.

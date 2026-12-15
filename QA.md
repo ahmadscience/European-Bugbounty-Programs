@@ -1,6 +1,6 @@
 # Data review and handoff · 2026-12-15
 
-**Status: first pass, incomplete.** New here? Read [AGENTS.md](AGENTS.md) first. 969 entries in 57 validated data files. The first coverage pass reviewed every country and territory in the directory. Vatican City remains the only jurisdiction without a verified reporting channel. A dash in the README's country table means no active entry is listed.
+**Status: first pass, incomplete.** New here? Read [AGENTS.md](AGENTS.md) first. 979 entries in 57 validated data files. The first coverage pass reviewed every country and territory in the directory. Vatican City remains the only jurisdiction without a verified reporting channel. A dash in the README's country table means no active entry is listed.
 
 ## How this edition was built
 
@@ -26,18 +26,18 @@
 | [Belgium and Luxembourg](docs/research-logs/be-lu.md) | be (79), lu (3) | Further Luxembourg sources. SWIFT's policy was readable through web search and direct checks still return 403. |
 | [UK, Ireland and dependencies](docs/research-logs/uk-ie.md) | gb (120), ie (4), im (1), je (1), gg (1), gi (1) | Broader platform and industry coverage and a recheck of Jersey's contact. |
 | [France, Monaco, Andorra](docs/research-logs/fr-mc-ad.md) | fr (105), mc (1), ad (1) | Further Monaco and Andorra sources. |
-| Austria, Switzerland, Liechtenstein | at (1), ch (125), li (1) | Austrian and Liechtenstein industry and platform coverage. |
+| Austria, Switzerland, Liechtenstein | at (2), ch (125), li (1) | Austrian and Liechtenstein industry and platform coverage. |
 | [Germany](docs/research-logs/de.md) | de (14) | First pass. Additional platform programs, sector coverage and broader `security.txt` discovery are still open. |
-| [Nordics and Baltics](docs/research-logs/nordic-baltic.md) | dk (30), se (73), fi (3), is (2), fo (3), ee (3), lv (2), lt (2) | Sector coverage in the new countries and the Swedish `security.txt` sweep. |
-| [Southern Europe](docs/research-logs/south.md) | es (19), pt (8), it (2), mt (4), sm (1), gr (2), cy (2) | **va**. Further Italy, Malta, Greece, Cyprus and San Marino sources. |
-| [Central and Eastern Europe](docs/research-logs/cee.md) | pl (33), cz (29), sk (2), si (1), hr (3), ro (4), bg (1), hu (1) | Sector coverage in the new countries. |
+| [Nordics and Baltics](docs/research-logs/nordic-baltic.md) | dk (30), se (73), fi (4), is (3), fo (4), ee (4), lv (3), lt (3) | Sector coverage in the new countries and the Swedish `security.txt` sweep. |
+| [Southern Europe](docs/research-logs/south.md) | es (19), pt (8), it (3), mt (5), sm (1), gr (2), cy (2) | **va**. Further Italy, Malta, Greece, Cyprus and San Marino sources. |
+| [Central and Eastern Europe](docs/research-logs/cee.md) | pl (33), cz (29), sk (2), si (1), hr (3), ro (4), bg (1), hu (2) | Sector coverage in the new countries. |
 | [East, Balkans, transcontinental](docs/research-logs/east.md) | ua (14), md (1), by (1), ru (1), rs (1), ba (1), me (1), mk (2), al (1), xk (1), tr (2), ge (1), am (1), az (1), kz (1) | Further reporting sources and platform coverage. |
 
 The [European coverage pass](docs/research-logs/coverage-2026-12.md) and [follow-up](docs/research-logs/follow-up-2026-12.md) record the primary sources and verification gaps.
 
 ## Known limitations
 
-- **Link health.** The [five-country expansion CI run](https://github.com/ahmadscience/European-Bugbounty-Programs/actions/runs/49629726287) checked 2,283 URLs and classified 17 unreachable network routes as dead. Direct checks confirmed 15 of those URLs were reachable. The checker now reports unreachable routes as blocked. Of 128 flagged `security.txt` files, 34 passed direct rechecks. Jobreg's homepage and policy still time out. The [follow-up log](docs/research-logs/follow-up-2026-12.md) records the fixes and remaining issues.
+- **Link health.** The [baseline CI run](https://github.com/ahmadscience/European-Bugbounty-Programs/actions/runs/49631547214) checked 2,310 URLs and recorded zero dead, with 239 blocked. Direct rechecks validated 17 of the 111 flagged security.txt files. See the [undercovered country review](docs/research-logs/undercovered-2026-12.md#link-audit-baseline) for the remaining findings.
 - **Bot protection.** Many large organizations return 403 to automated requests. Their entries are `status: unknown`, or were left out and noted in the logs.
 - **Rewards.** `money` was set only when the platform data or policy shows a payout. Gift cards count as money; T-shirts count as `swag`.
 - **Country of filing** is the headquarters of the entity running the program. Borderline cases (Airbus, Stellantis, groups with Dutch holding companies) are explained in the logs.

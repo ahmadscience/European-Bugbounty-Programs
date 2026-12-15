@@ -4,7 +4,7 @@ Generated from [`programs/lv.yaml`](../programs/lv.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**2 named entries** · 2 active · 0 uncertain · 0 paused
+**3 named entries** · 3 active · 0 uncertain · 0 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -16,3 +16,4 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |---|---|---|---|
 |[CERT.LV](https://cert.lv)|[Policy](https://cert.lv/en/about-us/responsible-disclosure-policy)|–|Applies to CERT.LV services.|
 |[CERT.LV](https://cert.lv) - National CVD coordination|[Policy](https://cvd.cert.lv/)|–|National vulnerability reporting platform for eligible Latvian systems.|
+|[Latvijas Banka](https://www.bank.lv)|[Policy](https://www.bank.lv/en/vulnerability-disclosure-policy)|–|Reports go directly to Latvijas Banka or through CERT.LV's coordinated disclosure platform.|

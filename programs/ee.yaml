@@ -29,3 +29,13 @@
   source: https://www.veriff.com/bug-bounty
   source_name: Veriff bug bounty
   comment: The platform lists the program as invitation-only.
+
+- name: Berryfoot Brewing Co.
+  unit: Kuulu
+  url: https://kuulu.ee/en
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://kuulu.ee/en/security
+  rewards: [hall-of-fame]
+  comment: The policy offers optional public credit.

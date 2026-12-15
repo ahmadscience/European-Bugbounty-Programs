@@ -9,3 +9,12 @@
   program_url: https://www.hckrt.com/vdp
   rewards: []
   comment: "Disclosure policy for Hackrate itself."
+
+- name: Verde Holding
+  unit: Bizonylat
+  url: https://bizonylat.hu/en
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://bizonylat.hu/en/security
+  rewards: []
