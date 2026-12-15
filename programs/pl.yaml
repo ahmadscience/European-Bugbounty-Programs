@@ -78,8 +78,9 @@
   type: contact-only
   status: unknown
   rewards: []
-  security_txt: https://ceneo.pl/.well-known/security.txt
-  comment: The security.txt expired in January 2023.
+  source: https://www.ceneo.pl/.well-known/security.txt
+  source_name: Historical security.txt
+  comment: The file uses a nonstandard expiry format and gives 31 January 2023 as its expiry date.
 
 - name: Centralny Ośrodek Informatyki
   url: https://www.gov.pl/web/coi

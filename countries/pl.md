@@ -51,7 +51,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |---|---|---|---|
 |[CD Projekt](https://www.cdprojekt.com)|–|–|Reports go through a web form. The security.txt has no Expires field.<br>[security.txt](https://cdprojekt.com/.well-known/security.txt)|
 |[CD Projekt](https://www.cdprojekt.com) - [GOG](https://www.gog.com)|–|–|The security.txt has no Expires field.<br>[security.txt](https://gog.com/.well-known/security.txt)|
-|[Ceneo](https://www.ceneo.pl) <span title="Uncertain status">⚠️</span>|[security.txt](https://ceneo.pl/.well-known/security.txt)|–|The security.txt expired in January 2023.|
+|[Ceneo](https://www.ceneo.pl) <span title="Uncertain status">⚠️</span>|–|–|The file uses a nonstandard expiry format and gives 31 January 2023 as its expiry date.<br>[Historical security.txt](https://www.ceneo.pl/.well-known/security.txt)|
 |[Docplanner](https://www.docplanner.com) - [ZnanyLekarz](https://www.znanylekarz.pl)|–|–|The security.txt has no Expires field.<br>[security.txt](https://znanylekarz.pl/.well-known/security.txt)|
 |[Empik](https://www.empik.com)|–|–|The security.txt has no Expires field.<br>[security.txt](https://empik.com/.well-known/security.txt)|
 |[home.pl](https://home.pl)|[security.txt](https://home.pl/.well-known/security.txt)|–|–|

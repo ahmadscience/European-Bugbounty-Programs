@@ -15,5 +15,5 @@ Only a reporting channel is documented, such as a `security.txt`.
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
 |[Digital Faroe Islands](https://talgildu.fo)|[Contact](https://talgildu.fo/.well-known/security.txt)|–|–|
-|[Government of the Faroe Islands](https://government.fo)|[Contact](https://government.fo/.well-known/security.txt)|–|–|
+|[Government of the Faroe Islands](https://www.government.fo)|[security.txt](https://www.government.fo/.well-known/security.txt)|–|–|
 |[Vágar Airport](https://fae.fo)|[Contact](https://fae.fo/.well-known/security.txt)|–|–|
