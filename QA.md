@@ -1,6 +1,6 @@
 # Data review and handoff · 2026-12-16
 
-**Status: first pass, incomplete.** New here? Read [AGENTS.md](AGENTS.md) first. 1002 entries in 57 validated data files. The first coverage pass reviewed every country and territory in the directory. Vatican City remains the only jurisdiction without a verified reporting channel. A dash in the README's country table means no active entry is listed.
+**Status: first pass, incomplete.** New here? Read [AGENTS.md](AGENTS.md) first. 1003 entries in 57 validated data files. The first coverage pass reviewed every country and territory in the directory. Vatican City remains the only jurisdiction without a verified reporting channel. A dash in the README's country table means no active entry is listed.
 
 ## How this edition was built
 
@@ -24,7 +24,7 @@
 | [EU and international](docs/research-logs/eu-int.md) | eu (8), int (15) | Complete. Leads for other countries are in the log: EURid and SWIFT for be, FAIR GmbH for de. |
 | [Netherlands](docs/research-logs/nl.md) | nl (126) | Partial: the sweep leads were not fully worked through. |
 | [Belgium and Luxembourg](docs/research-logs/be-lu.md) | be (79), lu (3) | Further Luxembourg sources. SWIFT's policy was readable through web search and direct checks still return 403. |
-| [UK, Ireland and dependencies](docs/research-logs/uk-ie.md) | gb (120), ie (6), im (1), je (2), gg (2), gi (2) | Broader platform and industry coverage and a recheck of Jersey's contact. |
+| [UK, Ireland and dependencies](docs/research-logs/uk-ie.md) | gb (120), ie (6), im (1), je (3), gg (2), gi (2) | Broader platform and industry coverage and a recheck of Jersey's contact. |
 | [France, Monaco, Andorra](docs/research-logs/fr-mc-ad.md) | fr (105), mc (1), ad (1) | Further Monaco and Andorra sources. |
 | Austria, Switzerland, Liechtenstein | at (2), ch (125), li (2) | Austrian and Liechtenstein industry and platform coverage. |
 | [Germany](docs/research-logs/de.md) | de (15) | First pass. Additional platform programs, sector coverage and broader `security.txt` discovery are still open. |
