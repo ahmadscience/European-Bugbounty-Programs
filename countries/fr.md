@@ -85,7 +85,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[La Poste](https://www.lapostegroupe.com)|[YesWeHack](https://vdp.laposte.fr/p/Security-Information)<br>[security.txt](https://laposte.fr/.well-known/security.txt)|–|Covers La Poste S.A. and its subsidiaries, incl. La Banque Postale.|
 |[Legrand](https://www.legrand.com) <span title="Uncertain status">⚠️</span>|[Policy](https://www.legrand.com/cybersecurity/en/cvd-policy)<br>[security.txt](https://www.legrand.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span> ?|The signed security.txt is valid and links policy and wall of thanks, but those pages block automated requests.|
 |[lemlist](https://www.lemlist.com)|[HackerOne](https://hackerone.com/lemlist)<br>[security.txt](https://www.lemlist.com/.well-known/security.txt)|–|–|
-|[Michelin](https://www.michelin.com)|[Policy](https://cert.michelin.com/hall-of-fame)<br>[security.txt](https://www.michelin.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|Reports go to the Michelin CERT, which credits researchers on its hall of fame.|
+|[Michelin](https://www.michelin.com)|[Policy](https://cert.michelin.com/vulnerability-disclosure-policy)|<span title="Hall of Fame">🏆</span>|Reports go to the Michelin CERT, which credits researchers on its hall of fame.<br>[Michelin CERT hall of fame](https://cert.michelin.com/hall-of-fame)|
 |[Mirakl](https://www.mirakl.com)|[YesWeHack](https://vdp.mirakl.com)|–|–|
 |[Mistral AI](https://mistral.ai)|[HackerOne](https://hackerone.com/58acc269-165e-4d18-a2d8-61f296cdea60/embedded_submissions/new)<br>[security.txt](https://mistral.ai/.well-known/security.txt)|–|Report form hosted on HackerOne, linked as Policy in security.txt.|
 |[Pluxee](https://www.pluxeegroup.com)|[YesWeHack](https://pluxee.vulnerability-disclosure.com)|–|–|
@@ -154,7 +154,7 @@ These programs may credit researchers publicly. Terms vary.
 - [Doctolib](https://yeswehack.com/programs/doctolib-public-bug-bounty-program)
 - [Gandi](https://www.gandi.net/fr/security-acknowledgements)
 - [Louis Vuitton](https://yeswehack.com/programs/louis-vuitton-malletier-public-bug-bounty-program)
-- [Michelin](https://cert.michelin.com/hall-of-fame)
+- [Michelin](https://cert.michelin.com/vulnerability-disclosure-policy)
 - [OVHcloud](https://yeswehack.com/programs/ovh)
 - [RENATER](https://www.renater.fr/hall-of-fame.html)
 - [Swapcard](https://yeswehack.com/programs/swapcard)
