@@ -1,4 +1,4 @@
-# Data review and handoff · 2026-12-15
+# Data review and handoff · 2026-12-16
 
 **Status: first pass, incomplete.** New here? Read [AGENTS.md](AGENTS.md) first. 1002 entries in 57 validated data files. The first coverage pass reviewed every country and territory in the directory. Vatican City remains the only jurisdiction without a verified reporting channel. A dash in the README's country table means no active entry is listed.
 
@@ -37,7 +37,7 @@ The [European coverage pass](docs/research-logs/coverage-2026-12.md) and [follow
 
 ## Known limitations
 
-- **Link health.** The [baseline CI run](https://github.com/ahmadscience/European-Bugbounty-Programs/actions/runs/49631547214) checked 2,310 URLs and recorded zero dead, with 239 blocked. Direct rechecks validated 17 of the 111 flagged security.txt files. See the [undercovered country review](docs/research-logs/undercovered-2026-12.md#link-audit-baseline) for the remaining findings.
+- **Link health.** The [16 December baseline CI run](https://github.com/ahmadscience/European-Bugbounty-Programs/actions/runs/49669470927) recorded zero dead links and flagged 110 security.txt files. Direct requests validated 16 of them. The [follow-up log](docs/research-logs/undercovered-2026-12.md#securitytxt-follow-up) records the verified repairs and publisher-side issues.
 - **Bot protection.** Many large organizations return 403 to automated requests. Their entries are `status: unknown`, or were left out and noted in the logs.
 - **Rewards.** `money` was set only when the platform data or policy shows a payout. Gift cards count as money; T-shirts count as `swag`.
 - **Country of filing** is the headquarters of the entity running the program. Borderline cases (Airbus, Stellantis, groups with Dutch holding companies) are explained in the logs.
