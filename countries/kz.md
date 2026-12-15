@@ -4,9 +4,17 @@ Generated from [`programs/kz.yaml`](../programs/kz.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**1 named entries** · 1 active · 0 uncertain · 0 paused
+**2 named entries** · 2 active · 0 uncertain · 0 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
+
+## Public bug bounties
+
+Active programs with cash rewards · **0**
+
+|Organization|Reporting|Rewards|Notes and source|
+|---|---|---|---|
+|[Bereke Bank](https://berekebank.kz)|–|Unspecified|The bank announced a public Tumar.One program. Its individual terms could not be verified.<br>[Bereke Bank launch announcement](https://berekebank.kz/ru/about/press_center/articles/327)|
 
 ## Disclosure policies
 

@@ -4,14 +4,15 @@ Generated from [`programs/ru.yaml`](../programs/ru.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**1 named entries** · 1 active · 0 uncertain · 0 paused
+**2 named entries** · 2 active · 0 uncertain · 0 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
 ## Public bug bounties
 
-Active programs with cash rewards · **1**
+Active programs with cash rewards · **2**
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
+|[VK](https://vk.company) - [VKontakte](https://vk.com)|[Standoff 365](https://bugbounty.standoff365.com/en-US/programs/vkontakte_vk)|<span title="Money">💰</span>|–|
 |[Yandex](https://yandex.com)|[Policy](https://yandex.com/bugbounty/)|<span title="Money">💰</span>|–|

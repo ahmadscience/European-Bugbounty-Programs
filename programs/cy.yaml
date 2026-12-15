@@ -17,3 +17,12 @@
   program_url: https://www.trading.com/eu/media/56_V1_20240703090610.pdf
   rewards: []
   comment: The policy covers the Cyprus-registered EU operator.
+
+- name: Euronodes
+  url: https://euronodes.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://kb.euronodes.com/bounties/security-bounty/
+  rewards: [money, hall-of-fame]
+  comment: The policy identifies the Limassol operator.

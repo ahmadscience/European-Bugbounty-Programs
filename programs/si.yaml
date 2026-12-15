@@ -8,3 +8,11 @@
   program_url: https://www.cert.si/koordinirano-razkrivanje-ranljivosti/
   rewards: []
   security_txt: https://www.cert.si/.well-known/security.txt
+
+- name: VitalIT
+  url: https://vitalit.si
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://vitalit.si/en/vulnerability-disclosure
+  rewards: []

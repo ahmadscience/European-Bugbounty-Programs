@@ -4,7 +4,7 @@ Generated from [`programs/sk.yaml`](../programs/sk.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**2 named entries** · 1 active · 1 uncertain · 0 paused
+**3 named entries** · 2 active · 1 uncertain · 0 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -16,3 +16,4 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |---|---|---|---|
 |[CSIRT.SK](https://www.csirt.gov.sk) <span title="Uncertain status">⚠️</span>|[Policy](https://www.csirt.gov.sk/nahlasit-zranitelnost.html)|–|The primary source was readable through web search, but the direct automated check was blocked.|
 |[SK-CERT](https://www.sk-cert.sk)|[Policy](https://www.sk-cert.sk/sk/rady-a-navody/oznamovanie-zranitelnosti/index.html)|–|–|
+|[Slovenská elektrizačná prenosová sústava](https://www.sepsas.sk)|[Policy](https://www.sepsas.sk/en/contacts/vulnerability-disclosure/)|–|Slovakia's transmission system operator provides a dedicated form for security reports.|

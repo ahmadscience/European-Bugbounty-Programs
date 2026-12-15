@@ -9,3 +9,12 @@
   program_url: https://www.scis.gov.az/az/news/view/385/xususi-rabite-ve-informasiya-tehlukesizliyi-dovlet-xidmeti-quot-bug-bounty-quot-proqramina-start-verir
   rewards: [money]
   comment: "The published event ran from 20 October to 15 November 2026."
+
+- name: Odlar Yurdu University
+  url: https://oyu.edu.az
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.oyu.edu.az/en
+  rewards: [money]
+  comment: The university lists 31 December 2026 as the end date of this round.

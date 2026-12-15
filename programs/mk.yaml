@@ -20,3 +20,12 @@
   source: https://mogila.gov.mk/.well-known/security.txt
   source_name: Expired security.txt
   comment: "The published security.txt expired on 2025-12-31. The linked policy was unavailable on recheck."
+
+- name: Vendor
+  url: https://vendorecommerce.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://vendorecommerce.com/en/security/disclosure
+  rewards: [hall-of-fame]
+  comment: Its terms identify the operator as Vendor DOOEL Skopje.
