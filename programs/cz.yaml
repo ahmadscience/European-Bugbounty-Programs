@@ -1,0 +1,287 @@
+# Czechia. Field reference: CONTRIBUTING.md#fields
+
+- name: Active24
+  url: https://www.active24.cz
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://faq.active24.com/cz/933388-Hl%C3%A1%C5%A1en%C3%AD-bezpe%C4%8Dnostn%C3%ADch-zranitelnost%C3%AD
+  rewards: [money]
+  security_txt: https://active24.cz/.well-known/security.txt
+  comment: Promises a financial reward for vulnerabilities rated serious.
+
+- name: Apify
+  url: https://apify.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://docs.apify.com/security/vulnerability-disclosure
+  rewards: [money]
+  security_txt: https://apify.com/.well-known/security.txt
+  comment: Calls itself a VDP, not a bug bounty. Rewards for high or critical findings are at Apify's discretion.
+
+- name: CESNET
+  url: https://www.cesnet.cz
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://csirt.cesnet.cz/en/vulnerability_report
+  rewards: []
+  source: https://cesnet.cz/.well-known/security.txt
+  source_name: security.txt
+  comment: National research and education network. The security.txt has no Expires field.
+
+- name: CoinMate
+  url: https://coinmate.io
+  platform: hackerone
+  visibility: public
+  type: bug-bounty
+  program_url: https://hackerone.com/coinmate
+  rewards: [money]
+  security_txt: https://coinmate.io/.well-known/security.txt
+
+- name: Comgate
+  url: https://www.comgate.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://comgate.cz/.well-known/security.txt
+
+- name: CSIRT.CZ
+  url: https://csirt.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  source: https://csirt.cz/.well-known/security.txt
+  source_name: security.txt
+  comment: National CSIRT operated by CZ.NIC. The security.txt has no Expires field.
+
+- name: CZ.NIC
+  url: https://www.nic.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://nic.cz/.well-known/security.txt
+
+- name: Česká televize
+  url: https://www.ceskatelevize.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ceskatelevize.cz/.well-known/security.txt
+
+- name: ČSFD
+  url: https://www.csfd.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  source: https://csfd.cz/.well-known/security.txt
+  source_name: security.txt
+  comment: The security.txt points to a developer page that is behind a bot check. It has no Expires field.
+
+- name: Erste Group
+  url: https://www.erstegroup.com
+  unit: Česká spořitelna
+  unit_url: https://www.csas.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://csas.cz/.well-known/security.txt
+
+- name: KBC Group
+  url: https://www.kbc.com
+  unit: ČSOB
+  unit_url: https://www.csob.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  source: https://csob.cz/.well-known/security.txt
+  source_name: security.txt
+  comment: The security.txt has no Expires field.
+
+- name: Charles University
+  url: https://cuni.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  program_url: https://csirt.cuni.cz/en/incident_reporting
+  rewards: []
+  security_txt: https://cuni.cz/.well-known/security.txt
+  comment: CSIRT-CUNI publishes an acknowledgements page.
+
+- name: Kiwi.com
+  url: https://www.kiwi.com
+  platform: hackerone
+  visibility: public
+  type: bug-bounty
+  program_url: https://hackerone.com/kiwicom
+  rewards: [money, swag]
+  source: https://www.kiwi.com/us/pages/security
+  source_name: Kiwi.com
+
+- name: Masaryk University
+  url: https://www.muni.cz
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://security.muni.cz/en/responsible_disclosure
+  rewards: [hall-of-fame]
+  security_txt: https://www.muni.cz/.well-known/security.txt
+
+- name: Notino
+  url: https://www.notino.cz
+  platform: none
+  visibility: public
+  type: rdp
+  status: unknown
+  program_url: https://www.notino.com/acknowledgements/
+  rewards: [hall-of-fame]
+  security_txt: https://notino.cz/.well-known/security.txt
+  comment: The security.txt expired in April 2025. Its bug bounty policy URL now redirects to an acknowledgements page.
+
+- name: NÚKIB
+  url: https://nukib.gov.cz
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://nukib.gov.cz/cs/kontakty/cvd-politika/
+  rewards: [hall-of-fame]
+  comment: Covers nukib.gov.cz. The government CERT at NÚKIB is also the national CVD coordinator.
+
+- name: O2 Czech Republic
+  url: https://www.o2.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://o2.cz/.well-known/security.txt
+  comment: The security.txt contact is the web agency Etnetera.
+
+- name: Portál veřejné správy
+  url: https://gov.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://gov.cz/.well-known/security.txt
+
+- name: Raiffeisen Bank International
+  url: https://www.rbinternational.com
+  unit: Raiffeisenbank
+  unit_url: https://www.rb.cz
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.rb.cz/cvd-policy
+  rewards: []
+  security_txt: https://rb.cz/.well-known/security.txt
+  comment: No financial rewards. High and critical findings get personal recognition.
+
+- name: Rohlik
+  url: https://www.rohlik.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  source: https://rohlik.cz/.well-known/security.txt
+  source_name: security.txt
+  comment: The security.txt has no Expires field.
+
+- name: Rossum
+  url: https://rossum.ai
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://rossum.ai/.well-known/security.txt
+
+- name: SatoshiLabs
+  url: https://satoshilabs.com
+  unit: Trezor
+  unit_url: https://trezor.io
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://trezor.io/security
+  rewards: [money]
+  source: https://trezor.io/.well-known/security.txt
+  source_name: security.txt
+  comment: Rewards up to 100,000 USD for critical issues. The security.txt has no Expires field.
+
+- name: Seznam.cz
+  url: https://www.seznam.cz
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.seznam.cz/.well-known/security-policy.html
+  rewards: [money, hall-of-fame]
+  security_txt: https://seznam.cz/.well-known/security.txt
+  comment: Rewards for high or critical issues. The hall of fame lists rewards paid in CZK.
+
+- name: Shoptet
+  url: https://www.shoptet.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://shoptet.cz/.well-known/security.txt
+
+- name: Société Générale
+  url: https://www.societegenerale.com
+  unit: Komerční banka
+  unit_url: https://www.kb.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://kb.cz/.well-known/security.txt
+
+- name: Deutsche Telekom
+  url: https://www.telekom.com
+  unit: T-Mobile Czech Republic
+  unit_url: https://www.t-mobile.cz
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.t-mobile.cz/bug-bounty
+  rewards: [money]
+  source: https://t-mobile.cz/.well-known/security.txt
+  source_name: security.txt
+  comment: Covers www.t-mobile.cz and muj.t-mobile.cz. The security.txt has no Expires field.
+
+- name: Sykora IT
+  url: https://www.sykorait.com
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/sykora-it-market
+  rewards: [money]
+  comment: Atlassian Marketplace app vendor.
+
+- name: Volkswagen Group
+  url: https://www.volkswagen-group.com
+  unit: Škoda Auto
+  unit_url: https://www.skoda-auto.com
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  status: paused
+  program_url: https://app.intigriti.com/programs/skodaauto/skodaautoprivatebugbountyprogram/detail
+  rewards: [money]
+  comment: Run by Škoda Auto for the MyŠkoda app. Intigriti lists it as suspended.
+
+- name: WEDOS
+  url: https://www.wedos.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://wedos.cz/.well-known/security.txt
+  comment: The policy and hall of fame URLs in the security.txt return 404.

@@ -1,0 +1,269 @@
+# Denmark. Field reference: CONTRIBUTING.md#fields
+
+- name: Danske Bank
+  url: https://danskebank.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://danskebank.com/responsible-disclosure
+  rewards: []
+  comment: No monetary rewards, discounts or other compensation.
+
+- name: DFDS
+  url: https://www.dfds.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.dfds.com/en/legal/responsible-disclosure-policy
+  rewards: []
+  comment: No monetary rewards.
+
+- name: IT University of Copenhagen
+  url: https://www.itu.dk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.itu.dk/.well-known/security-policy.txt
+  rewards: []
+  security_txt: https://itu.dk/.well-known/security.txt
+  comment: No bug bounty.
+
+- name: LEGO
+  url: https://www.lego.com
+  platform: none
+  visibility: public
+  type: rdp
+  status: unknown
+  program_url: https://www.lego.com/en-us/legal/notices-and-policies/responsible-disclosure-policy
+  rewards: []
+  comment: Policy found via search on lego.com, but the page blocked automated access in December 2026.
+
+- name: Netcompany
+  url: https://www.netcompany.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.netcompany.com/responsible-disclosure
+  rewards: []
+  security_txt: https://netcompany.com/.well-known/security.txt
+  comment: No bug bounty or hall of fame.
+
+- name: Novo Nordisk
+  url: https://www.novonordisk.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.novonordisk.com/contact-us/report-a-security-vulnerability.html
+  rewards: []
+
+- name: Ørsted
+  url: https://orsted.com
+  platform: none
+  visibility: public
+  type: vdp
+  status: unknown
+  program_url: https://orsted.com/.well-known/vulnerability-disclosure-policy.html
+  rewards: []
+  comment: Policy found via search on orsted.com, but the page blocked automated access in December 2026.
+
+- name: Pleo
+  url: https://www.pleo.io
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.pleo.io/en/vulnerability-disclosure-policy
+  rewards: []
+  security_txt: https://www.pleo.io/.well-known/security.txt
+
+- name: Punktum dk
+  url: https://punktum.dk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://punktum.dk/en/societal-responsibility/a-secure-dk/security-in-punktum-dk/responsible-disclosure-of-security-vulnerabilities
+  rewards: []
+  security_txt: https://punktum.dk/.well-known/security.txt
+  comment: Registry for the .dk domain, formerly DK Hostmaster.
+
+- name: Saxo Bank
+  url: https://www.home.saxo
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.home.saxo/legal/vulnerability-disclosure-policy/vulnerability-disclosure-policy
+  rewards: [hall-of-fame]
+  security_txt: https://www.home.saxo/.well-known/security.txt
+
+- name: Tryg
+  url: https://tryg.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://tryg.com/en/responsible-disclosure/
+  rewards: []
+  security_txt: https://tryg.dk/.well-known/security.txt
+
+- name: Aarhus University
+  url: https://au.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://au.dk/.well-known/security.txt
+
+- name: Arbejdernes Landsbank
+  url: https://www.al-bank.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  status: unknown
+  rewards: []
+  security_txt: https://www.al-bank.dk/.well-known/security.txt
+  comment: security.txt expired in December 2025 and its policy link redirects to the home page.
+
+- name: ATP
+  url: https://www.atp.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.atp.dk/.well-known/security.txt
+
+- name: Bang & Olufsen
+  url: https://www.bang-olufsen.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.bang-olufsen.com/.well-known/security.txt
+  comment: security.txt has no Expires field.
+
+- name: Bankdata
+  url: https://www.bankdata.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.bankdata.dk/.well-known/security.txt
+
+- name: Danske Spil
+  url: https://danskespil.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  status: unknown
+  rewards: []
+  security_txt: https://danskespil.dk/.well-known/security.txt
+  comment: security.txt expired on 1 December 2026.
+
+- name: DR
+  url: https://www.dr.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.dr.dk/.well-known/security.txt
+  comment: Danish public broadcaster.
+
+- name: DSB
+  url: https://www.dsb.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.dsb.dk/.well-known/security.txt
+  comment: The policy page linked from security.txt returned 404 in December 2026.
+
+- name: JYSK
+  url: https://www.jysk.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.jysk.com/.well-known/security.txt
+
+- name: Københavns Kommune
+  url: https://www.kk.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.kk.dk/.well-known/security.txt
+  comment: City of Copenhagen.
+
+- name: A.P. Moller - Maersk
+  url: https://www.maersk.com
+  platform: none
+  visibility: public
+  type: contact-only
+  status: unknown
+  rewards: []
+  security_txt: https://www.maersk.com/.well-known/security.txt
+  comment: security.txt expired in June 2026.
+
+- name: Norlys
+  url: https://norlys.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://norlys.dk/.well-known/security.txt
+
+- name: Nykredit
+  url: https://www.nykredit.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.nykredit.dk/.well-known/security.txt
+
+- name: one.com
+  url: https://www.one.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.one.com/.well-known/security.txt
+
+- name: Simply.com
+  url: https://www.simply.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.simply.com/.well-known/security.txt
+
+- name: Too Good To Go
+  url: https://www.toogoodtogo.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.toogoodtogo.com/.well-known/security.txt
+  comment: security.txt has no Expires field.
+
+- name: Trustpilot
+  url: https://www.trustpilot.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.trustpilot.com/.well-known/security.txt
+
+- name: TV 2 Danmark
+  url: https://tv2.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://tv2.dk/.well-known/security.txt
+  comment: The policy PDF linked from security.txt now redirects to the corporate home page.
+
+- name: Vestas
+  url: https://www.vestas.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.vestas.com/.well-known/security.txt
+  comment: security.txt has no Expires field.

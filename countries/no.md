@@ -4,20 +4,19 @@ Generated from [`programs/no.yaml`](../programs/no.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**103 named entries** · 91 active · 11 uncertain · 1 paused
+**99 named entries** · 87 active · 11 uncertain · 1 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
 ## Public bug bounties
 
-Active programs with cash rewards · **8**
+Active programs with cash rewards · **7**
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
 |[DN](https://www.dn.no)|[Policy](https://www.dn.no/kundeservice/faq/vilkar-og-personvern/bug-bounty)|<span title="Money">💰</span>|Dagens Næringsliv. Reward based on severity, report to sikkerhet@dn.no.|
 |[Dune Analytics](https://dune.com)|[Policy](https://docs.dune.com/web-app/bug-bounty)|<span title="Money">💰</span>|Norwegian-founded, now an international company.|
 |[Kantega](https://www.kantega.no) - Kantega SSO|[Bugcrowd](https://bugcrowd.com/engagements/kantega)<br>[security.txt](https://www.kantega.no/.well-known/security.txt)|<span title="Money">💰</span>|Covers the SSO product, not necessarily all of kantega.no.<br>Launched Sep 2020|
-|[Klarna](https://www.klarna.com)|[HackerOne](https://hackerone.com/klarna/policy_scopes)|<span title="Money">💰</span>|Nordic fintech with operations in Norway.|
 |[Morgenbladet](https://morgenbladet.no)|[Policy](https://www.morgenbladet.no/kontakt-oss)|Unspecified|See “Sikkerhetsfeil og bug bounty”. Rewards depend on severity and report detail.|
 |[NBX](https://nbx.com)|[Open Bug Bounty](https://openbugbounty.org/bugbounty/nbxsec/)<br>[security.txt](https://app.nbx.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Rewards are paid in bitcoin.<br>[NBX](https://nbx.com/en/security)|
 |[Opera Software](https://www.opera.com)|[Bugcrowd](https://bugcrowd.com/opera)<br>[security.txt](https://opera.com/.well-known/security.txt)|<span title="Money">💰</span>|Launched no later than 2018 · [Opera](https://security.opera.com/en/bug-bounty/)|
@@ -60,7 +59,6 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Clevo](https://clevo.no)|[Policy](https://clevo.no/ansvarlig-varsling)|–|Public credit available on request.|
 |[Cognite](https://www.cognite.com)|[Policy](https://docs.cognite.com/cdf/trust/vulnerability-disclosure-policy)<br>[security.txt](https://www.cognite.com/.well-known/security.txt)|–|–|
 |[Dagbladet](https://www.dagbladet.no) <span title="Uncertain status">⚠️</span>|[HackerOne](https://hackerone.com/dagbladet)|–|Generic HackerOne listing, scope and terms are unclear.|
-|[Danske Bank](https://danskebank.com)|[Policy](https://danskebank.com/responsible-disclosure)|–|Nordic group, covers Danske Bank Norge.|
 |[Digdir](https://www.digdir.no)|[Policy](https://www.digdir.no/digdir/responsible-disclosure-policy/6386)<br>[security.txt](https://www.digdir.no/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|–|
 |[Equinor](https://www.equinor.com)|[Policy](https://www.equinor.com/about-us/csirt)<br>[security.txt](https://www.equinor.com/.well-known/security.txt)|–|–|
 |[Euronext Securities Oslo](https://www.euronext.com)|[Policy](https://www.euronext.com/en/post-trade/euronext-securities/oslo/about-us/vulnerability-reporting)|–|Formerly Verdipapirsentralen, abbreviated VPS.|
@@ -98,12 +96,10 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[SAS](https://www.flysas.com)|[Policy](https://www.sasgroup.net/contact/vulnerability-disclosure-policy/)<br>[security.txt](https://www.flysas.com/.well-known/security.txt)|–|No bounty. SAS may offer recognition at its discretion.|
 |[Signicat](https://www.signicat.com)|[Intigriti](https://app.intigriti.com/programs/signicat/signicatresponsibledisclosure/detail)<br>[security.txt](https://www.signicat.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|–|
 |[Storebrand](https://www.storebrand.no)|[Intigriti](https://app.intigriti.com/programs/spp-storebrand/storebrand-rd/detail)<br>[security.txt](https://www.storebrand.no/.well-known/security.txt)|–|Launched Jan 2026|
-|[Swedbank](https://www.swedbank.no)|[Policy](https://www.swedbank.no/kontakt-oss/har-du-funnet-et-sikkerhetshull.html)|–|Norwegian reporting page. The bank recommends PGP.|
 |[Sykehuspartner](https://www.sykehuspartner.no)|[Policy](https://www.sykehuspartner.no/4a7d73/siteassets/documents/sikkerhet/sikkerhet---regionale-bruksvilkar/en-38-responsible-disclosure-policy.pdf)<br>[security.txt](https://www.sykehuspartner.no/.well-known/security.txt)|–|Shared policy for Helse Sør-Øst. Letter of recognition, no cash reward.|
 |[Tally](https://www.tally.no)|[Policy](https://www.tally.no/sikkerhet)|–|See the responsible disclosure section.|
 |[Telenor](https://www.telenor.com)|[HackerOne](https://hackerone.com/telenor_group)|<span title="Hall of Fame">🏆</span>|–|
 |[Telia](https://www.telia.no)|[HackerOne](https://hackerone.com/teliasoneraab)|–|Nordic group, no Norway-specific scope confirmed.|
-|[Tryg Forsikring](https://www.tryg.no)|[Policy](https://tryg.com/en/responsible-disclosure)<br>[security.txt](https://tryg.dk/.well-known/security.txt)|–|Nordic group, covers Tryg Norge.|
 |[TV 2](https://www.tv2.no)|[Policy](https://info.tv2.no/info/artikkel/responsible-disclosure-policy)<br>[security.txt](https://www.tv2.no/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|–|
 |[Universitetet i Oslo](https://www.uio.no)|[Policy](https://www.uio.no/english/services/it/security/cert/vulnerability-disclosure-policy.html)<br>[security.txt](https://www.uio.no/.well-known/security.txt)|–|Run by UiO-CERT.|
 |[Universitetet i Oslo](https://www.uio.no) - Nettskjema|[Policy](https://www.uio.no/tjenester/it/adm-app/nettskjema/mer-om/informasjonssikkerhet/responsible-disclosure.html)|–|Separate policy for Nettskjema. No bounty program.|

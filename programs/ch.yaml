@@ -1,0 +1,1171 @@
+# Switzerland. Field reference: CONTRIBUTING.md#fields
+
+- name: Swiss Federal Administration
+  url: https://www.admin.ch
+  unit: National Cyber Security Centre
+  unit_url: https://www.bacs.admin.ch
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.bacs.admin.ch/en/reporting-a-vulnerability
+  rewards: []
+  security_txt: https://www.bacs.admin.ch/.well-known/security.txt
+  comment: The Federal Office for Cyber Security handles reports on federal systems and coordinates other Swiss disclosures.
+
+- name: Swiss Federal Administration
+  url: https://www.admin.ch
+  unit: National Cyber Security Centre
+  unit_url: https://www.bacs.admin.ch
+  platform: bugbountych
+  visibility: private-known
+  type: bug-bounty
+  rewards: [money]
+  launched: 2021-05
+  source: https://www.bacs.admin.ch/en/bericht-bb-en
+  source_name: NCSC
+  comment: Invite-only federal bug bounty programmes run by the NCSC with Bug Bounty Switzerland, now SignalFisher.
+
+- name: Canton of Zurich
+  url: https://www.zh.ch
+  platform: bugbountych
+  visibility: public
+  type: vdp
+  program_url: https://app.signalfisher.com/public/engagement/details/43f98579-7afc-400e-a5fa-f64c15e2bb90
+  rewards: []
+  security_txt: https://www.zh.ch/.well-known/security.txt
+  launched: 2025-03
+
+- name: Canton of Geneva
+  url: https://www.ge.ch
+  platform: bugbountych
+  visibility: public
+  type: vdp
+  program_url: https://app.signalfisher.com/public/engagement/details/677a659f-ae2d-433c-a533-a320dc2616c6
+  rewards: []
+  security_txt: https://www.ge.ch/.well-known/security.txt
+  launched: 2024-09
+
+- name: Canton of Aargau
+  url: https://www.ag.ch
+  platform: bugbountych
+  visibility: public
+  type: vdp
+  program_url: https://app.signalfisher.com/public/engagement/details/c1788598-bb0b-4e93-8812-27f5712d7aaf
+  rewards: []
+  security_txt: https://www.ag.ch/.well-known/security.txt
+  launched: 2024-04
+
+- name: Canton of Jura
+  url: https://www.jura.ch
+  platform: bugbountych
+  visibility: public
+  type: vdp
+  program_url: https://app.signalfisher.com/public/engagement/details/e9d09507-886e-4a6d-8808-883033d824e9
+  rewards: []
+  security_txt: https://www.jura.ch/.well-known/security.txt
+  launched: 2024-08
+
+- name: City of Zurich
+  url: https://www.stadt-zuerich.ch
+  platform: bugbountych
+  visibility: public
+  type: vdp
+  program_url: https://app.signalfisher.com/public/engagement/details/9c2f5e93-58e7-4b9a-aa16-59f3c8150565
+  rewards: []
+  launched: 2026-03
+
+- name: Canton of Vaud
+  url: https://www.vd.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.vd.ch/.well-known/security.txt
+  comment: security.txt links to a VDP form that was unavailable when checked.
+
+- name: Canton of Basel-Stadt
+  url: https://www.bs.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  status: unknown
+  rewards: []
+  security_txt: https://www.bs.ch/.well-known/security.txt
+  comment: security.txt expired on 2025-12-31.
+
+- name: Swiss Post
+  url: https://www.post.ch
+  platform: yeswehack
+  visibility: public
+  type: bug-bounty
+  program_url: https://yeswehack.com/programs/swiss-post
+  rewards: [money]
+  security_txt: https://www.post.ch/.well-known/security.txt
+
+- name: Swiss Post
+  url: https://www.post.ch
+  unit: E-Voting
+  platform: yeswehack
+  visibility: public
+  type: bug-bounty
+  program_url: https://yeswehack.com/programs/swiss-post-evoting
+  rewards: [money]
+  security_txt: https://www.post.ch/.well-known/security.txt
+  comment: E-voting system programme.
+
+- name: Swiss Post
+  url: https://www.post.ch
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://vdp.post.ch/p/Information-Security
+  rewards: []
+  security_txt: https://www.post.ch/.well-known/security.txt
+
+- name: Infomaniak
+  url: https://www.infomaniak.com
+  platform: yeswehack
+  visibility: public
+  type: bug-bounty
+  program_url: https://yeswehack.com/programs/infomaniak-bug-bounty-program
+  rewards: [money]
+
+- name: Infomaniak
+  url: https://www.infomaniak.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://infomaniak.vulnerability-disclosure.com
+  rewards: []
+
+- name: OneDoc
+  url: https://www.onedoc.ch
+  platform: yeswehack
+  visibility: public
+  type: bug-bounty
+  program_url: https://yeswehack.com/programs/onedoc-sa-bug-bounty-program
+  rewards: [money]
+
+- name: SBB
+  url: https://www.sbb.ch
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.intigriti.com/programs/sbb/sbbglobal/detail
+  rewards: [money]
+  security_txt: https://www.sbb.ch/.well-known/security.txt
+
+- name: Exoscale
+  url: https://www.exoscale.com
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.intigriti.com/programs/exoscale/excoscalebugbounty/detail
+  rewards: [money]
+  security_txt: https://www.exoscale.com/.well-known/security.txt
+  comment: Part of A1 Digital.
+
+- name: Nestlé
+  url: https://www.nestle.com
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://www.intigriti.com/programs/nestl%C3%A9/nestl%C3%A9vdp/detail
+  rewards: []
+
+- name: Bühler Group
+  url: https://www.buhlergroup.com
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://www.intigriti.com/programs/buhlergroup/buhlergroupvdp/detail
+  rewards: []
+  security_txt: https://www.buhlergroup.com/.well-known/security.txt
+
+- name: Arbonia
+  url: https://www.arbonia.com
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://www.intigriti.com/programs/arbonia/arboniavdpprogram/detail
+  rewards: []
+
+- name: University of Basel
+  url: https://www.unibas.ch
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://www.intigriti.com/programs/universityofbasel/universityofbaselvdp/detail
+  rewards: []
+
+- name: University Hospital Zurich
+  url: https://www.usz.ch
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://www.intigriti.com/programs/universitatsspitalzurich/usz-vdp/detail
+  rewards: []
+
+- name: TX Group
+  url: https://tx.group
+  unit: 20 Minuten
+  unit_url: https://www.20min.ch
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/twentyminuten
+  rewards: [money]
+
+- name: TX Group
+  url: https://tx.group
+  unit: Tamedia
+  unit_url: https://www.tamedia.ch
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/tamedia
+  rewards: [money]
+
+- name: Meetical
+  url: https://meetical.io
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/meetical
+  rewards: [money]
+  comment: Atlassian Marketplace partner programme.
+
+- name: Cappsule
+  url: https://cappsule.io
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/cappsule-sarl
+  rewards: [money]
+  comment: Atlassian Marketplace partner programme.
+
+- name: SIX Group
+  url: https://www.six-group.com
+  platform: hackerone
+  visibility: public
+  type: bug-bounty
+  program_url: https://hackerone.com/six-group
+  rewards: [money]
+  comment: security.txt expired on 2025-12-31.
+
+- name: Logitech
+  url: https://www.logitech.com
+  platform: hackerone
+  visibility: public
+  type: bug-bounty
+  program_url: https://hackerone.com/logitech
+  rewards: [money, hall-of-fame]
+  security_txt: https://www.logitech.com/.well-known/security.txt
+
+- name: Acronis
+  url: https://www.acronis.com
+  platform: hackerone
+  visibility: public
+  type: bug-bounty
+  program_url: https://hackerone.com/acronis
+  rewards: [money]
+
+- name: ABB
+  url: https://www.abb.com
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://hackerone.com/abb
+  rewards: []
+  security_txt: https://www.abb.com/.well-known/security.txt
+
+- name: Zurich Insurance
+  url: https://www.zurich.com
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://hackerone.com/zurich-insurance
+  rewards: []
+
+- name: "On"
+  url: https://www.on.com
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://hackerone.com/on
+  rewards: []
+
+- name: Alohi
+  url: https://www.alohi.com
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://hackerone.com/alohi
+  rewards: []
+  comment: Maker of Fax.Plus and Sign.Plus.
+
+- name: Gmelius
+  url: https://gmelius.com
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://hackerone.com/gmelius
+  rewards: []
+
+- name: Roche
+  url: https://www.roche.com
+  platform: hackerone
+  visibility: private-known
+  type: vdp
+  status: unknown
+  rewards: []
+  source: https://www.roche.com/.well-known/security.txt
+  source_name: security.txt
+  comment: security.txt points to a HackerOne policy, but the programme is not in the public HackerOne directory and the file has no Expires.
+
+- name: Neue Zürcher Zeitung
+  url: https://www.nzz.ch
+  platform: bugbountych
+  visibility: public
+  type: vdp
+  program_url: https://app.signalfisher.com/public/engagement/details/fec64995-e81c-493b-92ee-f68149a27ab4
+  rewards: []
+  security_txt: https://www.nzz.ch/.well-known/security.txt
+  launched: 2025-05
+
+- name: Baloise
+  url: https://www.baloise.com
+  platform: bugbountych
+  visibility: public
+  type: vdp
+  program_url: https://app.signalfisher.com/public/engagement/details/568e2d99-380c-433b-86fd-8ee6063fc141
+  rewards: []
+  security_txt: https://www.baloise.com/.well-known/security.txt
+  launched: 2025-02
+  comment: Listed as Helvetia Baloise VDP.
+
+- name: Mobiliar
+  url: https://www.mobiliar.ch
+  platform: bugbountych
+  visibility: public
+  type: vdp
+  program_url: https://app.signalfisher.com/public/engagement/details/470451ae-a71a-4b88-b86e-7d66601b3536
+  rewards: []
+  security_txt: https://www.mobiliar.ch/.well-known/security.txt
+  launched: 2025-03
+
+- name: Mobiliar
+  url: https://www.mobiliar.ch
+  unit: XpertCenter
+  platform: bugbountych
+  visibility: public
+  type: vdp
+  program_url: https://app.signalfisher.com/public/engagement/details/065351e2-2766-4169-aab9-dc4abaca3cb1
+  rewards: []
+  launched: 2026-04
+
+- name: Valiant Bank
+  url: https://www.valiant.ch
+  platform: bugbountych
+  visibility: public
+  type: vdp
+  program_url: https://app.signalfisher.com/public/engagement/details/26ed354b-a1b8-4180-9668-71c58f419812
+  rewards: []
+  security_txt: https://www.valiant.ch/.well-known/security.txt
+  launched: 2024-07
+
+- name: Schwyzer Kantonalbank
+  url: https://www.szkb.ch
+  platform: bugbountych
+  visibility: public
+  type: vdp
+  program_url: https://app.signalfisher.com/public/engagement/details/8e0b15d5-9916-497d-ae1f-639e78a772fd
+  rewards: []
+  security_txt: https://www.szkb.ch/.well-known/security.txt
+  launched: 2024-04
+  comment: Also covers the cantonal pension fund of Schwyz.
+
+- name: Lienhardt & Partner Privatbank
+  url: https://www.lienhardt.ch
+  platform: bugbountych
+  visibility: public
+  type: vdp
+  program_url: https://app.signalfisher.com/public/engagement/details/9aaae401-7099-4ba7-88a6-fc949eb567ad
+  rewards: []
+  launched: 2025-06
+
+- name: KPT
+  url: https://www.kpt.ch
+  platform: bugbountych
+  visibility: public
+  type: vdp
+  program_url: https://app.signalfisher.com/public/engagement/details/291c747e-d690-45bd-9aa3-54990d75e265
+  rewards: []
+  security_txt: https://www.kpt.ch/.well-known/security.txt
+  launched: 2024-02
+
+- name: Atupri
+  url: https://www.atupri.ch
+  platform: bugbountych
+  visibility: public
+  type: vdp
+  program_url: https://app.signalfisher.com/public/engagement/details/a7b2e7e1-a5f0-41e6-98fe-7a9d1dfa4014
+  rewards: []
+  launched: 2025-11
+
+- name: Kudelski Group
+  url: https://www.kudelski.com
+  unit: Nagra
+  unit_url: https://www.nagra.com
+  platform: bugbountych
+  visibility: public
+  type: vdp
+  program_url: https://app.signalfisher.com/public/engagement/details/13237a73-75c3-49a9-ab0d-26655f0fcf31
+  rewards: []
+  security_txt: https://www.nagra.com/.well-known/security.txt
+  launched: 2025-10
+
+- name: Stadler Rail
+  url: https://www.stadlerrail.com
+  platform: bugbountych
+  visibility: public
+  type: vdp
+  program_url: https://app.signalfisher.com/public/engagement/details/815cf11b-5835-4f8c-94f7-1cfb11f9943f
+  rewards: []
+  security_txt: https://www.stadlerrail.com/.well-known/security.txt
+  launched: 2026-06
+
+- name: Sensirion
+  url: https://sensirion.com
+  platform: bugbountych
+  visibility: public
+  type: vdp
+  program_url: https://app.signalfisher.com/public/engagement/details/1783d3b1-7d98-4971-8dd0-0754c08b053a
+  rewards: []
+  launched: 2026-09
+
+- name: Sulzer
+  url: https://www.sulzer.com
+  platform: bugbountych
+  visibility: public
+  type: vdp
+  program_url: https://app.signalfisher.com/public/engagement/details/b1830ea9-e387-4778-9364-97a05576c3f0
+  rewards: []
+  security_txt: https://www.sulzer.com/.well-known/security.txt
+  launched: 2025-04
+
+- name: Landqart
+  url: https://www.landqart.com
+  platform: bugbountych
+  visibility: public
+  type: vdp
+  program_url: https://app.signalfisher.com/public/engagement/details/e0a9f8fe-ef96-45c9-99e7-f6d4453dfbff
+  rewards: []
+  launched: 2026-10
+
+- name: Aargau Verkehr
+  url: https://www.aargauverkehr.ch
+  platform: bugbountych
+  visibility: public
+  type: vdp
+  program_url: https://app.signalfisher.com/public/engagement/details/cb21619f-715b-430a-8858-059ebc646ea7
+  rewards: []
+  security_txt: https://www.aargauverkehr.ch/.well-known/security.txt
+  launched: 2025-03
+
+- name: Jungfrau Railways
+  url: https://www.jungfrau.ch
+  platform: bugbountych
+  visibility: public
+  type: vdp
+  program_url: https://app.signalfisher.com/public/engagement/details/cc9f13b5-5568-4cc6-8f83-6ca747751b1a
+  rewards: []
+  security_txt: https://www.jungfrau.ch/.well-known/security.txt
+  launched: 2025-03
+
+- name: Gösgen-Däniken Nuclear Power Plant
+  url: https://www.kkg.ch
+  platform: bugbountych
+  visibility: public
+  type: vdp
+  program_url: https://app.signalfisher.com/public/engagement/details/3b8277b1-4b39-41ad-b7d8-74c6a5ec78cf
+  rewards: []
+  launched: 2025-04
+
+- name: Energie Wasser Bern
+  url: https://www.ewb.ch
+  platform: bugbountych
+  visibility: public
+  type: vdp
+  program_url: https://app.signalfisher.com/public/engagement/details/60614891-2c06-4dca-9aa5-b2309136b8ac
+  rewards: []
+  security_txt: https://www.ewb.ch/.well-known/security.txt
+  launched: 2026-02
+
+- name: EKT Energie Thurgau
+  url: https://www.ekt.ch
+  platform: bugbountych
+  visibility: public
+  type: vdp
+  program_url: https://app.signalfisher.com/public/engagement/details/7c6f9d41-44eb-4fdb-a046-dd742cfb661c
+  rewards: []
+  security_txt: https://www.ekt.ch/.well-known/security.txt
+  launched: 2024-05
+
+- name: St. Gallisch-Appenzellische Kraftwerke
+  url: https://www.sak.ch
+  platform: bugbountych
+  visibility: public
+  type: vdp
+  program_url: https://app.signalfisher.com/public/engagement/details/1a3bae31-f20f-43fe-a3ce-ff4f59595076
+  rewards: []
+  launched: 2025-03
+
+- name: Abraxas Informatik
+  url: https://www.abraxas.ch
+  platform: bugbountych
+  visibility: public
+  type: vdp
+  program_url: https://app.signalfisher.com/public/engagement/details/dd5761e8-104c-408b-8588-365b6b2fb2b5
+  rewards: []
+  security_txt: https://www.abraxas.ch/.well-known/security.txt
+  launched: 2024-02
+
+- name: MediData
+  url: https://www.medidata.ch
+  platform: bugbountych
+  visibility: public
+  type: vdp
+  program_url: https://app.signalfisher.com/public/engagement/details/28963724-45a6-43e5-8906-4fc1075550aa
+  rewards: []
+  launched: 2026-02
+
+- name: bexio
+  url: https://www.bexio.com
+  platform: bugbountych
+  visibility: public
+  type: vdp
+  program_url: https://app.signalfisher.com/public/engagement/details/fdd8a99f-b6ae-403a-9811-80a03e5542e3
+  rewards: []
+  security_txt: https://www.bexio.com/.well-known/security.txt
+  launched: 2024-05
+
+- name: Adcubum
+  url: https://www.adcubum.com
+  platform: bugbountych
+  visibility: public
+  type: vdp
+  program_url: https://app.signalfisher.com/public/engagement/details/a1ab667b-4229-44d3-82da-d79b3cd528ff
+  rewards: []
+  launched: 2024-11
+
+- name: Puzzle ITC
+  url: https://www.puzzle.ch
+  platform: bugbountych
+  visibility: public
+  type: vdp
+  program_url: https://app.signalfisher.com/public/engagement/details/2d63f8dd-fc5f-482a-bc3e-c4c4ee60f624
+  rewards: []
+  security_txt: https://www.puzzle.ch/.well-known/security.txt
+  launched: 2024-01
+
+- name: Talus Informatik
+  url: https://www.talus.ch
+  platform: bugbountych
+  visibility: public
+  type: vdp
+  program_url: https://app.signalfisher.com/public/engagement/details/4311aa09-78ed-44f4-8005-f4dc6a0e4e3d
+  rewards: []
+  security_txt: https://www.talus.ch/.well-known/security.txt
+  launched: 2024-03
+
+- name: gibb Berufsfachschule Bern
+  url: https://www.gibb.ch
+  platform: bugbountych
+  visibility: public
+  type: vdp
+  program_url: https://app.signalfisher.com/public/engagement/details/62a21a99-6a44-4569-bbc7-dea6cfa9e3e0
+  rewards: []
+  security_txt: https://www.gibb.ch/.well-known/security.txt
+  launched: 2025-05
+
+- name: Alters- und Pflegeheime Binningen
+  url: https://aph-binningen.ch
+  platform: bugbountych
+  visibility: public
+  type: vdp
+  program_url: https://app.signalfisher.com/public/engagement/details/d4996d43-20c3-4ad8-8702-14c62e507cb5
+  rewards: []
+  security_txt: https://www.aph-binningen.ch/.well-known/security.txt
+  launched: 2026-10
+
+- name: SignalFisher
+  url: https://signalfisher.com
+  platform: bugbountych
+  visibility: public
+  type: vdp
+  program_url: https://app.signalfisher.com/public/engagement/details/de64822a-60a2-45be-96ba-cd24a48bca24
+  rewards: []
+  security_txt: https://signalfisher.com/.well-known/security.txt
+  launched: 2023-01
+  comment: Formerly Bug Bounty Switzerland.
+
+- name: Raiffeisen Switzerland
+  url: https://www.raiffeisen.ch
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://app.gobugfree.com/public/engagements/raiffeisen-org/raiffeisen-bb
+  rewards: [money]
+  security_txt: https://www.raiffeisen.ch/.well-known/security.txt
+  comment: Hosted on GObugfree, a Swiss bug bounty platform.
+
+- name: Raiffeisen Switzerland
+  url: https://www.raiffeisen.ch
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.raiffeisen.ch/vdp
+  rewards: []
+  security_txt: https://www.raiffeisen.ch/.well-known/security.txt
+  comment: A VDP is also hosted on GObugfree.
+
+- name: Thurgauer Kantonalbank
+  url: https://www.tkb.ch
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://app.gobugfree.com/public/engagements/thurgauer-kantonalbank/thurgauer-kantonalbank
+  rewards: [money]
+  security_txt: https://www.tkb.ch/.well-known/security.txt
+  comment: Hosted on GObugfree, a Swiss bug bounty platform.
+
+- name: Thurgauer Kantonalbank
+  url: https://www.tkb.ch
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://app.gobugfree.com/public/engagements/thurgauer-kantonalbank/thurgauer-kantonalbank-vdp
+  rewards: []
+  security_txt: https://www.tkb.ch/.well-known/security.txt
+  comment: Hosted on GObugfree, a Swiss bug bounty platform.
+
+- name: Banque Cantonale Neuchâteloise
+  url: https://www.bcn.ch
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://app.gobugfree.com/public/engagements/bcn/bcn-vdp
+  rewards: []
+  security_txt: https://www.bcn.ch/.well-known/security.txt
+  comment: Hosted on GObugfree, a Swiss bug bounty platform.
+
+- name: Swiss Bankers
+  url: https://www.swissbankers.ch
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://app.gobugfree.com/public/engagements/swissb-org/swissb
+  rewards: [money]
+  security_txt: https://www.swissbankers.ch/.well-known/security.txt
+  comment: Hosted on GObugfree, a Swiss bug bounty platform.
+
+- name: Threema
+  url: https://threema.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://app.gobugfree.com/public/engagements/threema-org/threema
+  rewards: [money]
+  security_txt: https://threema.com/.well-known/security.txt
+  comment: Hosted on GObugfree, a Swiss bug bounty platform.
+
+- name: Threema
+  url: https://threema.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://app.gobugfree.com/public/engagements/threema-org/threema-vdp-kmszpichxhd9
+  rewards: []
+  security_txt: https://threema.com/.well-known/security.txt
+  comment: Hosted on GObugfree, a Swiss bug bounty platform.
+
+- name: Suva
+  url: https://www.suva.ch
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://app.gobugfree.com/public/engagements/suva/suva
+  rewards: [money]
+  security_txt: https://www.suva.ch/.well-known/security.txt
+  comment: Hosted on GObugfree, a Swiss bug bounty platform.
+
+- name: Swiss National Science Foundation
+  url: https://www.snf.ch
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://app.gobugfree.com/public/engagements/snf/snf-bb-23
+  rewards: [money]
+  security_txt: https://www.snf.ch/.well-known/security.txt
+  comment: Hosted on GObugfree, a Swiss bug bounty platform.
+
+- name: Abacus Research
+  url: https://www.abacus.ch
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://app.gobugfree.com/public/engagements/abacus/abacus-research
+  rewards: [money]
+  security_txt: https://www.abacus.ch/.well-known/security.txt
+  comment: Hosted on GObugfree, a Swiss bug bounty platform.
+
+- name: Health Info Net
+  url: https://www.hin.ch
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://app.gobugfree.com/public/engagements/health-info-net/health-info-net
+  rewards: [money]
+  comment: Hosted on GObugfree, a Swiss bug bounty platform.
+
+- name: Health Info Net
+  url: https://www.hin.ch
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://app.gobugfree.com/public/engagements/health-info-net/health-info-net-vdp
+  rewards: []
+  comment: Hosted on GObugfree, a Swiss bug bounty platform.
+
+- name: RaiseNow
+  url: https://www.raisenow.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://app.gobugfree.com/public/engagements/raisenow/raise-now-bb
+  rewards: [money]
+  comment: Hosted on GObugfree, a Swiss bug bounty platform.
+
+- name: RaiseNow
+  url: https://www.raisenow.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://app.gobugfree.com/public/engagements/raisenow/raise-now-vdp-agardpstze8uiq
+  rewards: []
+  comment: Hosted on GObugfree, a Swiss bug bounty platform.
+
+- name: netplus.ch
+  url: https://www.netplus.ch
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://app.gobugfree.com/public/engagements/netplus-ch-sa-org/netplus
+  rewards: [money]
+  security_txt: https://www.netplus.ch/.well-known/security.txt
+  comment: Part of the SUISSEDIGITAL bug bounty programme on GObugfree, a Swiss platform.
+
+- name: Unique AI
+  url: https://www.unique.ai
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://app.gobugfree.com/public/engagements/unique-ag-org/unique-1
+  rewards: [money]
+  comment: Hosted on GObugfree, a Swiss bug bounty platform.
+
+- name: fidentity
+  url: https://fidentity.ch
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://app.gobugfree.com/public/engagements/fidentity-org/fidentity
+  rewards: [money]
+  security_txt: https://www.fidentity.ch/.well-known/security.txt
+  comment: Hosted on GObugfree, a Swiss bug bounty platform.
+
+- name: VIACAR
+  url: https://www.viacar.ch
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://app.gobugfree.com/public/engagements/viacar-org/viacar
+  rewards: [money]
+  comment: Hosted on GObugfree, a Swiss bug bounty platform.
+
+- name: BDO Switzerland
+  url: https://www.bdo.ch
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://app.gobugfree.com/public/engagements/bdo/bdo
+  rewards: [money]
+  security_txt: https://www.bdo.ch/.well-known/security.txt
+  comment: Hosted on GObugfree, a Swiss bug bounty platform.
+
+- name: advact
+  url: https://www.advact.ch
+  platform: none
+  visibility: public
+  type: bug-bounty
+  status: paused
+  program_url: https://app.gobugfree.com/public/engagements/advact-ch-ml8nua/advact-ag-bug-bounty
+  rewards: [money]
+  security_txt: https://www.advact.ch/.well-known/security.txt
+  comment: Suspended since 2 September 2026 per the policy page. Hosted on GObugfree.
+
+- name: GObugfree
+  url: https://gobugfree.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://app.gobugfree.com/public/engagements/gobugfree-org/bbh
+  rewards: [money]
+  security_txt: https://gobugfree.com/.well-known/security.txt
+  comment: The platform's own programme.
+
+- name: GObugfree
+  url: https://gobugfree.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://app.gobugfree.com/public/engagements/gobugfree-org/gobugfree-vdp
+  rewards: []
+  security_txt: https://gobugfree.com/.well-known/security.txt
+  comment: The platform's own VDP.
+
+- name: FHNW University of Applied Sciences and Arts Northwestern Switzerland
+  url: https://www.fhnw.ch
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://app.gobugfree.com/public/engagements/fhnw-org/fhnw-vdp
+  rewards: []
+  comment: Hosted on GObugfree, a Swiss bug bounty platform.
+
+- name: Rieter
+  url: https://www.rieter.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://app.gobugfree.com/public/engagements/rieter/rieter-vdp
+  rewards: []
+  comment: Hosted on GObugfree, a Swiss bug bounty platform.
+
+- name: Aequivalent
+  url: https://www.aequivalent.ch
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://app.gobugfree.com/public/engagements/aequivalent/aequivalent-vdp-eqht2f0ueamoia
+  rewards: []
+  security_txt: https://www.aequivalent.ch/.well-known/security.txt
+  comment: Hosted on GObugfree, a Swiss bug bounty platform.
+
+- name: Calenso
+  url: https://calenso.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://app.gobugfree.com/public/engagements/calenso/calenso-vdp
+  rewards: []
+  comment: Hosted on GObugfree, a Swiss bug bounty platform.
+
+- name: Cyberunity
+  url: https://cyberunity.io
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://app.gobugfree.com/public/engagements/cyberunity-ag/cyberunity-vdp
+  rewards: []
+  security_txt: https://www.cyberunity.io/.well-known/security.txt
+  comment: Hosted on GObugfree, a Swiss bug bounty platform.
+
+- name: fortControl
+  url: https://www.fortcontrol.ch
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://app.gobugfree.com/public/engagements/fortit-org/fortcontrol-vdp
+  rewards: []
+  comment: Hosted on GObugfree, a Swiss bug bounty platform.
+
+- name: Hypotheke.ch
+  url: https://www.hypotheke.ch
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://app.gobugfree.com/public/engagements/hypotheke/hypotheke-ch-vdp
+  rewards: []
+  security_txt: https://www.hypotheke.ch/.well-known/security.txt
+  comment: Hosted on GObugfree, a Swiss bug bounty platform.
+
+- name: placeB
+  url: https://www.placeb.ch
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://app.gobugfree.com/public/engagements/placeb-ag-org/placeb-vdp
+  rewards: []
+  comment: Hosted on GObugfree, a Swiss bug bounty platform.
+
+- name: univote
+  url: https://univote.ch
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://app.gobugfree.com/public/engagements/univote/univote-vdp
+  rewards: []
+  comment: Hosted on GObugfree, a Swiss bug bounty platform.
+
+- name: ylah
+  url: https://ylah.ch
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://app.gobugfree.com/public/engagements/ylah/ylah-vdp
+  rewards: []
+  security_txt: https://www.ylah.ch/.well-known/security.txt
+  comment: Hosted on GObugfree, a Swiss bug bounty platform.
+
+- name: Swisscom
+  url: https://www.swisscom.ch
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.swisscom.ch/en/about/security/bug-bounty.html
+  rewards: [money]
+  security_txt: https://www.swisscom.ch/.well-known/security.txt
+  comment: Also covers Swisscom subsidiaries such as local.ch and search.ch.
+
+- name: Proton
+  url: https://proton.me
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://proton.me/security/bug-bounty
+  rewards: [money]
+  security_txt: https://proton.me/.well-known/security.txt
+
+- name: Zürcher Kantonalbank
+  url: https://www.zkb.ch
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.zkb.ch/reporting-security-vulnerabilities
+  rewards: [money]
+  security_txt: https://www.zkb.ch/.well-known/security.txt
+
+- name: Hostpoint
+  url: https://www.hostpoint.ch
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.hostpoint.ch/bugbounty/
+  rewards: [money]
+  security_txt: https://www.hostpoint.ch/.well-known/security.txt
+
+- name: Shift Crypto
+  url: https://bitbox.swiss
+  platform: none
+  visibility: public
+  type: bug-bounty
+  status: unknown
+  program_url: https://bitbox.swiss/policies/bug-bounty-policy/
+  rewards: []
+  security_txt: https://bitbox.swiss/.well-known/security.txt
+  comment: Maker of the BitBox wallet. The policy page returned 403 when checked.
+
+- name: Kudelski Group
+  url: https://www.kudelski.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://vdp.kudelski.com
+  rewards: []
+  security_txt: https://www.kudelski.com/.well-known/security.txt
+
+- name: Nexthink
+  url: https://www.nexthink.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.nexthink.com/responsible-disclosure-policy/
+  rewards: []
+
+- name: SonarSource
+  url: https://www.sonarsource.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://community.sonarsource.com/t/responsible-vulnerability-disclosure/9317
+  rewards: [hall-of-fame]
+  security_txt: https://www.sonarsource.com/.well-known/security.txt
+
+- name: ETH Zurich
+  url: https://ethz.ch
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.ethz.ch/content/dam/ethz/associates/services/Service/IT-Services/files/documents/eth-disclosure-policy-en.pdf
+  rewards: []
+  security_txt: https://ethz.ch/.well-known/security.txt
+
+- name: Bern University of Applied Sciences
+  url: https://www.bfh.ch
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.bfh.ch/de/rechtliches/rechtliche-hinweise/vulnerability-disclosure-management/
+  rewards: []
+  security_txt: https://www.bfh.ch/.well-known/security.txt
+
+- name: SWICA
+  url: https://www.swica.ch
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.swica.ch/en/about-swica/portrait/overview/data-privacy/vdp
+  rewards: []
+
+- name: Swiss Marketplace Group
+  url: https://swissmarketplace.group
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://swissmarketplace.group/vulnerability-disclosure-program/
+  rewards: []
+  security_txt: https://www.homegate.ch/.well-known/security.txt
+  comment: Covers Homegate, ImmoScout24 and other SMG marketplaces.
+
+- name: SWITCH
+  url: https://www.switch.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.switch.ch/.well-known/security.txt
+  comment: SWITCH-CERT, also the .ch and .li registry.
+
+- name: Migros
+  url: https://www.migros.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.migros.ch/.well-known/security.txt
+
+- name: PostFinance
+  url: https://www.postfinance.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.postfinance.ch/.well-known/security.txt
+
+- name: Julius Baer
+  url: https://www.juliusbaer.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.juliusbaer.com/.well-known/security.txt
+
+- name: Axpo
+  url: https://www.axpo.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.axpo.com/.well-known/security.txt
+
+- name: BKW
+  url: https://www.bkw.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.bkw.ch/.well-known/security.txt
+
+- name: CSS
+  url: https://www.css.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.css.ch/.well-known/security.txt
+
+- name: SwissSign
+  url: https://www.swisssign.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.swisssign.com/.well-known/security.txt
+
+- name: cyon
+  url: https://www.cyon.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.cyon.ch/.well-known/security.txt
+
+- name: green.ch
+  url: https://www.green.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.green.ch/.well-known/security.txt
+
+- name: University of Zurich
+  url: https://www.uzh.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.uzh.ch/.well-known/security.txt
+
+- name: Sunrise
+  url: https://www.sunrise.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  status: unknown
+  rewards: []
+  security_txt: https://www.sunrise.ch/.well-known/security.txt
+  comment: security.txt has a contact but no Expires field.
+
+- name: SRG SSR
+  url: https://www.srgssr.ch
+  unit: SRF
+  unit_url: https://www.srf.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  status: unknown
+  rewards: []
+  security_txt: https://www.srf.ch/.well-known/security.txt
+  comment: security.txt expired on 2026-11-30.
+
+- name: Helsana
+  url: https://www.helsana.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  status: unknown
+  rewards: []
+  security_txt: https://www.helsana.ch/.well-known/security.txt
+  comment: security.txt expired on 2025-12-31.
+
+- name: University of Bern
+  url: https://www.unibe.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  status: unknown
+  rewards: []
+  security_txt: https://www.unibe.ch/.well-known/security.txt
+  comment: security.txt expired on 2026-09-30.

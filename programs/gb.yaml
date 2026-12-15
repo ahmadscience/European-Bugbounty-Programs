@@ -1,0 +1,1109 @@
+# United Kingdom. Field reference: CONTRIBUTING.md#fields
+
+- name: A.S. Watson Group
+  url: https://www.aswatson.com
+  unit: Superdrug
+  unit_url: https://www.superdrug.com
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.intigriti.com/programs/aswatson/superdrug/detail
+  rewards: [money]
+
+- name: A.S. Watson Group
+  url: https://www.aswatson.com
+  unit: The Perfume Shop
+  unit_url: https://www.theperfumeshop.com
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.intigriti.com/programs/aswatson/theperfumeshop/detail
+  rewards: [money]
+
+- name: Aberystwyth University
+  url: https://www.aber.ac.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.aber.ac.uk/.well-known/security.txt
+
+- name: AGS Airports
+  url: https://www.agsairports.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.agsairports.co.uk/report-a-vulnerability/
+  rewards: []
+  comment: Covers Aberdeen, Glasgow and Southampton airports.
+
+- name: Alan Turing Institute
+  url: https://www.turing.ac.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.turing.ac.uk/.well-known/security.txt
+  comment: The security.txt links a vulnerability disclosure policy page that blocks automated access.
+
+- name: Andrews & Arnold
+  url: https://www.aa.net.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.aa.net.uk/.well-known/security.txt
+
+- name: Arm
+  url: https://www.arm.com
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.intigriti.com/programs/arm/arm/detail
+  rewards: [money]
+  security_txt: https://www.arm.com/.well-known/security.txt
+
+- name: Automation Consultants
+  url: https://www.appfox.io
+  unit: AppFox
+  unit_url: https://www.appfox.io
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/automationconsultants
+  rewards: [money]
+  comment: Atlassian Marketplace apps.
+
+- name: Axel Springer
+  url: https://www.axelspringer.com
+  unit: The Telegraph
+  unit_url: https://www.telegraph.co.uk
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://www.intigriti.com/programs/axelspringerse/thetelegraphvdp/detail
+  rewards: []
+  comment: Axel Springer completed its acquisition of The Telegraph in 2026.
+
+- name: Barclays
+  url: https://home.barclays
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://home.barclays/.well-known/security.txt
+  comment: The security.txt also points to a responsible disclosure portal that blocks automated access.
+
+- name: BBC
+  url: https://www.bbc.co.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.bbc.com/backstage/security-disclosure-policy/
+  rewards: [hall-of-fame, swag]
+  security_txt: https://www.bbc.co.uk/.well-known/security.txt
+  comment: No paid bounty; qualifying reporters are offered a unique BBC reward.
+
+- name: Blockchain.com
+  url: https://www.blockchain.com
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/blockchain-dot-com
+  rewards: [money]
+  security_txt: https://www.blockchain.com/.well-known/security.txt
+  comment: Global headquarters in London.
+
+- name: British Airways
+  url: https://www.britishairways.com
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://hackerone.com/british_airways_vdp
+  rewards: []
+  comment: British Airways is part of International Airlines Group.
+
+- name: British Library
+  url: https://www.bl.uk
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://www.bl.uk/.well-known/VDP-Policy.txt
+  rewards: []
+  security_txt: https://www.bl.uk/.well-known/security.txt
+
+- name: BT Group
+  url: https://www.bt.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.bt.com/about/contact-bt/responsible-disclosure
+  rewards: [hall-of-fame]
+  security_txt: https://www.openreach.co.uk/.well-known/security.txt
+  comment: Covers EE, Plusnet and Openreach. The bt.com security.txt expired in 2025; the Openreach one is current.
+
+- name: Burberry
+  url: https://www.burberry.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.burberry.com/.well-known/security.txt
+
+- name: Cabinet Office
+  url: https://www.gov.uk/government/organisations/cabinet-office
+  unit: GOV.UK
+  unit_url: https://www.gov.uk
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://www.gov.uk/help/report-vulnerability
+  rewards: [hall-of-fame]
+  security_txt: https://www.gov.uk/.well-known/security.txt
+  comment: Shared government VDP; covers domains whose security.txt points to it, e.g. DWP, Companies House and HM Land Registry.
+
+- name: Callsign
+  url: https://www.callsign.com
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://hackerone.com/callsign
+  rewards: []
+  security_txt: https://www.callsign.com/.well-known/security.txt
+
+- name: Canva
+  url: https://www.canva.com
+  unit: Flourish
+  unit_url: https://flourish.studio
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/flourish
+  rewards: [money]
+  comment: Flourish is a London-based data visualisation company owned by Canva.
+
+- name: Centrica
+  url: https://www.centrica.com
+  unit: British Gas
+  unit_url: https://www.britishgas.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.britishgas.co.uk/legal-compliance/responsible-disclosure.html
+  rewards: []
+
+- name: Childcare.co.uk
+  url: https://www.childcare.co.uk
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.childcare.co.uk/responsible-disclosure-policy
+  rewards: [money, hall-of-fame]
+  security_txt: https://www.childcare.co.uk/.well-known/security.txt
+  comment: Cash or voucher rewards at its discretion.
+
+- name: City of York Council
+  url: https://www.york.gov.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.york.gov.uk/security
+  rewards: []
+  security_txt: https://www.york.gov.uk/.well-known/security.txt
+
+- name: Clarivate
+  url: https://clarivate.com
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://hackerone.com/clarivate
+  rewards: []
+  comment: Clarivate plc is incorporated in Jersey and headquartered in London.
+
+- name: ClearBank
+  url: https://clear.bank
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.clear.bank/.well-known/security.txt
+
+- name: Co-op
+  url: https://www.coop.co.uk
+  platform: none
+  visibility: public
+  type: vdp
+  status: unknown
+  program_url: https://www.coop.co.uk/terms/vulnerability-disclosure
+  rewards: []
+  comment: The security.txt expired in September 2026 and the policy page blocks automated access.
+
+- name: Colt Technology Services
+  url: https://www.colt.net
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.colt.net/.well-known/security.txt
+
+- name: Comcast
+  url: https://corporate.comcast.com
+  unit: Sky UK and Ireland
+  unit_url: https://www.sky.com
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/sky-plc-mbb-og
+  rewards: [money]
+  comment: Named a VDP, but Bugcrowd lists rewards of up to 1000.
+
+- name: Comparethemarket
+  url: https://www.comparethemarket.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.comparethemarket.com/.well-known/security.txt
+  comment: The security.txt points to a HackerOne program that is not public.
+
+- name: Coventry Building Society
+  url: https://www.coventrybuildingsociety.co.uk
+  unit: The Co-operative Bank
+  unit_url: https://www.co-operativebank.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.co-operativebank.co.uk/help-and-support/fraud-and-security/responsible-security-disclosure/
+  rewards: []
+  security_txt: https://www.co-operativebank.co.uk/.well-known/security.txt
+  comment: Also covers the smile brand.
+
+- name: Darktrace
+  url: https://www.darktrace.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.darktrace.com/legal/vulnerability-disclosure-policy
+  rewards: []
+  security_txt: https://www.darktrace.com/.well-known/security.txt
+
+- name: Department of Finance Northern Ireland
+  url: https://www.finance-ni.gov.uk
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://www.finance-ni.gov.uk/articles/vulnerability-disclosure
+  rewards: []
+  security_txt: https://www.nidirect.gov.uk/.well-known/security.txt
+  comment: Covers nidirect.
+
+- name: DoorDash
+  url: https://www.doordash.com
+  unit: Deliveroo
+  unit_url: https://deliveroo.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.deliveroo.co.uk/.well-known/security.txt
+
+- name: DPDgroup
+  url: https://www.dpd.com
+  unit: DPD UK
+  unit_url: https://www.dpd.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.dpd.co.uk/.well-known/security.txt
+  comment: The security.txt points to a HackerOne program that is not public.
+
+- name: Driver and Vehicle Standards Agency
+  url: https://www.gov.uk/government/organisations/driver-and-vehicle-standards-agency
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://www.gov.uk/guidance/report-a-vulnerability-on-a-dvsa-system
+  rewards: []
+  comment: The security.txt on dvsa.gov.uk expired in 2024; the policy page is current.
+
+- name: Dunelm
+  url: https://www.dunelm.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.dunelm.com/.well-known/security.txt
+
+- name: Electroneum
+  url: https://electroneum.com
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/smartchain-mbb-og
+  rewards: [money]
+  comment: Covers the Electroneum Smart Chain. A second Bugcrowd engagement covers the end-of-life legacy blockchain.
+
+- name: Entain
+  url: https://www.entaingroup.com
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/entain-public-mbb-og
+  rewards: [money]
+  comment: Covers brands such as Ladbrokes, Coral and partypoker. A separate Bugcrowd engagement covers casino game logic flaws.
+
+- name: Evri
+  url: https://www.evri.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.evri.com/responsible-disclosure-policy
+  rewards: [hall-of-fame]
+  comment: No paid bounty; a token of appreciation may be offered at its discretion.
+
+- name: Flutter Entertainment
+  url: https://www.flutter.com
+  unit: Flutter UK and Ireland
+  unit_url: https://www.flutter.com/our-business/our-divisions
+  platform: hackerone
+  visibility: public
+  type: bug-bounty
+  program_url: https://hackerone.com/flutteruki
+  rewards: [money]
+  comment: Covers UK and Ireland brands such as Betfair, Paddy Power and Sky Betting and Gaming.
+
+- name: Form3
+  url: https://www.form3.tech
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.form3.tech/.well-known/security.txt
+
+- name: Gearset
+  url: https://gearset.com
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/gearset-mbb
+  rewards: [money]
+
+- name: GSK
+  url: https://www.gsk.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.gsk.com/.well-known/security.txt
+  comment: The security.txt contact is the GSK Speak Up reporting portal.
+
+- name: Gymshark
+  url: https://www.gymshark.com
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://hackerone.com/gymshark
+  rewards: []
+
+- name: Hack The Box
+  url: https://www.hackthebox.com
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://hackerone.com/hack_the_box
+  rewards: []
+  security_txt: https://www.hackthebox.com/.well-known/security.txt
+
+- name: Hargreaves Lansdown
+  url: https://www.hl.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.hl.co.uk/.well-known/security.txt
+  comment: The security.txt points to a hosted vulnerability disclosure portal.
+
+- name: John Lewis Partnership
+  url: https://www.johnlewispartnership.co.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://hackerone.com/john_lewis
+  rewards: []
+  security_txt: https://www.johnlewis.com/.well-known/security.txt
+  comment: Policy listed in the HackerOne directory; reports go by email.
+
+- name: Kape Technologies
+  url: https://www.kape.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.kape.com/vulnerability-disclosure-program/
+  rewards: []
+  security_txt: https://www.kape.com/.well-known/security.txt
+
+- name: Kape Technologies
+  url: https://www.kape.com
+  unit: CyberGhost
+  unit_url: https://www.cyberghostvpn.com
+  platform: yeswehack
+  visibility: public
+  type: bug-bounty
+  program_url: https://yeswehack.com/programs/cyberghost-bug-bounty-program
+  rewards: [money, hall-of-fame]
+  security_txt: https://www.cyberghostvpn.com/.well-known/security.txt
+  comment: Kape states it is headquartered in London; YesWeHack lists the program country as the Isle of Man.
+
+- name: Kape Technologies
+  url: https://www.kape.com
+  unit: ExpressVPN
+  unit_url: https://www.expressvpn.com
+  platform: yeswehack
+  visibility: public
+  type: bug-bounty
+  program_url: https://yeswehack.com/programs/expressvpn-bug-bounty-program
+  rewards: [money, hall-of-fame]
+  security_txt: https://www.expressvpn.com/.well-known/security.txt
+  comment: Kape states it is headquartered in London; YesWeHack lists the program country as the Isle of Man.
+
+- name: Kape Technologies
+  url: https://www.kape.com
+  unit: Private Internet Access
+  unit_url: https://www.privateinternetaccess.com
+  platform: yeswehack
+  visibility: public
+  type: bug-bounty
+  program_url: https://yeswehack.com/programs/private-internet-access-bug-bounty-program
+  rewards: [money, hall-of-fame]
+  security_txt: https://www.privateinternetaccess.com/.well-known/security.txt
+  comment: Kape states it is headquartered in London; YesWeHack lists the program country as the Isle of Man.
+
+- name: Kroo
+  url: https://kroo.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://kroo.com/responsible-disclosure
+  rewards: []
+  security_txt: https://www.kroo.com/.well-known/security.txt
+
+- name: Lancaster University
+  url: https://www.lancaster.ac.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.lancaster.ac.uk/.well-known/security.txt
+
+- name: Liverpool Victoria
+  url: https://www.lv.com
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://hackerone.com/liverpool_victoria
+  rewards: []
+
+- name: Lloyd's of London
+  url: https://www.lloyds.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.lloyds.com/.well-known/security.txt
+
+- name: Manchester Airports Group
+  url: https://www.magairports.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.manchesterairport.co.uk/.well-known/security.txt
+  comment: Also published on stansted.co.uk.
+
+- name: Met Office
+  url: https://www.metoffice.gov.uk
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://www.metoffice.gov.uk/policies/vulnerability-disclosure-policy
+  rewards: []
+  security_txt: https://www.metoffice.gov.uk/.well-known/security.txt
+
+- name: Mimecast
+  url: https://www.mimecast.com
+  platform: bugcrowd
+  visibility: public
+  type: vdp
+  program_url: https://www.mimecast.com/legal/responsible-disclosure/
+  rewards: [hall-of-fame]
+  security_txt: https://www.mimecast.com/.well-known/security.txt
+  comment: Reports go through a Bugcrowd submission form.
+
+- name: Ministry of Defence
+  url: https://www.gov.uk/government/organisations/ministry-of-defence
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://www.gov.uk/guidance/report-a-vulnerability-on-an-mod-system
+  rewards: []
+
+- name: Ministry of Defence
+  url: https://www.gov.uk/government/organisations/ministry-of-defence
+  unit: MOD Supply Chain
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://hackerone.com/mod_supply_chain_vdp
+  rewards: []
+  comment: Covers vulnerabilities in MOD supply chain organisations.
+
+- name: Ministry of Justice
+  url: https://www.gov.uk/government/organisations/ministry-of-justice
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://mojdigital.blog.gov.uk/vulnerability-disclosure-policy/
+  rewards: [hall-of-fame]
+
+- name: Mintel
+  url: https://www.mintel.com
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://hackerone.com/mintel
+  rewards: []
+
+- name: Mollie
+  url: https://www.mollie.com
+  unit: GoCardless
+  unit_url: https://gocardless.com
+  platform: hackerone
+  visibility: private-known
+  type: bug-bounty
+  rewards: []
+  security_txt: https://www.gocardless.com/.well-known/security.txt
+  source: https://gocardless.com/faq/merchants/security/
+  source_name: GoCardless
+  comment: GoCardless invites reporters to its HackerOne bug bounty program. Reward terms are not public.
+
+- name: Moneybox
+  url: https://www.moneyboxapp.com
+  platform: yeswehack
+  visibility: public
+  type: bug-bounty
+  program_url: https://yeswehack.com/programs/moneybox-bug-bounty
+  rewards: [money, hall-of-fame]
+  security_txt: https://moneyboxapp.com/.well-known/security.txt
+
+- name: MONY Group
+  url: https://www.monygroup.com
+  platform: bugcrowd
+  visibility: private-known
+  type: bug-bounty
+  status: unknown
+  rewards: []
+  source: https://www.moneysupermarket.com/.well-known/security.txt
+  source_name: security.txt
+  comment: The security.txt pointed to private Bugcrowd engagements for MoneySuperMarket and MoneySavingExpert but expired in May 2026.
+
+- name: Monzo
+  url: https://monzo.com
+  platform: intigriti
+  visibility: private-known
+  type: bug-bounty
+  rewards: []
+  security_txt: https://monzo.com/.well-known/security.txt
+  source: https://monzo.com/.well-known/security.txt
+  source_name: security.txt
+  comment: The security.txt points to an Intigriti bug bounty program that is not in the public program list. Reward terms are not public.
+
+- name: National Cyber Security Centre
+  url: https://www.ncsc.gov.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://vulnerability-reporting.service.security.gov.uk/
+  rewards: [hall-of-fame]
+  security_txt: https://www.ncsc.gov.uk/.well-known/security.txt
+  comment: Also covers GCHQ.
+
+- name: Nationwide Building Society
+  url: https://www.nationwide.co.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.nationwide.co.uk/help/fraud-and-security/report-security-vulnerability
+  rewards: [hall-of-fame]
+  security_txt: https://www.nationwide.co.uk/.well-known/security.txt
+
+- name: Nationwide Building Society
+  url: https://www.nationwide.co.uk
+  unit: Virgin Money
+  unit_url: https://uk.virginmoney.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://uk.virginmoney.com/disclosure-policy.html
+  rewards: []
+  comment: The security.txt expired in 2025; the policy page is current.
+
+- name: NatWest Group
+  url: https://www.natwestgroup.com
+  platform: bugcrowd
+  visibility: private-known
+  type: vdp
+  rewards: []
+  security_txt: https://www.natwest.com/.well-known/security.txt
+  source: https://www.natwest.com/.well-known/security.txt
+  source_name: security.txt
+
+- name: NCC Group
+  url: https://www.nccgroup.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.nccgroup.com/vulnerability-disclosure-programme/
+  rewards: []
+  security_txt: https://www.nccgroup.com/.well-known/security.txt
+
+- name: News Corp
+  url: https://newscorp.com
+  unit: News UK
+  unit_url: https://www.news.co.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.news.co.uk/vulnerability-disclosure/
+  rewards: []
+
+- name: NHS Business Services Authority
+  url: https://www.nhsbsa.nhs.uk
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://www.nhsbsa.nhs.uk/our-policies/policies-and-procedures/security-vulnerability-disclosure-policy
+  rewards: []
+  comment: The security.txt expired in November 2026; the policy page is current.
+
+- name: NHS England
+  url: https://www.england.nhs.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.nhs.uk/.well-known/security.txt
+  comment: The nhs.uk security.txt points to a HackerOne submission form.
+
+- name: Nikkei
+  url: https://www.nikkei.co.jp
+  unit: Financial Times
+  unit_url: https://www.ft.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.ft.com/.well-known/security.txt
+  comment: The security.txt also links a vulnerability report page that blocks automated access.
+
+- name: Nominet
+  url: https://www.nominet.uk
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://hackerone.com/nominet
+  rewards: []
+
+- name: OakNorth Bank
+  url: https://oaknorth.co.uk
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://hackerone.com/oaknorth_bank
+  rewards: []
+
+- name: Octopus Energy Group
+  url: https://octopusenergy.group
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://hackerone.com/octopus-energy
+  rewards: []
+  security_txt: https://octopusenergy.group/.well-known/security.txt
+
+- name: Octopus Energy Group
+  url: https://octopusenergy.group
+  unit: Kraken
+  unit_url: https://kraken.tech
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://hackerone.com/kraken-tech
+  rewards: []
+  security_txt: https://kraken.tech/.well-known/security.txt
+
+- name: Office for National Statistics
+  url: https://www.ons.gov.uk
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://www.ons.gov.uk/help/report-vulnerability
+  rewards: []
+  security_txt: https://www.ons.gov.uk/.well-known/security.txt
+
+- name: Ofgem
+  url: https://www.ofgem.gov.uk
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://www.ofgem.gov.uk/report-vulnerability
+  rewards: []
+  security_txt: https://www.ofgem.gov.uk/.well-known/security.txt
+
+- name: OVO
+  url: https://www.ovoenergy.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.ovoenergy.com/security
+  rewards: []
+  security_txt: https://www.ovoenergy.com/.well-known/security.txt
+
+- name: Paddle
+  url: https://www.paddle.com
+  platform: yeswehack
+  visibility: public
+  type: bug-bounty
+  program_url: https://yeswehack.com/programs/paddle-com-public-bug-bounty-program
+  rewards: [money, hall-of-fame]
+  security_txt: https://www.paddle.com/.well-known/security.txt
+
+- name: Paddle
+  url: https://www.paddle.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.paddle.com/vulnerability-disclosure-policy
+  rewards: [hall-of-fame]
+  security_txt: https://www.paddle.com/.well-known/security.txt
+
+- name: PortSwigger
+  url: https://portswigger.net
+  platform: hackerone
+  visibility: public
+  type: bug-bounty
+  program_url: https://hackerone.com/portswigger
+  rewards: [money]
+
+- name: QinetiQ
+  url: https://www.qinetiq.com
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://hackerone.com/qinetiq
+  rewards: []
+
+- name: Quantexa
+  url: https://www.quantexa.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.quantexa.com/.well-known/security.txt
+
+- name: Rapyd
+  url: https://www.rapyd.net
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/rapyd
+  rewards: [money]
+
+- name: Raspberry Pi
+  url: https://www.raspberrypi.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.raspberrypi.com/.well-known/security.txt
+  comment: The security.txt also links a security page with acknowledgements.
+
+- name: Revolut
+  url: https://www.revolut.com
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://www.intigriti.com/programs/revolut/revolutvdp/detail
+  rewards: []
+  security_txt: https://www.revolut.com/.well-known/security.txt
+
+- name: Sage
+  url: https://www.sage.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.sage.com/.well-known/security.txt
+
+- name: Schroders
+  url: https://www.schroders.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.schroders.com/.well-known/security.txt
+
+- name: Scottish Government
+  url: https://www.gov.scot
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://www.gov.scot/publications/vulnerability-disclosure-policy/
+  rewards: []
+  security_txt: https://www.gov.scot/.well-known/security.txt
+
+- name: SecureFlag
+  url: https://www.secureflag.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.secureflag.com/.well-known/security.txt
+
+- name: Softcat
+  url: https://www.softcat.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.softcat.com/.well-known/security.txt
+
+- name: Sophos
+  url: https://www.sophos.com
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/sophos
+  rewards: [money]
+
+- name: Starling Bank
+  url: https://www.starlingbank.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.starlingbank.com/security/disclosure/
+  rewards: []
+  security_txt: https://www.starlingbank.com/.well-known/security.txt
+
+- name: Starling Bank
+  url: https://www.starlingbank.com
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://hackerone.com/starling_bank
+  rewards: []
+  security_txt: https://www.starlingbank.com/.well-known/security.txt
+
+- name: TalkTalk
+  url: https://www.talktalk.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.talktalk.co.uk/.well-known/security.txt
+
+- name: Tesco
+  url: https://www.tesco.com
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://hackerone.com/tesco
+  rewards: []
+  security_txt: https://www.tesco.com/.well-known/security.txt
+
+- name: The National Archives
+  url: https://www.nationalarchives.gov.uk
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://www.nationalarchives.gov.uk/.well-known/disclosure-policy.txt
+  rewards: []
+  security_txt: https://www.nationalarchives.gov.uk/.well-known/security.txt
+
+- name: The Plugin People
+  url: https://www.thepluginpeople.com
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/plugin-people
+  rewards: [money]
+  comment: Atlassian Marketplace apps.
+
+- name: THG
+  url: https://www.thg.com
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/hutgroup-public
+  rewards: [money]
+  comment: Covers brands such as Lookfantastic, Cult Beauty and Myprotein.
+
+- name: THG
+  url: https://www.thg.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.thg.com/security-issues/
+  rewards: []
+  comment: Self-hosted form alongside the Bugcrowd program.
+
+- name: Tide
+  url: https://www.tide.co
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.tide.co/responsible-disclosure/
+  rewards: []
+
+- name: Trading 212
+  url: https://www.trading212.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.trading212.com/.well-known/security.txt
+
+- name: Travelers
+  url: https://www.travelers.com
+  unit: Simply Business
+  unit_url: https://www.simplybusiness.co.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.simplybusiness.co.uk/disclosure-policy/
+  rewards: []
+  comment: The security.txt expired in 2025; the policy page is current.
+
+- name: Trip.com Group
+  url: https://www.trip.com
+  unit: Skyscanner
+  unit_url: https://www.skyscanner.net
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/skyscanner
+  rewards: [money, hall-of-fame]
+  security_txt: https://www.skyscanner.net/.well-known/security.txt
+  comment: Skyscanner is an Edinburgh-based subsidiary of Trip.com Group.
+
+- name: TrueLayer
+  url: https://truelayer.com
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.intigriti.com/programs/truelayer/truelayer/detail
+  rewards: [money]
+
+- name: TrueLayer
+  url: https://truelayer.com
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://www.intigriti.com/programs/truelayer/truelayervdp/detail
+  rewards: []
+
+- name: UK Parliament
+  url: https://www.parliament.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.parliament.uk/.well-known/security.txt
+  comment: The security.txt points to a HackerOne submission form.
+
+- name: University of Warwick
+  url: https://warwick.ac.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.warwick.ac.uk/.well-known/security.txt
+
+- name: University of York
+  url: https://www.york.ac.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.york.ac.uk/it-services/about/policies/vulnerability-disclosure/
+  rewards: [hall-of-fame]
+  security_txt: https://www.york.ac.uk/.well-known/security.txt
+
+- name: Vodafone Group
+  url: https://www.vodafone.com
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://hackerone.com/vodafone
+  rewards: []
+
+- name: Which?
+  url: https://www.which.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.which.co.uk/.well-known/security.txt
+
+- name: Wise
+  url: https://wise.com
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/wise
+  rewards: [money, hall-of-fame]
+  security_txt: https://wise.com/.well-known/security.txt
+
+- name: Yoti
+  url: https://www.yoti.com
+  platform: hackerone
+  visibility: public
+  type: bug-bounty
+  program_url: https://hackerone.com/yoti
+  rewards: [money]
+
+- name: Zen Internet
+  url: https://www.zen.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.zen.co.uk/.well-known/security.txt
+
+- name: Zilch
+  url: https://www.zilch.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.zilch.com/.well-known/security.txt
+
+- name: Zoopla
+  url: https://www.zoopla.co.uk
+  platform: none
+  visibility: public
+  type: vdp
+  status: unknown
+  program_url: https://www.zoopla.co.uk/vulnerability-disclosure/
+  rewards: []
+  comment: The security.txt expired in February 2026 and the policy page blocks automated access.
+
+- name: ZOZO
+  url: https://corp.zozo.com
+  unit: Lyst
+  unit_url: https://www.lyst.com
+  platform: hackerone
+  visibility: public
+  type: bug-bounty
+  program_url: https://hackerone.com/lyst
+  rewards: [money]
+  comment: Lyst is a London-based subsidiary of the Japanese ZOZO group since 2025.

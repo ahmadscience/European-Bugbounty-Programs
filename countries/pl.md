@@ -1,0 +1,63 @@
+# 🇵🇱 Poland
+
+Generated from [`programs/pl.yaml`](../programs/pl.yaml). Do not edit this page by hand. Check the organization's current terms before testing: neither this list nor a `security.txt` grants permission to test.
+
+[← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
+
+**33 named entries** · 30 active · 3 uncertain · 0 paused
+
+💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
+
+## Public bug bounties
+
+Active programs with cash rewards · **16**
+
+|Organization|Reporting|Rewards|Notes and source|
+|---|---|---|---|
+|[Allegro](https://allegro.pl)|[Intigriti](https://app.intigriti.com/programs/allegro/allegrobugbounty/detail)|<span title="Money">💰</span>|Covers allegro.pl, allegro.cz and allegro.sk. The security.txt has no Expires field.<br>[security.txt](https://allegro.pl/.well-known/security.txt)|
+|[Almarise](https://almarise.com)|[Bugcrowd](https://bugcrowd.com/engagements/almarise-market)|<span title="Money">💰</span>|Atlassian Marketplace app vendor.|
+|[AppLiger](https://appliger.com)|[Bugcrowd](https://bugcrowd.com/engagements/appliger)|<span title="Money">💰</span>|Atlassian Marketplace app vendor.|
+|[Appsvio](https://appsvio.com)|[Bugcrowd](https://bugcrowd.com/engagements/appsvio)|<span title="Money">💰</span>|Atlassian Marketplace app vendor.|
+|[Centralny Ośrodek Informatyki](https://www.gov.pl/web/coi) - [Portal gov.pl](https://www.gov.pl)|[Policy](https://hack.cert.pl/programs/centralny-osrodek-informatyki/portal-www-gov-pl/editions/1/)|<span title="Money">💰</span>|Run in monthly editions on CERT Polska's hack.cert.pl platform. Rewards up to 20,000 PLN.<br>Launched Nov 2026|
+|[CERT Polska](https://cert.pl)|[Policy](https://hack.cert.pl/programs/cert-polska/bug-bounty-cert-polska/editions/2/)<br>[security.txt](https://cert.pl/.well-known/security.txt)|<span title="Money">💰</span>|Run in monthly editions on CERT Polska's own hack.cert.pl platform, which also hosts programs of other public bodies. Rewards up to 20,000 PLN.<br>Launched Nov 2026|
+|[Deviniti](https://deviniti.com)|[Bugcrowd](https://bugcrowd.com/engagements/deviniti)|<span title="Money">💰</span>|Atlassian Marketplace app vendor.|
+|[Gmina Władysławowo](https://wladyslawowo.pl)|[Policy](https://hack.cert.pl/programs/cciod-wladyslawowo/gmina-wladyslawowo/editions/2/)|<span title="Money">💰</span>|Municipality program run by CCIOD Władysławowo in monthly editions on CERT Polska's hack.cert.pl platform.<br>Launched Nov 2026|
+|[HeroCoders](https://herocoders.com)|[Bugcrowd](https://bugcrowd.com/engagements/herocoders)|<span title="Money">💰</span>|Atlassian Marketplace app vendor.|
+|[Magic Apps](https://magicapps.io)|[Bugcrowd](https://bugcrowd.com/engagements/magic-apps)|<span title="Money">💰</span>|Atlassian Marketplace app vendor.|
+|[Ministerstwo Cyfryzacji](https://www.gov.pl/web/cyfryzacja) - mSzyfr|[Policy](https://hack.cert.pl/programs/mszyfr/mszyfr/editions/2/)|<span title="Money">💰</span>|Government messenger built with NASK. Run in monthly editions on CERT Polska's hack.cert.pl platform.<br>Launched Nov 2026|
+|[NASK](https://nask.pl)|[Policy](https://hack.cert.pl/programs/nask-pib/nask/editions/2/)<br>[security.txt](https://nask.pl/.well-known/security.txt)|<span title="Money">💰</span>|Run in monthly editions on CERT Polska's hack.cert.pl platform. Rewards up to 20,000 PLN.<br>Launched Nov 2026|
+|[Release Management](https://www.releasemanagement.app)|[Bugcrowd](https://bugcrowd.com/engagements/releasemanagement)|<span title="Money">💰</span>|Atlassian Marketplace app vendor Y2 ENGR.|
+|[SaaSJet](https://saasjet.com)|[Bugcrowd](https://bugcrowd.com/engagements/saasjet)|<span title="Money">💰</span>|Atlassian Marketplace app vendor.|
+|[Shoper](https://www.shoper.pl) <span title="Uncertain status">⚠️</span>|[Policy](https://www.shoper.pl/bug-bounty/)|Unspecified|The page blocks automated requests. It is known only from a search result on shoper.pl, so its reward terms are unverified.|
+|[SolDevelo](https://www.soldevelo.com)|[Bugcrowd](https://bugcrowd.com/engagements/soldevelo)|<span title="Money">💰</span>|Atlassian Marketplace app vendor.|
+|[Xopero Software](https://xopero.com)|[Bugcrowd](https://bugcrowd.com/engagements/xopero-software-marketplace)|<span title="Money">💰</span>|Atlassian Marketplace apps.|
+
+## Disclosure policies
+
+Published rules for reporting vulnerabilities (VDP and responsible disclosure).
+
+|Organization|Reporting|Rewards|Notes and source|
+|---|---|---|---|
+|[Brainly](https://brainly.com) <span title="Uncertain status">⚠️</span>|[Policy](https://brainly.com/responsible-disclosure-program)<br>[security.txt](https://brainly.com/.well-known/security.txt)|–|The security.txt points to this policy, but the page blocks automated requests, so its terms are unverified.|
+|[CERT Polska](https://cert.pl)|[Policy](https://cert.pl/en/cvd/)<br>[security.txt](https://cert.pl/.well-known/security.txt)|–|National CVD coordinator. The policy also routes reports to CSIRT GOV and CSIRT MON where they are responsible.|
+|[InPost](https://inpost.pl)|[Policy](https://vdp.inpost.pl/p/Policy?lang=en-gb)<br>[security.txt](https://inpost.pl/.well-known/security.txt)|–|Self-hosted VDP portal. Reward terms could not be read, as the portal needs JavaScript.|
+|[Żabka Group](https://zabkagroup.com)|[Intigriti](https://app.intigriti.com/programs/zabkapolska/zabkagroup-vdp/detail)<br>[security.txt](https://zabka.pl/.well-known/security.txt)|–|–|
+
+## Contact only
+
+Only a reporting channel is documented, such as a `security.txt`.
+
+|Organization|Reporting|Rewards|Notes and source|
+|---|---|---|---|
+|[CD Projekt](https://www.cdprojekt.com)|–|–|Reports go through a web form. The security.txt has no Expires field.<br>[security.txt](https://cdprojekt.com/.well-known/security.txt)|
+|[CD Projekt](https://www.cdprojekt.com) - [GOG](https://www.gog.com)|–|–|The security.txt has no Expires field.<br>[security.txt](https://gog.com/.well-known/security.txt)|
+|[Ceneo](https://www.ceneo.pl) <span title="Uncertain status">⚠️</span>|[security.txt](https://ceneo.pl/.well-known/security.txt)|–|The security.txt expired in January 2023.|
+|[Docplanner](https://www.docplanner.com) - [ZnanyLekarz](https://www.znanylekarz.pl)|–|–|The security.txt has no Expires field.<br>[security.txt](https://znanylekarz.pl/.well-known/security.txt)|
+|[Empik](https://www.empik.com)|–|–|The security.txt has no Expires field.<br>[security.txt](https://empik.com/.well-known/security.txt)|
+|[home.pl](https://home.pl)|[security.txt](https://home.pl/.well-known/security.txt)|–|–|
+|[IAI](https://www.idosell.com) - [IdoSell](https://www.idosell.com)|[security.txt](https://idosell.com/.well-known/security.txt)|–|–|
+|[mBank](https://www.mbank.pl)|[Contact](https://www.mbank.pl/bezpieczenstwo/cert/)|–|CERT mBank accepts reports of vulnerabilities. The security.txt has no Expires field.<br>[security.txt](https://mbank.pl/.well-known/security.txt)|
+|[Onet](https://www.onet.pl)|–|–|Contact is Ringier Axel Springer Polska. The security.txt has no Expires field.<br>[security.txt](https://www.onet.pl/.well-known/security.txt)|
+|[PKO Bank Polski](https://www.pkobp.pl)|[Contact](https://www.pkobp.pl/en/cert)|–|CERT PKO BP publishes an incident reporting address.|
+|[Terg](https://www.mediaexpert.pl) - [Media Expert](https://www.mediaexpert.pl)|[security.txt](https://mediaexpert.pl/.well-known/security.txt)|–|–|
+|[Wirtualna Polska](https://www.wp.pl)|[security.txt](https://wp.pl/.well-known/security.txt)|–|–|

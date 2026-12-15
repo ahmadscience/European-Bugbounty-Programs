@@ -533,15 +533,6 @@
   security_txt: https://www.bergen.kommune.no/.well-known/security.txt
   comment: security.txt expired 2024-10-24. Confirm contact details with the municipality.
 
-- name: Danske Bank
-  url: https://danskebank.com
-  platform: none
-  visibility: public
-  type: rdp
-  program_url: https://danskebank.com/responsible-disclosure
-  rewards: []
-  comment: Nordic group, covers Danske Bank Norge.
-
 - name: Handelsbanken
   url: https://www.handelsbanken.no
   platform: hackerone
@@ -581,15 +572,6 @@
   rewards: []
   security_txt: https://www.justiscert.no/.well-known/security.txt
   comment: CERT for the justice sector, incl. police and courts.
-
-- name: Klarna
-  url: https://www.klarna.com
-  platform: hackerone
-  visibility: public
-  type: bug-bounty
-  program_url: https://hackerone.com/klarna/policy_scopes
-  rewards: [money]
-  comment: Nordic fintech with operations in Norway.
 
 - name: KLP
   url: https://www.klp.no
@@ -665,16 +647,6 @@
   rewards: []
   security_txt: https://www.sykehuspartner.no/.well-known/security.txt
   comment: Shared policy for Helse Sør-Øst. Letter of recognition, no cash reward.
-
-- name: Tryg Forsikring
-  url: https://www.tryg.no
-  platform: none
-  visibility: public
-  type: rdp
-  program_url: https://tryg.com/en/responsible-disclosure
-  rewards: []
-  security_txt: https://tryg.dk/.well-known/security.txt
-  comment: Nordic group, covers Tryg Norge.
 
 - name: Universitetet i Oslo
   url: https://www.uio.no
@@ -942,15 +914,6 @@
   source: https://www.postkodelotteriet.no/ovrigt/responsible-disclosure.html
   source_name: Postkodelotteriet
   comment: Report through the group program. No cash reward.
-
-- name: Swedbank
-  url: https://www.swedbank.no
-  platform: none
-  visibility: public
-  type: rdp
-  program_url: https://www.swedbank.no/kontakt-oss/har-du-funnet-et-sikkerhetshull.html
-  rewards: []
-  comment: Norwegian reporting page. The bank recommends PGP.
 
 - name: Clevo
   url: https://clevo.no

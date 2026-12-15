@@ -1,0 +1,149 @@
+# Ukraine. Field reference: CONTRIBUTING.md#fields
+
+- name: BrizoIT
+  url: https://brizoit.com
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/brizoit
+  rewards: [money]
+  comment: Covers its Atlassian Marketplace apps. The company lists an office in Lviv.
+
+- name: CERT-UA
+  url: https://cert.gov.ua
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://cert.gov.ua/.well-known/security.txt
+  comment: National CERT. Its security.txt has no Expires field.
+
+- name: Hosting Ukraine
+  url: https://www.ukraine.com.ua
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.ukraine.com.ua/info/bug-bounty/
+  rewards: [money]
+  security_txt: https://www.ukraine.com.ua/.well-known/security.txt
+  comment: Pays 50 to 1000 USD depending on severity.
+
+- name: lifecell
+  url: https://www.lifecell.ua
+  platform: none
+  visibility: public
+  type: contact-only
+  status: unknown
+  rewards: []
+  security_txt: https://www.lifecell.ua/.well-known/security.txt
+  comment: The security.txt names a bounty mailbox but has no Expires field and no policy. The site blocked a later recheck.
+
+- name: MacPaw
+  url: https://macpaw.com
+  platform: hackerone
+  visibility: private-known
+  type: bug-bounty
+  rewards: [money]
+  security_txt: https://macpaw.com/.well-known/security.txt
+  source: https://macpaw.com/legal/vulnerability-disclosure-policy
+  source_name: MacPaw
+  comment: Invitation on request. Headquartered in Kyiv; the contracting entity is registered in Cyprus.
+
+- name: MacPaw
+  url: https://macpaw.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://macpaw.com/legal/vulnerability-disclosure-policy
+  rewards: []
+  security_txt: https://macpaw.com/.well-known/security.txt
+
+- name: Meest
+  url: https://meest.com
+  unit: Meest Poshta
+  platform: hackenproof
+  visibility: public
+  type: bug-bounty
+  status: paused
+  program_url: https://hackenproof.com/programs/meest-poshta-mobile
+  rewards: [money]
+  launched: 2026-01
+  comment: Covers the Meest Poshta mobile app.
+
+- name: Ministry of Digital Transformation
+  url: https://thedigital.gov.ua
+  unit: Diia
+  unit_url: https://diia.gov.ua
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  status: closed
+  rewards: [money]
+  launched: 2020-12
+  source: https://www.kmu.gov.ua/news/mincifri-zapuskaye-bagbaunti-diyi-z-prizovim-fondom-v-1-miljon-griven-doluchitis-zmozhe-kozhen
+  source_name: Cabinet of Ministers of Ukraine
+  comment: Two time-limited rounds for the Diia app ran in 2020 and 2021.
+
+- name: PrivatBank
+  url: https://privatbank.ua
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://privatbank.ua/informational-security
+  rewards: [money]
+  launched: 2012
+  comment: Reports go through bugbounty.privatbank.ua. Rewards of up to 1000 USD.
+
+- name: Prozorro
+  url: https://prozorro.gov.ua
+  platform: none
+  visibility: public
+  type: bug-bounty
+  status: unknown
+  program_url: https://prozorro.gov.ua/en/bugbounty
+  rewards: [money]
+  source: https://dou.ua/lenta/news/bug-bounty-by-prozorro/
+  source_name: DOU
+  comment: Public procurement system. The program page needs JavaScript and could not be read; restart in 2023 per DOU.
+
+- name: PUMB
+  url: https://www.pumb.ua
+  platform: hackenproof
+  visibility: public
+  type: bug-bounty
+  program_url: https://hackenproof.com/programs/pumb-web
+  rewards: [money]
+  launched: 2024-07
+
+- name: Raiffeisen Bank International
+  url: https://www.rbinternational.com
+  unit: Raiffeisen Bank Ukraine
+  unit_url: https://raiffeisen.ua
+  platform: hackenproof
+  visibility: public
+  type: bug-bounty
+  status: closed
+  program_url: https://hackenproof.com/programs/raiffeisen-web-and-mobile
+  rewards: [money]
+  launched: 2024-01
+  comment: Time-limited program that ended in February 2024.
+
+- name: Rozetka
+  url: https://rozetka.com.ua
+  platform: none
+  visibility: public
+  type: vdp
+  status: unknown
+  program_url: https://rozetka.com.ua/vulnerability-disclosure-policy.md
+  rewards: []
+  comment: Known only from a search snippet of its own domain; the site blocked automated fetches.
+
+- name: High Qualification Commission of Judges of Ukraine
+  url: https://vkksu.gov.ua
+  platform: none
+  visibility: public
+  type: contact-only
+  status: unknown
+  rewards: []
+  security_txt: https://vkksu.gov.ua/.well-known/security.txt
+  comment: The security.txt has no Expires field and its policy link returns 404.
