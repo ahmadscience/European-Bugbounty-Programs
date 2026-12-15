@@ -4,9 +4,11 @@
   url: https://www.bitdefender.com
   platform: none
   visibility: public
-  type: vdp
-  program_url: https://www.bitdefender.com/en-us/bitdefender_vulnerability_disclosure_program
-  rewards: []
+  type: bug-bounty
+  program_url: https://www.bitdefender.com/en-us/site/view/bug-bounty
+  rewards: [money, hall-of-fame]
+  source: https://www.bitdefender.com/en-us/bitdefender_vulnerability_disclosure_program
+  source_name: Bitdefender vulnerability disclosure guidelines
 
 - name: Banca Transilvania
   url: https://www.bancatransilvania.ro

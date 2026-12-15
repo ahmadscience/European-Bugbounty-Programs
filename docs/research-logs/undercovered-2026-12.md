@@ -32,3 +32,35 @@ The [baseline CI report](https://github.com/ahmadscience/European-Bugbounty-Prog
 - Georgia: [PayProbe's security page](https://www.payprobe.io/security) publishes a contact, and its [company page](https://www.payprobe.io/about/) names LLC PayProbe in Tbilisi.
 - Azerbaijan: [Odlar Yurdu University's program](https://bugbounty.oyu.edu.az/en) publishes monetary awards and a 31 December 2026 closing date for the round. The [university website](https://oyu.edu.az/en/rectory) confirms the parent organisation.
 - Kazakhstan: [Bereke Bank](https://berekebank.kz/ru/about/press_center/articles/327) announced its public Tumar.One program in August 2026. The bank announcement was reachable. Individual platform terms and specific rewards could not be verified.
+
+## Final coverage batch and verified repairs
+
+- Bulgaria: [CyberGuardian's policy](https://www.cyberguardian.bg/security) describes how to report vulnerabilities. Its [declaration of conformity](https://www.cyberguardian.bg/declaration) identifies the Sofia operator.
+- Guernsey: [inboxy's reporting page](https://inboxy.net/help/report-vulnerability) and [canonical security.txt](https://inboxy.net/.well-known/security.txt) both responded. The [terms](https://www.inboxy.net/terms) identify Polimimetic Limited in Guernsey.
+- Ireland: The Irish operating company [Bord Gáis Energy](https://www.bordgaisenergy.ie/responsible-disclosure) publishes its own form. [Wilson Hartnell](https://www.wilsonhartnell.ie/responsible-disclosure-policy/) publishes reporting instructions and a Dublin address.
+- Türkiye: [PONA Teknoloji's PSIRT policy](https://www.pona.com.tr/en/psirt/) accepts reports. The [contact page](https://www.pona.com.tr/en/contact/) identifies its Ankara location.
+- Moldova: [SEBO Credit's policy](https://www.sebo.md/pagina/raporteaza-o-vulnerabilitate) was readable through web search. Direct requests returned HTTP 403, so its status remains unknown.
+- Germany and Luxembourg: [ifm.lu](https://ifm.lu/security/) publishes a disclosure policy. Its operator's [legal notice](https://cetl.lu/en/legal_notices.html) identifies Germany as the headquarters. Luxembourg's LuxID preview documentation names the same POST CSIRT already listed for POST Luxembourg.
+- Romania: Reclassified Bitdefender's existing disclosure entry after verifying the [official paid bounty and hall of fame](https://www.bitdefender.com/en-us/site/view/bug-bounty). Its disclosure guidelines remain linked.
+- Monaco: Replaced the 404 for version 2.0 with the [current RFC 2350](https://amsn.gouv.mc/content/download/06457a597ebb9d5c854d5655ed003e54/file/20261210%20RFC%202350%20v2.1.pdf?inLanguage=fre-FR&version=12#page=14), which returned HTTP 200 and explicitly describes accepting vulnerability reports from third parties.
+- Jersey: The [second milestone CI run](https://github.com/ahmadscience/European-Bugbounty-Programs/actions/runs/49664512288) found BDO's generic locale URL returned 404. Its [official Jersey landing page](https://www.bdoci.com/en-gb/bdo-jersey) returned HTTP 200. The Government of Jersey file itself still has a malformed expiration timestamp. Its linked policy route loaded a page shell with no substantive policy text.
+- PayProbe and Vendor publish valid [PayProbe security.txt](https://payprobe.io/.well-known/security.txt) and [Vendor security.txt](https://vendorecommerce.com/.well-known/security.txt) files. The catalog now points to their canonical URLs.
+
+## Jurisdictions with no additional verified channel this pass
+
+| Jurisdiction | What limited coverage |
+|---|---|
+| Andorra | Andorra Telecom's security-management publication did not give a public vulnerability intake. |
+| Armenia | Local platform and incident-response material did not substantiate a new active named program. |
+| Belarus | The additional bounty on a Belarusian domain did not establish a Belarus-based operator. |
+| Bosnia and Herzegovina | The strongest first-party policy was Syncode's, which is listed. Other leads were general contact pages. |
+| Croatia | Hive's terms identify a UK company. The local CARNET scanning pages describe a service, with no independent vulnerability intake verified. |
+| Gibraltar | GIBP's legal disclosure identifies an England and Wales entity. |
+| Isle of Man | The extra company leads did not establish an Isle of Man-based operator of an independent disclosure program. |
+| Kosovo | Reconnize publishes a policy, but its own company materials did not establish headquarters in Kosovo. |
+| Liechtenstein | The national administration's existing policy remains the verified channel. Additional .li-domain leads did not establish a local operator. |
+| Luxembourg | POST's existing intake also handles LuxID reports. The ifm.lu operator belongs under Germany. |
+| Montenegro | ABIIS remains listed. Government pages described incident reporting, and the additional private lead did not establish a local operator. |
+| San Marino | Government and organisational sources did not identify an additional public vulnerability reporting channel. |
+| Serbia | The national CERT form describes incidents and near misses. Additional domestic company leads did not substantiate a vulnerability program. |
+| Vatican City | Library, financial oversight and IOR publications confirmed general contacts and other types of reporting. No organisation-published vulnerability intake was verified. |

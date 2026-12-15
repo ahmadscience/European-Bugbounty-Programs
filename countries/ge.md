@@ -14,5 +14,5 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
-|[PayProbe](https://www.payprobe.io)|[Policy](https://www.payprobe.io/security)|–|The company identifies Tbilisi as its headquarters.|
+|[PayProbe](https://www.payprobe.io)|[Policy](https://www.payprobe.io/security)<br>[security.txt](https://payprobe.io/.well-known/security.txt)|–|The company identifies Tbilisi as its headquarters.|
 |[TBC Insurance](https://tbcinsurance.ge)|[Policy](https://tbcinsurance.ge/static/file/202412185307-responsible-disclosure-policy.pdf#page=1)|–|–|

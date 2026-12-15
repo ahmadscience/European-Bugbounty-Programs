@@ -18,7 +18,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**987 named entries** in 55 countries · 883 active · 226 bug bounties · 450 disclosure policies · 207 contact only · Last updated 2026-12-15
+**994 named entries** in 55 countries · 890 active · 227 bug bounties · 455 disclosure policies · 208 contact only · Last updated 2026-12-15
 
 ## Countries
 
@@ -34,7 +34,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇧🇾 [Belarus](countries/by.md) | – | – | 1 | 1 |
 | 🇧🇪 [Belgium](countries/be.md) | 36 | 25 | 3 | 64 |
 | 🇧🇦 [Bosnia and Herzegovina](countries/ba.md) | – | 1 | – | 1 |
-| 🇧🇬 [Bulgaria](countries/bg.md) | – | – | – | – |
+| 🇧🇬 [Bulgaria](countries/bg.md) | – | 1 | – | 1 |
 | 🇭🇷 [Croatia](countries/hr.md) | – | 3 | – | 3 |
 | 🇨🇾 [Cyprus](countries/cy.md) | 1 | 2 | – | 3 |
 | 🇨🇿 [Czechia](countries/cz.md) | 8 | 5 | 15 | 28 |
@@ -44,13 +44,13 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇫🇮 [Finland](countries/fi.md) | 1 | 3 | – | 4 |
 | 🇫🇷 [France](countries/fr.md) | 25 | 42 | 30 | 97 |
 | 🇬🇪 [Georgia](countries/ge.md) | – | 2 | – | 2 |
-| 🇩🇪 [Germany](countries/de.md) | 4 | 5 | 1 | 10 |
+| 🇩🇪 [Germany](countries/de.md) | 4 | 6 | 1 | 11 |
 | 🇬🇮 [Gibraltar](countries/gi.md) | – | 1 | – | 1 |
 | 🇬🇷 [Greece](countries/gr.md) | – | 2 | – | 2 |
-| 🇬🇬 [Guernsey](countries/gg.md) | – | – | 1 | 1 |
+| 🇬🇬 [Guernsey](countries/gg.md) | – | 1 | 1 | 2 |
 | 🇭🇺 [Hungary](countries/hu.md) | – | 2 | – | 2 |
 | 🇮🇸 [Iceland](countries/is.md) | – | 2 | – | 2 |
-| 🇮🇪 [Ireland](countries/ie.md) | – | 3 | – | 3 |
+| 🇮🇪 [Ireland](countries/ie.md) | – | 5 | – | 5 |
 | 🇮🇲 [Isle of Man](countries/im.md) | – | 1 | – | 1 |
 | 🇮🇹 [Italy](countries/it.md) | – | 3 | – | 3 |
 | 🇯🇪 [Jersey](countries/je.md) | – | 1 | – | 1 |
@@ -62,14 +62,14 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇱🇺 [Luxembourg](countries/lu.md) | – | 2 | 1 | 3 |
 | 🇲🇹 [Malta](countries/mt.md) | – | 3 | – | 3 |
 | 🇲🇩 [Moldova](countries/md.md) | – | 1 | – | 1 |
-| 🇲🇨 [Monaco](countries/mc.md) | – | – | – | – |
+| 🇲🇨 [Monaco](countries/mc.md) | – | – | 1 | 1 |
 | 🇲🇪 [Montenegro](countries/me.md) | – | 1 | – | 1 |
 | 🇳🇱 [Netherlands](countries/nl.md) | 22 | 82 | 17 | 121 |
 | 🇲🇰 [North Macedonia](countries/mk.md) | – | 2 | – | 2 |
 | 🇳🇴 [Norway](countries/no.md) | 21 | 52 | 13 | 86 |
 | 🇵🇱 [Poland](countries/pl.md) | 16 | 3 | 11 | 30 |
 | 🇵🇹 [Portugal](countries/pt.md) | – | 3 | 5 | 8 |
-| 🇷🇴 [Romania](countries/ro.md) | – | 3 | – | 3 |
+| 🇷🇴 [Romania](countries/ro.md) | 1 | 2 | – | 3 |
 | 🇷🇺 [Russia](countries/ru.md) | 2 | – | – | 2 |
 | 🇸🇲 [San Marino](countries/sm.md) | – | – | 1 | 1 |
 | 🇷🇸 [Serbia](countries/rs.md) | – | 1 | – | 1 |
@@ -78,17 +78,17 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇪🇸 [Spain](countries/es.md) | 5 | 7 | 3 | 15 |
 | 🇸🇪 [Sweden](countries/se.md) | 12 | 19 | 35 | 66 |
 | 🇨🇭 [Switzerland](countries/ch.md) | 32 | 72 | 13 | 117 |
-| 🇹🇷 [Türkiye](countries/tr.md) | – | 1 | – | 1 |
+| 🇹🇷 [Türkiye](countries/tr.md) | – | 2 | – | 2 |
 | 🇺🇦 [Ukraine](countries/ua.md) | 5 | 1 | 1 | 7 |
 | 🇬🇧 [United Kingdom](countries/gb.md) | 29 | 56 | 32 | 117 |
 | 🇻🇦 Vatican City | – | – | – | – |
 | 🇪🇺 [European Union institutions](countries/eu.md) | – | 4 | – | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 3 | 13 |
-| **Total** | **226** | **450** | **207** | **883** |
+| **Total** | **227** | **455** | **208** | **890** |
 
 ## Public bug bounties with cash rewards
 
-193 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
+194 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -116,6 +116,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Automation Consultants](https://www.appfox.io) - [AppFox](https://www.appfox.io)|🇬🇧 [United Kingdom](countries/gb.md)|[Bugcrowd](https://bugcrowd.com/engagements/automationconsultants)|<span title="Money">💰</span>|Atlassian Marketplace apps.|
 |[Avisi](https://www.avisi.nl)|🇳🇱 [Netherlands](countries/nl.md)|[Bugcrowd](https://bugcrowd.com/engagements/avisi)|<span title="Money">💰</span>|Covers its Atlassian Marketplace apps.|
 |[BDO Switzerland](https://www.bdo.ch)|🇨🇭 [Switzerland](countries/ch.md)|[Policy](https://app.gobugfree.com/public/engagements/bdo/bdo)<br>[security.txt](https://www.bdo.ch/.well-known/security.txt)|<span title="Money">💰</span>|Hosted on GObugfree, a Swiss bug bounty platform.|
+|[Bitdefender](https://www.bitdefender.com)|🇷🇴 [Romania](countries/ro.md)|[Policy](https://www.bitdefender.com/en-us/site/view/bug-bounty)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|[Bitdefender vulnerability disclosure guidelines](https://www.bitdefender.com/en-us/bitdefender_vulnerability_disclosure_program)|
 |[Bitpanda](https://www.bitpanda.com)|🇦🇹 [Austria](countries/at.md)|[Policy](https://www.bitpanda.com/en/legal/bug-bounty)|<span title="Money">💰</span>|The policy describes eligibility for payments in bitcoin.|
 |[BlaBlaCar](https://www.blablacar.com)|🇫🇷 [France](countries/fr.md)|[YesWeHack](https://yeswehack.com/programs/bug-bounty-program-blablacar)<br>[security.txt](https://www.blablacar.fr/.well-known/security.txt)|<span title="Money">💰</span>|–|
 |[Blockchain.com](https://www.blockchain.com)|🇬🇧 [United Kingdom](countries/gb.md)|[Bugcrowd](https://bugcrowd.com/engagements/blockchain-dot-com)<br>[security.txt](https://www.blockchain.com/.well-known/security.txt)|<span title="Money">💰</span>|Global headquarters in London.|

@@ -4,7 +4,7 @@ Generated from [`programs/mc.yaml`](../programs/mc.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**1 named entries** · 0 active · 1 uncertain · 0 paused
+**1 named entries** · 1 active · 0 uncertain · 0 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -14,4 +14,4 @@ Only a reporting channel is documented, such as a `security.txt`.
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
-|[CERT-MC](https://amsn.gouv.mc) <span title="Uncertain status">⚠️</span>|–|–|Section 5.3 of the national team's RFC 2350 describes vulnerability reporting by email. The indexed document was readable, but the direct check returned 404.<br>[Source](https://amsn.gouv.mc/content/download/19623/file/RFC%202350.pdf?inLanguage=fre-FR&version=11#page=14)|
+|[CERT-MC](https://amsn.gouv.mc/cert-mc)|[Contact](https://amsn.gouv.mc/content/download/06457a597ebb9d5c854d5655ed003e54/file/20261210%20RFC%202350%20v2.1.pdf?inLanguage=fre-FR&version=12#page=14)|–|Section 5.3 of the current RFC 2350 describes how to report a vulnerability to the national team by email.|

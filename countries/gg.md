@@ -4,9 +4,17 @@ Generated from [`programs/gg.yaml`](../programs/gg.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**1 named entries** · 1 active · 0 uncertain · 0 paused
+**2 named entries** · 2 active · 0 uncertain · 0 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
+
+## Disclosure policies
+
+Published rules for reporting vulnerabilities (VDP and responsible disclosure).
+
+|Organization|Reporting|Rewards|Notes and source|
+|---|---|---|---|
+|[Polimimetic](https://inboxy.net) - inboxy|[Policy](https://inboxy.net/help/report-vulnerability)<br>[security.txt](https://inboxy.net/.well-known/security.txt)|–|The terms identify Polimimetic Limited as the Guernsey operator.|
 
 ## Contact only
 

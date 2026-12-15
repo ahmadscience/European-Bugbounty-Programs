@@ -137,3 +137,14 @@
   type: vdp
   program_url: https://www.volkswagen.de/de/mehr/rechtliches/kontakt-cyber-security.html
   rewards: []
+
+- name: concilio et labore
+  unit: ifm.lu
+  url: https://cetl.lu
+  unit_url: https://ifm.lu
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://ifm.lu/security/
+  rewards: []
+  comment: The operator's legal notice identifies its headquarters in Kordel, Germany.

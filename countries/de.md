@@ -4,7 +4,7 @@ Generated from [`programs/de.yaml`](../programs/de.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**14 named entries** · 10 active · 4 uncertain · 0 paused
+**15 named entries** · 11 active · 4 uncertain · 0 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -34,6 +34,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
 |[Bosch](https://www.bosch.com)|[Policy](https://psirt.bosch.com/bosch-responsible-disclosure-policy/)<br>[security.txt](https://www.bosch.com/.well-known/security.txt)|–|–|
+|[concilio et labore](https://cetl.lu) - [ifm.lu](https://ifm.lu)|[Policy](https://ifm.lu/security/)|–|The operator's legal notice identifies its headquarters in Kordel, Germany.|
 |[Federal Office for Information Security](https://www.bsi.bund.de)|[Policy](https://mip2.bsi.bund.de/de/info-nis2-registrierung/)<br>[security.txt](https://www.bsi.bund.de/static/security/security.txt)|–|Germany's national coordinator. The BSI Portal accepts anonymous vulnerability reports.|
 |[Infineon Technologies](https://www.infineon.com)|[Policy](https://www.infineon.com/quality/security/psirt)<br>[security.txt](https://www.infineon.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|Public recognition is opt-in for validated reports about internet-facing IT systems.<br>[Infineon Security Wall of Fame](https://www.infineon.com/about/company/cybersecurity/wall-of-fame)|
 |[Porsche](https://www.porsche.com) <span title="Uncertain status">⚠️</span>|[Policy](https://www.porsche.com/international/information-security/)|–|The policy was readable through web search, but the direct automated check returned 403.|

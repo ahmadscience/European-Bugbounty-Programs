@@ -17,3 +17,12 @@
   rewards: [hall-of-fame]
   source: https://www.neo-core.com.tr/bounty/
   comment: "The indexed policy says the program became invitation-only on 2026-11-25. The direct check returned 404."
+
+- name: PONA Teknoloji
+  url: https://www.pona.com.tr
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.pona.com.tr/en/psirt/
+  rewards: []
+  comment: The product security team publishes coordinated disclosure instructions.
