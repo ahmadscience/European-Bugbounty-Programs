@@ -4,13 +4,13 @@ Generated from [`programs/ch.yaml`](../programs/ch.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**124 named entries** · 116 active · 7 uncertain · 1 paused
+**124 named entries** · 115 active · 8 uncertain · 1 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
 ## Public bug bounties
 
-Active programs with cash rewards · **32**
+Active programs with cash rewards · **31**
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
@@ -46,7 +46,7 @@ Active programs with cash rewards · **32**
 |[TX Group](https://tx.group) - [20 Minuten](https://www.20min.ch)|[Bugcrowd](https://bugcrowd.com/engagements/twentyminuten)|<span title="Money">💰</span>|–|
 |[TX Group](https://tx.group) - [Tamedia](https://www.tamedia.ch)|[Bugcrowd](https://bugcrowd.com/engagements/tamedia)|<span title="Money">💰</span>|–|
 |[Unique AI](https://www.unique.ai)|[Policy](https://app.gobugfree.com/public/engagements/unique-ag-org/unique-1)|<span title="Money">💰</span>|Hosted on GObugfree, a Swiss bug bounty platform.|
-|[VIACAR](https://www.viacar.ch)|[Policy](https://app.gobugfree.com/public/engagements/viacar-org/viacar)|<span title="Money">💰</span>|Hosted on GObugfree, a Swiss bug bounty platform.|
+|[VIACAR](https://www.viacar.ch) <span title="Uncertain status">⚠️</span>|[Policy](https://app.gobugfree.com/public/engagements/viacar-org/viacar)|<span title="Money">💰</span> ?|Hosted on GObugfree, a Swiss bug bounty platform. The company website failed TLS validation in December 2026.|
 |[Zürcher Kantonalbank](https://www.zkb.ch)|[Policy](https://www.zkb.ch/reporting-security-vulnerabilities)<br>[security.txt](https://www.zkb.ch/.well-known/security.txt)|<span title="Money">💰</span>|–|
 
 ## Private bug bounties

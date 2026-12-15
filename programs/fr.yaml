@@ -673,7 +673,7 @@
   security_txt: https://www.ovhcloud.com/.well-known/security.txt
 
 - name: Pluxee
-  url: https://www.pluxee.com
+  url: https://www.pluxeegroup.com
   platform: yeswehack
   visibility: public
   type: vdp

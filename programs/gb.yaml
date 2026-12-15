@@ -365,7 +365,6 @@
 - name: Flutter Entertainment
   url: https://www.flutter.com
   unit: Flutter UK and Ireland
-  unit_url: https://www.flutter.com/our-business/our-divisions
   platform: hackerone
   visibility: public
   type: bug-bounty

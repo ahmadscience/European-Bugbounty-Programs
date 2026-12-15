@@ -790,9 +790,10 @@
   platform: none
   visibility: public
   type: bug-bounty
+  status: unknown
   program_url: https://app.gobugfree.com/public/engagements/viacar-org/viacar
   rewards: [money]
-  comment: Hosted on GObugfree, a Swiss bug bounty platform.
+  comment: Hosted on GObugfree, a Swiss bug bounty platform. The company website failed TLS validation in December 2026.
 
 - name: BDO Switzerland
   url: https://www.bdo.ch

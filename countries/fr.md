@@ -88,7 +88,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Michelin](https://www.michelin.com)|[Policy](https://cert.michelin.com/hall-of-fame)<br>[security.txt](https://www.michelin.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|Reports go to the Michelin CERT, which credits researchers on its hall of fame.|
 |[Mirakl](https://www.mirakl.com)|[YesWeHack](https://vdp.mirakl.com)|–|–|
 |[Mistral AI](https://mistral.ai)|[HackerOne](https://hackerone.com/58acc269-165e-4d18-a2d8-61f296cdea60/embedded_submissions/new)<br>[security.txt](https://mistral.ai/.well-known/security.txt)|–|Report form hosted on HackerOne, linked as Policy in security.txt.|
-|[Pluxee](https://www.pluxee.com)|[YesWeHack](https://pluxee.vulnerability-disclosure.com)|–|–|
+|[Pluxee](https://www.pluxeegroup.com)|[YesWeHack](https://pluxee.vulnerability-disclosure.com)|–|–|
 |[Renault Group](https://www.renaultgroup.com)|[Policy](https://www.renaultgroup.com/en/vulnerability-disclosure-policy/)|–|–|
 |[Société Générale](https://www.societegenerale.com)|[YesWeHack](https://vdp.societegenerale.com)<br>[security.txt](https://www.societegenerale.com/.well-known/security.txt)|–|–|
 |[Sodexo](https://www.sodexo.com)|[YesWeHack](https://vdp.sodexo.com)|–|The security.txt expired on 2026-01-01, the VDP is still online.|

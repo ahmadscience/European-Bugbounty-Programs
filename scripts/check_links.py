@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Check every URL in programs/*.yaml and report dead links.
 
-A link counts as dead on 404/410, or when the host doesn't resolve or refuses
-the connection. 401/403/429/5xx are reported as "blocked" only, since many
-sites reject automated requests from CI runners.
+A link counts as dead on 404/410, or when the host doesn't resolve, refuses
+the connection or fails TLS. 401/403/429/5xx, timeouts and connection resets
+are reported as "blocked" only, since many sites reject automated requests
+from CI runners.
 
 Listed security.txt files are also parsed (RFC 9116) and reported if they lack a
 Contact or their Expires date has passed. That is reported, never fatal.
@@ -44,6 +45,10 @@ def check(url):
             reason = getattr(e, "reason", e)
             if method == "HEAD":
                 continue
+            # Large sites often drop or stall requests from CI runners: that is a
+            # block, not a dead link. DNS, TLS and refused connections stay dead.
+            if isinstance(reason, (socket.timeout, TimeoutError, ConnectionResetError)) or "timed out" in str(reason):
+                return "blocked", str(reason)[:80]
             return "dead", str(reason)[:80]
     return "dead", "unreachable"
 
