@@ -27,7 +27,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Feedzai](https://www.feedzai.com)|–|–|security.txt lists a CSIRT contact but has no Expires field.<br>[security.txt](https://www.feedzai.com/.well-known/security.txt)|
 |[Mindera](https://mindera.com)|[security.txt](https://mindera.com/.well-known/security.txt)|–|–|
 |[REN](https://www.ren.pt)|[security.txt](https://www.ren.pt/.well-known/security.txt)|–|Contact is the SOC of the national electricity and gas grid operator.|
-|[Universidade de Aveiro](https://www.ua.pt)|[security.txt](https://www.ua.pt/.well-known/security.txt)|–|–|
+|[Universidade de Aveiro](https://www.ua.pt)|[security.txt](https://www.ua.pt/security.txt)|–|–|
 |[Universidade de Coimbra](https://www.uc.pt)|[security.txt](https://www.uc.pt/.well-known/security.txt)|–|–|
 
 ## Hall of Fame

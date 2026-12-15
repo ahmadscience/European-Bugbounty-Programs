@@ -62,7 +62,7 @@
   visibility: public
   type: contact-only
   rewards: []
-  security_txt: https://www.ua.pt/.well-known/security.txt
+  security_txt: https://www.ua.pt/security.txt
 
 - name: Universidade de Coimbra
   url: https://www.uc.pt

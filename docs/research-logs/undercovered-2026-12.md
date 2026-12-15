@@ -64,3 +64,7 @@ The [baseline CI report](https://github.com/ahmadscience/European-Bugbounty-Prog
 | San Marino | Government and organisational sources did not identify an additional public vulnerability reporting channel. |
 | Serbia | The national CERT form describes incidents and near misses. Additional domestic company leads did not substantiate a vulnerability program. |
 | Vatican City | Library, financial oversight and IOR publications confirmed general contacts and other types of reporting. No organisation-published vulnerability intake was verified. |
+
+## Canonical security.txt follow-up
+
+The University of Aveiro's standard route redirected to the [published canonical security.txt address](https://www.ua.pt/security.txt). The canonical file returned HTTP 200 with a Contact and an Expires value of 11 November 2027. The catalog uses the canonical URL. Direct retries also validated the already-listed files for Boozt, the Scottish Government, Swiss Federal Railways and Schiphol, so their catalog links needed no change.
