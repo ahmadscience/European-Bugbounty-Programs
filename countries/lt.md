@@ -4,9 +4,17 @@ Generated from [`programs/lt.yaml`](../programs/lt.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**1 named entries** · 0 active · 1 uncertain · 0 paused
+**2 named entries** · 1 active · 1 uncertain · 0 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
+
+## Public bug bounties
+
+Active programs with cash rewards · **1**
+
+|Organization|Reporting|Rewards|Notes and source|
+|---|---|---|---|
+|[Hostinger](https://www.hostinger.com)|[HackerOne](https://hackerone.com/hostinger)<br>[security.txt](https://www.hostinger.com/.well-known/security.txt)|<span title="Money">💰</span>|[Hostinger bug bounty terms](https://www.hostinger.com/legal/responsible-disclosure-policy)|
 
 ## Disclosure policies
 

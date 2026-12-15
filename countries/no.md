@@ -4,7 +4,7 @@ Generated from [`programs/no.yaml`](../programs/no.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**99 named entries** · 87 active · 11 uncertain · 1 paused
+**99 named entries** · 86 active · 12 uncertain · 1 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -59,7 +59,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Clevo](https://clevo.no)|[Policy](https://clevo.no/ansvarlig-varsling)|–|Public credit available on request.|
 |[Cognite](https://www.cognite.com)|[Policy](https://docs.cognite.com/cdf/trust/vulnerability-disclosure-policy)<br>[security.txt](https://www.cognite.com/.well-known/security.txt)|–|–|
 |[Dagbladet](https://www.dagbladet.no) <span title="Uncertain status">⚠️</span>|[HackerOne](https://hackerone.com/dagbladet)|–|Generic HackerOne listing, scope and terms are unclear.|
-|[Digdir](https://www.digdir.no)|[Policy](https://www.digdir.no/digdir/responsible-disclosure-policy/6386)<br>[security.txt](https://www.digdir.no/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|–|
+|[Digdir](https://www.digdir.no) <span title="Uncertain status">⚠️</span>|[Policy](https://www.digdir.no/digdir/responsible-disclosure-policy/6386)<br>[security.txt](https://www.digdir.no/.well-known/security.txt)|<span title="Hall of Fame">🏆</span> ?|The indexed policy confirms the reporting channel, but the site blocked the direct check.|
 |[Equinor](https://www.equinor.com)|[Policy](https://www.equinor.com/about-us/csirt)<br>[security.txt](https://www.equinor.com/.well-known/security.txt)|–|–|
 |[Euronext Securities Oslo](https://www.euronext.com)|[Policy](https://www.euronext.com/en/post-trade/euronext-securities/oslo/about-us/vulnerability-reporting)|–|Formerly Verdipapirsentralen, abbreviated VPS.|
 |[Finago](https://finago.no)|[Policy](https://finago.no/trust-center/sikkerhet)|–|See the vulnerability reporting section.|
@@ -134,7 +134,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Statkraft](https://www.statkraft.com)|[Contact](https://www.statkraft.com/about-statkraft/irt/)<br>[security.txt](https://www.statkraft.com/.well-known/security.txt)|–|IRT contact: csirt@statkraft.com, no dedicated policy page.|
 |[Søndre Land kommune](https://www.sondre-land.kommune.no) <span title="Uncertain status">⚠️</span>|[security.txt](https://www.sondre-land.kommune.no/.well-known/security.txt)|–|security.txt expired 2024-01-31. Confirm contact details with the municipality.|
 |[Telenor](https://www.telenor.no) - Telenor Norge|[security.txt](https://www.telenor.no/.well-known/security.txt)|–|–|
-|[Trøndelag fylkeskommune](https://www.trondelagfylke.no) <span title="Uncertain status">⚠️</span>|[security.txt](https://trondelagfylke.no/.well-known/security.txt)|–|Automated verification was blocked.|
+|[Trøndelag fylkeskommune](https://www.trondelagfylke.no) <span title="Uncertain status">⚠️</span>|[security.txt](https://trondelagfylke.no/.well-known/security.txt)|–|The county's indexed contact page was readable, but the published address returned 404 on recheck.|
 |[Valgdirektoratet](https://www.valg.no)|[security.txt](https://www.valg.no/.well-known/security.txt)|–|Contact: sikkerhet@valg.no.|
 
 ## Hall of Fame
@@ -142,7 +142,6 @@ Only a reporting channel is documented, such as a `security.txt`.
 These programs may credit researchers publicly. Terms vary.
 
 - [BankID Norge](https://bankid.no/.well-known/security.txt)
-- [Digdir](https://www.digdir.no/digdir/responsible-disclosure-policy/6386)
 - [Gi Effektivt](https://gieffektivt.no/responsible-disclosure)
 - [Gjensidige](https://hackerone.com/gjensidige)
 - [Horde](https://horde.no/responsible-disclosure/)

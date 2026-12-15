@@ -4,7 +4,7 @@ Generated from [`programs/be.yaml`](../programs/be.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**78 named entries** · 63 active · 8 uncertain · 7 paused
+**79 named entries** · 64 active · 8 uncertain · 7 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -81,6 +81,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[CM](https://www.cm.be) <span title="Uncertain status">⚠️</span>|[Policy](https://www.cm.be/en/secure-online/responsible-disclosure-program)|–|Christian health insurance fund. The page blocked automated checks.|
 |[Cyber Security Coalition](https://www.cybersecuritycoalition.be)|[Intigriti](https://www.intigriti.com/programs/cybersecuritycoalition/cybersecuritycoalition/detail)|–|Covers cybersecuritycoalition.be and safeonweb.be.|
 |[DNS Belgium](https://www.dnsbelgium.be)|[Policy](https://www.dnsbelgium.be/responsible-disclosure-policy)<br>[security.txt](https://www.dnsbelgium.be/.well-known/security.txt)|–|–|
+|[EURid](https://eurid.eu)|[Policy](https://eurid.eu/en/eurid-responsible-disclosure-policy/)|–|Direct disclosure channel separate from EURid's Intigriti bounty.|
 |[Guardsquare](https://www.guardsquare.com)|[Policy](https://www.guardsquare.com/disclosure-policy)<br>[security.txt](https://www.guardsquare.com/.well-known/security.txt)|–|–|
 |[House of HR](https://houseofhr.com)|[Intigriti](https://www.intigriti.com/programs/houseofhr/houseofhrvulnerabilitydisclosureprogram/detail)|–|–|
 |[KU Leuven](https://www.kuleuven.be)|[Intigriti](https://www.intigriti.com/programs/kuleuven/kuleuvenrdp/detail)|–|Policy page: admin.kuleuven.be/icts/english/responsible-disclosure. A bounty may be paid in exceptional cases.|

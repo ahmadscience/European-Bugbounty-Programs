@@ -18,7 +18,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**945 named entries** in 52 countries · 841 active · 217 bug bounties · 421 disclosure policies · 203 contact only · Last updated 2026-12-15
+**949 named entries** in 53 countries · 844 active · 218 bug bounties · 422 disclosure policies · 204 contact only · Last updated 2026-12-15
 
 ## Countries
 
@@ -27,12 +27,12 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | Country | Bug bounties | Disclosure policies | Contact only | Total |
 |---|---|---|---|---|
 | 🇦🇱 [Albania](countries/al.md) | – | 1 | – | 1 |
-| 🇦🇩 Andorra | – | – | – | – |
+| 🇦🇩 [Andorra](countries/ad.md) | – | – | 1 | 1 |
 | 🇦🇲 [Armenia](countries/am.md) | – | – | – | – |
 | 🇦🇹 [Austria](countries/at.md) | – | 1 | – | 1 |
 | 🇦🇿 [Azerbaijan](countries/az.md) | – | – | – | – |
 | 🇧🇾 [Belarus](countries/by.md) | – | – | 1 | 1 |
-| 🇧🇪 [Belgium](countries/be.md) | 36 | 24 | 3 | 63 |
+| 🇧🇪 [Belgium](countries/be.md) | 36 | 25 | 3 | 64 |
 | 🇧🇦 [Bosnia and Herzegovina](countries/ba.md) | – | 1 | – | 1 |
 | 🇧🇬 [Bulgaria](countries/bg.md) | – | – | – | – |
 | 🇭🇷 [Croatia](countries/hr.md) | – | 1 | – | 1 |
@@ -58,7 +58,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇽🇰 [Kosovo](countries/xk.md) | – | – | 1 | 1 |
 | 🇱🇻 [Latvia](countries/lv.md) | – | 2 | – | 2 |
 | 🇱🇮 [Liechtenstein](countries/li.md) | – | 1 | – | 1 |
-| 🇱🇹 [Lithuania](countries/lt.md) | – | – | – | – |
+| 🇱🇹 [Lithuania](countries/lt.md) | 1 | – | – | 1 |
 | 🇱🇺 [Luxembourg](countries/lu.md) | – | 1 | – | 1 |
 | 🇲🇹 [Malta](countries/mt.md) | – | – | – | – |
 | 🇲🇩 [Moldova](countries/md.md) | – | 1 | – | 1 |
@@ -66,7 +66,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇲🇪 Montenegro | – | – | – | – |
 | 🇳🇱 [Netherlands](countries/nl.md) | 22 | 82 | 17 | 121 |
 | 🇲🇰 [North Macedonia](countries/mk.md) | – | 1 | – | 1 |
-| 🇳🇴 [Norway](countries/no.md) | 21 | 53 | 13 | 87 |
+| 🇳🇴 [Norway](countries/no.md) | 21 | 52 | 13 | 86 |
 | 🇵🇱 [Poland](countries/pl.md) | 16 | 3 | 11 | 30 |
 | 🇵🇹 [Portugal](countries/pt.md) | – | 3 | 5 | 8 |
 | 🇷🇴 [Romania](countries/ro.md) | – | 1 | – | 1 |
@@ -77,18 +77,18 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇸🇮 [Slovenia](countries/si.md) | – | 1 | – | 1 |
 | 🇪🇸 [Spain](countries/es.md) | 5 | 7 | 3 | 15 |
 | 🇸🇪 [Sweden](countries/se.md) | 12 | 19 | 35 | 66 |
-| 🇨🇭 [Switzerland](countries/ch.md) | 32 | 71 | 12 | 115 |
+| 🇨🇭 [Switzerland](countries/ch.md) | 32 | 72 | 12 | 116 |
 | 🇹🇷 [Türkiye](countries/tr.md) | – | 1 | – | 1 |
 | 🇺🇦 [Ukraine](countries/ua.md) | 5 | 1 | 1 | 7 |
 | 🇬🇧 [United Kingdom](countries/gb.md) | 29 | 56 | 32 | 117 |
 | 🇻🇦 Vatican City | – | – | – | – |
 | 🇪🇺 [European Union institutions](countries/eu.md) | – | 4 | – | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 3 | 13 |
-| **Total** | **217** | **421** | **203** | **841** |
+| **Total** | **218** | **422** | **204** | **844** |
 
 ## Public bug bounties with cash rewards
 
-186 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
+187 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -178,6 +178,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[HERE Technologies](https://www.here.com)|🇳🇱 [Netherlands](countries/nl.md)|[Intigriti](https://www.intigriti.com/programs/heretechnologies/heretechnologies/detail)|<span title="Money">💰</span>|–|
 |[HeroCoders](https://herocoders.com)|🇵🇱 [Poland](countries/pl.md)|[Bugcrowd](https://bugcrowd.com/engagements/herocoders)|<span title="Money">💰</span>|Atlassian Marketplace app vendor.|
 |[Hosting Ukraine](https://www.ukraine.com.ua)|🇺🇦 [Ukraine](countries/ua.md)|[Policy](https://www.ukraine.com.ua/info/bug-bounty/)<br>[security.txt](https://www.ukraine.com.ua/.well-known/security.txt)|<span title="Money">💰</span>|Pays 50 to 1000 USD depending on severity.|
+|[Hostinger](https://www.hostinger.com)|🇱🇹 [Lithuania](countries/lt.md)|[HackerOne](https://hackerone.com/hostinger)<br>[security.txt](https://www.hostinger.com/.well-known/security.txt)|<span title="Money">💰</span>|[Hostinger bug bounty terms](https://www.hostinger.com/legal/responsible-disclosure-policy)|
 |[Hostpoint](https://www.hostpoint.ch)|🇨🇭 [Switzerland](countries/ch.md)|[Policy](https://www.hostpoint.ch/bugbounty/)<br>[security.txt](https://www.hostpoint.ch/.well-known/security.txt)|<span title="Money">💰</span>|–|
 |[Inditex](https://www.inditex.com)|🇪🇸 [Spain](countries/es.md)|[HackerOne](https://hackerone.com/inditex)|<span title="Money">💰</span>|–|
 |[Infomaniak](https://www.infomaniak.com)|🇨🇭 [Switzerland](countries/ch.md)|[YesWeHack](https://yeswehack.com/programs/infomaniak-bug-bounty-program)|<span title="Money">💰</span>|–|

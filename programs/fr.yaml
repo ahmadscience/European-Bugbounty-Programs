@@ -46,7 +46,7 @@
   platform: none
   visibility: public
   type: vdp
-  program_url: https://cyber.gouv.fr/signaler-une-vulnerabilite-un-incident
+  program_url: https://cert.cyber.gouv.fr/contact/
   rewards: []
   security_txt: https://cert.cyber.gouv.fr/.well-known/security.txt
   source: https://cert.cyber.gouv.fr/uploads/CERT-FR_RFC2350_EN.pdf
