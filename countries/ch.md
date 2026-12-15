@@ -134,7 +134,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[University of Basel](https://www.unibas.ch)|[Intigriti](https://www.intigriti.com/programs/universityofbasel/universityofbaselvdp/detail)|–|–|
 |[univote](https://univote.ch)|[Policy](https://app.gobugfree.com/public/engagements/univote/univote-vdp)|–|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[Valiant Bank](https://www.valiant.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/26ed354b-a1b8-4180-9668-71c58f419812)<br>[security.txt](https://www.valiant.ch/.well-known/security.txt)|–|Launched Jul 2024|
-|[ylah](https://ylah.ch)|[Policy](https://app.gobugfree.com/public/engagements/ylah/ylah-vdp)<br>[security.txt](https://www.ylah.ch/.well-known/security.txt)|–|Hosted on GObugfree, a Swiss bug bounty platform.|
+|[ylah](https://ylah.ch)|[Policy](https://app.gobugfree.com/public/engagements/ylah/ylah-vdp)<br>[security.txt](https://static.ylah.ch/.well-known/security.txt)|–|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[Zurich Insurance](https://www.zurich.com)|[HackerOne](https://hackerone.com/zurich-insurance)|–|–|
 
 ## Contact only

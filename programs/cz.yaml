@@ -72,7 +72,7 @@
   visibility: public
   type: contact-only
   rewards: []
-  security_txt: https://ceskatelevize.cz/.well-known/security.txt
+  security_txt: https://www.ceskatelevize.cz/.well-known/security.txt
 
 - name: ČSFD
   url: https://www.csfd.cz
