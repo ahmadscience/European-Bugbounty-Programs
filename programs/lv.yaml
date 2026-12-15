@@ -1,0 +1,20 @@
+# Latvia. Field reference: CONTRIBUTING.md#fields
+
+- name: "CERT.LV"
+  url: https://cert.lv
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://cert.lv/en/about-us/responsible-disclosure-policy
+  rewards: []
+  comment: "Applies to CERT.LV services."
+
+- name: "CERT.LV"
+  url: https://cert.lv
+  unit: "National CVD coordination"
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://cvd.cert.lv/
+  rewards: []
+  comment: "National vulnerability reporting platform for eligible Latvian systems."

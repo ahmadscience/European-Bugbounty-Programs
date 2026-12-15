@@ -1,0 +1,17 @@
+# 🇱🇹 Lithuania
+
+Generated from [`programs/lt.yaml`](../programs/lt.yaml). Do not edit this page by hand. Check the organization's current terms before testing: neither this list nor a `security.txt` grants permission to test.
+
+[← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
+
+**1 named entries** · 0 active · 1 uncertain · 0 paused
+
+💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
+
+## Disclosure policies
+
+Published rules for reporting vulnerabilities (VDP and responsible disclosure).
+
+|Organization|Reporting|Rewards|Notes and source|
+|---|---|---|---|
+|[National Cyber Security Centre Lithuania](https://www.nksc.lt) <span title="Uncertain status">⚠️</span>|[Policy](https://www.nksc.lt/pranesti-spraga.html)|–|The primary source was readable through web search, but the direct automated check was blocked.|

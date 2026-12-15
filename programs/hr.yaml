@@ -1,0 +1,10 @@
+# Croatia. Field reference: CONTRIBUTING.md#fields
+
+- name: "RESILIX"
+  url: https://www.resilix.hr
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.resilix.hr/en/vulnerability-disclosure
+  rewards: []
+  security_txt: https://www.resilix.hr/.well-known/security.txt

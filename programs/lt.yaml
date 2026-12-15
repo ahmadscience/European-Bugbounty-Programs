@@ -1,0 +1,11 @@
+# Lithuania. Field reference: CONTRIBUTING.md#fields
+
+- name: "National Cyber Security Centre Lithuania"
+  url: https://www.nksc.lt
+  platform: none
+  visibility: public
+  type: vdp
+  status: unknown
+  program_url: https://www.nksc.lt/pranesti-spraga.html
+  rewards: []
+  comment: "The primary source was readable through web search, but the direct automated check was blocked."

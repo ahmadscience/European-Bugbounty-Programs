@@ -1,0 +1,21 @@
+# Malta. Field reference: CONTRIBUTING.md#fields
+
+- name: "CSIRTMalta"
+  url: https://mdia.gov.mt
+  platform: none
+  visibility: public
+  type: vdp
+  status: unknown
+  program_url: https://mdia.gov.mt/app/uploads/2024/12/P-SPG-001-National-Coordinated-Vulnerability-Disclosure-Policy.pdf#page=12
+  rewards: []
+  comment: "National coordinated vulnerability disclosure policy published by the Malta Digital Innovation Authority. The primary source was readable through web search, but the direct automated check was blocked."
+
+- name: "Malta Information Technology Agency"
+  url: https://mita.gov.mt
+  platform: none
+  visibility: public
+  type: vdp
+  status: unknown
+  program_url: https://mita.gov.mt/wp-content/uploads/2025/10/GMICT_P_0122_Vulnerability_Disclosure.pdf
+  rewards: []
+  comment: "Government systems policy with reporting through govmtCSIRT. The primary source was readable through web search, but the direct automated check was blocked."

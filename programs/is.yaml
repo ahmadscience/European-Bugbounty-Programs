@@ -1,0 +1,22 @@
+# Iceland. Field reference: CONTRIBUTING.md#fields
+
+- name: "Defend Iceland"
+  url: https://defendiceland.is
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://defendiceland.is/en/disclosure-policy/
+  rewards: []
+  security_txt: https://defendiceland.is/.well-known/security.txt
+  comment: "Public disclosure channel operated by Defend Iceland."
+
+- name: "Síminn"
+  url: https://www.siminn.is
+  platform: none
+  visibility: public
+  type: contact-only
+  status: unknown
+  rewards: []
+  security_txt: https://www.siminn.is/.well-known/security.txt
+  source: https://static.siminn.is/Webflow/Skjol/skilmalar/S%C3%ADminn/vottad_stjornunarkerfi_upplysingaoryggis.pdf#page=1
+  comment: "The information security notice provides an address for security reports and queries. The primary source was readable through web search, but the direct automated check was blocked."

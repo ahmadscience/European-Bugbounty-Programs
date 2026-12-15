@@ -1,0 +1,9 @@
+# Romania. Field reference: CONTRIBUTING.md#fields
+
+- name: "Bitdefender"
+  url: https://www.bitdefender.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.bitdefender.com/en-us/bitdefender_vulnerability_disclosure_program
+  rewards: []

@@ -1,6 +1,6 @@
 # Data review and handoff · 2026-12-15
 
-**Status: first pass, incomplete.** New here? Read [AGENTS.md](AGENTS.md) first. 898 entries in 16 validated data files. Several countries are only partly covered and 42 have no entries yet. A dash in the README's country table means nothing is listed yet.
+**Status: first pass, incomplete.** New here? Read [AGENTS.md](AGENTS.md) first. 923 entries in 33 validated data files. Several countries are only partly covered and 25 have no entries yet. A dash in the README's country table means no active entry is listed.
 
 ## How this edition was built
 
@@ -23,17 +23,17 @@
 |---|---|---|
 | [EU and international](docs/research-logs/eu-int.md) | eu (8), int (15) | Complete. Leads for other countries are in the log: EURid and SWIFT for be, FAIR GmbH for de. |
 | [Netherlands](docs/research-logs/nl.md) | nl (126) | Partial: the sweep leads were not fully worked through. |
-| [Belgium and Luxembourg](docs/research-logs/be-lu.md) | be (78) | **lu**; EURid and SWIFT. |
-| [UK, Ireland and dependencies](docs/research-logs/uk-ie.md) | gb (120, stopped mid-append) | **ie, im, je, gg, gi**. Kape VPN brands on YesWeHack go in im. |
+| [Belgium and Luxembourg](docs/research-logs/be-lu.md) | be (78), lu (1) | Further Luxembourg sources, EURid and SWIFT. |
+| [UK, Ireland and dependencies](docs/research-logs/uk-ie.md) | gb (120), ie (3) | **im, je, gg, gi**. Irish industry and platform coverage. |
 | [France, Monaco, Andorra](docs/research-logs/fr-mc-ad.md) | fr (105) | **mc, ad** |
-| [Austria, Switzerland, Liechtenstein](docs/research-logs/at-ch-li.md) | ch (124) | **at, li** |
+| Austria, Switzerland, Liechtenstein | at (1), ch (124), li (1) | Austrian and Liechtenstein industry and platform coverage. |
 | [Germany](docs/research-logs/de.md) | de (14) | First pass. Additional platform programs, sector coverage and broader `security.txt` discovery are still open. |
-| [Nordics and Baltics](docs/research-logs/nordic-baltic.md) | dk (30), se (73) | se `security.txt` sweep; **fi, is, fo, ee, lv, lt** |
-| [Southern Europe](docs/research-logs/south.md) | es (19), pt (8) | **it, mt, sm, va, gr, cy** |
-| [Central and Eastern Europe](docs/research-logs/cee.md) | pl (33), cz (29) | **sk, hu, si, hr, ro, bg** |
+| [Nordics and Baltics](docs/research-logs/nordic-baltic.md) | dk (30), se (73), fi (2), is (2), ee (2), lv (2), lt (1) | **fo**. Sector coverage in the new countries and the Swedish `security.txt` sweep. |
+| [Southern Europe](docs/research-logs/south.md) | es (19), pt (8), it (1), mt (2), gr (1) | **sm, va, cy**. Further Italy, Malta and Greece sources. |
+| [Central and Eastern Europe](docs/research-logs/cee.md) | pl (33), cz (29), sk (2), si (1), hr (1), ro (1), bg (1) | **hu**. Sector coverage in the new countries. |
 | [East, Balkans, transcontinental](docs/research-logs/east.md) | ua (14) | **md, by, ru, rs, ba, me, mk, al, xk, tr, ge, am, az, kz** |
 
-The research log for `at-ch-li` was not written before the limit. The Austrian and Swiss work is in `ch.yaml` only.
+The [European coverage pass](docs/research-logs/coverage-2026-12.md) records the primary sources and verification gaps for the newly covered countries.
 
 ## Known limitations
 

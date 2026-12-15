@@ -1,0 +1,10 @@
+# Liechtenstein. Field reference: CONTRIBUTING.md#fields
+
+- name: "Liechtenstein National Administration"
+  url: https://www.llv.li
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.llv.li/de/landesverwaltung/amt-fuer-informatik/wissenswertes/vulnerability-disclosure-policy-vdp-
+  rewards: []
+  security_txt: https://www.llv.li/.well-known/security.txt

@@ -1,0 +1,10 @@
+# Greece. Field reference: CONTRIBUTING.md#fields
+
+- name: "f society"
+  url: https://www.fsociety.gr
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.fsociety.gr/en/security/
+  rewards: []
+  security_txt: https://www.fsociety.gr/.well-known/security.txt

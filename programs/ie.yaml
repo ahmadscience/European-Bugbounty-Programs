@@ -1,0 +1,32 @@
+# Ireland. Field reference: CONTRIBUTING.md#fields
+
+- name: "AIB"
+  url: https://aib.ie
+  platform: none
+  visibility: public
+  type: rdp
+  status: unknown
+  program_url: https://www.aib.ie/security-centre/responsible-disclosure
+  rewards: []
+  comment: "The primary source was readable through web search, but the direct automated check was blocked."
+
+- name: "National Cyber Security Centre Ireland"
+  url: https://www.ncsc.gov.ie
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.ncsc.gov.ie/NCSC_CVD/
+  rewards: [hall-of-fame]
+  security_txt: https://www.ncsc.gov.ie/.well-known/security.txt
+  comment: "Applies to NCSC systems."
+
+- name: "National Cyber Security Centre Ireland"
+  url: https://www.ncsc.gov.ie
+  unit: "National CVD coordination"
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://ncsc.gov.ie/cvdcoord/
+  rewards: []
+  security_txt: https://www.ncsc.gov.ie/.well-known/security.txt
+  comment: "National coordination for reports concerning Irish digital products or services."

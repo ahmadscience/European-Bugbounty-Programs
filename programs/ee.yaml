@@ -1,0 +1,19 @@
+# Estonia. Field reference: CONTRIBUTING.md#fields
+
+- name: "Bolt"
+  url: https://bolt.eu
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://bolt.eu/en/security/public-vulnerability/
+  rewards: []
+  security_txt: https://bolt.eu/.well-known/security.txt
+
+- name: "Request"
+  url: https://request.ee
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://request.ee/turvalisus/avalikustamise-poliitika/
+  rewards: []
+  security_txt: https://request.ee/.well-known/security.txt

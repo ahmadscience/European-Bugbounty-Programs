@@ -1,0 +1,9 @@
+# Italy. Field reference: CONTRIBUTING.md#fields
+
+- name: "PagoPA"
+  url: https://www.pagopa.it
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.pagopa.it/responsible-disclosure-policy/
+  rewards: []

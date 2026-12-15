@@ -1,0 +1,20 @@
+# Finland. Field reference: CONTRIBUTING.md#fields
+
+- name: "Finnish Transport and Communications Agency"
+  url: https://kyberturvallisuuskeskus.fi
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://kyberturvallisuuskeskus.fi/en/our-services/tilannekuva-ja-verkostojohtaminen/vulnerability-coordination
+  rewards: []
+  security_txt: https://www.kyberturvallisuuskeskus.fi/.well-known/security.txt
+  comment: "National vulnerability coordination through NCSC-FI."
+
+- name: "Nokia"
+  url: https://www.nokia.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.nokia.com/we-are-nokia/security/products/cvd/
+  rewards: []
+  security_txt: https://www.nokia.com/.well-known/security.txt

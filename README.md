@@ -18,7 +18,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**895 named entries** in 14 countries · 805 active · 216 bug bounties · 392 disclosure policies · 197 contact only · Last updated 2026-12-15
+**920 named entries** in 31 countries · 823 active · 216 bug bounties · 410 disclosure policies · 197 contact only · Last updated 2026-12-15
 
 ## Countries
 
@@ -29,38 +29,38 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇦🇱 Albania | – | – | – | – |
 | 🇦🇩 Andorra | – | – | – | – |
 | 🇦🇲 Armenia | – | – | – | – |
-| 🇦🇹 Austria | – | – | – | – |
+| 🇦🇹 [Austria](countries/at.md) | – | 1 | – | 1 |
 | 🇦🇿 Azerbaijan | – | – | – | – |
 | 🇧🇾 Belarus | – | – | – | – |
 | 🇧🇪 [Belgium](countries/be.md) | 36 | 24 | 3 | 63 |
 | 🇧🇦 Bosnia and Herzegovina | – | – | – | – |
-| 🇧🇬 Bulgaria | – | – | – | – |
-| 🇭🇷 Croatia | – | – | – | – |
+| 🇧🇬 [Bulgaria](countries/bg.md) | – | – | – | – |
+| 🇭🇷 [Croatia](countries/hr.md) | – | 1 | – | 1 |
 | 🇨🇾 Cyprus | – | – | – | – |
 | 🇨🇿 [Czechia](countries/cz.md) | 8 | 4 | 15 | 27 |
 | 🇩🇰 [Denmark](countries/dk.md) | – | 9 | 16 | 25 |
-| 🇪🇪 Estonia | – | – | – | – |
+| 🇪🇪 [Estonia](countries/ee.md) | – | 2 | – | 2 |
 | 🇫🇴 Faroe Islands | – | – | – | – |
-| 🇫🇮 Finland | – | – | – | – |
+| 🇫🇮 [Finland](countries/fi.md) | – | 2 | – | 2 |
 | 🇫🇷 [France](countries/fr.md) | 25 | 42 | 30 | 97 |
 | 🇬🇪 Georgia | – | – | – | – |
 | 🇩🇪 [Germany](countries/de.md) | 4 | 5 | 1 | 10 |
 | 🇬🇮 Gibraltar | – | – | – | – |
-| 🇬🇷 Greece | – | – | – | – |
+| 🇬🇷 [Greece](countries/gr.md) | – | 1 | – | 1 |
 | 🇬🇬 Guernsey | – | – | – | – |
 | 🇭🇺 Hungary | – | – | – | – |
-| 🇮🇸 Iceland | – | – | – | – |
-| 🇮🇪 Ireland | – | – | – | – |
+| 🇮🇸 [Iceland](countries/is.md) | – | 1 | – | 1 |
+| 🇮🇪 [Ireland](countries/ie.md) | – | 2 | – | 2 |
 | 🇮🇲 Isle of Man | – | – | – | – |
-| 🇮🇹 Italy | – | – | – | – |
+| 🇮🇹 [Italy](countries/it.md) | – | 1 | – | 1 |
 | 🇯🇪 Jersey | – | – | – | – |
 | 🇰🇿 Kazakhstan | – | – | – | – |
 | 🇽🇰 Kosovo | – | – | – | – |
-| 🇱🇻 Latvia | – | – | – | – |
-| 🇱🇮 Liechtenstein | – | – | – | – |
-| 🇱🇹 Lithuania | – | – | – | – |
-| 🇱🇺 Luxembourg | – | – | – | – |
-| 🇲🇹 Malta | – | – | – | – |
+| 🇱🇻 [Latvia](countries/lv.md) | – | 2 | – | 2 |
+| 🇱🇮 [Liechtenstein](countries/li.md) | – | 1 | – | 1 |
+| 🇱🇹 [Lithuania](countries/lt.md) | – | – | – | – |
+| 🇱🇺 [Luxembourg](countries/lu.md) | – | 1 | – | 1 |
+| 🇲🇹 [Malta](countries/mt.md) | – | – | – | – |
 | 🇲🇩 Moldova | – | – | – | – |
 | 🇲🇨 Monaco | – | – | – | – |
 | 🇲🇪 Montenegro | – | – | – | – |
@@ -69,12 +69,12 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇳🇴 [Norway](countries/no.md) | 21 | 53 | 13 | 87 |
 | 🇵🇱 [Poland](countries/pl.md) | 16 | 3 | 11 | 30 |
 | 🇵🇹 [Portugal](countries/pt.md) | – | 3 | 5 | 8 |
-| 🇷🇴 Romania | – | – | – | – |
+| 🇷🇴 [Romania](countries/ro.md) | – | 1 | – | 1 |
 | 🇷🇺 Russia | – | – | – | – |
 | 🇸🇲 San Marino | – | – | – | – |
 | 🇷🇸 Serbia | – | – | – | – |
-| 🇸🇰 Slovakia | – | – | – | – |
-| 🇸🇮 Slovenia | – | – | – | – |
+| 🇸🇰 [Slovakia](countries/sk.md) | – | 1 | – | 1 |
+| 🇸🇮 [Slovenia](countries/si.md) | – | 1 | – | 1 |
 | 🇪🇸 [Spain](countries/es.md) | 5 | 7 | 3 | 15 |
 | 🇸🇪 [Sweden](countries/se.md) | 12 | 19 | 35 | 66 |
 | 🇨🇭 [Switzerland](countries/ch.md) | 32 | 71 | 12 | 115 |
@@ -84,7 +84,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇻🇦 Vatican City | – | – | – | – |
 | 🇪🇺 [European Union institutions](countries/eu.md) | – | 4 | – | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 3 | 13 |
-| **Total** | **216** | **392** | **197** | **805** |
+| **Total** | **216** | **410** | **197** | **823** |
 
 ## Public bug bounties with cash rewards
 
