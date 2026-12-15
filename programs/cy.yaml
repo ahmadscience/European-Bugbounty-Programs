@@ -8,3 +8,12 @@
   program_url: https://cyprusconnect.net/legal/vulnerability-disclosure
   rewards: []
   security_txt: https://cyprusconnect.net/.well-known/security.txt
+
+- name: Trading.com Markets EU
+  url: https://www.trading.com/eu/
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.trading.com/eu/media/56_V1_20240703090610.pdf
+  rewards: []
+  comment: The policy covers the Cyprus-registered EU operator.

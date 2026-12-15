@@ -8,3 +8,23 @@
   program_url: https://www.circl.lu/pub/coordinated-vulnerability-disclosure/
   rewards: []
   security_txt: https://www.circl.lu/.well-known/security.txt
+
+- name: GOVCERT.LU
+  url: https://govcert.lu
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://govcert.lu/report/
+  rewards: []
+  security_txt: https://govcert.lu/.well-known/security.txt
+  source: https://govcert.lu/docs/POL226_Responsible_Disclosure_Policy_%28Public%29_4.0.pdf
+  source_name: GOVCERT.LU responsible disclosure policy
+
+- name: POST Luxembourg
+  url: https://www.post.lu
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.post.lu/.well-known/security.txt
+  comment: The published file directs security reports to the DEEP CSIRT.

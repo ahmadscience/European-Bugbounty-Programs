@@ -19,3 +19,23 @@
   program_url: https://mita.gov.mt/wp-content/uploads/2025/10/GMICT_P_0122_Vulnerability_Disclosure.pdf
   rewards: []
   comment: "Government systems policy with reporting through govmtCSIRT. The primary source was readable through web search, but the direct automated check was blocked."
+
+- name: VF Empire
+  url: https://vfempire.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://vfempire.com/legal/security-policy
+  rewards: []
+  security_txt: https://www.vfempire.com/.well-known/security.txt
+
+- name: ŻAK Malta
+  url: https://zakmalta.org
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://zakmalta.org/vulnerability-disclosure-policy/
+  rewards: [hall-of-fame]
+  security_txt: https://zakmalta.org/.well-known/security.txt
+  source: https://zakmalta.org/security-acknowledgements/
+  source_name: ŻAK Malta security acknowledgements

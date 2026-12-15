@@ -4,7 +4,7 @@ Generated from [`programs/lu.yaml`](../programs/lu.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**1 named entries** · 1 active · 0 uncertain · 0 paused
+**3 named entries** · 3 active · 0 uncertain · 0 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -15,3 +15,12 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
 |[CIRCL](https://www.circl.lu)|[Policy](https://www.circl.lu/pub/coordinated-vulnerability-disclosure/)<br>[security.txt](https://www.circl.lu/.well-known/security.txt)|–|–|
+|[GOVCERT.LU](https://govcert.lu)|[Policy](https://govcert.lu/report/)<br>[security.txt](https://govcert.lu/.well-known/security.txt)|–|[GOVCERT.LU responsible disclosure policy](https://govcert.lu/docs/POL226_Responsible_Disclosure_Policy_%28Public%29_4.0.pdf)|
+
+## Contact only
+
+Only a reporting channel is documented, such as a `security.txt`.
+
+|Organization|Reporting|Rewards|Notes and source|
+|---|---|---|---|
+|[POST Luxembourg](https://www.post.lu)|[security.txt](https://www.post.lu/.well-known/security.txt)|–|The published file directs security reports to the DEEP CSIRT.|

@@ -7,3 +7,31 @@
   type: vdp
   program_url: https://www.bitdefender.com/en-us/bitdefender_vulnerability_disclosure_program
   rewards: []
+
+- name: Banca Transilvania
+  url: https://www.bancatransilvania.ro
+  platform: none
+  visibility: public
+  type: rdp
+  status: unknown
+  program_url: https://www.bancatransilvania.ro/responsible-disclosure-policy
+  rewards: []
+  comment: The official policy was readable through web search. Direct automated access returned 403.
+
+- name: PROCONS
+  url: https://www.procons.ro
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.procons.ro/legal/vdp
+  rewards: []
+  security_txt: https://www.procons.ro/.well-known/security.txt
+
+- name: ProDefence
+  url: https://www.prodefence.ro
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.prodefence.ro/en/responsible-disclosure/
+  rewards: []
+  security_txt: https://www.prodefence.ro/.well-known/security.txt
