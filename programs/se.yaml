@@ -131,7 +131,7 @@
   comment: The policy has a Rewards section whose terms could not be read.
 
 - name: FindOut InfoVis
-  url: https://www.dependency-map.com
+  url: https://dependency-map.com
   platform: bugcrowd
   visibility: public
   type: bug-bounty

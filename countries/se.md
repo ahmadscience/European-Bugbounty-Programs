@@ -20,7 +20,7 @@ Active programs with cash rewards · **11**
 |[BookBeat](https://www.bookbeat.com)|[YesWeHack](https://yeswehack.com/programs/bookbeat)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|–|
 |[Boozt](https://www.boozt.com)|[HackerOne](https://hackerone.com/boozt)<br>[security.txt](https://www.boozt.com/.well-known/security.txt)|<span title="Money">💰</span>|–|
 |[Canon](https://global.canon) - [Axis Communications](https://www.axis.com)|[Bugcrowd](https://bugcrowd.com/engagements/axis-os-public)<br>[security.txt](https://www.axis.com/.well-known/security.txt)|<span title="Money">💰</span>|Covers AXIS OS-based products.|
-|[FindOut InfoVis](https://www.dependency-map.com)|[Bugcrowd](https://bugcrowd.com/engagements/FindOut-infovis)|<span title="Money">💰</span>|Atlassian Marketplace apps such as Dependency Map for Jira.|
+|[FindOut InfoVis](https://dependency-map.com)|[Bugcrowd](https://bugcrowd.com/engagements/FindOut-infovis)|<span title="Money">💰</span>|Atlassian Marketplace apps such as Dependency Map for Jira.|
 |[Klarna](https://www.klarna.com)|[HackerOne](https://hackerone.com/klarna)|<span title="Money">💰</span>|–|
 |[Securitas](https://www.securitas.com)|[Policy](https://www.securitas.com/sv/om-oss/ansvarsfull-redovisning/)|<span title="Money">💰</span>|Responsible disclosure program whose terms provide for possible rewards.|
 |[Spotify](https://www.spotify.com)|[HackerOne](https://hackerone.com/spotify)<br>[security.txt](https://www.spotify.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|[Spotify](https://www.spotify.com/us/bounty/)|
