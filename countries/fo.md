@@ -4,9 +4,17 @@ Generated from [`programs/fo.yaml`](../programs/fo.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**3 named entries** · 3 active · 0 uncertain · 0 paused
+**4 named entries** · 4 active · 0 uncertain · 0 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
+
+## Disclosure policies
+
+Published rules for reporting vulnerabilities (VDP and responsible disclosure).
+
+|Organization|Reporting|Rewards|Notes and source|
+|---|---|---|---|
+|[Viti](https://www.viti.fo)|[Policy](https://www.viti.fo/en/security)|–|–|
 
 ## Contact only
 

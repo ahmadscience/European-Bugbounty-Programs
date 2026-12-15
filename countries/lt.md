@@ -4,17 +4,18 @@ Generated from [`programs/lt.yaml`](../programs/lt.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**2 named entries** · 1 active · 1 uncertain · 0 paused
+**3 named entries** · 2 active · 1 uncertain · 0 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
 ## Public bug bounties
 
-Active programs with cash rewards · **1**
+Active programs with cash rewards · **2**
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
 |[Hostinger](https://www.hostinger.com)|[HackerOne](https://hackerone.com/hostinger)<br>[security.txt](https://www.hostinger.com/.well-known/security.txt)|<span title="Money">💰</span>|[Hostinger bug bounty terms](https://www.hostinger.com/legal/responsible-disclosure-policy)|
+|[Vinted](https://www.vinted.com)|[Bugcrowd](https://bugcrowd.com/engagements/vinted-uab-mbb)|<span title="Money">💰</span>|–|
 
 ## Disclosure policies
 

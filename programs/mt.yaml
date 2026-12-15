@@ -39,3 +39,12 @@
   security_txt: https://zakmalta.org/.well-known/security.txt
   source: https://zakmalta.org/security-acknowledgements/
   source_name: ŻAK Malta security acknowledgements
+
+- name: Aftermath
+  url: https://aftermath.mt
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://aftermath.mt/trust
+  rewards: []
+  comment: The policy gives instructions for using the company's contact form to send security reports.

@@ -26,3 +26,12 @@
   type: bug-bounty
   program_url: https://www.withsecure.com/en/about-us/vulnerability-reward-program/
   rewards: [money]
+
+- name: Elisa
+  url: https://elisa.fi
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://elisa.fi/en/vulnerabilities/
+  rewards: []
+  comment: Elisa publishes separate instructions for its HackerOne bounty program.

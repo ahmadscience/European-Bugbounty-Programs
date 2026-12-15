@@ -15,3 +15,11 @@
   type: rdp
   program_url: https://www.gruppotim.it/en/footer/responsible-disclosure.html
   rewards: [hall-of-fame]
+
+- name: Navigazione Libera del Golfo
+  url: https://www.nlg.it
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.nlg.it/en/security-policy/
+  rewards: []

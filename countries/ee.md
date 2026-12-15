@@ -4,7 +4,7 @@ Generated from [`programs/ee.yaml`](../programs/ee.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**3 named entries** · 3 active · 0 uncertain · 0 paused
+**4 named entries** · 4 active · 0 uncertain · 0 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -22,6 +22,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
+|[Berryfoot Brewing Co.](https://kuulu.ee/en) - Kuulu|[Policy](https://kuulu.ee/en/security)|<span title="Hall of Fame">🏆</span>|The policy offers optional public credit.|
 |[Bolt](https://bolt.eu)|[Policy](https://bolt.eu/en/security/public-vulnerability/)<br>[security.txt](https://bolt.eu/.well-known/security.txt)|–|–|
 |[Request](https://request.ee)|[Policy](https://request.ee/turvalisus/avalikustamise-poliitika/)<br>[security.txt](https://request.ee/.well-known/security.txt)|–|–|
 
@@ -29,4 +30,5 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 These programs may credit researchers publicly. Terms vary.
 
+- [Berryfoot Brewing Co. / Kuulu](https://kuulu.ee/en/security)
 - [Veriff](https://app.intigriti.com/programs/veriff/veriffbugbounty/detail)

@@ -20,3 +20,12 @@
   security_txt: https://www.siminn.is/.well-known/security.txt
   source: https://static.siminn.is/Webflow/Skjol/skilmalar/S%C3%ADminn/vottad_stjornunarkerfi_upplysingaoryggis.pdf#page=1
   comment: "The information security notice provides an address for security reports and queries. The primary source was readable through web search, but the direct automated check was blocked."
+
+- name: ISNIC
+  url: https://www.isnic.is
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.isnic.is/en/about/disclosure
+  rewards: [hall-of-fame]
+  comment: The Icelandic domain registry offers optional public acknowledgement.
