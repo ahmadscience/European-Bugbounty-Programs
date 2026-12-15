@@ -37,7 +37,7 @@ The [European coverage pass](docs/research-logs/coverage-2026-12.md) records the
 
 ## Known limitations
 
-- **Link health.** The second coverage milestone's [bulk CI run](https://github.com/ahmadscience/European-Bugbounty-Programs/actions/runs/49572399212) checked 2,257 URLs and found 2,016 successful responses, 230 blocked checks and 11 dead links. It reported issues in 140 of 569 listed `security.txt` files. The strict step exited nonzero. The third milestone corrected selected URLs and changed Digdir's status after rechecking the affected sources.
+- **Link health.** The [latest bulk run before the follow-up](https://github.com/ahmadscience/European-Bugbounty-Programs/actions/runs/49573553704) checked 2,267 URLs and reported 8 dead links and issues in 138 of 571 listed `security.txt` files. The follow-up verified replacements for two broken URLs and substituted historical evidence for Yara's broken intake URL. The [follow-up log](docs/research-logs/follow-up-2026-12.md) documents the remaining failures.
 - **Bot protection.** Many large organizations return 403 to automated requests. Their entries are `status: unknown`, or were left out and noted in the logs.
 - **Rewards.** `money` was set only when the platform data or policy shows a payout. Gift cards count as money; T-shirts count as `swag`.
 - **Country of filing** is the headquarters of the entity running the program. Borderline cases (Airbus, Stellantis, groups with Dutch holding companies) are explained in the logs.
