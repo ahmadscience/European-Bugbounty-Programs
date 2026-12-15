@@ -939,7 +939,7 @@
   type: vdp
   program_url: https://app.gobugfree.com/public/engagements/ylah/ylah-vdp
   rewards: []
-  security_txt: https://www.ylah.ch/.well-known/security.txt
+  security_txt: https://static.ylah.ch/.well-known/security.txt
   comment: Hosted on GObugfree, a Swiss bug bounty platform.
 
 - name: Swisscom

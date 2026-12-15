@@ -55,7 +55,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Shoptet](https://www.shoptet.cz)|[security.txt](https://shoptet.cz/.well-known/security.txt)|–|–|
 |[Société Générale](https://www.societegenerale.com) - [Komerční banka](https://www.kb.cz)|[security.txt](https://kb.cz/.well-known/security.txt)|–|–|
 |[WEDOS](https://www.wedos.cz)|[security.txt](https://wedos.cz/.well-known/security.txt)|–|The policy and hall of fame URLs in the security.txt return 404.|
-|[Česká televize](https://www.ceskatelevize.cz)|[security.txt](https://ceskatelevize.cz/.well-known/security.txt)|–|–|
+|[Česká televize](https://www.ceskatelevize.cz)|[security.txt](https://www.ceskatelevize.cz/.well-known/security.txt)|–|–|
 |[ČSFD](https://www.csfd.cz)|–|–|The security.txt points to a developer page that is behind a bot check. It has no Expires field.<br>[security.txt](https://csfd.cz/.well-known/security.txt)|
 
 ## Hall of Fame
