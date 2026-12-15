@@ -1,0 +1,11 @@
+# Armenia. Field reference: CONTRIBUTING.md#fields
+
+- name: "Ardshinbank"
+  url: https://ardshinbank.am
+  platform: none
+  visibility: public
+  type: bug-bounty
+  status: closed
+  program_url: https://ardshinbank.am/News/sponsor-and-participant-of-bugbounty-2025?lang=en
+  rewards: []
+  comment: "Time-limited BugBounty 2025 event held in June 2025."

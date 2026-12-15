@@ -1,0 +1,9 @@
+# Russia. Field reference: CONTRIBUTING.md#fields
+
+- name: "Yandex"
+  url: https://yandex.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://yandex.com/bugbounty/
+  rewards: [money]

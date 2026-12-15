@@ -1,0 +1,31 @@
+# Faroe Islands. Field reference: CONTRIBUTING.md#fields
+
+- name: "Digital Faroe Islands"
+  url: https://talgildu.fo
+  platform: none
+  visibility: public
+  type: contact-only
+  security_txt: https://talgildu.fo/.well-known/security.txt
+  program_url: https://talgildu.fo/.well-known/security.txt
+  rewards: []
+  source: https://talgildu.fo/.well-known/security.txt
+
+- name: "Government of the Faroe Islands"
+  url: https://government.fo
+  platform: none
+  visibility: public
+  type: contact-only
+  security_txt: https://government.fo/.well-known/security.txt
+  program_url: https://government.fo/.well-known/security.txt
+  rewards: []
+  source: https://government.fo/.well-known/security.txt
+
+- name: "Vágar Airport"
+  url: https://fae.fo
+  platform: none
+  visibility: public
+  type: contact-only
+  security_txt: https://fae.fo/.well-known/security.txt
+  program_url: https://fae.fo/.well-known/security.txt
+  rewards: []
+  source: https://fae.fo/.well-known/security.txt

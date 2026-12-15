@@ -1,0 +1,10 @@
+# Gibraltar. Field reference: CONTRIBUTING.md#fields
+
+- name: "Xapo Bank"
+  url: https://www.xapobank.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://legal.xapobank.com/misc/responsible-disclosure-policy
+  rewards: [hall-of-fame]
+  security_txt: https://www.xapobank.com/.well-known/security.txt

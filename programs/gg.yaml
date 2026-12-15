@@ -1,0 +1,11 @@
+# Guernsey. Field reference: CONTRIBUTING.md#fields
+
+- name: "Guernsey Financial Services Commission"
+  url: https://gfsc.gg
+  platform: none
+  visibility: public
+  type: contact-only
+  security_txt: https://gfsc.gg/.well-known/security.txt
+  program_url: https://gfsc.gg/.well-known/security.txt
+  rewards: []
+  source: https://gfsc.gg/.well-known/security.txt

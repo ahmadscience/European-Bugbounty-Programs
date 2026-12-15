@@ -1,0 +1,11 @@
+# Kazakhstan. Field reference: CONTRIBUTING.md#fields
+
+- name: "Government of Kazakhstan"
+  url: https://www.gov.kz
+  platform: none
+  visibility: public
+  type: vdp
+  status: unknown
+  program_url: https://www.adilet.zan.kz/rus/docs/V2400034211
+  rewards: []
+  comment: "Official rules for receiving and coordinating reports from security researchers. The direct check could not validate the site's TLS certificate."

@@ -1,0 +1,9 @@
+# Moldova. Field reference: CONTRIBUTING.md#fields
+
+- name: "Scio"
+  url: https://scio.md
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://scio.md/security
+  rewards: []
