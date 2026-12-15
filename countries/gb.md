@@ -79,7 +79,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Hack The Box](https://www.hackthebox.com)|[HackerOne](https://hackerone.com/hack_the_box)<br>[security.txt](https://www.hackthebox.com/.well-known/security.txt)|–|–|
 |[John Lewis Partnership](https://www.johnlewispartnership.co.uk)|[Policy](https://hackerone.com/john_lewis)<br>[security.txt](https://www.johnlewis.com/.well-known/security.txt)|–|Policy listed in the HackerOne directory; reports go by email.|
 |[Kape Technologies](https://www.kape.com)|[Policy](https://www.kape.com/vulnerability-disclosure-program/)<br>[security.txt](https://www.kape.com/.well-known/security.txt)|–|–|
-|[Kroo](https://kroo.com)|[Policy](https://kroo.com/responsible-disclosure)<br>[security.txt](https://www.kroo.com/.well-known/security.txt)|–|–|
+|[Kroo](https://kroo.com)|[Policy](https://kroo.com/responsible-disclosure)<br>[security.txt](https://kroo.com/.well-known/security.txt)|–|–|
 |[Liverpool Victoria](https://www.lv.com)|[HackerOne](https://hackerone.com/liverpool_victoria)|–|–|
 |[Met Office](https://www.metoffice.gov.uk)|[HackerOne](https://www.metoffice.gov.uk/policies/vulnerability-disclosure-policy)<br>[security.txt](https://www.metoffice.gov.uk/.well-known/security.txt)|–|–|
 |[Mimecast](https://www.mimecast.com)|[Bugcrowd](https://www.mimecast.com/legal/responsible-disclosure/)<br>[security.txt](https://www.mimecast.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|Reports go through a Bugcrowd submission form.|
@@ -131,7 +131,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[ClearBank](https://clear.bank)|[security.txt](https://www.clear.bank/.well-known/security.txt)|–|–|
 |[Colt Technology Services](https://www.colt.net)|[security.txt](https://www.colt.net/.well-known/security.txt)|–|–|
 |[Comparethemarket](https://www.comparethemarket.com)|[security.txt](https://www.comparethemarket.com/.well-known/security.txt)|–|The security.txt points to a HackerOne program that is not public.|
-|[DoorDash](https://www.doordash.com) - [Deliveroo](https://deliveroo.co.uk)|[security.txt](https://www.deliveroo.co.uk/.well-known/security.txt)|–|–|
+|[DoorDash](https://www.doordash.com) - [Deliveroo](https://deliveroo.co.uk)|[security.txt](https://security-report.deliveroo.net/.well-known/security.txt)|–|–|
 |[DPDgroup](https://www.dpd.com) - [DPD UK](https://www.dpd.co.uk)|[security.txt](https://www.dpd.co.uk/.well-known/security.txt)|–|The security.txt points to a HackerOne program that is not public.|
 |[Dunelm](https://www.dunelm.com)|[security.txt](https://www.dunelm.com/.well-known/security.txt)|–|–|
 |[Form3](https://www.form3.tech)|[security.txt](https://www.form3.tech/.well-known/security.txt)|–|–|

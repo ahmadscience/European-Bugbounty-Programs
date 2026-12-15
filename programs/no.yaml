@@ -488,7 +488,7 @@
   visibility: public
   type: contact-only
   rewards: []
-  security_txt: https://norkart.no/.well-known/security.txt
+  security_txt: https://www.norkart.no/.well-known/security.txt
 
 - name: Sbanken
   url: https://www.sbanken.no

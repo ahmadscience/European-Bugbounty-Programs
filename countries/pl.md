@@ -55,9 +55,9 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Docplanner](https://www.docplanner.com) - [ZnanyLekarz](https://www.znanylekarz.pl)|–|–|The security.txt has no Expires field.<br>[security.txt](https://znanylekarz.pl/.well-known/security.txt)|
 |[Empik](https://www.empik.com)|–|–|The security.txt has no Expires field.<br>[security.txt](https://empik.com/.well-known/security.txt)|
 |[home.pl](https://home.pl)|[security.txt](https://home.pl/.well-known/security.txt)|–|–|
-|[IAI](https://www.idosell.com) - [IdoSell](https://www.idosell.com)|[security.txt](https://idosell.com/.well-known/security.txt)|–|–|
+|[IAI](https://www.idosell.com) - [IdoSell](https://www.idosell.com)|[security.txt](https://iai-sa.com/.well-known/security.txt)|–|–|
 |[mBank](https://www.mbank.pl)|[Contact](https://www.mbank.pl/bezpieczenstwo/cert/)|–|CERT mBank accepts reports of vulnerabilities. The security.txt has no Expires field.<br>[security.txt](https://mbank.pl/.well-known/security.txt)|
 |[Onet](https://www.onet.pl)|–|–|Contact is Ringier Axel Springer Polska. The security.txt has no Expires field.<br>[security.txt](https://www.onet.pl/.well-known/security.txt)|
 |[PKO Bank Polski](https://www.pkobp.pl)|[Contact](https://www.pkobp.pl/en/cert)|–|CERT PKO BP publishes an incident reporting address.|
 |[Terg](https://www.mediaexpert.pl) - [Media Expert](https://www.mediaexpert.pl)|[security.txt](https://mediaexpert.pl/.well-known/security.txt)|–|–|
-|[Wirtualna Polska](https://www.wp.pl)|[security.txt](https://wp.pl/.well-known/security.txt)|–|–|
+|[Wirtualna Polska](https://www.wp.pl)|[security.txt](https://holding.wp.pl/.well-known/security.txt)|–|–|

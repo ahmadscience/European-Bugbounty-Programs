@@ -305,7 +305,7 @@
   visibility: public
   type: contact-only
   rewards: []
-  security_txt: https://www.deliveroo.co.uk/.well-known/security.txt
+  security_txt: https://security-report.deliveroo.net/.well-known/security.txt
 
 - name: DPDgroup
   url: https://www.dpd.com
@@ -485,7 +485,7 @@
   type: rdp
   program_url: https://kroo.com/responsible-disclosure
   rewards: []
-  security_txt: https://www.kroo.com/.well-known/security.txt
+  security_txt: https://kroo.com/.well-known/security.txt
 
 - name: Lancaster University
   url: https://www.lancaster.ac.uk

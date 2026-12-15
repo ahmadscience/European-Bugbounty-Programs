@@ -125,7 +125,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Holtålen kommune](https://holtalen.kommune.no) <span title="Uncertain status">⚠️</span>|–|–|The contact file returned HTTP 404 in December 2026.<br>[Historical Norwegian directory entry](https://github.com/ahmadscience/norwegian-bug-bounty-disclosure-programs/blob/56a9d1a3823fdef108152d9ee694808939f71669/programs.yaml#L596)|
 |[Kongsberg Gruppen](https://www.kongsberg.com)|[security.txt](https://www.kongsberg.com/.well-known/security.txt)|–|Contact provided as plain text.|
 |[NAV](https://www.nav.no)|[security.txt](https://nav.no/.well-known/security.txt)|–|Contact: soc@nav.no.|
-|[Norkart](https://www.norkart.no)|[security.txt](https://norkart.no/.well-known/security.txt)|–|–|
+|[Norkart](https://www.norkart.no)|[security.txt](https://www.norkart.no/.well-known/security.txt)|–|–|
 |[Ringerike kommune](https://www.ringerike.kommune.no) <span title="Uncertain status">⚠️</span>|–|–|security.txt expired 2026-10-13. Confirm contact details with the municipality.<br>[Expired security.txt](https://www.ringerike.kommune.no/.well-known/security.txt)|
 |[Sbanken](https://www.sbanken.no)|[security.txt](https://sbanken.no/.well-known/security.txt)|–|Part of DNB, contact irt@dnb.no.|
 |[Skatteetaten](https://www.skatteetaten.no)|[security.txt](https://www.skatteetaten.no/.well-known/security.txt)|–|Contact: csirt@skatteetaten.no.|

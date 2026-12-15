@@ -48,11 +48,11 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[CZ.NIC](https://www.nic.cz)|[security.txt](https://nic.cz/.well-known/security.txt)|–|–|
 |[Erste Group](https://www.erstegroup.com) - [Česká spořitelna](https://www.csas.cz)|[security.txt](https://csas.cz/.well-known/security.txt)|–|–|
 |[KBC Group](https://www.kbc.com) - [ČSOB](https://www.csob.cz)|–|–|The security.txt has no Expires field.<br>[security.txt](https://csob.cz/.well-known/security.txt)|
-|[O2 Czech Republic](https://www.o2.cz)|[security.txt](https://o2.cz/.well-known/security.txt)|–|The security.txt contact is the web agency Etnetera.|
+|[O2 Czech Republic](https://www.o2.cz)|[security.txt](https://www.o2.cz/.well-known/security.txt)|–|The security.txt contact is the web agency Etnetera.|
 |[Portál veřejné správy](https://gov.cz)|[security.txt](https://gov.cz/.well-known/security.txt)|–|–|
 |[Rohlik](https://www.rohlik.cz)|–|–|The security.txt has no Expires field.<br>[security.txt](https://rohlik.cz/.well-known/security.txt)|
 |[Rossum](https://rossum.ai)|[security.txt](https://rossum.ai/.well-known/security.txt)|–|–|
-|[Shoptet](https://www.shoptet.cz)|[security.txt](https://shoptet.cz/.well-known/security.txt)|–|–|
+|[Shoptet](https://www.shoptet.cz)|[security.txt](https://www.shoptet.cz/.well-known/security.txt)|–|–|
 |[Société Générale](https://www.societegenerale.com) - [Komerční banka](https://www.kb.cz)|[security.txt](https://kb.cz/.well-known/security.txt)|–|–|
 |[WEDOS](https://www.wedos.cz)|[security.txt](https://wedos.cz/.well-known/security.txt)|–|The policy and hall of fame URLs in the security.txt return 404.|
 |[Česká televize](https://www.ceskatelevize.cz)|[security.txt](https://www.ceskatelevize.cz/.well-known/security.txt)|–|–|

@@ -39,7 +39,7 @@ Participation requires an invitation from the organization or the platform.
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
-|[ASN Bank](https://www.asnbank.nl)|[HackerOne](https://www.asnbank.nl/online-en-mobiel-bankieren/veilig-bankieren/meld-kwetsbaarheden.html)<br>[security.txt](https://www.asnbank.nl/.well-known/security.txt)|<span title="Money">💰</span>|Formerly de Volksbank, also covers SNS and RegioBank. Rewards are paid only for reports made through HackerOne.|
+|[ASN Bank](https://www.asnbank.nl)|[HackerOne](https://www.asnbank.nl/online-en-mobiel-bankieren/veilig-bankieren/meld-kwetsbaarheden.html)<br>[security.txt](https://corporate.asnbank.nl/.well-known/security.txt)|<span title="Money">💰</span>|Formerly de Volksbank, also covers SNS and RegioBank. Rewards are paid only for reports made through HackerOne.|
 |[Mollie](https://www.mollie.com)|[HackerOne](https://www.mollie.com/legal/responsible-disclosure)<br>[security.txt](https://www.mollie.com/.well-known/security.txt)|<span title="Money">💰</span>|–|
 |[team.blue](https://team.blue) - [Hypernode](https://www.hypernode.com)|[Intigriti](https://assets.hypernode.com/docs/rd/latest)<br>[security.txt](https://www.hypernode.com/.well-known/security.txt)|<span title="Money">💰</span>|Reports are accepted only through Intigriti; the program is not publicly listed.|
 |[team.blue](https://team.blue) - [Vimexx](https://www.vimexx.nl)|[Intigriti](https://www.vimexx.nl/security/bug-bounty)<br>[security.txt](https://www.vimexx.nl/.well-known/security.txt)|<span title="Money">💰</span>|–|
@@ -98,8 +98,8 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Nederlandse Loterij](https://www.nederlandseloterij.nl)|[Intigriti](https://www.intigriti.com/programs/nederlandseloterij/dutchlotteryvdp/detail)<br>[security.txt](https://www.nederlandseloterij.nl/.well-known/security.txt)|–|–|
 |[NLnet Labs](https://www.nlnetlabs.nl)|[Policy](https://www.nlnetlabs.nl/security-report/)<br>[security.txt](https://www.nlnetlabs.nl/.well-known/security.txt)|–|–|
 |[NN Group](https://www.nn-group.com)|[Policy](https://www.nn-group.com/ethical-hacking-nn-groups-responsible-disclosure-policy.htm)<br>[security.txt](https://www.nn-group.com/.well-known/security.txt)|–|–|
-|[NOS](https://nos.nl)|[Policy](https://over.nos.nl/organisatie/melden-zwakke-ict-plekken/)<br>[security.txt](https://www.nos.nl/.well-known/security.txt)|<span title="Swag">👕</span> <span title="Hall of Fame">🏆</span>|Rewards include a collector's item T-shirt.|
-|[NPO](https://www.npo.nl)|[Policy](https://npo.nl/overnpo/privacy-en-security/responsible-disclosure)<br>[security.txt](https://www.npo.nl/.well-known/security.txt)|<span title="Swag">👕</span> <span title="Hall of Fame">🏆</span>|–|
+|[NOS](https://nos.nl)|[Policy](https://over.nos.nl/organisatie/melden-zwakke-ict-plekken/)<br>[security.txt](https://nos.nl/.well-known/security.txt)|<span title="Swag">👕</span> <span title="Hall of Fame">🏆</span>|Rewards include a collector's item T-shirt.|
+|[NPO](https://www.npo.nl)|[Policy](https://npo.nl/overnpo/privacy-en-security/responsible-disclosure)<br>[security.txt](https://npo.nl/.well-known/security.txt)|<span title="Swag">👕</span> <span title="Hall of Fame">🏆</span>|–|
 |[NS](https://www.ns.nl)|[Policy](https://ocp.ns.nl/caas/v1/media/stable/24134/data/statement-responsible-disclosure-engels.pdf)<br>[security.txt](https://www.ns.nl/.well-known/security.txt)|–|Dutch Railways.|
 |[Odido](https://www.odido.nl)|[Policy](https://assets.odido.nl/x/70e0c93ba2/responsible_disclosure.pdf)<br>[security.txt](https://www.odido.nl/.well-known/security.txt)|–|Formerly T-Mobile Netherlands.|
 |[Philips](https://www.philips.com)|[Policy](https://www.philips.com/a-w/security/coordinated-vulnerability-disclosure.html)|<span title="Hall of Fame">🏆</span>|Its security.txt lacks an Expires field.|
@@ -134,7 +134,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[University of Groningen](https://www.rug.nl)|[Policy](https://www.rug.nl/about-ug/policy-and-strategy/privacy-and-security-at-the-ug/responsible-disclosure)<br>[security.txt](https://www.rug.nl/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|–|
 |[University of Twente](https://www.utwente.nl)|[Policy](https://www.utwente.nl/en/cyber-safety/responsible/)<br>[security.txt](https://www.utwente.nl/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|–|
 |[Utrecht University](https://www.uu.nl)|[Policy](https://www.uu.nl/en/node/1599/responsible-disclosure)<br>[security.txt](https://www.uu.nl/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|–|
-|[UWV](https://www.uwv.nl)|[Policy](https://www.uwv.nl/en/about-this-site/vulnerability-disclosure-policy)<br>[security.txt](https://www.uwv.nl/.well-known/security.txt)|<span title="Swag">👕</span> <span title="Hall of Fame">🏆</span>|Employee Insurance Agency. May give a small non-monetary reward.|
+|[UWV](https://www.uwv.nl)|[Policy](https://www.uwv.nl/en/about-this-site/vulnerability-disclosure-policy)<br>[security.txt](https://www.uwv.nl/security.txt)|<span title="Swag">👕</span> <span title="Hall of Fame">🏆</span>|Employee Insurance Agency. May give a small non-monetary reward.|
 |[VZVZ](https://www.vzvz.nl)|[Policy](https://www.vzvz.nl/report-vulnerability)<br>[security.txt](https://www.vzvz.nl/.well-known/security.txt)|–|–|
 |[Wehkamp](https://www.wehkamp.nl)|[Policy](https://images.wehkamp.nl/raw/responsible_disclosure_policy_Wehkamp.pdf)|–|–|
 

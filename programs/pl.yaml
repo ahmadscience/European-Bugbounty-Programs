@@ -181,7 +181,7 @@
   visibility: public
   type: contact-only
   rewards: []
-  security_txt: https://idosell.com/.well-known/security.txt
+  security_txt: https://iai-sa.com/.well-known/security.txt
 
 - name: InPost
   url: https://inpost.pl
@@ -307,7 +307,7 @@
   visibility: public
   type: contact-only
   rewards: []
-  security_txt: https://wp.pl/.well-known/security.txt
+  security_txt: https://holding.wp.pl/.well-known/security.txt
 
 - name: Xopero Software
   url: https://xopero.com
