@@ -21,3 +21,16 @@
   program_url: https://www.bdoci.com/en-gb/vulnerability-disclosure-policy
   rewards: []
   comment: The policy identifies BDO Limited in Jersey as the operator.
+
+- name: Jersey Cyber Security Centre
+  url: https://jcsc.je
+  platform: none
+  visibility: public
+  type: vdp
+  status: unknown
+  program_url: https://jcsc.je/report-a-vulnerability/
+  source: https://news.jcsc.je/p/cyberuk-special-edition
+  source_name: Jersey Cyber Security Centre reporting announcement
+  rewards: []
+  comment: The centre links a dedicated vulnerability-reporting form. Direct automated access to the form returned
+    HTTP 429.

@@ -18,7 +18,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**999 named entries** in 55 countries · 895 active · 228 bug bounties · 459 disclosure policies · 208 contact only · Last updated 2026-12-16
+**1000 named entries** in 55 countries · 895 active · 228 bug bounties · 459 disclosure policies · 208 contact only · Last updated 2026-12-16
 
 ## Countries
 
