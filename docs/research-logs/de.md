@@ -1,0 +1,13 @@
+# Germany · 2026-12-15
+
+Added 14 entries in the first pass. Five are bug bounty programs, seven are disclosure policies and two are security contacts. The research focused on published reporting channels from major German organizations and the national coordinator.
+
+- Checked the [BMW Group reporting page](https://www.bmwgroup.com/de/general/Security.html) and its two public Intigriti programs, [web](https://app.intigriti.com/programs/bmw/bmwgroup/detail) and [automotive](https://app.intigriti.com/programs/bmw/bmwgroup-automotive/detail). Both publish cash rewards and public recognition.
+- Checked [Deutsche Telekom](https://www.telekom.com/bug-bounty-program) and [MediaMarktSaturn](https://yeswehack.com/programs/mediamarktsaturn-bug-bounty-program) for their public bounty terms.
+- Verified SAP's public disclosure channel and its separate invitation-only Bugcrowd program through the [SAP Trust Center](https://www.sap.com/about/trust-center/security/incident-management.html). The linked Bugcrowd page was inaccessible, so the published SAP page is the reference for the private listing. Its reward terms remain unverified.
+- Checked primary reporting pages for [Bosch](https://psirt.bosch.com/bosch-responsible-disclosure-policy/), the [Federal Office for Information Security](https://mip2.bsi.bund.de/de/info-nis2-registrierung/), [FRITZ!](https://fritz.com/en/pages/security-information-about-updates), [Infineon](https://www.infineon.com/quality/security/psirt), [Porsche](https://www.porsche.com/international/information-security/), [Siemens](https://cert-portal.siemens.com/vulnerability-handling-and-disclosure-process/) and [Volkswagen](https://www.volkswagen.de/de/mehr/rechtliches/kontakt-cyber-security.html).
+- Filed the German operators separately from the independently listed T-Mobile Czech Republic, Škoda Auto and Mendix programs.
+- Porsche's current public reporting policy confirms the disclosure channel. Its separate time-limited bounty events need independent status verification before listing.
+- Direct automated requests to the Porsche and SAP policy pages returned 403, so those listings are marked unknown. BMW's own page timed out in the automated check, and its two Intigriti pages returned 200.
+- Checked the RFC 9116 location on each operator's website. Added six unexpired files. [FAIR GmbH's file](https://fair-center.eu/.well-known/security.txt) expired on 2026-12-01 and its status is unknown. The Volkswagen Group file belongs to the group domain, so it was omitted from the brand-specific policy entry.
+- Full platform-roster coverage and a wider discovery pass are still open. Banking, higher education, public administration and smaller vendors need more research.

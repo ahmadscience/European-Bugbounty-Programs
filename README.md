@@ -18,7 +18,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**881 named entries** in 13 countries · 795 active · 212 bug bounties · 387 disclosure policies · 196 contact only · Last updated 2026-12-15
+**895 named entries** in 14 countries · 805 active · 216 bug bounties · 392 disclosure policies · 197 contact only · Last updated 2026-12-15
 
 ## Countries
 
@@ -44,7 +44,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇫🇮 Finland | – | – | – | – |
 | 🇫🇷 [France](countries/fr.md) | 25 | 42 | 30 | 97 |
 | 🇬🇪 Georgia | – | – | – | – |
-| 🇩🇪 Germany | – | – | – | – |
+| 🇩🇪 [Germany](countries/de.md) | 4 | 5 | 1 | 10 |
 | 🇬🇮 Gibraltar | – | – | – | – |
 | 🇬🇷 Greece | – | – | – | – |
 | 🇬🇬 Guernsey | – | – | – | – |
@@ -84,11 +84,11 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇻🇦 Vatican City | – | – | – | – |
 | 🇪🇺 [European Union institutions](countries/eu.md) | – | 4 | – | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 3 | 13 |
-| **Total** | **212** | **387** | **196** | **795** |
+| **Total** | **216** | **392** | **197** | **805** |
 
 ## Public bug bounties with cash rewards
 
-181 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
+185 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -118,6 +118,8 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[BDO Switzerland](https://www.bdo.ch)|🇨🇭 [Switzerland](countries/ch.md)|[Policy](https://app.gobugfree.com/public/engagements/bdo/bdo)<br>[security.txt](https://www.bdo.ch/.well-known/security.txt)|<span title="Money">💰</span>|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[BlaBlaCar](https://www.blablacar.com)|🇫🇷 [France](countries/fr.md)|[YesWeHack](https://yeswehack.com/programs/bug-bounty-program-blablacar)<br>[security.txt](https://www.blablacar.fr/.well-known/security.txt)|<span title="Money">💰</span>|–|
 |[Blockchain.com](https://www.blockchain.com)|🇬🇧 [United Kingdom](countries/gb.md)|[Bugcrowd](https://bugcrowd.com/engagements/blockchain-dot-com)<br>[security.txt](https://www.blockchain.com/.well-known/security.txt)|<span title="Money">💰</span>|Global headquarters in London.|
+|[BMW Group](https://www.bmwgroup.com)|🇩🇪 [Germany](countries/de.md)|[Intigriti](https://app.intigriti.com/programs/bmw/bmwgroup/detail)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|[BMW Group Security](https://www.bmwgroup.com/de/general/Security.html)|
+|[BMW Group](https://www.bmwgroup.com) - Automotive|🇩🇪 [Germany](countries/de.md)|[Intigriti](https://app.intigriti.com/programs/bmw/bmwgroup-automotive/detail)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|–|
 |[BOJA Consulting](https://bojaconsulting.com)|🇸🇪 [Sweden](countries/se.md)|[Bugcrowd](https://bugcrowd.com/engagements/boja)|<span title="Money">💰</span>|Atlassian Marketplace apps.|
 |[BookBeat](https://www.bookbeat.com)|🇸🇪 [Sweden](countries/se.md)|[YesWeHack](https://yeswehack.com/programs/bookbeat)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|–|
 |[Booking.com](https://www.booking.com)|🇳🇱 [Netherlands](countries/nl.md)|[HackerOne](https://hackerone.com/bookingcom)<br>[security.txt](https://www.booking.com/.well-known/security.txt)|<span title="Money">💰</span>|–|
@@ -139,6 +141,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[DataDome](https://datadome.co)|🇫🇷 [France](countries/fr.md)|[YesWeHack](https://yeswehack.com/programs/datadome-bug-bounty)|<span title="Money">💰</span>|A separate public Bot Bounty program on YesWeHack rewards bypasses of the bot protection.|
 |[Decathlon](https://www.decathlon.com)|🇫🇷 [France](countries/fr.md)|[YesWeHack](https://yeswehack.com/programs/decathlon)<br>[security.txt](https://www.decathlon.fr/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|–|
 |[Delen Private Bank](https://www.delen.bank)|🇧🇪 [Belgium](countries/be.md)|[Intigriti](https://www.intigriti.com/programs/delenprivatebank/privatebankdelen/detail)|<span title="Money">💰</span>|–|
+|[Deutsche Telekom](https://www.telekom.com)|🇩🇪 [Germany](countries/de.md)|[Policy](https://www.telekom.com/bug-bounty-program)<br>[security.txt](https://www.telekom.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|–|
 |[Deutsche Telekom](https://www.telekom.com) - [T-Mobile Czech Republic](https://www.t-mobile.cz)|🇨🇿 [Czechia](countries/cz.md)|[Policy](https://www.t-mobile.cz/bug-bounty)|<span title="Money">💰</span>|Covers www.t-mobile.cz and muj.t-mobile.cz. The security.txt has no Expires field.<br>[security.txt](https://t-mobile.cz/.well-known/security.txt)|
 |[Deviniti](https://deviniti.com)|🇵🇱 [Poland](countries/pl.md)|[Bugcrowd](https://bugcrowd.com/engagements/deviniti)|<span title="Money">💰</span>|Atlassian Marketplace app vendor.|
 |[DN](https://www.dn.no)|🇳🇴 [Norway](countries/no.md)|[Policy](https://www.dn.no/kundeservice/faq/vilkar-og-personvern/bug-bounty)|<span title="Money">💰</span>|Dagens Næringsliv. Reward based on severity, report to sikkerhet@dn.no.|
@@ -195,6 +198,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Magic Apps](https://magicapps.io)|🇵🇱 [Poland](countries/pl.md)|[Bugcrowd](https://bugcrowd.com/engagements/magic-apps)|<span title="Money">💰</span>|Atlassian Marketplace app vendor.|
 |[Marketplace Expert SL](https://marketplace.atlassian.com/vendors/1210926)|🇪🇸 [Spain](countries/es.md)|[Bugcrowd](https://bugcrowd.com/engagements/marketplaceexpert)|<span title="Money">💰</span>|Madrid-based Atlassian Marketplace vendor, also known as Kintosoft. Covers its Jira apps.|
 |[Marvelution](https://marvelution.com)|🇳🇱 [Netherlands](countries/nl.md)|[Bugcrowd](https://bugcrowd.com/engagements/marvelutionbv)|<span title="Money">💰</span>|Covers its Atlassian Marketplace apps.|
+|[MediaMarktSaturn](https://mediamarktsaturn.com)|🇩🇪 [Germany](countries/de.md)|[YesWeHack](https://yeswehack.com/programs/mediamarktsaturn-bug-bounty-program)|<span title="Money">💰</span>|–|
 |[Meetical](https://meetical.io)|🇨🇭 [Switzerland](countries/ch.md)|[Bugcrowd](https://bugcrowd.com/engagements/meetical)|<span title="Money">💰</span>|Atlassian Marketplace partner programme.|
 |[Mergify](https://mergify.com)|🇫🇷 [France](countries/fr.md)|[HackerOne](https://hackerone.com/mergify)<br>[security.txt](https://mergify.com/.well-known/security.txt)|<span title="Money">💰</span>|–|
 |[Ministerstwo Cyfryzacji](https://www.gov.pl/web/cyfryzacja) - mSzyfr|🇵🇱 [Poland](countries/pl.md)|[Policy](https://hack.cert.pl/programs/mszyfr/mszyfr/editions/2/)|<span title="Money">💰</span>|Government messenger built with NASK. Run in monthly editions on CERT Polska's hack.cert.pl platform.<br>Launched Nov 2026|

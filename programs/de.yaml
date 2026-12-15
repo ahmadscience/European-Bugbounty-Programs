@@ -1,0 +1,138 @@
+# Germany. Field reference: CONTRIBUTING.md#fields
+
+- name: BMW Group
+  url: https://www.bmwgroup.com
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  program_url: https://app.intigriti.com/programs/bmw/bmwgroup/detail
+  rewards: [money, hall-of-fame]
+  source: https://www.bmwgroup.com/de/general/Security.html
+  source_name: BMW Group Security
+
+- name: BMW Group
+  url: https://www.bmwgroup.com
+  unit: Automotive
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  program_url: https://app.intigriti.com/programs/bmw/bmwgroup-automotive/detail
+  rewards: [money, hall-of-fame]
+
+- name: Bosch
+  url: https://www.bosch.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://psirt.bosch.com/bosch-responsible-disclosure-policy/
+  rewards: []
+  security_txt: https://www.bosch.com/.well-known/security.txt
+
+- name: Deutsche Telekom
+  url: https://www.telekom.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.telekom.com/bug-bounty-program
+  rewards: [money, hall-of-fame]
+  security_txt: https://www.telekom.com/.well-known/security.txt
+
+- name: FAIR GmbH
+  url: https://fair-center.eu
+  platform: none
+  visibility: public
+  type: contact-only
+  status: unknown
+  rewards: []
+  security_txt: https://fair-center.eu/.well-known/security.txt
+  comment: The security.txt expired on 2026-12-01.
+
+- name: Federal Office for Information Security
+  url: https://www.bsi.bund.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://mip2.bsi.bund.de/de/info-nis2-registrierung/
+  rewards: []
+  security_txt: https://www.bsi.bund.de/static/security/security.txt
+  comment: Germany's national coordinator. The BSI Portal accepts anonymous vulnerability reports.
+
+- name: FRITZ!
+  url: https://fritz.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  source: https://fritz.com/en/pages/security-information-about-updates
+  source_name: FRITZ! security information
+
+- name: Infineon Technologies
+  url: https://www.infineon.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.infineon.com/quality/security/psirt
+  rewards: [hall-of-fame]
+  security_txt: https://www.infineon.com/.well-known/security.txt
+  source: https://www.infineon.com/about/company/cybersecurity/wall-of-fame
+  source_name: Infineon Security Wall of Fame
+  comment: Public recognition is opt-in for validated reports about internet-facing IT systems.
+
+- name: MediaMarktSaturn
+  url: https://mediamarktsaturn.com
+  platform: yeswehack
+  visibility: public
+  type: bug-bounty
+  program_url: https://yeswehack.com/programs/mediamarktsaturn-bug-bounty-program
+  rewards: [money]
+
+- name: Porsche
+  url: https://www.porsche.com
+  platform: none
+  visibility: public
+  type: rdp
+  status: unknown
+  program_url: https://www.porsche.com/international/information-security/
+  rewards: []
+  comment: The policy was readable through web search, but the direct automated check returned 403.
+
+- name: SAP
+  url: https://www.sap.com
+  platform: none
+  visibility: public
+  type: vdp
+  status: unknown
+  program_url: https://www.sap.com/about/trust-center/security/incident-management.html
+  rewards: [hall-of-fame]
+  security_txt: https://www.sap.com/.well-known/security.txt
+  comment: The policy was readable through web search, but the direct automated check returned 403.
+
+- name: SAP
+  url: https://www.sap.com
+  platform: bugcrowd
+  visibility: private-known
+  type: bug-bounty
+  status: unknown
+  rewards: []
+  source: https://www.sap.com/about/trust-center/security/incident-management.html
+  source_name: SAP Trust Center
+  comment: SAP confirms the invitation-only program. The linked platform page was inaccessible on recheck.
+
+- name: Siemens
+  url: https://www.siemens.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://cert-portal.siemens.com/vulnerability-handling-and-disclosure-process/
+  rewards: []
+  security_txt: https://www.siemens.com/.well-known/security.txt
+
+- name: Volkswagen Group
+  url: https://www.volkswagen-group.com
+  unit: Volkswagen Passenger Cars and Commercial Vehicles
+  unit_url: https://www.volkswagen.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.volkswagen.de/de/mehr/rechtliches/kontakt-cyber-security.html
+  rewards: []

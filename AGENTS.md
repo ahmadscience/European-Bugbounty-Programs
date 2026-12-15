@@ -2,6 +2,8 @@
 
 Start here if you are taking over this repository. Read this file, then [QA.md](QA.md) for the current coverage and gaps, then [CONTRIBUTING.md](CONTRIBUTING.md) for the data rules.
 
+`AGENTS.md` is the shared guide for Codex and Claude Code. Keep [`CLAUDE.md`](CLAUDE.md) linked to it and edit the shared instructions here.
+
 ## What this repo is
 
 A directory of bug bounty programs, vulnerability disclosure policies (VDP), responsible disclosure pages (RDP) and security contacts of organizations based in Europe. "Europe" means every state wholly or partly in Europe (not only the EU), plus EU institutions and international organizations. It follows the format of [the Norwegian directory](https://github.com/ahmadscience/norwegian-bug-bounty-disclosure-programs), which `programs/no.yaml` was imported from.
@@ -47,4 +49,6 @@ python3 scripts/discover.py --only de        # leads for one country
 
 ## Continuing the work
 
-The next jobs, in priority order, are tracked in [QA.md](QA.md#coverage-by-region). Germany has no entries yet, and 42 other countries and territories are empty. Each country is an independent file, so several engineers or agents can work in parallel without merge conflicts. Give each agent `docs/agent-brief.md`, the list of countries it owns, and the instruction to write its log to `docs/research-logs/`.
+The next jobs, in priority order, are tracked in [QA.md](QA.md#coverage-by-region). Each country has its own data file. For delegated research, give each agent `docs/agent-brief.md`, its assigned countries, and the location for its log in `docs/research-logs/`.
+
+Validate and merge completed milestones into `main`. Use the repository owner's configured Git identity for AI-assisted commits on their behalf and omit AI co-author trailers.

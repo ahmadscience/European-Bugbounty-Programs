@@ -1,6 +1,6 @@
 # Data review and handoff · 2026-12-15
 
-**Status: first pass, incomplete.** New here? Read [AGENTS.md](AGENTS.md) first. 884 entries in 15 data files, all valid. Research stopped twice on usage limits, so several countries are only partly covered and 43 have no entries yet. A dash in the README's country table means *not researched yet*, not *no programs exist*. This file says what is done, what is not, and how to continue.
+**Status: first pass, incomplete.** New here? Read [AGENTS.md](AGENTS.md) first. 898 entries in 16 validated data files. Several countries are only partly covered and 42 have no entries yet. A dash in the README's country table means nothing is listed yet.
 
 ## How this edition was built
 
@@ -27,7 +27,7 @@
 | [UK, Ireland and dependencies](docs/research-logs/uk-ie.md) | gb (120, stopped mid-append) | **ie, im, je, gg, gi**. Kape VPN brands on YesWeHack go in im. |
 | [France, Monaco, Andorra](docs/research-logs/fr-mc-ad.md) | fr (105) | **mc, ad** |
 | [Austria, Switzerland, Liechtenstein](docs/research-logs/at-ch-li.md) | ch (124) | **at, li** |
-| Germany | none | **de**: not started. YesWeHack lists 4 DE programs. |
+| [Germany](docs/research-logs/de.md) | de (14) | First pass. Additional platform programs, sector coverage and broader `security.txt` discovery are still open. |
 | [Nordics and Baltics](docs/research-logs/nordic-baltic.md) | dk (30), se (73) | se `security.txt` sweep; **fi, is, fo, ee, lv, lt** |
 | [Southern Europe](docs/research-logs/south.md) | es (19), pt (8) | **it, mt, sm, va, gr, cy** |
 | [Central and Eastern Europe](docs/research-logs/cee.md) | pl (33), cz (29) | **sk, hu, si, hr, ro, bg** |
