@@ -4,7 +4,7 @@ Generated from [`programs/ch.yaml`](../programs/ch.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**124 named entries** · 115 active · 8 uncertain · 1 paused
+**125 named entries** · 116 active · 8 uncertain · 1 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -46,7 +46,7 @@ Active programs with cash rewards · **31**
 |[TX Group](https://tx.group) - [20 Minuten](https://www.20min.ch)|[Bugcrowd](https://bugcrowd.com/engagements/twentyminuten)|<span title="Money">💰</span>|–|
 |[TX Group](https://tx.group) - [Tamedia](https://www.tamedia.ch)|[Bugcrowd](https://bugcrowd.com/engagements/tamedia)|<span title="Money">💰</span>|–|
 |[Unique AI](https://www.unique.ai)|[Policy](https://app.gobugfree.com/public/engagements/unique-ag-org/unique-1)|<span title="Money">💰</span>|Hosted on GObugfree, a Swiss bug bounty platform.|
-|[VIACAR](https://www.viacar.ch) <span title="Uncertain status">⚠️</span>|[Policy](https://app.gobugfree.com/public/engagements/viacar-org/viacar)|<span title="Money">💰</span> ?|Hosted on GObugfree, a Swiss bug bounty platform. The company website failed TLS validation in December 2026.|
+|[VIACAR](https://viacar-ag.ch) <span title="Uncertain status">⚠️</span>|[Policy](https://app.gobugfree.com/public/engagements/viacar-org/viacar)|<span title="Money">💰</span> ?|Hosted on GObugfree. The current program status could not be independently confirmed.|
 |[Zürcher Kantonalbank](https://www.zkb.ch)|[Policy](https://www.zkb.ch/reporting-security-vulnerabilities)<br>[security.txt](https://www.zkb.ch/.well-known/security.txt)|<span title="Money">💰</span>|–|
 
 ## Private bug bounties
@@ -110,6 +110,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Nexthink](https://www.nexthink.com)|[Policy](https://www.nexthink.com/responsible-disclosure-policy/)|–|–|
 |[On](https://www.on.com)|[HackerOne](https://hackerone.com/on)|–|–|
 |[placeB](https://www.placeb.ch)|[Policy](https://app.gobugfree.com/public/engagements/placeb-ag-org/placeb-vdp)|–|Hosted on GObugfree, a Swiss bug bounty platform.|
+|[Prizoma](https://secbird.me) - Secbird|[Policy](https://secbird.me/security/disclosure/)<br>[security.txt](https://secbird.me/.well-known/security.txt)|–|Secbird is operated by Prizoma GmbH in Zug.|
 |[Puzzle ITC](https://www.puzzle.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/2d63f8dd-fc5f-482a-bc3e-c4c4ee60f624)<br>[security.txt](https://www.puzzle.ch/.well-known/security.txt)|–|Launched Jan 2024|
 |[Raiffeisen Switzerland](https://www.raiffeisen.ch)|[Policy](https://www.raiffeisen.ch/vdp)<br>[security.txt](https://www.raiffeisen.ch/.well-known/security.txt)|–|A VDP is also hosted on GObugfree.|
 |[RaiseNow](https://www.raisenow.com)|[Policy](https://app.gobugfree.com/public/engagements/raisenow/raise-now-vdp-agardpstze8uiq)|–|Hosted on GObugfree, a Swiss bug bounty platform.|

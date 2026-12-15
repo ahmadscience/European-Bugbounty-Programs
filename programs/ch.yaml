@@ -786,14 +786,25 @@
   comment: Hosted on GObugfree, a Swiss bug bounty platform.
 
 - name: VIACAR
-  url: https://www.viacar.ch
+  url: https://viacar-ag.ch
   platform: none
   visibility: public
   type: bug-bounty
   status: unknown
   program_url: https://app.gobugfree.com/public/engagements/viacar-org/viacar
   rewards: [money]
-  comment: Hosted on GObugfree, a Swiss bug bounty platform. The company website failed TLS validation in December 2026.
+  comment: Hosted on GObugfree. The current program status could not be independently confirmed.
+
+- name: Prizoma
+  url: https://secbird.me
+  unit: Secbird
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://secbird.me/security/disclosure/
+  rewards: []
+  security_txt: https://secbird.me/.well-known/security.txt
+  comment: Secbird is operated by Prizoma GmbH in Zug.
 
 - name: BDO Switzerland
   url: https://www.bdo.ch

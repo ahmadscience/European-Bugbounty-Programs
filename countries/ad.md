@@ -1,0 +1,17 @@
+# 🇦🇩 Andorra
+
+Generated from [`programs/ad.yaml`](../programs/ad.yaml). Do not edit this page by hand. Check the organization's current terms before testing: neither this list nor a `security.txt` grants permission to test.
+
+[← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
+
+**1 named entries** · 1 active · 0 uncertain · 0 paused
+
+💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
+
+## Contact only
+
+Only a reporting channel is documented, such as a `security.txt`.
+
+|Organization|Reporting|Rewards|Notes and source|
+|---|---|---|---|
+|[National Cybersecurity Agency of Andorra](https://www.anc.ad) - CSIRT-AD|–|–|The statutory notification route for significant vulnerabilities operates under Andorra's network and information security law.<br>[CSIRT-AD RFC 2350](https://www.anc.ad/wp-content/uploads/2024/09/RFC2350_v2.0.pdf#page=2)|

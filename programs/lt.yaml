@@ -1,5 +1,16 @@
 # Lithuania. Field reference: CONTRIBUTING.md#fields
 
+- name: Hostinger
+  url: https://www.hostinger.com
+  platform: hackerone
+  visibility: public
+  type: bug-bounty
+  program_url: https://hackerone.com/hostinger
+  rewards: [money]
+  security_txt: https://www.hostinger.com/.well-known/security.txt
+  source: https://www.hostinger.com/legal/responsible-disclosure-policy
+  source_name: Hostinger bug bounty terms
+
 - name: "National Cyber Security Centre Lithuania"
   url: https://www.nksc.lt
   platform: none

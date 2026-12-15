@@ -1,6 +1,6 @@
 # Data review and handoff · 2026-12-15
 
-**Status: first pass, incomplete.** New here? Read [AGENTS.md](AGENTS.md) first. 948 entries in 54 validated data files. Several countries are only partly covered and four have no entries yet. A dash in the README's country table means no active entry is listed.
+**Status: first pass, incomplete.** New here? Read [AGENTS.md](AGENTS.md) first. 952 entries in 55 validated data files. The first coverage pass reviewed every country and territory in the directory. Montenegro, San Marino and Vatican City still have no verified records. A dash in the README's country table means no active entry is listed.
 
 ## How this edition was built
 
@@ -23,12 +23,12 @@
 |---|---|---|
 | [EU and international](docs/research-logs/eu-int.md) | eu (8), int (15) | Complete. Leads for other countries are in the log: EURid and SWIFT for be, FAIR GmbH for de. |
 | [Netherlands](docs/research-logs/nl.md) | nl (126) | Partial: the sweep leads were not fully worked through. |
-| [Belgium and Luxembourg](docs/research-logs/be-lu.md) | be (78), lu (1) | Further Luxembourg sources, EURid and SWIFT. |
+| [Belgium and Luxembourg](docs/research-logs/be-lu.md) | be (79), lu (1) | Further Luxembourg sources. SWIFT's policy was readable through web search and direct checks still return 403. |
 | [UK, Ireland and dependencies](docs/research-logs/uk-ie.md) | gb (120), ie (3), im (1), je (1), gg (1), gi (1) | Broader platform and industry coverage and a recheck of Jersey's contact. |
-| [France, Monaco, Andorra](docs/research-logs/fr-mc-ad.md) | fr (105), mc (1) | **ad**. Further Monaco sources. |
-| Austria, Switzerland, Liechtenstein | at (1), ch (124), li (1) | Austrian and Liechtenstein industry and platform coverage. |
+| [France, Monaco, Andorra](docs/research-logs/fr-mc-ad.md) | fr (105), mc (1), ad (1) | Further Monaco and Andorra sources. |
+| Austria, Switzerland, Liechtenstein | at (1), ch (125), li (1) | Austrian and Liechtenstein industry and platform coverage. |
 | [Germany](docs/research-logs/de.md) | de (14) | First pass. Additional platform programs, sector coverage and broader `security.txt` discovery are still open. |
-| [Nordics and Baltics](docs/research-logs/nordic-baltic.md) | dk (30), se (73), fi (2), is (2), fo (3), ee (2), lv (2), lt (1) | Sector coverage in the new countries and the Swedish `security.txt` sweep. |
+| [Nordics and Baltics](docs/research-logs/nordic-baltic.md) | dk (30), se (73), fi (2), is (2), fo (3), ee (2), lv (2), lt (2) | Sector coverage in the new countries and the Swedish `security.txt` sweep. |
 | [Southern Europe](docs/research-logs/south.md) | es (19), pt (8), it (1), mt (2), gr (1), cy (1) | **sm, va**. Further Italy, Malta, Greece and Cyprus sources. |
 | [Central and Eastern Europe](docs/research-logs/cee.md) | pl (33), cz (29), sk (2), si (1), hr (1), ro (1), bg (1), hu (1) | Sector coverage in the new countries. |
 | [East, Balkans, transcontinental](docs/research-logs/east.md) | ua (14), md (1), by (1), ru (1), rs (1), ba (1), mk (2), al (1), xk (1), tr (2), ge (1), am (1), az (1), kz (1) | **me**. Further reporting sources and platform coverage. |
@@ -37,7 +37,7 @@ The [European coverage pass](docs/research-logs/coverage-2026-12.md) records the
 
 ## Known limitations
 
-- **Links not checked in bulk yet.** Agents checked each entry as they added it, but `scripts/check_links.py` has not been run on the merged data. Run it before relying on the list. It also runs weekly in CI.
+- **Link health.** The second coverage milestone's [bulk CI run](https://github.com/ahmadscience/European-Bugbounty-Programs/actions/runs/49572399212) checked 2,257 URLs and found 2,016 successful responses, 230 blocked checks and 11 dead links. It reported issues in 140 of 569 listed `security.txt` files. The strict step exited nonzero. The third milestone corrected selected URLs and changed Digdir's status after rechecking the affected sources.
 - **Bot protection.** Many large organizations return 403 to automated requests. Their entries are `status: unknown`, or were left out and noted in the logs.
 - **Rewards.** `money` was set only when the platform data or policy shows a payout. Gift cards count as money; T-shirts count as `swag`.
 - **Country of filing** is the headquarters of the entity running the program. Borderline cases (Airbus, Stellantis, groups with Dutch holding companies) are explained in the logs.

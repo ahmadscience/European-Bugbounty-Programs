@@ -243,9 +243,11 @@
   platform: none
   visibility: public
   type: rdp
+  status: unknown
   program_url: https://www.digdir.no/digdir/responsible-disclosure-policy/6386
   rewards: [hall-of-fame]
   security_txt: https://www.digdir.no/.well-known/security.txt
+  comment: The indexed policy confirms the reporting channel, but the site blocked the direct check.
 
 - name: Equinor
   url: https://www.equinor.com
@@ -820,7 +822,7 @@
   status: unknown
   rewards: []
   security_txt: https://trondelagfylke.no/.well-known/security.txt
-  comment: Automated verification was blocked.
+  comment: The county's indexed contact page was readable, but the published address returned 404 on recheck.
 
 - name: Vestland fylkeskommune
   url: https://www.vestlandfylke.no

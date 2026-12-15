@@ -57,3 +57,18 @@ Direct checks confirmed Syncode's policy and published security contact. The Kaz
 Kept the Faroe Islands contacts attributed to the site operators even where the same provider handles reports. Kept Xapo Bank in Gibraltar based on the bank's registration and policy. Excluded BELA from the Isle of Man because its operator is based in India. The `.im` domain and a parent company's address do not establish the program operator's headquarters.
 
 The remaining first-pass gaps are Andorra, Montenegro, San Marino and Vatican City. The first searches found general reporting channels or institutional mandates. Further checks are recorded separately.
+
+## Milestone 3
+
+- **Andorra** has a statutory channel for significant vulnerability notifications under [Law 22/2022](https://www.portaljuridicandorra.ad/L2022022). The national team's [RFC 2350](https://www.anc.ad/wp-content/uploads/2024/09/RFC2350_v2.0.pdf#page=2) supplies its public security contact.
+- **Belgium** gained [EURid's direct disclosure policy](https://eurid.eu/en/eurid-responsible-disclosure-policy/), separate from its existing Intigriti bounty. The [SWIFT policy](https://www.swift.com/contact-us/security-issue-vulnerability) was readable through web search and returned 403 on direct recheck.
+- **Lithuania** gained [Hostinger's public HackerOne program](https://hackerone.com/hostinger). [Hostinger's own terms](https://www.hostinger.com/legal/responsible-disclosure-policy) confirm cash payments.
+- **Switzerland** gained [Secbird's disclosure policy](https://secbird.me/security/disclosure/). Its operator, [Prizoma GmbH](https://secbird.me/contact/), is based in Zug. [VIACAR's company website](https://viacar-ag.ch/) replaced the old URL with a TLS hostname mismatch.
+- **France** now links to [CERT-FR's current contact page](https://cert.cyber.gouv.fr/contact/), which directs readers to the vulnerability reporting form.
+- **Norway** retained its older records while documenting current verification failures. The indexed [Digdir policy](https://www.digdir.no/digdir/responsible-disclosure-policy/6386) confirms the channel, but direct checks were blocked. The [Trøndelag contact](https://www.trondelagfylke.no/.well-known/security.txt/) was readable in the web index and returned 404 on direct recheck.
+
+### Jurisdictions still without an entry
+
+- **Montenegro.** The [national CIRT specification](https://www.gov.me/en/documents/965e6477-9e25-48e2-b8ed-528c0b080291) documents incident intake. An [assessment of the energy sector](https://www.undp.org/sites/g/files/zskgke326/files/2026-12/montenegros_energy_sector_cybersecurity_assessment_report_0.pdf#page=10) notes the absence of a coordinated vulnerability disclosure framework. A small set of government, banking, registry, telecom and private-sector domains yielded no in-scope published contact file. Secbird was excluded from Montenegro after identifying its Swiss operator.
+- **San Marino.** The [government IT security office](https://www.gov.sm/pub2/GovSM/Dipartimenti/Dipartimento-Funzione-Pubblica/Ufficio-Informatica-Sicurezza-Reti-e-Protezione-dei-Dati-Personali.html) lists responsibilities and contact information. Its public materials and the government, bank and vendor domains checked did not provide a verified vulnerability reporting channel.
+- **Vatican City.** The [telecommunications and information systems directorate](https://www.vaticanstate.va/it/le-direzioni/direzione-delle-telecomunicazioni-e-dei-sistemi-informatici.html) documents its remit. The Holy See, Vatican City State, media and institutional domains checked did not provide a verifiable vulnerability policy or contact file.

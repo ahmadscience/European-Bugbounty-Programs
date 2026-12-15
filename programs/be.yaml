@@ -308,6 +308,15 @@
   rewards: [money]
   comment: Registry of the .eu domain, a Belgian non-profit based in Diegem. Its own site blocked automated checks.
 
+- name: EURid
+  url: https://eurid.eu
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://eurid.eu/en/eurid-responsible-disclosure-policy/
+  rewards: []
+  comment: Direct disclosure channel separate from EURid's Intigriti bounty.
+
 - name: Fluvius
   url: https://www.fluvius.be
   platform: intigriti
