@@ -30,3 +30,13 @@
   rewards: []
   security_txt: https://www.ncsc.gov.ie/.well-known/security.txt
   comment: "National coordination for reports concerning Irish digital products or services."
+
+- name: Tines
+  url: https://www.tines.com
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://www.tines.com/security/
+  rewards: []
+  security_txt: https://www.tines.com/.well-known/security.txt
+  comment: The official policy links to the HackerOne submission form.

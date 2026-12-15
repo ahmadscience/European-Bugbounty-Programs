@@ -7,3 +7,11 @@
   type: rdp
   program_url: https://www.pagopa.it/responsible-disclosure-policy/
   rewards: []
+
+- name: TIM Group
+  url: https://www.gruppotim.it
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.gruppotim.it/en/footer/responsible-disclosure.html
+  rewards: [hall-of-fame]

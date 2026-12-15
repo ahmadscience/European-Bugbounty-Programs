@@ -18,3 +18,11 @@
   program_url: https://www.nokia.com/we-are-nokia/security/products/cvd/
   rewards: []
   security_txt: https://www.nokia.com/.well-known/security.txt
+
+- name: WithSecure
+  url: https://www.withsecure.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.withsecure.com/en/about-us/vulnerability-reward-program/
+  rewards: [money]

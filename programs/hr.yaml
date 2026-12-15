@@ -8,3 +8,20 @@
   program_url: https://www.resilix.hr/en/vulnerability-disclosure
   rewards: []
   security_txt: https://www.resilix.hr/.well-known/security.txt
+
+- name: AresISEC
+  url: https://aresisec.hr
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://aresisec.hr/en/responsible-disclosure/
+  rewards: []
+  security_txt: https://aresisec.hr/.well-known/security.txt
+
+- name: Zenith
+  url: https://zenith.hr
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://zenith.hr/en/responsible-disclosure/
+  rewards: []

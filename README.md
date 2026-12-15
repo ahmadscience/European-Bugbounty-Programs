@@ -18,7 +18,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**951 named entries** in 55 countries · 849 active · 218 bug bounties · 425 disclosure policies · 206 contact only · Last updated 2026-12-15
+**957 named entries** in 55 countries · 855 active · 219 bug bounties · 430 disclosure policies · 206 contact only · Last updated 2026-12-15
 
 ## Countries
 
@@ -35,24 +35,24 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇧🇪 [Belgium](countries/be.md) | 36 | 25 | 3 | 64 |
 | 🇧🇦 [Bosnia and Herzegovina](countries/ba.md) | – | 1 | – | 1 |
 | 🇧🇬 [Bulgaria](countries/bg.md) | – | – | – | – |
-| 🇭🇷 [Croatia](countries/hr.md) | – | 1 | – | 1 |
+| 🇭🇷 [Croatia](countries/hr.md) | – | 3 | – | 3 |
 | 🇨🇾 [Cyprus](countries/cy.md) | – | 1 | – | 1 |
 | 🇨🇿 [Czechia](countries/cz.md) | 8 | 5 | 15 | 28 |
 | 🇩🇰 [Denmark](countries/dk.md) | – | 9 | 16 | 25 |
 | 🇪🇪 [Estonia](countries/ee.md) | – | 2 | – | 2 |
 | 🇫🇴 [Faroe Islands](countries/fo.md) | – | – | 3 | 3 |
-| 🇫🇮 [Finland](countries/fi.md) | – | 2 | – | 2 |
+| 🇫🇮 [Finland](countries/fi.md) | 1 | 2 | – | 3 |
 | 🇫🇷 [France](countries/fr.md) | 25 | 42 | 30 | 97 |
 | 🇬🇪 [Georgia](countries/ge.md) | – | 1 | – | 1 |
 | 🇩🇪 [Germany](countries/de.md) | 4 | 5 | 1 | 10 |
 | 🇬🇮 [Gibraltar](countries/gi.md) | – | 1 | – | 1 |
-| 🇬🇷 [Greece](countries/gr.md) | – | 1 | – | 1 |
+| 🇬🇷 [Greece](countries/gr.md) | – | 2 | – | 2 |
 | 🇬🇬 [Guernsey](countries/gg.md) | – | – | 1 | 1 |
 | 🇭🇺 [Hungary](countries/hu.md) | – | 1 | – | 1 |
 | 🇮🇸 [Iceland](countries/is.md) | – | 1 | – | 1 |
-| 🇮🇪 [Ireland](countries/ie.md) | – | 2 | – | 2 |
+| 🇮🇪 [Ireland](countries/ie.md) | – | 3 | – | 3 |
 | 🇮🇲 [Isle of Man](countries/im.md) | – | 1 | – | 1 |
-| 🇮🇹 [Italy](countries/it.md) | – | 1 | – | 1 |
+| 🇮🇹 [Italy](countries/it.md) | – | 2 | – | 2 |
 | 🇯🇪 [Jersey](countries/je.md) | – | – | – | – |
 | 🇰🇿 [Kazakhstan](countries/kz.md) | – | 1 | – | 1 |
 | 🇽🇰 [Kosovo](countries/xk.md) | – | – | 1 | 1 |
@@ -84,11 +84,11 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇻🇦 Vatican City | – | – | – | – |
 | 🇪🇺 [European Union institutions](countries/eu.md) | – | 4 | – | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 3 | 13 |
-| **Total** | **218** | **425** | **206** | **849** |
+| **Total** | **219** | **430** | **206** | **855** |
 
 ## Public bug bounties with cash rewards
 
-187 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
+188 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -273,6 +273,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[VRT](https://www.vrt.be)|🇧🇪 [Belgium](countries/be.md)|[Intigriti](https://www.intigriti.com/programs/vrtnv/vrtnv/detail)<br>[security.txt](https://www.vrt.be/.well-known/security.txt)|<span title="Money">💰</span>|–|
 |[Wallbox](https://wallbox.com)|🇪🇸 [Spain](countries/es.md)|[Policy](https://wallbox.com/.well-known/security-policy.html)<br>[security.txt](https://wallbox.com/.well-known/security.txt)|<span title="Money">💰</span>|–|
 |[Wise](https://wise.com)|🇬🇧 [United Kingdom](countries/gb.md)|[Bugcrowd](https://bugcrowd.com/engagements/wise)<br>[security.txt](https://wise.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|–|
+|[WithSecure](https://www.withsecure.com)|🇫🇮 [Finland](countries/fi.md)|[Policy](https://www.withsecure.com/en/about-us/vulnerability-reward-program/)|<span title="Money">💰</span>|–|
 |[Xopero Software](https://xopero.com)|🇵🇱 [Poland](countries/pl.md)|[Bugcrowd](https://bugcrowd.com/engagements/xopero-software-marketplace)|<span title="Money">💰</span>|Atlassian Marketplace apps.|
 |[Xplora Technologies](https://xplora.no)|🇳🇴 [Norway](countries/no.md)|[Policy](https://static.myxplora.com/vdp/)|<span title="Money">💰</span>|Xplora reviews each report and may award a bounty in euros.|
 |[Yandex](https://yandex.com)|🇷🇺 [Russia](countries/ru.md)|[Policy](https://yandex.com/bugbounty/)|<span title="Money">💰</span>|–|

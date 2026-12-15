@@ -4,7 +4,7 @@ Generated from [`programs/hr.yaml`](../programs/hr.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**1 named entries** · 1 active · 0 uncertain · 0 paused
+**3 named entries** · 3 active · 0 uncertain · 0 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -14,4 +14,6 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
+|[AresISEC](https://aresisec.hr)|[Policy](https://aresisec.hr/en/responsible-disclosure/)<br>[security.txt](https://aresisec.hr/.well-known/security.txt)|–|–|
 |[RESILIX](https://www.resilix.hr)|[Policy](https://www.resilix.hr/en/vulnerability-disclosure)<br>[security.txt](https://www.resilix.hr/.well-known/security.txt)|–|–|
+|[Zenith](https://zenith.hr)|[Policy](https://zenith.hr/en/responsible-disclosure/)|–|–|

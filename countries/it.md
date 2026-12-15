@@ -4,7 +4,7 @@ Generated from [`programs/it.yaml`](../programs/it.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**1 named entries** · 1 active · 0 uncertain · 0 paused
+**2 named entries** · 2 active · 0 uncertain · 0 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -15,3 +15,10 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
 |[PagoPA](https://www.pagopa.it)|[Policy](https://www.pagopa.it/responsible-disclosure-policy/)|–|–|
+|[TIM Group](https://www.gruppotim.it)|[Policy](https://www.gruppotim.it/en/footer/responsible-disclosure.html)|<span title="Hall of Fame">🏆</span>|–|
+
+## Hall of Fame
+
+These programs may credit researchers publicly. Terms vary.
+
+- [TIM Group](https://www.gruppotim.it/en/footer/responsible-disclosure.html)
