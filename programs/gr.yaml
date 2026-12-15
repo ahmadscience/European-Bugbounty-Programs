@@ -8,3 +8,11 @@
   program_url: https://www.fsociety.gr/en/security/
   rewards: []
   security_txt: https://www.fsociety.gr/.well-known/security.txt
+
+- name: Viva.com
+  url: https://www.viva.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.viva.com/en-gr/responsible-vulnerability-disclosure
+  rewards: []

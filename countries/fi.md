@@ -4,9 +4,17 @@ Generated from [`programs/fi.yaml`](../programs/fi.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**2 named entries** · 2 active · 0 uncertain · 0 paused
+**3 named entries** · 3 active · 0 uncertain · 0 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
+
+## Public bug bounties
+
+Active programs with cash rewards · **1**
+
+|Organization|Reporting|Rewards|Notes and source|
+|---|---|---|---|
+|[WithSecure](https://www.withsecure.com)|[Policy](https://www.withsecure.com/en/about-us/vulnerability-reward-program/)|<span title="Money">💰</span>|–|
 
 ## Disclosure policies
 

@@ -4,7 +4,7 @@ Generated from [`programs/gr.yaml`](../programs/gr.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**1 named entries** · 1 active · 0 uncertain · 0 paused
+**2 named entries** · 2 active · 0 uncertain · 0 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -15,3 +15,4 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
 |[f society](https://www.fsociety.gr)|[Policy](https://www.fsociety.gr/en/security/)<br>[security.txt](https://www.fsociety.gr/.well-known/security.txt)|–|–|
+|[Viva.com](https://www.viva.com)|[Policy](https://www.viva.com/en-gr/responsible-vulnerability-disclosure)|–|–|
