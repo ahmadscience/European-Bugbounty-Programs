@@ -1,0 +1,11 @@
+# San Marino. Field reference: CONTRIBUTING.md#fields
+
+- name: Strategic
+  url: https://strategic.sm
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://strategic.sm/.well-known/security.txt
+  source: https://strategic.sm/en/about/
+  source_name: Strategic company profile

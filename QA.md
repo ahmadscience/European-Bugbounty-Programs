@@ -1,6 +1,6 @@
 # Data review and handoff · 2026-12-15
 
-**Status: first pass, incomplete.** New here? Read [AGENTS.md](AGENTS.md) first. 953 entries in 56 validated data files. The first coverage pass reviewed every country and territory in the directory. San Marino and Vatican City still have no verified reporting channels. A dash in the README's country table means no active entry is listed.
+**Status: first pass, incomplete.** New here? Read [AGENTS.md](AGENTS.md) first. 954 entries in 57 validated data files. The first coverage pass reviewed every country and territory in the directory. Vatican City remains the only jurisdiction without a verified reporting channel. A dash in the README's country table means no active entry is listed.
 
 ## How this edition was built
 
@@ -29,7 +29,7 @@
 | Austria, Switzerland, Liechtenstein | at (1), ch (125), li (1) | Austrian and Liechtenstein industry and platform coverage. |
 | [Germany](docs/research-logs/de.md) | de (14) | First pass. Additional platform programs, sector coverage and broader `security.txt` discovery are still open. |
 | [Nordics and Baltics](docs/research-logs/nordic-baltic.md) | dk (30), se (73), fi (2), is (2), fo (3), ee (2), lv (2), lt (2) | Sector coverage in the new countries and the Swedish `security.txt` sweep. |
-| [Southern Europe](docs/research-logs/south.md) | es (19), pt (8), it (1), mt (2), gr (1), cy (1) | **sm, va**. Further Italy, Malta, Greece and Cyprus sources. |
+| [Southern Europe](docs/research-logs/south.md) | es (19), pt (8), it (1), mt (2), sm (1), gr (1), cy (1) | **va**. Further Italy, Malta, Greece, Cyprus and San Marino sources. |
 | [Central and Eastern Europe](docs/research-logs/cee.md) | pl (33), cz (29), sk (2), si (1), hr (1), ro (1), bg (1), hu (1) | Sector coverage in the new countries. |
 | [East, Balkans, transcontinental](docs/research-logs/east.md) | ua (14), md (1), by (1), ru (1), rs (1), ba (1), me (1), mk (2), al (1), xk (1), tr (2), ge (1), am (1), az (1), kz (1) | Further reporting sources and platform coverage. |
 
