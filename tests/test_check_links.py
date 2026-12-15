@@ -1,4 +1,5 @@
 import errno
+import socket
 import unittest
 import urllib.error
 from unittest.mock import patch
@@ -18,6 +19,18 @@ class LinkCheckTests(unittest.TestCase):
 
     def test_connection_refused_is_dead(self):
         error = urllib.error.URLError(ConnectionRefusedError(errno.ECONNREFUSED, "Connection refused"))
+        with patch.object(check_links.urllib.request, "urlopen", side_effect=error):
+            state, _ = check_links.check("https://example.org")
+        self.assertEqual(state, "dead")
+
+    def test_temporary_dns_failure_is_blocked(self):
+        error = urllib.error.URLError(socket.gaierror(socket.EAI_AGAIN, "Temporary DNS failure"))
+        with patch.object(check_links.urllib.request, "urlopen", side_effect=error):
+            state, _ = check_links.check("https://example.org")
+        self.assertEqual(state, "blocked")
+
+    def test_missing_dns_record_is_dead(self):
+        error = urllib.error.URLError(socket.gaierror(socket.EAI_NONAME, "Unknown hostname"))
         with patch.object(check_links.urllib.request, "urlopen", side_effect=error):
             state, _ = check_links.check("https://example.org")
         self.assertEqual(state, "dead")

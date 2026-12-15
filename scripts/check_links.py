@@ -48,6 +48,7 @@ def check(url):
             if (
                 isinstance(reason, (socket.timeout, TimeoutError, ConnectionResetError))
                 or getattr(reason, "errno", None) in (errno.ENETUNREACH, errno.EHOSTUNREACH)
+                or (isinstance(reason, socket.gaierror) and reason.errno == socket.EAI_AGAIN)
                 or "timed out" in str(reason)
             ):
                 return "blocked", str(reason)[:80]
