@@ -1,0 +1,10 @@
+# Luxembourg. Field reference: CONTRIBUTING.md#fields
+
+- name: "CIRCL"
+  url: https://www.circl.lu
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.circl.lu/pub/coordinated-vulnerability-disclosure/
+  rewards: []
+  security_txt: https://www.circl.lu/.well-known/security.txt

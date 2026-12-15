@@ -1,0 +1,11 @@
+# Bulgaria. Field reference: CONTRIBUTING.md#fields
+
+- name: "SiteGround"
+  url: https://www.siteground.com
+  platform: none
+  visibility: public
+  type: rdp
+  status: unknown
+  program_url: https://www.siteground.com/term/92.htm
+  rewards: []
+  comment: "The primary source was readable through web search, but the direct automated check was blocked."

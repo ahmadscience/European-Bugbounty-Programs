@@ -1,0 +1,11 @@
+# Austria. Field reference: CONTRIBUTING.md#fields
+
+- name: "CERT.at"
+  url: https://www.cert.at
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.cert.at/en/services/report-vulnerability/
+  rewards: []
+  security_txt: https://www.cert.at/.well-known/security.txt
+  comment: "Austria's national vulnerability coordination channel."

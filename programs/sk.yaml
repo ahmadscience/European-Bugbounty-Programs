@@ -1,0 +1,19 @@
+# Slovakia. Field reference: CONTRIBUTING.md#fields
+
+- name: "SK-CERT"
+  url: https://www.sk-cert.sk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.sk-cert.sk/sk/rady-a-navody/oznamovanie-zranitelnosti/index.html
+  rewards: []
+
+- name: "CSIRT.SK"
+  url: https://www.csirt.gov.sk
+  platform: none
+  visibility: public
+  type: vdp
+  status: unknown
+  program_url: https://www.csirt.gov.sk/nahlasit-zranitelnost.html
+  rewards: []
+  comment: "The primary source was readable through web search, but the direct automated check was blocked."
