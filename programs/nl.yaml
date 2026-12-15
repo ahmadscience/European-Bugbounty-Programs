@@ -218,7 +218,7 @@
   type: bug-bounty
   program_url: https://www.asnbank.nl/online-en-mobiel-bankieren/veilig-bankieren/meld-kwetsbaarheden.html
   rewards: [money]
-  security_txt: https://www.asnbank.nl/.well-known/security.txt
+  security_txt: https://corporate.asnbank.nl/.well-known/security.txt
   source: https://www.asnbank.nl/online-en-mobiel-bankieren/veilig-bankieren/meld-kwetsbaarheden.html
   source_name: ASN Bank
   comment: Formerly de Volksbank, also covers SNS and RegioBank. Rewards are paid only for reports made through HackerOne.
@@ -595,7 +595,7 @@
   type: rdp
   program_url: https://over.nos.nl/organisatie/melden-zwakke-ict-plekken/
   rewards: [swag, hall-of-fame]
-  security_txt: https://www.nos.nl/.well-known/security.txt
+  security_txt: https://nos.nl/.well-known/security.txt
   comment: Rewards include a collector's item T-shirt.
 
 - name: NPO
@@ -605,7 +605,7 @@
   type: rdp
   program_url: https://npo.nl/overnpo/privacy-en-security/responsible-disclosure
   rewards: [swag, hall-of-fame]
-  security_txt: https://www.npo.nl/.well-known/security.txt
+  security_txt: https://npo.nl/.well-known/security.txt
 
 - name: NS
   url: https://www.ns.nl
@@ -877,7 +877,7 @@
   type: vdp
   program_url: https://www.uwv.nl/en/about-this-site/vulnerability-disclosure-policy
   rewards: [swag, hall-of-fame]
-  security_txt: https://www.uwv.nl/.well-known/security.txt
+  security_txt: https://www.uwv.nl/security.txt
   comment: Employee Insurance Agency. May give a small non-monetary reward.
 
 - name: VZVZ

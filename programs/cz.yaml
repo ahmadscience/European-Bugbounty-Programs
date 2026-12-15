@@ -160,7 +160,7 @@
   visibility: public
   type: contact-only
   rewards: []
-  security_txt: https://o2.cz/.well-known/security.txt
+  security_txt: https://www.o2.cz/.well-known/security.txt
   comment: The security.txt contact is the web agency Etnetera.
 
 - name: Portál veřejné správy
@@ -230,7 +230,7 @@
   visibility: public
   type: contact-only
   rewards: []
-  security_txt: https://shoptet.cz/.well-known/security.txt
+  security_txt: https://www.shoptet.cz/.well-known/security.txt
 
 - name: Société Générale
   url: https://www.societegenerale.com
