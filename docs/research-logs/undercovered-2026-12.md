@@ -109,3 +109,9 @@ The [baseline CI run](https://github.com/ahmadscience/European-Bugbounty-Program
 - The [Michelin CERT disclosure policy](https://cert.michelin.com/vulnerability-disclosure-policy) now links readers directly to the official reporting instructions. The [hall of fame](https://cert.michelin.com/hall-of-fame) remains linked. Michelin's former file lacked Expires and provided a bare email address instead of a Contact URI.
 - [The Co-operative Bank's official form](https://www.co-operativebank.co.uk/help-and-support/fraud-and-security/responsible-security-disclosure/) remains the reporting link. The bank's duplicate contact file lacked Expires and both of its fields pointed to that same form.
 - The candidate alternatives for La Poste and Manchester Airports Group still returned the contact file served as text/html. Thales's product-specific contact file did not establish a replacement for the group-wide file.
+
+## Second pass on the single-entry jurisdictions
+
+- Andorra: The [Tributs developer documentation](https://tributs.ad/developers/authentication) publishes an address for vulnerability reports. The [terms](https://tributs.ad/legal/terms?lang=en) identify Alastia SLU in Andorra la Vella as the operator.
+- Armenia: [STP's trust centre](https://stp.am/trust/) and [canonical contact file](https://stp.am/.well-known/security.txt) explain how to report vulnerabilities. Its [contact page](https://stp.am/contact/) identifies the Yerevan office.
+- Jersey: The [Jersey Cyber Security Centre announcement](https://news.jcsc.je/p/cyberuk-special-edition) returned HTTP 200 again. The [form](https://jcsc.je/report-a-vulnerability/) returned HTTP 429 on both the published hostname and its www variant. Status is unchanged.
