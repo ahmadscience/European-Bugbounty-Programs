@@ -27,3 +27,15 @@
   security_txt: https://webdirect.md/.well-known/security.txt
   rewards: []
   comment: The terms identify Web Direct SRL in Chișinău as the operator.
+
+- name: Miso Tech
+  unit: AIavocat.md
+  url: https://aiavocat.md
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://aiavocat.md/politica-de-securitate/
+  source: https://aiavocat.md/despre-noi/
+  source_name: AIavocat.md operator information
+  rewards: []
+  comment: The Moldovan service publishes instructions for confidential vulnerability reports.

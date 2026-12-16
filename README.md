@@ -18,7 +18,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**1037 named entries** in 55 countries · 930 active · 228 bug bounties · 489 disclosure policies · 213 contact only · Last updated 2026-12-16
+**1041 named entries** in 55 countries · 934 active · 228 bug bounties · 493 disclosure policies · 213 contact only · Last updated 2026-12-16
 
 ## Countries
 
@@ -43,7 +43,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇫🇴 [Faroe Islands](countries/fo.md) | – | 1 | 3 | 4 |
 | 🇫🇮 [Finland](countries/fi.md) | 1 | 3 | – | 4 |
 | 🇫🇷 [France](countries/fr.md) | 25 | 43 | 30 | 98 |
-| 🇬🇪 [Georgia](countries/ge.md) | – | 3 | – | 3 |
+| 🇬🇪 [Georgia](countries/ge.md) | – | 4 | – | 4 |
 | 🇩🇪 [Germany](countries/de.md) | 4 | 7 | 1 | 12 |
 | 🇬🇮 [Gibraltar](countries/gi.md) | – | 2 | – | 2 |
 | 🇬🇷 [Greece](countries/gr.md) | – | 3 | – | 3 |
@@ -61,7 +61,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇱🇹 [Lithuania](countries/lt.md) | 2 | – | – | 2 |
 | 🇱🇺 [Luxembourg](countries/lu.md) | – | 3 | 1 | 4 |
 | 🇲🇹 [Malta](countries/mt.md) | – | 3 | – | 3 |
-| 🇲🇩 [Moldova](countries/md.md) | – | 2 | – | 2 |
+| 🇲🇩 [Moldova](countries/md.md) | – | 3 | – | 3 |
 | 🇲🇨 [Monaco](countries/mc.md) | – | – | 1 | 1 |
 | 🇲🇪 [Montenegro](countries/me.md) | – | 1 | 1 | 2 |
 | 🇳🇱 [Netherlands](countries/nl.md) | 22 | 82 | 17 | 121 |
@@ -78,13 +78,13 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇪🇸 [Spain](countries/es.md) | 5 | 8 | 3 | 16 |
 | 🇸🇪 [Sweden](countries/se.md) | 12 | 19 | 35 | 66 |
 | 🇨🇭 [Switzerland](countries/ch.md) | 32 | 72 | 13 | 117 |
-| 🇹🇷 [Türkiye](countries/tr.md) | – | 3 | – | 3 |
+| 🇹🇷 [Türkiye](countries/tr.md) | – | 5 | – | 5 |
 | 🇺🇦 [Ukraine](countries/ua.md) | 5 | 2 | 1 | 8 |
 | 🇬🇧 [United Kingdom](countries/gb.md) | 28 | 57 | 32 | 117 |
 | 🇻🇦 Vatican City | – | – | – | – |
 | 🇪🇺 [European Union institutions](countries/eu.md) | – | 4 | – | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 3 | 13 |
-| **Total** | **228** | **489** | **213** | **930** |
+| **Total** | **228** | **493** | **213** | **934** |
 
 ## Public bug bounties with cash rewards
 
