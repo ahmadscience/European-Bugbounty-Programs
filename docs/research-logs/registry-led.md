@@ -10,3 +10,11 @@ Working method: start from official registers and published operator lists, then
 ## Operator sources reviewed
 
 - [Vatican internet directory](https://www.vatican.va/siti_va/index_va_it.htm), [San Marino payment service register](https://www.bcsm.sm/registro-dei-prestatori-di-servizi-di-pagamento), [Monaco financial services association](https://www.amaf.mc/fr/liste-des-membres), [Kosovo licensed financial institutions](https://bqk-kos.org/mbikeqyrja-financiare/institucionet-financiare-te-licencuara-2/?lang=en), and [Serbia payment institution directory](https://nbs.rs/en/finansijske-institucije/pi-ien/index.html).
+
+## Operator and sector follow-up
+
+- Georgia: [GeoCasting's reporting policy](https://geocasting.ge/en/legal/security) gives a direct email channel. Its [terms](https://geocasting.ge/en/legal/terms) identify the Georgian service provider and address.
+- Moldova: The [AIavocat.md security policy](https://aiavocat.md/politica-de-securitate/) explicitly invites confidential reports. The platform's [operator page](https://aiavocat.md/despre-noi/) identifies Miso Tech SRL in Chișinău.
+- Türkiye: [Ticked's security centre](https://ticked.com.tr/guvenlik) publishes an intake, and its [legal details](https://ticked.com.tr/sirket-bilgileri) identify the Ankara operator. [Şahinler Tercüme](https://sahinlertercume.com.tr/guvenlik) publishes a separate policy and states its Istanbul address in its [imprint](https://sahinlertercume.com.tr/de/impressum).
+- Kosovo: The [STIKK member directory](https://stikk.org/en/members/) adds named IT operator leads to the regulator list. This pass did not confirm an additional report intake from those leads.
+- San Marino: The BCSM register led to [Klirway's registered-office and financial information](https://klirway.sm/bilanci/). Its standard contact-file address returned HTTP 404, and no vulnerability intake was established.

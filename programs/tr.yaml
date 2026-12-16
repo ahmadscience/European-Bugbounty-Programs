@@ -35,3 +35,25 @@
   program_url: https://diesweb.com.tr/sorumlu-aciklama-politikasi
   rewards: []
   comment: The Turkish policy publishes a reporting contact. The legal notice identifies the operator in Adana.
+
+- name: Ticked
+  url: https://ticked.com.tr
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://ticked.com.tr/guvenlik
+  source: https://ticked.com.tr/sirket-bilgileri
+  source_name: Ticked company information
+  rewards: []
+  comment: The Turkish software provider publishes responsible disclosure instructions and identifies its Ankara
+    office.
+- name: Şahinler Tercüme
+  url: https://sahinlertercume.com.tr
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://sahinlertercume.com.tr/guvenlik
+  source: https://sahinlertercume.com.tr/de/impressum
+  source_name: Şahinler Tercüme imprint
+  rewards: [hall-of-fame]
+  comment: The Istanbul business publishes a direct disclosure channel and offers optional public thanks.

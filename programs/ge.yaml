@@ -26,3 +26,14 @@
   program_url: https://proauto.ge/en/security
   rewards: []
   comment: The security policy identifies the Tbilisi address and publishes an email reporting route.
+
+- name: GeoCasting
+  url: https://geocasting.ge
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://geocasting.ge/en/legal/security
+  source: https://geocasting.ge/en/legal/terms
+  source_name: GeoCasting operator and terms
+  rewards: []
+  comment: The Georgian casting service publishes an email reporting contact and coordinated disclosure instructions.
