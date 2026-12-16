@@ -4,7 +4,7 @@ Generated from [`programs/no.yaml`](../programs/no.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**99 named entries** · 86 active · 12 uncertain · 1 paused
+**100 named entries** · 87 active · 12 uncertain · 1 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -63,6 +63,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Equinor](https://www.equinor.com)|[Policy](https://www.equinor.com/about-us/csirt)<br>[security.txt](https://www.equinor.com/.well-known/security.txt)|–|–|
 |[Euronext Securities Oslo](https://www.euronext.com)|[Policy](https://www.euronext.com/en/post-trade/euronext-securities/oslo/about-us/vulnerability-reporting)|–|Formerly Verdipapirsentralen, abbreviated VPS.|
 |[Finago](https://finago.no)|[Policy](https://finago.no/trust-center/sikkerhet)|–|See the vulnerability reporting section.|
+|[Gadder](https://gadder.no)|[Policy](https://gadder.no/sikkerhet)<br>[security.txt](https://gadder.no/.well-known/security.txt)|–|The Norwegian policy provides a reporting address, and the privacy notice identifies Gadder AS in Kristiansand.|
 |[Gi Effektivt](https://gieffektivt.no)|[Policy](https://gieffektivt.no/responsible-disclosure)|<span title="Hall of Fame">🏆</span>|Public credit, no cash reward.|
 |[Gjensidige](https://www.gjensidige.no)|[HackerOne](https://hackerone.com/gjensidige)<br>[security.txt](https://www.gjensidige.no/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|–|
 |[Handelsbanken](https://www.handelsbanken.no)|[HackerOne](https://hackerone.com/handelsbanken)|–|Nordic group, covers Handelsbanken Norge.|

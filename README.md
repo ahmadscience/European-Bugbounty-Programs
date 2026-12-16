@@ -18,7 +18,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**1031 named entries** in 55 countries · 924 active · 227 bug bounties · 484 disclosure policies · 213 contact only · Last updated 2026-12-16
+**1036 named entries** in 55 countries · 929 active · 228 bug bounties · 488 disclosure policies · 213 contact only · Last updated 2026-12-16
 
 ## Countries
 
@@ -66,11 +66,11 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇲🇪 [Montenegro](countries/me.md) | – | 1 | 1 | 2 |
 | 🇳🇱 [Netherlands](countries/nl.md) | 22 | 82 | 17 | 121 |
 | 🇲🇰 [North Macedonia](countries/mk.md) | – | 2 | – | 2 |
-| 🇳🇴 [Norway](countries/no.md) | 21 | 52 | 13 | 86 |
-| 🇵🇱 [Poland](countries/pl.md) | 16 | 3 | 11 | 30 |
+| 🇳🇴 [Norway](countries/no.md) | 21 | 53 | 13 | 87 |
+| 🇵🇱 [Poland](countries/pl.md) | 16 | 4 | 11 | 31 |
 | 🇵🇹 [Portugal](countries/pt.md) | – | 3 | 5 | 8 |
 | 🇷🇴 [Romania](countries/ro.md) | 1 | 2 | – | 3 |
-| 🇷🇺 [Russia](countries/ru.md) | 2 | – | – | 2 |
+| 🇷🇺 [Russia](countries/ru.md) | 3 | – | – | 3 |
 | 🇸🇲 [San Marino](countries/sm.md) | – | – | 1 | 1 |
 | 🇷🇸 [Serbia](countries/rs.md) | – | 1 | – | 1 |
 | 🇸🇰 [Slovakia](countries/sk.md) | – | 3 | – | 3 |
@@ -78,17 +78,17 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇪🇸 [Spain](countries/es.md) | 5 | 8 | 3 | 16 |
 | 🇸🇪 [Sweden](countries/se.md) | 12 | 19 | 35 | 66 |
 | 🇨🇭 [Switzerland](countries/ch.md) | 32 | 72 | 13 | 117 |
-| 🇹🇷 [Türkiye](countries/tr.md) | – | 2 | – | 2 |
-| 🇺🇦 [Ukraine](countries/ua.md) | 5 | 1 | 1 | 7 |
+| 🇹🇷 [Türkiye](countries/tr.md) | – | 3 | – | 3 |
+| 🇺🇦 [Ukraine](countries/ua.md) | 5 | 2 | 1 | 8 |
 | 🇬🇧 [United Kingdom](countries/gb.md) | 28 | 57 | 32 | 117 |
 | 🇻🇦 Vatican City | – | – | – | – |
 | 🇪🇺 [European Union institutions](countries/eu.md) | – | 4 | – | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 3 | 13 |
-| **Total** | **227** | **484** | **213** | **924** |
+| **Total** | **228** | **488** | **213** | **929** |
 
 ## Public bug bounties with cash rewards
 
-195 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
+196 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -239,6 +239,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[SatoshiLabs](https://satoshilabs.com) - [Trezor](https://trezor.io)|🇨🇿 [Czechia](countries/cz.md)|[Policy](https://trezor.io/security)|<span title="Money">💰</span>|Rewards up to 100,000 USD for critical issues. The security.txt has no Expires field.<br>[security.txt](https://trezor.io/.well-known/security.txt)|
 |[SBB](https://www.sbb.ch)|🇨🇭 [Switzerland](countries/ch.md)|[Intigriti](https://www.intigriti.com/programs/sbb/sbbglobal/detail)<br>[security.txt](https://www.sbb.ch/.well-known/security.txt)|<span title="Money">💰</span>|–|
 |[Securitas](https://www.securitas.com)|🇸🇪 [Sweden](countries/se.md)|[Policy](https://www.securitas.com/sv/om-oss/ansvarsfull-redovisning/)|<span title="Money">💰</span>|Responsible disclosure program whose terms provide for possible rewards.|
+|[SelSup](https://selsup.ru)|🇷🇺 [Russia](countries/ru.md)|[Policy](https://selsup.ru/bug-bounty/)|<span title="Money">💰</span>|The published policy describes monetary rewards, and the company lists a Moscow registered address.|
 |[Seznam.cz](https://www.seznam.cz)|🇨🇿 [Czechia](countries/cz.md)|[Policy](https://www.seznam.cz/.well-known/security-policy.html)<br>[security.txt](https://seznam.cz/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Rewards for high or critical issues. The hall of fame lists rewards paid in CZK.|
 |[SIX Group](https://www.six-group.com)|🇨🇭 [Switzerland](countries/ch.md)|[HackerOne](https://hackerone.com/six-group)|<span title="Money">💰</span>|security.txt expired on 2025-12-31.|
 |[Social Deal](https://www.socialdeal.nl)|🇳🇱 [Netherlands](countries/nl.md)|[Intigriti](https://www.intigriti.com/programs/socialdeal/socialdeal/detail)|<span title="Money">💰</span>|–|

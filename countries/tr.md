@@ -4,7 +4,7 @@ Generated from [`programs/tr.yaml`](../programs/tr.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**3 named entries** · 2 active · 1 uncertain · 0 paused
+**4 named entries** · 3 active · 1 uncertain · 0 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -22,5 +22,6 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
+|[DiesWeb](https://diesweb.com.tr)|[Policy](https://diesweb.com.tr/sorumlu-aciklama-politikasi)|–|The Turkish policy publishes a reporting contact. The legal notice identifies the operator in Adana.|
 |[Mühlet](https://muhlet.com.tr)|[Policy](https://muhlet.com.tr/security/policy)|–|–|
 |[PONA Teknoloji](https://www.pona.com.tr)|[Policy](https://www.pona.com.tr/en/psirt/)|–|The product security team publishes coordinated disclosure instructions.|

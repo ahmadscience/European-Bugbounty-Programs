@@ -4,7 +4,7 @@ Generated from [`programs/pl.yaml`](../programs/pl.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**33 named entries** · 30 active · 3 uncertain · 0 paused
+**34 named entries** · 31 active · 3 uncertain · 0 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -41,6 +41,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Brainly](https://brainly.com) <span title="Uncertain status">⚠️</span>|[Policy](https://brainly.com/responsible-disclosure-program)<br>[security.txt](https://brainly.com/.well-known/security.txt)|–|The security.txt points to this policy, but the page blocks automated requests, so its terms are unverified.|
 |[CERT Polska](https://cert.pl)|[Policy](https://cert.pl/en/cvd/)<br>[security.txt](https://cert.pl/.well-known/security.txt)|–|National CVD coordinator. The policy also routes reports to CSIRT GOV and CSIRT MON where they are responsible.|
 |[InPost](https://inpost.pl)|[Policy](https://vdp.inpost.pl/p/Policy?lang=en-gb)<br>[security.txt](https://inpost.pl/.well-known/security.txt)|–|Self-hosted VDP portal. Reward terms could not be read, as the portal needs JavaScript.|
+|[Komputronik](https://www.komputronik.pl)|[Policy](https://www.komputronik.pl/bezpieczenstwo-produktow)|–|The Polish company publishes a dedicated form for reporting vulnerabilities.|
 |[Żabka Group](https://zabkagroup.com)|[Intigriti](https://app.intigriti.com/programs/zabkapolska/zabkagroup-vdp/detail)<br>[security.txt](https://zabka.pl/.well-known/security.txt)|–|–|
 
 ## Contact only

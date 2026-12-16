@@ -17,3 +17,12 @@
   type: bug-bounty
   program_url: https://bugbounty.standoff365.com/en-US/programs/vkontakte_vk
   rewards: [money]
+
+- name: SelSup
+  url: https://selsup.ru
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://selsup.ru/bug-bounty/
+  rewards: [money]
+  comment: The published policy describes monetary rewards, and the company lists a Moscow registered address.
