@@ -4,7 +4,7 @@ Generated from [`programs/fi.yaml`](../programs/fi.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**7 named entries** · 7 active · 0 uncertain · 0 paused
+**9 named entries** · 9 active · 0 uncertain · 0 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -27,4 +27,6 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Finnish Transport and Communications Agency](https://www.kyberturvallisuuskeskus.fi/en)|[Policy](https://www.kyberturvallisuuskeskus.fi/en/our-services/tilannekuva-ja-verkostojohtaminen/vulnerability-coordination)<br>[security.txt](https://www.kyberturvallisuuskeskus.fi/.well-known/security.txt)|–|National vulnerability coordination through NCSC-FI.|
 |[Logset](https://logset.fi)|[Policy](https://logset.fi/vulnerability-disclosure/)|–|The Finnish machinery manufacturer's disclosure policy names its product security team.|
 |[Nokia](https://www.nokia.com)|[Policy](https://www.nokia.com/we-are-nokia/security/products/cvd/)<br>[security.txt](https://www.nokia.com/.well-known/security.txt)|–|–|
+|[Qt Group](https://www.qt.io)|[Policy](https://www.qt.io/terms-conditions/coordinated-vulnerability-disclosure-policy-2026-09)|–|The Finnish software company publishes coordinated reporting and handling instructions.<br>[Qt vulnerability management](https://www.qt.io/cyber-resilience-act/vulnerability-management)|
 |[TP Silva](https://tpsilva.fi)|[Policy](https://tpsilva.fi/fi/tuoteturvallisuuden-koordinoitu-haavoittuvuuksien-paljastamista-koskeva-kaytanto/)|–|The Finnish policy gives a direct reporting address for product and related service vulnerabilities.|
+|[Vaadin](https://vaadin.com)|[Policy](https://vaadin.com/security)|–|Vaadin's official security page publishes its product and service vulnerability reporting channel.<br>[CVE Program partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/Vaadin)|
