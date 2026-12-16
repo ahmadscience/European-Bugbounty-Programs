@@ -136,7 +136,13 @@ Searches used terms for vulnerability reporting and coordinated disclosure in th
 ### Additional local-language policies
 
 - Austria: The [National Bank's signed contact file](https://www.oenb.at/.well-known/security.txt) led to its [current German disclosure policy](https://www.oenb.at/serviceportal/responsible-disclosure). [Erste Bank und Sparkasse](https://www.sparkasse.at/sicherheitscenter/melden-von-sicherheitsluecken-und-schwachstellen) publishes a German vulnerability reporting page for the Austrian banking network.
-- Estonia: [Tehisabiline](https://tehisabiline.ee/avalikustamine/) publishes coordinated disclosure instructions and names its Estonian legal entity in its [company facts](https://tehisabiline.ee/ai_info/). Aqqo's Polish and Estonian language availability did not determine its location. Its contact page names a Dutch operator.
+- Estonia: [Tehisabiline](https://tehisabiline.ee/avalikustamine/) publishes coordinated disclosure instructions and names its Estonian legal entity in its [company facts](https://tehisabiline.ee/ai_info/). Aqqo's Estonian contact page names a Dutch operator.
 - Armenia: [BookMap Services](https://bookmap.am/security-policy) publishes vulnerability reporting instructions in Armenian. Its [terms](https://bookmap.am/en/terms) identify Armenia as its governing jurisdiction, and it presents itself as an Armenian service based in Yerevan.
 - Bulgaria: The [Actio security page](https://actio.bg/security) gives a reporting channel. Its [terms](https://actio.bg/terms) identify KarlovoTech EOOD in Plovdiv as the operator.
 - Lithuania: The [Klaipėda State Seaport Authority's disclosure page](https://portofklaipeda.lt/pranesti-apie-spraga/) was readable through web search and described its reporting form. The site returned HTTP 403 on direct checks, so its status is recorded as unknown.
+
+### Bosnian and Montenegrin reporting contacts
+
+- Bosnia and Herzegovina: The [Doma.ba security page](https://doma.ba/en/security) asks readers to report security flaws. Its [terms](https://doma.ba/en/terms) identify ASKEM d.o.o. Sarajevo. XPay has a localised reporting policy, but it names a UAE operator.
+- Montenegro: [Vidjovo's terms](https://vidjovo.me/terms) and [valid contact file](https://vidjovo.me/.well-known/security.txt) publish a security reporting address. The terms and [privacy policy](https://vidjovo.me/privacy) identify the service as Montenegrin.
+- Serbia: The Cyrillic search found a reporting policy for a Belgrade personal portfolio. No organisational or service program was established from that lead.
