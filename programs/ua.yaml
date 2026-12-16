@@ -147,3 +147,13 @@
   rewards: []
   security_txt: https://vkksu.gov.ua/.well-known/security.txt
   comment: The security.txt has no Expires field and its policy link returns 404.
+
+- name: Sterling
+  url: https://sterling.ua
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://sterling.ua/security/
+  security_txt: https://sterling.ua/.well-known/security.txt
+  rewards: []
+  comment: The Kyiv cybersecurity company maintains its own vulnerability disclosure page.

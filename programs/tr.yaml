@@ -26,3 +26,12 @@
   program_url: https://www.pona.com.tr/en/psirt/
   rewards: []
   comment: The product security team publishes coordinated disclosure instructions.
+
+- name: DiesWeb
+  url: https://diesweb.com.tr
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://diesweb.com.tr/sorumlu-aciklama-politikasi
+  rewards: []
+  comment: The Turkish policy publishes a reporting contact. The legal notice identifies the operator in Adana.

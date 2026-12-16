@@ -984,3 +984,14 @@
   program_url: https://www.uio.no/tjenester/it/adm-app/nettskjema/mer-om/informasjonssikkerhet/responsible-disclosure.html
   rewards: []
   comment: Separate policy for Nettskjema. No bounty program.
+
+- name: Gadder
+  url: https://gadder.no
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://gadder.no/sikkerhet
+  security_txt: https://gadder.no/.well-known/security.txt
+  rewards: []
+  comment: The Norwegian policy provides a reporting address, and the privacy notice identifies Gadder AS in
+    Kristiansand.

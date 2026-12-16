@@ -4,7 +4,7 @@ Generated from [`programs/ua.yaml`](../programs/ua.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**14 named entries** · 7 active · 4 uncertain · 1 paused · 2 closed
+**15 named entries** · 8 active · 4 uncertain · 1 paused · 2 closed
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -39,6 +39,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |---|---|---|---|
 |[MacPaw](https://macpaw.com)|[Policy](https://macpaw.com/legal/vulnerability-disclosure-policy)<br>[security.txt](https://macpaw.com/.well-known/security.txt)|–|–|
 |[Rozetka](https://rozetka.com.ua) <span title="Uncertain status">⚠️</span>|[Policy](https://rozetka.com.ua/vulnerability-disclosure-policy.md)|–|Known only from a search snippet of its own domain; the site blocked automated fetches.|
+|[Sterling](https://sterling.ua)|[Policy](https://sterling.ua/security/)<br>[security.txt](https://sterling.ua/.well-known/security.txt)|–|The Kyiv cybersecurity company maintains its own vulnerability disclosure page.|
 
 ## Contact only
 
