@@ -37,7 +37,7 @@ The [European coverage pass](docs/research-logs/coverage-2026-12.md) and [follow
 
 ## Known limitations
 
-- **Link health.** The [baseline link report](https://github.com/ahmadscience/European-Bugbounty-Programs/actions/runs/49672762065) recorded zero dead URLs and flagged 107 security.txt files. Direct requests validated 15. The [single-entry follow-up](docs/research-logs/undercovered-2026-12.md#second-pass-on-the-single-entry-jurisdictions) records the confirmed policy replacements.
+- **Link health.** The [baseline link check](https://github.com/ahmadscience/European-Bugbounty-Programs/actions/runs/49761139835) recorded zero dead URLs and flagged 105 security.txt files. Direct rechecks validated 15. The [six-jurisdiction follow-up](docs/research-logs/undercovered-2026-12.md#targeted-follow-up--vatican-city-belarus-kosovo-monaco-san-marino-and-serbia) records the source checks and remaining publisher issues.
 - **Bot protection.** Many large organizations return 403 to automated requests. Their entries are `status: unknown`, or were left out and noted in the logs.
 - **Rewards.** `money` was set only when the platform data or policy shows a payout. Gift cards count as money; T-shirts count as `swag`.
 - **Country of filing** is the headquarters of the entity running the program. Borderline cases (Airbus, Stellantis, groups with Dutch holding companies) are explained in the logs.

@@ -8,4 +8,5 @@
   security_txt: https://govcert.rks-gov.net/.well-known/security.txt
   program_url: https://govcert.rks-gov.net/.well-known/security.txt
   rewards: []
-  source: https://govcert.rks-gov.net/.well-known/security.txt
+  source: https://govcert.rks-gov.net/contact.php
+  source_name: GovCERT contact and encryption details

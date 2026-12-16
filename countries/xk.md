@@ -14,4 +14,4 @@ Only a reporting channel is documented, such as a `security.txt`.
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
-|[GovCERT Kosovo](https://govcert.rks-gov.net)|[Contact](https://govcert.rks-gov.net/.well-known/security.txt)|–|–|
+|[GovCERT Kosovo](https://govcert.rks-gov.net)|[Contact](https://govcert.rks-gov.net/.well-known/security.txt)|–|[GovCERT contact and encryption details](https://govcert.rks-gov.net/contact.php)|
