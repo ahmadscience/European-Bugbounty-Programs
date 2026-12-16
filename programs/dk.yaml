@@ -100,7 +100,6 @@
   type: rdp
   program_url: https://tryg.com/en/responsible-disclosure/
   rewards: []
-  security_txt: https://tryg.dk/.well-known/security.txt
 
 - name: Aarhus University
   url: https://au.dk

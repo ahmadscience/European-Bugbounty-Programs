@@ -18,3 +18,13 @@
   program_url: https://www.cyberguardian.bg/security
   rewards: []
   comment: The declaration of conformity identifies the Sofia-based operator.
+
+- name: Geovision BG
+  url: https://www.geovision.bg
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.geovision.bg/bg/main/security-policy
+  security_txt: https://www.geovision.bg/.well-known/security.txt
+  rewards: [hall-of-fame]
+  comment: Offers optional public recognition. Its terms identify the company's headquarters in Veliko Tarnovo.

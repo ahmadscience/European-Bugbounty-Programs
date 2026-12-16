@@ -23,7 +23,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Pleo](https://www.pleo.io)|[Policy](https://www.pleo.io/en/vulnerability-disclosure-policy)<br>[security.txt](https://www.pleo.io/.well-known/security.txt)|–|–|
 |[Punktum dk](https://punktum.dk)|[Policy](https://punktum.dk/en/societal-responsibility/a-secure-dk/security-in-punktum-dk/responsible-disclosure-of-security-vulnerabilities)<br>[security.txt](https://punktum.dk/.well-known/security.txt)|–|Registry for the .dk domain, formerly DK Hostmaster.|
 |[Saxo Bank](https://www.home.saxo)|[Policy](https://www.home.saxo/legal/vulnerability-disclosure-policy/vulnerability-disclosure-policy)<br>[security.txt](https://www.home.saxo/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|–|
-|[Tryg](https://tryg.com)|[Policy](https://tryg.com/en/responsible-disclosure/)<br>[security.txt](https://tryg.dk/.well-known/security.txt)|–|–|
+|[Tryg](https://tryg.com)|[Policy](https://tryg.com/en/responsible-disclosure/)|–|–|
 |[Ørsted](https://orsted.com) <span title="Uncertain status">⚠️</span>|[Policy](https://orsted.com/.well-known/vulnerability-disclosure-policy.html)|–|Policy found via search on orsted.com, but the page blocked automated access in December 2026.|
 
 ## Contact only
