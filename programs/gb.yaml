@@ -926,7 +926,6 @@
   type: vdp
   program_url: https://www.nationalarchives.gov.uk/.well-known/disclosure-policy.txt
   rewards: []
-  security_txt: https://www.nationalarchives.gov.uk/.well-known/security.txt
 
 - name: The Plugin People
   url: https://www.thepluginpeople.com

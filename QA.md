@@ -1,6 +1,6 @@
 # Data review and handoff · 2026-12-16
 
-**Status: first pass, incomplete.** New here? Read [AGENTS.md](AGENTS.md) first. 1005 entries in 57 validated data files. The first coverage pass reviewed every country and territory in the directory. Vatican City remains the only jurisdiction without a verified reporting channel. A dash in the README's country table means no active entry is listed.
+**Status: first pass, incomplete.** New here? Read [AGENTS.md](AGENTS.md) first. 1006 entries in 57 validated data files. The first coverage pass reviewed every country and territory in the directory. Vatican City remains the only jurisdiction without a verified reporting channel. A dash in the README's country table means no active entry is listed.
 
 ## How this edition was built
 
@@ -30,14 +30,14 @@
 | [Germany](docs/research-logs/de.md) | de (15) | First pass. Additional platform programs, sector coverage and broader `security.txt` discovery are still open. |
 | [Nordics and Baltics](docs/research-logs/nordic-baltic.md) | dk (30), se (73), fi (4), is (3), fo (4), ee (4), lv (3), lt (3) | Sector coverage in the new countries and the Swedish `security.txt` sweep. |
 | [Southern Europe](docs/research-logs/south.md) | es (19), pt (8), it (3), mt (5), sm (1), gr (3), cy (3) | **va**. Further Italy, Malta, Greece, Cyprus and San Marino sources. |
-| [Central and Eastern Europe](docs/research-logs/cee.md) | pl (33), cz (29), sk (3), si (2), hr (3), ro (4), bg (2), hu (2) | Sector coverage in the new countries. |
+| [Central and Eastern Europe](docs/research-logs/cee.md) | pl (33), cz (29), sk (3), si (2), hr (3), ro (4), bg (3), hu (2) | Sector coverage in the new countries. |
 | [East, Balkans, transcontinental](docs/research-logs/east.md) | ua (14), md (3), by (1), ru (2), rs (1), ba (1), me (1), mk (3), al (2), xk (1), tr (3), ge (2), am (3), az (3), kz (2) | Further reporting sources and platform coverage. |
 
 The [European coverage pass](docs/research-logs/coverage-2026-12.md) and [follow-up](docs/research-logs/follow-up-2026-12.md) record earlier source checks. The [undercovered country review](docs/research-logs/undercovered-2026-12.md) covers the latest pass through all jurisdictions that started with three or fewer active entries.
 
 ## Known limitations
 
-- **Link health.** The [16 December baseline CI run](https://github.com/ahmadscience/European-Bugbounty-Programs/actions/runs/49669470927) recorded zero dead links and flagged 110 security.txt files. Direct requests validated 16 of them. The [follow-up log](docs/research-logs/undercovered-2026-12.md#securitytxt-follow-up) records the verified repairs and publisher-side issues.
+- **Link health.** The [baseline link report](https://github.com/ahmadscience/European-Bugbounty-Programs/actions/runs/49672762065) recorded zero dead URLs and flagged 107 security.txt files. Direct requests validated 15. The [single-entry follow-up](docs/research-logs/undercovered-2026-12.md#second-pass-on-the-single-entry-jurisdictions) records the confirmed policy replacements.
 - **Bot protection.** Many large organizations return 403 to automated requests. Their entries are `status: unknown`, or were left out and noted in the logs.
 - **Rewards.** `money` was set only when the platform data or policy shows a payout. Gift cards count as money; T-shirts count as `swag`.
 - **Country of filing** is the headquarters of the entity running the program. Borderline cases (Airbus, Stellantis, groups with Dutch holding companies) are explained in the logs.
