@@ -4,7 +4,7 @@ Generated from [`programs/fr.yaml`](../programs/fr.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**105 named entries** · 97 active · 8 uncertain · 0 paused
+**106 named entries** · 98 active · 8 uncertain · 0 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -67,6 +67,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Carrefour](https://www.carrefour.com)|[Policy](https://www.carrefour.com/disclosure)<br>[security.txt](https://www.carrefour.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|–|
 |[CHU de Lyon](https://www.chu-lyon.fr)|[Policy](https://www.chu-lyon.fr/security-policy.html)|–|Hospices Civils de Lyon. The security.txt expired on 2026-09-01, the policy page is still online.|
 |[Colas](https://www.colas.com)|[YesWeHack](https://vdp.colas.com)|–|–|
+|[CyberHealth](https://cyberhealth.fr)|[Policy](https://cyberhealth.fr/securite)<br>[security.txt](https://cyberhealth.fr/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The Paris cybersecurity business offers optional public acknowledgement.|
 |[Danone](https://www.danone.com)|[YesWeHack](https://vdp.danone.com/)<br>[security.txt](https://www.danone.com/.well-known/security.txt)|–|–|
 |[Decathlon](https://www.decathlon.com)|[YesWeHack](https://vdp.decathlon.net)<br>[security.txt](https://www.decathlon.fr/.well-known/security.txt)|–|Covers connected sport products and European e-commerce sites.|
 |[Deezer](https://www.deezer.com)|[YesWeHack](https://vdp.deezer.com/)|–|The security.txt expired on 2023-07-30 and still names a YesWeHack bounty that is no longer public.|
@@ -150,6 +151,7 @@ These programs may credit researchers publicly. Terms vary.
 - [BoursoBank](https://yeswehack.com/programs/boursobank-bug-bounty-program)
 - [Bouygues Telecom](https://app.yogosha.com/cvd/bouygues-telecom/PkK9PX6Iia0Ts5ya8A5dl)
 - [Carrefour](https://www.carrefour.com/disclosure)
+- [CyberHealth](https://cyberhealth.fr/securite)
 - [Decathlon](https://yeswehack.com/programs/decathlon)
 - [Doctolib](https://yeswehack.com/programs/doctolib-public-bug-bounty-program)
 - [Gandi](https://www.gandi.net/fr/security-acknowledgements)

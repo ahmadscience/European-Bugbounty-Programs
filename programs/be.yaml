@@ -746,3 +746,13 @@
   type: vdp
   program_url: https://www.intigriti.com/programs/waterlink/water-linkvdp/detail
   rewards: []
+
+- name: DIJIWEB
+  url: https://www.dijiweb.be
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.dijiweb.be/nl/responsible-disclosure
+  rewards: []
+  comment: The Dutch-language policy gives reporting instructions, and the privacy notice identifies the company
+    in Diksmuide.

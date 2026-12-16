@@ -18,7 +18,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**1026 named entries** in 55 countries · 920 active · 228 bug bounties · 479 disclosure policies · 213 contact only · Last updated 2026-12-16
+**1031 named entries** in 55 countries · 924 active · 227 bug bounties · 484 disclosure policies · 213 contact only · Last updated 2026-12-16
 
 ## Countries
 
@@ -32,9 +32,9 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇦🇹 [Austria](countries/at.md) | 1 | 3 | – | 4 |
 | 🇦🇿 [Azerbaijan](countries/az.md) | 1 | 1 | – | 2 |
 | 🇧🇾 [Belarus](countries/by.md) | – | – | 1 | 1 |
-| 🇧🇪 [Belgium](countries/be.md) | 36 | 25 | 3 | 64 |
+| 🇧🇪 [Belgium](countries/be.md) | 36 | 26 | 3 | 65 |
 | 🇧🇦 [Bosnia and Herzegovina](countries/ba.md) | – | 1 | 1 | 2 |
-| 🇧🇬 [Bulgaria](countries/bg.md) | – | 3 | – | 3 |
+| 🇧🇬 [Bulgaria](countries/bg.md) | – | 4 | – | 4 |
 | 🇭🇷 [Croatia](countries/hr.md) | – | 3 | – | 3 |
 | 🇨🇾 [Cyprus](countries/cy.md) | 1 | 3 | – | 4 |
 | 🇨🇿 [Czechia](countries/cz.md) | 8 | 6 | 15 | 29 |
@@ -42,9 +42,9 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇪🇪 [Estonia](countries/ee.md) | 1 | 4 | – | 5 |
 | 🇫🇴 [Faroe Islands](countries/fo.md) | – | 1 | 3 | 4 |
 | 🇫🇮 [Finland](countries/fi.md) | 1 | 3 | – | 4 |
-| 🇫🇷 [France](countries/fr.md) | 25 | 42 | 30 | 97 |
+| 🇫🇷 [France](countries/fr.md) | 25 | 43 | 30 | 98 |
 | 🇬🇪 [Georgia](countries/ge.md) | – | 3 | – | 3 |
-| 🇩🇪 [Germany](countries/de.md) | 4 | 6 | 1 | 11 |
+| 🇩🇪 [Germany](countries/de.md) | 4 | 7 | 1 | 12 |
 | 🇬🇮 [Gibraltar](countries/gi.md) | – | 2 | – | 2 |
 | 🇬🇷 [Greece](countries/gr.md) | – | 3 | – | 3 |
 | 🇬🇬 [Guernsey](countries/gg.md) | – | 1 | 1 | 2 |
@@ -75,16 +75,16 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇷🇸 [Serbia](countries/rs.md) | – | 1 | – | 1 |
 | 🇸🇰 [Slovakia](countries/sk.md) | – | 3 | – | 3 |
 | 🇸🇮 [Slovenia](countries/si.md) | – | 2 | – | 2 |
-| 🇪🇸 [Spain](countries/es.md) | 5 | 7 | 3 | 15 |
+| 🇪🇸 [Spain](countries/es.md) | 5 | 8 | 3 | 16 |
 | 🇸🇪 [Sweden](countries/se.md) | 12 | 19 | 35 | 66 |
 | 🇨🇭 [Switzerland](countries/ch.md) | 32 | 72 | 13 | 117 |
 | 🇹🇷 [Türkiye](countries/tr.md) | – | 2 | – | 2 |
 | 🇺🇦 [Ukraine](countries/ua.md) | 5 | 1 | 1 | 7 |
-| 🇬🇧 [United Kingdom](countries/gb.md) | 29 | 57 | 32 | 118 |
+| 🇬🇧 [United Kingdom](countries/gb.md) | 28 | 57 | 32 | 117 |
 | 🇻🇦 Vatican City | – | – | – | – |
 | 🇪🇺 [European Union institutions](countries/eu.md) | – | 4 | – | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 3 | 13 |
-| **Total** | **228** | **479** | **213** | **920** |
+| **Total** | **227** | **484** | **213** | **924** |
 
 ## Public bug bounties with cash rewards
 

@@ -38,3 +38,13 @@
   program_url: https://actio.bg/security
   rewards: []
   comment: The terms identify KarlovoTech EOOD in Plovdiv as the operator.
+
+- name: AI Fortis
+  url: https://aifortis.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://aifortis.com/sq/zbulimi-pergjegjshem/
+  rewards: [hall-of-fame]
+  comment: The Albanian-language policy offers public credit. The imprint identifies the Bulgarian company
+    in Sofia.

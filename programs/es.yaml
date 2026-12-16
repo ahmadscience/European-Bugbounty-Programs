@@ -184,3 +184,13 @@
   program_url: https://wallbox.com/.well-known/security-policy.html
   rewards: [money]
   security_txt: https://wallbox.com/.well-known/security.txt
+
+- name: ERPiA
+  url: https://erpia.es
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://erpia.es/seguridad
+  rewards: []
+  comment: The invoice software publishes a security reporting address. The legal notice identifies its operator
+    in Granada.

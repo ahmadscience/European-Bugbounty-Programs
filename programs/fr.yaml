@@ -972,3 +972,13 @@
   program_url: https://yeswehack.com/programs/zecible-public-bug-bounty-program
   rewards: [money, hall-of-fame]
   security_txt: https://zecible.fr/.well-known/security.txt
+
+- name: CyberHealth
+  url: https://cyberhealth.fr
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://cyberhealth.fr/securite
+  security_txt: https://cyberhealth.fr/.well-known/security.txt
+  rewards: [hall-of-fame]
+  comment: The Paris cybersecurity business offers optional public acknowledgement.

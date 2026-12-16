@@ -4,7 +4,7 @@ Generated from [`programs/gb.yaml`](../programs/gb.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**121 named entries** · 118 active · 3 uncertain · 0 paused
+**121 named entries** · 117 active · 3 uncertain · 1 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -30,6 +30,7 @@ Active programs with cash rewards · **27**
 |[Kape Technologies](https://www.kape.com) - [ExpressVPN](https://www.expressvpn.com)|[YesWeHack](https://yeswehack.com/programs/expressvpn-bug-bounty-program)<br>[security.txt](https://www.expressvpn.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Kape states it is headquartered in London; YesWeHack lists the program country as the Isle of Man.|
 |[Kape Technologies](https://www.kape.com) - [Private Internet Access](https://www.privateinternetaccess.com)|[YesWeHack](https://yeswehack.com/programs/private-internet-access-bug-bounty-program)<br>[security.txt](https://www.privateinternetaccess.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Kape states it is headquartered in London; YesWeHack lists the program country as the Isle of Man.|
 |[Moneybox](https://www.moneyboxapp.com)|[YesWeHack](https://yeswehack.com/programs/moneybox-bug-bounty)<br>[security.txt](https://moneyboxapp.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|–|
+|[Monzo](https://monzo.com) <span title="Paused">⏸️</span>|[Intigriti](https://app.intigriti.com/programs/monzobank/monzopublicbugbountyprogram/detail)<br>[security.txt](https://monzo.com/.well-known/security.txt)|<span title="Money">💰</span>|Intigriti lists the public programme as suspended. The bank's file still publishes its security email and encryption keys.<br>[Intigriti public programme announcement](https://www.intigriti.com/blog/customer-stories/monzo-launches-public-bug-bounty-program-to-strengthen-digital-security)|
 |[Paddle](https://www.paddle.com)|[YesWeHack](https://yeswehack.com/programs/paddle-com-public-bug-bounty-program)<br>[security.txt](https://www.paddle.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|–|
 |[PortSwigger](https://portswigger.net)|[HackerOne](https://hackerone.com/portswigger)|<span title="Money">💰</span>|–|
 |[Rapyd](https://www.rapyd.net)|[Bugcrowd](https://bugcrowd.com/engagements/rapyd)|<span title="Money">💰</span>|–|
@@ -50,7 +51,6 @@ Participation requires an invitation from the organization or the platform.
 |---|---|---|---|
 |[Mollie](https://www.mollie.com) - [GoCardless](https://gocardless.com)|HackerOne<br>[security.txt](https://www.gocardless.com/.well-known/security.txt)|Unspecified|GoCardless invites reporters to its HackerOne bug bounty program. Reward terms are not public.<br>[GoCardless](https://gocardless.com/faq/merchants/security/)|
 |[MONY Group](https://www.monygroup.com) <span title="Uncertain status">⚠️</span>|Bugcrowd|Unspecified|The security.txt pointed to private Bugcrowd engagements for MoneySuperMarket and MoneySavingExpert but expired in May 2026.<br>[security.txt](https://www.moneysupermarket.com/.well-known/security.txt)|
-|[Monzo](https://monzo.com)|Intigriti<br>[security.txt](https://monzo.com/.well-known/security.txt)|Unspecified|The security.txt points to an Intigriti bug bounty program that is not in the public program list. Reward terms are not public.|
 
 ## Disclosure policies
 
