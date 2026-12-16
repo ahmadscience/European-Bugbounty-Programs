@@ -118,7 +118,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Bpifrance](https://www.bpifrance.fr)|[security.txt](https://www.bpifrance.fr/.well-known/security.txt)|–|–|
 |[Clever Cloud](https://www.clever.cloud)|[security.txt](https://clever.cloud/.well-known/security.txt)|–|–|
 |[Criteo](https://www.criteo.com)|[security.txt](https://criteo.com/.well-known/security.txt)|–|–|
-|[Crédit Mutuel Arkéa](https://www.cm-arkea.com)|[security.txt](https://www.cm-arkea.com/.well-known/security.txt)|–|security.txt points to the Arkéa CERT; Fortuneo serves the same contact.|
+|[Crédit Mutuel Arkéa](https://www.cm-arkea.com)|[Contact](https://cert.arkea.com/#contact)|–|The group CERT publishes its contact and encryption details. Fortuneo directs security reports to the same team.|
 |[Cultura](https://www.cultura.com)|[security.txt](https://www.cultura.com/.well-known/security.txt)|–|–|
 |[Dailymotion](https://www.dailymotion.com)|[security.txt](https://www.dailymotion.com/.well-known/security.txt)|–|security.txt links a disclosure policy on the help center, which blocks automated requests.|
 |[Gameloft](https://www.gameloft.com)|[security.txt](https://www.gameloft.com/.well-known/security.txt)|–|–|
