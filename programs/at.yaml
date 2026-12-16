@@ -18,3 +18,21 @@
   program_url: https://www.bitpanda.com/en/legal/bug-bounty
   rewards: [money]
   comment: The policy describes eligibility for payments in bitcoin.
+
+- name: Oesterreichische Nationalbank
+  url: https://www.oenb.at
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.oenb.at/serviceportal/responsible-disclosure
+  security_txt: https://www.oenb.at/.well-known/security.txt
+  rewards: []
+  comment: The bank's signed contact file links its current disclosure policy.
+- name: Erste Bank und Sparkasse
+  url: https://www.sparkasse.at/erstebank/privatkunden
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.sparkasse.at/sicherheitscenter/melden-von-sicherheitsluecken-und-schwachstellen
+  rewards: []
+  comment: The Austrian banking network publishes a dedicated vulnerability reporting address.

@@ -39,3 +39,12 @@
   program_url: https://kuulu.ee/en/security
   rewards: [hall-of-fame]
   comment: The policy offers optional public credit.
+
+- name: Tehisabiline
+  url: https://tehisabiline.ee
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://tehisabiline.ee/avalikustamine/
+  rewards: [hall-of-fame]
+  comment: The Estonian operator offers optional public credit.

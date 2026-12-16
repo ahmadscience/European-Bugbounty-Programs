@@ -4,7 +4,7 @@ Generated from [`programs/lt.yaml`](../programs/lt.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**3 named entries** · 2 active · 1 uncertain · 0 paused
+**4 named entries** · 2 active · 2 uncertain · 0 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -23,4 +23,5 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
+|[Klaipėda State Seaport Authority](https://portofklaipeda.lt) <span title="Uncertain status">⚠️</span>|[Policy](https://portofklaipeda.lt/pranesti-apie-spraga/)|–|The port's indexed first-party policy includes a reporting form. Direct automated requests returned HTTP 403.|
 |[National Cyber Security Centre Lithuania](https://www.nksc.lt) <span title="Uncertain status">⚠️</span>|[Policy](https://www.nksc.lt/pranesti-spraga.html)|–|The primary source was readable through web search, but the direct automated check was blocked.|
