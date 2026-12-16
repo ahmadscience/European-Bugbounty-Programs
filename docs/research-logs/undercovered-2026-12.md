@@ -187,3 +187,7 @@ The targeted pass combined Italian, Russian, Albanian, French and Serbian search
 - Serbia: The [RNIDS disclosure policy](https://www.rnids.rs/en/security-policy) remained reachable. Its separate machine-readable file reports an expiration of 1 January 2026. The listed policy remains the verified route. The [national CERT form](https://www.cert.rs/en/prijava.html) covers incidents and near misses. The Svikablovi policy directs security reports to its Dutch operator, Allekabels B.V.
 
 The [baseline link check](https://github.com/ahmadscience/European-Bugbounty-Programs/actions/runs/49761139835) recorded zero dead URLs and flagged 105 security.txt files. Direct rechecks validated 15, including the Swiss NCSC file after a hostname variant redirected to the existing listed address. No valid replacement URL was verified for the other 90.
+
+### Follow-up to the targeted link check
+
+The [targeted milestone link job](https://github.com/ahmadscience/European-Bugbounty-Programs/actions/runs/49768472413) could not retrieve Cyberunity's contact file after a TLS alert. Both addresses worked on direct recheck. The [bare-host file](https://cyberunity.io/.well-known/security.txt) explicitly declares that address as canonical and passed a direct check. The catalogue now uses it. Eleven of the 13 newly flagged file results validated directly. ClearBank still published no expiration field, and no current group-wide replacement was verified for Thales.
