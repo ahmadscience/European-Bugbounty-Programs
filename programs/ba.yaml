@@ -8,3 +8,14 @@
   program_url: https://www.syncode.ba/security
   rewards: []
   security_txt: https://www.syncode.ba/.well-known/security.txt
+
+- name: ASKEM
+  unit: Doma.ba
+  url: https://doma.ba
+  platform: none
+  visibility: public
+  type: contact-only
+  program_url: https://doma.ba/en/security
+  rewards: []
+  comment: The security page asks readers to report flaws. The terms identify ASKEM d.o.o. Sarajevo as the
+    operator.

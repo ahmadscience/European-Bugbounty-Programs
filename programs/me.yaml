@@ -9,3 +9,13 @@
   rewards: []
   security_txt: https://abiis.me/.well-known/security.txt
   comment: The Cybersecurity Association of Montenegro accepts vulnerability reports concerning its own website.
+
+- name: Vidjovo
+  url: https://vidjovo.me
+  platform: none
+  visibility: public
+  type: contact-only
+  program_url: https://vidjovo.me/terms
+  security_txt: https://vidjovo.me/.well-known/security.txt
+  rewards: []
+  comment: The Montenegrin platform's terms direct readers to report security flaws through its security address.
