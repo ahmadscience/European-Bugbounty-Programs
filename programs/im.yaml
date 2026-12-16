@@ -7,3 +7,13 @@
   type: vdp
   program_url: https://www.red5.im/vulnerability-disclosure-policy
   rewards: []
+
+- name: ConnexOS Solutions
+  url: https://www.connexos.com
+  platform: none
+  visibility: public
+  type: contact-only
+  program_url: https://www.connexos.com/about
+  security_txt: https://connexos.com/.well-known/security.txt
+  rewards: []
+  comment: The company identifies its Isle of Man registered office and publishes a direct security contact.

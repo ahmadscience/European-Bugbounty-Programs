@@ -17,3 +17,12 @@
   security_txt: https://payprobe.io/.well-known/security.txt
   rewards: []
   comment: The company identifies Tbilisi as its headquarters.
+
+- name: ProAuto
+  url: https://proauto.ge
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://proauto.ge/en/security
+  rewards: []
+  comment: The security policy identifies the Tbilisi address and publishes an email reporting route.

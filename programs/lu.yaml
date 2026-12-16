@@ -28,3 +28,14 @@
   rewards: []
   security_txt: https://www.post.lu/.well-known/security.txt
   comment: The published file directs security reports to the DEEP CSIRT.
+
+- name: Emily Schmit Solutions
+  unit: Otem
+  url: https://otem.lu
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://otem.lu/security/
+  security_txt: https://otem.lu/.well-known/security.txt
+  rewards: []
+  comment: The Luxembourg operator publishes coordinated reporting instructions and a canonical contact file.
