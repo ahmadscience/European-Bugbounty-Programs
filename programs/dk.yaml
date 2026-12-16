@@ -268,3 +268,20 @@
   rewards: []
   security_txt: https://www.vestas.com/.well-known/security.txt
   comment: security.txt has no Expires field.
+
+- name: METRO THERM
+  url: https://www.metrotherm.dk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.metrotherm.dk/om-metro-therm/cybersikkerhed
+  rewards: []
+  comment: The Danish heating equipment provider publishes a confidential reporting channel.
+- name: Enkl Sound
+  url: https://enklsound.dk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://enklsound.dk/pages/product-security
+  rewards: []
+  comment: The Copenhagen manufacturer accepts reports for its connected products and online services.

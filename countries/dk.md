@@ -4,7 +4,7 @@ Generated from [`programs/dk.yaml`](../programs/dk.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**30 named entries** · 25 active · 5 uncertain · 0 paused
+**32 named entries** · 27 active · 5 uncertain · 0 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -16,8 +16,10 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |---|---|---|---|
 |[Danske Bank](https://danskebank.com)|[Policy](https://danskebank.com/responsible-disclosure)|–|No monetary rewards, discounts or other compensation.|
 |[DFDS](https://www.dfds.com)|[Policy](https://www.dfds.com/en/legal/responsible-disclosure-policy)|–|No monetary rewards.|
+|[Enkl Sound](https://enklsound.dk)|[Policy](https://enklsound.dk/pages/product-security)|–|The Copenhagen manufacturer accepts reports for its connected products and online services.|
 |[IT University of Copenhagen](https://www.itu.dk)|[Policy](https://www.itu.dk/.well-known/security-policy.txt)|–|No bug bounty.|
 |[LEGO](https://www.lego.com) <span title="Uncertain status">⚠️</span>|[Policy](https://www.lego.com/en-us/legal/notices-and-policies/responsible-disclosure-policy)|–|Policy found via search on lego.com, but the page blocked automated access in December 2026.|
+|[METRO THERM](https://www.metrotherm.dk)|[Policy](https://www.metrotherm.dk/om-metro-therm/cybersikkerhed)|–|The Danish heating equipment provider publishes a confidential reporting channel.|
 |[Netcompany](https://www.netcompany.com)|[Policy](https://www.netcompany.com/responsible-disclosure)<br>[security.txt](https://netcompany.com/.well-known/security.txt)|–|No bug bounty or hall of fame.|
 |[Novo Nordisk](https://www.novonordisk.com)|[Policy](https://www.novonordisk.com/contact-us/report-a-security-vulnerability.html)|–|–|
 |[Pleo](https://www.pleo.io)|[Policy](https://www.pleo.io/en/vulnerability-disclosure-policy)<br>[security.txt](https://www.pleo.io/.well-known/security.txt)|–|–|
