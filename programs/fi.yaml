@@ -61,3 +61,24 @@
   program_url: https://tpsilva.fi/fi/tuoteturvallisuuden-koordinoitu-haavoittuvuuksien-paljastamista-koskeva-kaytanto/
   rewards: []
   comment: The Finnish policy gives a direct reporting address for product and related service vulnerabilities.
+
+- name: Vaadin
+  url: https://vaadin.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://vaadin.com/security
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/Vaadin
+  source_name: CVE Program partner record
+  rewards: []
+  comment: Vaadin's official security page publishes its product and service vulnerability reporting channel.
+- name: Qt Group
+  url: https://www.qt.io
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.qt.io/terms-conditions/coordinated-vulnerability-disclosure-policy-2026-09
+  source: https://www.qt.io/cyber-resilience-act/vulnerability-management
+  source_name: Qt vulnerability management
+  rewards: []
+  comment: The Finnish software company publishes coordinated reporting and handling instructions.
