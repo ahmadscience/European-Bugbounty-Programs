@@ -26,3 +26,14 @@
   program_url: https://glplaw.gr/vulnerability-disclosure-policy/
   rewards: []
   comment: The policy was readable through web search. The direct automated check returned a gateway error.
+
+- name: Design Chama
+  url: https://www.chama.gr
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.chama.gr/security
+  security_txt: https://www.chama.gr/.well-known/security.txt
+  rewards: []
+  comment: The policy publishes a dedicated reporting address. The legal notice identifies the operator in
+    Keratea.
