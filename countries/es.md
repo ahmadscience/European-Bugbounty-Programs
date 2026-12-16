@@ -4,7 +4,7 @@ Generated from [`programs/es.yaml`](../programs/es.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**19 named entries** · 15 active · 3 uncertain · 1 paused
+**20 named entries** · 16 active · 3 uncertain · 1 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -38,6 +38,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |---|---|---|---|
 |[Banco de España](https://www.bde.es)|[Policy](https://www.bde.es/wbe/en/punto-informacion/contenidos/csirt/divulgacion-coordinada-de-vulnerabilidades-cvd.html)<br>[security.txt](https://www.bde.es/.well-known/security.txt)|–|–|
 |[BBVA](https://www.bbva.com)|[Policy](https://vdp.bbva.com)|–|Hosted on YesWeHack VDP infrastructure.|
+|[ERPiA](https://erpia.es)|[Policy](https://erpia.es/seguridad)|–|The invoice software publishes a security reporting address. The legal notice identifies its operator in Granada.|
 |[Freepik Company](https://www.freepik.com) - [Magnific](https://magnific.ai)|[Intigriti](https://www.intigriti.com/programs/freepik/freepikcompany/detail)|–|–|
 |[Iberdrola](https://www.iberdrola.com) <span title="Uncertain status">⚠️</span>|[Policy](https://www.iberdrola.com/contact/responsible-disclosure-vulnerabilities)|–|Group vulnerability mailbox covering its subsidiaries. The page blocked automated access, so it was checked via search results only.|
 |[INCIBE](https://www.incibe.es) - [INCIBE-CERT](https://www.incibe.es/en/incibe-cert)|[Policy](https://www.incibe.es/en/incibe-cert/about-us/vulnerability-disclosure-policy)|<span title="Hall of Fame">🏆</span>|National CSIRT and CVE CNA. Coordinates disclosure for third-party vulnerabilities.|

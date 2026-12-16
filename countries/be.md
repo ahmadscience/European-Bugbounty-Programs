@@ -4,7 +4,7 @@ Generated from [`programs/be.yaml`](../programs/be.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**79 named entries** · 64 active · 8 uncertain · 7 paused
+**80 named entries** · 65 active · 8 uncertain · 7 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -80,6 +80,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Citymesh](https://citymesh.com)|[Intigriti](https://www.intigriti.com/programs/citymesh/responsiblevulnerabilitydisclosureprogram/detail)<br>[security.txt](https://citymesh.com/.well-known/security.txt)|–|–|
 |[CM](https://www.cm.be) <span title="Uncertain status">⚠️</span>|[Policy](https://www.cm.be/en/secure-online/responsible-disclosure-program)|–|Christian health insurance fund. The page blocked automated checks.|
 |[Cyber Security Coalition](https://www.cybersecuritycoalition.be)|[Intigriti](https://www.intigriti.com/programs/cybersecuritycoalition/cybersecuritycoalition/detail)|–|Covers cybersecuritycoalition.be and safeonweb.be.|
+|[DIJIWEB](https://www.dijiweb.be)|[Policy](https://www.dijiweb.be/nl/responsible-disclosure)|–|The Dutch-language policy gives reporting instructions, and the privacy notice identifies the company in Diksmuide.|
 |[DNS Belgium](https://www.dnsbelgium.be)|[Policy](https://www.dnsbelgium.be/responsible-disclosure-policy)<br>[security.txt](https://www.dnsbelgium.be/.well-known/security.txt)|–|–|
 |[EURid](https://eurid.eu)|[Policy](https://eurid.eu/en/eurid-responsible-disclosure-policy/)|–|Direct disclosure channel separate from EURid's Intigriti bounty.|
 |[Guardsquare](https://www.guardsquare.com)|[Policy](https://www.guardsquare.com/disclosure-policy)<br>[security.txt](https://www.guardsquare.com/.well-known/security.txt)|–|–|

@@ -158,3 +158,19 @@ The first search pass covered all 56 country and territory headings, prioritisin
 - Cyprus: [EstateRadar's Greek security policy](https://estateradar.cy/el/legal/security) directs reports to its contact form. The [contact page](https://estateradar.cy/en/contact) identifies InHome Development LTD in Limassol.
 - Czechia: [CypherOn's Czech policy](https://cypheron.cz/hlaseni-zranitelnosti) and [contact file](https://cypheron.cz/.well-known/security.txt) specify the reporting channel. Its [company contact page](https://cypheron.cz/kontakt) identifies its Prague address.
 - United Kingdom: The [Consumer Council for Water policy](https://www.ccw.org.uk/vulnerability-reporting/) opens a dedicated HackerOne reporting form.
+
+### Further first-party programmes and contact checks
+
+- Belgium, Spain and France: [DIJIWEB](https://www.dijiweb.be/nl/responsible-disclosure), [ERPiA](https://erpia.es/seguridad) and [CyberHealth](https://cyberhealth.fr/securite) publish vulnerability reporting instructions in their local languages.
+- Germany, Ukraine and Norway: [Axel Semrau](https://www.axelsemrau.de/security-policy), [Sterling](https://sterling.ua/security/) and [Gadder](https://gadder.no/sikkerhet) publish policies and valid security.txt files. The operator sources put them in Germany, Kyiv and Kristiansand respectively.
+- Poland, Türkiye and Russia: [Komputronik](https://www.komputronik.pl/bezpieczenstwo-produktow), [DiesWeb](https://diesweb.com.tr/sorumlu-aciklama-politikasi) and [SelSup](https://selsup.ru/bug-bounty/) publish their own contact or submission channels. SelSup's policy specifies cash rewards.
+- Bulgaria: [AI Fortis's Albanian disclosure policy](https://aifortis.com/sq/zbulimi-pergjegjshem/) accepts reports. Its [imprint](https://aifortis.com/en/imprint/) identifies a Bulgarian operator headquartered in Sofia.
+- United Kingdom: Monzo's contact file still points to Intigriti. Its former private-known entry now links the [public program](https://app.intigriti.com/programs/monzobank/monzopublicbugbountyprogram/detail), which is marked suspended and displays monetary award terms. The publisher file still supplies a security email and encryption keys.
+
+### Sparse jurisdictions and social-source checks
+
+- Vatican City: Italian searches for reporting a vulnerability and enquiries about technical security yielded general contacts and unrelated reporting policies. The Reddit lead about a reported Click To Pray issue did not establish an operator-published vulnerability intake. No public channel was verified.
+- Belarus, Serbia, Kosovo, Monaco and San Marino: Additional local-language searches did not substantiate another eligible local organisational reporting channel. Several apparent matches were localisation pages from foreign operators. Wavor's imprint identifies Germany, Steadnode's company information identifies South Korea, and the Albanian AI Fortis policy belongs to the Bulgarian operator above.
+- X, Reddit and GitHub were checked as lead sources. The GitHub results included directory and repository leads, and the social search surfaced a Vatican incident report. Entries were based on the reporting channel published by the organisation or its named platform.
+
+The [baseline link report](https://github.com/ahmadscience/European-Bugbounty-Programs/actions/runs/49751903511) recorded zero dead links and 105 file findings. On direct recheck, 15 files validated. No valid alternate was found among the remaining 90 on the publisher-declared or standard same-site paths checked.

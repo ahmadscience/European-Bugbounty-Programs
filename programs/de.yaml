@@ -148,3 +148,13 @@
   program_url: https://ifm.lu/security/
   rewards: []
   comment: The operator's legal notice identifies its headquarters in Kordel, Germany.
+
+- name: Axel Semrau
+  url: https://www.axelsemrau.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.axelsemrau.de/security-policy
+  security_txt: https://www.axelsemrau.de/.well-known/security.txt
+  rewards: []
+  comment: The German operator publishes coordinated product reporting instructions and a signed contact file.
