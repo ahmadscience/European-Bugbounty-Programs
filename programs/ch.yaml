@@ -892,7 +892,7 @@
   type: vdp
   program_url: https://app.gobugfree.com/public/engagements/cyberunity-ag/cyberunity-vdp
   rewards: []
-  security_txt: https://www.cyberunity.io/.well-known/security.txt
+  security_txt: https://cyberunity.io/.well-known/security.txt
   comment: Hosted on GObugfree, a Swiss bug bounty platform.
 
 - name: fortControl
