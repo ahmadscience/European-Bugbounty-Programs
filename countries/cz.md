@@ -4,7 +4,7 @@ Generated from [`programs/cz.yaml`](../programs/cz.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**29 named entries** · 28 active · 0 uncertain · 1 paused
+**30 named entries** · 29 active · 0 uncertain · 1 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -31,6 +31,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
 |[CESNET](https://www.cesnet.cz)|[Policy](https://csirt.cesnet.cz/en/vulnerability_report)|–|National research and education network. The security.txt has no Expires field.<br>[security.txt](https://cesnet.cz/.well-known/security.txt)|
+|[CypherOn](https://cypheron.cz)|[Policy](https://cypheron.cz/hlaseni-zranitelnosti)<br>[security.txt](https://cypheron.cz/.well-known/security.txt)|–|The Czech policy specifies coordinated reporting and the company lists its Prague office.|
 |[Masaryk University](https://www.muni.cz)|[Policy](https://security.muni.cz/en/responsible_disclosure)<br>[security.txt](https://www.muni.cz/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|–|
 |[Notino](https://www.notino.cz)|[Policy](https://www.notino.com/vulnerability-disclosure/)|<span title="Hall of Fame">🏆</span>|[Notino acknowledgements](https://www.notino.com/acknowledgements/)|
 |[NÚKIB](https://nukib.gov.cz)|[Policy](https://nukib.gov.cz/cs/kontakty/cvd-politika/)|<span title="Hall of Fame">🏆</span>|Covers nukib.gov.cz. The government CERT at NÚKIB is also the national CVD coordinator.|

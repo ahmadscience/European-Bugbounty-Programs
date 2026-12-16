@@ -4,7 +4,7 @@ Generated from [`programs/im.yaml`](../programs/im.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**1 named entries** · 1 active · 0 uncertain · 0 paused
+**2 named entries** · 2 active · 0 uncertain · 0 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -15,3 +15,11 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
 |[Red5 Systems](https://www.red5.im)|[Policy](https://www.red5.im/vulnerability-disclosure-policy)|–|–|
+
+## Contact only
+
+Only a reporting channel is documented, such as a `security.txt`.
+
+|Organization|Reporting|Rewards|Notes and source|
+|---|---|---|---|
+|[ConnexOS Solutions](https://www.connexos.com)|[Contact](https://www.connexos.com/about)<br>[security.txt](https://connexos.com/.well-known/security.txt)|–|The company identifies its Isle of Man registered office and publishes a direct security contact.|

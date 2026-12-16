@@ -146,3 +146,15 @@ Searches used terms for vulnerability reporting and coordinated disclosure in th
 - Bosnia and Herzegovina: The [Doma.ba security page](https://doma.ba/en/security) asks readers to report security flaws. Its [terms](https://doma.ba/en/terms) identify ASKEM d.o.o. Sarajevo. XPay has a localised reporting policy, but it names a UAE operator.
 - Montenegro: [Vidjovo's terms](https://vidjovo.me/terms) and [valid contact file](https://vidjovo.me/.well-known/security.txt) publish a security reporting address. The terms and [privacy policy](https://vidjovo.me/privacy) identify the service as Montenegrin.
 - Serbia: The Cyrillic search found a reporting policy for a Belgrade personal portfolio. No organisational or service program was established from that lead.
+
+## Country-wide local-language search
+
+The first search pass covered all 56 country and territory headings, prioritising Vatican City and the seven jurisdictions with one active entry at the start. Results were checked against first-party policy, company and registry information.
+
+- Isle of Man: [ConnexOS](https://www.connexos.com/about) publishes a direct security contact and its registered office. The [well-known file](https://connexos.com/.well-known/security.txt) validated.
+- Jersey: [iTrackAML's acceptable use policy](https://itrackaml.com/acceptable-use) explicitly accepts reports of vulnerabilities. Its [terms](https://itrackaml.com/terms-of-service) identify iTrack Ventures Limited as a Jersey company.
+- Luxembourg: [Otem](https://otem.lu/security/) accepts reports and identifies Emily Schmit Solutions SARL-S. Its [contact file](https://otem.lu/.well-known/security.txt) validated.
+- Georgia: [ProAuto](https://proauto.ge/en/security) publishes its Tbilisi address and a vulnerability reporting contact in its information security policy.
+- Cyprus: [EstateRadar's Greek security policy](https://estateradar.cy/el/legal/security) directs reports to its contact form. The [contact page](https://estateradar.cy/en/contact) identifies InHome Development LTD in Limassol.
+- Czechia: [CypherOn's Czech policy](https://cypheron.cz/hlaseni-zranitelnosti) and [contact file](https://cypheron.cz/.well-known/security.txt) specify the reporting channel. Its [company contact page](https://cypheron.cz/kontakt) identifies its Prague address.
+- United Kingdom: The [Consumer Council for Water policy](https://www.ccw.org.uk/vulnerability-reporting/) opens a dedicated HackerOne reporting form.

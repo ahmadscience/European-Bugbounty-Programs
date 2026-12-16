@@ -284,3 +284,13 @@
   rewards: []
   security_txt: https://wedos.cz/.well-known/security.txt
   comment: The policy and hall of fame URLs in the security.txt return 404.
+
+- name: CypherOn
+  url: https://cypheron.cz
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://cypheron.cz/hlaseni-zranitelnosti
+  security_txt: https://cypheron.cz/.well-known/security.txt
+  rewards: []
+  comment: The Czech policy specifies coordinated reporting and the company lists its Prague office.

@@ -4,7 +4,7 @@ Generated from [`programs/je.yaml`](../programs/je.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**3 named entries** · 1 active · 2 uncertain · 0 paused
+**4 named entries** · 2 active · 2 uncertain · 0 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -24,3 +24,4 @@ Only a reporting channel is documented, such as a `security.txt`.
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
 |[Government of Jersey](https://www.gov.je) <span title="Uncertain status">⚠️</span>|[Contact](https://www.gov.je/.well-known/security.txt)|–|The security.txt supplies a reporting address, but its Expires timestamp is malformed and the linked policy page shows no substantive policy text.|
+|[iTrack Ventures](https://itrackaml.com) - iTrackAML|[Contact](https://itrackaml.com/acceptable-use)|–|The published policy directs users to report vulnerabilities. The service terms identify the Jersey company.|

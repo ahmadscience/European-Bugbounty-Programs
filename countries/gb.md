@@ -4,7 +4,7 @@ Generated from [`programs/gb.yaml`](../programs/gb.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**120 named entries** · 117 active · 3 uncertain · 0 paused
+**121 named entries** · 118 active · 3 uncertain · 0 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -70,6 +70,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[City of York Council](https://www.york.gov.uk)|[Policy](https://www.york.gov.uk/security)<br>[security.txt](https://www.york.gov.uk/.well-known/security.txt)|–|–|
 |[Clarivate](https://clarivate.com)|[HackerOne](https://hackerone.com/clarivate)|–|Clarivate plc is incorporated in Jersey and headquartered in London.|
 |[Co-op](https://www.coop.co.uk) <span title="Uncertain status">⚠️</span>|[Policy](https://www.coop.co.uk/terms/vulnerability-disclosure)|–|The security.txt expired in September 2026 and the policy page blocks automated access.|
+|[Consumer Council for Water](https://www.ccw.org.uk)|[HackerOne](https://www.ccw.org.uk/vulnerability-reporting/)|–|The official reporting policy directs submissions to the organisation's HackerOne form.|
 |[Coventry Building Society](https://www.coventrybuildingsociety.co.uk) - [The Co-operative Bank](https://www.co-operativebank.co.uk)|[Policy](https://www.co-operativebank.co.uk/help-and-support/fraud-and-security/responsible-security-disclosure/)|–|Also covers the smile brand.|
 |[Darktrace](https://www.darktrace.com)|[Policy](https://www.darktrace.com/legal/vulnerability-disclosure-policy)<br>[security.txt](https://www.darktrace.com/.well-known/security.txt)|–|–|
 |[Department of Finance Northern Ireland](https://www.finance-ni.gov.uk)|[HackerOne](https://www.finance-ni.gov.uk/articles/vulnerability-disclosure)<br>[security.txt](https://www.nidirect.gov.uk/.well-known/security.txt)|–|Covers nidirect.|

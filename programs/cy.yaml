@@ -26,3 +26,14 @@
   program_url: https://kb.euronodes.com/bounties/security-bounty/
   rewards: [money, hall-of-fame]
   comment: The policy identifies the Limassol operator.
+
+- name: InHome Development
+  unit: EstateRadar
+  url: https://estateradar.cy
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://estateradar.cy/el/legal/security
+  rewards: []
+  comment: The Greek policy directs security reports to the contact form. The company identifies its Limassol
+    office.
