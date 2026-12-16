@@ -10,3 +10,14 @@
   source: https://www.anc.ad/wp-content/uploads/2024/09/RFC2350_v2.0.pdf#page=2
   source_name: CSIRT-AD RFC 2350
   comment: The statutory notification route for significant vulnerabilities operates under Andorra's network and information security law.
+
+- name: Alastia
+  unit: Tributs
+  url: https://tributs.ad
+  platform: none
+  visibility: public
+  type: contact-only
+  program_url: https://tributs.ad/developers/authentication
+  rewards: []
+  comment: The documentation publishes a vulnerability reporting address. The terms identify Alastia SLU in
+    Andorra la Vella.
