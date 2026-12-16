@@ -247,8 +247,8 @@
   visibility: public
   type: contact-only
   rewards: []
-  security_txt: https://www.cm-arkea.com/.well-known/security.txt
-  comment: security.txt points to the Arkéa CERT; Fortuneo serves the same contact.
+  program_url: https://cert.arkea.com/#contact
+  comment: The group CERT publishes its contact and encryption details. Fortuneo directs security reports to the same team.
 
 - name: Cultura
   url: https://www.cultura.com

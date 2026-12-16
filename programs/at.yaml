@@ -36,3 +36,15 @@
   program_url: https://www.sparkasse.at/sicherheitscenter/melden-von-sicherheitsluecken-und-schwachstellen
   rewards: []
   comment: The Austrian banking network publishes a dedicated vulnerability reporting address.
+
+- name: A1 Telekom Austria Group
+  url: https://a1.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.a1.net/ueber-a1/responsible-disclosure
+  rewards: []
+  source: https://a1.rs/o-a1/o_nama/odgovorno-obelodanjivanje
+  source_name: A1 Serbia disclosure instructions
+  comment: A1 Serbia and A1 North Macedonia publish local disclosure instructions that route reports to the
+    same group inbox.
