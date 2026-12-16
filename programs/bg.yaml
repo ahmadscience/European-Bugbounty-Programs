@@ -28,3 +28,13 @@
   security_txt: https://www.geovision.bg/.well-known/security.txt
   rewards: [hall-of-fame]
   comment: Offers optional public recognition. Its terms identify the company's headquarters in Veliko Tarnovo.
+
+- name: KarlovoTech
+  unit: Actio
+  url: https://actio.bg
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://actio.bg/security
+  rewards: []
+  comment: The terms identify KarlovoTech EOOD in Plovdiv as the operator.

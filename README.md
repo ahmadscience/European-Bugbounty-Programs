@@ -18,7 +18,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**1011 named entries** in 55 countries · 906 active · 228 bug bounties · 469 disclosure policies · 209 contact only · Last updated 2026-12-16
+**1017 named entries** in 55 countries · 911 active · 228 bug bounties · 474 disclosure policies · 209 contact only · Last updated 2026-12-16
 
 ## Countries
 
@@ -28,18 +28,18 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |---|---|---|---|---|
 | 🇦🇱 [Albania](countries/al.md) | – | 2 | – | 2 |
 | 🇦🇩 [Andorra](countries/ad.md) | – | – | 2 | 2 |
-| 🇦🇲 [Armenia](countries/am.md) | – | 2 | – | 2 |
-| 🇦🇹 [Austria](countries/at.md) | 1 | 1 | – | 2 |
+| 🇦🇲 [Armenia](countries/am.md) | – | 3 | – | 3 |
+| 🇦🇹 [Austria](countries/at.md) | 1 | 3 | – | 4 |
 | 🇦🇿 [Azerbaijan](countries/az.md) | 1 | 1 | – | 2 |
 | 🇧🇾 [Belarus](countries/by.md) | – | – | 1 | 1 |
 | 🇧🇪 [Belgium](countries/be.md) | 36 | 25 | 3 | 64 |
 | 🇧🇦 [Bosnia and Herzegovina](countries/ba.md) | – | 1 | – | 1 |
-| 🇧🇬 [Bulgaria](countries/bg.md) | – | 2 | – | 2 |
+| 🇧🇬 [Bulgaria](countries/bg.md) | – | 3 | – | 3 |
 | 🇭🇷 [Croatia](countries/hr.md) | – | 3 | – | 3 |
 | 🇨🇾 [Cyprus](countries/cy.md) | 1 | 2 | – | 3 |
 | 🇨🇿 [Czechia](countries/cz.md) | 8 | 5 | 15 | 28 |
 | 🇩🇰 [Denmark](countries/dk.md) | – | 9 | 16 | 25 |
-| 🇪🇪 [Estonia](countries/ee.md) | 1 | 3 | – | 4 |
+| 🇪🇪 [Estonia](countries/ee.md) | 1 | 4 | – | 5 |
 | 🇫🇴 [Faroe Islands](countries/fo.md) | – | 1 | 3 | 4 |
 | 🇫🇮 [Finland](countries/fi.md) | 1 | 3 | – | 4 |
 | 🇫🇷 [France](countries/fr.md) | 25 | 42 | 30 | 97 |
@@ -84,7 +84,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇻🇦 Vatican City | – | – | – | – |
 | 🇪🇺 [European Union institutions](countries/eu.md) | – | 4 | – | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 3 | 13 |
-| **Total** | **228** | **469** | **209** | **906** |
+| **Total** | **228** | **474** | **209** | **911** |
 
 ## Public bug bounties with cash rewards
 

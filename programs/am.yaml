@@ -29,3 +29,12 @@
   security_txt: https://stp.am/.well-known/security.txt
   rewards: []
   comment: The Yerevan company publishes coordinated reporting instructions in its trust centre.
+
+- name: BookMap Services
+  url: https://bookmap.am
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://bookmap.am/security-policy
+  rewards: [hall-of-fame]
+  comment: The Armenian-language policy offers recognition with the reporter's permission.

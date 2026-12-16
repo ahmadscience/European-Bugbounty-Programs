@@ -28,3 +28,14 @@
   type: bug-bounty
   program_url: https://bugcrowd.com/engagements/vinted-uab-mbb
   rewards: [money]
+
+- name: Klaipėda State Seaport Authority
+  url: https://portofklaipeda.lt
+  platform: none
+  visibility: public
+  type: vdp
+  status: unknown
+  program_url: https://portofklaipeda.lt/pranesti-apie-spraga/
+  rewards: []
+  comment: The port's indexed first-party policy includes a reporting form. Direct automated requests returned
+    HTTP 403.
