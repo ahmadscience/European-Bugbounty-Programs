@@ -27,3 +27,26 @@
   program_url: https://www.bank.lv/en/vulnerability-disclosure-policy
   rewards: []
   comment: Reports go directly to Latvijas Banka or through CERT.LV's coordinated disclosure platform.
+
+- name: State Revenue Service
+  url: https://www.vid.gov.lv/en
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://cvd.cert.lv/programs/view/74
+  rewards: []
+  comment: The Latvian agency publishes a dedicated program on the CERT.LV reporting platform.
+- name: Central Election Commission of Latvia
+  url: https://www.cvk.lv/
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://cvd.cert.lv/programs/view/103
+  rewards: []
+- name: Latvia State Radio and Television Centre
+  url: https://www.lvrtc.lv/
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://cvd.cert.lv/programs/view/87
+  rewards: []

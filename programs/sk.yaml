@@ -26,3 +26,12 @@
   program_url: https://www.sepsas.sk/en/contacts/vulnerability-disclosure/
   rewards: []
   comment: Slovakia's transmission system operator provides a dedicated form for security reports.
+
+- name: VNET
+  url: https://www.vnet.sk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.vnet.sk/sk/spolocne/koordinovane-zverejnovanie-zranitelnosti/
+  rewards: []
+  comment: The Bratislava network operator publishes coordinated disclosure instructions.

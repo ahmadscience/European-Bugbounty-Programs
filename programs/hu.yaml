@@ -18,3 +18,12 @@
   type: rdp
   program_url: https://bizonylat.hu/en/security
   rewards: []
+
+- name: RSOE
+  url: https://www.rsoe.hu
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.rsoe.hu/serulekenyseg
+  rewards: []
+  comment: The Hungarian association publishes a form specifically for reporting vulnerabilities.

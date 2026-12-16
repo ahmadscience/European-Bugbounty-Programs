@@ -23,3 +23,24 @@
   type: rdp
   program_url: https://www.nlg.it/en/security-policy/
   rewards: []
+
+- name: RTA
+  url: https://www.rta.it
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.rta.it/pages/product-security
+  rewards: []
+  comment: The Italian industrial automation manufacturer publishes a dedicated product security reporting
+    channel.
+- name: Cold Car
+  unit: 3Cars EVO
+  url: https://coldcar.com
+  unit_url: https://www.3carsevocoldcar.it
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.3carsevocoldcar.it/vulnerability-disclosure-policy
+  security_txt: https://www.3carsevocoldcar.it/.well-known/security.txt
+  rewards: [hall-of-fame]
+  comment: The platform policy offers optional credit and gives separate instructions for physical devices.
