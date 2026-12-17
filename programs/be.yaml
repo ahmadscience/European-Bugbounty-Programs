@@ -756,3 +756,23 @@
   rewards: []
   comment: The Dutch-language policy gives reporting instructions, and the privacy notice identifies the company
     in Diksmuide.
+
+- name: Pretera
+  url: https://www.pretera.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.pretera.com/vulnerability-disclosure/
+  rewards: []
+  source: https://www.pretera.com/terms-and-conditions/
+  source_name: Operator and registered address
+
+- name: Daikin Europe
+  url: https://www.daikin.eu
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.daikin.eu/en_us/vulnerability-reporting-and-disclosure-policy.html
+  rewards: []
+  source: https://www.daikin.rs/sr_rs/vulnerability-reporting-and-disclosure-policy.html
+  source_name: Serbian version of the group policy

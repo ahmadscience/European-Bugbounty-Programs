@@ -10,3 +10,13 @@
   rewards: []
   source: https://govcert.rks-gov.net/contact.php
   source_name: GovCERT contact and encryption details
+
+- name: ERAM Group
+  url: https://www.eram-group.net
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  source: https://www.eram-group.net/contact.html
+  source_name: Security contact
+  comment: The contact directory publishes a dedicated inbox for responsible disclosure.

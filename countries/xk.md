@@ -4,7 +4,7 @@ Generated from [`programs/xk.yaml`](../programs/xk.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**1 named entries** · 1 active · 0 uncertain · 0 paused
+**2 named entries** · 2 active · 0 uncertain · 0 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -14,4 +14,5 @@ Only a reporting channel is documented, such as a `security.txt`.
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
+|[ERAM Group](https://www.eram-group.net)|–|–|The contact directory publishes a dedicated inbox for responsible disclosure.<br>[Security contact](https://www.eram-group.net/contact.html)|
 |[GovCERT Kosovo](https://govcert.rks-gov.net)|[Contact](https://govcert.rks-gov.net/.well-known/security.txt)|–|[GovCERT contact and encryption details](https://govcert.rks-gov.net/contact.php)|

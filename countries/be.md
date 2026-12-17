@@ -4,7 +4,7 @@ Generated from [`programs/be.yaml`](../programs/be.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**80 named entries** · 65 active · 8 uncertain · 7 paused
+**82 named entries** · 67 active · 8 uncertain · 7 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -80,6 +80,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Citymesh](https://citymesh.com)|[Intigriti](https://www.intigriti.com/programs/citymesh/responsiblevulnerabilitydisclosureprogram/detail)<br>[security.txt](https://citymesh.com/.well-known/security.txt)|–|–|
 |[CM](https://www.cm.be) <span title="Uncertain status">⚠️</span>|[Policy](https://www.cm.be/en/secure-online/responsible-disclosure-program)|–|Christian health insurance fund. The page blocked automated checks.|
 |[Cyber Security Coalition](https://www.cybersecuritycoalition.be)|[Intigriti](https://www.intigriti.com/programs/cybersecuritycoalition/cybersecuritycoalition/detail)|–|Covers cybersecuritycoalition.be and safeonweb.be.|
+|[Daikin Europe](https://www.daikin.eu)|[Policy](https://www.daikin.eu/en_us/vulnerability-reporting-and-disclosure-policy.html)|–|[Serbian version of the group policy](https://www.daikin.rs/sr_rs/vulnerability-reporting-and-disclosure-policy.html)|
 |[DIJIWEB](https://www.dijiweb.be)|[Policy](https://www.dijiweb.be/nl/responsible-disclosure)|–|The Dutch-language policy gives reporting instructions, and the privacy notice identifies the company in Diksmuide.|
 |[DNS Belgium](https://www.dnsbelgium.be)|[Policy](https://www.dnsbelgium.be/responsible-disclosure-policy)<br>[security.txt](https://www.dnsbelgium.be/.well-known/security.txt)|–|–|
 |[EURid](https://eurid.eu)|[Policy](https://eurid.eu/en/eurid-responsible-disclosure-policy/)|–|Direct disclosure channel separate from EURid's Intigriti bounty.|
@@ -90,6 +91,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Odoo](https://www.odoo.com)|[Policy](https://www.odoo.com/security-report)<br>[security.txt](https://www.odoo.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The security.txt has no Expires field.|
 |[Partena Professional](https://www.partena-professional.be)|[Intigriti](https://www.intigriti.com/programs/partenaprofessional/partenaprofessionalvdp/detail)|–|–|
 |[Port of Antwerp-Bruges](https://www.portofantwerpbruges.com) - [NxtPort](https://www.nxtport.com)|[Intigriti](https://www.intigriti.com/programs/portofantwerp/nxtportvdp/detail)<br>[security.txt](https://portofantwerpbruges.com/.well-known/security.txt)|–|–|
+|[Pretera](https://www.pretera.com)|[Policy](https://www.pretera.com/vulnerability-disclosure/)|–|[Operator and registered address](https://www.pretera.com/terms-and-conditions/)|
 |[Proximus](https://www.proximus.be) <span title="Uncertain status">⚠️</span>|[Policy](https://www.proximus.com/compliance/reporting-vulnerabilities.html)|–|The page timed out on check; found via search on proximus.com.|
 |[Recruit Holdings](https://recruit-holdings.com) - [RGF Staffing Belgium](https://www.startpeople.be)|[Intigriti](https://www.intigriti.com/programs/rgfstaffing/rgfbe-vdp/detail)|–|Belgian staffing subsidiary running its own VDP, covering Start People, Unique and other brands.|
 |[RIZIV-INAMI](https://www.riziv.fgov.be)|[Policy](https://www.inami.fgov.be/.well-known/responsible-disclosure/index.html)<br>[security.txt](https://riziv.fgov.be/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|National Institute for Health and Disability Insurance. The security.txt has no Expires field.|
