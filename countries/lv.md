@@ -4,7 +4,7 @@ Generated from [`programs/lv.yaml`](../programs/lv.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**6 named entries** · 6 active · 0 uncertain · 0 paused
+**32 named entries** · 32 active · 0 uncertain · 0 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -14,9 +14,35 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
+|[airBaltic](https://www.airbaltic.com)|[Policy](https://cvd.cert.lv/programs/view/30)|–|–|
+|[ALTUM](https://www.altum.lv)|[Policy](https://cvd.cert.lv/programs/view/49)|–|–|
+|[ANKRAVS INC.](https://www.ankravs.lv)|[Policy](https://cvd.cert.lv/programs/view/105)|–|–|
 |[Central Election Commission of Latvia](https://www.cvk.lv/)|[Policy](https://cvd.cert.lv/programs/view/103)|–|–|
 |[CERT.LV](https://cert.lv)|[Policy](https://cert.lv/en/about-us/responsible-disclosure-policy)|–|Applies to CERT.LV services.|
 |[CERT.LV](https://cert.lv) - National CVD coordination|[Policy](https://cvd.cert.lv/)|–|National vulnerability reporting platform for eligible Latvian systems.|
+|[Cyber Intelligence and Defence Centre](https://www.kiac.lv)|[Policy](https://cvd.cert.lv/programs/view/119)|–|–|
+|[DelfinGroup](https://www.delfingroup.lv)|[Policy](https://cvd.cert.lv/programs/view/29)|–|–|
+|[Higher Education and Science IT Shared Services Centre](https://vpc.lv/lv/)|[Policy](https://cvd.cert.lv/programs/view/77)|–|–|
+|[Jūrmala State City Municipality](https://www.jurmala.lv)|[Policy](https://cvd.cert.lv/programs/view/11)|–|–|
+|[Jūrmalas slimnīca](https://www.jurmalasslimnica.lv)|[Policy](https://cvd.cert.lv/programs/view/88)|–|–|
+|[Latvenergo](https://elektrumgroup.com/lv)|[Policy](https://cvd.cert.lv/programs/view/93)|–|–|
 |[Latvia State Radio and Television Centre](https://www.lvrtc.lv/)|[Policy](https://cvd.cert.lv/programs/view/87)|–|–|
 |[Latvijas Banka](https://www.bank.lv)|[Policy](https://www.bank.lv/en/vulnerability-disclosure-policy)|–|Reports go directly to Latvijas Banka or through CERT.LV's coordinated disclosure platform.|
+|[Latvijas Pasts](https://www.pasts.lv)|[Policy](https://cvd.cert.lv/programs/view/26)|–|–|
+|[Liepāja State City Municipality](https://www.liepaja.lv)|[Policy](https://cvd.cert.lv/programs/view/18)|–|–|
+|[Ministry of Finance](https://www.fm.gov.lv)|[Policy](https://cvd.cert.lv/programs/view/86)|–|–|
+|[Mintos](https://www.mintos.com)|[Policy](https://cvd.cert.lv/programs/view/80)|–|–|
+|[Motify](https://motify.lv)|[Policy](https://cvd.cert.lv/programs/view/46)|–|–|
+|[NIC.LV](https://www.nic.lv)|[Policy](https://cvd.cert.lv/programs/view/25)|–|–|
+|[OffSeq](https://offseq.com)|[Policy](https://cvd.cert.lv/programs/view/101)|–|–|
+|[Riga East Clinical University Hospital](https://aslimnica.lv)|[Policy](https://cvd.cert.lv/programs/view/106)|–|–|
+|[Riga Technical University](https://www.rtu.lv)|[Policy](https://cvd.cert.lv/programs/view/58)|–|–|
+|[Ropaži Municipality](https://www.ropazi.lv)|[Policy](https://cvd.cert.lv/programs/view/23)|–|–|
+|[Rīgas meži](https://rigasmezi.lv)|[Policy](https://cvd.cert.lv/programs/view/62)|–|–|
+|[Sadales tīkls](https://sadalestikls.lv)|[Policy](https://cvd.cert.lv/programs/view/107)|–|–|
+|[State Emergency Medical Service](https://www.nmpd.gov.lv)|[Policy](https://cvd.cert.lv/programs/view/95)|–|–|
 |[State Revenue Service](https://www.vid.gov.lv/en)|[Policy](https://cvd.cert.lv/programs/view/74)|–|The Latvian agency publishes a dedicated program on the CERT.LV reporting platform.|
+|[Text2reach](https://text2reach.com)|[Policy](https://cvd.cert.lv/programs/view/109)|–|–|
+|[University of Latvia](https://www.lu.lv)|[Policy](https://cvd.cert.lv/programs/view/117)|–|–|
+|[University of Latvia Institute of Mathematics and Computer Science](https://www.lumii.lv)|[Policy](https://cvd.cert.lv/programs/view/113)|–|–|
+|[Vidzemes slimnīca](https://www.vidzemesslimnica.lv)|[Policy](https://cvd.cert.lv/programs/view/56)|–|–|
