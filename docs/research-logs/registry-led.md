@@ -39,3 +39,8 @@ Working method: start from official registers and published operator lists, then
 ## Latvian national disclosure roster
 
 The [Latvian-language CERT.LV programme index](https://cvd.cert.lv/programs) surfaced organization-specific policies on all three pages. The 26 newly listed programmes were open on 17 December 2026, with a named operator, published opening and closing dates, and their own reporting page. The national catch-all and CERT.LV's own programme are already represented. The [Conexus programme page](https://cvd.cert.lv/programs/view/24) showed an end date of 15 December, so it was left out of the active expansion.
+
+## Contact-file findings and publisher policies
+
+- [NBX](https://nbx.com/en/security) publishes alternate contact instructions in its own policy. [Vend](https://vend.com/responsible-disclosure-policy.txt) publishes a group disclosure policy linked from FINN.no's contact file. Both files omit Expires, so the directory links to the current policies. FINN.no's separately documented private bounty remains listed.
+- The [University of Zurich contact file](https://www.uzh.ch/.well-known/security.txt) returned HTTP 200 and passed validation on 17 December. The [Jersey Cyber Security Centre form](https://jcsc.je/report-a-vulnerability/) still returned HTTP 429. TV 2 Danmark's linked policy PDF redirected to its corporate homepage, and Dailymotion's help-centre policy was readable in the web index but still returned HTTP 403 to a direct request.

@@ -18,7 +18,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**1079 named entries** in 55 countries · 972 active · 228 bug bounties · 530 disclosure policies · 214 contact only · Last updated 2026-12-17
+**1080 named entries** in 55 countries · 973 active · 228 bug bounties · 531 disclosure policies · 214 contact only · Last updated 2026-12-17
 
 ## Countries
 
@@ -66,7 +66,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇲🇪 [Montenegro](countries/me.md) | – | 1 | 1 | 2 |
 | 🇳🇱 [Netherlands](countries/nl.md) | 22 | 82 | 17 | 121 |
 | 🇲🇰 [North Macedonia](countries/mk.md) | – | 2 | – | 2 |
-| 🇳🇴 [Norway](countries/no.md) | 21 | 53 | 13 | 87 |
+| 🇳🇴 [Norway](countries/no.md) | 21 | 54 | 13 | 88 |
 | 🇵🇱 [Poland](countries/pl.md) | 16 | 4 | 11 | 31 |
 | 🇵🇹 [Portugal](countries/pt.md) | – | 3 | 5 | 8 |
 | 🇷🇴 [Romania](countries/ro.md) | 1 | 2 | – | 3 |
@@ -84,7 +84,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇻🇦 Vatican City | – | – | – | – |
 | 🇪🇺 [European Union institutions](countries/eu.md) | – | 4 | – | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 3 | 13 |
-| **Total** | **228** | **530** | **214** | **972** |
+| **Total** | **228** | **531** | **214** | **973** |
 
 ## Public bug bounties with cash rewards
 
@@ -211,7 +211,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Moneybird](https://www.moneybird.com)|🇳🇱 [Netherlands](countries/nl.md)|[HackerOne](https://hackerone.com/moneybird)|<span title="Money">💰</span>|[Moneybird](https://www.moneybird.nl/security/)|
 |[Moneybox](https://www.moneyboxapp.com)|🇬🇧 [United Kingdom](countries/gb.md)|[YesWeHack](https://yeswehack.com/programs/moneybox-bug-bounty)<br>[security.txt](https://moneyboxapp.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|–|
 |[NASK](https://nask.pl)|🇵🇱 [Poland](countries/pl.md)|[Policy](https://hack.cert.pl/programs/nask-pib/nask/editions/2/)<br>[security.txt](https://nask.pl/.well-known/security.txt)|<span title="Money">💰</span>|Run in monthly editions on CERT Polska's hack.cert.pl platform. Rewards up to 20,000 PLN.<br>Launched Nov 2026|
-|[NBX](https://nbx.com)|🇳🇴 [Norway](countries/no.md)|[Open Bug Bounty](https://openbugbounty.org/bugbounty/nbxsec/)<br>[security.txt](https://app.nbx.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Rewards are paid in bitcoin.<br>[NBX](https://nbx.com/en/security)|
+|[NBX](https://nbx.com)|🇳🇴 [Norway](countries/no.md)|[Open Bug Bounty](https://openbugbounty.org/bugbounty/nbxsec/)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Rewards are paid in bitcoin.<br>[NBX responsible disclosure policy](https://nbx.com/en/security)|
 |[NCSC-NL](https://www.ncsc.nl)|🇳🇱 [Netherlands](countries/nl.md)|[Policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd)<br>[security.txt](https://www.ncsc.nl/.well-known/security.txt)|<span title="Money">💰</span> <span title="Swag">👕</span> <span title="Hall of Fame">🏆</span>|Central CVD desk for central government; many ministries and agencies, e.g. DigiD, Logius, Defensie and Rijkswaterstaat, refer here. Rewards range from a T-shirt to a gift voucher.|
 |[netplus.ch](https://www.netplus.ch)|🇨🇭 [Switzerland](countries/ch.md)|[Policy](https://app.gobugfree.com/public/engagements/netplus-ch-sa-org/netplus)<br>[security.txt](https://www.netplus.ch/.well-known/security.txt)|<span title="Money">💰</span>|Part of the SUISSEDIGITAL bug bounty programme on GObugfree, a Swiss platform.|
 |[Nexuzhealth](https://www.nexuzhealth.com)|🇧🇪 [Belgium](countries/be.md)|[Intigriti](https://www.intigriti.com/programs/nexuzhealth/nexuzhealth/detail)|<span title="Money">💰</span>|–|

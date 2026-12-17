@@ -1,6 +1,6 @@
 # Data review and handoff · 2026-12-17
 
-**Status: first pass, incomplete.** New here? Read [AGENTS.md](AGENTS.md) first. 1082 entries in 57 validated data files. The first coverage pass reviewed every country and territory in the directory. Vatican City remains the only jurisdiction without a verified reporting channel. A dash in the README's country table means no active entry is listed.
+**Status: first pass, incomplete.** New here? Read [AGENTS.md](AGENTS.md) first. 1083 entries in 57 validated data files. The first coverage pass reviewed every country and territory in the directory. Vatican City remains the only jurisdiction without a verified reporting channel. A dash in the README's country table means no active entry is listed.
 
 ## How this edition was built
 

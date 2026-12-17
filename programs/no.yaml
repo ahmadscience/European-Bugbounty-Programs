@@ -90,9 +90,8 @@
   type: bug-bounty
   program_url: https://openbugbounty.org/bugbounty/nbxsec/
   rewards: [money, hall-of-fame]
-  security_txt: https://app.nbx.com/.well-known/security.txt
   source: https://nbx.com/en/security
-  source_name: NBX
+  source_name: NBX responsible disclosure policy
   comment: Rewards are paid in bitcoin.
 
 - name: NRK
@@ -185,11 +184,19 @@
   visibility: private-known
   type: bug-bounty
   rewards: [money]
-  security_txt: https://finn.no/.well-known/security.txt
   launched: 2019-09
   source: https://medium.com/finn-no/one-year-with-a-private-bug-bounty-program-f928a57ad026
   source_name: Medium
   comment: Formerly part of Schibsted/Adevinta, now a separate company.
+
+- name: Vend
+  url: https://vend.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://vend.com/responsible-disclosure-policy.txt
+  rewards: [hall-of-fame]
+  comment: Vend publishes a group disclosure policy and recognizes qualifying reports in its Security Hall of Fame.
 
 - name: Vipps
   url: https://vipps.no
