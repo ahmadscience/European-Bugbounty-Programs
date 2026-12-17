@@ -4,7 +4,7 @@ Generated from [`programs/at.yaml`](../programs/at.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**5 named entries** · 5 active · 0 uncertain · 0 paused
+**6 named entries** · 6 active · 0 uncertain · 0 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -26,3 +26,4 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[CERT.at](https://www.cert.at)|[Policy](https://www.cert.at/en/services/report-vulnerability/)<br>[security.txt](https://www.cert.at/.well-known/security.txt)|–|Austria's national vulnerability coordination channel.|
 |[Erste Bank und Sparkasse](https://www.sparkasse.at/erstebank/privatkunden)|[Policy](https://www.sparkasse.at/sicherheitscenter/melden-von-sicherheitsluecken-und-schwachstellen)|–|The Austrian banking network publishes a dedicated vulnerability reporting address.|
 |[Oesterreichische Nationalbank](https://www.oenb.at)|[Policy](https://www.oenb.at/serviceportal/responsible-disclosure)<br>[security.txt](https://www.oenb.at/.well-known/security.txt)|–|The bank's signed contact file links its current disclosure policy.|
+|[Schrack Technik](https://www.schrack.com)|[Policy](https://www.schrack.com/schrack-technik/product-safety-risk-reporting)|–|[Serbian version of the group policy](https://www.schrack.rs/footer-navigation/prijava-rizika-po-sajber-bezbednost-proizvoda)|

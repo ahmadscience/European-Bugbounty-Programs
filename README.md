@@ -18,7 +18,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**1048 named entries** in 55 countries · 941 active · 228 bug bounties · 500 disclosure policies · 213 contact only · Last updated 2026-12-16
+**1053 named entries** in 55 countries · 946 active · 228 bug bounties · 504 disclosure policies · 214 contact only · Last updated 2026-12-16
 
 ## Countries
 
@@ -29,10 +29,10 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇦🇱 [Albania](countries/al.md) | – | 2 | – | 2 |
 | 🇦🇩 [Andorra](countries/ad.md) | – | – | 2 | 2 |
 | 🇦🇲 [Armenia](countries/am.md) | – | 3 | – | 3 |
-| 🇦🇹 [Austria](countries/at.md) | 1 | 4 | – | 5 |
+| 🇦🇹 [Austria](countries/at.md) | 1 | 5 | – | 6 |
 | 🇦🇿 [Azerbaijan](countries/az.md) | 1 | 1 | – | 2 |
 | 🇧🇾 [Belarus](countries/by.md) | – | – | 1 | 1 |
-| 🇧🇪 [Belgium](countries/be.md) | 36 | 26 | 3 | 65 |
+| 🇧🇪 [Belgium](countries/be.md) | 36 | 28 | 3 | 67 |
 | 🇧🇦 [Bosnia and Herzegovina](countries/ba.md) | – | 1 | 1 | 2 |
 | 🇧🇬 [Bulgaria](countries/bg.md) | – | 4 | – | 4 |
 | 🇭🇷 [Croatia](countries/hr.md) | – | 3 | – | 3 |
@@ -55,10 +55,10 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇮🇹 [Italy](countries/it.md) | – | 5 | – | 5 |
 | 🇯🇪 [Jersey](countries/je.md) | – | 1 | 1 | 2 |
 | 🇰🇿 [Kazakhstan](countries/kz.md) | 1 | 1 | – | 2 |
-| 🇽🇰 [Kosovo](countries/xk.md) | – | – | 1 | 1 |
+| 🇽🇰 [Kosovo](countries/xk.md) | – | – | 2 | 2 |
 | 🇱🇻 [Latvia](countries/lv.md) | – | 6 | – | 6 |
 | 🇱🇮 [Liechtenstein](countries/li.md) | 1 | 1 | – | 2 |
-| 🇱🇹 [Lithuania](countries/lt.md) | 2 | – | – | 2 |
+| 🇱🇹 [Lithuania](countries/lt.md) | 2 | 1 | – | 3 |
 | 🇱🇺 [Luxembourg](countries/lu.md) | – | 3 | 1 | 4 |
 | 🇲🇹 [Malta](countries/mt.md) | – | 3 | – | 3 |
 | 🇲🇩 [Moldova](countries/md.md) | – | 3 | – | 3 |
@@ -84,7 +84,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇻🇦 Vatican City | – | – | – | – |
 | 🇪🇺 [European Union institutions](countries/eu.md) | – | 4 | – | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 3 | 13 |
-| **Total** | **228** | **500** | **213** | **941** |
+| **Total** | **228** | **504** | **214** | **946** |
 
 ## Public bug bounties with cash rewards
 

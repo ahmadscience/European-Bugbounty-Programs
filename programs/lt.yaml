@@ -39,3 +39,15 @@
   rewards: []
   comment: The port's indexed first-party policy includes a reporting form. Direct automated requests returned
     HTTP 403.
+
+- name: MB GRIMM.LT
+  unit: PDVS
+  url: https://grimm.lt
+  unit_url: https://pdvs.lt
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://pdvs.lt/pazeidziamumu-atskleidimas/
+  rewards: []
+  source: https://pdvs.lt/privatumo-politika/
+  source_name: Operator and registered address

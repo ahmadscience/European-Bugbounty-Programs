@@ -48,3 +48,13 @@
   source_name: A1 Serbia disclosure instructions
   comment: A1 Serbia and A1 North Macedonia publish local disclosure instructions that route reports to the
     same group inbox.
+
+- name: Schrack Technik
+  url: https://www.schrack.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.schrack.com/schrack-technik/product-safety-risk-reporting
+  rewards: []
+  source: https://www.schrack.rs/footer-navigation/prijava-rizika-po-sajber-bezbednost-proizvoda
+  source_name: Serbian version of the group policy
