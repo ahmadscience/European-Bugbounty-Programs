@@ -29,7 +29,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Latvia State Radio and Television Centre](https://www.lvrtc.lv/)|[Policy](https://cvd.cert.lv/programs/view/87)|–|–|
 |[Latvijas Banka](https://www.bank.lv)|[Policy](https://www.bank.lv/en/vulnerability-disclosure-policy)|–|Reports go directly to Latvijas Banka or through CERT.LV's coordinated disclosure platform.|
 |[Latvijas Pasts](https://www.pasts.lv)|[Policy](https://cvd.cert.lv/programs/view/26)|–|–|
-|[Liepāja State City Municipality](https://www.liepaja.lv)|[Policy](https://cvd.cert.lv/programs/view/18)|–|–|
+|[Liepāja State City Municipality](https://www.epakalpojumi.liepaja.lv/)|[Policy](https://cvd.cert.lv/programs/view/18)|–|–|
 |[Ministry of Finance](https://www.fm.gov.lv)|[Policy](https://cvd.cert.lv/programs/view/86)|–|–|
 |[Mintos](https://www.mintos.com)|[Policy](https://cvd.cert.lv/programs/view/80)|–|–|
 |[Motify](https://motify.lv)|[Policy](https://cvd.cert.lv/programs/view/46)|–|–|
