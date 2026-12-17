@@ -50,3 +50,211 @@
   type: vdp
   program_url: https://cvd.cert.lv/programs/view/87
   rewards: []
+
+- name: Jūrmala State City Municipality
+  url: https://www.jurmala.lv
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://cvd.cert.lv/programs/view/11
+  rewards: []
+
+- name: Liepāja State City Municipality
+  url: https://www.liepaja.lv
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://cvd.cert.lv/programs/view/18
+  rewards: []
+
+- name: Ropaži Municipality
+  url: https://www.ropazi.lv
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://cvd.cert.lv/programs/view/23
+  rewards: []
+
+- name: NIC.LV
+  url: https://www.nic.lv
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://cvd.cert.lv/programs/view/25
+  rewards: []
+
+- name: Latvijas Pasts
+  url: https://www.pasts.lv
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://cvd.cert.lv/programs/view/26
+  rewards: []
+
+- name: DelfinGroup
+  url: https://www.delfingroup.lv
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://cvd.cert.lv/programs/view/29
+  rewards: []
+
+- name: airBaltic
+  url: https://www.airbaltic.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://cvd.cert.lv/programs/view/30
+  rewards: []
+
+- name: Motify
+  url: https://motify.lv
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://cvd.cert.lv/programs/view/46
+  rewards: []
+
+- name: ALTUM
+  url: https://www.altum.lv
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://cvd.cert.lv/programs/view/49
+  rewards: []
+
+- name: Vidzemes slimnīca
+  url: https://www.vidzemesslimnica.lv
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://cvd.cert.lv/programs/view/56
+  rewards: []
+
+- name: Riga Technical University
+  url: https://www.rtu.lv
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://cvd.cert.lv/programs/view/58
+  rewards: []
+
+- name: Rīgas meži
+  url: https://rigasmezi.lv
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://cvd.cert.lv/programs/view/62
+  rewards: []
+
+- name: Higher Education and Science IT Shared Services Centre
+  url: https://vpc.lv/lv/
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://cvd.cert.lv/programs/view/77
+  rewards: []
+
+- name: Mintos
+  url: https://www.mintos.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://cvd.cert.lv/programs/view/80
+  rewards: []
+
+- name: Ministry of Finance
+  url: https://www.fm.gov.lv
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://cvd.cert.lv/programs/view/86
+  rewards: []
+
+- name: Jūrmalas slimnīca
+  url: https://www.jurmalasslimnica.lv
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://cvd.cert.lv/programs/view/88
+  rewards: []
+
+- name: Latvenergo
+  url: https://elektrumgroup.com/lv
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://cvd.cert.lv/programs/view/93
+  rewards: []
+
+- name: State Emergency Medical Service
+  url: https://www.nmpd.gov.lv
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://cvd.cert.lv/programs/view/95
+  rewards: []
+
+- name: OffSeq
+  url: https://offseq.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://cvd.cert.lv/programs/view/101
+  rewards: []
+
+- name: ANKRAVS INC.
+  url: https://www.ankravs.lv
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://cvd.cert.lv/programs/view/105
+  rewards: []
+
+- name: Riga East Clinical University Hospital
+  url: https://aslimnica.lv
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://cvd.cert.lv/programs/view/106
+  rewards: []
+
+- name: Sadales tīkls
+  url: https://sadalestikls.lv
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://cvd.cert.lv/programs/view/107
+  rewards: []
+
+- name: Text2reach
+  url: https://text2reach.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://cvd.cert.lv/programs/view/109
+  rewards: []
+
+- name: University of Latvia Institute of Mathematics and Computer Science
+  url: https://www.lumii.lv
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://cvd.cert.lv/programs/view/113
+  rewards: []
+
+- name: University of Latvia
+  url: https://www.lu.lv
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://cvd.cert.lv/programs/view/117
+  rewards: []
+
+- name: Cyber Intelligence and Defence Centre
+  url: https://www.kiac.lv
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://cvd.cert.lv/programs/view/119
+  rewards: []
