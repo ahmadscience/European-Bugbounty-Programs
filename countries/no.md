@@ -4,7 +4,7 @@ Generated from [`programs/no.yaml`](../programs/no.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**100 named entries** · 87 active · 12 uncertain · 1 paused
+**101 named entries** · 88 active · 12 uncertain · 1 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -18,7 +18,7 @@ Active programs with cash rewards · **7**
 |[Dune Analytics](https://dune.com)|[Policy](https://docs.dune.com/web-app/bug-bounty)|<span title="Money">💰</span>|Norwegian-founded, now an international company.|
 |[Kantega](https://www.kantega.no) - Kantega SSO|[Bugcrowd](https://bugcrowd.com/engagements/kantega)<br>[security.txt](https://www.kantega.no/.well-known/security.txt)|<span title="Money">💰</span>|Covers the SSO product, not necessarily all of kantega.no.<br>Launched Sep 2020|
 |[Morgenbladet](https://morgenbladet.no)|[Policy](https://www.morgenbladet.no/kontakt-oss)|Unspecified|See “Sikkerhetsfeil og bug bounty”. Rewards depend on severity and report detail.|
-|[NBX](https://nbx.com)|[Open Bug Bounty](https://openbugbounty.org/bugbounty/nbxsec/)<br>[security.txt](https://app.nbx.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Rewards are paid in bitcoin.<br>[NBX](https://nbx.com/en/security)|
+|[NBX](https://nbx.com)|[Open Bug Bounty](https://openbugbounty.org/bugbounty/nbxsec/)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Rewards are paid in bitcoin.<br>[NBX responsible disclosure policy](https://nbx.com/en/security)|
 |[Opera Software](https://www.opera.com)|[Bugcrowd](https://bugcrowd.com/opera)<br>[security.txt](https://opera.com/.well-known/security.txt)|<span title="Money">💰</span>|Launched no later than 2018 · [Opera](https://security.opera.com/en/bug-bounty/)|
 |[TIDAL](https://tidal.com) <span title="Paused">⏸️</span>|[Bugcrowd](https://bugcrowd.com/engagements/tidal-bugbounty)<br>[security.txt](https://tidal.com/.well-known/security.txt)|<span title="Money">💰</span>|Bugcrowd lists the program as paused.<br>Launched Jul 2022|
 |[Visma](https://visma.no)|[Intigriti](https://app.intigriti.com/researcher/programs/visma/visma)|<span title="Money">💰</span>|[Visma](https://www.visma.com/trust-centre/responsible-disclosure)|
@@ -42,7 +42,7 @@ Participation requires an invitation from the organization or the platform.
 |[Signicat](https://www.signicat.com)|Intigriti<br>[security.txt](https://www.signicat.com/.well-known/security.txt)|<span title="Money">💰</span>|[Intigriti](https://app.intigriti.com/programs/signicat/signicatresponsibledisclosure/detail)|
 |[Sparebank 1](https://www.sparebank1.no)|Intigriti<br>[security.txt](https://www.sparebank1.no/.well-known/security.txt)|<span title="Money">💰</span>|Launched Nov 2021 · [kode24](https://www.kode24.no/artikkel/slik-blir-du-dusorjeger-for-sparebank-1/76160552)|
 |[Storebrand](https://www.storebrand.no)|Intigriti<br>[security.txt](https://www.storebrand.no/.well-known/security.txt)|<span title="Money">💰</span>|Launched Feb 2025 · [BankShift](https://www.bankshift.no/teknologi/storebrand-apne-om-angrep-i-egne-systemer-noen-hadde-tatt-over-koden-som-andre-hadde-laget/457471)|
-|[Vend](https://vend.com) - [FINN.no](https://finn.no)|HackerOne<br>[security.txt](https://finn.no/.well-known/security.txt)|<span title="Money">💰</span>|Formerly part of Schibsted/Adevinta, now a separate company.<br>Launched Sep 2019 · [Medium](https://medium.com/finn-no/one-year-with-a-private-bug-bounty-program-f928a57ad026)|
+|[Vend](https://vend.com) - [FINN.no](https://finn.no)|HackerOne|<span title="Money">💰</span>|Formerly part of Schibsted/Adevinta, now a separate company.<br>Launched Sep 2019 · [Medium](https://medium.com/finn-no/one-year-with-a-private-bug-bounty-program-f928a57ad026)|
 
 A further 3 private entries without a name are left out of the tables and counts.
 
@@ -105,6 +105,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Universitetet i Oslo](https://www.uio.no)|[Policy](https://www.uio.no/english/services/it/security/cert/vulnerability-disclosure-policy.html)<br>[security.txt](https://www.uio.no/.well-known/security.txt)|–|Run by UiO-CERT.|
 |[Universitetet i Oslo](https://www.uio.no) - Nettskjema|[Policy](https://www.uio.no/tjenester/it/adm-app/nettskjema/mer-om/informasjonssikkerhet/responsible-disclosure.html)|–|Separate policy for Nettskjema. No bounty program.|
 |[Veisla Software](https://veislasoftware.no)|[Policy](https://veislasoftware.no/no/disclosure)|–|Covers Veisla. No paid bounty program.|
+|[Vend](https://vend.com)|[Policy](https://vend.com/responsible-disclosure-policy.txt)|<span title="Hall of Fame">🏆</span>|Vend publishes a group disclosure policy and recognizes qualifying reports in its Security Hall of Fame.|
 |[Vestland fylkeskommune](https://www.vestlandfylke.no)|[Policy](https://www.vestlandfylke.no/security-policy)|–|–|
 |[Vipps](https://vipps.no)|[Policy](https://vipps.no/sikkerhet/responsible-disclosure-policy/)<br>[security.txt](https://vipps.no/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|–|
 |[Visma](https://visma.no)|[Intigriti](https://app.intigriti.com/researcher/programs/visma/VismaResponsibleDisclosure)|<span title="Swag">👕</span> <span title="Hall of Fame">🏆</span>|[Visma](https://www.visma.com/trust-centre/responsible-disclosure)|
@@ -160,6 +161,7 @@ These programs may credit researchers publicly. Terms vary.
 - [Signicat](https://app.intigriti.com/programs/signicat/signicatresponsibledisclosure/detail)
 - [Telenor](https://hackerone.com/telenor_group)
 - [TV 2](https://info.tv2.no/info/artikkel/responsible-disclosure-policy)
+- [Vend](https://vend.com/responsible-disclosure-policy.txt)
 - [Vipps](https://vipps.no/sikkerhet/responsible-disclosure-policy/)
 - [Visma](https://app.intigriti.com/researcher/programs/visma/VismaResponsibleDisclosure)
 - [Whereby](https://whereby.com/information/security/vdp/)
