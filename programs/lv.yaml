@@ -60,7 +60,7 @@
   rewards: []
 
 - name: Liepāja State City Municipality
-  url: https://www.liepaja.lv
+  url: https://www.epakalpojumi.liepaja.lv/
   platform: none
   visibility: public
   type: vdp
