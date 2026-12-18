@@ -20,3 +20,13 @@
   security_txt: https://inboxy.net/.well-known/security.txt
   rewards: []
   comment: The terms identify Polimimetic Limited as the Guernsey operator.
+
+- name: Islands AI
+  url: https://islandsai.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://islandsai.com/security
+  rewards: []
+  source: https://islandsai.com/trust
+  source_name: Guernsey operator details
