@@ -347,7 +347,6 @@
   type: rdp
   program_url: https://www.nbim.no/en/responsible-disclosure-policy/
   rewards: [hall-of-fame]
-  security_txt: https://www.nbim.no/.well-known/security.txt
   comment: Manages the Government Pension Fund Global, known as the Oil Fund.
 
 - name: Infront

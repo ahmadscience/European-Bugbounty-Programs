@@ -79,7 +79,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Klarbok](https://klarbok.no)|[Policy](https://klarbok.no/sikkerhet.html)|–|See section 10 on responsible disclosure.|
 |[KLP](https://www.klp.no)|[Policy](https://www.klp.no/om-klp/personvern/slik-sikrer-vi-din-informasjon)<br>[security.txt](https://www.klp.no/.well-known/security.txt)|–|Contact: sikkerhet@klp.no, PGP preferred.|
 |[Kravklar](https://kravklar.no)|[Policy](https://kravklar.no/security)<br>[security.txt](https://kravklar.no/.well-known/security.txt)|–|See the vulnerability reporting section.|
-|[NBIM](https://www.nbim.no)|[Policy](https://www.nbim.no/en/responsible-disclosure-policy/)<br>[security.txt](https://www.nbim.no/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|Manages the Government Pension Fund Global, known as the Oil Fund.|
+|[NBIM](https://www.nbim.no)|[Policy](https://www.nbim.no/en/responsible-disclosure-policy/)|<span title="Hall of Fame">🏆</span>|Manages the Government Pension Fund Global, known as the Oil Fund.|
 |[Nettavisen](https://www.nettavisen.no) - Nettavisen Sport <span title="Uncertain status">⚠️</span>|[HackerOne](https://hackerone.com/nettavisen_sport)|–|Program terms and scope are unconfirmed.|
 |[nimly](https://nimly.no)|[Policy](https://nimly.no/rapportering-av-sarbarheter/)|–|For vulnerabilities in nimly products and services.|
 |[Nordea](https://www.nordea.com)|[HackerOne](https://hackerone.com/nordea)|<span title="Hall of Fame">🏆</span>|Nordic group, also covers Norwegian operations.|

@@ -199,7 +199,6 @@
   type: bug-bounty
   program_url: https://www.childcare.co.uk/responsible-disclosure-policy
   rewards: [money, hall-of-fame]
-  security_txt: https://www.childcare.co.uk/.well-known/security.txt
   comment: Cash or voucher rewards at its discretion.
 
 - name: City of York Council
@@ -284,7 +283,6 @@
   type: vdp
   program_url: https://www.darktrace.com/legal/vulnerability-disclosure-policy
   rewards: []
-  security_txt: https://www.darktrace.com/.well-known/security.txt
 
 - name: Department of Finance Northern Ireland
   url: https://www.finance-ni.gov.uk
@@ -665,7 +663,6 @@
   type: vdp
   program_url: https://www.nccgroup.com/vulnerability-disclosure-programme/
   rewards: []
-  security_txt: https://www.nccgroup.com/.well-known/security.txt
 
 - name: News Corp
   url: https://newscorp.com
