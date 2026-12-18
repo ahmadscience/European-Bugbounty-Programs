@@ -48,3 +48,14 @@
   program_url: https://tehisabiline.ee/avalikustamine/
   rewards: [hall-of-fame]
   comment: The Estonian operator offers optional public credit.
+
+- name: AetherVortex
+  url: https://aethervortex.eu
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://aethervortex.eu/et/security/
+  rewards: []
+  security_txt: https://aethervortex.eu/.well-known/security.txt
+  source: https://aethervortex.eu/et/legal/
+  source_name: Estonian operator details

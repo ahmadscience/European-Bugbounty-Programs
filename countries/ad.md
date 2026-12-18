@@ -4,9 +4,17 @@ Generated from [`programs/ad.yaml`](../programs/ad.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**2 named entries** · 2 active · 0 uncertain · 0 paused
+**3 named entries** · 3 active · 0 uncertain · 0 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
+
+## Disclosure policies
+
+Published rules for reporting vulnerabilities (VDP and responsible disclosure).
+
+|Organization|Reporting|Rewards|Notes and source|
+|---|---|---|---|
+|[BlackDogs Security](https://blackdogs.io) - BlackDogs CSIRT Andorra|[Policy](https://blackdogs.io/csirt/andorra/rfc2350/ca/index.html)|–|Section 5.3 takes vulnerability reports for the Andorran operator. Its local team handles reports for its own constituency under the shared group policy.<br>[Coordinated disclosure policy](https://blackdogs.io/csirt/vulnerability-disclosure/ca/index.html)|
 
 ## Contact only
 
