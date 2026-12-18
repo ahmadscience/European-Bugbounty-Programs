@@ -90,7 +90,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Knab](https://www.knab.nl)|[Policy](https://www.knab.nl/veiligheid/beveiligingslek-melden)|–|Its security.txt expired in December 2025.|
 |[KPN](https://www.kpn.com)|[Policy](https://www.kpn.com/algemeen/missie-en-privacy-statement/security-vulnerability/report-security-vulnerability.htm)<br>[security.txt](https://www.kpn.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|–|
 |[Leiden University](https://www.universiteitleiden.nl)|[Policy](https://www.staff.universiteitleiden.nl/binaries/content/assets/ul2staff/ict/responsible-disclosure-eng.pdf)|–|Its security.txt expired in November 2026.|
-|[LUMC](https://www.lumc.nl)|[Policy](https://www.lumc.nl/coordinated-vulnerability-disclosure-cvd/)<br>[security.txt](https://www.lumc.nl/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|Leiden University Medical Center.|
+|[LUMC](https://www.lumc.nl)|[Policy](https://www.lumc.nl/coordinated-vulnerability-disclosure-cvd/)|<span title="Hall of Fame">🏆</span>|Leiden University Medical Center.|
 |[Menzis](https://www.menzis.nl)|[Policy](https://www.menzis.nl/klantenservice/responsible-disclosure)<br>[security.txt](https://www.menzis.nl/.well-known/security.txt)|–|–|
 |[Mijndomein](https://www.mijndomein.nl)|[Policy](https://www.mijndomein.nl/over-mijndomein/ethisch-hacken)<br>[security.txt](https://www.mijndomein.nl/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|–|
 |[Myndr](https://www.myndr.nl)|[HackerOne](https://hackerone.com/myndr)|–|–|

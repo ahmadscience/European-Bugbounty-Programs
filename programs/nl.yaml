@@ -529,7 +529,6 @@
   type: rdp
   program_url: https://www.lumc.nl/coordinated-vulnerability-disclosure-cvd/
   rewards: [hall-of-fame]
-  security_txt: https://www.lumc.nl/.well-known/security.txt
   comment: Leiden University Medical Center.
 
 - name: Menzis

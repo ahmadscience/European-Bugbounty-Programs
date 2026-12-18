@@ -20,7 +20,7 @@ Active programs with cash rewards · **27**
 |[Automation Consultants](https://www.appfox.io) - [AppFox](https://www.appfox.io)|[Bugcrowd](https://bugcrowd.com/engagements/automationconsultants)|<span title="Money">💰</span>|Atlassian Marketplace apps.|
 |[Blockchain.com](https://www.blockchain.com)|[Bugcrowd](https://bugcrowd.com/engagements/blockchain-dot-com)<br>[security.txt](https://www.blockchain.com/.well-known/security.txt)|<span title="Money">💰</span>|Global headquarters in London.|
 |[Canva](https://www.canva.com) - [Flourish](https://flourish.studio)|[Bugcrowd](https://bugcrowd.com/engagements/flourish)|<span title="Money">💰</span>|Flourish is a London-based data visualisation company owned by Canva.|
-|[Childcare.co.uk](https://www.childcare.co.uk)|[Policy](https://www.childcare.co.uk/responsible-disclosure-policy)<br>[security.txt](https://www.childcare.co.uk/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Cash or voucher rewards at its discretion.|
+|[Childcare.co.uk](https://www.childcare.co.uk)|[Policy](https://www.childcare.co.uk/responsible-disclosure-policy)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Cash or voucher rewards at its discretion.|
 |[Comcast](https://corporate.comcast.com) - [Sky UK and Ireland](https://www.sky.com)|[Bugcrowd](https://bugcrowd.com/engagements/sky-plc-mbb-og)|<span title="Money">💰</span>|Named a VDP, but Bugcrowd lists rewards of up to 1000.|
 |[Electroneum](https://electroneum.com)|[Bugcrowd](https://bugcrowd.com/engagements/smartchain-mbb-og)|<span title="Money">💰</span>|Covers the Electroneum Smart Chain. A second Bugcrowd engagement covers the end-of-life legacy blockchain.|
 |[Entain](https://www.entaingroup.com)|[Bugcrowd](https://bugcrowd.com/engagements/entain-public-mbb-og)|<span title="Money">💰</span>|Covers brands such as Ladbrokes, Coral and partypoker. A separate Bugcrowd engagement covers casino game logic flaws.|
@@ -72,7 +72,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Co-op](https://www.coop.co.uk) <span title="Uncertain status">⚠️</span>|[Policy](https://www.coop.co.uk/terms/vulnerability-disclosure)|–|The security.txt expired in September 2026 and the policy page blocks automated access.|
 |[Consumer Council for Water](https://www.ccw.org.uk)|[HackerOne](https://www.ccw.org.uk/vulnerability-reporting/)|–|The official reporting policy directs submissions to the organisation's HackerOne form.|
 |[Coventry Building Society](https://www.coventrybuildingsociety.co.uk) - [The Co-operative Bank](https://www.co-operativebank.co.uk)|[Policy](https://www.co-operativebank.co.uk/help-and-support/fraud-and-security/responsible-security-disclosure/)|–|Also covers the smile brand.|
-|[Darktrace](https://www.darktrace.com)|[Policy](https://www.darktrace.com/legal/vulnerability-disclosure-policy)<br>[security.txt](https://www.darktrace.com/.well-known/security.txt)|–|–|
+|[Darktrace](https://www.darktrace.com)|[Policy](https://www.darktrace.com/legal/vulnerability-disclosure-policy)|–|–|
 |[Department of Finance Northern Ireland](https://www.finance-ni.gov.uk)|[HackerOne](https://www.finance-ni.gov.uk/articles/vulnerability-disclosure)<br>[security.txt](https://www.nidirect.gov.uk/.well-known/security.txt)|–|Covers nidirect.|
 |[Driver and Vehicle Standards Agency](https://www.gov.uk/government/organisations/driver-and-vehicle-standards-agency)|[HackerOne](https://www.gov.uk/guidance/report-a-vulnerability-on-a-dvsa-system)|–|The security.txt on dvsa.gov.uk expired in 2024; the policy page is current.|
 |[Evri](https://www.evri.com)|[Policy](https://www.evri.com/responsible-disclosure-policy)|<span title="Hall of Fame">🏆</span>|No paid bounty; a token of appreciation may be offered at its discretion.|
@@ -92,7 +92,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Nationwide Building Society](https://www.nationwide.co.uk)|[Policy](https://www.nationwide.co.uk/help/fraud-and-security/report-security-vulnerability)<br>[security.txt](https://www.nationwide.co.uk/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|–|
 |[Nationwide Building Society](https://www.nationwide.co.uk) - [Virgin Money](https://uk.virginmoney.com)|[Policy](https://uk.virginmoney.com/disclosure-policy.html)|–|The security.txt expired in 2025; the policy page is current.|
 |[NatWest Group](https://www.natwestgroup.com)|Bugcrowd<br>[security.txt](https://www.natwest.com/.well-known/security.txt)|–|–|
-|[NCC Group](https://www.nccgroup.com)|[Policy](https://www.nccgroup.com/vulnerability-disclosure-programme/)<br>[security.txt](https://www.nccgroup.com/.well-known/security.txt)|–|–|
+|[NCC Group](https://www.nccgroup.com)|[Policy](https://www.nccgroup.com/vulnerability-disclosure-programme/)|–|–|
 |[News Corp](https://newscorp.com) - [News UK](https://www.news.co.uk)|[Policy](https://www.news.co.uk/vulnerability-disclosure/)|–|–|
 |[NHS Business Services Authority](https://www.nhsbsa.nhs.uk)|[HackerOne](https://www.nhsbsa.nhs.uk/our-policies/policies-and-procedures/security-vulnerability-disclosure-policy)|–|The security.txt expired in November 2026; the policy page is current.|
 |[Nominet](https://www.nominet.uk)|[HackerOne](https://hackerone.com/nominet)|–|–|
