@@ -250,7 +250,6 @@
   type: bug-bounty
   program_url: https://hackerone.com/spotify
   rewards: [money, hall-of-fame]
-  security_txt: https://www.spotify.com/.well-known/security.txt
   source: https://www.spotify.com/us/bounty/
   source_name: Spotify
 

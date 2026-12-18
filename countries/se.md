@@ -23,7 +23,7 @@ Active programs with cash rewards · **11**
 |[FindOut InfoVis](https://dependency-map.com)|[Bugcrowd](https://bugcrowd.com/engagements/FindOut-infovis)|<span title="Money">💰</span>|Atlassian Marketplace apps such as Dependency Map for Jira.|
 |[Klarna](https://www.klarna.com)|[HackerOne](https://hackerone.com/klarna)|<span title="Money">💰</span>|–|
 |[Securitas](https://www.securitas.com)|[Policy](https://www.securitas.com/sv/om-oss/ansvarsfull-redovisning/)|<span title="Money">💰</span>|Responsible disclosure program whose terms provide for possible rewards.|
-|[Spotify](https://www.spotify.com)|[HackerOne](https://hackerone.com/spotify)<br>[security.txt](https://www.spotify.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|[Spotify](https://www.spotify.com/us/bounty/)|
+|[Spotify](https://www.spotify.com)|[HackerOne](https://hackerone.com/spotify)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|[Spotify](https://www.spotify.com/us/bounty/)|
 |[Telenor](https://www.telenor.com) - [Telenor Sweden](https://www.telenor.se)|[YesWeHack](https://yeswehack.com/programs/telenor-sweden-public-bug-bounty-program)<br>[security.txt](https://www.telenor.se/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Scope includes Telenor, Bredbandsbolaget, Vimla and Ownit.|
 
 ## Private bug bounties
