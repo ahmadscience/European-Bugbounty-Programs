@@ -888,7 +888,6 @@
   type: rdp
   program_url: https://www.starlingbank.com/security/disclosure/
   rewards: []
-  security_txt: https://www.starlingbank.com/.well-known/security.txt
 
 - name: Starling Bank
   url: https://www.starlingbank.com
@@ -897,7 +896,6 @@
   type: vdp
   program_url: https://hackerone.com/starling_bank
   rewards: []
-  security_txt: https://www.starlingbank.com/.well-known/security.txt
 
 - name: TalkTalk
   url: https://www.talktalk.co.uk

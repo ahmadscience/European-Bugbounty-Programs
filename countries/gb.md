@@ -106,8 +106,8 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[QinetiQ](https://www.qinetiq.com)|[HackerOne](https://hackerone.com/qinetiq)|–|–|
 |[Revolut](https://www.revolut.com)|[Intigriti](https://www.intigriti.com/programs/revolut/revolutvdp/detail)<br>[security.txt](https://www.revolut.com/.well-known/security.txt)|–|–|
 |[Scottish Government](https://www.gov.scot)|[HackerOne](https://www.gov.scot/publications/vulnerability-disclosure-policy/)<br>[security.txt](https://www.gov.scot/.well-known/security.txt)|–|–|
-|[Starling Bank](https://www.starlingbank.com)|[Policy](https://www.starlingbank.com/security/disclosure/)<br>[security.txt](https://www.starlingbank.com/.well-known/security.txt)|–|–|
-|[Starling Bank](https://www.starlingbank.com)|[HackerOne](https://hackerone.com/starling_bank)<br>[security.txt](https://www.starlingbank.com/.well-known/security.txt)|–|–|
+|[Starling Bank](https://www.starlingbank.com)|[Policy](https://www.starlingbank.com/security/disclosure/)|–|–|
+|[Starling Bank](https://www.starlingbank.com)|[HackerOne](https://hackerone.com/starling_bank)|–|–|
 |[Tesco](https://www.tesco.com)|[HackerOne](https://hackerone.com/tesco)<br>[security.txt](https://www.tesco.com/.well-known/security.txt)|–|–|
 |[The National Archives](https://www.nationalarchives.gov.uk)|[HackerOne](https://www.nationalarchives.gov.uk/.well-known/disclosure-policy.txt)|–|–|
 |[THG](https://www.thg.com)|[Policy](https://www.thg.com/security-issues/)|–|Self-hosted form alongside the Bugcrowd program.|

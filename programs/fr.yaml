@@ -186,7 +186,8 @@
   type: vdp
   program_url: https://capgemini.vulnerability-disclosure.com/p/Policy
   rewards: []
-  security_txt: https://www.capgemini.com/.well-known/security.txt
+  source: https://www.capgemini.com/security-vulnerability-notification/
+  source_name: Publisher reporting instructions
 
 - name: Carrefour
   url: https://www.carrefour.com
@@ -480,7 +481,6 @@
   type: vdp
   program_url: https://vdp.kering.com
   rewards: []
-  security_txt: https://www.kering.com/.well-known/security.txt
   comment: Covers Kering and all brands of the group.
 
 - name: L'Oréal
