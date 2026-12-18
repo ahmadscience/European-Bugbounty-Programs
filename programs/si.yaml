@@ -16,3 +16,24 @@
   type: rdp
   program_url: https://vitalit.si/en/vulnerability-disclosure
   rewards: []
+
+- name: Positiva rešitve
+  url: https://www.positiva.si
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.positiva.si/varnost/
+  rewards: [hall-of-fame]
+  security_txt: https://www.positiva.si/.well-known/security.txt
+  comment: The Slovenian reporting policy names the operator in Ljubljana and offers public acknowledgement on request.
+
+- name: Seltron
+  url: https://www.seltron.eu
+  platform: none
+  visibility: public
+  type: contact-only
+  program_url: https://www.seltron.eu/en/security/
+  rewards: []
+  source: https://www.seltron.eu/en/contact-seltron/
+  source_name: Slovenian operator details
+  comment: The product-security page publishes a direct reporting address.

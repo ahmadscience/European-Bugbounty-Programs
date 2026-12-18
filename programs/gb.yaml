@@ -749,7 +749,6 @@
   type: vdp
   program_url: https://www.ons.gov.uk/help/report-vulnerability
   rewards: []
-  security_txt: https://www.ons.gov.uk/.well-known/security.txt
 
 - name: Ofgem
   url: https://www.ofgem.gov.uk
@@ -758,7 +757,6 @@
   type: vdp
   program_url: https://www.ofgem.gov.uk/report-vulnerability
   rewards: []
-  security_txt: https://www.ofgem.gov.uk/.well-known/security.txt
 
 - name: OVO
   url: https://www.ovoenergy.com
