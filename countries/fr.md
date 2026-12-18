@@ -63,7 +63,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Assurance Maladie](https://www.ameli.fr)|[YesWeHack](https://assurance-maladie.vulnerability-disclosure.com)|–|VDP run by the CSIRT of the national health insurance fund CNAM.|
 |[Bouygues Telecom](https://www.bouyguestelecom.fr)|[Policy](https://app.yogosha.com/cvd/bouygues-telecom/PkK9PX6Iia0Ts5ya8A5dl)<br>[security.txt](https://www.bouyguestelecom.fr/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|Disclosure form hosted on Yogosha; security.txt links an acknowledgements page.|
 |[Caisse des Dépôts](https://www.caissedesdepots.fr)|[YesWeHack](https://vdp.caissedesdepots.fr)|–|–|
-|[Capgemini](https://www.capgemini.com)|[YesWeHack](https://capgemini.vulnerability-disclosure.com/p/Policy)<br>[security.txt](https://www.capgemini.com/.well-known/security.txt)|–|–|
+|[Capgemini](https://www.capgemini.com)|[YesWeHack](https://capgemini.vulnerability-disclosure.com/p/Policy)|–|[Publisher reporting instructions](https://www.capgemini.com/security-vulnerability-notification/)|
 |[Carrefour](https://www.carrefour.com)|[Policy](https://www.carrefour.com/disclosure)<br>[security.txt](https://www.carrefour.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|–|
 |[CHU de Lyon](https://www.chu-lyon.fr)|[Policy](https://www.chu-lyon.fr/security-policy.html)|–|Hospices Civils de Lyon. The security.txt expired on 2026-09-01, the policy page is still online.|
 |[Colas](https://www.colas.com)|[YesWeHack](https://vdp.colas.com)|–|–|
@@ -81,7 +81,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[GitGuardian](https://www.gitguardian.com)|[YesWeHack](https://vdp.gitguardian.com/)|–|The security.txt expired on 2025-12-31, the VDP is still online.|
 |[Hermès](https://www.hermes.com)|[YesWeHack](https://vdp.hermes.com/)<br>[security.txt](https://www.hermes.com/.well-known/security.txt)|–|–|
 |[Iliad](https://www.iliad.fr) - [Free](https://www.free.fr)|[YesWeHack](https://vdp.iliad-free.fr/p/Policy)<br>[security.txt](https://free.fr/.well-known/security.txt)|–|–|
-|[Kering](https://www.kering.com)|[YesWeHack](https://vdp.kering.com)<br>[security.txt](https://www.kering.com/.well-known/security.txt)|–|Covers Kering and all brands of the group.|
+|[Kering](https://www.kering.com)|[YesWeHack](https://vdp.kering.com)|–|Covers Kering and all brands of the group.|
 |[L'Oréal](https://www.loreal.com)|[YesWeHack](https://vdp.loreal.com)<br>[security.txt](https://loreal.com/.well-known/security.txt)|–|–|
 |[La Poste](https://www.lapostegroupe.com)|[YesWeHack](https://vdp.laposte.fr/p/Security-Information)<br>[security.txt](https://laposte.fr/.well-known/security.txt)|–|Covers La Poste S.A. and its subsidiaries, incl. La Banque Postale.|
 |[Legrand](https://www.legrand.com) <span title="Uncertain status">⚠️</span>|[Policy](https://www.legrand.com/cybersecurity/en/cvd-policy)<br>[security.txt](https://www.legrand.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span> ?|The signed security.txt is valid and links policy and wall of thanks, but those pages block automated requests.|

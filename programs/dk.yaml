@@ -91,7 +91,6 @@
   type: vdp
   program_url: https://www.home.saxo/legal/vulnerability-disclosure-policy/vulnerability-disclosure-policy
   rewards: [hall-of-fame]
-  security_txt: https://www.home.saxo/.well-known/security.txt
 
 - name: Tryg
   url: https://tryg.com
