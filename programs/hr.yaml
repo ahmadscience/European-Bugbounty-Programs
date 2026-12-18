@@ -25,3 +25,14 @@
   type: rdp
   program_url: https://zenith.hr/en/responsible-disclosure/
   rewards: []
+
+- name: Dalmos Systems
+  url: https://dalmossystems.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://dalmossystems.com/sigurnost/
+  rewards: []
+  security_txt: https://dalmossystems.com/.well-known/security.txt
+  source: https://dalmossystems.com/impresum/
+  source_name: Croatian registration and address

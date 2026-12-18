@@ -21,3 +21,15 @@
   rewards: []
   comment: The documentation publishes a vulnerability reporting address. The terms identify Alastia SLU in
     Andorra la Vella.
+
+- name: BlackDogs Security
+  unit: BlackDogs CSIRT Andorra
+  url: https://blackdogs.io
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://blackdogs.io/csirt/andorra/rfc2350/ca/index.html
+  rewards: []
+  source: https://blackdogs.io/csirt/vulnerability-disclosure/ca/index.html
+  source_name: Coordinated disclosure policy
+  comment: Section 5.3 takes vulnerability reports for the Andorran operator. Its local team handles reports for its own constituency under the shared group policy.
