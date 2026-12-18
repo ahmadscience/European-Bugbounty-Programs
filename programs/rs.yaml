@@ -7,3 +7,25 @@
   type: rdp
   program_url: https://www.rnids.rs/en/security-policy
   rewards: []
+
+- name: LifeOrg
+  url: https://lifeorg.app
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://lifeorg.app/sr/legal/security/
+  rewards: []
+  security_txt: https://lifeorg.app/.well-known/security.txt
+  source: https://lifeorg.app/sr/legal/terms/
+  source_name: Serbian terms and registered operator
+
+- name: SubvencijeRadar
+  url: https://www.subvencijeradar.rs
+  platform: none
+  visibility: public
+  type: contact-only
+  program_url: https://www.subvencijeradar.rs/kontakt.html
+  rewards: []
+  source: https://www.subvencijeradar.rs/privatnost.html
+  source_name: Serbian operator information
+  comment: The contact page invites vulnerability reports for the service. The privacy notice identifies it as a project registered in Serbia.

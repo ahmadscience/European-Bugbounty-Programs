@@ -9,3 +9,14 @@
   program_url: https://semeistvo.by/.well-known/security.txt
   rewards: []
   source: https://semeistvo.by/.well-known/security.txt
+
+- name: WedNote
+  url: https://wednote.app
+  platform: none
+  visibility: public
+  type: contact-only
+  program_url: https://wednote.app/documents/incident-response-policy.html
+  rewards: []
+  source: https://wednote.app/contacts.html
+  source_name: Belarusian operator and contact details
+  comment: Section 6 of the incident response policy explicitly accepts vulnerability reports. The operator is registered in Minsk.

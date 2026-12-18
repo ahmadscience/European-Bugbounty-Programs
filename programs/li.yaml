@@ -18,3 +18,13 @@
   source: https://lcx.com/en/bug-bounty
   source_name: LCX bug bounty overview
   rewards: [money]
+
+- name: Liechtenstein National Administration
+  url: https://www.llv.li
+  unit: Public Bug Bounty
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://app.gobugfree.com/public/engagements/llv/llv-pub
+  rewards: [money]
+  comment: GObugfree hosts this paid public programme alongside the administration's separate disclosure policy.
