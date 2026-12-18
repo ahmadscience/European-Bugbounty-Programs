@@ -263,7 +263,6 @@
   type: rdp
   program_url: https://www.equinor.com/about-us/csirt
   rewards: []
-  security_txt: https://www.equinor.com/.well-known/security.txt
 
 - name: Euronext Securities Oslo
   url: https://www.euronext.com

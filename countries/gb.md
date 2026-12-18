@@ -78,7 +78,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Evri](https://www.evri.com)|[Policy](https://www.evri.com/responsible-disclosure-policy)|<span title="Hall of Fame">🏆</span>|No paid bounty; a token of appreciation may be offered at its discretion.|
 |[Gymshark](https://www.gymshark.com)|[HackerOne](https://hackerone.com/gymshark)|–|–|
 |[Hack The Box](https://www.hackthebox.com)|[HackerOne](https://hackerone.com/hack_the_box)<br>[security.txt](https://www.hackthebox.com/.well-known/security.txt)|–|–|
-|[John Lewis Partnership](https://www.johnlewispartnership.co.uk)|[Policy](https://hackerone.com/john_lewis)<br>[security.txt](https://www.johnlewis.com/.well-known/security.txt)|–|Policy listed in the HackerOne directory; reports go by email.|
+|[John Lewis Partnership](https://www.johnlewispartnership.co.uk)|[Policy](https://hackerone.com/john_lewis)|–|Policy listed in the HackerOne directory; reports go by email.|
 |[Kape Technologies](https://www.kape.com)|[Policy](https://www.kape.com/vulnerability-disclosure-program/)<br>[security.txt](https://www.kape.com/.well-known/security.txt)|–|–|
 |[Kroo](https://kroo.com)|[Policy](https://kroo.com/responsible-disclosure)<br>[security.txt](https://kroo.com/.well-known/security.txt)|–|–|
 |[Liverpool Victoria](https://www.lv.com)|[HackerOne](https://hackerone.com/liverpool_victoria)|–|–|

@@ -60,7 +60,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Cognite](https://www.cognite.com)|[Policy](https://docs.cognite.com/cdf/trust/vulnerability-disclosure-policy)<br>[security.txt](https://www.cognite.com/.well-known/security.txt)|–|–|
 |[Dagbladet](https://www.dagbladet.no) <span title="Uncertain status">⚠️</span>|[HackerOne](https://hackerone.com/dagbladet)|–|Generic HackerOne listing, scope and terms are unclear.|
 |[Digdir](https://www.digdir.no) <span title="Uncertain status">⚠️</span>|[Policy](https://www.digdir.no/digdir/responsible-disclosure-policy/6386)<br>[security.txt](https://www.digdir.no/.well-known/security.txt)|<span title="Hall of Fame">🏆</span> ?|The indexed policy confirms the reporting channel, but the site blocked the direct check.|
-|[Equinor](https://www.equinor.com)|[Policy](https://www.equinor.com/about-us/csirt)<br>[security.txt](https://www.equinor.com/.well-known/security.txt)|–|–|
+|[Equinor](https://www.equinor.com)|[Policy](https://www.equinor.com/about-us/csirt)|–|–|
 |[Euronext Securities Oslo](https://www.euronext.com)|[Policy](https://www.euronext.com/en/post-trade/euronext-securities/oslo/about-us/vulnerability-reporting)|–|Formerly Verdipapirsentralen, abbreviated VPS.|
 |[Finago](https://finago.no)|[Policy](https://finago.no/trust-center/sikkerhet)|–|See the vulnerability reporting section.|
 |[Gadder](https://gadder.no)|[Policy](https://gadder.no/sikkerhet)<br>[security.txt](https://gadder.no/.well-known/security.txt)|–|The Norwegian policy provides a reporting address, and the privacy notice identifies Gadder AS in Kristiansand.|
