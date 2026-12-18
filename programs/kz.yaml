@@ -18,3 +18,25 @@
   source_name: Bereke Bank launch announcement
   rewards: []
   comment: The bank announced a public Tumar.One program. Its individual terms could not be verified.
+
+- name: Freedom Bank Kazakhstan
+  url: https://bankffin.kz
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://bankffin.kz/kk/vulnerability-reporting-policy
+  rewards: []
+  source: https://bankffin.kz/ru/about
+  source_name: Bank operator and licensing details
+
+- name: Ticketon Events
+  unit: Freedom Ticketon
+  url: https://ticketon.kz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ticketon.kz/.well-known/security.txt
+  source: https://api-gw.ticketon.kz/f3/v1/images/oferta_ru.pdf
+  source_name: Ticketon operator terms
+  comment: The contact file validated. The separate Kazakh reporting page returned HTTP 403 on direct automated requests.
