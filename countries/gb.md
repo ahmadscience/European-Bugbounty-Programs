@@ -99,8 +99,8 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[OakNorth Bank](https://oaknorth.co.uk)|[HackerOne](https://hackerone.com/oaknorth_bank)|–|–|
 |[Octopus Energy Group](https://octopusenergy.group)|[HackerOne](https://hackerone.com/octopus-energy)<br>[security.txt](https://octopusenergy.group/.well-known/security.txt)|–|–|
 |[Octopus Energy Group](https://octopusenergy.group) - [Kraken](https://kraken.tech)|[HackerOne](https://hackerone.com/kraken-tech)<br>[security.txt](https://kraken.tech/.well-known/security.txt)|–|–|
-|[Office for National Statistics](https://www.ons.gov.uk)|[HackerOne](https://www.ons.gov.uk/help/report-vulnerability)<br>[security.txt](https://www.ons.gov.uk/.well-known/security.txt)|–|–|
-|[Ofgem](https://www.ofgem.gov.uk)|[HackerOne](https://www.ofgem.gov.uk/report-vulnerability)<br>[security.txt](https://www.ofgem.gov.uk/.well-known/security.txt)|–|–|
+|[Office for National Statistics](https://www.ons.gov.uk)|[HackerOne](https://www.ons.gov.uk/help/report-vulnerability)|–|–|
+|[Ofgem](https://www.ofgem.gov.uk)|[HackerOne](https://www.ofgem.gov.uk/report-vulnerability)|–|–|
 |[OVO](https://www.ovoenergy.com)|[Policy](https://www.ovoenergy.com/security)<br>[security.txt](https://www.ovoenergy.com/.well-known/security.txt)|–|–|
 |[Paddle](https://www.paddle.com)|[Policy](https://www.paddle.com/vulnerability-disclosure-policy)<br>[security.txt](https://www.paddle.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|–|
 |[QinetiQ](https://www.qinetiq.com)|[HackerOne](https://hackerone.com/qinetiq)|–|–|
