@@ -37,3 +37,25 @@
   source: https://www.seltron.eu/en/contact-seltron/
   source_name: Slovenian operator details
   comment: The product-security page publishes a direct reporting address.
+
+- name: Iskra
+  url: https://www.iskra.eu
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.iskra.eu/Prijava-ranljivosti-footer/
+  rewards: []
+  security_txt: https://www.iskra.eu/.well-known/security.txt
+  source: https://www.iskra.eu/en/Company-Information/
+  source_name: Slovenian company registration
+
+- name: Bankart
+  url: https://www.bankart.si
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.bankart.si/responsible-disclosure/
+  rewards: []
+  security_txt: https://www.bankart.si/.well-known/security.txt
+  source: https://www.bankart.si/en/contact-us/
+  source_name: Slovenian operator and address
