@@ -1,6 +1,6 @@
 # Data review and handoff · 2026-12-18
 
-**Status: first pass, incomplete.** New here? Read [AGENTS.md](AGENTS.md) first. 1100 entries in 57 validated data files. The first coverage pass reviewed every country and territory in the directory. Vatican City remains the only jurisdiction without a verified reporting channel. A dash in the README's country table means no active entry is listed.
+**Status: first pass, incomplete.** New here? Read [AGENTS.md](AGENTS.md) first. 1103 entries in 57 validated data files. The first coverage pass reviewed every country and territory in the directory. Vatican City remains the only jurisdiction without a verified reporting channel. A dash in the README's country table means no active entry is listed.
 
 ## How this edition was built
 
@@ -28,10 +28,10 @@
 | [France, Monaco, Andorra](docs/research-logs/fr-mc-ad.md) | fr (106), mc (1), ad (3) | Further Monaco and Andorra sources. |
 | Austria, Switzerland, Liechtenstein | at (6), ch (125), li (3) | Austrian and Liechtenstein industry and platform coverage. |
 | [Germany](docs/research-logs/de.md) | de (16) | First pass. Additional platform programs, sector coverage and broader `security.txt` discovery are still open. |
-| [Nordics and Baltics](docs/research-logs/nordic-baltic.md) | dk (32), se (73), fi (9), is (3), fo (4), ee (6), lv (32), lt (5) | Sector coverage in the new countries and the Swedish `security.txt` sweep. |
+| [Nordics and Baltics](docs/research-logs/nordic-baltic.md) | dk (32), se (73), fi (9), is (3), fo (4), ee (8), lv (32), lt (5) | Sector coverage in the new countries and the Swedish `security.txt` sweep. |
 | [Southern Europe](docs/research-logs/south.md) | es (20), pt (8), it (5), mt (5), sm (1), gr (4), cy (4) | **va**. Further Italy, Malta, Greece, Cyprus and San Marino sources. |
 | [Central and Eastern Europe](docs/research-logs/cee.md) | pl (34), cz (30), sk (5), si (6), hr (4), ro (4), bg (5), hu (3) | Sector coverage in the new countries. |
-| [East, Balkans, transcontinental](docs/research-logs/east.md) | ua (15), md (4), by (2), ru (3), rs (3), ba (2), me (2), mk (3), al (3), xk (2), tr (6), ge (4), am (4), az (3), kz (4) | Further reporting sources and platform coverage. |
+| [East, Balkans, transcontinental](docs/research-logs/east.md) | ua (15), md (4), by (2), ru (3), rs (3), ba (2), me (2), mk (3), al (4), xk (2), tr (6), ge (4), am (4), az (3), kz (4) | Further reporting sources and platform coverage. |
 
 The [European coverage pass](docs/research-logs/coverage-2026-12.md) and [follow-up](docs/research-logs/follow-up-2026-12.md) record earlier source checks. The [undercovered country review](docs/research-logs/undercovered-2026-12.md) covers the latest pass through all jurisdictions that started with three or fewer active entries.
 
