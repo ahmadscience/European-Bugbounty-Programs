@@ -18,7 +18,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**1092 named entries** in 55 countries · 985 active · 229 bug bounties · 538 disclosure policies · 218 contact only · Last updated 2026-12-18
+**1094 named entries** in 55 countries · 987 active · 229 bug bounties · 539 disclosure policies · 219 contact only · Last updated 2026-12-18
 
 ## Countries
 
@@ -26,7 +26,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 
 | Country | Bug bounties | Disclosure policies | Contact only | Total |
 |---|---|---|---|---|
-| 🇦🇱 [Albania](countries/al.md) | – | 2 | – | 2 |
+| 🇦🇱 [Albania](countries/al.md) | – | 2 | 1 | 3 |
 | 🇦🇩 [Andorra](countries/ad.md) | – | 1 | 2 | 3 |
 | 🇦🇲 [Armenia](countries/am.md) | – | 3 | – | 3 |
 | 🇦🇹 [Austria](countries/at.md) | 1 | 5 | – | 6 |
@@ -51,7 +51,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇭🇺 [Hungary](countries/hu.md) | – | 3 | – | 3 |
 | 🇮🇸 [Iceland](countries/is.md) | – | 2 | – | 2 |
 | 🇮🇪 [Ireland](countries/ie.md) | – | 5 | – | 5 |
-| 🇮🇲 [Isle of Man](countries/im.md) | – | 1 | 1 | 2 |
+| 🇮🇲 [Isle of Man](countries/im.md) | – | 2 | 1 | 3 |
 | 🇮🇹 [Italy](countries/it.md) | – | 5 | – | 5 |
 | 🇯🇪 [Jersey](countries/je.md) | – | 1 | 1 | 2 |
 | 🇰🇿 [Kazakhstan](countries/kz.md) | 1 | 2 | 1 | 4 |
@@ -84,7 +84,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇻🇦 Vatican City | – | – | – | – |
 | 🇪🇺 [European Union institutions](countries/eu.md) | – | 4 | – | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 3 | 13 |
-| **Total** | **229** | **538** | **218** | **985** |
+| **Total** | **229** | **539** | **219** | **987** |
 
 ## Public bug bounties with cash rewards
 

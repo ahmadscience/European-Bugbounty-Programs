@@ -18,3 +18,14 @@
   rewards: [hall-of-fame]
   security_txt: https://www.rtacorp.co/.well-known/security.txt
   comment: Its privacy policy identifies the Tirana-based operator.
+
+- name: AEGNET
+  url: https://www.aegnet.al
+  platform: none
+  visibility: public
+  type: contact-only
+  program_url: https://www.aegnet.al/siguria.php
+  rewards: []
+  source: https://www.aegnet.al/contact-us.php
+  source_name: Albanian operator and registration number
+  comment: Section 7 invites vulnerability reports for the operator's services.

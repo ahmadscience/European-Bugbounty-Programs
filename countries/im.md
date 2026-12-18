@@ -4,7 +4,7 @@ Generated from [`programs/im.yaml`](../programs/im.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**2 named entries** · 2 active · 0 uncertain · 0 paused
+**3 named entries** · 3 active · 0 uncertain · 0 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -14,6 +14,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
+|[Cyberinfra](https://screenjournal.ai) - ScreenJournal|[Policy](https://screenjournal.ai/legal/vulnerability-disclosure)<br>[security.txt](https://screenjournal.ai/.well-known/security.txt)|–|[Isle of Man operator terms](https://screenjournal.ai/terms-of-use)|
 |[Red5 Systems](https://www.red5.im)|[Policy](https://www.red5.im/vulnerability-disclosure-policy)|–|–|
 
 ## Contact only
