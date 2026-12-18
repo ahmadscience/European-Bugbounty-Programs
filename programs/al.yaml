@@ -16,4 +16,5 @@
   type: rdp
   program_url: https://www.rtacorp.co/disclosure
   rewards: [hall-of-fame]
+  security_txt: https://www.rtacorp.co/.well-known/security.txt
   comment: Its privacy policy identifies the Tirana-based operator.

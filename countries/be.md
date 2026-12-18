@@ -49,7 +49,7 @@ Active programs with cash rewards · **31**
 |[UZ Leuven](https://www.uzleuven.be)|[Intigriti](https://www.intigriti.com/programs/uz%20leuven/uzleuven/detail)|<span title="Money">💰</span>|Its security.txt expired in November 2026.|
 |[UZ Leuven](https://www.uzleuven.be) - [eHealth Hub VZN KUL](https://www.vznkul.be)|[Intigriti](https://www.intigriti.com/programs/uz%20leuven/ehealthhub%26meta-hubvznkul/detail)|<span title="Money">💰</span>|–|
 |[Venly](https://www.venly.io) <span title="Paused">⏸️</span>|[Intigriti](https://www.intigriti.com/programs/arkane/arkanenetwork/detail)|<span title="Money">💰</span>|Formerly Arkane Network. Intigriti lists the program as suspended.|
-|[VRT](https://www.vrt.be)|[Intigriti](https://www.intigriti.com/programs/vrtnv/vrtnv/detail)<br>[security.txt](https://www.vrt.be/.well-known/security.txt)|<span title="Money">💰</span>|–|
+|[VRT](https://www.vrt.be)|[Intigriti](https://www.intigriti.com/programs/vrtnv/vrtnv/detail)|<span title="Money">💰</span>|–|
 |[Water-link](https://www.water-link.be) <span title="Paused">⏸️</span>|[Intigriti](https://www.intigriti.com/programs/waterlink/water-link/detail)|<span title="Money">💰</span>|Intigriti lists the program as suspended.|
 
 ## Private bug bounties
@@ -88,7 +88,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[House of HR](https://houseofhr.com)|[Intigriti](https://www.intigriti.com/programs/houseofhr/houseofhrvulnerabilitydisclosureprogram/detail)|–|–|
 |[KU Leuven](https://www.kuleuven.be)|[Intigriti](https://www.intigriti.com/programs/kuleuven/kuleuvenrdp/detail)|–|Policy page: admin.kuleuven.be/icts/english/responsible-disclosure. A bounty may be paid in exceptional cases.|
 |[Nexuzhealth](https://www.nexuzhealth.com)|[Intigriti](https://www.intigriti.com/programs/nexuzhealth/nexuzhealthvdp/detail)|–|–|
-|[Odoo](https://www.odoo.com)|[Policy](https://www.odoo.com/security-report)<br>[security.txt](https://www.odoo.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The security.txt has no Expires field.|
+|[Odoo](https://www.odoo.com)|[Policy](https://www.odoo.com/security-report)|<span title="Hall of Fame">🏆</span>|–|
 |[Partena Professional](https://www.partena-professional.be)|[Intigriti](https://www.intigriti.com/programs/partenaprofessional/partenaprofessionalvdp/detail)|–|–|
 |[Port of Antwerp-Bruges](https://www.portofantwerpbruges.com) - [NxtPort](https://www.nxtport.com)|[Intigriti](https://www.intigriti.com/programs/portofantwerp/nxtportvdp/detail)<br>[security.txt](https://portofantwerpbruges.com/.well-known/security.txt)|–|–|
 |[Pretera](https://www.pretera.com)|[Policy](https://www.pretera.com/vulnerability-disclosure/)|–|[Operator and registered address](https://www.pretera.com/terms-and-conditions/)|
@@ -104,7 +104,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Vivaqua](https://www.vivaqua.be)|[Policy](https://www.vivaqua.be/en/vulnerability-report/)<br>[security.txt](https://vivaqua.be/.well-known/security.txt)|–|–|
 |[Vlerick Business School](https://www.vlerick.com)|[Intigriti](https://www.intigriti.com/programs/vlerickbusinessschool/vlerickbusinessschool/detail)|–|–|
 |[VOO](https://www.voo.be) <span title="Uncertain status">⚠️</span>|[Policy](https://www.voo.be/en/responsible-divulgation)|–|The page blocked automated checks; found via search on voo.be.|
-|[VRT](https://www.vrt.be)|[Policy](https://www.vrt.be/en/responsible-disclosure-policy-english-version/)<br>[security.txt](https://www.vrt.be/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The security.txt has no Expires field.|
+|[VRT](https://www.vrt.be)|[Policy](https://www.vrtinternational.com/responsible-disclosure)|<span title="Hall of Fame">🏆</span>|–|
 |[Water-link](https://www.water-link.be)|[Intigriti](https://www.intigriti.com/programs/waterlink/water-linkvdp/detail)|–|–|
 
 ## Contact only
@@ -124,4 +124,4 @@ These programs may credit researchers publicly. Terms vary.
 
 - [Odoo](https://www.odoo.com/security-report)
 - [RIZIV-INAMI](https://www.inami.fgov.be/.well-known/responsible-disclosure/index.html)
-- [VRT](https://www.vrt.be/en/responsible-disclosure-policy-english-version/)
+- [VRT](https://www.vrtinternational.com/responsible-disclosure)

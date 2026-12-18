@@ -490,8 +490,6 @@
   type: rdp
   program_url: https://www.odoo.com/security-report
   rewards: [hall-of-fame]
-  security_txt: https://www.odoo.com/.well-known/security.txt
-  comment: The security.txt has no Expires field.
 
 - name: Partena Professional
   url: https://www.partena-professional.be
@@ -717,17 +715,14 @@
   type: bug-bounty
   program_url: https://www.intigriti.com/programs/vrtnv/vrtnv/detail
   rewards: [money]
-  security_txt: https://www.vrt.be/.well-known/security.txt
 
 - name: VRT
   url: https://www.vrt.be
   platform: none
   visibility: public
   type: rdp
-  program_url: https://www.vrt.be/en/responsible-disclosure-policy-english-version/
+  program_url: https://www.vrtinternational.com/responsible-disclosure
   rewards: [hall-of-fame]
-  security_txt: https://www.vrt.be/.well-known/security.txt
-  comment: The security.txt has no Expires field.
 
 - name: Water-link
   url: https://www.water-link.be
