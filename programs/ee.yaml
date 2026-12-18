@@ -59,3 +59,24 @@
   security_txt: https://aethervortex.eu/.well-known/security.txt
   source: https://aethervortex.eu/et/legal/
   source_name: Estonian operator details
+
+- name: OTASync
+  unit: HotelSync
+  url: https://hotelsync.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://hotelsync.com/responsible-disclosure-policy/
+  rewards: []
+  source: https://hotelsync.com/privacy-policy/
+  source_name: Estonian operator and registration
+
+- name: C9 Group
+  url: https://c9group.dev
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://c9group.dev/fi/security
+  rewards: []
+  security_txt: https://c9group.dev/.well-known/security.txt
+  comment: The reporting page identifies C9 Group OÜ in Tallinn as the operator.

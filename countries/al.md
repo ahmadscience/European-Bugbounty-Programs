@@ -4,7 +4,7 @@ Generated from [`programs/al.yaml`](../programs/al.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**3 named entries** · 3 active · 0 uncertain · 0 paused
+**4 named entries** · 4 active · 0 uncertain · 0 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -15,6 +15,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
 |[National Cyber Security Authority Albania](https://aksk.gov.al)|[Policy](https://aksk.gov.al/wp-content/uploads/2026/01/Evidence_19_no.-317-dated-03.11.2025_English.pdf#page=6)|–|National coordinated vulnerability disclosure policy.|
+|[Open QCore](https://www.openqcore.com)|[Policy](https://www.openqcore.com/sq/company/security)<br>[security.txt](https://www.openqcore.com/.well-known/security.txt)|–|[Albanian operator and registration](https://www.openqcore.com/company/legal/terms)|
 |[Red Team Albania](https://www.rtacorp.co)|[Policy](https://www.rtacorp.co/disclosure)<br>[security.txt](https://www.rtacorp.co/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|Its privacy policy identifies the Tirana-based operator.|
 
 ## Contact only

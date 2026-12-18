@@ -4,7 +4,7 @@ Generated from [`programs/ee.yaml`](../programs/ee.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**6 named entries** · 6 active · 0 uncertain · 0 paused
+**8 named entries** · 8 active · 0 uncertain · 0 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -25,6 +25,8 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[AetherVortex](https://aethervortex.eu)|[Policy](https://aethervortex.eu/et/security/)<br>[security.txt](https://aethervortex.eu/.well-known/security.txt)|–|[Estonian operator details](https://aethervortex.eu/et/legal/)|
 |[Berryfoot Brewing Co.](https://kuulu.ee/en) - Kuulu|[Policy](https://kuulu.ee/en/security)|<span title="Hall of Fame">🏆</span>|The policy offers optional public credit.|
 |[Bolt](https://bolt.eu)|[Policy](https://bolt.eu/en/security/public-vulnerability/)<br>[security.txt](https://bolt.eu/.well-known/security.txt)|–|–|
+|[C9 Group](https://c9group.dev)|[Policy](https://c9group.dev/fi/security)<br>[security.txt](https://c9group.dev/.well-known/security.txt)|–|The reporting page identifies C9 Group OÜ in Tallinn as the operator.|
+|[OTASync](https://hotelsync.com) - HotelSync|[Policy](https://hotelsync.com/responsible-disclosure-policy/)|–|[Estonian operator and registration](https://hotelsync.com/privacy-policy/)|
 |[Request](https://request.ee)|[Policy](https://request.ee/turvalisus/avalikustamise-poliitika/)<br>[security.txt](https://request.ee/.well-known/security.txt)|–|–|
 |[Tehisabiline](https://tehisabiline.ee)|[Policy](https://tehisabiline.ee/avalikustamine/)|<span title="Hall of Fame">🏆</span>|The Estonian operator offers optional public credit.|
 

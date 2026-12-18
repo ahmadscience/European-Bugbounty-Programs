@@ -29,3 +29,14 @@
   source: https://www.aegnet.al/contact-us.php
   source_name: Albanian operator and registration number
   comment: Section 7 invites vulnerability reports for the operator's services.
+
+- name: Open QCore
+  url: https://www.openqcore.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.openqcore.com/sq/company/security
+  rewards: []
+  security_txt: https://www.openqcore.com/.well-known/security.txt
+  source: https://www.openqcore.com/company/legal/terms
+  source_name: Albanian operator and registration
