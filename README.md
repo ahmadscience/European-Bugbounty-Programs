@@ -279,7 +279,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Vinted](https://www.vinted.com)|🇱🇹 [Lithuania](countries/lt.md)|[Bugcrowd](https://bugcrowd.com/engagements/vinted-uab-mbb)|<span title="Money">💰</span>|–|
 |[Visma](https://visma.no)|🇳🇴 [Norway](countries/no.md)|[Intigriti](https://app.intigriti.com/researcher/programs/visma/visma)|<span title="Money">💰</span>|[Visma](https://www.visma.com/trust-centre/responsible-disclosure)|
 |[VK](https://vk.company) - [VKontakte](https://vk.com)|🇷🇺 [Russia](countries/ru.md)|[Standoff 365](https://bugbounty.standoff365.com/en-US/programs/vkontakte_vk)|<span title="Money">💰</span>|–|
-|[VRT](https://www.vrt.be)|🇧🇪 [Belgium](countries/be.md)|[Intigriti](https://www.intigriti.com/programs/vrtnv/vrtnv/detail)<br>[security.txt](https://www.vrt.be/.well-known/security.txt)|<span title="Money">💰</span>|–|
+|[VRT](https://www.vrt.be)|🇧🇪 [Belgium](countries/be.md)|[Intigriti](https://www.intigriti.com/programs/vrtnv/vrtnv/detail)|<span title="Money">💰</span>|–|
 |[Wallbox](https://wallbox.com)|🇪🇸 [Spain](countries/es.md)|[Policy](https://wallbox.com/.well-known/security-policy.html)<br>[security.txt](https://wallbox.com/.well-known/security.txt)|<span title="Money">💰</span>|–|
 |[Wise](https://wise.com)|🇬🇧 [United Kingdom](countries/gb.md)|[Bugcrowd](https://bugcrowd.com/engagements/wise)<br>[security.txt](https://wise.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|–|
 |[WithSecure](https://www.withsecure.com)|🇫🇮 [Finland](countries/fi.md)|[Policy](https://www.withsecure.com/en/about-us/vulnerability-reward-program/)|<span title="Money">💰</span>|–|

@@ -15,7 +15,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
 |[National Cyber Security Authority Albania](https://aksk.gov.al)|[Policy](https://aksk.gov.al/wp-content/uploads/2026/01/Evidence_19_no.-317-dated-03.11.2025_English.pdf#page=6)|–|National coordinated vulnerability disclosure policy.|
-|[Red Team Albania](https://www.rtacorp.co)|[Policy](https://www.rtacorp.co/disclosure)|<span title="Hall of Fame">🏆</span>|Its privacy policy identifies the Tirana-based operator.|
+|[Red Team Albania](https://www.rtacorp.co)|[Policy](https://www.rtacorp.co/disclosure)<br>[security.txt](https://www.rtacorp.co/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|Its privacy policy identifies the Tirana-based operator.|
 
 ## Hall of Fame
 

@@ -690,7 +690,6 @@
   type: rdp
   program_url: https://www.rug.nl/about-ug/policy-and-strategy/privacy-and-security-at-the-ug/responsible-disclosure
   rewards: [hall-of-fame]
-  security_txt: https://www.rug.nl/.well-known/security.txt
 
 - name: Saxion
   url: https://www.saxion.nl
