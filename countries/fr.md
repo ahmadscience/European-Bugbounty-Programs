@@ -22,12 +22,12 @@ Active programs with cash rewards · **23**
 |[Dassault Systèmes](https://www.3ds.com) - [3DS Outscale](https://www.outscale.com)|[YesWeHack](https://yeswehack.com/programs/outscale)|<span title="Money">💰</span>|–|
 |[DataDome](https://datadome.co)|[YesWeHack](https://yeswehack.com/programs/datadome-bug-bounty)|<span title="Money">💰</span>|A separate public Bot Bounty program on YesWeHack rewards bypasses of the bot protection.|
 |[Decathlon](https://www.decathlon.com)|[YesWeHack](https://yeswehack.com/programs/decathlon)<br>[security.txt](https://www.decathlon.fr/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|–|
-|[Doctolib](https://www.doctolib.fr)|[YesWeHack](https://yeswehack.com/programs/doctolib-public-bug-bounty-program)<br>[security.txt](https://www.doctolib.fr/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|–|
+|[Doctolib](https://www.doctolib.fr)|[YesWeHack](https://yeswehack.com/programs/doctolib-public-bug-bounty-program)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|[Publisher programme announcement](https://about.doctolib.com/news/doctolib-announces-the-public-launch-of-its-bug-bounty-program/)|
 |[Elements](https://elements-apps.com)|[Bugcrowd](https://bugcrowd.com/engagements/elements)|<span title="Money">💰</span>|Atlassian Marketplace app vendor based in Toulouse.|
 |[Ledger](https://www.ledger.com)|[Policy](https://donjon.ledger.com/bounty/)|<span title="Money">💰</span>|Run by the Ledger Donjon security team; covers devices, Ledger Wallet apps and web services.|
 |[Louis Vuitton](https://www.louisvuitton.com)|[YesWeHack](https://yeswehack.com/programs/louis-vuitton-malletier-public-bug-bounty-program)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Louis Vuitton Malletier, part of LVMH.|
 |[Mergify](https://mergify.com)|[HackerOne](https://hackerone.com/mergify)<br>[security.txt](https://mergify.com/.well-known/security.txt)|<span title="Money">💰</span>|–|
-|[OVHcloud](https://www.ovhcloud.com)|[YesWeHack](https://yeswehack.com/programs/ovh)<br>[security.txt](https://www.ovhcloud.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span> <span title="Swag">👕</span>|–|
+|[OVHcloud](https://www.ovhcloud.com)|[YesWeHack](https://yeswehack.com/programs/ovh)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span> <span title="Swag">👕</span>|–|
 |[Requirement Yogi](https://www.requirementyogi.com)|[Bugcrowd](https://bugcrowd.com/engagements/requirement-yogi)|<span title="Money">💰</span>|Atlassian Marketplace app vendor based in Sophia-Antipolis.|
 |[Santé publique France](https://www.santepubliquefrance.fr)|[YesWeHack](https://yeswehack.com/programs/sante-publique-france-bugbounty-public-program)|<span title="Money">💰</span>|–|
 |[Sorare](https://sorare.com)|[HackerOne](https://hackerone.com/sorare)<br>[security.txt](https://sorare.com/.well-known/security.txt)|<span title="Money">💰</span>|–|
@@ -68,6 +68,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[CHU de Lyon](https://www.chu-lyon.fr)|[Policy](https://www.chu-lyon.fr/security-policy.html)|–|Hospices Civils de Lyon. The security.txt expired on 2026-09-01, the policy page is still online.|
 |[Colas](https://www.colas.com)|[YesWeHack](https://vdp.colas.com)|–|–|
 |[CyberHealth](https://cyberhealth.fr)|[Policy](https://cyberhealth.fr/securite)<br>[security.txt](https://cyberhealth.fr/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The Paris cybersecurity business offers optional public acknowledgement.|
+|[Dailymotion](https://www.dailymotion.com)|[Policy](https://faq.dailymotion.com/hc/en-us/p/vulnerability-disclosure)|–|–|
 |[Danone](https://www.danone.com)|[YesWeHack](https://vdp.danone.com/)<br>[security.txt](https://www.danone.com/.well-known/security.txt)|–|–|
 |[Decathlon](https://www.decathlon.com)|[YesWeHack](https://vdp.decathlon.net)<br>[security.txt](https://www.decathlon.fr/.well-known/security.txt)|–|Covers connected sport products and European e-commerce sites.|
 |[Deezer](https://www.deezer.com)|[YesWeHack](https://vdp.deezer.com/)|–|The security.txt expired on 2023-07-30 and still names a YesWeHack bounty that is no longer public.|
@@ -120,7 +121,6 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Criteo](https://www.criteo.com)|[security.txt](https://criteo.com/.well-known/security.txt)|–|–|
 |[Crédit Mutuel Arkéa](https://www.cm-arkea.com)|[Contact](https://cert.arkea.com/#contact)|–|The group CERT publishes its contact and encryption details. Fortuneo directs security reports to the same team.|
 |[Cultura](https://www.cultura.com)|[security.txt](https://www.cultura.com/.well-known/security.txt)|–|–|
-|[Dailymotion](https://www.dailymotion.com)|[security.txt](https://www.dailymotion.com/.well-known/security.txt)|–|security.txt links a disclosure policy on the help center, which blocks automated requests.|
 |[Gameloft](https://www.gameloft.com)|[security.txt](https://www.gameloft.com/.well-known/security.txt)|–|–|
 |[HiPay](https://www.hipay.com)|[security.txt](https://www.hipay.com/.well-known/security.txt)|–|–|
 |[LVMH](https://www.lvmh.com) <span title="Uncertain status">⚠️</span>|–|–|security.txt expired on 2025-12-31.<br>[Expired security.txt](https://www.lvmh.com/.well-known/security.txt)|

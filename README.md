@@ -18,7 +18,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**1097 named entries** in 55 countries · 990 active · 229 bug bounties · 542 disclosure policies · 219 contact only · Last updated 2026-12-18
+**1097 named entries** in 55 countries · 990 active · 229 bug bounties · 543 disclosure policies · 218 contact only · Last updated 2026-12-18
 
 ## Countries
 
@@ -42,7 +42,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇪🇪 [Estonia](countries/ee.md) | 1 | 5 | – | 6 |
 | 🇫🇴 [Faroe Islands](countries/fo.md) | – | 1 | 3 | 4 |
 | 🇫🇮 [Finland](countries/fi.md) | 1 | 8 | – | 9 |
-| 🇫🇷 [France](countries/fr.md) | 25 | 43 | 30 | 98 |
+| 🇫🇷 [France](countries/fr.md) | 25 | 44 | 29 | 98 |
 | 🇬🇪 [Georgia](countries/ge.md) | – | 4 | – | 4 |
 | 🇩🇪 [Germany](countries/de.md) | 4 | 7 | 1 | 12 |
 | 🇬🇮 [Gibraltar](countries/gi.md) | – | 2 | – | 2 |
@@ -84,7 +84,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇻🇦 Vatican City | – | – | – | – |
 | 🇪🇺 [European Union institutions](countries/eu.md) | – | 4 | – | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 3 | 13 |
-| **Total** | **229** | **542** | **219** | **990** |
+| **Total** | **229** | **543** | **218** | **990** |
 
 ## Public bug bounties with cash rewards
 
@@ -147,7 +147,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Deutsche Telekom](https://www.telekom.com) - [T-Mobile Czech Republic](https://www.t-mobile.cz)|🇨🇿 [Czechia](countries/cz.md)|[Policy](https://www.t-mobile.cz/bug-bounty)|<span title="Money">💰</span>|Covers www.t-mobile.cz and muj.t-mobile.cz. The security.txt has no Expires field.<br>[security.txt](https://t-mobile.cz/.well-known/security.txt)|
 |[Deviniti](https://deviniti.com)|🇵🇱 [Poland](countries/pl.md)|[Bugcrowd](https://bugcrowd.com/engagements/deviniti)|<span title="Money">💰</span>|Atlassian Marketplace app vendor.|
 |[DN](https://www.dn.no)|🇳🇴 [Norway](countries/no.md)|[Policy](https://www.dn.no/kundeservice/faq/vilkar-og-personvern/bug-bounty)|<span title="Money">💰</span>|Dagens Næringsliv. Reward based on severity, report to sikkerhet@dn.no.|
-|[Doctolib](https://www.doctolib.fr)|🇫🇷 [France](countries/fr.md)|[YesWeHack](https://yeswehack.com/programs/doctolib-public-bug-bounty-program)<br>[security.txt](https://www.doctolib.fr/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|–|
+|[Doctolib](https://www.doctolib.fr)|🇫🇷 [France](countries/fr.md)|[YesWeHack](https://yeswehack.com/programs/doctolib-public-bug-bounty-program)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|[Publisher programme announcement](https://about.doctolib.com/news/doctolib-announces-the-public-launch-of-its-bug-bounty-program/)|
 |[DPG Media](https://www.dpgmediagroup.com)|🇧🇪 [Belgium](countries/be.md)|[Intigriti](https://www.intigriti.com/programs/dpgm/dpgmedia/detail)<br>[security.txt](https://www.dpgmedia.be/.well-known/security.txt)|<span title="Money">💰</span>|Catch-all program for DPG Media sites without their own program.|
 |[DPG Media](https://www.dpgmediagroup.com) - [Algemeen Dagblad](https://www.ad.nl)|🇧🇪 [Belgium](countries/be.md)|[Intigriti](https://www.intigriti.com/programs/dpgm/algemeendagblad/detail)|<span title="Money">💰</span>|–|
 |[DPG Media](https://www.dpgmediagroup.com) - [De Morgen](https://www.demorgen.be)|🇧🇪 [Belgium](countries/be.md)|[Intigriti](https://www.intigriti.com/programs/dpgm/demorgen/detail)<br>[security.txt](https://demorgen.be/.well-known/security.txt)|<span title="Money">💰</span>|–|
@@ -221,7 +221,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Odlar Yurdu University](https://oyu.edu.az)|🇦🇿 [Azerbaijan](countries/az.md)|[Policy](https://bugbounty.oyu.edu.az/en)|<span title="Money">💰</span>|The university lists 31 December 2026 as the end date of this round.|
 |[OneDoc](https://www.onedoc.ch)|🇨🇭 [Switzerland](countries/ch.md)|[YesWeHack](https://yeswehack.com/programs/onedoc-sa-bug-bounty-program)|<span title="Money">💰</span>|–|
 |[Opera Software](https://www.opera.com)|🇳🇴 [Norway](countries/no.md)|[Bugcrowd](https://bugcrowd.com/opera)<br>[security.txt](https://opera.com/.well-known/security.txt)|<span title="Money">💰</span>|Launched no later than 2018 · [Opera](https://security.opera.com/en/bug-bounty/)|
-|[OVHcloud](https://www.ovhcloud.com)|🇫🇷 [France](countries/fr.md)|[YesWeHack](https://yeswehack.com/programs/ovh)<br>[security.txt](https://www.ovhcloud.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span> <span title="Swag">👕</span>|–|
+|[OVHcloud](https://www.ovhcloud.com)|🇫🇷 [France](countries/fr.md)|[YesWeHack](https://yeswehack.com/programs/ovh)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span> <span title="Swag">👕</span>|–|
 |[Paddle](https://www.paddle.com)|🇬🇧 [United Kingdom](countries/gb.md)|[YesWeHack](https://yeswehack.com/programs/paddle-com-public-bug-bounty-program)<br>[security.txt](https://www.paddle.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|–|
 |[Port of Antwerp-Bruges](https://www.portofantwerpbruges.com)|🇧🇪 [Belgium](countries/be.md)|[Intigriti](https://www.intigriti.com/programs/portofantwerp/portofantwerp/detail)<br>[security.txt](https://portofantwerpbruges.com/.well-known/security.txt)|<span title="Money">💰</span>|–|
 |[PortSwigger](https://portswigger.net)|🇬🇧 [United Kingdom](countries/gb.md)|[HackerOne](https://hackerone.com/portswigger)|<span title="Money">💰</span>|–|
