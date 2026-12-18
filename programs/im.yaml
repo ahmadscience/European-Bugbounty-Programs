@@ -17,3 +17,15 @@
   security_txt: https://connexos.com/.well-known/security.txt
   rewards: []
   comment: The company identifies its Isle of Man registered office and publishes a direct security contact.
+
+- name: Cyberinfra
+  unit: ScreenJournal
+  url: https://screenjournal.ai
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://screenjournal.ai/legal/vulnerability-disclosure
+  rewards: []
+  security_txt: https://screenjournal.ai/.well-known/security.txt
+  source: https://screenjournal.ai/terms-of-use
+  source_name: Isle of Man operator terms

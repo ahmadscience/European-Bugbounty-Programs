@@ -4,7 +4,7 @@ Generated from [`programs/al.yaml`](../programs/al.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**2 named entries** · 2 active · 0 uncertain · 0 paused
+**3 named entries** · 3 active · 0 uncertain · 0 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -16,6 +16,14 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |---|---|---|---|
 |[National Cyber Security Authority Albania](https://aksk.gov.al)|[Policy](https://aksk.gov.al/wp-content/uploads/2026/01/Evidence_19_no.-317-dated-03.11.2025_English.pdf#page=6)|–|National coordinated vulnerability disclosure policy.|
 |[Red Team Albania](https://www.rtacorp.co)|[Policy](https://www.rtacorp.co/disclosure)<br>[security.txt](https://www.rtacorp.co/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|Its privacy policy identifies the Tirana-based operator.|
+
+## Contact only
+
+Only a reporting channel is documented, such as a `security.txt`.
+
+|Organization|Reporting|Rewards|Notes and source|
+|---|---|---|---|
+|[AEGNET](https://www.aegnet.al)|[Contact](https://www.aegnet.al/siguria.php)|–|Section 7 invites vulnerability reports for the operator's services.<br>[Albanian operator and registration number](https://www.aegnet.al/contact-us.php)|
 
 ## Hall of Fame
 
