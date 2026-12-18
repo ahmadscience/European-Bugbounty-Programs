@@ -18,7 +18,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**1080 named entries** in 55 countries · 973 active · 228 bug bounties · 531 disclosure policies · 214 contact only · Last updated 2026-12-17
+**1084 named entries** in 55 countries · 977 active · 229 bug bounties · 532 disclosure policies · 216 contact only · Last updated 2026-12-17
 
 ## Countries
 
@@ -31,7 +31,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇦🇲 [Armenia](countries/am.md) | – | 3 | – | 3 |
 | 🇦🇹 [Austria](countries/at.md) | 1 | 5 | – | 6 |
 | 🇦🇿 [Azerbaijan](countries/az.md) | 1 | 1 | – | 2 |
-| 🇧🇾 [Belarus](countries/by.md) | – | – | 1 | 1 |
+| 🇧🇾 [Belarus](countries/by.md) | – | – | 2 | 2 |
 | 🇧🇪 [Belgium](countries/be.md) | 36 | 28 | 3 | 67 |
 | 🇧🇦 [Bosnia and Herzegovina](countries/ba.md) | – | 1 | 1 | 2 |
 | 🇧🇬 [Bulgaria](countries/bg.md) | – | 4 | – | 4 |
@@ -57,7 +57,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇰🇿 [Kazakhstan](countries/kz.md) | 1 | 1 | – | 2 |
 | 🇽🇰 [Kosovo](countries/xk.md) | – | – | 2 | 2 |
 | 🇱🇻 [Latvia](countries/lv.md) | – | 32 | – | 32 |
-| 🇱🇮 [Liechtenstein](countries/li.md) | 1 | 1 | – | 2 |
+| 🇱🇮 [Liechtenstein](countries/li.md) | 2 | 1 | – | 3 |
 | 🇱🇹 [Lithuania](countries/lt.md) | 2 | 1 | – | 3 |
 | 🇱🇺 [Luxembourg](countries/lu.md) | – | 3 | 1 | 4 |
 | 🇲🇹 [Malta](countries/mt.md) | – | 3 | – | 3 |
@@ -72,7 +72,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇷🇴 [Romania](countries/ro.md) | 1 | 2 | – | 3 |
 | 🇷🇺 [Russia](countries/ru.md) | 3 | – | – | 3 |
 | 🇸🇲 [San Marino](countries/sm.md) | – | – | 1 | 1 |
-| 🇷🇸 [Serbia](countries/rs.md) | – | 1 | – | 1 |
+| 🇷🇸 [Serbia](countries/rs.md) | – | 2 | 1 | 3 |
 | 🇸🇰 [Slovakia](countries/sk.md) | – | 3 | – | 3 |
 | 🇸🇮 [Slovenia](countries/si.md) | – | 2 | – | 2 |
 | 🇪🇸 [Spain](countries/es.md) | 5 | 8 | 3 | 16 |
@@ -84,11 +84,11 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇻🇦 Vatican City | – | – | – | – |
 | 🇪🇺 [European Union institutions](countries/eu.md) | – | 4 | – | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 3 | 13 |
-| **Total** | **228** | **531** | **214** | **973** |
+| **Total** | **229** | **532** | **216** | **977** |
 
 ## Public bug bounties with cash rewards
 
-196 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
+197 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -198,6 +198,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[KU Leuven](https://www.kuleuven.be) - Online enrollment application|🇧🇪 [Belgium](countries/be.md)|[Intigriti](https://www.intigriti.com/programs/kuleuven/onlineinschrijvingenbetalingstoepassing/detail)|<span title="Money">💰</span>|–|
 |[LCX](https://lcx.li)|🇱🇮 [Liechtenstein](countries/li.md)|[HackenProof](https://hackenproof.com/programs/lcx)|<span title="Money">💰</span>|[LCX bug bounty overview](https://lcx.com/en/bug-bounty)|
 |[Ledger](https://www.ledger.com)|🇫🇷 [France](countries/fr.md)|[Policy](https://donjon.ledger.com/bounty/)|<span title="Money">💰</span>|Run by the Ledger Donjon security team; covers devices, Ledger Wallet apps and web services.|
+|[Liechtenstein National Administration](https://www.llv.li) - Public Bug Bounty|🇱🇮 [Liechtenstein](countries/li.md)|[Policy](https://app.gobugfree.com/public/engagements/llv/llv-pub)|<span title="Money">💰</span>|GObugfree hosts this paid public programme alongside the administration's separate disclosure policy.|
 |[Logitech](https://www.logitech.com)|🇨🇭 [Switzerland](countries/ch.md)|[HackerOne](https://hackerone.com/logitech)<br>[security.txt](https://www.logitech.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|–|
 |[Louis Vuitton](https://www.louisvuitton.com)|🇫🇷 [France](countries/fr.md)|[YesWeHack](https://yeswehack.com/programs/louis-vuitton-malletier-public-bug-bounty-program)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Louis Vuitton Malletier, part of LVMH.|
 |[Magic Apps](https://magicapps.io)|🇵🇱 [Poland](countries/pl.md)|[Bugcrowd](https://bugcrowd.com/engagements/magic-apps)|<span title="Money">💰</span>|Atlassian Marketplace app vendor.|

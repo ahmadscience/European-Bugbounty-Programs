@@ -4,17 +4,18 @@ Generated from [`programs/li.yaml`](../programs/li.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**2 named entries** · 2 active · 0 uncertain · 0 paused
+**3 named entries** · 3 active · 0 uncertain · 0 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
 ## Public bug bounties
 
-Active programs with cash rewards · **1**
+Active programs with cash rewards · **2**
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
 |[LCX](https://lcx.li)|[HackenProof](https://hackenproof.com/programs/lcx)|<span title="Money">💰</span>|[LCX bug bounty overview](https://lcx.com/en/bug-bounty)|
+|[Liechtenstein National Administration](https://www.llv.li) - Public Bug Bounty|[Policy](https://app.gobugfree.com/public/engagements/llv/llv-pub)|<span title="Money">💰</span>|GObugfree hosts this paid public programme alongside the administration's separate disclosure policy.|
 
 ## Disclosure policies
 
