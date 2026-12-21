@@ -8,7 +8,7 @@
 - **Where to resume.** Vatican City has zero active entries. Monaco has one active entry, San Marino has three and Jersey has four. Azerbaijan, Belarus, Bosnia and Herzegovina, Gibraltar, Iceland, Kosovo, Montenegro and North Macedonia each have two active entries. Check the README for newer counts and the [undercovered-country log](docs/research-logs/undercovered-2026-12.md) and [registry-led log](docs/research-logs/registry-led.md) for sources already reviewed.
 - **Jersey.** The 21 December recheck verified both reporting routes. The Jersey Cyber Security Centre page still returns HTTP 429 to automated requests, but its live Microsoft Forms intake and the Government of Jersey CERT page publish incidentreports@jcsc.je for vulnerability disclosure. The Government of Jersey policy page now loads a full disclosure policy from the government open-data feed, while the separate contact file still has a malformed Expires value. All four Jersey entries are active; their links are in the [Jersey source data](programs/je.yaml).
 - **Vatican City and Monaco.** The 21 December local-language pass verified no additional public vulnerability intake. Vatican City stays at zero entries and has no data file; Monaco keeps the single CERT-MC entry. The checks are in the [undercovered-country log](docs/research-logs/undercovered-2026-12.md#local-language-microstate-follow-up--2026-12-21).
-- **Link checks.** The latest completed data report checked 2,619 URLs and recorded zero dead links, 282 blocked checks, and 95 findings across 555 contact files. All six files newly flagged in that report validated on direct recheck. Use the job log to read the next report, since the PR link job is non-blocking. [Link report](https://github.com/ahmadscience/European-Bugbounty-Programs/actions/runs/50390379811)
+- **Link checks.** The latest completed data report checked 2,619 URLs and recorded zero dead links, 282 blocked checks, and 95 findings across 555 contact files. All six files newly flagged in that report validated on direct recheck. Use the job log to read the next report, since the PR link job is non-blocking. [Link report](https://github.com/ahmadscience/European-Bugbounty-Programs/actions/runs/50390379811) The PR #56 link job passed. The PR #57 link job failed on the pre-existing certificate-chain error for be/Isabel Group at www.isabel.eu and its contact file; all URLs added or changed in PRs #56 and #57 passed direct checks.
 
 ## How this edition was built
 
@@ -32,12 +32,12 @@
 | [EU and international](docs/research-logs/eu-int.md) | eu (8), int (15) | Complete. Leads for other countries are in the log: EURid and SWIFT for be, FAIR GmbH for de. |
 | [Netherlands](docs/research-logs/nl.md) | nl (126) | Partial: the sweep leads were not fully worked through. |
 | [Belgium and Luxembourg](docs/research-logs/be-lu.md) | be (82), lu (4) | Further Luxembourg sources. SWIFT's policy was readable through web search and direct checks still return 403. |
-| [UK, Ireland and dependencies](docs/research-logs/uk-ie.md) | gb (121), ie (6), im (3), je (4), gg (3), gi (2) | Broader platform and industry coverage and a recheck of Jersey's contact. |
+| [UK, Ireland and dependencies](docs/research-logs/uk-ie.md) | gb (121), ie (6), im (3), je (4), gg (3), gi (2) | Broader platform and industry coverage. |
 | [France, Monaco, Andorra](docs/research-logs/fr-mc-ad.md) | fr (106), mc (1), ad (3) | Further Monaco and Andorra sources. |
 | Austria, Switzerland, Liechtenstein | at (6), ch (125), li (3) | Austrian and Liechtenstein industry and platform coverage. |
 | [Germany](docs/research-logs/de.md) | de (16) | First pass. Additional platform programs, sector coverage and broader `security.txt` discovery are still open. |
 | [Nordics and Baltics](docs/research-logs/nordic-baltic.md) | dk (32), se (73), fi (9), is (3), fo (4), ee (8), lv (32), lt (5) | Sector coverage in the new countries and the Swedish `security.txt` sweep. |
-| [Southern Europe](docs/research-logs/south.md) | es (20), pt (8), it (5), mt (5), sm (1), gr (4), cy (4) | **va**. Further Italy, Malta, Greece, Cyprus and San Marino sources. |
+| [Southern Europe](docs/research-logs/south.md) | es (20), pt (8), it (5), mt (5), sm (3), gr (4), cy (4) | **va**. Further Italy, Malta, Greece and Cyprus sources. |
 | [Central and Eastern Europe](docs/research-logs/cee.md) | pl (34), cz (30), sk (5), si (6), hr (4), ro (4), bg (5), hu (3) | Sector coverage in the new countries. |
 | [East, Balkans, transcontinental](docs/research-logs/east.md) | ua (15), md (4), by (2), ru (3), rs (3), ba (2), me (2), mk (3), al (4), xk (2), tr (6), ge (4), am (4), az (3), kz (4) | Further reporting sources and platform coverage. |
 
