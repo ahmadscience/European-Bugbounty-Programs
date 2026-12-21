@@ -191,3 +191,9 @@ The [baseline link check](https://github.com/ahmadscience/European-Bugbounty-Pro
 ### Follow-up to the targeted link check
 
 The [targeted milestone link job](https://github.com/ahmadscience/European-Bugbounty-Programs/actions/runs/49768472413) could not retrieve Cyberunity's contact file after a TLS alert. Both addresses worked on direct recheck. The [bare-host file](https://cyberunity.io/.well-known/security.txt) explicitly declares that address as canonical and passed a direct check. The catalogue now uses it. Eleven of the 13 newly flagged file results validated directly. ClearBank still published no expiration field, and no current group-wide replacement was verified for Thales.
+
+## Local-language microstate follow-up · 2026-12-21
+
+Italian searches covered Vatican City and San Marino, and French searches covered Monaco. The same pass rechecked the two uncertain Jersey entries. Checks used live HTTP responses with a browser user agent and the shared contact-file parser.
+
+- San Marino: [Strategic's contact file](https://strategic.sm/.well-known/security.txt) still validated. The [San Marino Innovation high-tech register](https://www.sanmarinoinnovation.com/high-tech-enterprises) supplied two new operators. [Infinit AI's contact file](https://infinitai.it/.well-known/security.txt) validated, and [its site](https://infinitai.it/) identifies Infinit AI S.r.l. in Dogana. [Methody's contact file](https://www.methody.io/.well-known/security.txt) validated, and [its terms](https://www.methody.io/termini) identify Methody SRL in Domagnano with a separate UK branch. Both are listed as contact-only. [TIM San Marino's vulnerability credits page](https://www.telecomitalia.sm/corporate/vulnerability/) gives no submission address. Other bank, telecom, government and university leads had no verified intake.

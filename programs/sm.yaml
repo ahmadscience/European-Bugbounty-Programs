@@ -9,3 +9,25 @@
   security_txt: https://strategic.sm/.well-known/security.txt
   source: https://strategic.sm/en/about/
   source_name: Strategic company profile
+
+- name: Infinit AI
+  url: https://infinitai.it
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://infinitai.it/.well-known/security.txt
+  source: https://infinitai.it/
+  source_name: Infinit AI company information
+  comment: The published security.txt lists a reporting contact and expires on 2027-07-03. Its Policy field points to the privacy notice.
+
+- name: Methody
+  url: https://www.methody.io
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.methody.io/.well-known/security.txt
+  source: https://www.methody.io/termini
+  source_name: Methody terms and conditions
+  comment: The published security.txt lists a reporting contact and expires on 2027-09-23. The terms identify Methody SRL in Domagnano as the operator.
