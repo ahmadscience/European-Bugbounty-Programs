@@ -1,32 +1,38 @@
-# Brief for regional research agents: European bug bounty and disclosure directory
+# Research brief for one country
 
-You are filling in part of a directory of European bug bounty programs, vulnerability disclosure policies (VDP), responsible disclosure pages (RDP) and security contacts. The repo is /home/user/European-Bugbounty-Programs. It mirrors the user's Norwegian directory (programs/no.yaml was imported from it: read 20-30 entries there to see the expected style and level of evidence).
+Read [AGENTS.md](../AGENTS.md), [QA.md](../QA.md#handoff-checkpoint), and [CONTRIBUTING.md](../CONTRIBUTING.md). Start with the existing YAML for your assigned country and its [research logs](research-logs/).
 
-## Your output
-- Write ONLY the files programs/<cc>.yaml for YOUR countries (listed in your task). Do not touch any other file in the repo, do not run git, do not run scripts/render.py without --validate.
-- Field reference and inclusion rules: /home/user/European-Bugbounty-Programs/CONTRIBUTING.md (read it first, follow it exactly). Header line of each file: `# <Country>. Field reference: CONTRIBUTING.md#fields` then a blank line, then entries separated by blank lines, keys in this order: name, url, unit, unit_url, platform, visibility, type, status, program_url, rewards, security_txt, launched, source, source_name, comment. Inline list style for rewards: `rewards: [money, hall-of-fame]`. Quote `"<= 2022"`.
-- Validate each file: `python3 scripts/render.py --validate` (run from the repo root). It must pass.
-- Also write a research log docs/research-logs/<your-region-slug>.md: per country, the count added, the sources you swept, entries you set to status unknown and why, leads you REJECTED and why (one line each, e.g. "X: HQ is in the US", "Y: security.txt expired 2023"), and anything you could not verify. Keep it factual, no fluff.
-- If a file for a country of yours ends up with zero verified entries, do not create it; say so in the log.
+## Find and verify a candidate
 
-## Evidence standard (most important)
-Every named entry needs a primary reference you actually checked in this session:
-- Platform programs: the program must appear in the raw platform data (see leads below) or its platform page must resolve. HackerOne/Intigriti/Bugcrowd pages are JS-heavy, so presence in the raw data files counts as verification for public programs. program_url = the platform page URL. Use `rewards: [money]` only if the data or page shows bounties (HackerOne offers_bounties true, Intigriti/YesWeHack/Bugcrowd max bounty > 0). Add hall-of-fame only if stated.
-- Self-hosted policies: fetch the page with curl (`curl -sL -A "Mozilla/5.0 (compatible; securitytxt-survey)" --max-time 25 URL`) and read it. Classify: bug-bounty only if it promises or may give money/rewards in money or vouchers ('money'); rdp/vdp otherwise; hall-of-fame only if the policy says it credits researchers publicly; swag if it gives merchandise.
-- security.txt: fetch it, confirm it has a Contact and check Expires. Set security_txt for any entry whose site serves a valid one at /.well-known/security.txt (try it for every organization you add; it is cheap). Expired Expires -> keep the entry but `status: unknown` and a comment saying when it expired, unless a separate current policy page exists.
-- Private programs (private-known): need a public source (company blog, security.txt Policy pointing to an invite-only program, news article, platform customer story) that names the program. Put it in source/source_name.
-- Never invent URLs. Never guess a program exists. If a page cannot be fetched (403/timeouts), you may use a web search result snippet only if it comes from the organization's own domain, and then set `status: unknown` with a comment.
-- Use the user agent above in every request; never put any personal or project details in requests.
-- Country = where the entity running the program is based (HQ of the company, or of the subsidiary if the subsidiary runs its own program). Exclude programs of non-European groups. Gambling/crypto/VPN companies registered in places like the Isle of Man, Malta, Gibraltar, Cyprus count for that place if that is where the operating company is.
+1. **Find leads in the local language.** Search for the local terms for reporting a security flaw, responsible disclosure, and product security. Look in official business registers, national CERT pages, product manuals, and vendor support pages. Public platform rosters and `python3 scripts/discover.py --only <cc>` can also supply leads. Substitute the lowercase country code. GitHub, X, and Reddit can supply leads when relevant. Confirm each lead with the publisher or platform.
+2. **Open the reporting page.** It must explicitly accept vulnerability reports or be a published security contact. An incident-only form, fraud hotline, privacy complaint route, or generic support inbox needs separate evidence that it accepts security flaws.
+3. **Open the operator source.** Use the imprint, terms, registry, or company contact page. File the program where its operator is headquartered. A local office or translation alone does not establish a local program. Search all `programs/` for the operator, brand, and URL before proposing an entry.
+4. **Check the contact file when present.** Use only the public reporting page or file. A valid `security.txt` must be readable, provide a Contact, and have a parseable, unexpired Expires value. Follow a published Canonical field or a verified same-publisher replacement if needed. Limit this work to published records. Never submit reports, probe systems, or reproduce a vulnerability.
+5. **Choose the smallest supported claim.** An explicit paid reward supports `bug-bounty` with `rewards: [money]`. A published disclosure policy supports `vdp` or `rdp`. A published contact on its own supports `contact-only`. Leave rewards empty when the source does not state them. Record known closed programs as `closed`.
 
-## Raw leads (start from these, they are primary data)
-1. (scratch dir)/leads/platform_all.tsv - all 927 public HackerOne, Intigriti, Bugcrowd and YesWeHack programs with website, top in-scope registrable domains and max bounty. Scan ALL of it for organizations based in your countries: many European companies use .com domains, so the ccTLD heuristic in the next file misses them (e.g. Booking.com, Spotify, Revolut, Adyen, Zalando, Bolt). Use your knowledge, then verify HQ if unsure.
-2. (scratch dir)/leads/yeswehack_api.tsv - YesWeHack programs with their declared country.
-3. (scratch dir)/leads/platform_diodb_leads.md - platform programs whose scopes use a European ccTLD, and disclose.io diodb entries on European ccTLDs, grouped by country code. The raw files are in (scratch dir)/raw/ (hackerone.json, intigriti.json, bugcrowd.json, yeswehack.json, diodb.json, ywh_api.json) if you need details such as offers_bounties or targets.
-4. (scratch dir)/discovery.csv - a security.txt sweep of the top 300 Tranco domains per European ccTLD (columns country, rank, domain, security_txt, contact, policy, acknowledgments, expires, problems). It is still being generated when you start; check for it after your platform pass (`ls` it). Rows with security_txt set are leads: open the Policy URL if present (that is often a full VDP/RDP), otherwise consider a contact-only entry for notable organizations (government, banks, telcos, universities, large companies, major media). Skip parked domains, adult sites, piracy sites and pure spam.
-5. Your own research beyond the leads: national CSIRT/NCSC and their CVD policies, government bodies with VDPs, national bug bounty schemes, banks, telcos, energy, airlines, rail, postal services, media, universities, large tech companies, e-government and eID providers, and well-known national platforms (e.g. Zerocopter in NL, Hackrate in HU, Bug Bounty Switzerland in CH, Standoff 365 / BI.ZONE in RU, HackenProof in UA/EE). Web search is available through the ToolSearch tool (load "select:WebSearch"), and curl works for fetching. Search in the local language too (e.g. "responsible disclosure", "coordinated vulnerability disclosure", "divulgation responsable", "Meldung von Sicherheitslücken", "segnalazione vulnerabilità", "divulgación responsable", "zgłaszanie podatności", "ответственное раскрытие").
+## Decide what to record
 
-## Scope and depth
-Aim for completeness: every public platform program of an organization based in your countries, plus all the self-hosted bounties, VDPs and RDPs you can find and verify, plus notable contact-only organizations. Quality beats count: an unverified entry is worse than a missing one. Work efficiently: fetch in parallel with xargs -P or short Python scripts (use `python3 -I` for scripts reading downloaded data) and keep scratch files under (scratch dir)/work/<your-region-slug>/.
+| Evidence | Decision |
+|---|---|
+| Current reporting channel and local operator are both verified | Propose an active entry. |
+| Only a first-party indexed copy of the channel is readable, or the only known contact file has expired | Propose `status: unknown` and say what was blocked or when the file expired. |
+| The policy is blocked but a separate valid contact file is reachable | Use the verified contact file for a contact-only entry. Record the blocked page in the log. |
+| Operator location is unclear, or no first-party reporting channel can be established | Record the lead and what is missing in the research log. Leave the country count unchanged. |
+| A CI flag disagrees with a successful direct recheck of the same URL | Record both results. Leave the URL unchanged unless a persistent issue or valid canonical replacement is confirmed. |
+| An incomplete contact file points to a current first-party reporting policy | Verify the policy and use it as the reporting route if the existing file adds no needed reporting information. |
 
-When done, reply with: per country, the number of entries by type, the file paths, and the 3-5 most important caveats. Keep the reply under 300 words.
+## Return findings to the lead
+
+If delegated, keep the checkout read-only and return short records. The lead applies changes, runs validation, and handles Git.
+
+```text
+Country code and operator:
+Suggested type and status:
+Reporting URL and what it accepts:
+Operator URL and location shown:
+Contact-file URL and result, if any:
+Rewards with evidence, if any:
+Rejected or blocked leads and why:
+```
+
+If working as the lead, add verified findings to `programs/<cc>.yaml`, follow the existing YAML style, and append the source checks to the relevant [research log](research-logs/). For a country with no verified entries, record the gap without creating an empty data file. Run the commands in [AGENTS.md](../AGENTS.md#commands) and check that the generated pages match the YAML before merging.

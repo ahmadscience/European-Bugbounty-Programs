@@ -4,6 +4,15 @@ Start here if you are taking over this repository. Read this file, then [QA.md](
 
 `AGENTS.md` is the shared guide for Codex and Claude Code. Keep [`CLAUDE.md`](CLAUDE.md) linked to it and edit the shared instructions here.
 
+## One milestone at a time
+
+1. Read [the QA checkpoint](QA.md#handoff-checkpoint) and the relevant [research notes](docs/research-logs/registry-led.md). Check `git status --short --branch` and start from current `main`, preserving any existing work.
+2. Pick a small batch of countries. Start with the fewest **active** listings in the README, with Vatican City, San Marino, and Monaco first when the owner asks to continue coverage.
+3. Follow [the research brief](docs/agent-brief.md). Open the organization’s reporting page and a source for the operator’s location. Record the URLs and one sentence explaining each decision before editing.
+4. Update the country YAML, append the research notes, and update QA counts when they change. Run the tests, validate, render, check the generated output, and review your diff. Include the rendered files with any data changes so CI has no render commit to make on `main`.
+5. When the owner authorizes merging, push one branch per milestone, open a PR, and squash-merge it after the applicable checks. Use the owner’s configured Git identity and authenticated GitHub account. Omit AI co-author trailers. Keep history rewrites and force-pushes for separately authorized work.
+6. Synchronize local `main` and verify the merge and clean tree. For data changes, read the link job’s summary and recheck any new failures before making another edit. Update the checkpoint with facts the next session would otherwise have to rediscover.
+
 ## What this repo is
 
 A directory of bug bounty programs, vulnerability disclosure policies (VDP), responsible disclosure pages (RDP) and security contacts of organizations based in Europe. "Europe" means every state wholly or partly in Europe (not only the EU), plus EU institutions and international organizations. It follows the format of [the Norwegian directory](https://github.com/ahmadscience/norwegian-bug-bounty-disclosure-programs), which `programs/no.yaml` was imported from.
@@ -27,8 +36,15 @@ A directory of bug bounty programs, vulnerability disclosure policies (VDP), res
 
 ## Commands
 
+If PyYAML is missing, create or reuse the ignored `.venv` first.
+
 ```sh
+python3 -m venv .venv
+. .venv/bin/activate
 python3 -m pip install pyyaml
+```
+
+```sh
 python3 -m unittest discover -s tests        # tests
 python3 scripts/render.py --validate         # validate all data
 python3 scripts/render.py                    # regenerate README.md and countries/
@@ -37,10 +53,12 @@ python3 scripts/check_links.py --strict      # link and security.txt check (slow
 python3 scripts/discover.py --only de        # leads for one country
 ```
 
+After a squash merge, run `git switch main` and `git pull --ff-only origin main`. Use `git status --short --branch` to verify local and remote tracking state. The owner can check attribution with `gh api 'repos/ahmadscience/European-Bugbounty-Programs/contributors?anon=1' --jq 'map(.login)'`. For a documentation-only PR, the workflows may skip validation by path. Run the local checks above before merging.
+
 ## Rules that matter
 
 - **Edit data only in `programs/`.** Never hand-edit `countries/` or the generated README block. CI re-renders on `main`.
-- **Evidence for every entry.** Each named entry needs a `program_url`, `security_txt` or `source` that you actually opened. Never guess that a program exists, and never invent URLs. If a page blocks automated access, use `status: unknown` with a comment saying so. See `docs/agent-brief.md`.
+- **Evidence for every entry.** Each named entry needs a `program_url`, `security_txt` or `source` that you actually opened. Never guess that a program exists, and never invent URLs. Use `status: unknown` and explain the blocker when direct access is blocked and the publisher supplies no independently verified reporting route. See [the research brief](docs/agent-brief.md).
 - **Country = headquarters of the entity running the program.** A subsidiary with its own program goes under its own country, with the group as `name` and the subsidiary as `unit`. Groups based outside Europe are out of scope.
 - **No duplicates across countries.** The validator rejects identical `(name, unit, platform, type, visibility)` and identical `program_url` across all files. Resolve a conflict by headquarters; don't add a second copy.
 - **Closed programs stay.** Set `status: closed`; don't delete the entry.
@@ -49,6 +67,15 @@ python3 scripts/discover.py --only de        # leads for one country
 
 ## Continuing the work
 
-The next jobs, in priority order, are tracked in [QA.md](QA.md#coverage-by-region). Each country has its own data file. For delegated research, give each agent `docs/agent-brief.md`, its assigned countries, and the location for its log in `docs/research-logs/`.
+The next jobs are tracked in [QA.md](QA.md#coverage-by-region). For a long session, put verified URLs, rejected leads and CI run links in the research log. When resuming after compaction, read the log and Git status before doing more research.
 
-Validate and merge completed milestones into `main`. Use the repository owner's configured Git identity for AI-assisted commits on their behalf and omit AI co-author trailers.
+### Parallel research
+
+Use this pattern when the user asks for parallel work and the client provides subagents. Start with up to three workers at a time. Give each worker one country or a small, disjoint group, and ask them to return findings using [the research brief](docs/agent-brief.md). The lead owns all file edits and Git operations. Wait for the current batch before starting the next one. If the client has a lower limit or delegation is unavailable, use smaller batches or work sequentially.
+
+Copy this prompt into a new Codex or Claude Code session in the repository.
+
+> Read AGENTS.md and QA.md. Spawn three research subagents in parallel, one each for Vatican City, San Marino and Monaco. Give each agent docs/agent-brief.md and keep their work read-only. Each agent should return first-party reporting URLs, operator-location evidence and rejected or blocked leads. Wait for all three. As the lead, verify the evidence, apply justified changes and validate the milestone. Merge it into main under my repository identity, omit AI co-author trailers, and verify that GitHub still lists only me as a contributor.
+
+- **Codex.** Ask for subagents explicitly in the prompt. On clients that support local configuration, `agents.max_concurrent_threads_per_session` under `[agents]` sets the concurrency cap. For example, a value of `6` caps open worker threads at six where the client and managed settings permit it. Launch additional country assignments in batches. [Codex subagent docs](https://learn.chatgpt.com/docs/agent-configuration/subagents)
+- **Claude Code.** Ask it to run separate subagents in parallel. Ordinary subagents are enough for this independent research. If you need teammates that coordinate directly, Claude Code also offers experimental agent teams in interactive sessions. Enable `CLAUDE_CODE_EXPERIMENTAL_AGENT_TEAMS=1` before the session and explicitly request an agent team. [Claude Code subagents](https://code.claude.com/docs/en/sub-agents) · [Claude Code agent teams](https://code.claude.com/docs/en/agent-teams)

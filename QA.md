@@ -1,6 +1,13 @@
-# Data review and handoff · 2026-12-18
+# Data review and handoff · 2026-12-21
 
 **Status: first pass, incomplete.** New here? Read [AGENTS.md](AGENTS.md) first. 1103 entries in 57 validated data files. The first coverage pass reviewed every country and territory in the directory. Vatican City remains the only jurisdiction without a verified reporting channel. A dash in the README's country table means no active entry is listed.
+
+## Handoff checkpoint
+
+- **Last data milestone.** [PR #54](https://github.com/ahmadscience/European-Bugbounty-Programs/pull/54) merged the Equinor, Spotify and John Lewis contact-file edits. At that revision the directory contained 1,103 entries and GitHub listed `ahmadscience` as the sole contributor.
+- **Where to resume.** Vatican City has zero active entries. Monaco and San Marino each have one. Azerbaijan, Belarus, Bosnia and Herzegovina, Gibraltar, Iceland, Jersey, Kosovo, Montenegro and North Macedonia each have two active entries. Check the README for newer counts and the [registry-led log](docs/research-logs/registry-led.md) for sources already reviewed.
+- **Jersey.** The last direct check of the vulnerability form returned HTTP 429. The separate government contact file was readable with a malformed expiry. Both entries remain `unknown`. Their first-party links are in the [Jersey source data](programs/je.yaml).
+- **Link checks.** The latest completed data report checked 2,619 URLs and recorded zero dead links, 282 blocked checks, and 95 findings across 555 contact files. All six files newly flagged in that report validated on direct recheck. Use the job log to read the next report, since the PR link job is non-blocking. [Link report](https://github.com/ahmadscience/European-Bugbounty-Programs/actions/runs/50390379811)
 
 ## How this edition was built
 
@@ -46,11 +53,4 @@ The [registry-led follow-up](docs/research-logs/registry-led.md) records operato
 
 ## How to continue
 
-For a person or an agent:
-
-1. Pick a country in the *Not done yet* column. Read [`docs/agent-brief.md`](docs/agent-brief.md) and [CONTRIBUTING.md](CONTRIBUTING.md), and use `programs/no.yaml` as the style reference.
-2. Regenerate leads for it: `python3 scripts/discover.py --only de --per-tld 300`. This writes `discovery.md` and `discovery.csv`. Also scan the platform rosters for companies on `.com` domains.
-3. Write `programs/<cc>.yaml`, run `python3 scripts/render.py --validate` and the tests, then `python3 scripts/render.py`. Add a log to `docs/research-logs/`.
-4. Run `python3 scripts/check_links.py` on the result and update this file.
-
-Countries are independent files, so several people or agents can work in parallel without conflicts.
+Follow the [milestone checklist](AGENTS.md#one-milestone-at-a-time) and use the [research brief](docs/agent-brief.md) for each country. The [parallel research instructions](AGENTS.md#parallel-research) include a prompt for Codex or Claude Code.
