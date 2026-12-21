@@ -4,7 +4,7 @@ Generated from [`programs/je.yaml`](../programs/je.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**4 named entries** · 2 active · 2 uncertain · 0 paused
+**4 named entries** · 4 active · 0 uncertain · 0 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -15,7 +15,8 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
 |[BDO](https://www.bdoci.com/en-gb/bdo-jersey) - BDO Limited|[Policy](https://www.bdoci.com/en-gb/vulnerability-disclosure-policy)|–|The policy identifies BDO Limited in Jersey as the operator.|
-|[Jersey Cyber Security Centre](https://jcsc.je) <span title="Uncertain status">⚠️</span>|[Policy](https://jcsc.je/report-a-vulnerability/)|–|The centre links a dedicated vulnerability-reporting form. Direct automated access to the form returned HTTP 429.<br>[Jersey Cyber Security Centre reporting announcement](https://news.jcsc.je/p/cyberuk-special-edition)|
+|[Government of Jersey](https://www.gov.je)|[Policy](https://www.gov.je/Pages/DisclosurePolicy.aspx)|–|The policy page loads a vulnerability disclosure policy from a government open-data feed and links a report form. The contact file remains readable but has a malformed Expires value.|
+|[Jersey Cyber Security Centre](https://jcsc.je)|[Policy](https://forms.office.com/Pages/ResponsePage.aspx?id=Lp-rY-CPSUSrLG2YfceNakwtBEvVqvRHq-01jYWwazdUNVFVOFZRSjQ3VVVFWURIMUdOSUs2SFBMSy4u&embed=false)|–|The centre's reporting page links this live Microsoft Forms intake, and the government CERT page lists incidentreports@jcsc.je for vulnerability disclosure. Direct automated requests to the centre's site return HTTP 429.<br>[Government of Jersey Cyber Emergency Response Team page](https://www.gov.je/StayingSafe/BeSafeOnline/ProtectYourBusinessOnline/Pages/CyberEmergencyResponseTeam.aspx)|
 
 ## Contact only
 
@@ -23,5 +24,4 @@ Only a reporting channel is documented, such as a `security.txt`.
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
-|[Government of Jersey](https://www.gov.je) <span title="Uncertain status">⚠️</span>|[Contact](https://www.gov.je/.well-known/security.txt)|–|The security.txt supplies a reporting address, but its Expires timestamp is malformed and the linked policy page shows no substantive policy text.|
 |[iTrack Ventures](https://itrackaml.com) - iTrackAML|[Contact](https://itrackaml.com/acceptable-use)|–|The published policy directs users to report vulnerabilities. The service terms identify the Jersey company.|

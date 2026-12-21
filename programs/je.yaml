@@ -4,13 +4,10 @@
   url: https://www.gov.je
   platform: none
   visibility: public
-  type: contact-only
-  status: unknown
-  security_txt: https://www.gov.je/.well-known/security.txt
-  program_url: https://www.gov.je/.well-known/security.txt
+  type: vdp
+  program_url: https://www.gov.je/Pages/DisclosurePolicy.aspx
   rewards: []
-  source: https://www.gov.je/.well-known/security.txt
-  comment: "The security.txt supplies a reporting address, but its Expires timestamp is malformed and the linked policy page shows no substantive policy text."
+  comment: "The policy page loads a vulnerability disclosure policy from a government open-data feed and links a report form. The contact file remains readable but has a malformed Expires value."
 
 - name: BDO
   unit: BDO Limited
@@ -27,13 +24,11 @@
   platform: none
   visibility: public
   type: vdp
-  status: unknown
-  program_url: https://jcsc.je/report-a-vulnerability/
-  source: https://news.jcsc.je/p/cyberuk-special-edition
-  source_name: Jersey Cyber Security Centre reporting announcement
+  program_url: https://forms.office.com/Pages/ResponsePage.aspx?id=Lp-rY-CPSUSrLG2YfceNakwtBEvVqvRHq-01jYWwazdUNVFVOFZRSjQ3VVVFWURIMUdOSUs2SFBMSy4u&embed=false
+  source: https://www.gov.je/StayingSafe/BeSafeOnline/ProtectYourBusinessOnline/Pages/CyberEmergencyResponseTeam.aspx
+  source_name: Government of Jersey Cyber Emergency Response Team page
   rewards: []
-  comment: The centre links a dedicated vulnerability-reporting form. Direct automated access to the form returned
-    HTTP 429.
+  comment: "The centre's reporting page links this live Microsoft Forms intake, and the government CERT page lists incidentreports@jcsc.je for vulnerability disclosure. Direct automated requests to the centre's site return HTTP 429."
 
 - name: iTrack Ventures
   unit: iTrackAML
