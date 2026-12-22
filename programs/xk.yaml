@@ -20,3 +20,16 @@
   source: https://www.eram-group.net/contact.html
   source_name: Security contact
   comment: The contact directory publishes a dedicated inbox for responsible disclosure.
+
+- name: Telekom Slovenije
+  unit: IPKO
+  url: https://www.telekom.si
+  unit_url: https://www.ipko.com
+  platform: none
+  visibility: public
+  type: contact-only
+  program_url: https://www.ipko.com/en/private/contact-of-the-it-security-officer/
+  rewards: []
+  source: https://www.telekom.si/en/about-us/investor-relations/public-releases/merger-of-the-subsidiary-siol-prishtina-llc-into-the-subsidiary-ipko-telecommunications-llc
+  source_name: Telekom Slovenije notice on its IPKO subsidiary
+  comment: The Kosovo subsidiary's IT security page asks readers to report discovered vulnerabilities to itsecurity@ipko.com. Telekom Slovenije owns IPKO Telecommunications LLC, based in Pristina.
