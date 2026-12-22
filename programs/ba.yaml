@@ -19,3 +19,48 @@
   rewards: []
   comment: The security page asks readers to report flaws. The terms identify ASKEM d.o.o. Sarajevo as the
     operator.
+
+- name: IT Odjel Mostar
+  url: https://ito.dev
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://ito.dev/assets/downloads/ITO_Vulnerability_Disclosure_Policy_2026.pdf
+  rewards: [hall-of-fame]
+  source: https://renata.ba/en/about-ito/
+  source_name: About ITO
+  comment: The published disclosure policy gives security@ito.dev and offers public recognition with consent. It states that the programme is not a bug bounty.
+
+- name: Inovado
+  url: https://www.inovado.ba
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.inovado.ba/en/sigurnosna-politika
+  rewards: []
+  source: https://www.inovado.ba/en/impressum
+  source_name: Imprint with Gračanica headquarters
+  comment: Section 11 of the security policy invites vulnerability reports to odoo@inovado.ba. The imprint identifies Inovado d.o.o. in Gračanica.
+
+- name: CEE-MED
+  unit: AiMED
+  url: https://aimed.ba
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://aimed.ba/.well-known/security.txt
+  source: https://aimed.ba/politika-privatnosti
+  source_name: Privacy policy with Sarajevo operator details
+  comment: The contact file publishes security@aimed.ba and expires on 2999-01-01. The privacy policy identifies CEE-MED d.o.o. in Sarajevo as the operator.
+
+- name: Hayat.ba
+  url: https://www.hayat.ba
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.hayat.ba/.well-known/security.txt
+  source: https://www.hayat.ba/impressum
+  source_name: Publisher imprint
+  comment: The contact file publishes mreze@hayat.ba and expires on 2027-07-17. The imprint identifies HAYAT d.o.o. Sarajevo as the publisher.
