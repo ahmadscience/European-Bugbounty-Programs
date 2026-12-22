@@ -1,6 +1,6 @@
 # Data review and handoff · 2026-12-21
 
-**Status: first pass, incomplete.** New here? Read [AGENTS.md](AGENTS.md) first. 1136 entries in 57 validated data files. The first coverage pass reviewed every country and territory in the directory. Vatican City remains the only jurisdiction without a verified reporting channel. A dash in the README's country table means no active entry is listed.
+**Status: first pass, incomplete.** New here? Read [AGENTS.md](AGENTS.md) first. 1139 entries in 57 validated data files. The first coverage pass reviewed every country and territory in the directory. Vatican City remains the only jurisdiction without a verified reporting channel. A dash in the README's country table means no active entry is listed.
 
 ## Handoff checkpoint
 
@@ -39,7 +39,7 @@
 | [Nordics and Baltics](docs/research-logs/nordic-baltic.md) | dk (32), se (73), fi (9), is (13), fo (4), ee (8), lv (32), lt (5) | Sector coverage in the new countries and the Swedish `security.txt` sweep. |
 | [Southern Europe](docs/research-logs/south.md) | es (20), pt (8), it (5), mt (5), sm (3), gr (4), cy (4) | **va**. Further Italy, Malta, Greece and Cyprus sources. |
 | [Central and Eastern Europe](docs/research-logs/cee.md) | pl (34), cz (30), sk (5), si (6), hr (4), ro (4), bg (5), hu (3) | Sector coverage in the new countries. |
-| [East, Balkans, transcontinental](docs/research-logs/east.md) | ua (15), md (4), by (7), ru (3), rs (3), ba (6), me (4), mk (3), al (4), xk (3), tr (6), ge (4), am (4), az (8), kz (4) | Further reporting sources and platform coverage. |
+| [East, Balkans, transcontinental](docs/research-logs/east.md) | ua (15), md (4), by (7), ru (3), rs (3), ba (6), me (4), mk (6), al (4), xk (3), tr (6), ge (4), am (4), az (8), kz (4) | Further reporting sources and platform coverage. |
 
 The [European coverage pass](docs/research-logs/coverage-2026-12.md) and [follow-up](docs/research-logs/follow-up-2026-12.md) record earlier source checks. The [undercovered country review](docs/research-logs/undercovered-2026-12.md) covers the latest pass through all jurisdictions that started with three or fewer active entries.
 

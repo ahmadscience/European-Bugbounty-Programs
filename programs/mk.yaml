@@ -6,9 +6,9 @@
   visibility: public
   type: vdp
   security_txt: https://mkd-cirt.mk/.well-known/security.txt
-  program_url: https://mkd-cirt.mk/upatstvo-za-prijavuvanje/
+  program_url: https://cvd.mkd-cirt.mk/mk/report
   rewards: []
-  comment: "The official reporting page links to the national vulnerability reporting channel."
+  comment: "The national coordinated vulnerability disclosure portal accepts reports directly."
 
 - name: "Municipality of Mogila"
   url: https://mogila.gov.mk
@@ -30,3 +30,38 @@
   security_txt: https://vendorecommerce.com/.well-known/security.txt
   rewards: [hall-of-fame]
   comment: Its terms identify the operator as Vendor DOOEL Skopje.
+
+- name: SONK
+  url: https://sonk.org.mk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://sonk.org.mk/en/security-policy/
+  security_txt: https://sonk.org.mk/.well-known/security.txt
+  rewards: []
+  source: https://sonk.org.mk/kontakt/
+  source_name: Contact page with Skopje office address
+  comment: The contact file publishes websec@sonk.org.mk and expires on 2027-01-16. The contact page gives the office address in Skopje.
+
+- name: Finelevate
+  url: https://finelevate360.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://finelevate360.com/.well-known/security.txt
+  source: https://finelevate360.com/en/privacy
+  source_name: Privacy policy with Skopje company details
+  comment: The contact file publishes info@finelevate360.com and expires on 2027-11-04. The privacy policy identifies FINELEVATE DOOEL in Skopje.
+
+- name: IT.mk
+  url: https://it.mk
+  platform: none
+  visibility: public
+  type: vdp
+  status: unknown
+  program_url: https://it.mk/prijavi-bug/
+  rewards: []
+  source: https://it.mk/uslovi-za-koristenje/
+  source_name: Terms of use with Skopje operator details
+  comment: "The reporting page accepts bug and vulnerability reports for IT.mk and services managed by IWM Network, with rules for testing *.it.mk. Direct automated requests return HTTP 403, so the status stays unknown. The terms identify IWM Network DOOEL in Skopje."
