@@ -20,3 +20,60 @@
   source: https://wednote.app/contacts.html
   source_name: Belarusian operator and contact details
   comment: Section 6 of the incident response policy explicitly accepts vulnerability reports. The operator is registered in Minsk.
+
+- name: ArtCloud
+  unit: ZuBrIQ
+  url: https://artcloud.by
+  unit_url: https://zubriq.ai
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://zubriq.ai/security
+  rewards: []
+  source: https://zubriq.ai/oferta
+  source_name: ArtCloud public offer with Minsk registration
+  comment: The security page invites vulnerability reports to info@artcloud.by and states that no bug bounty is offered. The public offer identifies ArtCloud LLC in Minsk.
+
+- name: 1000km.by
+  url: https://1000km.by
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://1000km.by/.well-known/security.txt
+  source: https://1000km.by/customer-info
+  source_name: Seller information with Minsk registration
+  comment: The contact file publishes postmaster@1000km.by and expires on 2027-12-11. The seller information identifies the operator in Minsk.
+
+- name: Masterdom.by
+  url: https://masterdom.by
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://masterdom.by/.well-known/security.txt
+  source: https://masterdom.by/company/requisites
+  source_name: Company registration details
+  comment: The contact file lists info@masterdom.by and expires on 2027-12-31. The registration details identify the operator in Minsk.
+
+- name: QuadroMoto
+  url: https://quadromoto.by
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://quadromoto.by/.well-known/security.txt
+  source: https://quadromoto.by/contacts/
+  source_name: Operator contact details
+  comment: The contact file invites security reports to info@quadromoto.by. The contact page identifies the operator in Minsk.
+
+- name: Strike.by
+  url: https://strike.by
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://strike.by/.well-known/security.txt
+  source: https://www.strike.by/kontakt
+  source_name: Contact page with Minsk registration details
+  comment: The contact file publishes info@strike.by and expires on 2027-01-01. The contact page identifies sole proprietor Sergey Krutenyov in Minsk.
