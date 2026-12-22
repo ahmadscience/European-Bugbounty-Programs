@@ -74,6 +74,6 @@
   type: contact-only
   rewards: []
   security_txt: https://strike.by/.well-known/security.txt
-  source: https://www.strike.by/kontakt
-  source_name: Contact page with Minsk registration details
-  comment: The contact file publishes info@strike.by and expires on 2027-01-01. The contact page identifies sole proprietor Sergey Krutenyov in Minsk.
+  source: https://strike.by/contacts/
+  source_name: Contact page with Minsk address
+  comment: The contact file publishes info@strike.by and expires on 2027-01-01. The contact page gives an address in Minsk.
