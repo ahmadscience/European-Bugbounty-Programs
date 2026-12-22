@@ -19,3 +19,25 @@
   security_txt: https://vidjovo.me/.well-known/security.txt
   rewards: []
   comment: The Montenegrin platform's terms direct readers to report security flaws through its security address.
+
+- name: CdM
+  url: https://www.cdm.me
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.cdm.me/.well-known/security.txt
+  source: https://www.cdm.me/impressum
+  source_name: Publisher imprint with Podgorica registration
+  comment: The contact file publishes webmaster@cdm.me and expires on 2031-12-31. The imprint identifies CDM d.o.o. in Podgorica.
+
+- name: MNTech
+  url: https://mntech.me
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://mntech.me/.well-known/security.txt
+  source: https://obveznik.me/kontakt
+  source_name: MNTech operator contact page
+  comment: The contact file publishes kontakt@mntech.me and expires on 2027-08-10. The operator page names MNTech d.o.o. in Montenegro.
