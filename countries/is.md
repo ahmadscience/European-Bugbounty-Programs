@@ -4,9 +4,17 @@ Generated from [`programs/is.yaml`](../programs/is.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**3 named entries** · 2 active · 1 uncertain · 0 paused
+**13 named entries** · 13 active · 0 uncertain · 0 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
+
+## Public bug bounties
+
+Active programs with cash rewards · **1**
+
+|Organization|Reporting|Rewards|Notes and source|
+|---|---|---|---|
+|[Smart Guess](https://smartguess.is)|[Bugcrowd](https://bugcrowd.com/engagements/envision-ehf)|<span title="Money">💰</span>|Atlassian Marketplace bug bounty covering its Jira apps. The company's security policy says all its apps have been enrolled since 2022.<br>Launched Dec 2022|
 
 ## Disclosure policies
 
@@ -14,8 +22,14 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
+|[Atlas Cloud](https://atlascloud.is)|[Policy](https://vdp.defendiceland.is/disclosure-policy/atlas)|–|The Atlas Trust Center links this disclosure policy, which accepts reports through the Defend Iceland platform. The privacy policy identifies Atlas Cloud ehf. in Reykjavík.<br>[Privacy policy with Reykjavik company details](https://atlascloud.is/en/privacy)|
 |[Defend Iceland](https://defendiceland.is)|[Policy](https://defendiceland.is/en/disclosure-policy/)<br>[security.txt](https://defendiceland.is/.well-known/security.txt)|–|Public disclosure channel operated by Defend Iceland.|
+|[Fenris Creations](https://fenris.com)|[Policy](https://vdp.fenris.com/)<br>[security.txt](https://www.eveonline.com/.well-known/security.txt)|–|The operator's site links its vulnerability disclosure policy, and its EVE Online contact file points to the same policy. The studio is headquartered in Reykjavík.<br>[Fenris Creations FAQ](https://fenris.com/faq)|
+|[Heilbrigðisstofnun Suðurlands](https://hsu.is)|[Policy](https://vdp.defendiceland.is/disclosure-policy/heilbrigdisstofnun-sudurlands)|–|The institution's page links a vulnerability disclosure policy on the Defend Iceland platform. The Healthcare Institution of South Iceland is based in Selfoss.<br>[About HSU on island.is](https://island.is/en/o/hsu/about-hsu)|
+|[indó sparisjóður](https://indo.is)|[Policy](https://indo.is/en/documents/responsible-disclosure)|<span title="Hall of Fame">🏆</span> <span title="Swag">👕</span>|The responsible disclosure policy gives pwned@indo.is and offers a place in the hall of fame plus merchandise by severity. The savings bank is based in Reykjavík.<br>[indó website with Reykjavík registration](https://indo.is/)|
+|[Innnes](https://innnes.is)|[Policy](https://vdp.hackpod.com/is/disclosure-policy/innnes)|–|The company's policy page links its vulnerability disclosure policy on the Hackpod VDP platform. The terms identify Innnes ehf. in Reykjavík.<br>[Innnes terms with Reykjavik registration](https://innnes.is/skilmalar)|
 |[ISNIC](https://www.isnic.is)|[Policy](https://www.isnic.is/en/about/disclosure)|<span title="Hall of Fame">🏆</span>|The Icelandic domain registry offers optional public acknowledgement.|
+|[Prod](https://prod.is)|[Policy](https://prod.is/oryggi)<br>[security.txt](https://prod.is/.well-known/security.txt)|–|The security page invites vulnerability reports to hjalp@prod.is and gives a two-business-day acknowledgement. The company is based in Reykjavík.<br>[Prod company information](https://prod.is/)|
 
 ## Contact only
 
@@ -23,10 +37,15 @@ Only a reporting channel is documented, such as a `security.txt`.
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
-|[Síminn](https://www.siminn.is) <span title="Uncertain status">⚠️</span>|[security.txt](https://www.siminn.is/.well-known/security.txt)|–|The information security notice provides an address for security reports and queries. The primary source was readable through web search, but the direct automated check was blocked.<br>[Source](https://static.siminn.is/Webflow/Skjol/skilmalar/S%C3%ADminn/vottad_stjornunarkerfi_upplysingaoryggis.pdf#page=1)|
+|[Controlant](https://www.controlant.com)|[security.txt](https://www.controlant.com/.well-known/security.txt)|–|The security contact file publishes security@controlant.com and expires on 2027-09-19. The terms identify Controlant hf. as a company incorporated in Iceland.<br>[Terms of use with Icelandic operator](https://www.controlant.com/terms-of-use)|
+|[GRID](https://grid.is)|[Contact](https://grid.is/security)<br>[security.txt](https://grid.is/.well-known/security.txt)|–|The security page gives security@grid.is for vulnerability reports and asks for reasonable time before public disclosure. The privacy policy identifies GRID ehf. as the controller.<br>[Privacy policy with GRID ehf. details](https://grid.is/privacy-policy)|
+|[Síminn](https://www.siminn.is)|[security.txt](https://www.siminn.is/.well-known/security.txt)|–|The security contact file publishes security@siminn.is and expires on 2030-01-02.<br>[Source](https://static.siminn.is/Webflow/Skjol/skilmalar/S%C3%ADminn/vottad_stjornunarkerfi_upplysingaoryggis.pdf#page=1)|
+|[Íslandsbanki](https://www.islandsbanki.is)|[security.txt](https://www.islandsbanki.is/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The contact file publishes secops@islandsbanki.is, points to Defend Iceland for bounty reports and links the acknowledgement page.<br>[Acknowledgement page](https://www.islandsbanki.is/en/article/thanks)|
 
 ## Hall of Fame
 
 These programs may credit researchers publicly. Terms vary.
 
+- [indó sparisjóður](https://indo.is/en/documents/responsible-disclosure)
 - [ISNIC](https://www.isnic.is/en/about/disclosure)
+- [Íslandsbanki](https://www.islandsbanki.is/.well-known/security.txt)

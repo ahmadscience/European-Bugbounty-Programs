@@ -15,11 +15,10 @@
   platform: none
   visibility: public
   type: contact-only
-  status: unknown
   rewards: []
   security_txt: https://www.siminn.is/.well-known/security.txt
   source: https://static.siminn.is/Webflow/Skjol/skilmalar/S%C3%ADminn/vottad_stjornunarkerfi_upplysingaoryggis.pdf#page=1
-  comment: "The information security notice provides an address for security reports and queries. The primary source was readable through web search, but the direct automated check was blocked."
+  comment: "The security contact file publishes security@siminn.is and expires on 2030-01-02."
 
 - name: ISNIC
   url: https://www.isnic.is
@@ -29,3 +28,115 @@
   program_url: https://www.isnic.is/en/about/disclosure
   rewards: [hall-of-fame]
   comment: The Icelandic domain registry offers optional public acknowledgement.
+
+- name: "Íslandsbanki"
+  url: https://www.islandsbanki.is
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: [hall-of-fame]
+  security_txt: https://www.islandsbanki.is/.well-known/security.txt
+  source: https://www.islandsbanki.is/en/article/thanks
+  source_name: Acknowledgement page
+  comment: "The contact file publishes secops@islandsbanki.is, points to Defend Iceland for bounty reports and links the acknowledgement page."
+
+- name: "indó sparisjóður"
+  url: https://indo.is
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://indo.is/en/documents/responsible-disclosure
+  rewards: [hall-of-fame, swag]
+  source: https://indo.is/
+  source_name: indó website with Reykjavík registration
+  comment: "The responsible disclosure policy gives pwned@indo.is and offers a place in the hall of fame plus merchandise by severity. The savings bank is based in Reykjavík."
+
+- name: GRID
+  url: https://grid.is
+  platform: none
+  visibility: public
+  type: contact-only
+  program_url: https://grid.is/security
+  rewards: []
+  security_txt: https://grid.is/.well-known/security.txt
+  source: https://grid.is/privacy-policy
+  source_name: Privacy policy with GRID ehf. details
+  comment: "The security page gives security@grid.is for vulnerability reports and asks for reasonable time before public disclosure. The privacy policy identifies GRID ehf. as the controller."
+
+- name: Controlant
+  url: https://www.controlant.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.controlant.com/.well-known/security.txt
+  source: https://www.controlant.com/terms-of-use
+  source_name: Terms of use with Icelandic operator
+  comment: "The security contact file publishes security@controlant.com and expires on 2027-09-19. The terms identify Controlant hf. as a company incorporated in Iceland."
+
+- name: Prod
+  url: https://prod.is
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://prod.is/oryggi
+  rewards: []
+  security_txt: https://prod.is/.well-known/security.txt
+  source: https://prod.is/
+  source_name: Prod company information
+  comment: "The security page invites vulnerability reports to hjalp@prod.is and gives a two-business-day acknowledgement. The company is based in Reykjavík."
+
+- name: Atlas Cloud
+  url: https://atlascloud.is
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://vdp.defendiceland.is/disclosure-policy/atlas
+  rewards: []
+  source: https://atlascloud.is/en/privacy
+  source_name: Privacy policy with Reykjavik company details
+  comment: "The Atlas Trust Center links this disclosure policy, which accepts reports through the Defend Iceland platform. The privacy policy identifies Atlas Cloud ehf. in Reykjavík."
+
+- name: Fenris Creations
+  url: https://fenris.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://vdp.fenris.com/
+  rewards: []
+  security_txt: https://www.eveonline.com/.well-known/security.txt
+  source: https://fenris.com/faq
+  source_name: Fenris Creations FAQ
+  comment: "The operator's site links its vulnerability disclosure policy, and its EVE Online contact file points to the same policy. The studio is headquartered in Reykjavík."
+
+- name: "Heilbrigðisstofnun Suðurlands"
+  url: https://hsu.is
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://vdp.defendiceland.is/disclosure-policy/heilbrigdisstofnun-sudurlands
+  rewards: []
+  source: https://island.is/en/o/hsu/about-hsu
+  source_name: About HSU on island.is
+  comment: "The institution's page links a vulnerability disclosure policy on the Defend Iceland platform. The Healthcare Institution of South Iceland is based in Selfoss."
+
+- name: Innnes
+  url: https://innnes.is
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://vdp.hackpod.com/is/disclosure-policy/innnes
+  rewards: []
+  source: https://innnes.is/skilmalar
+  source_name: Innnes terms with Reykjavik registration
+  comment: "The company's policy page links its vulnerability disclosure policy on the Hackpod VDP platform. The terms identify Innnes ehf. in Reykjavík."
+
+- name: Smart Guess
+  url: https://smartguess.is
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/envision-ehf
+  rewards: [money]
+  launched: 2022-12
+  comment: Atlassian Marketplace bug bounty covering its Jira apps. The company's security policy says all its apps have been enrolled since 2022.

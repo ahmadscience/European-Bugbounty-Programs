@@ -18,7 +18,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**1120 named entries** in 55 countries · 1014 active · 230 bug bounties · 555 disclosure policies · 229 contact only · Last updated 2026-12-22
+**1130 named entries** in 55 countries · 1025 active · 231 bug bounties · 561 disclosure policies · 233 contact only · Last updated 2026-12-22
 
 ## Countries
 
@@ -49,7 +49,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇬🇷 [Greece](countries/gr.md) | – | 3 | – | 3 |
 | 🇬🇬 [Guernsey](countries/gg.md) | – | 2 | 1 | 3 |
 | 🇭🇺 [Hungary](countries/hu.md) | – | 3 | – | 3 |
-| 🇮🇸 [Iceland](countries/is.md) | – | 2 | – | 2 |
+| 🇮🇸 [Iceland](countries/is.md) | 1 | 8 | 4 | 13 |
 | 🇮🇪 [Ireland](countries/ie.md) | – | 5 | – | 5 |
 | 🇮🇲 [Isle of Man](countries/im.md) | – | 2 | 1 | 3 |
 | 🇮🇹 [Italy](countries/it.md) | – | 5 | – | 5 |
@@ -84,11 +84,11 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇻🇦 Vatican City | – | – | – | – |
 | 🇪🇺 [European Union institutions](countries/eu.md) | – | 4 | – | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 3 | 13 |
-| **Total** | **230** | **555** | **229** | **1014** |
+| **Total** | **231** | **561** | **233** | **1025** |
 
 ## Public bug bounties with cash rewards
 
-198 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
+199 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -244,6 +244,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[SelSup](https://selsup.ru)|🇷🇺 [Russia](countries/ru.md)|[Policy](https://selsup.ru/bug-bounty/)|<span title="Money">💰</span>|The published policy describes monetary rewards, and the company lists a Moscow registered address.|
 |[Seznam.cz](https://www.seznam.cz)|🇨🇿 [Czechia](countries/cz.md)|[Policy](https://www.seznam.cz/.well-known/security-policy.html)<br>[security.txt](https://seznam.cz/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Rewards for high or critical issues. The hall of fame lists rewards paid in CZK.|
 |[SIX Group](https://www.six-group.com)|🇨🇭 [Switzerland](countries/ch.md)|[HackerOne](https://hackerone.com/six-group)|<span title="Money">💰</span>|security.txt expired on 2025-12-31.|
+|[Smart Guess](https://smartguess.is)|🇮🇸 [Iceland](countries/is.md)|[Bugcrowd](https://bugcrowd.com/engagements/envision-ehf)|<span title="Money">💰</span>|Atlassian Marketplace bug bounty covering its Jira apps. The company's security policy says all its apps have been enrolled since 2022.<br>Launched Dec 2022|
 |[Social Deal](https://www.socialdeal.nl)|🇳🇱 [Netherlands](countries/nl.md)|[Intigriti](https://www.intigriti.com/programs/socialdeal/socialdeal/detail)|<span title="Money">💰</span>|–|
 |[SolDevelo](https://www.soldevelo.com)|🇵🇱 [Poland](countries/pl.md)|[Bugcrowd](https://bugcrowd.com/engagements/soldevelo)|<span title="Money">💰</span>|Atlassian Marketplace app vendor.|
 |[Sophos](https://www.sophos.com)|🇬🇧 [United Kingdom](countries/gb.md)|[Bugcrowd](https://bugcrowd.com/engagements/sophos)|<span title="Money">💰</span>|–|
