@@ -15,9 +15,10 @@
   platform: none
   visibility: public
   type: bug-bounty
+  status: paused
   program_url: https://bugbounty.oyu.edu.az/en
   rewards: [money]
-  comment: The university lists 31 December 2026 as the end date of this round.
+  comment: The program page says the round is paused and new reports are not accepted during the pause.
 
 - name: CyberStar
   url: https://cyberstar.az
@@ -27,3 +28,61 @@
   program_url: https://cyberstar.az/en/security-txt
   rewards: [hall-of-fame]
   comment: The Baku operator offers optional public credit for confirmed reports.
+
+- name: Azercosmos
+  url: https://azercosmos.az
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://azercosmos.az/.well-known/security-policy.txt
+  rewards: []
+  security_txt: https://azercosmos.az/.well-known/security.txt
+  source: https://azercosmos.az/en/privacy-policy
+  source_name: Azercosmos privacy policy with Baku registration
+  comment: The published vulnerability disclosure policy gives security@azercosmos.az and offers acknowledgement within three business days. The privacy policy identifies the Space Agency of the Republic of Azerbaijan in Baku.
+
+- name: "Azərlotereya"
+  url: https://www.azerlotereya.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.azerlotereya.com/mesuliyetli-aciqlama
+  rewards: []
+  source: https://www.azerlotereya.com/ishtirak-muqavilesi
+  source_name: Participation agreement with Baku address
+  comment: The responsible disclosure policy invites reports to info@azerlotereya.com. The participation agreement identifies Azərlotereya ASC in Baku.
+
+- name: Caspian Legal Center
+  url: https://www.caspianlegalcenter.az
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.caspianlegalcenter.az/.well-known/security.txt
+  source: https://www.caspianlegalcenter.az/who-we-are/legal-notice
+  source_name: Legal notice with Baku registration
+  comment: The law firm publishes a security contact file listing security@caspianlegalcenter.az. The legal notice does not describe a disclosure programme.
+
+- name: Qarabug
+  url: https://qarabug.az
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://qarabug.az/en/legal/security-policy
+  rewards: [money, hall-of-fame]
+  security_txt: https://qarabug.az/.well-known/security.txt
+  source: https://qarabug.az/en/legal/terms
+  source_name: Qarabug terms with Medusa Group registration
+  comment: The platform's security policy pays rewards to approved researchers for reports on Qarabug itself and offers public hall-of-fame credit. Rewards are paid only into an Azerbaijani bank account in the researcher's own name.
+
+- name: Ministry of Science and Education
+  url: https://edu.gov.az
+  platform: qarabug
+  visibility: public
+  type: bug-bounty
+  program_url: https://qarabug.az/en/programs
+  rewards: [money]
+  launched: 2026-11
+  source: https://tr.linkedin.com/posts/qarabug_az%C9%99rbaycan%C4%B1n-kibert%C9%99hl%C3%BCk%C9%99sizlik-t%C9%99dqiqat%C3%A7%C4%B1lar%C4%B1-activity-7528080349520826368-ENuP
+  source_name: Qarabug announcement of the ministry programme
+  comment: The ministry lists edu.az resources on the Qarabug platform. The announcement states cash rewards up to 2,133.70 AZN for critical findings.

@@ -18,7 +18,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**1102 named entries** in 55 countries · 997 active · 229 bug bounties · 548 disclosure policies · 220 contact only · Last updated 2026-12-21
+**1107 named entries** in 55 countries · 1001 active · 230 bug bounties · 550 disclosure policies · 221 contact only · Last updated 2026-12-21
 
 ## Countries
 
@@ -30,7 +30,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇦🇩 [Andorra](countries/ad.md) | – | 1 | 2 | 3 |
 | 🇦🇲 [Armenia](countries/am.md) | – | 3 | – | 3 |
 | 🇦🇹 [Austria](countries/at.md) | 1 | 5 | – | 6 |
-| 🇦🇿 [Azerbaijan](countries/az.md) | 1 | 1 | – | 2 |
+| 🇦🇿 [Azerbaijan](countries/az.md) | 2 | 3 | 1 | 6 |
 | 🇧🇾 [Belarus](countries/by.md) | – | – | 2 | 2 |
 | 🇧🇪 [Belgium](countries/be.md) | 36 | 28 | 3 | 67 |
 | 🇧🇦 [Bosnia and Herzegovina](countries/ba.md) | – | 1 | 1 | 2 |
@@ -84,11 +84,11 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇻🇦 Vatican City | – | – | – | – |
 | 🇪🇺 [European Union institutions](countries/eu.md) | – | 4 | – | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 3 | 13 |
-| **Total** | **229** | **548** | **220** | **997** |
+| **Total** | **230** | **550** | **221** | **1001** |
 
 ## Public bug bounties with cash rewards
 
-197 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
+198 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -208,6 +208,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Meetical](https://meetical.io)|🇨🇭 [Switzerland](countries/ch.md)|[Bugcrowd](https://bugcrowd.com/engagements/meetical)|<span title="Money">💰</span>|Atlassian Marketplace partner programme.|
 |[Mergify](https://mergify.com)|🇫🇷 [France](countries/fr.md)|[HackerOne](https://hackerone.com/mergify)<br>[security.txt](https://mergify.com/.well-known/security.txt)|<span title="Money">💰</span>|–|
 |[Ministerstwo Cyfryzacji](https://www.gov.pl/web/cyfryzacja) - mSzyfr|🇵🇱 [Poland](countries/pl.md)|[Policy](https://hack.cert.pl/programs/mszyfr/mszyfr/editions/2/)|<span title="Money">💰</span>|Government messenger built with NASK. Run in monthly editions on CERT Polska's hack.cert.pl platform.<br>Launched Nov 2026|
+|[Ministry of Science and Education](https://edu.gov.az)|🇦🇿 [Azerbaijan](countries/az.md)|[Qarabug](https://qarabug.az/en/programs)|<span title="Money">💰</span>|The ministry lists edu.az resources on the Qarabug platform. The announcement states cash rewards up to 2,133.70 AZN for critical findings.<br>Launched Nov 2026 · [Qarabug announcement of the ministry programme](https://tr.linkedin.com/posts/qarabug_az%C9%99rbaycan%C4%B1n-kibert%C9%99hl%C3%BCk%C9%99sizlik-t%C9%99dqiqat%C3%A7%C4%B1lar%C4%B1-activity-7528080349520826368-ENuP)|
 |[Mobile Vikings](https://mobilevikings.be)|🇧🇪 [Belgium](countries/be.md)|[Intigriti](https://www.intigriti.com/programs/mv/mobilevikings/detail)<br>[security.txt](https://mobilevikings.be/.well-known/security.txt)|<span title="Money">💰</span>|–|
 |[Moneybird](https://www.moneybird.com)|🇳🇱 [Netherlands](countries/nl.md)|[HackerOne](https://hackerone.com/moneybird)|<span title="Money">💰</span>|[Moneybird](https://www.moneybird.nl/security/)|
 |[Moneybox](https://www.moneyboxapp.com)|🇬🇧 [United Kingdom](countries/gb.md)|[YesWeHack](https://yeswehack.com/programs/moneybox-bug-bounty)<br>[security.txt](https://moneyboxapp.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|–|
@@ -218,7 +219,6 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Nexuzhealth](https://www.nexuzhealth.com)|🇧🇪 [Belgium](countries/be.md)|[Intigriti](https://www.intigriti.com/programs/nexuzhealth/nexuzhealth/detail)|<span title="Money">💰</span>|–|
 |[Nexuzhealth](https://www.nexuzhealth.com) - Web PACS|🇧🇪 [Belgium](countries/be.md)|[Intigriti](https://www.intigriti.com/programs/uz%20leuven/nexuzhealthwebpacs/detail)|<span title="Money">💰</span>|Run under the UZ Leuven account on Intigriti.|
 |[NHG](https://www.nhg.org)|🇳🇱 [Netherlands](countries/nl.md)|[Policy](https://www.nhg.org/coordinatedvulnerabilitydisclosure/)<br>[security.txt](https://www.thuisarts.nl/.well-known/security.txt)|<span title="Money">💰</span>|Dutch College of General Practitioners, also runs Thuisarts.nl. Minimum reward is a 50 euro voucher.|
-|[Odlar Yurdu University](https://oyu.edu.az)|🇦🇿 [Azerbaijan](countries/az.md)|[Policy](https://bugbounty.oyu.edu.az/en)|<span title="Money">💰</span>|The university lists 31 December 2026 as the end date of this round.|
 |[OneDoc](https://www.onedoc.ch)|🇨🇭 [Switzerland](countries/ch.md)|[YesWeHack](https://yeswehack.com/programs/onedoc-sa-bug-bounty-program)|<span title="Money">💰</span>|–|
 |[Opera Software](https://www.opera.com)|🇳🇴 [Norway](countries/no.md)|[Bugcrowd](https://bugcrowd.com/opera)<br>[security.txt](https://opera.com/.well-known/security.txt)|<span title="Money">💰</span>|Launched no later than 2018 · [Opera](https://security.opera.com/en/bug-bounty/)|
 |[OVHcloud](https://www.ovhcloud.com)|🇫🇷 [France](countries/fr.md)|[YesWeHack](https://yeswehack.com/programs/ovh)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span> <span title="Swag">👕</span>|–|
@@ -229,6 +229,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Prosus](https://www.prosus.com)|🇳🇱 [Netherlands](countries/nl.md)|[Bugcrowd](https://bugcrowd.com/engagements/prosus-og)|<span title="Money">💰</span>|–|
 |[Proton](https://proton.me)|🇨🇭 [Switzerland](countries/ch.md)|[Policy](https://proton.me/security/bug-bounty)<br>[security.txt](https://proton.me/.well-known/security.txt)|<span title="Money">💰</span>|–|
 |[PUMB](https://www.pumb.ua)|🇺🇦 [Ukraine](countries/ua.md)|[HackenProof](https://hackenproof.com/programs/pumb-web)|<span title="Money">💰</span>|Launched Jul 2024|
+|[Qarabug](https://qarabug.az)|🇦🇿 [Azerbaijan](countries/az.md)|[Policy](https://qarabug.az/en/legal/security-policy)<br>[security.txt](https://qarabug.az/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|The platform's security policy pays rewards to approved researchers for reports on Qarabug itself and offers public hall-of-fame credit. Rewards are paid only into an Azerbaijani bank account in the researcher's own name.<br>[Qarabug terms with Medusa Group registration](https://qarabug.az/en/legal/terms)|
 |[Raiffeisen Switzerland](https://www.raiffeisen.ch)|🇨🇭 [Switzerland](countries/ch.md)|[Policy](https://app.gobugfree.com/public/engagements/raiffeisen-org/raiffeisen-bb)<br>[security.txt](https://www.raiffeisen.ch/.well-known/security.txt)|<span title="Money">💰</span>|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[RaiseNow](https://www.raisenow.com)|🇨🇭 [Switzerland](countries/ch.md)|[Policy](https://app.gobugfree.com/public/engagements/raisenow/raise-now-bb)|<span title="Money">💰</span>|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[Rapyd](https://www.rapyd.net)|🇬🇧 [United Kingdom](countries/gb.md)|[Bugcrowd](https://bugcrowd.com/engagements/rapyd)|<span title="Money">💰</span>|–|
