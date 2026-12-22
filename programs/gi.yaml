@@ -18,3 +18,53 @@
   rewards: []
   comment: The published policy identifies FINBPM Limited in Gibraltar and gives its vulnerability reporting
     address.
+
+- name: BetVictor
+  url: https://www.betvictor.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.betvictor.com/.well-known/security.txt
+  source: https://www.bv-group.com/modernslaverystatement/
+  source_name: BVGroup modern slavery statement
+  comment: The contact file publishes infosec@betvictor.com with a PGP key and expires on 2027-05-25. BVGroup, which includes BV Gaming Limited, is headquartered and incorporated in Gibraltar.
+
+- name: DarkProtect
+  unit: CSFaaS
+  url: https://darkprotect.com
+  unit_url: https://csfaas.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://trust.csfaas.com/#disclosure
+  rewards: []
+  security_txt: https://www.csfaas.com/.well-known/security.txt
+  source: https://www.csfaas.com/privacy_policy
+  source_name: CSFaaS privacy policy with Gibraltar operator details
+  comment: The trust centre's responsible disclosure section invites reports to support@csfaas.com. Darkprotect GIB Limited is registered in Gibraltar under company 125185.
+
+- name: Damex
+  url: https://damex.io
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://damex.io/.well-known/security.txt
+  source: https://damex.io/regulatory-disclosures
+  source_name: Regulatory disclosures with Gibraltar registration
+  comment: The contact file publishes security@damex.io and expires on 2027-10-01. The regulatory page identifies Digital Asset Management Ltd, trading as Damex, in Gibraltar.
+
+- name: Gexiro Global Enterprises
+  unit: ChimeraScope
+  url: https://gexiro.com
+  unit_url: https://chimerascope.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://chimerascope.com/en/vulnerability-disclosure-policy
+  rewards: [hall-of-fame]
+  security_txt: https://chimerascope.com/.well-known/security.txt
+  source: https://chimerascope.com/en/imprint
+  source_name: Imprint with Gibraltar operator details
+  comment: The policy accepts reports through a secure form and coordinates disclosure. It acknowledges researchers on its security advisories page and states that it does not run a paid bounty.
