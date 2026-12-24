@@ -40,3 +40,59 @@
   rewards: []
   comment: The published policy directs users to report vulnerabilities. The service terms identify the Jersey
     company.
+
+- name: JT Group
+  url: https://www.jtglobal.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.jtglobal.com/global/responsible-disclosure/
+  rewards: []
+  source: https://www.jtglobal.com/about-us/
+  source_name: JT Group about page
+  comment: The responsible disclosure page accepts vulnerability reports.
+
+- name: Helix Technologies
+  unit: VibeSafe
+  url: https://vibesafe.net
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://vibesafe.net/security
+  rewards: [hall-of-fame]
+  source: https://vibesafe.net/terms
+  source_name: VibeSafe terms
+  comment: The security page offers public credit. The terms identify Helix Technologies Limited.
+
+- name: C5 Alliance
+  url: https://www.c5alliance.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.c5alliance.com/vulnerability-disclosure-policy
+  rewards: [hall-of-fame]
+  source: https://www.c5alliance.com/terms-&-conditions
+  source_name: C5 Alliance terms and conditions
+  comment: The disclosure policy offers public credit. The terms identify C5 Alliance Group Limited in Jersey.
+
+- name: Defence Logic
+  url: https://defencelogic.io
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://defencelogic.io/information-security/
+  rewards: []
+  source: https://defencelogic.io/privacy/
+  source_name: Defence Logic privacy notice
+  comment: The information security page accepts vulnerability reports.
+
+- name: Cyber Tec Security
+  url: https://cybertecsecurity.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://cybertecsecurity.com/vulnerability-disclosure-policy
+  rewards: [hall-of-fame]
+  source: https://cybertecsecurity.com/terms-of-service
+  source_name: Cyber Tec Security terms of service
+  comment: The disclosure policy offers public credit.
