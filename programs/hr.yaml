@@ -36,3 +36,83 @@
   security_txt: https://dalmossystems.com/.well-known/security.txt
   source: https://dalmossystems.com/impresum/
   source_name: Croatian registration and address
+
+- name: BUBA Usluge
+  unit: Aegis
+  url: https://aegis.hr
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://aegis.hr/security
+  security_txt: https://aegis.hr/.well-known/security.txt
+  rewards: []
+  comment: The policy page identifies BUBA Usluge d.o.o. in Križ as the operator and gives
+    noc@bu.hr.
+
+- name: Ctrl Alt Grow
+  url: https://ctrlaltgrow.hr
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://ctrlaltgrow.hr/security
+  security_txt: https://ctrlaltgrow.hr/.well-known/security.txt
+  rewards: [hall-of-fame]
+  comment: The Split company publishes a signed disclosure policy and an optional public
+    Hall of Fame. No cash reward is offered.
+
+- name: Norvexis Technologies
+  unit: APROVEX
+  url: https://www.aprovex.ai
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.aprovex.ai/responsible-disclosure/
+  security_txt: https://www.aprovex.ai/.well-known/security.txt
+  rewards: []
+  comment: The Rijeka company states that it runs no public bug bounty.
+
+- name: NCSC-HR
+  url: https://ncsc.hr
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://ncsc.hr/hr/prijava-ranjivosti
+  rewards: []
+  comment: The national CSIRT coordinator accepts anonymous vulnerability reports by email.
+
+- name: Kompare online
+  url: https://kompare.hr
+  platform: none
+  visibility: public
+  type: contact-only
+  program_url: https://kompare.hr/.well-known/security.txt
+  security_txt: https://kompare.hr/.well-known/security.txt
+  source: https://kompare.hr/o-nama/poslovni-podaci/
+  source_name: Croatian company details
+  rewards: []
+  comment: The contact file publishes security@kompare.hr for the Rijeka operator.
+
+- name: MagMe Media
+  url: https://magme.hr
+  platform: none
+  visibility: public
+  type: contact-only
+  program_url: https://magme.hr/.well-known/security.txt
+  security_txt: https://magme.hr/.well-known/security.txt
+  source: https://magme.hr/uvjeti-koristenja/
+  source_name: Terms and publisher details
+  rewards: []
+  comment: The contact file lists mag.me@magme.hr for the Zagreb publisher.
+
+- name: UNCONDITIONAL
+  unit: ZOOCITY
+  url: https://www.zoocity.hr
+  platform: none
+  visibility: public
+  type: contact-only
+  program_url: https://www.zoocity.hr/.well-known/security.txt
+  security_txt: https://www.zoocity.hr/.well-known/security.txt
+  source: https://www.zoocity.hr/opci-uvjeti/
+  source_name: ZOOCITY operator terms
+  rewards: []
+  comment: The contact file lists the webshop mailbox and a security mailbox at favicode.net.

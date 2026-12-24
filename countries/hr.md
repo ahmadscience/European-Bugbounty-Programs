@@ -4,7 +4,7 @@ Generated from [`programs/hr.yaml`](../programs/hr.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**4 named entries** · 4 active · 0 uncertain · 0 paused
+**11 named entries** · 11 active · 0 uncertain · 0 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -15,6 +15,26 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
 |[AresISEC](https://aresisec.hr)|[Policy](https://aresisec.hr/en/responsible-disclosure/)<br>[security.txt](https://aresisec.hr/.well-known/security.txt)|–|–|
+|[BUBA Usluge](https://aegis.hr) - Aegis|[Policy](https://aegis.hr/security)<br>[security.txt](https://aegis.hr/.well-known/security.txt)|–|The policy page identifies BUBA Usluge d.o.o. in Križ as the operator and gives noc@bu.hr.|
+|[Ctrl Alt Grow](https://ctrlaltgrow.hr)|[Policy](https://ctrlaltgrow.hr/security)<br>[security.txt](https://ctrlaltgrow.hr/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The Split company publishes a signed disclosure policy and an optional public Hall of Fame. No cash reward is offered.|
 |[Dalmos Systems](https://dalmossystems.com)|[Policy](https://dalmossystems.com/sigurnost/)<br>[security.txt](https://dalmossystems.com/.well-known/security.txt)|–|[Croatian registration and address](https://dalmossystems.com/impresum/)|
+|[NCSC-HR](https://ncsc.hr)|[Policy](https://ncsc.hr/hr/prijava-ranjivosti)|–|The national CSIRT coordinator accepts anonymous vulnerability reports by email.|
+|[Norvexis Technologies](https://www.aprovex.ai) - APROVEX|[Policy](https://www.aprovex.ai/responsible-disclosure/)<br>[security.txt](https://www.aprovex.ai/.well-known/security.txt)|–|The Rijeka company states that it runs no public bug bounty.|
 |[RESILIX](https://www.resilix.hr)|[Policy](https://www.resilix.hr/en/vulnerability-disclosure)<br>[security.txt](https://www.resilix.hr/.well-known/security.txt)|–|–|
 |[Zenith](https://zenith.hr)|[Policy](https://zenith.hr/en/responsible-disclosure/)|–|–|
+
+## Contact only
+
+Only a reporting channel is documented, such as a `security.txt`.
+
+|Organization|Reporting|Rewards|Notes and source|
+|---|---|---|---|
+|[Kompare online](https://kompare.hr)|[Contact](https://kompare.hr/.well-known/security.txt)|–|The contact file publishes security@kompare.hr for the Rijeka operator.<br>[Croatian company details](https://kompare.hr/o-nama/poslovni-podaci/)|
+|[MagMe Media](https://magme.hr)|[Contact](https://magme.hr/.well-known/security.txt)|–|The contact file lists mag.me@magme.hr for the Zagreb publisher.<br>[Terms and publisher details](https://magme.hr/uvjeti-koristenja/)|
+|[UNCONDITIONAL](https://www.zoocity.hr) - ZOOCITY|[Contact](https://www.zoocity.hr/.well-known/security.txt)|–|The contact file lists the webshop mailbox and a security mailbox at favicode.net.<br>[ZOOCITY operator terms](https://www.zoocity.hr/opci-uvjeti/)|
+
+## Hall of Fame
+
+These programs may credit researchers publicly. Terms vary.
+
+- [Ctrl Alt Grow](https://ctrlaltgrow.hr/security)
