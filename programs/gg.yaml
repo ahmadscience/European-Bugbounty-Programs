@@ -30,3 +30,38 @@
   rewards: []
   source: https://islandsai.com/trust
   source_name: Guernsey operator details
+
+- name: Guernsey Cyber Security Centre
+  url: https://gcsc.gg
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://gcsc.gg/report-a-vulnerability/
+  source: https://forms.office.com/Pages/ResponsePage.aspx?id=Lp-rY-CPSUSrLG2YfceNakwtBEvVqvRHq-01jYWwazdUNVFVOFZRSjQ3VVVFWURIMUdOSUs2SFBMSy4u&embed=false
+  source_name: Live vulnerability report form
+  rewards: []
+  comment: The reporting page links the live Microsoft Forms intake shared with the Jersey centre. Direct automated requests to the centre's site return HTTP 429.
+
+- name: The Chain Limited
+  url: https://chainci.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://chainci.com/security-policy.txt
+  security_txt: https://chainci.com/.well-known/security.txt
+  source: https://chainci.com/privacy
+  source_name: Guernsey company privacy notice
+  rewards: []
+  comment: The policy accepts security bug reports and states that the company runs no formal bug bounty programme. The privacy notice identifies The Chain Limited as a Guernsey company.
+
+- name: Office of the Data Protection Authority
+  url: https://www.odpa.gg
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.odpa.gg/security-policy
+  security_txt: https://www.odpa.gg/.well-known/security.txt
+  source: https://www.odpa.gg/about-odpa
+  source_name: ODPA about page
+  rewards: []
+  comment: The authority publishes a security policy for vulnerability reports and states that it runs no formal bug bounty programme.

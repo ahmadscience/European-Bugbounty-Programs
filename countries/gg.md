@@ -4,7 +4,7 @@ Generated from [`programs/gg.yaml`](../programs/gg.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**3 named entries** · 3 active · 0 uncertain · 0 paused
+**6 named entries** · 6 active · 0 uncertain · 0 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -14,8 +14,11 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
+|[Guernsey Cyber Security Centre](https://gcsc.gg)|[Policy](https://gcsc.gg/report-a-vulnerability/)|–|The reporting page links the live Microsoft Forms intake shared with the Jersey centre. Direct automated requests to the centre's site return HTTP 429.<br>[Live vulnerability report form](https://forms.office.com/Pages/ResponsePage.aspx?id=Lp-rY-CPSUSrLG2YfceNakwtBEvVqvRHq-01jYWwazdUNVFVOFZRSjQ3VVVFWURIMUdOSUs2SFBMSy4u&embed=false)|
 |[Islands AI](https://islandsai.com)|[Policy](https://islandsai.com/security)|–|[Guernsey operator details](https://islandsai.com/trust)|
+|[Office of the Data Protection Authority](https://www.odpa.gg)|[Policy](https://www.odpa.gg/security-policy)<br>[security.txt](https://www.odpa.gg/.well-known/security.txt)|–|The authority publishes a security policy for vulnerability reports and states that it runs no formal bug bounty programme.<br>[ODPA about page](https://www.odpa.gg/about-odpa)|
 |[Polimimetic](https://inboxy.net) - inboxy|[Policy](https://inboxy.net/help/report-vulnerability)<br>[security.txt](https://inboxy.net/.well-known/security.txt)|–|The terms identify Polimimetic Limited as the Guernsey operator.|
+|[The Chain Limited](https://chainci.com)|[Policy](https://chainci.com/security-policy.txt)<br>[security.txt](https://chainci.com/.well-known/security.txt)|–|The policy accepts security bug reports and states that the company runs no formal bug bounty programme. The privacy notice identifies The Chain Limited as a Guernsey company.<br>[Guernsey company privacy notice](https://chainci.com/privacy)|
 
 ## Contact only
 
