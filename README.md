@@ -18,7 +18,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**1202 named entries** in 55 countries · 1095 active · 240 bug bounties · 598 disclosure policies · 257 contact only · Last updated 2026-12-24
+**1217 named entries** in 55 countries · 1110 active · 241 bug bounties · 607 disclosure policies · 262 contact only · Last updated 2026-12-24
 
 ## Countries
 
@@ -69,7 +69,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇳🇴 [Norway](countries/no.md) | 21 | 54 | 13 | 88 |
 | 🇵🇱 [Poland](countries/pl.md) | 16 | 4 | 11 | 31 |
 | 🇵🇹 [Portugal](countries/pt.md) | – | 3 | 5 | 8 |
-| 🇷🇴 [Romania](countries/ro.md) | 1 | 2 | – | 3 |
+| 🇷🇴 [Romania](countries/ro.md) | 2 | 11 | 5 | 18 |
 | 🇷🇺 [Russia](countries/ru.md) | 3 | – | – | 3 |
 | 🇸🇲 [San Marino](countries/sm.md) | – | – | 3 | 3 |
 | 🇷🇸 [Serbia](countries/rs.md) | – | 2 | 1 | 3 |
@@ -84,11 +84,11 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇻🇦 Vatican City | – | – | – | – |
 | 🇪🇺 [European Union institutions](countries/eu.md) | – | 4 | – | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 3 | 13 |
-| **Total** | **240** | **598** | **257** | **1095** |
+| **Total** | **241** | **607** | **262** | **1110** |
 
 ## Public bug bounties with cash rewards
 
-208 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
+209 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -260,6 +260,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Sorare](https://sorare.com)|🇫🇷 [France](countries/fr.md)|[HackerOne](https://hackerone.com/sorare)<br>[security.txt](https://sorare.com/.well-known/security.txt)|<span title="Money">💰</span>|–|
 |[Spotify](https://www.spotify.com)|🇸🇪 [Sweden](countries/se.md)|[HackerOne](https://hackerone.com/spotify)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|[Spotify](https://www.spotify.com/us/bounty/)|
 |[Sqills](https://www.sqills.com)|🇳🇱 [Netherlands](countries/nl.md)|[Intigriti](https://www.intigriti.com/programs/sqills/sqillscorporatewebsite/detail)|<span title="Money">💰</span>|–|
+|[Superbet](https://superbet.ro)|🇷🇴 [Romania](countries/ro.md)|[HackerOne](https://hackerone.com/superbet)|<span title="Money">💰</span>|The public HackerOne programme covers superbet.ro, maxbet.ro and napoleongames.ro. The Romanian licence is held by Superbet Entertainment Limited through its Bucharest branch.<br>Launched Dec 2022 · [Superbet Romania operator details](https://superbet.ro/llms.txt)|
 |[Suva](https://www.suva.ch)|🇨🇭 [Switzerland](countries/ch.md)|[Policy](https://app.gobugfree.com/public/engagements/suva/suva)<br>[security.txt](https://www.suva.ch/.well-known/security.txt)|<span title="Money">💰</span>|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[Swapcard](https://www.swapcard.com)|🇫🇷 [France](countries/fr.md)|[YesWeHack](https://yeswehack.com/programs/swapcard)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|–|
 |[Swiss Bankers](https://www.swissbankers.ch)|🇨🇭 [Switzerland](countries/ch.md)|[Policy](https://app.gobugfree.com/public/engagements/swissb-org/swissb)<br>[security.txt](https://www.swissbankers.ch/.well-known/security.txt)|<span title="Money">💰</span>|Hosted on GObugfree, a Swiss bug bounty platform.|

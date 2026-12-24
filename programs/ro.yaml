@@ -37,3 +37,181 @@
   program_url: https://www.prodefence.ro/en/responsible-disclosure/
   rewards: []
   security_txt: https://www.prodefence.ro/.well-known/security.txt
+
+- name: Superbet
+  url: https://superbet.ro
+  platform: hackerone
+  visibility: public
+  type: bug-bounty
+  program_url: https://hackerone.com/superbet
+  rewards: [money]
+  launched: 2022-12
+  source: https://superbet.ro/llms.txt
+  source_name: Superbet Romania operator details
+  comment: The public HackerOne programme covers superbet.ro, maxbet.ro and napoleongames.ro. The Romanian licence is held by Superbet Entertainment Limited through its Bucharest branch.
+
+- name: DIGI Communications
+  url: https://www.digi-communications.ro
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://app.intigriti.com/programs/digi/digi-vdp/detail
+  rewards: []
+  source: https://www.digi.ro/responsible-disclosure
+  source_name: DIGI Romania responsible disclosure page
+  comment: The group policy covers digi.ro, digi.pt, digi.it, digi-belgium.be and digimobil.es. High-quality reports may lead to a private paid programme.
+
+- name: Directoratul Național de Securitate Cibernetică
+  url: https://www.dnsc.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  program_url: https://www.dnsc.ro/.well-known/security.txt
+  security_txt: https://www.dnsc.ro/.well-known/security.txt
+  source: https://www.dnsc.ro/pagini/CVD
+  source_name: DNSC coordinated vulnerability disclosure page
+  rewards: []
+  comment: The national CVD coordinator accepts reports at cvd@dnsc.ro. The policy page returned HTTP 403 to plain automated requests, so the valid contact file is the reporting link.
+
+- name: Loteria Română
+  url: https://www.loto.ro
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.loto.ro/storage/2025/07/Politica-de-divulgare-vulnerabilitati.pdf
+  rewards: [hall-of-fame]
+  comment: The policy gives security@loto.ro and offers optional public recognition. The PDF identifies Loteria Română S.A. in Bucharest.
+
+- name: Primăria Municipiului București
+  url: https://www.pmb.ro
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.pmb.ro/interes-public/menu-page/cvd
+  security_txt: https://www.pmb.ro/.well-known/security.txt
+  rewards: []
+  comment: The policy gives site.security@pmb.ro and states that no financial or material rewards are offered.
+
+- name: VITAL S.A.
+  url: https://vitalmm.ro
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://vitalmm.ro/ro/informatii-publice/divulgare-vulnerabilitati
+  security_txt: https://vitalmm.ro/.well-known/security.txt
+  rewards: [hall-of-fame]
+  comment: The Baia Mare water utility accepts reports at securitate@vitalmm.ro and offers public thanks with consent. No monetary rewards are offered.
+
+- name: CAI Technology
+  unit: Auditope
+  url: https://caitech.eu
+  unit_url: https://auditope.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://auditope.com/legal/vdp
+  security_txt: https://auditope.com/.well-known/security.txt
+  source: https://auditope.com/legal/privacy
+  source_name: Auditope privacy notice and operator
+  rewards: [swag, hall-of-fame]
+  comment: The Bucharest company offers a Hall of Fame, signed certificates and merchandise. No cash bounty is offered.
+
+- name: CAI Technology
+  unit: Sport365
+  url: https://caitech.eu
+  unit_url: https://sport365.app
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://sport365.app/en/vdp
+  source: https://sport365.app/legal-notice
+  source_name: Sport365 legal notice and operator
+  rewards: [swag, hall-of-fame]
+  comment: The English policy offers a Hall of Fame, signed certificates and merchandise for the Bucharest company. No cash bounty is offered.
+
+- name: certSIGN
+  unit: cyberTENANT
+  url: https://www.certsign.ro
+  unit_url: https://cybertenant.ro
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://cybertenant.ro/en/security/
+  security_txt: https://cybertenant.ro/.well-known/security.txt
+  source: https://www.certsign.ro/ro/contact/
+  source_name: certSIGN contacts
+  rewards: [hall-of-fame]
+  comment: The policy gives cybertenant@certsign.ro and offers credit in security notes. The contacts place certSIGN in Bucharest.
+
+- name: Zero Day Technologies
+  url: https://zer0day.ro
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://zer0day.ro/security
+  security_txt: https://zer0day.ro/.well-known/security.txt
+  source: https://zer0day.ro/en/terms-and-conditions
+  source_name: Zero Day Technologies terms and operator
+  rewards: [hall-of-fame]
+  comment: The Bucharest company gives security@zer0day.ro and offers public credit. No bug bounty is offered.
+
+- name: FAINTECH SOLUTIONS
+  url: https://debuget.ro
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://debuget.ro/security
+  security_txt: https://debuget.ro/.well-known/security.txt
+  source: https://debuget.ro/termeni
+  source_name: DeBuget terms and operator
+  rewards: [hall-of-fame]
+  comment: The policy gives security@debuget.ro for the Bucharest company and offers public thanks on a list with consent.
+
+- name: eJobs Group
+  url: https://ejobs.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  program_url: https://ejobs.ro/.well-known/security.txt
+  security_txt: https://ejobs.ro/.well-known/security.txt
+  source: https://www.ejobs.ro/termeni
+  source_name: eJobs terms and operator
+  rewards: []
+  comment: The contact file publishes security@ejobsgroup.ro. The terms place the company in Bucharest.
+
+- name: Realmedia Network
+  unit: Imobiliare.ro
+  url: https://www.imobiliare.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  program_url: https://www.imobiliare.ro/.well-known/security.txt
+  security_txt: https://www.imobiliare.ro/.well-known/security.txt
+  source: https://www.imobiliare.ro/termeni-si-conditii
+  source_name: Imobiliare.ro terms and operator
+  rewards: []
+  comment: The contact file publishes security@imobiliare.ro. The terms identify the company in Timișoara.
+
+- name: LIBRIS
+  url: https://www.libris.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  program_url: https://www.libris.ro/.well-known/security.txt
+  security_txt: https://www.libris.ro/.well-known/security.txt
+  source: https://www.libris.ro/contact
+  source_name: LIBRIS contacts and operator
+  rewards: []
+  comment: The contact file publishes security@libris.ro for the Brașov company.
+
+- name: Romgaz
+  url: https://romgaz.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  program_url: https://romgaz.ro/.well-known/security.txt
+  security_txt: https://romgaz.ro/.well-known/security.txt
+  source: https://www.romgaz.ro/en/contact-us
+  source_name: Romgaz contacts and operator
+  rewards: []
+  comment: The contact file publishes cert@romgaz.ro. The contacts identify SNGN Romgaz SA in Mediaș.
