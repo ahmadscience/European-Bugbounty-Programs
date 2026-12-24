@@ -41,3 +41,16 @@
   source: https://obveznik.me/kontakt
   source_name: MNTech operator contact page
   comment: The contact file publishes kontakt@mntech.me and expires on 2027-08-10. The operator page names MNTech d.o.o. in Montenegro.
+
+- name: VEMA HN
+  unit: PrecisionHosting
+  url: https://izradawebsajta.me
+  unit_url: https://precisionhosting.net
+  platform: none
+  visibility: public
+  type: contact-only
+  security_txt: https://precisionhosting.net/.well-known/security.txt
+  rewards: []
+  source: https://izradawebsajta.me/en/kontakt
+  source_name: VEMA HN contact page
+  comment: The contact file expires on 2027-01-24. The contact page identifies VEMA HN DOO in Bijela, Herceg Novi.
