@@ -29,3 +29,53 @@
   security_txt: https://screenjournal.ai/.well-known/security.txt
   source: https://screenjournal.ai/terms-of-use
   source_name: Isle of Man operator terms
+
+- name: GG International Limited
+  unit: GGPoker
+  url: https://ggpoker.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://ggpoker.com/ggpoker-bug-bounty-program/
+  rewards: [money, hall-of-fame]
+  source: https://ggpoker.com/terms-conditions/
+  source_name: GG International Limited operator terms
+  comment: The self-hosted bug bounty pays USD 100 to USD 50,000 and offers public recognition. The terms identify the Douglas company.
+
+- name: EnjoyGaming Ltd
+  url: https://enjoygaming.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://enjoygaming.com/.well-known/security-policy.txt
+  security_txt: https://enjoygaming.com/.well-known/security.txt
+  source: https://enjoygaming.com/privacy-policy
+  source_name: Isle of Man company registration
+  rewards: []
+  comment: The policy gives security@enjoygaming.com and states that no formal paid bug bounty is offered. The privacy policy identifies the Douglas company.
+
+- name: Aspen Meridian
+  unit: locked.im
+  url: https://aspenmeridian.com
+  unit_url: https://locked.im
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://locked.im/security-policy
+  security_txt: https://locked.im/.well-known/security.txt
+  source: https://locked.im/terms.html
+  source_name: Isle of Man operator terms
+  rewards: []
+  comment: The policy gives security@locked.im and states that no payment or public acknowledgment is promised. The terms identify Aspen Meridian Limited in Castletown.
+
+- name: Omega IT
+  url: https://omegait.im
+  platform: none
+  visibility: public
+  type: contact-only
+  program_url: https://omegait.im/.well-known/security.txt
+  security_txt: https://omegait.im/.well-known/security.txt
+  source: https://omegait.im/terms
+  source_name: Isle of Man operator terms
+  rewards: []
+  comment: The contact file lists talktous@omegait.im and a telephone number. The terms place the company in Douglas.

@@ -1,6 +1,6 @@
 # Data review and handoff · 2026-12-21
 
-**Status: first pass, incomplete.** New here? Read [AGENTS.md](AGENTS.md) first. 1174 entries in 57 validated data files. The first coverage pass reviewed every country and territory in the directory. Vatican City remains the only jurisdiction without a verified reporting channel. A dash in the README's country table means no active entry is listed.
+**Status: first pass, incomplete.** New here? Read [AGENTS.md](AGENTS.md) first. 1178 entries in 57 validated data files. The first coverage pass reviewed every country and territory in the directory. Vatican City remains the only jurisdiction without a verified reporting channel. A dash in the README's country table means no active entry is listed.
 
 ## Handoff checkpoint
 
@@ -32,7 +32,7 @@
 | [EU and international](docs/research-logs/eu-int.md) | eu (8), int (15) | Complete. Leads for other countries are in the log: EURid and SWIFT for be, FAIR GmbH for de. |
 | [Netherlands](docs/research-logs/nl.md) | nl (126) | Partial: the sweep leads were not fully worked through. |
 | [Belgium and Luxembourg](docs/research-logs/be-lu.md) | be (82), lu (4) | Further Luxembourg sources. SWIFT's policy was readable through web search and direct checks still return 403. |
-| [UK, Ireland and dependencies](docs/research-logs/uk-ie.md) | gb (121), ie (6), im (3), je (4), gg (6), gi (6) | Broader platform and industry coverage. |
+| [UK, Ireland and dependencies](docs/research-logs/uk-ie.md) | gb (121), ie (6), im (7), je (4), gg (6), gi (6) | Broader platform and industry coverage. |
 | [France, Monaco, Andorra](docs/research-logs/fr-mc-ad.md) | fr (106), mc (1), ad (3) | Further Monaco and Andorra sources. |
 | Austria, Switzerland, Liechtenstein | at (6), ch (125), li (3) | Austrian and Liechtenstein industry and platform coverage. |
 | [Germany](docs/research-logs/de.md) | de (16) | First pass. Additional platform programs, sector coverage and broader `security.txt` discovery are still open. |
