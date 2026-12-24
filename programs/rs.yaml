@@ -29,3 +29,93 @@
   source: https://www.subvencijeradar.rs/privatnost.html
   source_name: Serbian operator information
   comment: The contact page invites vulnerability reports for the service. The privacy notice identifies it as a project registered in Serbia.
+
+- name: ALTA banka
+  url: https://altabanka.rs
+  platform: none
+  visibility: public
+  type: contact-only
+  program_url: https://altabanka.rs/.well-known/security.txt
+  security_txt: https://altabanka.rs/.well-known/security.txt
+  source: https://altabanka.rs/static/uploads/2026/03/General-business-conditions-for-the-payment-services-provision.pdf
+  source_name: ALTA banka general business conditions
+  rewards: []
+  comment: The signed contact file publishes infosec@altabanka.rs. The business conditions identify ALTA banka a.d. in Belgrade.
+
+- name: B4B
+  url: https://www.b4b.rs
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.b4b.rs/sr/security/
+  source: https://www.b4b.rs/who-we-are/
+  source_name: B4B company information
+  rewards: []
+  comment: The policy gives security@b4b.rs and states that no reward or public credit is offered unless agreed in writing. The company page places the Belgrade and Novi Sad operator in Serbia.
+
+- name: BSC IT Solutions
+  url: https://bscsolutions.rs
+  platform: none
+  visibility: public
+  type: contact-only
+  program_url: https://bscsolutions.rs/information-security-policy
+  source: https://bscsolutions.rs/contact/
+  source_name: BSC IT Solutions contacts and operator
+  rewards: []
+  comment: The information security policy asks for vulnerability reports at office@bscsolutions.rs. The contacts identify BSC IT SOLUTIONS DOO in Zrenjanin.
+
+- name: BrzNet
+  url: https://brznet.rs
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://brznet.rs/prijavljivanje-propusta
+  source: https://brznet.rs/privatnost
+  source_name: BrzNet privacy policy and operator
+  rewards: []
+  comment: The responsible reporting page gives info@brznet.rs and states that there is no formal bug bounty budget. The privacy policy identifies the Belgrade operator.
+
+- name: Centar za sigurniji internet
+  url: https://csi.org.rs
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://csi.org.rs/wp-content/uploads/2026/04/Politika-sigornosti-i-prijave-ranjivosti.pdf
+  source: https://csi.org.rs/o-nama
+  source_name: CSI about page and operator
+  rewards: []
+  comment: The policy gives kontakt@csi.org.rs and a seven-working-day handling target. The about page places the association in Belgrade.
+
+- name: mBrainTrain
+  url: https://mbraintrain.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://mbraintrain.com/security-policy
+  security_txt: https://mbraintrain.com/.well-known/security.txt
+  source: https://mbraintrain.com/company-privacy-policy
+  source_name: mBrainTrain privacy policy and operator
+  rewards: [hall-of-fame]
+  comment: The policy gives support@mbraintrain.com with SECURITY in the subject and offers public credit. No bug bounty is offered. The privacy policy places the Belgrade company in Serbia.
+
+- name: MeteorIT
+  url: https://meteorit.rs
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://meteorit.rs/security
+  source: https://meteorit.rs/imprint
+  source_name: MeteorIT imprint
+  rewards: []
+  comment: The security page gives ai@meteorit.rs and asks for reasonable remediation time. The imprint identifies MeteorIT d.o.o. in Belgrade.
+
+- name: Privredna.rs
+  url: https://www.privredna.rs
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.privredna.rs/pravni/bezbednost
+  source: https://www.privredna.rs/kontakt
+  source_name: Privredna.rs contacts and operator
+  rewards: [hall-of-fame]
+  comment: The policy gives office@privredna.rs and offers public credit with consent. The contacts identify PRAVNA DOO in Pančevo.
