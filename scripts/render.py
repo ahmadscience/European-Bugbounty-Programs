@@ -56,6 +56,7 @@ PLATFORMS = {
     "qarabug": ("Qarabug", "https://qarabug.az"),
     "huntr": ("huntr", "https://huntr.com"),
     "openbugbounty": ("Open Bug Bounty", "https://www.openbugbounty.org"),
+    "tumar": ("Tumar.One", "https://tumar.one"),
     "none": None,
 }
 VISIBILITY = ("public", "private-known", "undisclosed")

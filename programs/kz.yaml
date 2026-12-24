@@ -11,13 +11,15 @@
 
 - name: Bereke Bank
   url: https://berekebank.kz
-  platform: none
+  platform: tumar
   visibility: public
   type: bug-bounty
-  source: https://berekebank.kz/ru/about/press_center/articles/327
-  source_name: Bereke Bank launch announcement
-  rewards: []
-  comment: The bank announced a public Tumar.One program. Its individual terms could not be verified.
+  program_url: https://tumar.one/programs/72
+  rewards: [money]
+  launched: 2025-05
+  source: https://berekebank.kz/ru/about
+  source_name: Bereke Bank about page
+  comment: The Tumar.One programme pays up to 500,000 KZT at high severity. The bank announced the public programme in 2025.
 
 - name: Freedom Bank Kazakhstan
   url: https://bankffin.kz
@@ -40,3 +42,254 @@
   source: https://api-gw.ticketon.kz/f3/v1/images/oferta_ru.pdf
   source_name: Ticketon operator terms
   comment: The contact file validated. The separate Kazakh reporting page returned HTTP 403 on direct automated requests.
+
+- name: WebTotem
+  url: https://webtotem.com
+  platform: tumar
+  visibility: public
+  type: vdp
+  program_url: https://tumar.one/programs/1
+  rewards: []
+  launched: 2020
+  comment: The Tumar.One programme publishes a vulnerability disclosure policy for webtotem.com and does not list cash rewards.
+
+- name: TSARKA
+  unit: Cybersec
+  url: https://cybersec.kz
+  platform: tumar
+  visibility: public
+  type: vdp
+  program_url: https://tumar.one/programs/2
+  rewards: []
+  launched: 2020
+  comment: The Tumar.One programme covers cybersec.kz and identifies the operator as CAICA.
+
+- name: TSARKA
+  unit: CERT.kz
+  url: https://cert.kz
+  platform: tumar
+  visibility: public
+  type: vdp
+  program_url: https://tumar.one/programs/3
+  rewards: []
+  comment: The Tumar.One programme covers the CERT.kz security information portal.
+
+- name: National Information Technologies
+  unit: NITEC
+  url: https://nitec.kz
+  platform: tumar
+  visibility: public
+  type: bug-bounty
+  program_url: https://tumar.one/programs/6
+  rewards: [money]
+  launched: 2020
+  comment: The Tumar.One programme pays about 900 KZT per point, lists a maximum payout of USD 1,000 and covers egov.kz and other government services.
+
+- name: Tumar.One
+  url: https://tumar.one
+  platform: tumar
+  visibility: public
+  type: vdp
+  program_url: https://tumar.one/programs/9
+  rewards: []
+  launched: 2020
+  comment: The Tumar.One programme publishes a vulnerability disclosure policy for its own platform and bugbounty.kz.
+
+- name: Kaspi.kz
+  url: https://kaspi.kz
+  platform: tumar
+  visibility: public
+  type: bug-bounty
+  program_url: https://tumar.one/programs/18
+  rewards: [money]
+  launched: 2022
+  comment: The Tumar.One programme pays up to 500,000 KZT at high severity and lists a maximum payout of USD 400.
+
+- name: Information and Accounting Center
+  url: https://iuc.kz
+  platform: tumar
+  visibility: public
+  type: bug-bounty
+  program_url: https://tumar.one/programs/23
+  rewards: [money]
+  launched: 2022
+  comment: The Tumar.One programme pays about 900 KZT per point and lists a maximum payout of USD 400 for e-qazyna.kz, qoldau.kz and dfo.kz.
+
+- name: Ministry of Internal Affairs of Kazakhstan
+  url: https://mvd.gov.kz
+  platform: tumar
+  visibility: public
+  type: bug-bounty
+  program_url: https://tumar.one/programs/27
+  rewards: [money]
+  launched: 2023
+  comment: The Tumar.One programme pays about 900 KZT per point and lists a maximum payout of USD 200.
+
+- name: Akimat of Astana city
+  url: https://www.gov.kz/memleket/entities/astana?lang=ru
+  platform: tumar
+  visibility: public
+  type: bug-bounty
+  program_url: https://tumar.one/programs/28
+  rewards: [money]
+  launched: 2023
+  comment: The Tumar.One programme pays about 900 KZT per point and covers systems of the Astana city administration.
+
+- name: Kcell
+  url: https://kcell.kz
+  platform: tumar
+  visibility: public
+  type: bug-bounty
+  program_url: https://tumar.one/programs/30
+  rewards: [money]
+  launched: 2023
+  comment: The Tumar.One programme pays up to 500,000 KZT at high severity and lists a maximum payout of USD 1,000.
+
+- name: Damumed
+  unit: DMed
+  url: https://damumed.kz
+  platform: tumar
+  visibility: public
+  type: bug-bounty
+  program_url: https://tumar.one/programs/33
+  rewards: [money]
+  launched: 2024
+  comment: The Tumar.One programme pays up to 200,000 KZT and above for high severity and covers the DMed medical information system.
+
+- name: Halyk Bank
+  unit: Online banking services
+  url: https://halykbank.kz
+  platform: tumar
+  visibility: public
+  type: bug-bounty
+  program_url: https://tumar.one/programs/52
+  rewards: [money]
+  launched: 2025
+  comment: The Tumar.One programme pays up to 300,000 KZT at high severity and lists a maximum payout of USD 1,000.
+
+- name: Akimat of the Ulytau District
+  url: https://www.gov.kz/memleket/entities/ulytau?lang=ru
+  platform: tumar
+  visibility: public
+  type: bug-bounty
+  program_url: https://tumar.one/programs/76
+  rewards: [money]
+  launched: 2025
+  comment: The Tumar.One programme pays about 900 KZT per point and lists a maximum payout of USD 180.
+
+- name: Freedom Holding Corp
+  url: https://freedomholdingcorp.com
+  platform: tumar
+  visibility: public
+  type: bug-bounty
+  program_url: https://tumar.one/programs/78
+  rewards: [money]
+  launched: 2026
+  comment: The Tumar.One programme pays up to 300,000 KZT and covers group brands including ftel.kz, bankffin.kz and ticketon.kz.
+
+- name: Department of Digital Technologies of the Aktobe Region
+  url: https://www.gov.kz/memleket/entities/aktobe?lang=ru
+  platform: tumar
+  visibility: public
+  type: bug-bounty
+  program_url: https://tumar.one/programs/81
+  rewards: [money]
+  launched: 2026
+  comment: The Tumar.One programme pays about 900 KZT per point and covers darabala.kz and eaqtobe.kz.
+
+- name: Bilim Land
+  unit: BilimClass
+  url: https://bilimland.kz
+  platform: tumar
+  visibility: public
+  type: bug-bounty
+  program_url: https://tumar.one/programs/85
+  rewards: [money]
+  launched: 2026
+  comment: The Tumar.One programme pays up to 200,000 KZT at high severity and covers BilimClass and related learning platforms.
+
+- name: SteppeGate
+  unit: Dalaway
+  url: https://dalaway.kz
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://dalaway.kz/en/legal/security
+  rewards: [hall-of-fame]
+  source: https://dalaway.kz/en/legal
+  source_name: Dalaway legal page
+  comment: The disclosure policy offers public credit.
+
+- name: Nexoro
+  unit: Finovation
+  url: https://finovation.kz
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://finovation.kz/pdf/vdp.pdf
+  rewards: []
+  source: https://register.k8s.myafsa.com/details/260340900307
+  source_name: AFSA public register listing
+  comment: The vulnerability disclosure policy covers Finovation services. The AFSA register lists the operator in Astana.
+
+- name: KaR-Tel
+  unit: IZI
+  url: https://beeline.kz
+  unit_url: https://izi.me
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://content.izi.me/binaries/content/assets/docs/responsible-disclosure-policy.pdf
+  security_txt: https://izi.me/.well-known/security.txt
+  rewards: [hall-of-fame]
+  source: https://beeline.kz/ru/about
+  source_name: Beeline Kazakhstan about page
+  comment: The policy offers public appreciation for valid reports. The contact file expires on 2026-12-31.
+
+- name: Bybit
+  unit: Kazakhstan
+  url: https://www.bybit.kz
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.bybit.kz/en-KAZ/help-center/article/Bybit-Bug-Bounty-Program-T-C
+  rewards: [money]
+  source: https://publicreg.myafsa.com/details/211140900046
+  source_name: AFSA public register listing
+  comment: The help article offers USDT rewards and directs reports to a security web form. The AFSA register lists Bybit Limited in Astana.
+
+- name: Apex Bridge Technology
+  unit: BugSpotter
+  url: https://bugspotter.io
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://bugspotter.io/ru/security
+  rewards: []
+  source: https://bugspotter.io/en/terms
+  source_name: BugSpotter terms of service
+  comment: The security page sets out how to report vulnerabilities. The terms place Apex Bridge Technology LLP in the Republic of Kazakhstan.
+
+- name: Arzan Cloud Qazaqstan
+  unit: Arzan Hub
+  url: https://arzan.cloud
+  unit_url: https://hub.arzan.cloud
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://hub.arzan.cloud/ru/security
+  rewards: [hall-of-fame]
+  source: https://hub.arzan.cloud/terms
+  source_name: Arzan Hub terms of service
+  comment: The disclosure policy offers public credit. The terms place Arzan Cloud Qazaqstan LLP in the Turkistan region.
+
+- name: KazAgroFinance
+  url: https://kaf.kz
+  platform: none
+  visibility: public
+  type: contact-only
+  security_txt: https://kaf.kz/.well-known/security.txt
+  rewards: []
+  source: https://kaf.kz/en/contacts/central-staff
+  source_name: KazAgroFinance central office contacts
+  comment: The contact file publishes security@kazinsys.kz and expires on 2027-12-31. The contacts page places the company in Astana.
