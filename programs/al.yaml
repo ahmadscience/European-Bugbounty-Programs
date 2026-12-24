@@ -5,9 +5,11 @@
   platform: none
   visibility: public
   type: vdp
-  program_url: https://aksk.gov.al/wp-content/uploads/2026/01/Evidence_19_no.-317-dated-03.11.2025_English.pdf#page=6
+  program_url: https://aksk.gov.al/raporto-cenueshmeri/
   rewards: []
-  comment: "National coordinated vulnerability disclosure policy."
+  source: https://aksk.gov.al/wp-content/uploads/2026/01/Evidence_19_no.-317-dated-03.11.2025_English.pdf#page=6
+  source_name: National coordinated vulnerability disclosure policy
+  comment: The authority publishes a national coordinated vulnerability disclosure policy and a public vulnerability reporting form.
 
 - name: Red Team Albania
   url: https://www.rtacorp.co
@@ -40,3 +42,65 @@
   security_txt: https://www.openqcore.com/.well-known/security.txt
   source: https://www.openqcore.com/company/legal/terms
   source_name: Albanian operator and registration
+
+- name: Host.al
+  url: https://host.al
+  platform: none
+  visibility: public
+  type: contact-only
+  security_txt: https://host.al/.well-known/security.txt
+  rewards: []
+  source: https://host.al/en/about-us/
+  source_name: Host.al about page
+  comment: The contact file publishes support@host.al and expires on 2027-11-16.
+
+- name: AlbTech Solutions Group
+  unit: AlbTech Agents
+  url: https://albtechsolutions.com
+  unit_url: https://albtechagents.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://agents.albtechsolutions.com/security
+  security_txt: https://agents.albtechsolutions.com/.well-known/security.txt
+  rewards: []
+  source: https://albtechagents.com/privacy
+  source_name: AlbTech Agents privacy policy
+  comment: The security page and contact file publish ledian@albtechsolutions.com, and the file expires on 2027-10-07. The privacy policy places the operator in Tirana.
+
+- name: Academy of Sciences of the Republic of Albania
+  url: https://akad.gov.al
+  platform: none
+  visibility: public
+  type: contact-only
+  security_txt: https://akad.gov.al/security.txt
+  rewards: []
+  source: https://akad.gov.al/contact/
+  source_name: Academy of Sciences contact page
+  comment: The published contact file lists itsupport@akad.gov.al and expires on 2030-05-20.
+
+- name: Autoriteti i Mbikeqyrjes Financiare
+  unit: eSigurime
+  url: https://amf.gov.al
+  unit_url: https://esigurime.amf.gov.al
+  platform: none
+  visibility: public
+  type: contact-only
+  security_txt: https://esigurime.amf.gov.al/.well-known/security.txt
+  rewards: []
+  source: https://amf.gov.al/
+  source_name: AMF website
+  comment: The contact file publishes amf@amf.gov.al and expires on 2027-11-30.
+
+- name: World Business Passport Online
+  unit: AiTheory
+  url: https://www.worldbusinesspassport.com
+  unit_url: https://aitheory.ai
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://aitheory.ai/legal/vulnerability-disclosure-policy
+  rewards: [hall-of-fame]
+  source: https://aitheory.ai/legal/impressum/
+  source_name: AiTheory impressum
+  comment: The policy offers acknowledgement with consent and states that no paid bounty runs. The joint operators are WBPO LLC in Durrës and WBP Online GmbH in Vienna.
