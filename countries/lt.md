@@ -4,17 +4,22 @@ Generated from [`programs/lt.yaml`](../programs/lt.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**5 named entries** · 3 active · 2 uncertain · 0 paused
+**20 named entries** · 18 active · 2 uncertain · 0 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
 ## Public bug bounties
 
-Active programs with cash rewards · **2**
+Active programs with cash rewards · **7**
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
+|[Bitė Group](https://www.bitegroup.net)|[Policy](https://www.bite.lt/atsakingas-atskleidimas)<br>[security.txt](https://www.bite.lt/security.txt)|<span title="Money">💰</span>|Covers Bitė Lietuva and Bite Latvia. Rewards are paid in euro or as Bitė shop vouchers. The policy page returned HTTP 403 to plain automated requests.<br>[Bitė Group about page](https://www.bitegroup.net/group/about)|
+|[CYBORA](https://cybora.tech)|[Policy](https://cybora.tech/resources/bug-bounty-program)<br>[security.txt](https://cybora.tech/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|The UAB CYBORA programme in Vilnius pays EUR 10 to EUR 1,000 by severity and offers optional public recognition.<br>[CYBORA contacts](https://cybora.tech/contacts)|
 |[Hostinger](https://www.hostinger.com)|[HackerOne](https://hackerone.com/hostinger)<br>[security.txt](https://www.hostinger.com/.well-known/security.txt)|<span title="Money">💰</span>|[Hostinger bug bounty terms](https://www.hostinger.com/legal/responsible-disclosure-policy)|
+|[Komerza](https://komerza.com)|[Policy](https://komerza.com/legal/security)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|The Vilnius company offers discretionary bounties and optional public credit. Its contact file expired on 2026-08-29.<br>[Komerza legal information](https://komerza.com/legal)|
+|[MB GRIMM.LT](https://grimm.lt) - [PDVS](https://pdvs.lt)|[Policy](https://pdvs.lt/pazeidziamumu-atskleidimas/)<br>[security.txt](https://pdvs.lt/.well-known/security.txt)|<span title="Money">💰</span>|Version 3 of the disclosure policy, effective 5 December 2026, offers cash rewards by severity up to EUR 2,000.<br>[Operator and registered address](https://pdvs.lt/privatumo-politika/)|
+|[NOD Baltic](https://nodbaltic.com)|[Policy](https://nodbaltic.com/bug-bounty-bug-bounty-programa/)|<span title="Money">💰</span>|The policy accepts reports at support@nodbaltic.com. Payout amounts are set at the Vilnius company's discretion.<br>[NOD Baltic privacy policy and operator](https://nodbaltic.com/privatumo-politika/)|
 |[Vinted](https://www.vinted.com)|[Bugcrowd](https://bugcrowd.com/engagements/vinted-uab-mbb)|<span title="Money">💰</span>|–|
 
 ## Disclosure policies
@@ -23,6 +28,33 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
+|[Aldarna](https://www.aldarna.lt)|[Policy](https://www.aldarna.lt/en/security.html)<br>[security.txt](https://www.aldarna.lt/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The policy gives security reporting instructions and optional public credit. The page identifies Aldarna MB in Kaunas district.|
+|[CyberMind](https://cybermind.lt)|[Policy](https://cybermind.lt/security/disclosure-policy.html)<br>[security.txt](https://cybermind.lt/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The Kaunas company accepts reports at security@cybermind.lt and offers public recognition and a referral letter. No cash bounty is offered.<br>[CyberMind privacy policy and operator](https://cybermind.lt/privacy-policy.html)|
+|[Edukamentas](https://edukamentas.lt)|[Policy](https://edukamentas.lt/saugumas)|–|The policy gives labas@edukamentas.lt and covers the website and mobile apps. The terms identify MB Uncascade in Vilnius.<br>[Edukamentas terms and operator](https://edukamentas.lt/en/tos)|
 |[Klaipėda State Seaport Authority](https://portofklaipeda.lt) <span title="Uncertain status">⚠️</span>|[Policy](https://portofklaipeda.lt/pranesti-apie-spraga/)|–|The port's indexed first-party policy includes a reporting form. Direct automated requests returned HTTP 403.|
-|[MB GRIMM.LT](https://grimm.lt) - [PDVS](https://pdvs.lt)|[Policy](https://pdvs.lt/pazeidziamumu-atskleidimas/)|–|[Operator and registered address](https://pdvs.lt/privatumo-politika/)|
+|[Litgrid](https://www.litgrid.eu)|[Policy](https://www.litgrid.eu/en/responsible-disclosure-of-vulnerabilities-in-information-systems)|–|The policy gives incidentai@litgrid.eu. The page footer identifies Litgrid AB in Vilnius.|
 |[National Cyber Security Centre Lithuania](https://www.nksc.lt) <span title="Uncertain status">⚠️</span>|[Policy](https://www.nksc.lt/pranesti-spraga.html)|–|The primary source was readable through web search, but the direct automated check was blocked.|
+|[Oxylabs](https://oxylabs.io)|[Policy](https://oxylabs.io/legal/vulnerability-disclosure-policy)|–|The policy pauses the full-scope programme and asks researchers to report only critical issues to security@oxylabs.io.<br>[Oxylabs general conditions and operator](https://oxylabs.io/legal/oxylabs-general-conditions)|
+|[RelyShield](https://relyshield.com)|[Policy](https://relyshield.com/vulnerability-disclosure/)<br>[security.txt](https://relyshield.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span> <span title="Swag">👕</span>|The Klaipėda company offers a public Hall of Fame and possible branded goods. No paid bug bounty is offered.<br>[Relyshield legal notice](https://relyshield.com/lt/impressum/)|
+|[SEB bankas](https://www.seb.lt)|[Policy](https://www.seb.lt/en/vulnerability-reporting)|–|AB SEB bankas in Vilnius accepts vulnerability reports at vulnerability.reporting@seb.lt. No financial reward is offered.<br>[SEB bankas contacts](https://www.seb.lt/en/contacts)|
+|[Teltonika Telematics](https://www.teltonika-gps.com)|[Policy](https://www.teltonika-gps.com/support/cybersecurity-center)|–|The cybersecurity centre gives telematics.security@teltonika.lt for product reports. The contacts page places UAB Teltonika Telematics in Vilnius.<br>[Teltonika Telematics contacts](https://www.teltonika-gps.com/about-us/contacts)|
+
+## Contact only
+
+Only a reporting channel is documented, such as a `security.txt`.
+
+|Organization|Reporting|Rewards|Notes and source|
+|---|---|---|---|
+|[Ignitis](https://ignitis.lt)|[Contact](https://ignitis.lt/security.txt)|–|The contact file at the non-standard path publishes soc@ignitis.lt. The group contacts identify AB Ignitis grupė in Vilnius.<br>[Ignitis group contacts](https://ignitisgrupe.lt/kontaktai)|
+|[IThink](https://ithink.lt)|[Contact](https://ithink.lt/en/trust/)<br>[security.txt](https://ithink.lt/.well-known/security.txt)|–|The trust page and contact file give info@ithink.lt for the Vilnius company.|
+|[MAXIMA LT](https://www.maxima.lt)|[Contact](https://www.maxima.lt/.well-known/security.txt)|–|The contact file publishes soc@franmax.eu. The company page identifies Maxima LT UAB in Vilnius.<br>[MAXIMA LT contacts and company details](https://www.maxima.lt/en/contacts-and-details)|
+
+## Hall of Fame
+
+These programs may credit researchers publicly. Terms vary.
+
+- [Aldarna](https://www.aldarna.lt/en/security.html)
+- [CyberMind](https://cybermind.lt/security/disclosure-policy.html)
+- [CYBORA](https://cybora.tech/resources/bug-bounty-program)
+- [Komerza](https://komerza.com/legal/security)
+- [RelyShield](https://relyshield.com/vulnerability-disclosure/)

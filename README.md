@@ -18,7 +18,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**1175 named entries** in 55 countries · 1069 active · 233 bug bounties · 586 disclosure policies · 250 contact only · Last updated 2026-12-24
+**1190 named entries** in 55 countries · 1084 active · 238 bug bounties · 593 disclosure policies · 253 contact only · Last updated 2026-12-24
 
 ## Countries
 
@@ -58,7 +58,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇽🇰 [Kosovo](countries/xk.md) | – | – | 3 | 3 |
 | 🇱🇻 [Latvia](countries/lv.md) | – | 32 | – | 32 |
 | 🇱🇮 [Liechtenstein](countries/li.md) | 2 | 1 | – | 3 |
-| 🇱🇹 [Lithuania](countries/lt.md) | 2 | 1 | – | 3 |
+| 🇱🇹 [Lithuania](countries/lt.md) | 7 | 8 | 3 | 18 |
 | 🇱🇺 [Luxembourg](countries/lu.md) | – | 3 | 1 | 4 |
 | 🇲🇹 [Malta](countries/mt.md) | – | 3 | – | 3 |
 | 🇲🇩 [Moldova](countries/md.md) | – | 3 | – | 3 |
@@ -84,11 +84,11 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇻🇦 Vatican City | – | – | – | – |
 | 🇪🇺 [European Union institutions](countries/eu.md) | – | 4 | – | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 3 | 13 |
-| **Total** | **233** | **586** | **250** | **1069** |
+| **Total** | **238** | **593** | **253** | **1084** |
 
 ## Public bug bounties with cash rewards
 
-201 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
+206 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -118,6 +118,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[BDO Switzerland](https://www.bdo.ch)|🇨🇭 [Switzerland](countries/ch.md)|[Policy](https://app.gobugfree.com/public/engagements/bdo/bdo)<br>[security.txt](https://www.bdo.ch/.well-known/security.txt)|<span title="Money">💰</span>|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[Bitdefender](https://www.bitdefender.com)|🇷🇴 [Romania](countries/ro.md)|[Policy](https://www.bitdefender.com/en-us/site/view/bug-bounty)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|[Bitdefender vulnerability disclosure guidelines](https://www.bitdefender.com/en-us/bitdefender_vulnerability_disclosure_program)|
 |[Bitpanda](https://www.bitpanda.com)|🇦🇹 [Austria](countries/at.md)|[Policy](https://www.bitpanda.com/en/legal/bug-bounty)|<span title="Money">💰</span>|The policy describes eligibility for payments in bitcoin.|
+|[Bitė Group](https://www.bitegroup.net)|🇱🇹 [Lithuania](countries/lt.md)|[Policy](https://www.bite.lt/atsakingas-atskleidimas)<br>[security.txt](https://www.bite.lt/security.txt)|<span title="Money">💰</span>|Covers Bitė Lietuva and Bite Latvia. Rewards are paid in euro or as Bitė shop vouchers. The policy page returned HTTP 403 to plain automated requests.<br>[Bitė Group about page](https://www.bitegroup.net/group/about)|
 |[BlaBlaCar](https://www.blablacar.com)|🇫🇷 [France](countries/fr.md)|[YesWeHack](https://yeswehack.com/programs/bug-bounty-program-blablacar)<br>[security.txt](https://www.blablacar.fr/.well-known/security.txt)|<span title="Money">💰</span>|–|
 |[Blockchain.com](https://www.blockchain.com)|🇬🇧 [United Kingdom](countries/gb.md)|[Bugcrowd](https://bugcrowd.com/engagements/blockchain-dot-com)<br>[security.txt](https://www.blockchain.com/.well-known/security.txt)|<span title="Money">💰</span>|Global headquarters in London.|
 |[BMW Group](https://www.bmwgroup.com)|🇩🇪 [Germany](countries/de.md)|[Intigriti](https://app.intigriti.com/programs/bmw/bmwgroup/detail)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|[BMW Group Security](https://www.bmwgroup.com/de/general/Security.html)|
@@ -139,6 +140,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Collibra](https://www.collibra.com)|🇧🇪 [Belgium](countries/be.md)|[Policy](https://www.collibra.com/legal/documents/collibra-bug-bounty-program-rules)<br>[security.txt](https://www.collibra.com/.well-known/security.txt)|<span title="Money">💰</span>|Rewards of 10 to 500 USD per vulnerability.|
 |[Colruyt Group](https://www.colruytgroup.com)|🇧🇪 [Belgium](countries/be.md)|[Intigriti](https://www.intigriti.com/programs/colruyt/colruytgroupidcheck/detail)|<span title="Money">💰</span>|–|
 |[Comcast](https://corporate.comcast.com) - [Sky UK and Ireland](https://www.sky.com)|🇬🇧 [United Kingdom](countries/gb.md)|[Bugcrowd](https://bugcrowd.com/engagements/sky-plc-mbb-og)|<span title="Money">💰</span>|Named a VDP, but Bugcrowd lists rewards of up to 1000.|
+|[CYBORA](https://cybora.tech)|🇱🇹 [Lithuania](countries/lt.md)|[Policy](https://cybora.tech/resources/bug-bounty-program)<br>[security.txt](https://cybora.tech/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|The UAB CYBORA programme in Vilnius pays EUR 10 to EUR 1,000 by severity and offers optional public recognition.<br>[CYBORA contacts](https://cybora.tech/contacts)|
 |[Dassault Systèmes](https://www.3ds.com) - [3DS Outscale](https://www.outscale.com)|🇫🇷 [France](countries/fr.md)|[YesWeHack](https://yeswehack.com/programs/outscale)|<span title="Money">💰</span>|–|
 |[DataDome](https://datadome.co)|🇫🇷 [France](countries/fr.md)|[YesWeHack](https://yeswehack.com/programs/datadome-bug-bounty)|<span title="Money">💰</span>|A separate public Bot Bounty program on YesWeHack rewards bypasses of the bot protection.|
 |[Decathlon](https://www.decathlon.com)|🇫🇷 [France](countries/fr.md)|[YesWeHack](https://yeswehack.com/programs/decathlon)<br>[security.txt](https://www.decathlon.fr/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|–|
@@ -195,6 +197,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Kape Technologies](https://www.kape.com) - [Private Internet Access](https://www.privateinternetaccess.com)|🇬🇧 [United Kingdom](countries/gb.md)|[YesWeHack](https://yeswehack.com/programs/private-internet-access-bug-bounty-program)<br>[security.txt](https://www.privateinternetaccess.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Kape states it is headquartered in London; YesWeHack lists the program country as the Isle of Man.|
 |[Kiwi.com](https://www.kiwi.com)|🇨🇿 [Czechia](countries/cz.md)|[HackerOne](https://hackerone.com/kiwicom)|<span title="Money">💰</span> <span title="Swag">👕</span>|[Kiwi.com](https://www.kiwi.com/us/pages/security)|
 |[Klarna](https://www.klarna.com)|🇸🇪 [Sweden](countries/se.md)|[HackerOne](https://hackerone.com/klarna)|<span title="Money">💰</span>|–|
+|[Komerza](https://komerza.com)|🇱🇹 [Lithuania](countries/lt.md)|[Policy](https://komerza.com/legal/security)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|The Vilnius company offers discretionary bounties and optional public credit. Its contact file expired on 2026-08-29.<br>[Komerza legal information](https://komerza.com/legal)|
 |[KU Leuven](https://www.kuleuven.be) - Housing application|🇧🇪 [Belgium](countries/be.md)|[Intigriti](https://www.intigriti.com/programs/kuleuven/huisvesting/detail)|<span title="Money">💰</span>|–|
 |[KU Leuven](https://www.kuleuven.be) - Online enrollment application|🇧🇪 [Belgium](countries/be.md)|[Intigriti](https://www.intigriti.com/programs/kuleuven/onlineinschrijvingenbetalingstoepassing/detail)|<span title="Money">💰</span>|–|
 |[LCX](https://lcx.li)|🇱🇮 [Liechtenstein](countries/li.md)|[HackenProof](https://hackenproof.com/programs/lcx)|<span title="Money">💰</span>|[LCX bug bounty overview](https://lcx.com/en/bug-bounty)|
@@ -205,6 +208,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Magic Apps](https://magicapps.io)|🇵🇱 [Poland](countries/pl.md)|[Bugcrowd](https://bugcrowd.com/engagements/magic-apps)|<span title="Money">💰</span>|Atlassian Marketplace app vendor.|
 |[Marketplace Expert SL](https://marketplace.atlassian.com/vendors/1210926)|🇪🇸 [Spain](countries/es.md)|[Bugcrowd](https://bugcrowd.com/engagements/marketplaceexpert)|<span title="Money">💰</span>|Madrid-based Atlassian Marketplace vendor, also known as Kintosoft. Covers its Jira apps.|
 |[Marvelution](https://marvelution.com)|🇳🇱 [Netherlands](countries/nl.md)|[Bugcrowd](https://bugcrowd.com/engagements/marvelutionbv)|<span title="Money">💰</span>|Covers its Atlassian Marketplace apps.|
+|[MB GRIMM.LT](https://grimm.lt) - [PDVS](https://pdvs.lt)|🇱🇹 [Lithuania](countries/lt.md)|[Policy](https://pdvs.lt/pazeidziamumu-atskleidimas/)<br>[security.txt](https://pdvs.lt/.well-known/security.txt)|<span title="Money">💰</span>|Version 3 of the disclosure policy, effective 5 December 2026, offers cash rewards by severity up to EUR 2,000.<br>[Operator and registered address](https://pdvs.lt/privatumo-politika/)|
 |[MediaMarktSaturn](https://mediamarktsaturn.com)|🇩🇪 [Germany](countries/de.md)|[YesWeHack](https://yeswehack.com/programs/mediamarktsaturn-bug-bounty-program)|<span title="Money">💰</span>|–|
 |[Meetical](https://meetical.io)|🇨🇭 [Switzerland](countries/ch.md)|[Bugcrowd](https://bugcrowd.com/engagements/meetical)|<span title="Money">💰</span>|Atlassian Marketplace partner programme.|
 |[Mergify](https://mergify.com)|🇫🇷 [France](countries/fr.md)|[HackerOne](https://hackerone.com/mergify)<br>[security.txt](https://mergify.com/.well-known/security.txt)|<span title="Money">💰</span>|–|
@@ -220,6 +224,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Nexuzhealth](https://www.nexuzhealth.com)|🇧🇪 [Belgium](countries/be.md)|[Intigriti](https://www.intigriti.com/programs/nexuzhealth/nexuzhealth/detail)|<span title="Money">💰</span>|–|
 |[Nexuzhealth](https://www.nexuzhealth.com) - Web PACS|🇧🇪 [Belgium](countries/be.md)|[Intigriti](https://www.intigriti.com/programs/uz%20leuven/nexuzhealthwebpacs/detail)|<span title="Money">💰</span>|Run under the UZ Leuven account on Intigriti.|
 |[NHG](https://www.nhg.org)|🇳🇱 [Netherlands](countries/nl.md)|[Policy](https://www.nhg.org/coordinatedvulnerabilitydisclosure/)<br>[security.txt](https://www.thuisarts.nl/.well-known/security.txt)|<span title="Money">💰</span>|Dutch College of General Practitioners, also runs Thuisarts.nl. Minimum reward is a 50 euro voucher.|
+|[NOD Baltic](https://nodbaltic.com)|🇱🇹 [Lithuania](countries/lt.md)|[Policy](https://nodbaltic.com/bug-bounty-bug-bounty-programa/)|<span title="Money">💰</span>|The policy accepts reports at support@nodbaltic.com. Payout amounts are set at the Vilnius company's discretion.<br>[NOD Baltic privacy policy and operator](https://nodbaltic.com/privatumo-politika/)|
 |[OneDoc](https://www.onedoc.ch)|🇨🇭 [Switzerland](countries/ch.md)|[YesWeHack](https://yeswehack.com/programs/onedoc-sa-bug-bounty-program)|<span title="Money">💰</span>|–|
 |[Opera Software](https://www.opera.com)|🇳🇴 [Norway](countries/no.md)|[Bugcrowd](https://bugcrowd.com/opera)<br>[security.txt](https://opera.com/.well-known/security.txt)|<span title="Money">💰</span>|Launched no later than 2018 · [Opera](https://security.opera.com/en/bug-bounty/)|
 |[OVHcloud](https://www.ovhcloud.com)|🇫🇷 [France](countries/fr.md)|[YesWeHack](https://yeswehack.com/programs/ovh)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span> <span title="Swag">👕</span>|–|

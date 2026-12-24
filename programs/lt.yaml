@@ -46,8 +46,177 @@
   unit_url: https://pdvs.lt
   platform: none
   visibility: public
-  type: vdp
+  type: bug-bounty
   program_url: https://pdvs.lt/pazeidziamumu-atskleidimas/
-  rewards: []
+  security_txt: https://pdvs.lt/.well-known/security.txt
   source: https://pdvs.lt/privatumo-politika/
   source_name: Operator and registered address
+  rewards: [money]
+  comment: Version 3 of the disclosure policy, effective 5 December 2026, offers cash rewards by severity up to EUR 2,000.
+
+- name: Bitė Group
+  url: https://www.bitegroup.net
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.bite.lt/atsakingas-atskleidimas
+  security_txt: https://www.bite.lt/security.txt
+  source: https://www.bitegroup.net/group/about
+  source_name: Bitė Group about page
+  rewards: [money]
+  comment: Covers Bitė Lietuva and Bite Latvia. Rewards are paid in euro or as Bitė shop vouchers. The policy page returned HTTP 403 to plain automated requests.
+
+- name: SEB bankas
+  url: https://www.seb.lt
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.seb.lt/en/vulnerability-reporting
+  source: https://www.seb.lt/en/contacts
+  source_name: SEB bankas contacts
+  rewards: []
+  comment: AB SEB bankas in Vilnius accepts vulnerability reports at vulnerability.reporting@seb.lt. No financial reward is offered.
+
+- name: Litgrid
+  url: https://www.litgrid.eu
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.litgrid.eu/en/responsible-disclosure-of-vulnerabilities-in-information-systems
+  rewards: []
+  comment: The policy gives incidentai@litgrid.eu. The page footer identifies Litgrid AB in Vilnius.
+
+- name: Teltonika Telematics
+  url: https://www.teltonika-gps.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.teltonika-gps.com/support/cybersecurity-center
+  source: https://www.teltonika-gps.com/about-us/contacts
+  source_name: Teltonika Telematics contacts
+  rewards: []
+  comment: The cybersecurity centre gives telematics.security@teltonika.lt for product reports. The contacts page places UAB Teltonika Telematics in Vilnius.
+
+- name: Oxylabs
+  url: https://oxylabs.io
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://oxylabs.io/legal/vulnerability-disclosure-policy
+  source: https://oxylabs.io/legal/oxylabs-general-conditions
+  source_name: Oxylabs general conditions and operator
+  rewards: []
+  comment: The policy pauses the full-scope programme and asks researchers to report only critical issues to security@oxylabs.io.
+
+- name: Komerza
+  url: https://komerza.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://komerza.com/legal/security
+  source: https://komerza.com/legal
+  source_name: Komerza legal information
+  rewards: [money, hall-of-fame]
+  comment: The Vilnius company offers discretionary bounties and optional public credit. Its contact file expired on 2026-08-29.
+
+- name: CYBORA
+  url: https://cybora.tech
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://cybora.tech/resources/bug-bounty-program
+  security_txt: https://cybora.tech/.well-known/security.txt
+  source: https://cybora.tech/contacts
+  source_name: CYBORA contacts
+  rewards: [money, hall-of-fame]
+  comment: The UAB CYBORA programme in Vilnius pays EUR 10 to EUR 1,000 by severity and offers optional public recognition.
+
+- name: NOD Baltic
+  url: https://nodbaltic.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://nodbaltic.com/bug-bounty-bug-bounty-programa/
+  source: https://nodbaltic.com/privatumo-politika/
+  source_name: NOD Baltic privacy policy and operator
+  rewards: [money]
+  comment: The policy accepts reports at support@nodbaltic.com. Payout amounts are set at the Vilnius company's discretion.
+
+- name: RelyShield
+  url: https://relyshield.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://relyshield.com/vulnerability-disclosure/
+  security_txt: https://relyshield.com/.well-known/security.txt
+  source: https://relyshield.com/lt/impressum/
+  source_name: Relyshield legal notice
+  rewards: [hall-of-fame, swag]
+  comment: The Klaipėda company offers a public Hall of Fame and possible branded goods. No paid bug bounty is offered.
+
+- name: Aldarna
+  url: https://www.aldarna.lt
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.aldarna.lt/en/security.html
+  security_txt: https://www.aldarna.lt/.well-known/security.txt
+  rewards: [hall-of-fame]
+  comment: The policy gives security reporting instructions and optional public credit. The page identifies Aldarna MB in Kaunas district.
+
+- name: CyberMind
+  url: https://cybermind.lt
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://cybermind.lt/security/disclosure-policy.html
+  security_txt: https://cybermind.lt/.well-known/security.txt
+  source: https://cybermind.lt/privacy-policy.html
+  source_name: CyberMind privacy policy and operator
+  rewards: [hall-of-fame]
+  comment: The Kaunas company accepts reports at security@cybermind.lt and offers public recognition and a referral letter. No cash bounty is offered.
+
+- name: Edukamentas
+  url: https://edukamentas.lt
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://edukamentas.lt/saugumas
+  source: https://edukamentas.lt/en/tos
+  source_name: Edukamentas terms and operator
+  rewards: []
+  comment: The policy gives labas@edukamentas.lt and covers the website and mobile apps. The terms identify MB Uncascade in Vilnius.
+
+- name: IThink
+  url: https://ithink.lt
+  platform: none
+  visibility: public
+  type: contact-only
+  program_url: https://ithink.lt/en/trust/
+  security_txt: https://ithink.lt/.well-known/security.txt
+  rewards: []
+  comment: The trust page and contact file give info@ithink.lt for the Vilnius company.
+
+- name: MAXIMA LT
+  url: https://www.maxima.lt
+  platform: none
+  visibility: public
+  type: contact-only
+  program_url: https://www.maxima.lt/.well-known/security.txt
+  security_txt: https://www.maxima.lt/.well-known/security.txt
+  source: https://www.maxima.lt/en/contacts-and-details
+  source_name: MAXIMA LT contacts and company details
+  rewards: []
+  comment: The contact file publishes soc@franmax.eu. The company page identifies Maxima LT UAB in Vilnius.
+
+- name: Ignitis
+  url: https://ignitis.lt
+  platform: none
+  visibility: public
+  type: contact-only
+  program_url: https://ignitis.lt/security.txt
+  security_txt: https://ignitis.lt/security.txt
+  source: https://ignitisgrupe.lt/kontaktai
+  source_name: Ignitis group contacts
+  rewards: []
+  comment: The contact file at the non-standard path publishes soc@ignitis.lt. The group contacts identify AB Ignitis grupė in Vilnius.
