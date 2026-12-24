@@ -18,7 +18,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**1190 named entries** in 55 countries · 1084 active · 238 bug bounties · 593 disclosure policies · 253 contact only · Last updated 2026-12-24
+**1196 named entries** in 55 countries · 1089 active · 240 bug bounties · 596 disclosure policies · 253 contact only · Last updated 2026-12-24
 
 ## Countries
 
@@ -60,7 +60,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇱🇮 [Liechtenstein](countries/li.md) | 2 | 1 | – | 3 |
 | 🇱🇹 [Lithuania](countries/lt.md) | 7 | 8 | 3 | 18 |
 | 🇱🇺 [Luxembourg](countries/lu.md) | – | 3 | 1 | 4 |
-| 🇲🇹 [Malta](countries/mt.md) | – | 3 | – | 3 |
+| 🇲🇹 [Malta](countries/mt.md) | 2 | 6 | – | 8 |
 | 🇲🇩 [Moldova](countries/md.md) | – | 3 | – | 3 |
 | 🇲🇨 [Monaco](countries/mc.md) | – | – | 1 | 1 |
 | 🇲🇪 [Montenegro](countries/me.md) | – | 1 | 3 | 4 |
@@ -84,11 +84,11 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇻🇦 Vatican City | – | – | – | – |
 | 🇪🇺 [European Union institutions](countries/eu.md) | – | 4 | – | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 3 | 13 |
-| **Total** | **238** | **593** | **253** | **1084** |
+| **Total** | **240** | **596** | **253** | **1089** |
 
 ## Public bug bounties with cash rewards
 
-206 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
+208 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -115,6 +115,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[ATG](https://www.atg.se)|🇸🇪 [Sweden](countries/se.md)|[YesWeHack](https://yeswehack.com/programs/atg-public-bug-bounty-program)<br>[security.txt](https://www.atg.se/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|KYC verification on YesWeHack is required.|
 |[Automation Consultants](https://www.appfox.io) - [AppFox](https://www.appfox.io)|🇬🇧 [United Kingdom](countries/gb.md)|[Bugcrowd](https://bugcrowd.com/engagements/automationconsultants)|<span title="Money">💰</span>|Atlassian Marketplace apps.|
 |[Avisi](https://www.avisi.nl)|🇳🇱 [Netherlands](countries/nl.md)|[Bugcrowd](https://bugcrowd.com/engagements/avisi)|<span title="Money">💰</span>|Covers its Atlassian Marketplace apps.|
+|[Bankera](https://bankera.com)|🇲🇹 [Malta](countries/mt.md)|[Policy](https://bankera.com/bug-bounty/)<br>[security.txt](https://bankera.com/.well-known/security.txt)|<span title="Money">💰</span>|The programme pays up to USD 15,000. Era Finance Ltd in Gzira, Malta administers the website as agent of Pervesk UAB in Lithuania.<br>[Bankera terms and operator](https://bankera.com/terms-and-conditions/)|
 |[BDO Switzerland](https://www.bdo.ch)|🇨🇭 [Switzerland](countries/ch.md)|[Policy](https://app.gobugfree.com/public/engagements/bdo/bdo)<br>[security.txt](https://www.bdo.ch/.well-known/security.txt)|<span title="Money">💰</span>|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[Bitdefender](https://www.bitdefender.com)|🇷🇴 [Romania](countries/ro.md)|[Policy](https://www.bitdefender.com/en-us/site/view/bug-bounty)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|[Bitdefender vulnerability disclosure guidelines](https://www.bitdefender.com/en-us/bitdefender_vulnerability_disclosure_program)|
 |[Bitpanda](https://www.bitpanda.com)|🇦🇹 [Austria](countries/at.md)|[Policy](https://www.bitpanda.com/en/legal/bug-bounty)|<span title="Money">💰</span>|The policy describes eligibility for payments in bitcoin.|
@@ -171,6 +172,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Euronodes](https://euronodes.com)|🇨🇾 [Cyprus](countries/cy.md)|[Policy](https://kb.euronodes.com/bounties/security-bounty/)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|The policy identifies the Limassol operator.|
 |[Excentia](https://www.excentia.es)|🇪🇸 [Spain](countries/es.md)|[Bugcrowd](https://bugcrowd.com/engagements/excentia)|<span title="Money">💰</span>|Atlassian Marketplace bug bounty covering its Jira apps.|
 |[Exoscale](https://www.exoscale.com)|🇨🇭 [Switzerland](countries/ch.md)|[Intigriti](https://www.intigriti.com/programs/exoscale/excoscalebugbounty/detail)<br>[security.txt](https://www.exoscale.com/.well-known/security.txt)|<span title="Money">💰</span>|Part of A1 Digital.|
+|[FDJ United](https://www.fdjunited.com) - [Kindred Group](https://www.kindredgroup.com)|🇲🇹 [Malta](countries/mt.md)|[YesWeHack](https://yeswehack.com/programs/fdj-united-online-betting-gaming-bug-bounty-program)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|The programme covers former Kindred brands including Unibet and 32Red. Kindred Group plc is based in Sliema, Malta; its parent FDJ United is based in France.<br>[FDJ United vulnerability disclosure policy](https://vdp.kindredgroup.com/)|
 |[fidentity](https://fidentity.ch)|🇨🇭 [Switzerland](countries/ch.md)|[Policy](https://app.gobugfree.com/public/engagements/fidentity-org/fidentity)<br>[security.txt](https://www.fidentity.ch/.well-known/security.txt)|<span title="Money">💰</span>|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[FindOut InfoVis](https://dependency-map.com)|🇸🇪 [Sweden](countries/se.md)|[Bugcrowd](https://bugcrowd.com/engagements/FindOut-infovis)|<span title="Money">💰</span>|Atlassian Marketplace apps such as Dependency Map for Jira.|
 |[Flutter Entertainment](https://www.flutter.com) - Flutter UK and Ireland|🇬🇧 [United Kingdom](countries/gb.md)|[HackerOne](https://hackerone.com/flutteruki)|<span title="Money">💰</span>|Covers UK and Ireland brands such as Betfair, Paddy Power and Sky Betting and Gaming.|

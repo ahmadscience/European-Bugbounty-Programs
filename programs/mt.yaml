@@ -46,5 +46,79 @@
   visibility: public
   type: rdp
   program_url: https://aftermath.mt/trust
+  security_txt: https://aftermath.mt/.well-known/security.txt
   rewards: []
-  comment: The policy gives instructions for using the company's contact form to send security reports.
+  comment: The policy gives instructions for using the company's contact form to send security reports. The contact file validates.
+
+- name: FDJ United
+  unit: Kindred Group
+  url: https://www.fdjunited.com
+  unit_url: https://www.kindredgroup.com
+  platform: yeswehack
+  visibility: public
+  type: bug-bounty
+  program_url: https://yeswehack.com/programs/fdj-united-online-betting-gaming-bug-bounty-program
+  rewards: [money, hall-of-fame]
+  source: https://vdp.kindredgroup.com/
+  source_name: FDJ United vulnerability disclosure policy
+  comment: The programme covers former Kindred brands including Unibet and 32Red. Kindred Group plc is based in Sliema, Malta; its parent FDJ United is based in France.
+
+- name: Aloaha Limited
+  unit: CodeB
+  url: https://aloaha.com
+  unit_url: https://codeb.io
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.codeb.io/security.html
+  security_txt: https://www.codeb.io/.well-known/security.txt
+  source: https://aloaha.com/imprint.html
+  source_name: Aloaha imprint
+  rewards: [hall-of-fame]
+  comment: The policy gives info@codeb.io and offers credit with permission. The imprint places Aloaha Limited in Pembroke.
+
+- name: Kalit AI
+  url: https://kalit.ai
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://kalit.ai/security
+  source: https://kalit.ai/about
+  source_name: Kalit AI about page
+  rewards: [swag, hall-of-fame]
+  comment: The policy gives security@kalit.ai and offers credits, swag and a public thank-you. The about page identifies Merkle Tech Labs LTD in Naxxar.
+
+- name: Bookify Malta
+  url: https://bookify.mt
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://bookify.mt/legal/vulnerability-disclosure/
+  source: https://bookify.mt/terms/
+  source_name: Bookify Malta terms and operator
+  rewards: [hall-of-fame]
+  comment: The policy gives legal@bookify.mt and offers credit with permission. The terms identify Christian Azzopardi trading as Bookify Malta in Qala, Gozo.
+
+- name: Bankera
+  url: https://bankera.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://bankera.com/bug-bounty/
+  security_txt: https://bankera.com/.well-known/security.txt
+  source: https://bankera.com/terms-and-conditions/
+  source_name: Bankera terms and operator
+  rewards: [money]
+  comment: The programme pays up to USD 15,000. Era Finance Ltd in Gzira, Malta administers the website as agent of Pervesk UAB in Lithuania.
+
+- name: LeoVegas
+  url: https://www.leovegas.com
+  platform: none
+  visibility: public
+  type: rdp
+  status: unknown
+  program_url: https://help.leovegas.com/hc/en-gb/articles/360011126240--What-should-I-do-if-I-discover-a-security-flaw-on-your-site
+  source: https://www.leovegas.com/en-row/terms
+  source_name: LeoVegas terms and operator
+  rewards: []
+  comment: The policy gives security.disclosure@leovegas.com and asks reporters not to request compensation. Direct automated requests return HTTP 403. The terms identify LeoVegas Gaming Plc in Sliema.
