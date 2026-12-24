@@ -33,3 +33,70 @@
   source: https://blackdogs.io/csirt/vulnerability-disclosure/ca/index.html
   source_name: Coordinated disclosure policy
   comment: Section 5.3 takes vulnerability reports for the Andorran operator. Its local team handles reports for its own constituency under the shared group policy.
+
+- name: AndCompta
+  url: https://andcompta.ad
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://andcompta.ad/en/seguretat
+  rewards: []
+  source: https://andcompta.ad/en/contacte
+  source_name: AndCompta contact page
+  comment: The security page accepts reports at security@andcompta.ad and says the software is built in Andorra.
+
+- name: Qubit Technologies
+  url: https://qbt.ad
+  platform: none
+  visibility: public
+  type: contact-only
+  security_txt: https://qbt.ad/.well-known/security.txt
+  rewards: []
+  source: https://qbt.ad/en/
+  source_name: Qubit Technologies website
+  comment: The contact file publishes security@qbt.ad and a contact page, and expires on 2027-05-29.
+
+- name: Naturland
+  url: https://naturland.ad
+  platform: none
+  visibility: public
+  type: contact-only
+  security_txt: https://naturland.ad/.well-known/security.txt
+  rewards: []
+  source: https://web.naturland.ad/en/legal-notice
+  source_name: Naturland legal notice
+  comment: The contact file publishes sistemes@seidor.ad and expires on 2027-10-22. The legal notice identifies CAMPRABASSA, S.A.
+
+- name: Nexe Labs
+  url: https://nexe.ad
+  platform: none
+  visibility: public
+  type: contact-only
+  security_txt: https://nexe.ad/.well-known/security.txt
+  rewards: []
+  source: https://nexe.ad/en/legal-notice/
+  source_name: Nexe Labs legal notice
+  comment: The contact file publishes hola@nexe.ad and expires on 2027-05-01.
+
+- name: Emindset Law
+  url: https://www.emindsetlaw.com
+  platform: none
+  visibility: public
+  type: contact-only
+  security_txt: https://www.emindsetlaw.com/.well-known/security.txt
+  rewards: []
+  source: https://www.emindsetlaw.com/aviso-legal
+  source_name: Emindset Law legal notice
+  comment: The contact file publishes dpo@emindsetlaw.com and expires on 2027-10-27.
+
+- name: Becser Assegurances
+  url: https://becser.ad
+  platform: none
+  visibility: public
+  type: contact-only
+  status: unknown
+  security_txt: https://becser.ad/.well-known/security.txt
+  rewards: []
+  source: https://becser.ad
+  source_name: Becser Assegurances website
+  comment: The listed contact file expired on 2026-10-26 and published sistemes@seidor.ad. No current reporting route was verified.
