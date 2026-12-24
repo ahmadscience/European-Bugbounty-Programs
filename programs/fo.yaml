@@ -35,3 +35,71 @@
   type: rdp
   program_url: https://www.viti.fo/en/security
   rewards: []
+
+- name: Sansir
+  url: https://sansir.fo
+  platform: none
+  visibility: public
+  type: contact-only
+  security_txt: https://sansir.fo/.well-known/security.txt
+  rewards: []
+  source: https://sansir.fo/samband
+  source_name: Sansir contact page
+  comment: The contact file is shared across Sansir-managed sites, publishes security@sansir.fo and expires on 2027-10-01.
+
+- name: SEV
+  url: https://sev.fo
+  platform: none
+  visibility: public
+  type: contact-only
+  security_txt: https://sev.fo/.well-known/security.txt
+  rewards: []
+  source: https://www.sev.fo/um-okkum
+  source_name: SEV about page
+  comment: The site publishes the shared Sansir contact file with security@sansir.fo and an expiry on 2027-10-01. SEV is the Faroese power company.
+
+- name: Froðskaparsetur Føroya
+  url: https://setur.fo
+  platform: none
+  visibility: public
+  type: contact-only
+  security_txt: https://setur.fo/.well-known/security.txt
+  rewards: []
+  source: https://setur.fo/fo/setrid/um-setrid
+  source_name: University of the Faroe Islands about page
+  comment: The site publishes the shared Sansir contact file with security@sansir.fo and an expiry on 2027-10-01. The University of the Faroe Islands is in Tórshavn.
+
+- name: Sjukrahusverkið
+  url: https://ls.fo
+  platform: none
+  visibility: public
+  type: contact-only
+  security_txt: https://ls.fo/.well-known/security.txt
+  rewards: []
+  source: https://ls.fo/um-okkum
+  source_name: Hospital service about page
+  comment: The site publishes the shared Sansir contact file with security@sansir.fo and an expiry on 2027-10-01. The page belongs to the Faroese hospital service.
+
+- name: TAKS
+  url: https://taks.fo
+  platform: none
+  visibility: public
+  type: contact-only
+  security_txt: https://taks.fo/.well-known/security.txt
+  rewards: []
+  source: https://www.taks.fo/en/individuals/contact-taks/contact-taks
+  source_name: TAKS contact page
+  comment: The site publishes the shared Sansir contact file with security@sansir.fo and an expiry on 2027-10-01. TAKS is the Faroese tax and customs office.
+
+- name: Bakkafrost
+  unit: Havsbrun
+  url: https://www.bakkafrost.com
+  unit_url: https://havsbrun.fo
+  platform: none
+  visibility: public
+  type: contact-only
+  security_txt: https://havsbrun.fo/.well-known/security.txt
+  rewards: []
+  source: https://havsbrun.fo/en/about/about-us
+  source_name: Havsbrun about page
+  comment: The site publishes the shared Sansir contact file with security@sansir.fo and an expiry on 2027-10-01. Havsbrun is a Bakkafrost company.
