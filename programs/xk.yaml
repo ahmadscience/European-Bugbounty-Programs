@@ -33,3 +33,53 @@
   source: https://www.telekom.si/en/about-us/investor-relations/public-releases/merger-of-the-subsidiary-siol-prishtina-llc-into-the-subsidiary-ipko-telecommunications-llc
   source_name: Telekom Slovenije notice on its IPKO subsidiary
   comment: The Kosovo subsidiary's IT security page asks readers to report discovered vulnerabilities to itsecurity@ipko.com. Telekom Slovenije owns IPKO Telecommunications LLC, based in Pristina.
+
+- name: CREA-KO
+  url: https://crea-ko.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://crea-ko.com/security/reporting
+  security_txt: https://crea-ko.com/.well-known/security.txt
+  rewards: []
+  source: https://crea-ko.com/legal-notices
+  source_name: CREA-KO legal notices
+  comment: The reporting page accepts reports at info@crea-ko.com for CREA-KO public services. The contact file expires on 2027-07-23 and the footer places the company in Pristina.
+
+- name: StarPRO
+  unit: FaturaPRO
+  url: https://faturapro-ks.org
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://faturapro-ks.org/security-info
+  security_txt: https://faturapro-ks.org/.well-known/security.txt
+  rewards: []
+  source: https://faturapro-ks.org/imprint
+  source_name: FaturaPRO company information
+  comment: The security page invites reports at info@faturapro-ks.org. The contact file expires on 2027-08-07 and the company page places StarPRO L.L.C in Gjilan.
+
+- name: Horizon Plus
+  url: https://horizonplus.eu
+  platform: none
+  visibility: public
+  type: contact-only
+  security_txt: https://horizonplus.eu/.well-known/security.txt
+  rewards: []
+  source: https://horizonplus.eu/contact/
+  source_name: Horizon Plus contact page
+  comment: The contact file publishes info@horizonplus.eu and a contact page, and expires on 2027-12-24.
+
+- name: University for Business and Technology
+  unit: UBT CERT
+  url: https://www.ubt-uni.net
+  unit_url: https://csp.ubt-uni.net
+  platform: none
+  visibility: public
+  type: rdp
+  status: unknown
+  program_url: https://csp.ubt-uni.net/cert/en/report-an-incident
+  rewards: []
+  source: https://csp.ubt-uni.net/en/about
+  source_name: UBT Cyber Security and Privacy about page
+  comment: The CERT page accepts vulnerability reports at cert.incident@ubt-uni.net and lists a Pristina address. Direct automated requests return HTTP 503, while the page loads in a browser.
