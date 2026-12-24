@@ -34,6 +34,8 @@
   visibility: public
   type: rdp
   program_url: https://airmatic.hu/security-vulnerability-reporting/
+  source: https://airmatic.hu/
+  source_name: Airmatic home page
   rewards: []
   comment: The Kecskemét company publishes a dedicated vulnerability reporting form and response targets.
 

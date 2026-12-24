@@ -14,7 +14,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
-|[Airmatic Kft.](https://airmatic.hu)|[Policy](https://airmatic.hu/security-vulnerability-reporting/)|–|The Kecskemét company publishes a dedicated vulnerability reporting form and response targets.|
+|[Airmatic Kft.](https://airmatic.hu)|[Policy](https://airmatic.hu/security-vulnerability-reporting/)|–|The Kecskemét company publishes a dedicated vulnerability reporting form and response targets.<br>[Airmatic home page](https://airmatic.hu/)|
 |[Avenir Facility Management Kft.](https://www.afm.hu)|[Policy](https://www.afm.hu/en/responsible-disclosure)<br>[security.txt](https://www.afm.hu/.well-known/security.txt)|–|The Budapest company accepts reports at security@afm.hu and states that it runs no public bug bounty.<br>[Avenir imprint](https://www.afm.hu/en/impresszum)|
 |[Hackrate](https://www.hckrt.com)|[Policy](https://www.hckrt.com/vdp)<br>[security.txt](https://hckrt.com/.well-known/security.txt)|–|Disclosure policy for Hackrate itself.|
 |[Imagináció Mérnökiroda Kft.](https://www.imagmernok.hu)|[Policy](https://www.imagmernok.hu/biztonsag)<br>[security.txt](https://www.imagmernok.hu/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The Székesfehérvár company accepts reports at security@imagmernok.hu and offers optional public credit.<br>[Imagináció company page](https://www.imagmernok.hu/cegunkrol)|

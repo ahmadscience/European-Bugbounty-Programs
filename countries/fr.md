@@ -4,13 +4,13 @@ Generated from [`programs/fr.yaml`](../programs/fr.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**106 named entries** · 98 active · 8 uncertain · 0 paused
+**107 named entries** · 99 active · 8 uncertain · 0 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
 ## Public bug bounties
 
-Active programs with cash rewards · **23**
+Active programs with cash rewards · **24**
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
@@ -24,6 +24,7 @@ Active programs with cash rewards · **23**
 |[Decathlon](https://www.decathlon.com)|[YesWeHack](https://yeswehack.com/programs/decathlon)<br>[security.txt](https://www.decathlon.fr/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|–|
 |[Doctolib](https://www.doctolib.fr)|[YesWeHack](https://yeswehack.com/programs/doctolib-public-bug-bounty-program)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|[Publisher programme announcement](https://about.doctolib.com/news/doctolib-announces-the-public-launch-of-its-bug-bounty-program/)|
 |[Elements](https://elements-apps.com)|[Bugcrowd](https://bugcrowd.com/engagements/elements)|<span title="Money">💰</span>|Atlassian Marketplace app vendor based in Toulouse.|
+|[FDJ United](https://www.fdjunited.com)|[YesWeHack](https://yeswehack.com/programs/fdj-united-online-betting-gaming-bug-bounty-program)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|The public programme covers the Online Betting and Gaming business, the former Kindred Group, including Unibet, Maria Casino, Vlad Cazino and 32Red. The legal notice gives Française des Jeux in Boulogne-Billancourt.<br>[FDJ United legal notice](https://www.fdjunited.com/legal-notice/)|
 |[Ledger](https://www.ledger.com)|[Policy](https://donjon.ledger.com/bounty/)|<span title="Money">💰</span>|Run by the Ledger Donjon security team; covers devices, Ledger Wallet apps and web services.|
 |[Louis Vuitton](https://www.louisvuitton.com)|[YesWeHack](https://yeswehack.com/programs/louis-vuitton-malletier-public-bug-bounty-program)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Louis Vuitton Malletier, part of LVMH.|
 |[Mergify](https://mergify.com)|[HackerOne](https://hackerone.com/mergify)<br>[security.txt](https://mergify.com/.well-known/security.txt)|<span title="Money">💰</span>|–|
@@ -154,6 +155,7 @@ These programs may credit researchers publicly. Terms vary.
 - [CyberHealth](https://cyberhealth.fr/securite)
 - [Decathlon](https://yeswehack.com/programs/decathlon)
 - [Doctolib](https://yeswehack.com/programs/doctolib-public-bug-bounty-program)
+- [FDJ United](https://yeswehack.com/programs/fdj-united-online-betting-gaming-bug-bounty-program)
 - [Gandi](https://www.gandi.net/fr/security-acknowledgements)
 - [Louis Vuitton](https://yeswehack.com/programs/louis-vuitton-malletier-public-bug-bounty-program)
 - [Michelin](https://cert.michelin.com/vulnerability-disclosure-policy)

@@ -981,3 +981,14 @@
   security_txt: https://cyberhealth.fr/.well-known/security.txt
   rewards: [hall-of-fame]
   comment: The Paris cybersecurity business offers optional public acknowledgement.
+
+- name: FDJ United
+  url: https://www.fdjunited.com
+  platform: yeswehack
+  visibility: public
+  type: bug-bounty
+  program_url: https://yeswehack.com/programs/fdj-united-online-betting-gaming-bug-bounty-program
+  rewards: [money, hall-of-fame]
+  source: https://www.fdjunited.com/legal-notice/
+  source_name: FDJ United legal notice
+  comment: The public programme covers the Online Betting and Gaming business, the former Kindred Group, including Unibet, Maria Casino, Vlad Cazino and 32Red. The legal notice gives Française des Jeux in Boulogne-Billancourt.

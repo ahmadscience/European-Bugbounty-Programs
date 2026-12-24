@@ -50,19 +50,6 @@
   rewards: []
   comment: The policy gives instructions for using the company's contact form to send security reports. The contact file validates.
 
-- name: FDJ United
-  unit: Kindred Group
-  url: https://www.fdjunited.com
-  unit_url: https://www.kindredgroup.com
-  platform: yeswehack
-  visibility: public
-  type: bug-bounty
-  program_url: https://yeswehack.com/programs/fdj-united-online-betting-gaming-bug-bounty-program
-  rewards: [money, hall-of-fame]
-  source: https://vdp.kindredgroup.com/
-  source_name: FDJ United vulnerability disclosure policy
-  comment: The programme covers former Kindred brands including Unibet and 32Red. Kindred Group plc is based in Sliema, Malta; its parent FDJ United is based in France.
-
 - name: Aloaha Limited
   unit: CodeB
   url: https://aloaha.com
@@ -106,10 +93,10 @@
   type: bug-bounty
   program_url: https://bankera.com/bug-bounty/
   security_txt: https://bankera.com/.well-known/security.txt
-  source: https://bankera.com/terms-and-conditions/
-  source_name: Bankera terms and operator
+  source: https://bankera.com/trust-center
+  source_name: Bankera Trust Center and operator
   rewards: [money]
-  comment: The programme pays up to USD 15,000. Era Finance Ltd in Gzira, Malta administers the website as agent of Pervesk UAB in Lithuania.
+  comment: The programme pays up to USD 15,000. The Trust Center says Era Finance Ltd manages Bankera services as a registered agent of Pervesk UAB and points to the bug bounty programme; the terms place Era Finance Ltd in Gzira, Malta.
 
 - name: LeoVegas
   url: https://www.leovegas.com

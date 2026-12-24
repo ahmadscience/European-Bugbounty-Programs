@@ -46,6 +46,8 @@
   program_url: https://bugcrowd.com/engagements/skroutz
   rewards: [money]
   launched: 2022-01
+  source: https://corporate.skroutz.gr/en
+  source_name: Skroutz corporate site
   comment: Public managed Bugcrowd bounty for Skroutz S.A. in Athens. The main site returns HTTP
     403 to automated requests.
 
@@ -145,7 +147,8 @@
 
 - name: Phaistos Networks
   unit: BestPrice.gr
-  url: https://www.bestprice.gr
+  url: https://phaistos.eu/en
+  unit_url: https://www.bestprice.gr
   platform: none
   visibility: public
   type: contact-only

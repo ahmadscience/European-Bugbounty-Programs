@@ -122,7 +122,9 @@
   type: bug-bounty
   program_url: https://bugbounty.standoff365.com/en-US/programs/yoomoney
   rewards: [money]
-  comment: The public programme pays up to RUB 400,000 for the Moscow electronic money operator OOO NKO YooMoney.
+  source: https://yoomoney.ru/document/rekviziti-ooo-nko-yoomoney?lang=ru
+  source_name: YooMoney legal details
+  comment: The public programme pays up to RUB 400,000. The legal details page identifies OOO NKO YooMoney at Sadovnicheskaya 82 in Moscow.
 
 - name: BCS Bank
   url: https://bcs-bank.ru
@@ -208,7 +210,9 @@
   type: bug-bounty
   program_url: https://support.kaspersky.com/vulnerability/report-a-vulnerability/12429
   rewards: [money]
-  comment: The policy gives Vulnerability@kaspersky.com and links a paid Yogosha programme with rewards up to USD 100,000. The Moscow company states that its HackerOne page is not accepting reports.
+  source: https://www.kaspersky.ru/legal
+  source_name: Kaspersky legal information
+  comment: The policy gives Vulnerability@kaspersky.com and links a paid Yogosha programme with rewards up to USD 100,000. Automated requests to the support article redirect to the regional support home. The legal page places AO Kaspersky Lab in Moscow, and the HackerOne page is not accepting reports.
 
 - name: RuDesktop
   url: https://rudesktop.ru
@@ -243,7 +247,7 @@
   rewards: [money]
   source: https://mts-link.ru/contacts
   source_name: MTS Link contacts
-  comment: The self-hosted programme pays RUB 5,000 to RUB 100,000. The contacts place OOO Webinar Technologies in Moscow.
+  comment: The self-hosted programme pays RUB 1,000 to RUB 100,000 and accepts reports at security@webinar.ru. The contacts place OOO Webinar Technologies in Moscow.
 
 - name: TeamHero
   url: https://teamhero.ru

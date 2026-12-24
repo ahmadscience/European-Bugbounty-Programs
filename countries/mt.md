@@ -4,18 +4,17 @@ Generated from [`programs/mt.yaml`](../programs/mt.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**11 named entries** · 8 active · 3 uncertain · 0 paused
+**10 named entries** · 7 active · 3 uncertain · 0 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
 ## Public bug bounties
 
-Active programs with cash rewards · **2**
+Active programs with cash rewards · **1**
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
-|[Bankera](https://bankera.com)|[Policy](https://bankera.com/bug-bounty/)<br>[security.txt](https://bankera.com/.well-known/security.txt)|<span title="Money">💰</span>|The programme pays up to USD 15,000. Era Finance Ltd in Gzira, Malta administers the website as agent of Pervesk UAB in Lithuania.<br>[Bankera terms and operator](https://bankera.com/terms-and-conditions/)|
-|[FDJ United](https://www.fdjunited.com) - [Kindred Group](https://www.kindredgroup.com)|[YesWeHack](https://yeswehack.com/programs/fdj-united-online-betting-gaming-bug-bounty-program)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|The programme covers former Kindred brands including Unibet and 32Red. Kindred Group plc is based in Sliema, Malta; its parent FDJ United is based in France.<br>[FDJ United vulnerability disclosure policy](https://vdp.kindredgroup.com/)|
+|[Bankera](https://bankera.com)|[Policy](https://bankera.com/bug-bounty/)<br>[security.txt](https://bankera.com/.well-known/security.txt)|<span title="Money">💰</span>|The programme pays up to USD 15,000. The Trust Center says Era Finance Ltd manages Bankera services as a registered agent of Pervesk UAB and points to the bug bounty programme; the terms place Era Finance Ltd in Gzira, Malta.<br>[Bankera Trust Center and operator](https://bankera.com/trust-center)|
 
 ## Disclosure policies
 
@@ -39,6 +38,5 @@ These programs may credit researchers publicly. Terms vary.
 
 - [Aloaha Limited / CodeB](https://www.codeb.io/security.html)
 - [Bookify Malta](https://bookify.mt/legal/vulnerability-disclosure/)
-- [FDJ United / Kindred Group](https://yeswehack.com/programs/fdj-united-online-betting-gaming-bug-bounty-program)
 - [Kalit AI](https://kalit.ai/security)
 - [ŻAK Malta](https://zakmalta.org/vulnerability-disclosure-policy/)

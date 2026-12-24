@@ -14,7 +14,7 @@ Active programs with cash rewards · **1**
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
-|[Skroutz](https://www.skroutz.gr)|[Bugcrowd](https://bugcrowd.com/engagements/skroutz)|<span title="Money">💰</span>|Public managed Bugcrowd bounty for Skroutz S.A. in Athens. The main site returns HTTP 403 to automated requests.<br>Launched Jan 2022|
+|[Skroutz](https://www.skroutz.gr)|[Bugcrowd](https://bugcrowd.com/engagements/skroutz)|<span title="Money">💰</span>|Public managed Bugcrowd bounty for Skroutz S.A. in Athens. The main site returns HTTP 403 to automated requests.<br>Launched Jan 2022 · [Skroutz corporate site](https://corporate.skroutz.gr/en)|
 
 ## Disclosure policies
 
@@ -42,7 +42,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Ergobyte](https://ergobyte.gr) - [Galinos.gr](https://www.galinos.gr)|[Contact](https://www.galinos.gr/.well-known/security.txt)|–|The contact file publishes gnikolaidis@ergobyte.gr. The terms identify Ergobyte Informatics S.A. in Thessaloniki.<br>[Galinos terms and operator](https://www.galinos.gr/web/drugs/main/content/usageTerms)|
 |[EWORX](https://www.eworx.gr)|[Contact](https://www.eworx.gr/.well-known/security.txt)|–|The contact file publishes sysadm@eworx.gr. The privacy notice identifies EWORX S.A. in Chalandri.<br>[EWORX privacy notice with address](https://www.eworx.gr/?i=eworx.en.privacy)|
 |[Hellenic Railways](https://www.hellenicrailways.gr)|[Contact](https://www.hellenicrailways.gr/.well-known/security.txt)|–|The contact file invites responsible vulnerability reports. The company page identifies Hellenic Railways S.A. in Athens.<br>[Hellenic Railways company information](https://www.hellenicrailways.gr/en/company)|
-|[Phaistos Networks](https://www.bestprice.gr) - BestPrice.gr|[Contact](https://www.bestprice.gr/.well-known/security.txt)|–|The contact file points to the site contact page. The terms identify Phaistos Networks S.A. in Moires, Crete.<br>[BestPrice terms and operator](https://www.bestprice.gr/policies/terms)|
+|[Phaistos Networks](https://phaistos.eu/en) - [BestPrice.gr](https://www.bestprice.gr)|[Contact](https://www.bestprice.gr/.well-known/security.txt)|–|The contact file points to the site contact page. The terms identify Phaistos Networks S.A. in Moires, Crete.<br>[BestPrice terms and operator](https://www.bestprice.gr/policies/terms)|
 
 ## Hall of Fame
 
