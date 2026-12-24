@@ -65,3 +65,38 @@
   source: https://it.mk/uslovi-za-koristenje/
   source_name: Terms of use with Skopje operator details
   comment: "The reporting page accepts bug and vulnerability reports for IT.mk and services managed by IWM Network, with rules for testing *.it.mk. Direct automated requests return HTTP 403, so the status stays unknown. The terms identify IWM Network DOOEL in Skopje."
+
+- name: Diverto Informaciska Sigurnost
+  url: https://diverto.mk
+  platform: none
+  visibility: public
+  type: contact-only
+  security_txt: https://diverto.mk/.well-known/security.txt
+  rewards: []
+  source: https://diverto.mk/en/privacy/
+  source_name: Diverto privacy policy
+  comment: The contact file expires on 2027-10-22.
+
+- name: Kajgana Media
+  unit: Kajgana
+  url: https://kajgana.com
+  platform: none
+  visibility: public
+  type: contact-only
+  security_txt: https://kajgana.com/.well-known/security.txt
+  rewards: []
+  source: https://kajgana.com/impresum
+  source_name: Kajgana imprint
+  comment: The contact file expires on 2027-11-11.
+
+- name: PROCES IN
+  unit: Rezerv
+  url: https://rezerv.mk
+  platform: none
+  visibility: public
+  type: contact-only
+  program_url: https://rezerv.mk/en/security
+  rewards: []
+  source: https://rezerv.mk/en/terms
+  source_name: Rezerv terms
+  comment: The security page asks readers to report issues to contact@processin.mk. It identifies PROCES IN DOOEL in Skopje.

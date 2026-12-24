@@ -18,7 +18,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**1346 named entries** in 55 countries · 1234 active · 280 bug bounties · 664 disclosure policies · 290 contact only · Last updated 2026-12-24
+**1349 named entries** in 55 countries · 1237 active · 280 bug bounties · 664 disclosure policies · 293 contact only · Last updated 2026-12-24
 
 ## Countries
 
@@ -65,7 +65,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇲🇨 [Monaco](countries/mc.md) | – | – | 1 | 1 |
 | 🇲🇪 [Montenegro](countries/me.md) | – | 1 | 4 | 5 |
 | 🇳🇱 [Netherlands](countries/nl.md) | 22 | 82 | 17 | 121 |
-| 🇲🇰 [North Macedonia](countries/mk.md) | – | 3 | 1 | 4 |
+| 🇲🇰 [North Macedonia](countries/mk.md) | – | 3 | 4 | 7 |
 | 🇳🇴 [Norway](countries/no.md) | 21 | 54 | 13 | 88 |
 | 🇵🇱 [Poland](countries/pl.md) | 16 | 4 | 11 | 31 |
 | 🇵🇹 [Portugal](countries/pt.md) | – | 3 | 5 | 8 |
@@ -84,7 +84,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇻🇦 Vatican City | – | – | – | – |
 | 🇪🇺 [European Union institutions](countries/eu.md) | – | 4 | – | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 3 | 13 |
-| **Total** | **280** | **664** | **290** | **1234** |
+| **Total** | **280** | **664** | **293** | **1237** |
 
 ## Public bug bounties with cash rewards
 

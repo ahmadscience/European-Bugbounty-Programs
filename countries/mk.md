@@ -4,7 +4,7 @@ Generated from [`programs/mk.yaml`](../programs/mk.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**6 named entries** · 4 active · 2 uncertain · 0 paused
+**9 named entries** · 7 active · 2 uncertain · 0 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -25,8 +25,11 @@ Only a reporting channel is documented, such as a `security.txt`.
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
+|[Diverto Informaciska Sigurnost](https://diverto.mk)|[security.txt](https://diverto.mk/.well-known/security.txt)|–|The contact file expires on 2027-10-22.<br>[Diverto privacy policy](https://diverto.mk/en/privacy/)|
 |[Finelevate](https://finelevate360.com)|[security.txt](https://finelevate360.com/.well-known/security.txt)|–|The contact file publishes info@finelevate360.com and expires on 2027-11-04. The privacy policy identifies FINELEVATE DOOEL in Skopje.<br>[Privacy policy with Skopje company details](https://finelevate360.com/en/privacy)|
+|[Kajgana Media](https://kajgana.com) - Kajgana|[security.txt](https://kajgana.com/.well-known/security.txt)|–|The contact file expires on 2027-11-11.<br>[Kajgana imprint](https://kajgana.com/impresum)|
 |[Municipality of Mogila](https://mogila.gov.mk) <span title="Uncertain status">⚠️</span>|–|–|The published security.txt expired on 2025-12-31. The linked policy was unavailable on recheck.<br>[Expired security.txt](https://mogila.gov.mk/.well-known/security.txt)|
+|[PROCES IN](https://rezerv.mk) - Rezerv|[Contact](https://rezerv.mk/en/security)|–|The security page asks readers to report issues to contact@processin.mk. It identifies PROCES IN DOOEL in Skopje.<br>[Rezerv terms](https://rezerv.mk/en/terms)|
 
 ## Hall of Fame
 
