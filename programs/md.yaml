@@ -39,3 +39,73 @@
   source_name: AIavocat.md operator information
   rewards: []
   comment: The Moldovan service publishes instructions for confidential vulnerability reports.
+
+- name: Moldtelecom
+  url: https://www.moldtelecom.md
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.moldtelecom.md/ro/infractiune/
+  source: https://app.gov.md/companies/moldtelecom/
+  source_name: Moldtelecom company register entry
+  rewards: []
+  comment: The reporting page invites vulnerability and security incident reports and gives soc@moldtelecom.md. The register entry places SA Moldtelecom in Chișinău.
+
+- name: ASSI
+  url: https://assi.md
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://assi.md/en/legal/disclosure/
+  source: https://assi.md/en/contact/
+  source_name: ASSI contact page
+  rewards: [hall-of-fame]
+  comment: The Association of Students in Information Security at the Technical University of Moldova accepts reports at contact@assi.md and offers credit after a fix.
+
+- name: Invitro Diagnostics
+  url: https://www.invitro.md
+  platform: none
+  visibility: public
+  type: contact-only
+  program_url: https://www.invitro.md/.well-known/security.txt
+  security_txt: https://www.invitro.md/.well-known/security.txt
+  source: https://acreditare.md/register/lm-invitro-diagnostics-srl/
+  source_name: Moldovan accreditation register entry
+  rewards: []
+  comment: The contact file publishes security@invitro.md. The accreditation register identifies Invitro Diagnostics SRL in Chișinău.
+
+- name: NewsMaker
+  url: https://newsmaker.md
+  platform: none
+  visibility: public
+  type: contact-only
+  program_url: https://newsmaker.md/.well-known/security.txt
+  security_txt: https://newsmaker.md/.well-known/security.txt
+  source: https://newsmaker.md/ro/contacte
+  source_name: NewsMaker contacts and publisher
+  rewards: []
+  comment: The contact file publishes it@newsmaker.md. The contact page identifies SRL NEWS MAKER in Chișinău.
+
+- name: NeoComputer
+  url: https://neocomputer.md
+  platform: none
+  visibility: public
+  type: contact-only
+  program_url: https://neocomputer.md/.well-known/security.txt
+  security_txt: https://neocomputer.md/.well-known/security.txt
+  source: https://neocomputer.md/terms-conditions
+  source_name: NeoComputer terms and operator
+  rewards: []
+  comment: The contact file publishes ion@neocomputer.md. The terms identify NeoSuport Service S.R.L. in Chișinău.
+
+- name: WebSupport
+  url: https://websupport.md
+  platform: none
+  visibility: public
+  type: contact-only
+  program_url: https://websupport.md/.well-known/security.txt
+  security_txt: https://websupport.md/.well-known/security.txt
+  source: https://websupport.md/en/privacy-policy
+  source_name: WebSupport privacy policy and operator
+  rewards: []
+  comment: The contact file publishes security@websupport.md. The privacy policy identifies WebSupport SRL in Chișinău.
