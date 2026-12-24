@@ -18,7 +18,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**1268 named entries** in 55 countries · 1157 active · 260 bug bounties · 622 disclosure policies · 275 contact only · Last updated 2026-12-24
+**1278 named entries** in 55 countries · 1167 active · 262 bug bounties · 629 disclosure policies · 276 contact only · Last updated 2026-12-24
 
 ## Countries
 
@@ -34,7 +34,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇧🇾 [Belarus](countries/by.md) | – | 1 | 6 | 7 |
 | 🇧🇪 [Belgium](countries/be.md) | 36 | 28 | 3 | 67 |
 | 🇧🇦 [Bosnia and Herzegovina](countries/ba.md) | – | 3 | 3 | 6 |
-| 🇧🇬 [Bulgaria](countries/bg.md) | – | 4 | – | 4 |
+| 🇧🇬 [Bulgaria](countries/bg.md) | 2 | 11 | 1 | 14 |
 | 🇭🇷 [Croatia](countries/hr.md) | – | 8 | 3 | 11 |
 | 🇨🇾 [Cyprus](countries/cy.md) | 1 | 3 | – | 4 |
 | 🇨🇿 [Czechia](countries/cz.md) | 8 | 6 | 15 | 29 |
@@ -84,11 +84,11 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇻🇦 Vatican City | – | – | – | – |
 | 🇪🇺 [European Union institutions](countries/eu.md) | – | 4 | – | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 3 | 13 |
-| **Total** | **260** | **622** | **275** | **1157** |
+| **Total** | **262** | **629** | **276** | **1167** |
 
 ## Public bug bounties with cash rewards
 
-227 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
+229 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -235,6 +235,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[NASK](https://nask.pl)|🇵🇱 [Poland](countries/pl.md)|[Policy](https://hack.cert.pl/programs/nask-pib/nask/editions/2/)<br>[security.txt](https://nask.pl/.well-known/security.txt)|<span title="Money">💰</span>|Run in monthly editions on CERT Polska's hack.cert.pl platform. Rewards up to 20,000 PLN.<br>Launched Nov 2026|
 |[NBX](https://nbx.com)|🇳🇴 [Norway](countries/no.md)|[Open Bug Bounty](https://openbugbounty.org/bugbounty/nbxsec/)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Rewards are paid in bitcoin.<br>[NBX responsible disclosure policy](https://nbx.com/en/security)|
 |[NCSC-NL](https://www.ncsc.nl)|🇳🇱 [Netherlands](countries/nl.md)|[Policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd)<br>[security.txt](https://www.ncsc.nl/.well-known/security.txt)|<span title="Money">💰</span> <span title="Swag">👕</span> <span title="Hall of Fame">🏆</span>|Central CVD desk for central government; many ministries and agencies, e.g. DigiD, Logius, Defensie and Rijkswaterstaat, refer here. Rewards range from a T-shirt to a gift voucher.|
+|[Nemetschek Bulgaria](https://www.nemetschek.bg)|🇧🇬 [Bulgaria](countries/bg.md)|[Bugcrowd](https://bugcrowd.com/engagements/nemetschek)|<span title="Money">💰</span>|The public Bugcrowd engagement pays cash rewards. The privacy policy identifies the Bulgarian operator.<br>Launched 2020 · [Nemetschek Bulgaria privacy policy](https://www.nemetschek.bg/privacy-policy)|
 |[netplus.ch](https://www.netplus.ch)|🇨🇭 [Switzerland](countries/ch.md)|[Policy](https://app.gobugfree.com/public/engagements/netplus-ch-sa-org/netplus)<br>[security.txt](https://www.netplus.ch/.well-known/security.txt)|<span title="Money">💰</span>|Part of the SUISSEDIGITAL bug bounty programme on GObugfree, a Swiss platform.|
 |[Nexuzhealth](https://www.nexuzhealth.com)|🇧🇪 [Belgium](countries/be.md)|[Intigriti](https://www.intigriti.com/programs/nexuzhealth/nexuzhealth/detail)|<span title="Money">💰</span>|–|
 |[Nexuzhealth](https://www.nexuzhealth.com) - Web PACS|🇧🇪 [Belgium](countries/be.md)|[Intigriti](https://www.intigriti.com/programs/uz%20leuven/nexuzhealthwebpacs/detail)|<span title="Money">💰</span>|Run under the UZ Leuven account on Intigriti.|
@@ -284,6 +285,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Swiss Post](https://www.post.ch) - E-Voting|🇨🇭 [Switzerland](countries/ch.md)|[YesWeHack](https://yeswehack.com/programs/swiss-post-evoting)<br>[security.txt](https://www.post.ch/.well-known/security.txt)|<span title="Money">💰</span>|E-voting system programme.|
 |[Swisscom](https://www.swisscom.ch)|🇨🇭 [Switzerland](countries/ch.md)|[Policy](https://www.swisscom.ch/en/about/security/bug-bounty.html)<br>[security.txt](https://www.swisscom.ch/.well-known/security.txt)|<span title="Money">💰</span>|Also covers Swisscom subsidiaries such as local.ch and search.ch.|
 |[Sykora IT](https://www.sykorait.com)|🇨🇿 [Czechia](countries/cz.md)|[Bugcrowd](https://bugcrowd.com/engagements/sykora-it-market)|<span title="Money">💰</span>|Atlassian Marketplace app vendor.|
+|[tbi bank](https://tbibank.bg)|🇧🇬 [Bulgaria](countries/bg.md)|[Policy](https://tbibank.bg/bug-bounty-program)|<span title="Money">💰</span>|The bank publishes its own bug bounty programme.<br>[tbi bank contact page](https://tbibank.bg/kontakti)|
 |[Telenet](https://www.telenet.be)|🇧🇪 [Belgium](countries/be.md)|[Intigriti](https://www.intigriti.com/programs/telenet/telenetgroup/detail)|<span title="Money">💰</span>|Covers Telenet, BASE, Wyre and Tadaam. Policy PDF on telenet.be.|
 |[Telenor](https://www.telenor.com) - [Telenor Sweden](https://www.telenor.se)|🇸🇪 [Sweden](countries/se.md)|[YesWeHack](https://yeswehack.com/programs/telenor-sweden-public-bug-bounty-program)<br>[security.txt](https://www.telenor.se/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Scope includes Telenor, Bredbandsbolaget, Vimla and Ownit.|
 |[Thales](https://www.thalesgroup.com)|🇫🇷 [France](countries/fr.md)|[Bugcrowd](https://bugcrowd.com/engagements/imperva-mbb)<br>[security.txt](https://www.thalesgroup.com/.well-known/security.txt)|<span title="Money">💰</span>|Covers Thales cyber security products, incl. Imperva.|

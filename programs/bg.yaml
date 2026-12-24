@@ -5,10 +5,11 @@
   platform: none
   visibility: public
   type: rdp
-  status: unknown
   program_url: https://www.siteground.com/term/92.htm
-  rewards: []
-  comment: "The primary source was readable through web search, but the direct automated check was blocked."
+  rewards: [hall-of-fame]
+  source: https://www.siteground.com/llm-info
+  source_name: SiteGround company information
+  comment: "The responsible disclosure policy publishes responsible-disclosure@siteground.com and an Honor Roll for valid reports. The company information page places its headquarters in Sofia."
 
 - name: CyberGuardian Security
   url: https://www.cyberguardian.bg
@@ -48,3 +49,123 @@
   rewards: [hall-of-fame]
   comment: The Albanian-language policy offers public credit. The imprint identifies the Bulgarian company
     in Sofia.
+
+- name: FalcoSoft ITS
+  unit: Super Intelligence
+  url: https://siexpo.bg
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://siexpo.bg/en/security
+  security_txt: https://siexpo.bg/.well-known/security.txt
+  rewards: []
+  source: https://siexpo.bg/en/contact
+  source_name: Super Intelligence contact page
+  comment: The security page accepts reports at support@falcosoft.bg. The contact file expires on 2027-09-30.
+
+- name: Mag Vision
+  unit: DentaFlow
+  url: https://dentaflow.bg
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://dentaflow.bg/en/security
+  rewards: []
+  source: https://dentaflow.bg/en/terms
+  source_name: DentaFlow terms
+  comment: The security page explains how to report vulnerabilities. The terms identify the Bulgarian operator.
+
+- name: DNT Corporate Services
+  unit: SAFT1
+  url: https://saft1.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://saft1.com/en/vulnerability-disclosure
+  security_txt: https://saft1.com/.well-known/security.txt
+  rewards: [hall-of-fame]
+  source: https://saft1.com/en/contact
+  source_name: SAFT1 contact page
+  comment: The disclosure policy offers public credit. The contact file expires on 2027-08-31.
+
+- name: Archway Finance
+  url: https://archway.finance
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://archway.finance/security
+  security_txt: https://archway.finance/.well-known/security.txt
+  rewards: [hall-of-fame]
+  source: https://archway.finance/legal/regulatory-info
+  source_name: Archway regulatory information
+  comment: The disclosure policy offers public credit. The contact file expires on 2027-07-08.
+
+- name: Tech Art
+  unit: OfSec
+  url: https://ofsec.org
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://ofsec.org/en/vulnerability-disclosure
+  security_txt: https://ofsec.org/.well-known/security.txt
+  rewards: [hall-of-fame]
+  source: https://ofsec.org/en/company/
+  source_name: OfSec company page
+  comment: The disclosure policy offers public credit. The contact file expires on 2027-12-24 and its Policy field links the disclosure page.
+
+- name: Bulgarian Cyber Security Foundation
+  unit: CSF.BG
+  url: https://csf.bg
+  platform: none
+  visibility: public
+  type: contact-only
+  security_txt: https://csf.bg/.well-known/security.txt
+  rewards: []
+  source: https://csf.bg/za-nas
+  source_name: CSF.BG about page
+  comment: The contact file expires on 2027-08-03 and links the foundation's rules page.
+
+- name: Paypercut
+  url: https://paypercut.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://paypercut.com/security/vulnerability-disclosure-policy
+  security_txt: https://paypercut.com/.well-known/security.txt
+  rewards: [hall-of-fame]
+  source: https://paypercut.com/privacy-policy
+  source_name: Paypercut privacy policy
+  comment: The disclosure policy offers public credit. The contact file publishes security@paypercut.co and expires on 2029-08-19.
+
+- name: Nemetschek Bulgaria
+  url: https://www.nemetschek.bg
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/nemetschek
+  rewards: [money]
+  launched: 2020
+  source: https://www.nemetschek.bg/privacy-policy
+  source_name: Nemetschek Bulgaria privacy policy
+  comment: The public Bugcrowd engagement pays cash rewards. The privacy policy identifies the Bulgarian operator.
+
+- name: tbi bank
+  url: https://tbibank.bg
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://tbibank.bg/bug-bounty-program
+  rewards: [money]
+  source: https://tbibank.bg/kontakti
+  source_name: tbi bank contact page
+  comment: The bank publishes its own bug bounty programme.
+
+- name: University of Economics – Varna
+  url: https://ue-varna.bg
+  platform: none
+  visibility: public
+  type: bug-bounty
+  status: unknown
+  program_url: https://bugbounty.ue-varna.bg/?lang=en
+  rewards: [swag]
+  comment: The programme offers prizes such as a t-shirt, bottle and ceramic cup and publishes a report form. Direct automated requests return HTTP 403.
