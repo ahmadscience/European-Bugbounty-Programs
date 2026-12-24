@@ -38,3 +38,77 @@
   program_url: https://bookmap.am/security-policy
   rewards: [hall-of-fame]
   comment: The Armenian-language policy offers recognition with the reporter's permission.
+
+- name: AM-CERT
+  url: https://am-cert.am
+  platform: none
+  visibility: public
+  type: contact-only
+  program_url: https://am-cert.am/en/contact-details
+  source: https://am-cert.am/files/AM-CERT_RFC2350_EN.pdf
+  source_name: AM-CERT RFC 2350
+  rewards: []
+  comment: The national CERT accepts vulnerability reports under its RFC 2350 and publishes
+    cert@am-cert.am. The published security.txt is expired.
+
+- name: KERI.AM
+  url: https://keri.am
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://keri.am/en/security
+  security_txt: https://keri.am/.well-known/security.txt
+  source: https://keri.am/en/terms
+  source_name: Operator and registered address
+  rewards: []
+  comment: The security page invites reports to security@keri.am. The terms identify AREVIAN
+    TECHNOLOGIES LLC in Tsaghkadzor.
+
+- name: CarFix.am
+  url: https://carfix.am
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://carfix.am/security
+  source: https://worx.am/
+  source_name: Operator site and Yerevan address
+  rewards: []
+  comment: The Armenian-language policy invites reports to security@carfix.am. WORX Development
+    Company LLC operates the service from Yerevan.
+
+- name: AREVIA AI
+  url: https://areviaai.net
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://areviaai.net/en/trust
+  security_txt: https://areviaai.net/.well-known/security.txt
+  source: https://areviaai.net/en/contact
+  source_name: Yerevan office and legal details
+  rewards: []
+  comment: The trust centre invites reports to security@areviaai.net. The contact page identifies
+    AREVIA AI LLC in Yerevan.
+
+- name: CySec LLC
+  url: https://cysec.am
+  platform: none
+  visibility: public
+  type: contact-only
+  program_url: https://cysec.am/.well-known/security.txt
+  security_txt: https://cysec.am/.well-known/security.txt
+  source: https://cysec.am/en/pages/about.html
+  source_name: Company details and Yerevan office
+  rewards: []
+  comment: The contact file publishes info@cysec.am for the Yerevan company.
+
+- name: Prom-Test
+  url: https://promtest.am
+  platform: none
+  visibility: public
+  type: contact-only
+  program_url: https://promtest.am/.well-known/security.txt
+  security_txt: https://promtest.am/.well-known/security.txt
+  source: https://www.promtest.am/contact
+  source_name: Yerevan laboratory contacts
+  rewards: []
+  comment: The contact file publishes tech@promtest.am for the Yerevan laboratory network.
