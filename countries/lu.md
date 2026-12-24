@@ -4,9 +4,17 @@ Generated from [`programs/lu.yaml`](../programs/lu.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**4 named entries** · 4 active · 0 uncertain · 0 paused
+**14 named entries** · 14 active · 0 uncertain · 0 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
+
+## Public bug bounties
+
+Active programs with cash rewards · **1**
+
+|Organization|Reporting|Rewards|Notes and source|
+|---|---|---|---|
+|[Gcore](https://gcore.com)|[Policy](https://gcore.com/bug-bounty-program/)|<span title="Money">💰</span>|The self-hosted bug bounty pays cash rewards for valid reports.<br>[Gcore about page](https://gcore.com/about)|
 
 ## Disclosure policies
 
@@ -14,9 +22,16 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
+|[AcceLUX](https://accelux.ai)|[Policy](https://accelux.ai/security)<br>[security.txt](https://accelux.ai/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The disclosure policy offers public credit. The contact file expires on 2027-10-23.<br>[AcceLUX legal notice](https://accelux.ai/legal-notice)|
+|[Banque Transatlantique](https://www.banquetransatlantique.com) - [Banque Transatlantique Luxembourg](https://www.banquetransatlantique.lu)|[Policy](https://www.banquetransatlantique.lu/en/vulnerability-disclosure-policy.html)|–|The Luxembourg entity publishes its own vulnerability disclosure policy.<br>[Banque Transatlantique Luxembourg legal notices](https://www.banquetransatlantique.lu/en/legal-notices.html)|
 |[CIRCL](https://www.circl.lu)|[Policy](https://www.circl.lu/pub/coordinated-vulnerability-disclosure/)<br>[security.txt](https://www.circl.lu/.well-known/security.txt)|–|–|
+|[CTI Systems](https://www.ctisystems.com)|[Policy](https://www.ctisystems.com/documents/security/)<br>[security.txt](https://www.ctisystems.com/.well-known/security.txt)|–|The security page accepts reports at productsecurity@ctisystems.com. The contact file expires on 2028-01-05.<br>[CTI Systems contact page](https://www.ctisystems.com/contact/)|
 |[Emily Schmit Solutions](https://otem.lu) - Otem|[Policy](https://otem.lu/security/)<br>[security.txt](https://otem.lu/.well-known/security.txt)|–|The Luxembourg operator publishes coordinated reporting instructions and a canonical contact file.|
+|[Ferrero](https://www.ferrero.com)|[HackerOne](https://hackerone.com/ferrero)|<span title="Hall of Fame">🏆</span>|The public HackerOne VDP offers public thanks and no cash. The group Binding Corporate Rules place Ferrero International S.A. in Senningerberg, Luxembourg.<br>[Ferrero Binding Corporate Rules](https://www.ferrero.com/int/sites/ferrero_int/files/2026-09/ferrero-bcr-website-version.pdf)|
 |[GOVCERT.LU](https://govcert.lu)|[Policy](https://govcert.lu/report/)<br>[security.txt](https://govcert.lu/.well-known/security.txt)|–|[GOVCERT.LU responsible disclosure policy](https://govcert.lu/docs/POL226_Responsible_Disclosure_Policy_%28Public%29_4.0.pdf)|
+|[Luxembourg Institute of Science and Technology](https://www.list.lu)|[Policy](https://www.list.lu/vulnerability-and-disclosure)|–|The institute publishes its own vulnerability disclosure policy.|
+|[National Cybersecurity Competence Center](https://nc3.lu) - [MONARC](https://www.monarc.lu)|[Policy](https://www.monarc.lu/community/vulnerability-disclosure)|<span title="Hall of Fame">🏆</span>|The disclosure policy offers public credit for reports about MONARC.<br>[NC3 terms and conditions](https://nc3.lu/terms-and-conditions)|
+|[Proximus](https://www.proximus.be) - [Proximus Luxembourg](https://www.proximusnxt.lu)|[Policy](https://www.proximusnxt.lu/en/csirt)|–|The Luxembourg subsidiary publishes its own CSIRT reporting page alongside the group policy listed under Belgium.<br>[Proximus Luxembourg legal notice](https://www.proximusnxt.lu/en/legal)|
 
 ## Contact only
 
@@ -24,4 +39,14 @@ Only a reporting channel is documented, such as a `security.txt`.
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
+|[Cegecom](https://cegecom.lu)|[security.txt](https://cegecom.lu/.well-known/security.txt)|–|The contact file publishes security@eon.com and expires on 2028-03-31.<br>[Cegecom imprint](https://cegecom.lu/de/impressum)|
+|[Commission de Surveillance du Secteur Financier](https://www.cssf.lu)|[security.txt](https://www.cssf.lu/.well-known/security.txt)|–|The contact file publishes alert.itsecurity@cssf.lu and expires in 2030.<br>[CSSF contacts](https://www.cssf.lu/en/contacts)|
 |[POST Luxembourg](https://www.post.lu)|[security.txt](https://www.post.lu/.well-known/security.txt)|–|The published file directs security reports to the DEEP CSIRT.|
+
+## Hall of Fame
+
+These programs may credit researchers publicly. Terms vary.
+
+- [AcceLUX](https://accelux.ai/security)
+- [Ferrero](https://hackerone.com/ferrero)
+- [National Cybersecurity Competence Center / MONARC](https://www.monarc.lu/community/vulnerability-disclosure)

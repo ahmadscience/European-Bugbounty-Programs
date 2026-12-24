@@ -39,3 +39,119 @@
   security_txt: https://otem.lu/.well-known/security.txt
   rewards: []
   comment: The Luxembourg operator publishes coordinated reporting instructions and a canonical contact file.
+
+- name: Luxembourg Institute of Science and Technology
+  url: https://www.list.lu
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.list.lu/vulnerability-and-disclosure
+  rewards: []
+  comment: The institute publishes its own vulnerability disclosure policy.
+
+- name: CTI Systems
+  url: https://www.ctisystems.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.ctisystems.com/documents/security/
+  security_txt: https://www.ctisystems.com/.well-known/security.txt
+  rewards: []
+  source: https://www.ctisystems.com/contact/
+  source_name: CTI Systems contact page
+  comment: The security page accepts reports at productsecurity@ctisystems.com. The contact file expires on 2028-01-05.
+
+- name: AcceLUX
+  url: https://accelux.ai
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://accelux.ai/security
+  security_txt: https://accelux.ai/.well-known/security.txt
+  rewards: [hall-of-fame]
+  source: https://accelux.ai/legal-notice
+  source_name: AcceLUX legal notice
+  comment: The disclosure policy offers public credit. The contact file expires on 2027-10-23.
+
+- name: Gcore
+  url: https://gcore.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://gcore.com/bug-bounty-program/
+  rewards: [money]
+  source: https://gcore.com/about
+  source_name: Gcore about page
+  comment: The self-hosted bug bounty pays cash rewards for valid reports.
+
+- name: Proximus
+  unit: Proximus Luxembourg
+  url: https://www.proximus.be
+  unit_url: https://www.proximusnxt.lu
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.proximusnxt.lu/en/csirt
+  rewards: []
+  source: https://www.proximusnxt.lu/en/legal
+  source_name: Proximus Luxembourg legal notice
+  comment: The Luxembourg subsidiary publishes its own CSIRT reporting page alongside the group policy listed under Belgium.
+
+- name: Banque Transatlantique
+  unit: Banque Transatlantique Luxembourg
+  url: https://www.banquetransatlantique.com
+  unit_url: https://www.banquetransatlantique.lu
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.banquetransatlantique.lu/en/vulnerability-disclosure-policy.html
+  rewards: []
+  source: https://www.banquetransatlantique.lu/en/legal-notices.html
+  source_name: Banque Transatlantique Luxembourg legal notices
+  comment: The Luxembourg entity publishes its own vulnerability disclosure policy.
+
+- name: Commission de Surveillance du Secteur Financier
+  url: https://www.cssf.lu
+  platform: none
+  visibility: public
+  type: contact-only
+  security_txt: https://www.cssf.lu/.well-known/security.txt
+  rewards: []
+  source: https://www.cssf.lu/en/contacts
+  source_name: CSSF contacts
+  comment: The contact file publishes alert.itsecurity@cssf.lu and expires in 2030.
+
+- name: National Cybersecurity Competence Center
+  unit: MONARC
+  url: https://nc3.lu
+  unit_url: https://www.monarc.lu
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.monarc.lu/community/vulnerability-disclosure
+  rewards: [hall-of-fame]
+  source: https://nc3.lu/terms-and-conditions
+  source_name: NC3 terms and conditions
+  comment: The disclosure policy offers public credit for reports about MONARC.
+
+- name: Ferrero
+  url: https://www.ferrero.com
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://hackerone.com/ferrero
+  rewards: [hall-of-fame]
+  source: https://www.ferrero.com/int/sites/ferrero_int/files/2026-09/ferrero-bcr-website-version.pdf
+  source_name: Ferrero Binding Corporate Rules
+  comment: The public HackerOne VDP offers public thanks and no cash. The group Binding Corporate Rules place Ferrero International S.A. in Senningerberg, Luxembourg.
+
+- name: Cegecom
+  url: https://cegecom.lu
+  platform: none
+  visibility: public
+  type: contact-only
+  security_txt: https://cegecom.lu/.well-known/security.txt
+  rewards: []
+  source: https://cegecom.lu/de/impressum
+  source_name: Cegecom imprint
+  comment: The contact file publishes security@eon.com and expires on 2028-03-31.

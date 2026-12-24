@@ -18,7 +18,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**1335 named entries** in 55 countries · 1223 active · 279 bug bounties · 657 disclosure policies · 287 contact only · Last updated 2026-12-24
+**1345 named entries** in 55 countries · 1233 active · 280 bug bounties · 664 disclosure policies · 289 contact only · Last updated 2026-12-24
 
 ## Countries
 
@@ -59,7 +59,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇱🇻 [Latvia](countries/lv.md) | – | 32 | – | 32 |
 | 🇱🇮 [Liechtenstein](countries/li.md) | 3 | 2 | 3 | 8 |
 | 🇱🇹 [Lithuania](countries/lt.md) | 7 | 8 | 3 | 18 |
-| 🇱🇺 [Luxembourg](countries/lu.md) | – | 3 | 1 | 4 |
+| 🇱🇺 [Luxembourg](countries/lu.md) | 1 | 10 | 3 | 14 |
 | 🇲🇹 [Malta](countries/mt.md) | 1 | 6 | – | 7 |
 | 🇲🇩 [Moldova](countries/md.md) | – | 5 | 4 | 9 |
 | 🇲🇨 [Monaco](countries/mc.md) | – | – | 1 | 1 |
@@ -84,11 +84,11 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇻🇦 Vatican City | – | – | – | – |
 | 🇪🇺 [European Union institutions](countries/eu.md) | – | 4 | – | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 3 | 13 |
-| **Total** | **279** | **657** | **287** | **1223** |
+| **Total** | **280** | **664** | **289** | **1233** |
 
 ## Public bug bounties with cash rewards
 
-247 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
+248 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -194,6 +194,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Flutter Entertainment](https://www.flutter.com) - Flutter UK and Ireland|🇬🇧 [United Kingdom](countries/gb.md)|[HackerOne](https://hackerone.com/flutteruki)|<span title="Money">💰</span>|Covers UK and Ireland brands such as Betfair, Paddy Power and Sky Betting and Gaming.|
 |[Fluvius](https://www.fluvius.be)|🇧🇪 [Belgium](countries/be.md)|[Intigriti](https://www.intigriti.com/programs/fluvius/fluvius/detail)|<span title="Money">💰</span>|–|
 |[Freedom Holding Corp](https://freedomholdingcorp.com)|🇰🇿 [Kazakhstan](countries/kz.md)|[Tumar.One](https://tumar.one/programs/78)|<span title="Money">💰</span>|The Tumar.One programme pays up to 300,000 KZT and covers group brands including ftel.kz, bankffin.kz and ticketon.kz.<br>Launched 2026|
+|[Gcore](https://gcore.com)|🇱🇺 [Luxembourg](countries/lu.md)|[Policy](https://gcore.com/bug-bounty-program/)|<span title="Money">💰</span>|The self-hosted bug bounty pays cash rewards for valid reports.<br>[Gcore about page](https://gcore.com/about)|
 |[Gearset](https://gearset.com)|🇬🇧 [United Kingdom](countries/gb.md)|[Bugcrowd](https://bugcrowd.com/engagements/gearset-mbb)|<span title="Money">💰</span>|–|
 |[GG International Limited](https://ggpoker.com) - GGPoker|🇮🇲 [Isle of Man](countries/im.md)|[Policy](https://ggpoker.com/ggpoker-bug-bounty-program/)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|The self-hosted bug bounty pays USD 100 to USD 50,000 and offers public recognition. The terms identify the Douglas company.<br>[GG International Limited operator terms](https://ggpoker.com/terms-conditions/)|
 |[Gmina Władysławowo](https://wladyslawowo.pl)|🇵🇱 [Poland](countries/pl.md)|[Policy](https://hack.cert.pl/programs/cciod-wladyslawowo/gmina-wladyslawowo/editions/2/)|<span title="Money">💰</span>|Municipality program run by CCIOD Władysławowo in monthly editions on CERT Polska's hack.cert.pl platform.<br>Launched Nov 2026|
