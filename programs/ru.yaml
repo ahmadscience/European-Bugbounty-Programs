@@ -26,3 +26,233 @@
   program_url: https://selsup.ru/bug-bounty/
   rewards: [money]
   comment: The published policy describes monetary rewards, and the company lists a Moscow registered address.
+
+- name: Ozon
+  url: https://corp.ozon.ru
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/ozon
+  rewards: [money]
+  source: https://docs.ozon.ru/common/my-settings/bezopasnost/bugbounty/
+  source_name: Ozon bug bounty help page
+  comment: The public programme pays up to RUB 1,000,000. Ozon's help page lists Standoff 365 and BI.ZONE, and the operator is OOO Internet Resheniya in Moscow.
+
+- name: Wildberries
+  url: https://www.wildberries.ru
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/wildberries
+  rewards: [money]
+  source: https://digital.wildberries.ru/info/agreement
+  source_name: Wildberries operator agreement
+  comment: The public programme pays up to RUB 500,000. A separate NTE programme is also active. The agreement identifies OOO RVB in Podolsk.
+
+- name: Cloud.ru
+  url: https://cloud.ru
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/cloud_ru
+  rewards: [money]
+  source: https://cloud.ru/contacts
+  source_name: Cloud.ru contacts
+  comment: The public programme pays up to RUB 400,000. The contacts place OOO Cloud Technologies in Moscow.
+
+- name: Magnit
+  url: https://www.magnit.com
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/magnit
+  rewards: [money]
+  source: https://www.magnit.com/ru/contacts
+  source_name: Magnit contacts
+  comment: The public programme pays up to RUB 250,000. The contacts place PAO Magnit in Krasnodar.
+
+- name: hh.ru
+  url: https://hh.ru
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/hh
+  rewards: [money]
+  source: https://hh.ru/terms
+  source_name: hh.ru terms and operator
+  comment: The public programme pays up to RUB 500,000. The terms place OOO HeadHunter in Moscow.
+
+- name: Innostage
+  url: https://innostage-group.ru
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/innostage
+  rewards: [money]
+  source: https://innostage-group.ru/company/requisites
+  source_name: Innostage company details
+  comment: The platform lists a public monetary programme. The company details place OOO Innostage in Kazan.
+
+- name: Jet Infosystems
+  url: https://jet.su
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/jetinfosystems
+  rewards: [money]
+  source: https://jet.su/about
+  source_name: Jet Infosystems about page
+  comment: The public programme pays up to RUB 500,000. The about page identifies AO Infosystems Jet in Moscow.
+
+- name: ATI.SU
+  url: https://ati.su
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/ati_su
+  rewards: [money]
+  source: https://ati.su/policies/requisites
+  source_name: ATI.SU company details
+  comment: The public programme pays up to RUB 250,000. The company details place OOO ATI.SU in Saint Petersburg.
+
+- name: YooMoney
+  url: https://yoomoney.ru
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/yoomoney
+  rewards: [money]
+  comment: The public programme pays up to RUB 400,000 for the Moscow electronic money operator OOO NKO YooMoney.
+
+- name: BCS Bank
+  url: https://bcs-bank.ru
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/bcs-bank
+  rewards: [money]
+  source: https://bcs-bank.ru/about-requisites
+  source_name: BCS Bank company details
+  comment: The public programme pays up to RUB 250,000. The company details place AO BCS Bank in Moscow.
+
+- name: Avito
+  url: https://www.avito.ru
+  platform: bizone
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.bi.zone/companies/avito/main
+  rewards: [money]
+  source: https://www.avito.ru/legal/contacts
+  source_name: Avito legal contacts
+  comment: The public BI.ZONE programme pays up to RUB 1,000,000. The legal contacts place OOO KEH Ecommerce in Moscow.
+
+- name: Sberbank
+  url: https://sber.ru
+  platform: bizone
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.bi.zone/companies/sberbank-online/main
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/sberbank/group
+  source_name: Sber group programme list
+  comment: The public SberBank Online programme pays up to RUB 500,000. The group page lists nine public programmes for PAO Sberbank in Moscow.
+
+- name: Beget
+  url: https://beget.com
+  platform: bizone
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.bi.zone/companies/beget/main
+  rewards: [money]
+  source: https://beget.com/ru/details
+  source_name: Beget company details
+  comment: The public programme pays up to RUB 400,000. The company details place OOO Beget in Saint Petersburg.
+
+- name: TIMEWEB
+  url: https://timeweb.com
+  platform: bizone
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.bi.zone/companies/timeweb/main
+  rewards: [money]
+  source: https://timeweb.com/ru/contacts
+  source_name: TIMEWEB contacts
+  comment: The public programme pays up to RUB 500,000. The contacts place AO Timeweb in Saint Petersburg. A Standoff 365 listing also exists.
+
+- name: CloudPayments
+  url: https://cloudpayments.ru
+  platform: bizone
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.bi.zone/companies/cloudpayments/main
+  rewards: [money]
+  source: https://cloudpayments.ru/contacts
+  source_name: CloudPayments contacts
+  comment: The public programme pays up to RUB 600,000. The contacts place OOO CloudPayments in Moscow.
+
+- name: Ministry of Digital Development of Russia
+  url: https://digital.gov.ru
+  platform: bizone
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.bi.zone/companies/fgis-epgu/main
+  rewards: [money]
+  source: https://digital.gov.ru/activity/kiberbezopasnost/bagbaunti-minczifry
+  source_name: Ministry bug bounty page
+  comment: The Gosuslugi programme pays up to RUB 1,000,000 and covers 12 government systems on BI.ZONE and Standoff 365.
+
+- name: Kaspersky
+  url: https://www.kaspersky.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://support.kaspersky.com/vulnerability/report-a-vulnerability/12429
+  rewards: [money]
+  comment: The policy gives Vulnerability@kaspersky.com and links a paid Yogosha programme with rewards up to USD 100,000. The Moscow company states that its HackerOne page is not accepting reports.
+
+- name: RuDesktop
+  url: https://rudesktop.ru
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://rudesktop.ru/security/disclosure
+  security_txt: https://rudesktop.ru/.well-known/security.txt
+  source: https://rudesktop.ru/contacts/
+  source_name: RuDesktop contacts
+  rewards: []
+  comment: The policy gives security@rudesktop.ru, and the contacts place the company in Moscow.
+
+- name: Domodedovo Airport
+  url: https://dme.ru
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://dme.ru/security/disclosure-policy/
+  security_txt: https://dme.ru/.well-known/security.txt
+  source: https://business.dme.ru/company/group/daf
+  source_name: Domodedovo group information
+  rewards: [hall-of-fame]
+  comment: The policy gives security@dme.ru and optional public recognition by agreement. The group page places OOO Domodedovo International Airport in Moscow Oblast.
+
+- name: MTS Link
+  url: https://mts-link.ru
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.mts-link.ru/
+  rewards: [money]
+  source: https://mts-link.ru/contacts
+  source_name: MTS Link contacts
+  comment: The self-hosted programme pays RUB 5,000 to RUB 100,000. The contacts place OOO Webinar Technologies in Moscow.
+
+- name: TeamHero
+  url: https://teamhero.ru
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://teamhero.ru/vulnerability-disclosure-policy
+  security_txt: https://teamhero.ru/.well-known/security.txt
+  source: https://teamhero.ru/offer
+  source_name: TeamHero offer and operator
+  rewards: []
+  comment: The policy gives security@teamhero.ru and states that no paid bug bounty is run. The offer places OOO AI Labs in Moscow.
