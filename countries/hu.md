@@ -4,7 +4,7 @@ Generated from [`programs/hu.yaml`](../programs/hu.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**3 named entries** · 3 active · 0 uncertain · 0 paused
+**11 named entries** · 11 active · 0 uncertain · 0 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -14,6 +14,28 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
+|[Airmatic Kft.](https://airmatic.hu)|[Policy](https://airmatic.hu/security-vulnerability-reporting/)|–|The Kecskemét company publishes a dedicated vulnerability reporting form and response targets.|
+|[Avenir Facility Management Kft.](https://www.afm.hu)|[Policy](https://www.afm.hu/en/responsible-disclosure)<br>[security.txt](https://www.afm.hu/.well-known/security.txt)|–|The Budapest company accepts reports at security@afm.hu and states that it runs no public bug bounty.<br>[Avenir imprint](https://www.afm.hu/en/impresszum)|
 |[Hackrate](https://www.hckrt.com)|[Policy](https://www.hckrt.com/vdp)<br>[security.txt](https://hckrt.com/.well-known/security.txt)|–|Disclosure policy for Hackrate itself.|
+|[Imagináció Mérnökiroda Kft.](https://www.imagmernok.hu)|[Policy](https://www.imagmernok.hu/biztonsag)<br>[security.txt](https://www.imagmernok.hu/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The Székesfehérvár company accepts reports at security@imagmernok.hu and offers optional public credit.<br>[Imagináció company page](https://www.imagmernok.hu/cegunkrol)|
+|[Makay Kiberbiztonsági Kft.](https://makay.net)|[Policy](https://makay.net/vdp-vulnerability-disclosure-policy)|–|The Budapest company accepts anonymous vulnerability reports at info@makay.net.<br>[Makay about page](https://makay.net/rolunk)|
 |[RSOE](https://www.rsoe.hu)|[Policy](https://www.rsoe.hu/serulekenyseg)|–|The Hungarian association publishes a form specifically for reporting vulnerabilities.|
+|[SkyLine-Computer Informatikai és Fejlesztési Kft.](https://skylc.hu)|[Policy](https://skylc.hu/serulekenyseg-bejelentes/)<br>[security.txt](https://skylc.hu/.well-known/security.txt)|–|The Kecskemét company accepts reports at info@skylc.hu and publishes a disclosure policy.<br>[SkyLine-Computer imprint](https://skylc.hu/impresszum/)|
+|[TeleCetli Kft.](https://gridex.ai) - [QuoteForge](https://gridex.ai/quoteforge/en)|[Policy](https://gridex.ai/quoteforge/en/legal/vulnerability-disclosure)|<span title="Hall of Fame">🏆</span>|The Pécs company accepts reports at security@gridex.ai and offers a Security Hall of Fame. No cash bounty is offered.<br>[QuoteForge privacy notice and operator](https://gridex.ai/quoteforge/hu/legal/privacy)|
+|[TOPiN-HUB Kft.](https://topin.cloud)|[Policy](https://topin.cloud/legal/TOPiN_Responsible_Disclosure_Policy_v1.pdf)|–|The policy gives responsible disclosure instructions and states that the Csomád company runs no formal bug bounty.<br>[TOPiN-Cloud terms and operator](https://topin.cloud/legal/TOPiN-Cloud_ASZF_v2.pdf)|
 |[Verde Holding](https://bizonylat.hu/en) - Bizonylat|[Policy](https://bizonylat.hu/en/security)|–|–|
+
+## Contact only
+
+Only a reporting channel is documented, such as a `security.txt`.
+
+|Organization|Reporting|Rewards|Notes and source|
+|---|---|---|---|
+|[National Cyber Security Institute](https://nki.gov.hu)|[Contact](https://nki.gov.hu/intezet/tartalom/incidens-bejelentes/)|–|The national cyber security institute invites incident and vulnerability reports through its published intake forms.|
+
+## Hall of Fame
+
+These programs may credit researchers publicly. Terms vary.
+
+- [Imagináció Mérnökiroda Kft.](https://www.imagmernok.hu/biztonsag)
+- [TeleCetli Kft. / QuoteForge](https://gridex.ai/quoteforge/en/legal/vulnerability-disclosure)

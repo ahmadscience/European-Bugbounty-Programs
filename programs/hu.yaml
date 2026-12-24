@@ -27,3 +27,92 @@
   program_url: https://www.rsoe.hu/serulekenyseg
   rewards: []
   comment: The Hungarian association publishes a form specifically for reporting vulnerabilities.
+
+- name: Airmatic Kft.
+  url: https://airmatic.hu
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://airmatic.hu/security-vulnerability-reporting/
+  rewards: []
+  comment: The Kecskemét company publishes a dedicated vulnerability reporting form and response targets.
+
+- name: Makay Kiberbiztonsági Kft.
+  url: https://makay.net
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://makay.net/vdp-vulnerability-disclosure-policy
+  source: https://makay.net/rolunk
+  source_name: Makay about page
+  rewards: []
+  comment: The Budapest company accepts anonymous vulnerability reports at info@makay.net.
+
+- name: TOPiN-HUB Kft.
+  url: https://topin.cloud
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://topin.cloud/legal/TOPiN_Responsible_Disclosure_Policy_v1.pdf
+  source: https://topin.cloud/legal/TOPiN-Cloud_ASZF_v2.pdf
+  source_name: TOPiN-Cloud terms and operator
+  rewards: []
+  comment: The policy gives responsible disclosure instructions and states that the Csomád company runs no formal bug bounty.
+
+- name: Imagináció Mérnökiroda Kft.
+  url: https://www.imagmernok.hu
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.imagmernok.hu/biztonsag
+  security_txt: https://www.imagmernok.hu/.well-known/security.txt
+  source: https://www.imagmernok.hu/cegunkrol
+  source_name: Imagináció company page
+  rewards: [hall-of-fame]
+  comment: The Székesfehérvár company accepts reports at security@imagmernok.hu and offers optional public credit.
+
+- name: Avenir Facility Management Kft.
+  url: https://www.afm.hu
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.afm.hu/en/responsible-disclosure
+  security_txt: https://www.afm.hu/.well-known/security.txt
+  source: https://www.afm.hu/en/impresszum
+  source_name: Avenir imprint
+  rewards: []
+  comment: The Budapest company accepts reports at security@afm.hu and states that it runs no public bug bounty.
+
+- name: SkyLine-Computer Informatikai és Fejlesztési Kft.
+  url: https://skylc.hu
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://skylc.hu/serulekenyseg-bejelentes/
+  security_txt: https://skylc.hu/.well-known/security.txt
+  source: https://skylc.hu/impresszum/
+  source_name: SkyLine-Computer imprint
+  rewards: []
+  comment: The Kecskemét company accepts reports at info@skylc.hu and publishes a disclosure policy.
+
+- name: TeleCetli Kft.
+  unit: QuoteForge
+  url: https://gridex.ai
+  unit_url: https://gridex.ai/quoteforge/en
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://gridex.ai/quoteforge/en/legal/vulnerability-disclosure
+  source: https://gridex.ai/quoteforge/hu/legal/privacy
+  source_name: QuoteForge privacy notice and operator
+  rewards: [hall-of-fame]
+  comment: The Pécs company accepts reports at security@gridex.ai and offers a Security Hall of Fame. No cash bounty is offered.
+
+- name: National Cyber Security Institute
+  url: https://nki.gov.hu
+  platform: none
+  visibility: public
+  type: contact-only
+  program_url: https://nki.gov.hu/intezet/tartalom/incidens-bejelentes/
+  rewards: []
+  comment: The national cyber security institute invites incident and vulnerability reports through its published intake forms.
