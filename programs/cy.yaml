@@ -14,7 +14,7 @@
   platform: none
   visibility: public
   type: rdp
-  program_url: https://www.trading.com/eu/media/56_V1_20240703090610.pdf
+  program_url: https://www.trading.com/eu/media/56_V2_20260623120838.pdf
   rewards: []
   comment: The policy covers the Cyprus-registered EU operator.
 
@@ -37,3 +37,149 @@
   rewards: []
   comment: The Greek policy directs security reports to the contact form. The company identifies its Limassol
     office.
+
+- name: ACK3
+  url: https://ack3.ai
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://ack3.ai/security/
+  security_txt: https://ack3.ai/.well-known/security.txt
+  rewards: []
+  launched: 2026-12
+  source: https://ack3.ai/legal
+  source_name: ACK3 legal page
+  comment: The disclosure policy accepts reports at security@ack3.ai. The contact file expires on 2027-11-30.
+
+- name: Monitoreal
+  url: https://monitoreal.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://monitoreal.com/security/
+  security_txt: https://monitoreal.com/.well-known/security.txt
+  rewards: [hall-of-fame]
+  source: https://monitoreal.com/terms-conditions/
+  source_name: Monitoreal terms and conditions
+  comment: The disclosure policy offers public credit. The contact file expires on 2027-10-21.
+
+- name: AMYNA
+  url: https://amyna.cy
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://amyna.cy/disclosure
+  rewards: []
+  source: https://amyna.cy/
+  source_name: AMYNA website
+  comment: The Cyprus operator publishes a responsible disclosure page.
+
+- name: Cloud Shelter
+  url: https://www.cloud-shelter.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.cloud-shelter.com/security/vulnerability-disclosure
+  security_txt: https://www.cloud-shelter.com/.well-known/security.txt
+  rewards: [hall-of-fame]
+  comment: The policy offers credit in fix notes and states that there is no paid bounty. It identifies C.S. Cloud-Shelter Limited in Limassol, and the contact file expires on 2027-10-31.
+
+- name: Varinomics
+  url: https://varinomics.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://varinomics.com/security/
+  security_txt: https://varinomics.com/.well-known/security.txt
+  rewards: []
+  source: https://varinomics.com/
+  source_name: Varinomics website
+  comment: The security page accepts reports. The contact file publishes info@varinomics.com and expires on 2027-03-18.
+
+- name: "A & C Christofi Ltd"
+  url: https://acccyp.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://acccyp.com/vulnerability-disclosure-policy-checked/
+  rewards: [hall-of-fame]
+  source: https://acccyp.com/terms-and-conditions/
+  source_name: A & C Christofi terms and conditions
+  comment: The policy offers public credit. The terms identify the Cyprus operator.
+
+- name: RevealTrace
+  url: https://revealtrace.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://revealtrace.com/security
+  security_txt: https://revealtrace.com/.well-known/security.txt
+  rewards: []
+  source: https://revealtrace.com/terms
+  source_name: RevealTrace terms
+  comment: The policy accepts reports. The contact file publishes support@revealtrace.com and expires on 2027-10-26. The terms identify FOLIATRIX LTD.
+
+- name: Key to Trading
+  url: https://keytotrading.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://keytotrading.com/wp-content/uploads/2025/01/Vulnerability-Disclosure-Policy.pdf
+  rewards: []
+  source: https://keytotrading.com/
+  source_name: Key to Trading website
+  comment: The policy PDF sets out the disclosure process for Kleis EU Ltd.
+
+- name: Quadcode
+  url: https://quadcode.com
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://www.intigriti.com/programs/quadcode/qcvdp/detail
+  rewards: []
+  comment: The Intigriti VDP covers QCL QUAD CODE CY LIMITED.
+
+- name: Site.pro
+  url: https://site.pro
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://site.pro/bounty/
+  rewards: [money]
+  comment: The bounty page pays for verified reports. It identifies Site.pro Ltd in Limassol.
+
+- name: CS.MONEY
+  url: https://cs.money
+  platform: hackerone
+  visibility: public
+  type: bug-bounty
+  program_url: https://hackerone.com/cs_money
+  rewards: [money]
+  launched: 2020-09
+  security_txt: https://cs.money/.well-known/security.txt
+  source: https://cs.money/tos
+  source_name: CS.MONEY terms of service
+  comment: The public HackerOne programme pays cash rewards. The contact file expires on 2027-03-01.
+
+- name: Exness
+  url: https://www.exness.com
+  platform: hackerone
+  visibility: public
+  type: bug-bounty
+  program_url: https://hackerone.com/exness
+  rewards: [money]
+  launched: 2022-03
+  source: https://www.exness.org/governance
+  source_name: Exness governance page
+  comment: The public HackerOne programme pays cash rewards.
+
+- name: Capital.com
+  url: https://capital.com
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  program_url: https://app.intigriti.com/programs/capitalcom/capitalcom/detail
+  rewards: [money]
+  source: https://capital.com/en-eu/about-us/investor-relations
+  source_name: Capital.com investor relations
+  comment: The public Intigriti programme pays cash rewards.

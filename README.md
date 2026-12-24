@@ -18,7 +18,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**1278 named entries** in 55 countries · 1167 active · 262 bug bounties · 629 disclosure policies · 276 contact only · Last updated 2026-12-24
+**1291 named entries** in 55 countries · 1180 active · 266 bug bounties · 638 disclosure policies · 276 contact only · Last updated 2026-12-24
 
 ## Countries
 
@@ -36,7 +36,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇧🇦 [Bosnia and Herzegovina](countries/ba.md) | – | 3 | 3 | 6 |
 | 🇧🇬 [Bulgaria](countries/bg.md) | 2 | 11 | 1 | 14 |
 | 🇭🇷 [Croatia](countries/hr.md) | – | 8 | 3 | 11 |
-| 🇨🇾 [Cyprus](countries/cy.md) | 1 | 3 | – | 4 |
+| 🇨🇾 [Cyprus](countries/cy.md) | 5 | 12 | – | 17 |
 | 🇨🇿 [Czechia](countries/cz.md) | 8 | 6 | 15 | 29 |
 | 🇩🇰 [Denmark](countries/dk.md) | – | 11 | 16 | 27 |
 | 🇪🇪 [Estonia](countries/ee.md) | 1 | 7 | – | 8 |
@@ -84,11 +84,11 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇻🇦 Vatican City | – | – | – | – |
 | 🇪🇺 [European Union institutions](countries/eu.md) | – | 4 | – | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 3 | 13 |
-| **Total** | **262** | **629** | **276** | **1167** |
+| **Total** | **266** | **638** | **276** | **1180** |
 
 ## Public bug bounties with cash rewards
 
-229 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
+233 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -136,6 +136,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[BrizoIT](https://brizoit.com)|🇺🇦 [Ukraine](countries/ua.md)|[Bugcrowd](https://bugcrowd.com/engagements/brizoit)|<span title="Money">💰</span>|Covers its Atlassian Marketplace apps. The company lists an office in Lviv.|
 |[Canon](https://global.canon) - [Axis Communications](https://www.axis.com)|🇸🇪 [Sweden](countries/se.md)|[Bugcrowd](https://bugcrowd.com/engagements/axis-os-public)<br>[security.txt](https://www.axis.com/.well-known/security.txt)|<span title="Money">💰</span>|Covers AXIS OS-based products.|
 |[Canva](https://www.canva.com) - [Flourish](https://flourish.studio)|🇬🇧 [United Kingdom](countries/gb.md)|[Bugcrowd](https://bugcrowd.com/engagements/flourish)|<span title="Money">💰</span>|Flourish is a London-based data visualisation company owned by Canva.|
+|[Capital.com](https://capital.com)|🇨🇾 [Cyprus](countries/cy.md)|[Intigriti](https://app.intigriti.com/programs/capitalcom/capitalcom/detail)|<span title="Money">💰</span>|The public Intigriti programme pays cash rewards.<br>[Capital.com investor relations](https://capital.com/en-eu/about-us/investor-relations)|
 |[Cappsule](https://cappsule.io)|🇨🇭 [Switzerland](countries/ch.md)|[Bugcrowd](https://bugcrowd.com/engagements/cappsule-sarl)|<span title="Money">💰</span>|Atlassian Marketplace partner programme.|
 |[Centralny Ośrodek Informatyki](https://www.gov.pl/web/coi) - [Portal gov.pl](https://www.gov.pl)|🇵🇱 [Poland](countries/pl.md)|[Policy](https://hack.cert.pl/programs/centralny-osrodek-informatyki/portal-www-gov-pl/editions/1/)|<span title="Money">💰</span>|Run in monthly editions on CERT Polska's hack.cert.pl platform. Rewards up to 20,000 PLN.<br>Launched Nov 2026|
 |[CERT Polska](https://cert.pl)|🇵🇱 [Poland](countries/pl.md)|[Policy](https://hack.cert.pl/programs/cert-polska/bug-bounty-cert-polska/editions/2/)<br>[security.txt](https://cert.pl/.well-known/security.txt)|<span title="Money">💰</span>|Run in monthly editions on CERT Polska's own hack.cert.pl platform, which also hosts programs of other public bodies. Rewards up to 20,000 PLN.<br>Launched Nov 2026|
@@ -147,6 +148,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Collibra](https://www.collibra.com)|🇧🇪 [Belgium](countries/be.md)|[Policy](https://www.collibra.com/legal/documents/collibra-bug-bounty-program-rules)<br>[security.txt](https://www.collibra.com/.well-known/security.txt)|<span title="Money">💰</span>|Rewards of 10 to 500 USD per vulnerability.|
 |[Colruyt Group](https://www.colruytgroup.com)|🇧🇪 [Belgium](countries/be.md)|[Intigriti](https://www.intigriti.com/programs/colruyt/colruytgroupidcheck/detail)|<span title="Money">💰</span>|–|
 |[Comcast](https://corporate.comcast.com) - [Sky UK and Ireland](https://www.sky.com)|🇬🇧 [United Kingdom](countries/gb.md)|[Bugcrowd](https://bugcrowd.com/engagements/sky-plc-mbb-og)|<span title="Money">💰</span>|Named a VDP, but Bugcrowd lists rewards of up to 1000.|
+|[CS.MONEY](https://cs.money)|🇨🇾 [Cyprus](countries/cy.md)|[HackerOne](https://hackerone.com/cs_money)<br>[security.txt](https://cs.money/.well-known/security.txt)|<span title="Money">💰</span>|The public HackerOne programme pays cash rewards. The contact file expires on 2027-03-01.<br>Launched Sep 2020 · [CS.MONEY terms of service](https://cs.money/tos)|
 |[CYBORA](https://cybora.tech)|🇱🇹 [Lithuania](countries/lt.md)|[Policy](https://cybora.tech/resources/bug-bounty-program)<br>[security.txt](https://cybora.tech/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|The UAB CYBORA programme in Vilnius pays EUR 10 to EUR 1,000 by severity and offers optional public recognition.<br>[CYBORA contacts](https://cybora.tech/contacts)|
 |[Dassault Systèmes](https://www.3ds.com) - [3DS Outscale](https://www.outscale.com)|🇫🇷 [France](countries/fr.md)|[YesWeHack](https://yeswehack.com/programs/outscale)|<span title="Money">💰</span>|–|
 |[DataDome](https://datadome.co)|🇫🇷 [France](countries/fr.md)|[YesWeHack](https://yeswehack.com/programs/datadome-bug-bounty)|<span title="Money">💰</span>|A separate public Bot Bounty program on YesWeHack rewards bypasses of the bot protection.|
@@ -177,6 +179,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[EURid](https://eurid.eu)|🇧🇪 [Belgium](countries/be.md)|[Intigriti](https://www.intigriti.com/programs/eurid/eurid/detail)|<span title="Money">💰</span>|Registry of the .eu domain, a Belgian non-profit based in Diegem. Its own site blocked automated checks.|
 |[Euronodes](https://euronodes.com)|🇨🇾 [Cyprus](countries/cy.md)|[Policy](https://kb.euronodes.com/bounties/security-bounty/)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|The policy identifies the Limassol operator.|
 |[Excentia](https://www.excentia.es)|🇪🇸 [Spain](countries/es.md)|[Bugcrowd](https://bugcrowd.com/engagements/excentia)|<span title="Money">💰</span>|Atlassian Marketplace bug bounty covering its Jira apps.|
+|[Exness](https://www.exness.com)|🇨🇾 [Cyprus](countries/cy.md)|[HackerOne](https://hackerone.com/exness)|<span title="Money">💰</span>|The public HackerOne programme pays cash rewards.<br>Launched Mar 2022 · [Exness governance page](https://www.exness.org/governance)|
 |[Exoscale](https://www.exoscale.com)|🇨🇭 [Switzerland](countries/ch.md)|[Intigriti](https://www.intigriti.com/programs/exoscale/excoscalebugbounty/detail)<br>[security.txt](https://www.exoscale.com/.well-known/security.txt)|<span title="Money">💰</span>|Part of A1 Digital.|
 |[FDJ United](https://www.fdjunited.com)|🇫🇷 [France](countries/fr.md)|[YesWeHack](https://yeswehack.com/programs/fdj-united-online-betting-gaming-bug-bounty-program)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|The public programme covers the Online Betting and Gaming business, the former Kindred Group, including Unibet, Maria Casino, Vlad Cazino and 32Red. The legal notice gives Française des Jeux in Boulogne-Billancourt.<br>[FDJ United legal notice](https://www.fdjunited.com/legal-notice/)|
 |[fidentity](https://fidentity.ch)|🇨🇭 [Switzerland](countries/ch.md)|[Policy](https://app.gobugfree.com/public/engagements/fidentity-org/fidentity)<br>[security.txt](https://www.fidentity.ch/.well-known/security.txt)|<span title="Money">💰</span>|Hosted on GObugfree, a Swiss bug bounty platform.|
@@ -267,6 +270,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Securitas](https://www.securitas.com)|🇸🇪 [Sweden](countries/se.md)|[Policy](https://www.securitas.com/sv/om-oss/ansvarsfull-redovisning/)|<span title="Money">💰</span>|Responsible disclosure program whose terms provide for possible rewards.|
 |[SelSup](https://selsup.ru)|🇷🇺 [Russia](countries/ru.md)|[Policy](https://selsup.ru/bug-bounty/)|<span title="Money">💰</span>|The published policy describes monetary rewards, and the company lists a Moscow registered address.|
 |[Seznam.cz](https://www.seznam.cz)|🇨🇿 [Czechia](countries/cz.md)|[Policy](https://www.seznam.cz/.well-known/security-policy.html)<br>[security.txt](https://seznam.cz/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Rewards for high or critical issues. The hall of fame lists rewards paid in CZK.|
+|[Site.pro](https://site.pro)|🇨🇾 [Cyprus](countries/cy.md)|[Policy](https://site.pro/bounty/)|<span title="Money">💰</span>|The bounty page pays for verified reports. It identifies Site.pro Ltd in Limassol.|
 |[SIX Group](https://www.six-group.com)|🇨🇭 [Switzerland](countries/ch.md)|[HackerOne](https://hackerone.com/six-group)|<span title="Money">💰</span>|security.txt expired on 2025-12-31.|
 |[Skroutz](https://www.skroutz.gr)|🇬🇷 [Greece](countries/gr.md)|[Bugcrowd](https://bugcrowd.com/engagements/skroutz)|<span title="Money">💰</span>|Public managed Bugcrowd bounty for Skroutz S.A. in Athens. The main site returns HTTP 403 to automated requests.<br>Launched Jan 2022 · [Skroutz corporate site](https://corporate.skroutz.gr/en)|
 |[Smart Guess](https://smartguess.is)|🇮🇸 [Iceland](countries/is.md)|[Bugcrowd](https://bugcrowd.com/engagements/envision-ehf)|<span title="Money">💰</span>|Atlassian Marketplace bug bounty covering its Jira apps. The company's security policy says all its apps have been enrolled since 2022.<br>Launched Dec 2022|

@@ -4,17 +4,21 @@ Generated from [`programs/cy.yaml`](../programs/cy.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**4 named entries** · 4 active · 0 uncertain · 0 paused
+**17 named entries** · 17 active · 0 uncertain · 0 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
 ## Public bug bounties
 
-Active programs with cash rewards · **1**
+Active programs with cash rewards · **5**
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
+|[Capital.com](https://capital.com)|[Intigriti](https://app.intigriti.com/programs/capitalcom/capitalcom/detail)|<span title="Money">💰</span>|The public Intigriti programme pays cash rewards.<br>[Capital.com investor relations](https://capital.com/en-eu/about-us/investor-relations)|
+|[CS.MONEY](https://cs.money)|[HackerOne](https://hackerone.com/cs_money)<br>[security.txt](https://cs.money/.well-known/security.txt)|<span title="Money">💰</span>|The public HackerOne programme pays cash rewards. The contact file expires on 2027-03-01.<br>Launched Sep 2020 · [CS.MONEY terms of service](https://cs.money/tos)|
 |[Euronodes](https://euronodes.com)|[Policy](https://kb.euronodes.com/bounties/security-bounty/)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|The policy identifies the Limassol operator.|
+|[Exness](https://www.exness.com)|[HackerOne](https://hackerone.com/exness)|<span title="Money">💰</span>|The public HackerOne programme pays cash rewards.<br>Launched Mar 2022 · [Exness governance page](https://www.exness.org/governance)|
+|[Site.pro](https://site.pro)|[Policy](https://site.pro/bounty/)|<span title="Money">💰</span>|The bounty page pays for verified reports. It identifies Site.pro Ltd in Limassol.|
 
 ## Disclosure policies
 
@@ -22,12 +26,24 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
+|[A & C Christofi Ltd](https://acccyp.com)|[Policy](https://acccyp.com/vulnerability-disclosure-policy-checked/)|<span title="Hall of Fame">🏆</span>|The policy offers public credit. The terms identify the Cyprus operator.<br>[A & C Christofi terms and conditions](https://acccyp.com/terms-and-conditions/)|
+|[ACK3](https://ack3.ai)|[Policy](https://ack3.ai/security/)<br>[security.txt](https://ack3.ai/.well-known/security.txt)|–|The disclosure policy accepts reports at security@ack3.ai. The contact file expires on 2027-11-30.<br>Launched Dec 2026 · [ACK3 legal page](https://ack3.ai/legal)|
+|[AMYNA](https://amyna.cy)|[Policy](https://amyna.cy/disclosure)|–|The Cyprus operator publishes a responsible disclosure page.<br>[AMYNA website](https://amyna.cy/)|
+|[Cloud Shelter](https://www.cloud-shelter.com)|[Policy](https://www.cloud-shelter.com/security/vulnerability-disclosure)<br>[security.txt](https://www.cloud-shelter.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The policy offers credit in fix notes and states that there is no paid bounty. It identifies C.S. Cloud-Shelter Limited in Limassol, and the contact file expires on 2027-10-31.|
 |[Cyprus Connect](https://cyprusconnect.net)|[Policy](https://cyprusconnect.net/legal/vulnerability-disclosure)<br>[security.txt](https://cyprusconnect.net/.well-known/security.txt)|–|–|
 |[InHome Development](https://estateradar.cy) - EstateRadar|[Policy](https://estateradar.cy/el/legal/security)|–|The Greek policy directs security reports to the contact form. The company identifies its Limassol office.|
-|[Trading.com Markets EU](https://www.trading.com/eu/)|[Policy](https://www.trading.com/eu/media/56_V1_20240703090610.pdf)|–|The policy covers the Cyprus-registered EU operator.|
+|[Key to Trading](https://keytotrading.com)|[Policy](https://keytotrading.com/wp-content/uploads/2025/01/Vulnerability-Disclosure-Policy.pdf)|–|The policy PDF sets out the disclosure process for Kleis EU Ltd.<br>[Key to Trading website](https://keytotrading.com/)|
+|[Monitoreal](https://monitoreal.com)|[Policy](https://monitoreal.com/security/)<br>[security.txt](https://monitoreal.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The disclosure policy offers public credit. The contact file expires on 2027-10-21.<br>[Monitoreal terms and conditions](https://monitoreal.com/terms-conditions/)|
+|[Quadcode](https://quadcode.com)|[Intigriti](https://www.intigriti.com/programs/quadcode/qcvdp/detail)|–|The Intigriti VDP covers QCL QUAD CODE CY LIMITED.|
+|[RevealTrace](https://revealtrace.com)|[Policy](https://revealtrace.com/security)<br>[security.txt](https://revealtrace.com/.well-known/security.txt)|–|The policy accepts reports. The contact file publishes support@revealtrace.com and expires on 2027-10-26. The terms identify FOLIATRIX LTD.<br>[RevealTrace terms](https://revealtrace.com/terms)|
+|[Trading.com Markets EU](https://www.trading.com/eu/)|[Policy](https://www.trading.com/eu/media/56_V2_20260623120838.pdf)|–|The policy covers the Cyprus-registered EU operator.|
+|[Varinomics](https://varinomics.com)|[Policy](https://varinomics.com/security/)<br>[security.txt](https://varinomics.com/.well-known/security.txt)|–|The security page accepts reports. The contact file publishes info@varinomics.com and expires on 2027-03-18.<br>[Varinomics website](https://varinomics.com/)|
 
 ## Hall of Fame
 
 These programs may credit researchers publicly. Terms vary.
 
+- [A & C Christofi Ltd](https://acccyp.com/vulnerability-disclosure-policy-checked/)
+- [Cloud Shelter](https://www.cloud-shelter.com/security/vulnerability-disclosure)
 - [Euronodes](https://kb.euronodes.com/bounties/security-bounty/)
+- [Monitoreal](https://monitoreal.com/security/)
