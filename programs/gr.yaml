@@ -37,3 +37,146 @@
   rewards: []
   comment: The policy publishes a dedicated reporting address. The legal notice identifies the operator in
     Keratea.
+
+- name: Skroutz
+  url: https://www.skroutz.gr
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/skroutz
+  rewards: [money]
+  launched: 2022-01
+  comment: Public managed Bugcrowd bounty for Skroutz S.A. in Athens. The main site returns HTTP
+    403 to automated requests.
+
+- name: Aegean Airlines
+  url: https://en.aegeanair.com
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://hackerone.com/aegean_airlines_vdp
+  rewards: [hall-of-fame]
+  launched: 2026-10
+  source: https://en.aegeanair.com/imprint
+  source_name: Aegean Airlines imprint
+  comment: The public HackerOne vulnerability disclosure programme offers public thanks and no
+    cash rewards.
+
+- name: Elvictor Group
+  unit: Elvictor Group Hellas
+  url: https://www.elvictorgroup.com
+  unit_url: https://www.elvictor.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.elvictor.com/site/legal/security.html
+  source: https://www.elvictor.com/site/legal/legal-notice.html
+  source_name: Elvictor legal notice
+  rewards: [hall-of-fame]
+  comment: The Greek subsidiary is the operational headquarters and accepts reports at security@elvictorgroup.com.
+    Public credit requires consent.
+
+- name: AegisCyber
+  url: https://aegiscyber.gr
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://aegiscyber.gr/en/security
+  security_txt: https://aegiscyber.gr/.well-known/security.txt
+  source: https://aegiscyber.gr/en/about
+  source_name: AegisCyber about page
+  rewards: []
+  comment: The Heraklion and Athens company publishes a responsible disclosure channel at security@aegiscyber.gr.
+
+- name: Novus Digital
+  unit: Kiros
+  url: https://novusdigital.gr
+  unit_url: https://kiros.gr
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://kiros.gr/security/
+  source: https://novusdigital.gr/en/terms/
+  source_name: Novus Digital registered seat
+  rewards: []
+  comment: The policy invites reports to contact@kiros.gr. The terms identify NOVUS DIGITAL
+    Single Member P.C. in Volos.
+
+- name: Rythmisis
+  url: https://rythmisis.gr
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://rythmisis.gr/%CF%80%CE%BF%CE%BB%CE%B9%CF%84%CE%B9%CE%BA%CE%B7/%CE%B1%CF%83%CF%86%CE%B1%CE%BB%CE%B5%CE%B9%CE%B1%CF%82-%CE%B9%CF%83%CF%84%CE%BF%CF%80%CE%BF%CF%85/
+  security_txt: https://rythmisis.gr/.well-known/security.txt
+  source: https://rythmisis.gr/%CE%B5%CF%80%CE%B9%CE%BA%CE%BF%CE%B9%CE%BD%CF%89%CE%BD%CE%B9%CE%B1/
+  source_name: Rythmisis contact and address
+  rewards: []
+  comment: The Athens non-profit publishes reporting instructions and the contact file gives
+    security@privacytechnologies.co.
+
+- name: Ergobyte
+  unit: Galinos.gr
+  url: https://ergobyte.gr
+  unit_url: https://www.galinos.gr
+  platform: none
+  visibility: public
+  type: contact-only
+  program_url: https://www.galinos.gr/.well-known/security.txt
+  security_txt: https://www.galinos.gr/.well-known/security.txt
+  source: https://www.galinos.gr/web/drugs/main/content/usageTerms
+  source_name: Galinos terms and operator
+  rewards: []
+  comment: The contact file publishes gnikolaidis@ergobyte.gr. The terms identify Ergobyte
+    Informatics S.A. in Thessaloniki.
+
+- name: Hellenic Railways
+  url: https://www.hellenicrailways.gr
+  platform: none
+  visibility: public
+  type: contact-only
+  program_url: https://www.hellenicrailways.gr/.well-known/security.txt
+  security_txt: https://www.hellenicrailways.gr/.well-known/security.txt
+  source: https://www.hellenicrailways.gr/en/company
+  source_name: Hellenic Railways company information
+  rewards: []
+  comment: The contact file invites responsible vulnerability reports. The company page identifies
+    Hellenic Railways S.A. in Athens.
+
+- name: Phaistos Networks
+  unit: BestPrice.gr
+  url: https://www.bestprice.gr
+  platform: none
+  visibility: public
+  type: contact-only
+  program_url: https://www.bestprice.gr/.well-known/security.txt
+  security_txt: https://www.bestprice.gr/.well-known/security.txt
+  source: https://www.bestprice.gr/policies/terms
+  source_name: BestPrice terms and operator
+  rewards: []
+  comment: The contact file points to the site contact page. The terms identify Phaistos Networks
+    S.A. in Moires, Crete.
+
+- name: City of Athens
+  url: https://www.cityofathens.gr
+  platform: none
+  visibility: public
+  type: contact-only
+  program_url: https://www.cityofathens.gr/.well-known/security.txt
+  security_txt: https://www.cityofathens.gr/.well-known/security.txt
+  rewards: []
+  comment: The contact file publishes noc@noc.cityofathens.gr for the Municipality of Athens.
+    The main site returns HTTP 403 to automated requests.
+
+- name: EWORX
+  url: https://www.eworx.gr
+  platform: none
+  visibility: public
+  type: contact-only
+  program_url: https://www.eworx.gr/.well-known/security.txt
+  security_txt: https://www.eworx.gr/.well-known/security.txt
+  source: https://www.eworx.gr/?i=eworx.en.privacy
+  source_name: EWORX privacy notice with address
+  rewards: []
+  comment: The contact file publishes sysadm@eworx.gr. The privacy notice identifies EWORX S.A.
+    in Chalandri.
