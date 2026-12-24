@@ -37,3 +37,114 @@
   source_name: GeoCasting operator and terms
   rewards: []
   comment: The Georgian casting service publishes an email reporting contact and coordinated disclosure instructions.
+
+- name: Bitsec
+  url: https://bitsec.ge
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://bitsec.ge/responsible-disclosure
+  rewards: []
+  source: https://bitsec.ge/contact
+  source_name: Bitsec contact page
+  comment: The responsible disclosure page accepts vulnerability reports.
+
+- name: ZeroLink Studio
+  url: https://www.zerolink.ge
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.zerolink.ge/security
+  rewards: []
+  source: https://www.zerolink.ge/terms
+  source_name: ZeroLink Studio terms
+  comment: The security page accepts vulnerability reports.
+
+- name: Craftwebstudio
+  url: https://craftwebstudio.ge
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://craftwebstudio.ge/en/security-policy
+  security_txt: https://craftwebstudio.ge/.well-known/security.txt
+  rewards: [hall-of-fame]
+  source: https://craftwebstudio.ge/en/privacy
+  source_name: Craftwebstudio privacy policy
+  comment: The policy offers public credit. The contact file publishes info@craftwebstudio.ge and expires on 2027-05-01.
+
+- name: Verify.ge
+  url: https://verify.ge
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://verify.ge/en/security
+  rewards: []
+  source: https://verify.ge/en/terms
+  source_name: Verify.ge terms
+  comment: The security page accepts vulnerability reports.
+
+- name: Wox Studio
+  url: https://wox.ge
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://wox.ge/en/security
+  security_txt: https://wox.ge/.well-known/security.txt
+  rewards: []
+  comment: The policy identifies Wox Studio LLC and accepts reports. The contact file expires on 2027-08-01.
+
+- name: Netstat
+  url: https://netstat.ge
+  platform: none
+  visibility: public
+  type: contact-only
+  security_txt: https://netstat.ge/.well-known/security.txt
+  rewards: []
+  source: https://netstat.ge/en/about
+  source_name: Netstat about page
+  comment: The contact file expires on 2026-12-31.
+
+- name: CorX
+  url: https://corx.ge
+  platform: none
+  visibility: public
+  type: contact-only
+  security_txt: https://corx.ge/.well-known/security.txt
+  rewards: []
+  source: https://corx.ge/terms.html
+  source_name: CorX terms
+  comment: The contact file publishes info@corx.ge and expires on 2027-12-13.
+
+- name: Diallo
+  url: https://diallo.ge
+  platform: none
+  visibility: public
+  type: rdp
+  status: unknown
+  program_url: https://diallo.ge/en/legal/security
+  rewards: []
+  source: https://diallo.ge/en/legal/terms
+  source_name: Diallo legal terms
+  comment: The security section accepts reports at envmotion@gmail.com and names Individual Entrepreneur Aleksandra Ilina in Georgia. Direct automated requests time out, while the page loads in a browser.
+
+- name: findjobs.ge
+  url: https://findjobs.ge
+  platform: none
+  visibility: public
+  type: contact-only
+  security_txt: https://findjobs.ge/.well-known/security.txt
+  rewards: []
+  source: https://findjobs.ge/en/terms
+  source_name: findjobs.ge terms
+  comment: The contact file expires on 2027-10-01.
+
+- name: Nutrio
+  url: https://nutrio.ge
+  platform: none
+  visibility: public
+  type: contact-only
+  security_txt: https://nutrio.ge/.well-known/security.txt
+  rewards: []
+  source: https://nutrio.ge/ka/contact
+  source_name: Nutrio contact page
+  comment: The contact file publishes info@vweb.digital and expires on 2030-01-01. The contact page places the shop in Tbilisi.
