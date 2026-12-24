@@ -28,3 +28,83 @@
   program_url: https://app.gobugfree.com/public/engagements/llv/llv-pub
   rewards: [money]
   comment: GObugfree hosts this paid public programme alongside the administration's separate disclosure policy.
+
+- name: Liechtensteinische Landesbank
+  unit: Vulnerability Disclosure Program
+  url: https://www.llb.li
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://app.gobugfree.com/public/engagements/llb/llb-vdp
+  rewards: []
+  source: https://llb.li/de/impressum
+  source_name: LLB imprint
+  comment: GObugfree hosts this public coordinated disclosure programme. It offers recognition on the platform and no monetary rewards.
+
+- name: Liechtensteinische Landesbank
+  unit: Bug Bounty
+  url: https://www.llb.li
+  platform: none
+  visibility: private-known
+  type: bug-bounty
+  program_url: https://app.gobugfree.com/public/engagements/llb/llb-bb
+  rewards: [money]
+  comment: GObugfree lists this paid programme as invitation-only and says the bank pays rewards for confirmed vulnerabilities.
+
+- name: LGT
+  url: https://www.lgt.com
+  platform: none
+  visibility: public
+  type: contact-only
+  security_txt: https://www.lgt.com/.well-known/security.txt
+  rewards: []
+  source: https://www.lgt.com/li-de/impressum
+  source_name: LGT imprint
+  comment: The contact file publishes vulnerability-disclosure@lgt.com and expires on 2027-01-23.
+
+- name: Liechtensteinische Kraftwerke
+  url: https://www.lkw.li
+  platform: none
+  visibility: public
+  type: contact-only
+  security_txt: https://www.lkw.li/.well-known/security.txt
+  rewards: []
+  source: https://www.lkw.li/impressum.html
+  source_name: LKW imprint
+  comment: The contact file publishes vulnerability@lkw.li and expires on 2027-12-31.
+
+- name: Telecom Liechtenstein
+  unit: FL1
+  url: https://www.fl1.li
+  platform: none
+  visibility: public
+  type: contact-only
+  security_txt: https://fl1.li/.well-known/security.txt
+  rewards: []
+  source: https://www.fl1.li/rechtliches/impressum/
+  source_name: FL1 imprint
+  comment: The contact file publishes security@telecom.li and expires on 2030-12-31.
+
+- name: Floin
+  url: https://floin.com
+  platform: none
+  visibility: public
+  type: vdp
+  status: unknown
+  program_url: https://floin.com/vulnerability-disclosure-policy
+  rewards: [hall-of-fame]
+  source: https://floin.com/imprint
+  source_name: Floin imprint
+  comment: The policy accepts reports at security@floin.com and offers public credit. Plain automated requests return HTTP 403, and the site banner reports an October 2026 cyberattack with the platform offline.
+
+- name: Hilti
+  url: https://www.hilti.group
+  platform: none
+  visibility: public
+  type: vdp
+  status: unknown
+  program_url: https://help.ontrack3.hilti.com/hc/en-us/articles/41729256645393-Product-Cybersecurity
+  rewards: []
+  source: https://www.hilti.group/content/hilti/CP/XX/en/non-transactional/light-and-contact-pages/headquarters.html
+  source_name: Hilti headquarters contact page
+  comment: The product cybersecurity article publishes product-cybersecurity@hilti.com and links the policy PDF. Direct automated requests return HTTP 403, while the article and PDF load in a browser.
