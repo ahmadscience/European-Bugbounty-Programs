@@ -2,12 +2,17 @@
 
 Find out where to report a vulnerability to an organization based in Europe: bug bounties, vulnerability disclosure policies (VDP), responsible disclosure pages and published security contacts, for every European country, not only the EU. Always read the organization's current terms first. Neither this directory nor a [`security.txt`](https://www.rfc-editor.org/rfc/rfc9116#section-5.5) grants permission to test.
 
-[Countries](#countries) · [Public bug bounties with cash rewards](#public-bug-bounties-with-cash-rewards) · [How this list is built](#how-this-list-is-built) · [Contribute](#contribute)
+| I want to… | Go to |
+|---|---|
+| Report a bug to a specific organization | [All organizations A–Z](countries/all.md), then search the page with Ctrl+F or ⌘F |
+| See everything in one country | [Countries](#countries) |
+| Find programs that pay | [Public bug bounties with cash rewards](#public-bug-bounties-with-cash-rewards) |
+| Add or correct an entry | [Contribute](#contribute) |
 
 <details>
 <summary>How to use this directory</summary>
 
-Pick a country below. Each country page lists public bug bounties, invite-only programs whose existence is public, disclosure policies and reporting contacts. Follow the links under **Reporting** to report an issue. **Rewards** shows possible rewards; *Unspecified* means the program does not state them. **Notes and source** holds caveats and the reference for the entry.
+Search the [A–Z page](countries/all.md) or pick a country below. Each country page lists public bug bounties, invite-only programs whose existence is public, disclosure policies and reporting contacts. Follow the links under **Reporting** to report an issue. **Rewards** shows possible rewards; *Unspecified* means the program does not state them. **Notes and source** holds caveats and the reference for the entry.
 
 An organization is listed under the country where the entity running the program is based. EU institutions and agencies have their own page, as do other international organizations based in Europe.
 
@@ -127,8 +132,8 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Bilim Land](https://bilimland.kz) - BilimClass|🇰🇿 [Kazakhstan](countries/kz.md)|[Tumar.One](https://tumar.one/programs/85)|<span title="Money">💰</span>|The Tumar.One programme pays up to 200,000 KZT at high severity and covers BilimClass and related learning platforms.<br>Launched 2026|
 |[Bitcoin.de](https://www.bitcoin.de)|🇩🇪 [Germany](countries/de.md)|[Policy](https://www.bitcoin.de/en/bug-bounty)|<span title="Money">💰</span>|The exchange rewards reports by relevance and gives bugs2026@bitcoin.de. The imprint identifies futurum bank AG in Frankfurt as the provider.<br>[Bitcoin.de imprint](https://www.bitcoin.de/de/impressum)|
 |[Bitdefender](https://www.bitdefender.com)|🇷🇴 [Romania](countries/ro.md)|[Policy](https://www.bitdefender.com/en-us/site/view/bug-bounty)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|[Bitdefender vulnerability disclosure guidelines](https://www.bitdefender.com/en-us/bitdefender_vulnerability_disclosure_program)|
-|[Bitpanda](https://www.bitpanda.com)|🇦🇹 [Austria](countries/at.md)|[Policy](https://www.bitpanda.com/en/legal/bug-bounty)|<span title="Money">💰</span>|The policy describes eligibility for payments in bitcoin.|
 |[Bitė Group](https://www.bitegroup.net)|🇱🇹 [Lithuania](countries/lt.md)|[Policy](https://www.bite.lt/atsakingas-atskleidimas)<br>[security.txt](https://www.bite.lt/security.txt)|<span title="Money">💰</span>|Covers Bitė Lietuva and Bite Latvia. Rewards are paid in euro or as Bitė shop vouchers. The policy page returned HTTP 403 to plain automated requests.<br>[Bitė Group about page](https://www.bitegroup.net/group/about)|
+|[Bitpanda](https://www.bitpanda.com)|🇦🇹 [Austria](countries/at.md)|[Policy](https://www.bitpanda.com/en/legal/bug-bounty)|<span title="Money">💰</span>|The policy describes eligibility for payments in bitcoin.|
 |[BlaBlaCar](https://www.blablacar.com)|🇫🇷 [France](countries/fr.md)|[YesWeHack](https://yeswehack.com/programs/bug-bounty-program-blablacar)<br>[security.txt](https://www.blablacar.fr/.well-known/security.txt)|<span title="Money">💰</span>|–|
 |[Blockchain.com](https://www.blockchain.com)|🇬🇧 [United Kingdom](countries/gb.md)|[Bugcrowd](https://bugcrowd.com/engagements/blockchain-dot-com)<br>[security.txt](https://www.blockchain.com/.well-known/security.txt)|<span title="Money">💰</span>|Global headquarters in London.|
 |[BMW Group](https://www.bmwgroup.com)|🇩🇪 [Germany](countries/de.md)|[Intigriti](https://app.intigriti.com/programs/bmw/bmwgroup/detail)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|[BMW Group Security](https://www.bmwgroup.com/de/general/Security.html)|

@@ -1,12 +1,14 @@
 # 🇫🇮 Finland
 
-Generated from [`programs/fi.yaml`](../programs/fi.yaml). Do not edit this page by hand. Check the organization's current terms before testing: neither this list nor a `security.txt` grants permission to test.
-
-[← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
+[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
 **9 named entries** · 9 active · 0 uncertain · 0 paused
 
+**Jump to:** [Public bug bounties](#public-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (8)
+
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
+
+Read the organization's current terms before testing. Neither this list nor a `security.txt` grants permission to test.
 
 ## Public bug bounties
 
@@ -30,3 +32,5 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Qt Group](https://www.qt.io)|[Policy](https://www.qt.io/terms-conditions/coordinated-vulnerability-disclosure-policy-2026-09)|–|The Finnish software company publishes coordinated reporting and handling instructions.<br>[Qt vulnerability management](https://www.qt.io/cyber-resilience-act/vulnerability-management)|
 |[TP Silva](https://tpsilva.fi)|[Policy](https://tpsilva.fi/fi/tuoteturvallisuuden-koordinoitu-haavoittuvuuksien-paljastamista-koskeva-kaytanto/)|–|The Finnish policy gives a direct reporting address for product and related service vulnerabilities.|
 |[Vaadin](https://vaadin.com)|[Policy](https://vaadin.com/security)|–|Vaadin's official security page publishes its product and service vulnerability reporting channel.<br>[CVE Program partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/Vaadin)|
+
+Generated from [`programs/fi.yaml`](../programs/fi.yaml). Do not edit this page by hand.

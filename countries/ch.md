@@ -1,12 +1,14 @@
 # 🇨🇭 Switzerland
 
-Generated from [`programs/ch.yaml`](../programs/ch.yaml). Do not edit this page by hand. Check the organization's current terms before testing: neither this list nor a `security.txt` grants permission to test.
-
-[← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
+[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
 **126 named entries** · 118 active · 7 uncertain · 1 paused
 
+**Jump to:** [Public bug bounties](#public-bug-bounties) (34) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (73) · [Contact only](#contact-only) (18) · [Hall of Fame](#hall-of-fame) (2)
+
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
+
+Read the organization's current terms before testing. Neither this list nor a `security.txt` grants permission to test.
 
 ## Public bug bounties
 
@@ -16,7 +18,6 @@ Active programs with cash rewards · **31**
 |---|---|---|---|
 |[Abacus Research](https://www.abacus.ch)|[Policy](https://app.gobugfree.com/public/engagements/abacus/abacus-research)<br>[security.txt](https://www.abacus.ch/.well-known/security.txt)|<span title="Money">💰</span>|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[Acronis](https://www.acronis.com)|[HackerOne](https://hackerone.com/acronis)|<span title="Money">💰</span>|–|
-|[advact](https://www.advact.ch) <span title="Paused">⏸️</span>|[Policy](https://app.gobugfree.com/public/engagements/advact-ch-ml8nua/advact-ag-bug-bounty)<br>[security.txt](https://www.advact.ch/.well-known/security.txt)|<span title="Money">💰</span>|Suspended since 2 September 2026 per the policy page. Hosted on GObugfree.|
 |[BDO Switzerland](https://www.bdo.ch)|[Policy](https://app.gobugfree.com/public/engagements/bdo/bdo)<br>[security.txt](https://www.bdo.ch/.well-known/security.txt)|<span title="Money">💰</span>|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[Cappsule](https://cappsule.io)|[Bugcrowd](https://bugcrowd.com/engagements/cappsule-sarl)|<span title="Money">💰</span>|Atlassian Marketplace partner programme.|
 |[Exoscale](https://www.exoscale.com)|[Intigriti](https://www.intigriti.com/programs/exoscale/excoscalebugbounty/detail)<br>[security.txt](https://www.exoscale.com/.well-known/security.txt)|<span title="Money">💰</span>|Part of A1 Digital.|
@@ -33,7 +34,6 @@ Active programs with cash rewards · **31**
 |[Raiffeisen Switzerland](https://www.raiffeisen.ch)|[Policy](https://app.gobugfree.com/public/engagements/raiffeisen-org/raiffeisen-bb)<br>[security.txt](https://www.raiffeisen.ch/.well-known/security.txt)|<span title="Money">💰</span>|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[RaiseNow](https://www.raisenow.com)|[Policy](https://app.gobugfree.com/public/engagements/raisenow/raise-now-bb)|<span title="Money">💰</span>|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[SBB](https://www.sbb.ch)|[Intigriti](https://www.intigriti.com/programs/sbb/sbbglobal/detail)<br>[security.txt](https://www.sbb.ch/.well-known/security.txt)|<span title="Money">💰</span>|–|
-|[Shift Crypto](https://bitbox.swiss) <span title="Uncertain status">⚠️</span>|[Policy](https://bitbox.swiss/policies/bug-bounty-policy/)<br>[security.txt](https://bitbox.swiss/.well-known/security.txt)|Unspecified|Maker of the BitBox wallet. The policy page returned 403 when checked.|
 |[SIX Group](https://www.six-group.com)|[HackerOne](https://hackerone.com/six-group)|<span title="Money">💰</span>|security.txt expired on 2025-12-31.|
 |[Suva](https://www.suva.ch)|[Policy](https://app.gobugfree.com/public/engagements/suva/suva)<br>[security.txt](https://www.suva.ch/.well-known/security.txt)|<span title="Money">💰</span>|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[Swiss Bankers](https://www.swissbankers.ch)|[Policy](https://app.gobugfree.com/public/engagements/swissb-org/swissb)<br>[security.txt](https://www.swissbankers.ch/.well-known/security.txt)|<span title="Money">💰</span>|Hosted on GObugfree, a Swiss bug bounty platform.|
@@ -46,8 +46,10 @@ Active programs with cash rewards · **31**
 |[TX Group](https://tx.group) - [20 Minuten](https://www.20min.ch)|[Bugcrowd](https://bugcrowd.com/engagements/twentyminuten)|<span title="Money">💰</span>|–|
 |[TX Group](https://tx.group) - [Tamedia](https://www.tamedia.ch)|[Bugcrowd](https://bugcrowd.com/engagements/tamedia)|<span title="Money">💰</span>|–|
 |[Unique AI](https://www.unique.ai)|[Policy](https://app.gobugfree.com/public/engagements/unique-ag-org/unique-1)|<span title="Money">💰</span>|Hosted on GObugfree, a Swiss bug bounty platform.|
-|[VIACAR](https://viacar-ag.ch) <span title="Uncertain status">⚠️</span>|[Policy](https://app.gobugfree.com/public/engagements/viacar-org/viacar)|<span title="Money">💰</span> ?|Hosted on GObugfree. The current program status could not be independently confirmed.|
 |[Zürcher Kantonalbank](https://www.zkb.ch)|[Policy](https://www.zkb.ch/reporting-security-vulnerabilities)<br>[security.txt](https://www.zkb.ch/.well-known/security.txt)|<span title="Money">💰</span>|–|
+|[advact](https://www.advact.ch) <span title="Paused">⏸️</span>|[Policy](https://app.gobugfree.com/public/engagements/advact-ch-ml8nua/advact-ag-bug-bounty)<br>[security.txt](https://www.advact.ch/.well-known/security.txt)|<span title="Money">💰</span>|Suspended since 2 September 2026 per the policy page. Hosted on GObugfree.|
+|[Shift Crypto](https://bitbox.swiss) <span title="Uncertain status">⚠️</span>|[Policy](https://bitbox.swiss/policies/bug-bounty-policy/)<br>[security.txt](https://bitbox.swiss/.well-known/security.txt)|Unspecified|Maker of the BitBox wallet. The policy page returned 403 when checked.|
+|[VIACAR](https://viacar-ag.ch) <span title="Uncertain status">⚠️</span>|[Policy](https://app.gobugfree.com/public/engagements/viacar-org/viacar)|<span title="Money">💰</span> ?|Hosted on GObugfree. The current program status could not be independently confirmed.|
 
 ## Private bug bounties
 
@@ -115,7 +117,6 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Raiffeisen Switzerland](https://www.raiffeisen.ch)|[Policy](https://www.raiffeisen.ch/vdp)<br>[security.txt](https://www.raiffeisen.ch/.well-known/security.txt)|–|A VDP is also hosted on GObugfree.|
 |[RaiseNow](https://www.raisenow.com)|[Policy](https://app.gobugfree.com/public/engagements/raisenow/raise-now-vdp-agardpstze8uiq)|–|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[Rieter](https://www.rieter.com)|[Policy](https://app.gobugfree.com/public/engagements/rieter/rieter-vdp)|–|Hosted on GObugfree, a Swiss bug bounty platform.|
-|[Roche](https://www.roche.com) <span title="Uncertain status">⚠️</span>|HackerOne|–|security.txt points to a HackerOne policy, but the programme is not in the public HackerOne directory and the file has no Expires.<br>[security.txt](https://www.roche.com/.well-known/security.txt)|
 |[Schwyzer Kantonalbank](https://www.szkb.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/8e0b15d5-9916-497d-ae1f-639e78a772fd)<br>[security.txt](https://www.szkb.ch/.well-known/security.txt)|–|Also covers the cantonal pension fund of Schwyz.<br>Launched Apr 2024|
 |[Sensirion](https://sensirion.com)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/1783d3b1-7d98-4971-8dd0-0754c08b053a)|–|Launched Sep 2026|
 |[SignalFisher](https://signalfisher.com)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/de64822a-60a2-45be-96ba-cd24a48bca24)<br>[security.txt](https://signalfisher.com/.well-known/security.txt)|–|Formerly Bug Bounty Switzerland.<br>Launched Jan 2023|
@@ -136,31 +137,32 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Valiant Bank](https://www.valiant.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/26ed354b-a1b8-4180-9668-71c58f419812)<br>[security.txt](https://www.valiant.ch/.well-known/security.txt)|–|Launched Jul 2024|
 |[ylah](https://ylah.ch)|[Policy](https://app.gobugfree.com/public/engagements/ylah/ylah-vdp)<br>[security.txt](https://static.ylah.ch/.well-known/security.txt)|–|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[Zurich Insurance](https://www.zurich.com)|[HackerOne](https://hackerone.com/zurich-insurance)|–|–|
+|[Roche](https://www.roche.com) <span title="Uncertain status">⚠️</span>|HackerOne|–|security.txt points to a HackerOne policy, but the programme is not in the public HackerOne directory and the file has no Expires.<br>[security.txt](https://www.roche.com/.well-known/security.txt)|
 
 ## Contact only
 
 Only a reporting channel is documented, such as a `security.txt`.
 
-|Organization|Reporting|Rewards|Notes and source|
-|---|---|---|---|
-|[Axpo](https://www.axpo.com)|[security.txt](https://www.axpo.com/.well-known/security.txt)|–|–|
-|[BKW](https://www.bkw.ch)|[security.txt](https://www.bkw.ch/.well-known/security.txt)|–|–|
-|[BPER Banca](https://www.bper.it) - [BPS Suisse](https://www.bps-suisse.ch)|[security.txt](https://www.bps-suisse.ch/.well-known/security.txt)|–|The Lugano bank has its own reporting mailbox, which its Monaco site also publishes. The file expires on 2027-02-11.<br>[BPS Suisse company profile](https://www.bps-suisse.ch/chi-siamo.php)|
-|[Canton of Basel-Stadt](https://www.bs.ch) <span title="Uncertain status">⚠️</span>|–|–|security.txt expired on 2025-12-31.<br>[Expired security.txt](https://www.bs.ch/.well-known/security.txt)|
-|[Canton of Vaud](https://www.vd.ch)|[security.txt](https://www.vd.ch/.well-known/security.txt)|–|security.txt links to a VDP form that was unavailable when checked.|
-|[CSS](https://www.css.ch)|[security.txt](https://www.css.ch/.well-known/security.txt)|–|–|
-|[cyon](https://www.cyon.ch)|[security.txt](https://www.cyon.ch/.well-known/security.txt)|–|–|
-|[green.ch](https://www.green.ch)|[security.txt](https://www.green.ch/.well-known/security.txt)|–|–|
-|[Helsana](https://www.helsana.ch) <span title="Uncertain status">⚠️</span>|–|–|security.txt expired on 2025-12-31.<br>[Expired security.txt](https://www.helsana.ch/.well-known/security.txt)|
-|[Julius Baer](https://www.juliusbaer.com)|[security.txt](https://www.juliusbaer.com/.well-known/security.txt)|–|–|
-|[Migros](https://www.migros.ch)|[security.txt](https://www.migros.ch/.well-known/security.txt)|–|–|
-|[PostFinance](https://www.postfinance.ch)|[security.txt](https://www.postfinance.ch/.well-known/security.txt)|–|–|
-|[SRG SSR](https://www.srgssr.ch) - [SRF](https://www.srf.ch) <span title="Uncertain status">⚠️</span>|–|–|security.txt expired on 2026-11-30.<br>[Expired security.txt](https://www.srf.ch/.well-known/security.txt)|
-|[Sunrise](https://www.sunrise.ch) <span title="Uncertain status">⚠️</span>|[security.txt](https://www.sunrise.ch/.well-known/security.txt)|–|security.txt has a contact but no Expires field.|
-|[SwissSign](https://www.swisssign.com)|[security.txt](https://www.swisssign.com/.well-known/security.txt)|–|–|
-|[SWITCH](https://www.switch.ch)|[security.txt](https://www.switch.ch/.well-known/security.txt)|–|SWITCH-CERT, also the .ch and .li registry.|
-|[University of Bern](https://www.unibe.ch)|–|–|[University of Bern vulnerability reporting](https://www.unibesecure.unibe.ch/reporting_incidents/index_eng.html)|
-|[University of Zurich](https://www.uzh.ch)|[security.txt](https://www.uzh.ch/.well-known/security.txt)|–|–|
+|Organization|Reporting|Notes and source|
+|---|---|---|
+|[Axpo](https://www.axpo.com)|[security.txt](https://www.axpo.com/.well-known/security.txt)|–|
+|[BKW](https://www.bkw.ch)|[security.txt](https://www.bkw.ch/.well-known/security.txt)|–|
+|[BPER Banca](https://www.bper.it) - [BPS Suisse](https://www.bps-suisse.ch)|[security.txt](https://www.bps-suisse.ch/.well-known/security.txt)|The Lugano bank has its own reporting mailbox, which its Monaco site also publishes. The file expires on 2027-02-11.<br>[BPS Suisse company profile](https://www.bps-suisse.ch/chi-siamo.php)|
+|[Canton of Vaud](https://www.vd.ch)|[security.txt](https://www.vd.ch/.well-known/security.txt)|security.txt links to a VDP form that was unavailable when checked.|
+|[CSS](https://www.css.ch)|[security.txt](https://www.css.ch/.well-known/security.txt)|–|
+|[cyon](https://www.cyon.ch)|[security.txt](https://www.cyon.ch/.well-known/security.txt)|–|
+|[green.ch](https://www.green.ch)|[security.txt](https://www.green.ch/.well-known/security.txt)|–|
+|[Julius Baer](https://www.juliusbaer.com)|[security.txt](https://www.juliusbaer.com/.well-known/security.txt)|–|
+|[Migros](https://www.migros.ch)|[security.txt](https://www.migros.ch/.well-known/security.txt)|–|
+|[PostFinance](https://www.postfinance.ch)|[security.txt](https://www.postfinance.ch/.well-known/security.txt)|–|
+|[SwissSign](https://www.swisssign.com)|[security.txt](https://www.swisssign.com/.well-known/security.txt)|–|
+|[SWITCH](https://www.switch.ch)|[security.txt](https://www.switch.ch/.well-known/security.txt)|SWITCH-CERT, also the .ch and .li registry.|
+|[University of Bern](https://www.unibe.ch)|–|[University of Bern vulnerability reporting](https://www.unibesecure.unibe.ch/reporting_incidents/index_eng.html)|
+|[University of Zurich](https://www.uzh.ch)|[security.txt](https://www.uzh.ch/.well-known/security.txt)|–|
+|[Canton of Basel-Stadt](https://www.bs.ch) <span title="Uncertain status">⚠️</span>|–|security.txt expired on 2025-12-31.<br>[Expired security.txt](https://www.bs.ch/.well-known/security.txt)|
+|[Helsana](https://www.helsana.ch) <span title="Uncertain status">⚠️</span>|–|security.txt expired on 2025-12-31.<br>[Expired security.txt](https://www.helsana.ch/.well-known/security.txt)|
+|[SRG SSR](https://www.srgssr.ch) - [SRF](https://www.srf.ch) <span title="Uncertain status">⚠️</span>|–|security.txt expired on 2026-11-30.<br>[Expired security.txt](https://www.srf.ch/.well-known/security.txt)|
+|[Sunrise](https://www.sunrise.ch) <span title="Uncertain status">⚠️</span>|[security.txt](https://www.sunrise.ch/.well-known/security.txt)|security.txt has a contact but no Expires field.|
 
 ## Hall of Fame
 
@@ -168,3 +170,5 @@ These programs may credit researchers publicly. Terms vary.
 
 - [Logitech](https://hackerone.com/logitech)
 - [SonarSource](https://community.sonarsource.com/t/responsible-vulnerability-disclosure/9317)
+
+Generated from [`programs/ch.yaml`](../programs/ch.yaml). Do not edit this page by hand.

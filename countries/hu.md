@@ -1,12 +1,14 @@
 # 🇭🇺 Hungary
 
-Generated from [`programs/hu.yaml`](../programs/hu.yaml). Do not edit this page by hand. Check the organization's current terms before testing: neither this list nor a `security.txt` grants permission to test.
-
-[← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
+[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
 **11 named entries** · 11 active · 0 uncertain · 0 paused
 
+**Jump to:** [Disclosure policies](#disclosure-policies) (10) · [Contact only](#contact-only) (1) · [Hall of Fame](#hall-of-fame) (2)
+
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
+
+Read the organization's current terms before testing. Neither this list nor a `security.txt` grants permission to test.
 
 ## Disclosure policies
 
@@ -29,9 +31,9 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 Only a reporting channel is documented, such as a `security.txt`.
 
-|Organization|Reporting|Rewards|Notes and source|
-|---|---|---|---|
-|[National Cyber Security Institute](https://nki.gov.hu)|[Contact](https://nki.gov.hu/intezet/tartalom/incidens-bejelentes/)|–|The national cyber security institute invites incident and vulnerability reports through its published intake forms.|
+|Organization|Reporting|Notes and source|
+|---|---|---|
+|[National Cyber Security Institute](https://nki.gov.hu)|[Contact](https://nki.gov.hu/intezet/tartalom/incidens-bejelentes/)|The national cyber security institute invites incident and vulnerability reports through its published intake forms.|
 
 ## Hall of Fame
 
@@ -39,3 +41,5 @@ These programs may credit researchers publicly. Terms vary.
 
 - [Imagináció Mérnökiroda Kft.](https://www.imagmernok.hu/biztonsag)
 - [TeleCetli Kft. / QuoteForge](https://gridex.ai/quoteforge/en/legal/vulnerability-disclosure)
+
+Generated from [`programs/hu.yaml`](../programs/hu.yaml). Do not edit this page by hand.

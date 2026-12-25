@@ -1,12 +1,14 @@
 # 🌐 International organisations
 
-Generated from [`programs/int.yaml`](../programs/int.yaml). Do not edit this page by hand. Check the organization's current terms before testing: neither this list nor a `security.txt` grants permission to test.
-
-[← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
+[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
 **15 named entries** · 13 active · 2 uncertain · 0 paused
 
+**Jump to:** [Public bug bounties](#public-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (9) · [Contact only](#contact-only) (5) · [Hall of Fame](#hall-of-fame) (4)
+
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
+
+Read the organization's current terms before testing. Neither this list nor a `security.txt` grants permission to test.
 
 ## Public bug bounties
 
@@ -36,13 +38,13 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 Only a reporting channel is documented, such as a `security.txt`.
 
-|Organization|Reporting|Rewards|Notes and source|
-|---|---|---|---|
-|[European Southern Observatory](https://www.eso.org)|[security.txt](https://eso.org/.well-known/security.txt)|–|–|
-|[International Federation of Red Cross and Red Crescent Societies](https://www.ifrc.org)|[security.txt](https://www.ifrc.org/.well-known/security.txt)|–|–|
-|[Nordic Investment Bank](https://www.nib.int)|[security.txt](https://www.nib.int/.well-known/security.txt)|–|–|
-|[Permanent Court of Arbitration](https://pca-cpa.org) <span title="Uncertain status">⚠️</span>|–|–|The security.txt expired in May 2026. It states there is no bug bounty.<br>[Expired security.txt](https://pca-cpa.org/.well-known/security.txt)|
-|[UNOPS](https://www.unops.org) <span title="Uncertain status">⚠️</span>|–|–|UN Office for Project Services, Copenhagen. Its security.txt only points to a general contact form and lacks an Expires field.<br>[security.txt](https://unops.org/.well-known/security.txt)|
+|Organization|Reporting|Notes and source|
+|---|---|---|
+|[European Southern Observatory](https://www.eso.org)|[security.txt](https://eso.org/.well-known/security.txt)|–|
+|[International Federation of Red Cross and Red Crescent Societies](https://www.ifrc.org)|[security.txt](https://www.ifrc.org/.well-known/security.txt)|–|
+|[Nordic Investment Bank](https://www.nib.int)|[security.txt](https://www.nib.int/.well-known/security.txt)|–|
+|[Permanent Court of Arbitration](https://pca-cpa.org) <span title="Uncertain status">⚠️</span>|–|The security.txt expired in May 2026. It states there is no bug bounty.<br>[Expired security.txt](https://pca-cpa.org/.well-known/security.txt)|
+|[UNOPS](https://www.unops.org) <span title="Uncertain status">⚠️</span>|–|UN Office for Project Services, Copenhagen. Its security.txt only points to a general contact form and lacks an Expires field.<br>[security.txt](https://unops.org/.well-known/security.txt)|
 
 ## Hall of Fame
 
@@ -52,3 +54,5 @@ These programs may credit researchers publicly. Terms vary.
 - [EMBL / EMBL-EBI](https://www.ebi.ac.uk/security/)
 - [RIPE NCC](https://www.intigriti.com/programs/ripencc/ripencc/detail)
 - [World Health Organization](https://www.who.int/about/cybersecurity/vulnerability-hall-of-fame)
+
+Generated from [`programs/int.yaml`](../programs/int.yaml). Do not edit this page by hand.

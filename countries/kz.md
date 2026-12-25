@@ -1,12 +1,14 @@
 # 🇰🇿 Kazakhstan
 
-Generated from [`programs/kz.yaml`](../programs/kz.yaml). Do not edit this page by hand. Check the organization's current terms before testing: neither this list nor a `security.txt` grants permission to test.
-
-[← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
+[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
 **27 named entries** · 27 active · 0 uncertain · 0 paused
 
+**Jump to:** [Public bug bounties](#public-bug-bounties) (14) · [Disclosure policies](#disclosure-policies) (11) · [Contact only](#contact-only) (2) · [Hall of Fame](#hall-of-fame) (3)
+
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
+
+Read the organization's current terms before testing. Neither this list nor a `security.txt` grants permission to test.
 
 ## Public bug bounties
 
@@ -51,10 +53,10 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 Only a reporting channel is documented, such as a `security.txt`.
 
-|Organization|Reporting|Rewards|Notes and source|
-|---|---|---|---|
-|[KazAgroFinance](https://kaf.kz)|[security.txt](https://kaf.kz/.well-known/security.txt)|–|The contact file publishes security@kazinsys.kz and expires on 2027-12-31. The contacts page places the company in Astana.<br>[KazAgroFinance central office contacts](https://kaf.kz/en/contacts/central-staff)|
-|[Ticketon Events](https://ticketon.kz) - Freedom Ticketon|[security.txt](https://ticketon.kz/.well-known/security.txt)|–|The contact file validated. The separate Kazakh reporting page returned HTTP 403 on direct automated requests.<br>[Ticketon operator terms](https://api-gw.ticketon.kz/f3/v1/images/oferta_ru.pdf)|
+|Organization|Reporting|Notes and source|
+|---|---|---|
+|[KazAgroFinance](https://kaf.kz)|[security.txt](https://kaf.kz/.well-known/security.txt)|The contact file publishes security@kazinsys.kz and expires on 2027-12-31. The contacts page places the company in Astana.<br>[KazAgroFinance central office contacts](https://kaf.kz/en/contacts/central-staff)|
+|[Ticketon Events](https://ticketon.kz) - Freedom Ticketon|[security.txt](https://ticketon.kz/.well-known/security.txt)|The contact file validated. The separate Kazakh reporting page returned HTTP 403 on direct automated requests.<br>[Ticketon operator terms](https://api-gw.ticketon.kz/f3/v1/images/oferta_ru.pdf)|
 
 ## Hall of Fame
 
@@ -63,3 +65,5 @@ These programs may credit researchers publicly. Terms vary.
 - [Arzan Cloud Qazaqstan / Arzan Hub](https://hub.arzan.cloud/ru/security)
 - [KaR-Tel / IZI](https://content.izi.me/binaries/content/assets/docs/responsible-disclosure-policy.pdf)
 - [SteppeGate / Dalaway](https://dalaway.kz/en/legal/security)
+
+Generated from [`programs/kz.yaml`](../programs/kz.yaml). Do not edit this page by hand.

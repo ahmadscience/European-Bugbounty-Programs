@@ -1,12 +1,14 @@
 # 🇦🇹 Austria
 
-Generated from [`programs/at.yaml`](../programs/at.yaml). Do not edit this page by hand. Check the organization's current terms before testing: neither this list nor a `security.txt` grants permission to test.
-
-[← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
+[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
 **30 named entries** · 30 active · 0 uncertain · 0 paused
 
+**Jump to:** [Public bug bounties](#public-bug-bounties) (2) · [Disclosure policies](#disclosure-policies) (10) · [Contact only](#contact-only) (18) · [Hall of Fame](#hall-of-fame) (1)
+
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
+
+Read the organization's current terms before testing. Neither this list nor a `security.txt` grants permission to test.
 
 ## Public bug bounties
 
@@ -38,29 +40,31 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 Only a reporting channel is documented, such as a `security.txt`.
 
-|Organization|Reporting|Rewards|Notes and source|
-|---|---|---|---|
-|[AdSimple](https://www.adsimple.at)|[security.txt](https://adsimple.at/.well-known/security.txt)|–|The contact file gives office@adsimple.at for the Austrian agency.|
-|[Austrian Post](https://www.post.at)|[security.txt](https://www.post.at/.well-known/security.txt)|–|The contact file points to the Post CSIRT RFC 2350 page, which gives csirt@post.at.|
-|[Bundeskanzleramt](https://www.bundeskanzleramt.gv.at)|[security.txt](https://www.bundeskanzleramt.gv.at/.well-known/security.txt)|–|The contact file gives cybersicherheit@bka.gv.at.|
-|[dm drogerie markt](https://www.dm.at)|[security.txt](https://www.dm.at/.well-known/security.txt)|–|The contact file gives disclosure@dm.de for the Austrian drugstore chain.|
-|[Doka](https://www.doka.com)|[security.txt](https://www.doka.com/.well-known/security.txt)|–|The contact file routes reports about Doka systems to security@umdaschgroup.com.|
-|[Donau Versicherung](https://www.donauversicherung.at)|[security.txt](https://www.donauversicherung.at/.well-known/security.txt)|–|The contact file gives security2027@donauversicherung.at; the policy page in the file returned HTTP 404 on recheck.|
-|[JKU Linz](https://www.jku.at)|[security.txt](https://www.jku.at/.well-known/security.txt)|–|–|
-|[Land Oberösterreich](https://www.land-oberoesterreich.gv.at)|[security.txt](https://www.land-oberoesterreich.gv.at/security.txt)|–|The provincial government publishes its contact file at a non-standard path and gives Security@ooe.gv.at.|
-|[Land Tirol](https://www.tirol.gv.at)|[security.txt](https://tirol.gv.at/.well-known/security.txt)|–|The contact file points to the IT service centre of the province for security reports.|
-|[Montanuniversität Leoben](https://www.unileoben.ac.at)|[security.txt](https://unileoben.ac.at/.well-known/security.txt)|–|–|
-|[OMV](https://www.omv.com)|[security.txt](https://www.omv.com/.well-known/security.txt)|–|The contact file gives security@omv.com.|
-|[Swarovski](https://swarovski.com)|[security.txt](https://swarovski.com/.well-known/security.txt)|–|The contact file gives security.txt@swarovski.com.|
-|[TU Graz](https://www.tugraz.at)|[security.txt](https://www.tugraz.at/.well-known/security.txt)|–|–|
-|[TU Wien](https://www.tuwien.ac.at)|[security.txt](https://tuwien.ac.at/.well-known/security.txt)|–|The contact file gives security@tuwien.ac.at and is valid until 2026-12-31.|
-|[University of Innsbruck](https://www.uibk.ac.at)|[security.txt](https://uibk.ac.at/.well-known/security.txt)|–|–|
-|[University of Vienna](https://www.univie.ac.at)|[security.txt](https://univie.ac.at/.well-known/security.txt)|–|–|
-|[Wien Energie](https://www.wienenergie.at)|[security.txt](https://www.wienenergie.at/.well-known/security.txt)|–|The contact file gives IT.Security@wienenergie.at.|
-|[Wiener Stadtwerke](https://www.wienerstadtwerke.at)|[security.txt](https://www.wienerstadtwerke.at/.well-known/security.txt)|–|The contact file gives it-security@wienerstadtwerke.at.|
+|Organization|Reporting|Notes and source|
+|---|---|---|
+|[AdSimple](https://www.adsimple.at)|[security.txt](https://adsimple.at/.well-known/security.txt)|The contact file gives office@adsimple.at for the Austrian agency.|
+|[Austrian Post](https://www.post.at)|[security.txt](https://www.post.at/.well-known/security.txt)|The contact file points to the Post CSIRT RFC 2350 page, which gives csirt@post.at.|
+|[Bundeskanzleramt](https://www.bundeskanzleramt.gv.at)|[security.txt](https://www.bundeskanzleramt.gv.at/.well-known/security.txt)|The contact file gives cybersicherheit@bka.gv.at.|
+|[dm drogerie markt](https://www.dm.at)|[security.txt](https://www.dm.at/.well-known/security.txt)|The contact file gives disclosure@dm.de for the Austrian drugstore chain.|
+|[Doka](https://www.doka.com)|[security.txt](https://www.doka.com/.well-known/security.txt)|The contact file routes reports about Doka systems to security@umdaschgroup.com.|
+|[Donau Versicherung](https://www.donauversicherung.at)|[security.txt](https://www.donauversicherung.at/.well-known/security.txt)|The contact file gives security2027@donauversicherung.at; the policy page in the file returned HTTP 404 on recheck.|
+|[JKU Linz](https://www.jku.at)|[security.txt](https://www.jku.at/.well-known/security.txt)|–|
+|[Land Oberösterreich](https://www.land-oberoesterreich.gv.at)|[security.txt](https://www.land-oberoesterreich.gv.at/security.txt)|The provincial government publishes its contact file at a non-standard path and gives Security@ooe.gv.at.|
+|[Land Tirol](https://www.tirol.gv.at)|[security.txt](https://tirol.gv.at/.well-known/security.txt)|The contact file points to the IT service centre of the province for security reports.|
+|[Montanuniversität Leoben](https://www.unileoben.ac.at)|[security.txt](https://unileoben.ac.at/.well-known/security.txt)|–|
+|[OMV](https://www.omv.com)|[security.txt](https://www.omv.com/.well-known/security.txt)|The contact file gives security@omv.com.|
+|[Swarovski](https://swarovski.com)|[security.txt](https://swarovski.com/.well-known/security.txt)|The contact file gives security.txt@swarovski.com.|
+|[TU Graz](https://www.tugraz.at)|[security.txt](https://www.tugraz.at/.well-known/security.txt)|–|
+|[TU Wien](https://www.tuwien.ac.at)|[security.txt](https://tuwien.ac.at/.well-known/security.txt)|The contact file gives security@tuwien.ac.at and is valid until 2026-12-31.|
+|[University of Innsbruck](https://www.uibk.ac.at)|[security.txt](https://uibk.ac.at/.well-known/security.txt)|–|
+|[University of Vienna](https://www.univie.ac.at)|[security.txt](https://univie.ac.at/.well-known/security.txt)|–|
+|[Wien Energie](https://www.wienenergie.at)|[security.txt](https://www.wienenergie.at/.well-known/security.txt)|The contact file gives IT.Security@wienenergie.at.|
+|[Wiener Stadtwerke](https://www.wienerstadtwerke.at)|[security.txt](https://www.wienerstadtwerke.at/.well-known/security.txt)|The contact file gives it-security@wienerstadtwerke.at.|
 
 ## Hall of Fame
 
 These programs may credit researchers publicly. Terms vary.
 
 - [ORF](https://der.orf.at/vdp100.html)
+
+Generated from [`programs/at.yaml`](../programs/at.yaml). Do not edit this page by hand.

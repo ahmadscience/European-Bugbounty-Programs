@@ -1,12 +1,14 @@
 # 🇳🇱 Netherlands
 
-Generated from [`programs/nl.yaml`](../programs/nl.yaml). Do not edit this page by hand. Check the organization's current terms before testing: neither this list nor a `security.txt` grants permission to test.
-
-[← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
+[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
 **126 named entries** · 121 active · 5 uncertain · 0 paused
 
+**Jump to:** [Public bug bounties](#public-bug-bounties) (18) · [Private bug bounties](#private-bug-bounties) (4) · [Disclosure policies](#disclosure-policies) (87) · [Contact only](#contact-only) (17) · [Hall of Fame](#hall-of-fame) (29)
+
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
+
+Read the organization's current terms before testing. Neither this list nor a `security.txt` grants permission to test.
 
 ## Public bug bounties
 
@@ -52,7 +54,6 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |---|---|---|---|
 |[ABN AMRO](https://www.abnamro.nl)|[HackerOne](https://hackerone.com/abn_amro_vdp)<br>[security.txt](https://www.abnamro.nl/.well-known/security.txt)|–|–|
 |[Adyen](https://www.adyen.com)|[Policy](https://www.adyen.com/policies-and-disclaimer/responsible-disclosure)<br>[security.txt](https://www.adyen.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|–|
-|[Air France-KLM](https://www.airfranceklm.com) - [KLM](https://www.klm.com) <span title="Uncertain status">⚠️</span>|[Zerocopter](https://www.klm.com/information/corporate/business-integrity/coordinated-vulnerability-disclosure)|–|KLM's policy page timed out on fetch; its security.txt points to a Zerocopter form but is malformed.|
 |[Alliander](https://www.alliander.com)|[Policy](https://www.alliander.com/en/coordinated-vulnerability-disclosure/)<br>[security.txt](https://www.alliander.com/.well-known/security.txt)|<span title="Swag">👕</span>|Qualifying reports receive an Alliander security hoodie.|
 |[Amsterdam UMC](https://www.amsterdamumc.org)|[Policy](https://www.amsterdamumc.org/en/responsible-disclosure.htm)<br>[security.txt](https://www.amsterdamumc.org/.well-known/security.txt)|–|–|
 |[Antagonist](https://www.antagonist.nl)|[Policy](https://www.antagonist.nl/security/)<br>[security.txt](https://www.antagonist.nl/.well-known/security.txt)|–|–|
@@ -106,16 +107,13 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Picnic](https://picnic.app)|[Policy](https://picnic.app/nl/responsible-disclosure/)<br>[security.txt](https://picnic.app/.well-known/security.txt)|–|–|
 |[Pixelbar](https://pixelbar.nl)|[Policy](https://pixelbar.nl/responsibledisclosure/)|<span title="Swag">👕</span> <span title="Hall of Fame">🏆</span>|Rotterdam hackerspace. Rewards a bottle of Club-Mate.|
 |[Pon](https://pon.com)|[Policy](https://pon.com/en/responsible-disclosures/)|–|May give a reward set by severity, form not stated.|
-|[PostNL](https://www.postnl.nl) <span title="Uncertain status">⚠️</span>|[Zerocopter](https://www.postnl.nl/en/responsible-disclosure/)|<span title="Swag">👕</span> <span title="Hall of Fame">🏆</span> ?|The page timed out on fetch; a search snippet from postnl.nl describes goodies and a Hall of Fame for medium and high findings.|
 |[PQR](https://pqr.com)|[Policy](https://pqr.com/en/vulnerability-disclosure/)<br>[security.txt](https://pqr.com/.well-known/security.txt)|–|–|
 |[ProRail](https://www.prorail.nl)|[Policy](https://www.prorail.nl/responsible-disclosure)<br>[security.txt](https://www.prorail.nl/.well-known/security.txt)|–|–|
-|[Rabobank](https://www.rabobank.nl) <span title="Uncertain status">⚠️</span>|[Policy](https://www.rabobank.com/responsible-disclosure)|–|The policy page blocked automated access; verified only through a search result from rabobank.com.|
 |[Radboud University](https://www.ru.nl)|[Policy](https://www.ru.nl/over-ons/beleid-en-regelingen/privacy-en-informatieveiligheid/kwetsbaarheid-melden)<br>[security.txt](https://www.ru.nl/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|–|
 |[Radboudumc](https://www.radboudumc.nl)|[Policy](https://www.radboudumc.nl/security/responsible-disclosure)<br>[security.txt](https://www.radboudumc.nl/.well-known/security.txt)|–|May give a reward whose form is decided case by case.|
 |[Randstad](https://www.randstad.com)|[Intigriti](https://www.randstad.com/report-a-security-problem/)<br>[security.txt](https://www.randstad.com/.well-known/security.txt)|–|security.txt points to an Intigriti program that is not publicly listed.|
 |[RDW](https://www.rdw.nl)|[Policy](https://www.rdw.nl/en/about-us/cvd)<br>[security.txt](https://www.rdw.nl/.well-known/security.txt)|<span title="Swag">👕</span>|Vehicle authority. Rewards are never monetary.|
 |[Royal BAM Group](https://www.bam.com)|[Policy](https://www.bam.com/en/responsible-disclosure-policy)<br>[security.txt](https://www.bam.com/.well-known/security.txt)|–|–|
-|[Royal Schiphol Group](https://www.schiphol.nl) <span title="Uncertain status">⚠️</span>|[Policy](https://www.schiphol.nl/en/schiphol-group/responsible-disclosure-notification/)<br>[security.txt](https://www.schiphol.nl/.well-known/security.txt)|<span title="Hall of Fame">🏆</span> ?|The policy page blocked automated access; its current security.txt names it and an acknowledgments page.|
 |[Saxion](https://www.saxion.nl)|[Policy](https://www.saxion.nl/over-saxion/organisatie/coordinated-vulnerability-disclosure)<br>[security.txt](https://www.saxion.nl/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|–|
 |[SIDN](https://www.sidn.nl)|[Policy](https://www.sidn.nl/en/cybersecurity/reporting-a-security-breach)<br>[security.txt](https://www.sidn.nl/.well-known/security.txt)|–|Registry for the .nl domain.|
 |[Siemens](https://www.siemens.com) - [Mendix](https://www.mendix.com)|[HackerOne](https://hackerone.com/mendix)<br>[security.txt](https://www.mendix.com/.well-known/security.txt)|–|Mendix was founded in Rotterdam and runs its own program within the Siemens group.|
@@ -124,7 +122,6 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Speakap](https://www.speakap.com)|[Intigriti](https://www.intigriti.com/programs/speakap/speakapresponsibledisclosure/detail)|–|–|
 |[SURF](https://www.surf.nl)|[Policy](https://www.surf.nl/en/responsible-disclosure)<br>[security.txt](https://www.surf.nl/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|–|
 |[team.blue](https://team.blue) - [TransIP](https://www.transip.nl)|[Policy](https://www.transip.nl/legal-and-security/security/)<br>[security.txt](https://www.transip.nl/.well-known/security.txt)|–|–|
-|[TicketSwap](https://www.ticketswap.com) <span title="Uncertain status">⚠️</span>|[Policy](https://www.ticketswap.com/content/responsible-disclosure)<br>[security.txt](https://www.ticketswap.com/.well-known/security.txt)|–|The policy page blocked automated access; its current security.txt names it.|
 |[Tiqets](https://www.tiqets.com)|[Policy](https://www.tiqets.com/en/responsible-disclosure/)<br>[security.txt](https://www.tiqets.com/.well-known/security.txt)|–|–|
 |[TomTom](https://www.tomtom.com)|[HackerOne](https://hackerone.com/tomtom)|<span title="Swag">👕</span>|–|
 |[Triodos Bank](https://www.triodos.com)|[Policy](https://www.triodos.com/en/security-contact)<br>[security.txt](https://www.triodos.nl/.well-known/security.txt)|–|–|
@@ -137,30 +134,35 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[UWV](https://www.uwv.nl)|[Policy](https://www.uwv.nl/en/about-this-site/vulnerability-disclosure-policy)<br>[security.txt](https://www.uwv.nl/security.txt)|<span title="Swag">👕</span> <span title="Hall of Fame">🏆</span>|Employee Insurance Agency. May give a small non-monetary reward.|
 |[VZVZ](https://www.vzvz.nl)|[Policy](https://www.vzvz.nl/report-vulnerability)<br>[security.txt](https://www.vzvz.nl/.well-known/security.txt)|–|–|
 |[Wehkamp](https://www.wehkamp.nl)|[Policy](https://images.wehkamp.nl/raw/responsible_disclosure_policy_Wehkamp.pdf)|–|–|
+|[Air France-KLM](https://www.airfranceklm.com) - [KLM](https://www.klm.com) <span title="Uncertain status">⚠️</span>|[Zerocopter](https://www.klm.com/information/corporate/business-integrity/coordinated-vulnerability-disclosure)|–|KLM's policy page timed out on fetch; its security.txt points to a Zerocopter form but is malformed.|
+|[PostNL](https://www.postnl.nl) <span title="Uncertain status">⚠️</span>|[Zerocopter](https://www.postnl.nl/en/responsible-disclosure/)|<span title="Swag">👕</span> <span title="Hall of Fame">🏆</span> ?|The page timed out on fetch; a search snippet from postnl.nl describes goodies and a Hall of Fame for medium and high findings.|
+|[Rabobank](https://www.rabobank.nl) <span title="Uncertain status">⚠️</span>|[Policy](https://www.rabobank.com/responsible-disclosure)|–|The policy page blocked automated access; verified only through a search result from rabobank.com.|
+|[Royal Schiphol Group](https://www.schiphol.nl) <span title="Uncertain status">⚠️</span>|[Policy](https://www.schiphol.nl/en/schiphol-group/responsible-disclosure-notification/)<br>[security.txt](https://www.schiphol.nl/.well-known/security.txt)|<span title="Hall of Fame">🏆</span> ?|The policy page blocked automated access; its current security.txt names it and an acknowledgments page.|
+|[TicketSwap](https://www.ticketswap.com) <span title="Uncertain status">⚠️</span>|[Policy](https://www.ticketswap.com/content/responsible-disclosure)<br>[security.txt](https://www.ticketswap.com/.well-known/security.txt)|–|The policy page blocked automated access; its current security.txt names it.|
 
 ## Contact only
 
 Only a reporting channel is documented, such as a `security.txt`.
 
-|Organization|Reporting|Rewards|Notes and source|
-|---|---|---|---|
-|[Air Miles](https://www.airmiles.nl)|[security.txt](https://www.airmiles.nl/.well-known/security.txt)|–|The policy page named in security.txt did not render without JavaScript.|
-|[ASML](https://www.asml.com)|[security.txt](https://www.asml.com/.well-known/security.txt)|–|–|
-|[Coolblue](https://www.coolblue.nl)|[security.txt](https://www.coolblue.nl/.well-known/security.txt)|–|–|
-|[DSW Zorgverzekeraar](https://www.dsw.nl)|[security.txt](https://www.dsw.nl/.well-known/security.txt)|–|–|
-|[Gemeente Almere](https://www.almere.nl)|[security.txt](https://www.almere.nl/.well-known/security.txt)|–|–|
-|[Gemeente Eindhoven](https://www.eindhoven.nl)|[security.txt](https://www.eindhoven.nl/.well-known/security.txt)|–|–|
-|[Maastricht UMC+](https://www.mumc.nl)|[security.txt](https://www.mumc.nl/.well-known/security.txt)|–|–|
-|[Maastricht University](https://www.maastrichtuniversity.nl)|[security.txt](https://www.maastrichtuniversity.nl/.well-known/security.txt)|–|–|
-|[Nictiz](https://www.nictiz.nl)|[security.txt](https://www.nictiz.nl/.well-known/security.txt)|–|–|
-|[NLnet Foundation](https://nlnet.nl)|[security.txt](https://www.nlnet.nl/.well-known/security.txt)|–|–|
-|[RET](https://www.ret.nl)|[security.txt](https://www.ret.nl/.well-known/security.txt)|–|Rotterdam public transport operator.|
-|[Stedin](https://www.stedin.net)|[security.txt](https://www.stedin.net/.well-known/security.txt)|–|–|
-|[Sunweb Group](https://www.sunweb.nl)|[security.txt](https://www.sunweb.nl/.well-known/security.txt)|–|–|
-|[TenneT](https://www.tennet.eu)|[security.txt](https://www.tennet.eu/.well-known/security.txt)|–|–|
-|[Tilburg University](https://www.tilburguniversity.edu)|[security.txt](https://www.tilburguniversity.edu/.well-known/security.txt)|–|–|
-|[VodafoneZiggo](https://www.vodafoneziggo.nl)|[security.txt](https://www.vodafone.nl/.well-known/security.txt)|–|security.txt links to a reporting page that no longer shows a policy.|
-|[Wageningen University & Research](https://www.wur.nl)|[security.txt](https://www.wur.nl/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|–|
+|Organization|Reporting|Notes and source|
+|---|---|---|
+|[Air Miles](https://www.airmiles.nl)|[security.txt](https://www.airmiles.nl/.well-known/security.txt)|The policy page named in security.txt did not render without JavaScript.|
+|[ASML](https://www.asml.com)|[security.txt](https://www.asml.com/.well-known/security.txt)|–|
+|[Coolblue](https://www.coolblue.nl)|[security.txt](https://www.coolblue.nl/.well-known/security.txt)|–|
+|[DSW Zorgverzekeraar](https://www.dsw.nl)|[security.txt](https://www.dsw.nl/.well-known/security.txt)|–|
+|[Gemeente Almere](https://www.almere.nl)|[security.txt](https://www.almere.nl/.well-known/security.txt)|–|
+|[Gemeente Eindhoven](https://www.eindhoven.nl)|[security.txt](https://www.eindhoven.nl/.well-known/security.txt)|–|
+|[Maastricht UMC+](https://www.mumc.nl)|[security.txt](https://www.mumc.nl/.well-known/security.txt)|–|
+|[Maastricht University](https://www.maastrichtuniversity.nl)|[security.txt](https://www.maastrichtuniversity.nl/.well-known/security.txt)|–|
+|[Nictiz](https://www.nictiz.nl)|[security.txt](https://www.nictiz.nl/.well-known/security.txt)|–|
+|[NLnet Foundation](https://nlnet.nl)|[security.txt](https://www.nlnet.nl/.well-known/security.txt)|–|
+|[RET](https://www.ret.nl)|[security.txt](https://www.ret.nl/.well-known/security.txt)|Rotterdam public transport operator.|
+|[Stedin](https://www.stedin.net)|[security.txt](https://www.stedin.net/.well-known/security.txt)|–|
+|[Sunweb Group](https://www.sunweb.nl)|[security.txt](https://www.sunweb.nl/.well-known/security.txt)|–|
+|[TenneT](https://www.tennet.eu)|[security.txt](https://www.tennet.eu/.well-known/security.txt)|–|
+|[Tilburg University](https://www.tilburguniversity.edu)|[security.txt](https://www.tilburguniversity.edu/.well-known/security.txt)|–|
+|[VodafoneZiggo](https://www.vodafoneziggo.nl)|[security.txt](https://www.vodafone.nl/.well-known/security.txt)|security.txt links to a reporting page that no longer shows a policy.|
+|[Wageningen University & Research](https://www.wur.nl)|[security.txt](https://www.wur.nl/.well-known/security.txt)|–|
 
 ## Hall of Fame
 
@@ -195,3 +197,5 @@ These programs may credit researchers publicly. Terms vary.
 - [Utrecht University](https://www.uu.nl/en/node/1599/responsible-disclosure)
 - [UWV](https://www.uwv.nl/en/about-this-site/vulnerability-disclosure-policy)
 - [Wageningen University & Research](https://www.wur.nl/.well-known/security.txt)
+
+Generated from [`programs/nl.yaml`](../programs/nl.yaml). Do not edit this page by hand.

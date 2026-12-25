@@ -1,12 +1,14 @@
 # 🇬🇧 United Kingdom
 
-Generated from [`programs/gb.yaml`](../programs/gb.yaml). Do not edit this page by hand. Check the organization's current terms before testing: neither this list nor a `security.txt` grants permission to test.
-
-[← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
+[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
 **123 named entries** · 119 active · 3 uncertain · 1 paused
 
+**Jump to:** [Public bug bounties](#public-bug-bounties) (28) · [Private bug bounties](#private-bug-bounties) (2) · [Disclosure policies](#disclosure-policies) (61) · [Contact only](#contact-only) (32) · [Hall of Fame](#hall-of-fame) (20)
+
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
+
+Read the organization's current terms before testing. Neither this list nor a `security.txt` grants permission to test.
 
 ## Public bug bounties
 
@@ -30,7 +32,6 @@ Active programs with cash rewards · **27**
 |[Kape Technologies](https://www.kape.com) - [ExpressVPN](https://www.expressvpn.com)|[YesWeHack](https://yeswehack.com/programs/expressvpn-bug-bounty-program)<br>[security.txt](https://www.expressvpn.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Kape states it is headquartered in London; YesWeHack lists the program country as the Isle of Man.|
 |[Kape Technologies](https://www.kape.com) - [Private Internet Access](https://www.privateinternetaccess.com)|[YesWeHack](https://yeswehack.com/programs/private-internet-access-bug-bounty-program)<br>[security.txt](https://www.privateinternetaccess.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Kape states it is headquartered in London; YesWeHack lists the program country as the Isle of Man.|
 |[Moneybox](https://www.moneyboxapp.com)|[YesWeHack](https://yeswehack.com/programs/moneybox-bug-bounty)<br>[security.txt](https://moneyboxapp.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|–|
-|[Monzo](https://monzo.com) <span title="Paused">⏸️</span>|[Intigriti](https://app.intigriti.com/programs/monzobank/monzopublicbugbountyprogram/detail)<br>[security.txt](https://monzo.com/.well-known/security.txt)|<span title="Money">💰</span>|Intigriti lists the public programme as suspended. The bank's file still publishes its security email and encryption keys.<br>[Intigriti public programme announcement](https://www.intigriti.com/blog/customer-stories/monzo-launches-public-bug-bounty-program-to-strengthen-digital-security)|
 |[Paddle](https://www.paddle.com)|[YesWeHack](https://yeswehack.com/programs/paddle-com-public-bug-bounty-program)<br>[security.txt](https://www.paddle.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|–|
 |[PortSwigger](https://portswigger.net)|[HackerOne](https://hackerone.com/portswigger)|<span title="Money">💰</span>|–|
 |[Rapyd](https://www.rapyd.net)|[Bugcrowd](https://bugcrowd.com/engagements/rapyd)|<span title="Money">💰</span>|–|
@@ -42,6 +43,7 @@ Active programs with cash rewards · **27**
 |[Wise](https://wise.com)|[Bugcrowd](https://bugcrowd.com/engagements/wise)<br>[security.txt](https://wise.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|–|
 |[Yoti](https://www.yoti.com)|[HackerOne](https://hackerone.com/yoti)|<span title="Money">💰</span>|–|
 |[ZOZO](https://corp.zozo.com) - [Lyst](https://www.lyst.com)|[HackerOne](https://hackerone.com/lyst)|<span title="Money">💰</span>|Lyst is a London-based subsidiary of the Japanese ZOZO group since 2025.|
+|[Monzo](https://monzo.com) <span title="Paused">⏸️</span>|[Intigriti](https://app.intigriti.com/programs/monzobank/monzopublicbugbountyprogram/detail)<br>[security.txt](https://monzo.com/.well-known/security.txt)|<span title="Money">💰</span>|Intigriti lists the public programme as suspended. The bank's file still publishes its security email and encryption keys.<br>[Intigriti public programme announcement](https://www.intigriti.com/blog/customer-stories/monzo-launches-public-bug-bounty-program-to-strengthen-digital-security)|
 
 ## Private bug bounties
 
@@ -69,7 +71,6 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Centrica](https://www.centrica.com) - [British Gas](https://www.britishgas.co.uk)|[Policy](https://www.britishgas.co.uk/legal-compliance/responsible-disclosure.html)|–|–|
 |[City of York Council](https://www.york.gov.uk)|[Policy](https://www.york.gov.uk/security)<br>[security.txt](https://www.york.gov.uk/.well-known/security.txt)|–|–|
 |[Clarivate](https://clarivate.com)|[HackerOne](https://hackerone.com/clarivate)|–|Clarivate plc is incorporated in Jersey and headquartered in London.|
-|[Co-op](https://www.coop.co.uk) <span title="Uncertain status">⚠️</span>|[Policy](https://www.coop.co.uk/terms/vulnerability-disclosure)|–|The security.txt expired in September 2026 and the policy page blocks automated access.|
 |[Consumer Council for Water](https://www.ccw.org.uk)|[HackerOne](https://www.ccw.org.uk/vulnerability-reporting/)|–|The official reporting policy directs submissions to the organisation's HackerOne form.|
 |[Coventry Building Society](https://www.coventrybuildingsociety.co.uk) - [The Co-operative Bank](https://www.co-operativebank.co.uk)|[Policy](https://www.co-operativebank.co.uk/help-and-support/fraud-and-security/responsible-security-disclosure/)|–|Also covers the smile brand.|
 |[Darktrace](https://www.darktrace.com)|[Policy](https://www.darktrace.com/legal/vulnerability-disclosure-policy)|–|–|
@@ -118,46 +119,47 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[TrueLayer](https://truelayer.com)|[Intigriti](https://www.intigriti.com/programs/truelayer/truelayervdp/detail)|–|–|
 |[University of York](https://www.york.ac.uk)|[Policy](https://www.york.ac.uk/it-services/about/policies/vulnerability-disclosure/)<br>[security.txt](https://www.york.ac.uk/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|–|
 |[Vodafone Group](https://www.vodafone.com)|[HackerOne](https://hackerone.com/vodafone)|–|–|
+|[Co-op](https://www.coop.co.uk) <span title="Uncertain status">⚠️</span>|[Policy](https://www.coop.co.uk/terms/vulnerability-disclosure)|–|The security.txt expired in September 2026 and the policy page blocks automated access.|
 |[Zoopla](https://www.zoopla.co.uk) <span title="Uncertain status">⚠️</span>|[Policy](https://www.zoopla.co.uk/vulnerability-disclosure/)|–|The security.txt expired in February 2026 and the policy page blocks automated access.|
 
 ## Contact only
 
 Only a reporting channel is documented, such as a `security.txt`.
 
-|Organization|Reporting|Rewards|Notes and source|
-|---|---|---|---|
-|[Aberystwyth University](https://www.aber.ac.uk)|[security.txt](https://www.aber.ac.uk/.well-known/security.txt)|–|–|
-|[Alan Turing Institute](https://www.turing.ac.uk)|[security.txt](https://www.turing.ac.uk/.well-known/security.txt)|–|The security.txt links a vulnerability disclosure policy page that blocks automated access.|
-|[Andrews & Arnold](https://www.aa.net.uk)|[security.txt](https://www.aa.net.uk/.well-known/security.txt)|–|–|
-|[Barclays](https://home.barclays)|[security.txt](https://home.barclays/.well-known/security.txt)|–|The security.txt also points to a responsible disclosure portal that blocks automated access.|
-|[Burberry](https://www.burberry.com)|[security.txt](https://www.burberry.com/.well-known/security.txt)|–|–|
-|[ClearBank](https://clear.bank)|[security.txt](https://www.clear.bank/.well-known/security.txt)|–|–|
-|[Colt Technology Services](https://www.colt.net)|[security.txt](https://www.colt.net/.well-known/security.txt)|–|–|
-|[Comparethemarket](https://www.comparethemarket.com)|[security.txt](https://www.comparethemarket.com/.well-known/security.txt)|–|The security.txt points to a HackerOne program that is not public.|
-|[DoorDash](https://www.doordash.com) - [Deliveroo](https://deliveroo.co.uk)|[security.txt](https://security-report.deliveroo.net/.well-known/security.txt)|–|–|
-|[DPDgroup](https://www.dpd.com) - [DPD UK](https://www.dpd.co.uk)|[security.txt](https://www.dpd.co.uk/.well-known/security.txt)|–|The security.txt points to a HackerOne program that is not public.|
-|[Dunelm](https://www.dunelm.com)|[security.txt](https://www.dunelm.com/.well-known/security.txt)|–|–|
-|[Form3](https://www.form3.tech)|[security.txt](https://www.form3.tech/.well-known/security.txt)|–|–|
-|[GSK](https://www.gsk.com)|[security.txt](https://www.gsk.com/.well-known/security.txt)|–|The security.txt contact is the GSK Speak Up reporting portal.|
-|[Hargreaves Lansdown](https://www.hl.co.uk)|[security.txt](https://www.hl.co.uk/.well-known/security.txt)|–|The security.txt points to a hosted vulnerability disclosure portal.|
-|[Lancaster University](https://www.lancaster.ac.uk)|[security.txt](https://www.lancaster.ac.uk/.well-known/security.txt)|–|–|
-|[Lloyd's of London](https://www.lloyds.com)|[security.txt](https://www.lloyds.com/.well-known/security.txt)|–|–|
-|[Manchester Airports Group](https://www.magairports.com)|[security.txt](https://www.manchesterairport.co.uk/.well-known/security.txt)|–|Also published on stansted.co.uk.|
-|[NHS England](https://www.england.nhs.uk)|[security.txt](https://www.nhs.uk/.well-known/security.txt)|–|The nhs.uk security.txt points to a HackerOne submission form.|
-|[Nikkei](https://www.nikkei.co.jp) - [Financial Times](https://www.ft.com)|[security.txt](https://www.ft.com/.well-known/security.txt)|–|The security.txt also links a vulnerability report page that blocks automated access.|
-|[Quantexa](https://www.quantexa.com)|[security.txt](https://www.quantexa.com/.well-known/security.txt)|–|–|
-|[Raspberry Pi](https://www.raspberrypi.com)|[security.txt](https://www.raspberrypi.com/.well-known/security.txt)|–|The security.txt also links a security page with acknowledgements.|
-|[Sage](https://www.sage.com)|[security.txt](https://www.sage.com/.well-known/security.txt)|–|–|
-|[Schroders](https://www.schroders.com)|[security.txt](https://www.schroders.com/.well-known/security.txt)|–|–|
-|[SecureFlag](https://www.secureflag.com)|[security.txt](https://www.secureflag.com/.well-known/security.txt)|–|–|
-|[Softcat](https://www.softcat.com)|[security.txt](https://www.softcat.com/.well-known/security.txt)|–|–|
-|[TalkTalk](https://www.talktalk.co.uk)|[security.txt](https://www.talktalk.co.uk/.well-known/security.txt)|–|–|
-|[Trading 212](https://www.trading212.com)|[security.txt](https://www.trading212.com/.well-known/security.txt)|–|–|
-|[UK Parliament](https://www.parliament.uk)|[security.txt](https://www.parliament.uk/.well-known/security.txt)|–|The security.txt points to a HackerOne submission form.|
-|[University of Warwick](https://warwick.ac.uk)|[security.txt](https://www.warwick.ac.uk/.well-known/security.txt)|–|–|
-|[Which?](https://www.which.co.uk)|[security.txt](https://www.which.co.uk/.well-known/security.txt)|–|–|
-|[Zen Internet](https://www.zen.co.uk)|[security.txt](https://www.zen.co.uk/.well-known/security.txt)|–|–|
-|[Zilch](https://www.zilch.com)|[security.txt](https://www.zilch.com/.well-known/security.txt)|–|–|
+|Organization|Reporting|Notes and source|
+|---|---|---|
+|[Aberystwyth University](https://www.aber.ac.uk)|[security.txt](https://www.aber.ac.uk/.well-known/security.txt)|–|
+|[Alan Turing Institute](https://www.turing.ac.uk)|[security.txt](https://www.turing.ac.uk/.well-known/security.txt)|The security.txt links a vulnerability disclosure policy page that blocks automated access.|
+|[Andrews & Arnold](https://www.aa.net.uk)|[security.txt](https://www.aa.net.uk/.well-known/security.txt)|–|
+|[Barclays](https://home.barclays)|[security.txt](https://home.barclays/.well-known/security.txt)|The security.txt also points to a responsible disclosure portal that blocks automated access.|
+|[Burberry](https://www.burberry.com)|[security.txt](https://www.burberry.com/.well-known/security.txt)|–|
+|[ClearBank](https://clear.bank)|[security.txt](https://www.clear.bank/.well-known/security.txt)|–|
+|[Colt Technology Services](https://www.colt.net)|[security.txt](https://www.colt.net/.well-known/security.txt)|–|
+|[Comparethemarket](https://www.comparethemarket.com)|[security.txt](https://www.comparethemarket.com/.well-known/security.txt)|The security.txt points to a HackerOne program that is not public.|
+|[DoorDash](https://www.doordash.com) - [Deliveroo](https://deliveroo.co.uk)|[security.txt](https://security-report.deliveroo.net/.well-known/security.txt)|–|
+|[DPDgroup](https://www.dpd.com) - [DPD UK](https://www.dpd.co.uk)|[security.txt](https://www.dpd.co.uk/.well-known/security.txt)|The security.txt points to a HackerOne program that is not public.|
+|[Dunelm](https://www.dunelm.com)|[security.txt](https://www.dunelm.com/.well-known/security.txt)|–|
+|[Form3](https://www.form3.tech)|[security.txt](https://www.form3.tech/.well-known/security.txt)|–|
+|[GSK](https://www.gsk.com)|[security.txt](https://www.gsk.com/.well-known/security.txt)|The security.txt contact is the GSK Speak Up reporting portal.|
+|[Hargreaves Lansdown](https://www.hl.co.uk)|[security.txt](https://www.hl.co.uk/.well-known/security.txt)|The security.txt points to a hosted vulnerability disclosure portal.|
+|[Lancaster University](https://www.lancaster.ac.uk)|[security.txt](https://www.lancaster.ac.uk/.well-known/security.txt)|–|
+|[Lloyd's of London](https://www.lloyds.com)|[security.txt](https://www.lloyds.com/.well-known/security.txt)|–|
+|[Manchester Airports Group](https://www.magairports.com)|[security.txt](https://www.manchesterairport.co.uk/.well-known/security.txt)|Also published on stansted.co.uk.|
+|[NHS England](https://www.england.nhs.uk)|[security.txt](https://www.nhs.uk/.well-known/security.txt)|The nhs.uk security.txt points to a HackerOne submission form.|
+|[Nikkei](https://www.nikkei.co.jp) - [Financial Times](https://www.ft.com)|[security.txt](https://www.ft.com/.well-known/security.txt)|The security.txt also links a vulnerability report page that blocks automated access.|
+|[Quantexa](https://www.quantexa.com)|[security.txt](https://www.quantexa.com/.well-known/security.txt)|–|
+|[Raspberry Pi](https://www.raspberrypi.com)|[security.txt](https://www.raspberrypi.com/.well-known/security.txt)|The security.txt also links a security page with acknowledgements.|
+|[Sage](https://www.sage.com)|[security.txt](https://www.sage.com/.well-known/security.txt)|–|
+|[Schroders](https://www.schroders.com)|[security.txt](https://www.schroders.com/.well-known/security.txt)|–|
+|[SecureFlag](https://www.secureflag.com)|[security.txt](https://www.secureflag.com/.well-known/security.txt)|–|
+|[Softcat](https://www.softcat.com)|[security.txt](https://www.softcat.com/.well-known/security.txt)|–|
+|[TalkTalk](https://www.talktalk.co.uk)|[security.txt](https://www.talktalk.co.uk/.well-known/security.txt)|–|
+|[Trading 212](https://www.trading212.com)|[security.txt](https://www.trading212.com/.well-known/security.txt)|–|
+|[UK Parliament](https://www.parliament.uk)|[security.txt](https://www.parliament.uk/.well-known/security.txt)|The security.txt points to a HackerOne submission form.|
+|[University of Warwick](https://warwick.ac.uk)|[security.txt](https://www.warwick.ac.uk/.well-known/security.txt)|–|
+|[Which?](https://www.which.co.uk)|[security.txt](https://www.which.co.uk/.well-known/security.txt)|–|
+|[Zen Internet](https://www.zen.co.uk)|[security.txt](https://www.zen.co.uk/.well-known/security.txt)|–|
+|[Zilch](https://www.zilch.com)|[security.txt](https://www.zilch.com/.well-known/security.txt)|–|
 
 ## Hall of Fame
 
@@ -183,3 +185,5 @@ These programs may credit researchers publicly. Terms vary.
 - [Trip.com Group / Skyscanner](https://bugcrowd.com/engagements/skyscanner)
 - [University of York](https://www.york.ac.uk/it-services/about/policies/vulnerability-disclosure/)
 - [Wise](https://bugcrowd.com/engagements/wise)
+
+Generated from [`programs/gb.yaml`](../programs/gb.yaml). Do not edit this page by hand.

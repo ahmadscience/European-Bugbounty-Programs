@@ -1,12 +1,14 @@
 # 🇱🇺 Luxembourg
 
-Generated from [`programs/lu.yaml`](../programs/lu.yaml). Do not edit this page by hand. Check the organization's current terms before testing: neither this list nor a `security.txt` grants permission to test.
-
-[← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
+[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
 **14 named entries** · 14 active · 0 uncertain · 0 paused
 
+**Jump to:** [Public bug bounties](#public-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (10) · [Contact only](#contact-only) (3) · [Hall of Fame](#hall-of-fame) (3)
+
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
+
+Read the organization's current terms before testing. Neither this list nor a `security.txt` grants permission to test.
 
 ## Public bug bounties
 
@@ -37,11 +39,11 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 Only a reporting channel is documented, such as a `security.txt`.
 
-|Organization|Reporting|Rewards|Notes and source|
-|---|---|---|---|
-|[Cegecom](https://cegecom.lu)|[security.txt](https://cegecom.lu/.well-known/security.txt)|–|The contact file publishes security@eon.com and expires on 2028-03-31.<br>[Cegecom imprint](https://cegecom.lu/de/impressum)|
-|[Commission de Surveillance du Secteur Financier](https://www.cssf.lu)|[security.txt](https://www.cssf.lu/.well-known/security.txt)|–|The contact file publishes alert.itsecurity@cssf.lu and expires in 2030.<br>[CSSF contacts](https://www.cssf.lu/en/contacts)|
-|[POST Luxembourg](https://www.post.lu)|[security.txt](https://www.post.lu/.well-known/security.txt)|–|The published file directs security reports to the DEEP CSIRT.|
+|Organization|Reporting|Notes and source|
+|---|---|---|
+|[Cegecom](https://cegecom.lu)|[security.txt](https://cegecom.lu/.well-known/security.txt)|The contact file publishes security@eon.com and expires on 2028-03-31.<br>[Cegecom imprint](https://cegecom.lu/de/impressum)|
+|[Commission de Surveillance du Secteur Financier](https://www.cssf.lu)|[security.txt](https://www.cssf.lu/.well-known/security.txt)|The contact file publishes alert.itsecurity@cssf.lu and expires in 2030.<br>[CSSF contacts](https://www.cssf.lu/en/contacts)|
+|[POST Luxembourg](https://www.post.lu)|[security.txt](https://www.post.lu/.well-known/security.txt)|The published file directs security reports to the DEEP CSIRT.|
 
 ## Hall of Fame
 
@@ -50,3 +52,5 @@ These programs may credit researchers publicly. Terms vary.
 - [AcceLUX](https://accelux.ai/security)
 - [Ferrero](https://hackerone.com/ferrero)
 - [National Cybersecurity Competence Center / MONARC](https://www.monarc.lu/community/vulnerability-disclosure)
+
+Generated from [`programs/lu.yaml`](../programs/lu.yaml). Do not edit this page by hand.

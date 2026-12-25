@@ -1,12 +1,14 @@
 # 🇷🇸 Serbia
 
-Generated from [`programs/rs.yaml`](../programs/rs.yaml). Do not edit this page by hand. Check the organization's current terms before testing: neither this list nor a `security.txt` grants permission to test.
-
-[← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
+[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
 **11 named entries** · 11 active · 0 uncertain · 0 paused
 
+**Jump to:** [Disclosure policies](#disclosure-policies) (8) · [Contact only](#contact-only) (3) · [Hall of Fame](#hall-of-fame) (2)
+
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
+
+Read the organization's current terms before testing. Neither this list nor a `security.txt` grants permission to test.
 
 ## Disclosure policies
 
@@ -27,11 +29,11 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 Only a reporting channel is documented, such as a `security.txt`.
 
-|Organization|Reporting|Rewards|Notes and source|
-|---|---|---|---|
-|[ALTA banka](https://altabanka.rs)|[Contact](https://altabanka.rs/.well-known/security.txt)|–|The signed contact file publishes infosec@altabanka.rs. The business conditions identify ALTA banka a.d. in Belgrade.<br>[ALTA banka general business conditions](https://altabanka.rs/static/uploads/2026/03/General-business-conditions-for-the-payment-services-provision.pdf)|
-|[BSC IT Solutions](https://bscsolutions.rs)|[Contact](https://bscsolutions.rs/information-security-policy)|–|The information security policy asks for vulnerability reports at office@bscsolutions.rs. The contacts identify BSC IT SOLUTIONS DOO in Zrenjanin.<br>[BSC IT Solutions contacts and operator](https://bscsolutions.rs/contact/)|
-|[SubvencijeRadar](https://www.subvencijeradar.rs)|[Contact](https://www.subvencijeradar.rs/kontakt.html)|–|The contact page invites vulnerability reports for the service. The privacy notice identifies it as a project registered in Serbia.<br>[Serbian operator information](https://www.subvencijeradar.rs/privatnost.html)|
+|Organization|Reporting|Notes and source|
+|---|---|---|
+|[ALTA banka](https://altabanka.rs)|[Contact](https://altabanka.rs/.well-known/security.txt)|The signed contact file publishes infosec@altabanka.rs. The business conditions identify ALTA banka a.d. in Belgrade.<br>[ALTA banka general business conditions](https://altabanka.rs/static/uploads/2026/03/General-business-conditions-for-the-payment-services-provision.pdf)|
+|[BSC IT Solutions](https://bscsolutions.rs)|[Contact](https://bscsolutions.rs/information-security-policy)|The information security policy asks for vulnerability reports at office@bscsolutions.rs. The contacts identify BSC IT SOLUTIONS DOO in Zrenjanin.<br>[BSC IT Solutions contacts and operator](https://bscsolutions.rs/contact/)|
+|[SubvencijeRadar](https://www.subvencijeradar.rs)|[Contact](https://www.subvencijeradar.rs/kontakt.html)|The contact page invites vulnerability reports for the service. The privacy notice identifies it as a project registered in Serbia.<br>[Serbian operator information](https://www.subvencijeradar.rs/privatnost.html)|
 
 ## Hall of Fame
 
@@ -39,3 +41,5 @@ These programs may credit researchers publicly. Terms vary.
 
 - [mBrainTrain](https://mbraintrain.com/security-policy)
 - [Privredna.rs](https://www.privredna.rs/pravni/bezbednost)
+
+Generated from [`programs/rs.yaml`](../programs/rs.yaml). Do not edit this page by hand.

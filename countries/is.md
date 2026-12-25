@@ -1,12 +1,14 @@
 # 🇮🇸 Iceland
 
-Generated from [`programs/is.yaml`](../programs/is.yaml). Do not edit this page by hand. Check the organization's current terms before testing: neither this list nor a `security.txt` grants permission to test.
-
-[← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
+[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
 **13 named entries** · 13 active · 0 uncertain · 0 paused
 
+**Jump to:** [Public bug bounties](#public-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (8) · [Contact only](#contact-only) (4) · [Hall of Fame](#hall-of-fame) (3)
+
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
+
+Read the organization's current terms before testing. Neither this list nor a `security.txt` grants permission to test.
 
 ## Public bug bounties
 
@@ -35,17 +37,19 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 Only a reporting channel is documented, such as a `security.txt`.
 
-|Organization|Reporting|Rewards|Notes and source|
-|---|---|---|---|
-|[Controlant](https://www.controlant.com)|[security.txt](https://www.controlant.com/.well-known/security.txt)|–|The security contact file publishes security@controlant.com and expires on 2027-09-19. The terms identify Controlant hf. as a company incorporated in Iceland.<br>[Terms of use with Icelandic operator](https://www.controlant.com/terms-of-use)|
-|[GRID](https://grid.is)|[Contact](https://grid.is/security)<br>[security.txt](https://grid.is/.well-known/security.txt)|–|The security page gives security@grid.is for vulnerability reports and asks for reasonable time before public disclosure. The privacy policy identifies GRID ehf. as the controller.<br>[Privacy policy with GRID ehf. details](https://grid.is/privacy-policy)|
-|[Síminn](https://www.siminn.is)|[security.txt](https://www.siminn.is/.well-known/security.txt)|–|The security contact file publishes security@siminn.is and expires on 2030-01-02.<br>[Source](https://static.siminn.is/Webflow/Skjol/skilmalar/S%C3%ADminn/vottad_stjornunarkerfi_upplysingaoryggis.pdf#page=1)|
-|[Íslandsbanki](https://www.islandsbanki.is)|[security.txt](https://www.islandsbanki.is/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The contact file publishes secops@islandsbanki.is, points to Defend Iceland for bounty reports and links the acknowledgement page.<br>[Acknowledgement page](https://www.islandsbanki.is/en/article/thanks)|
+|Organization|Reporting|Notes and source|
+|---|---|---|
+|[Controlant](https://www.controlant.com)|[security.txt](https://www.controlant.com/.well-known/security.txt)|The security contact file publishes security@controlant.com and expires on 2027-09-19. The terms identify Controlant hf. as a company incorporated in Iceland.<br>[Terms of use with Icelandic operator](https://www.controlant.com/terms-of-use)|
+|[GRID](https://grid.is)|[Contact](https://grid.is/security)<br>[security.txt](https://grid.is/.well-known/security.txt)|The security page gives security@grid.is for vulnerability reports and asks for reasonable time before public disclosure. The privacy policy identifies GRID ehf. as the controller.<br>[Privacy policy with GRID ehf. details](https://grid.is/privacy-policy)|
+|[Íslandsbanki](https://www.islandsbanki.is)|[security.txt](https://www.islandsbanki.is/.well-known/security.txt)|The contact file publishes secops@islandsbanki.is, points to Defend Iceland for bounty reports and links the acknowledgement page.<br>[Acknowledgement page](https://www.islandsbanki.is/en/article/thanks)|
+|[Síminn](https://www.siminn.is)|[security.txt](https://www.siminn.is/.well-known/security.txt)|The security contact file publishes security@siminn.is and expires on 2030-01-02.<br>[Source](https://static.siminn.is/Webflow/Skjol/skilmalar/S%C3%ADminn/vottad_stjornunarkerfi_upplysingaoryggis.pdf#page=1)|
 
 ## Hall of Fame
 
 These programs may credit researchers publicly. Terms vary.
 
 - [indó sparisjóður](https://indo.is/en/documents/responsible-disclosure)
-- [ISNIC](https://www.isnic.is/en/about/disclosure)
 - [Íslandsbanki](https://www.islandsbanki.is/.well-known/security.txt)
+- [ISNIC](https://www.isnic.is/en/about/disclosure)
+
+Generated from [`programs/is.yaml`](../programs/is.yaml). Do not edit this page by hand.

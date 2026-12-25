@@ -1,12 +1,14 @@
 # 🇦🇱 Albania
 
-Generated from [`programs/al.yaml`](../programs/al.yaml). Do not edit this page by hand. Check the organization's current terms before testing: neither this list nor a `security.txt` grants permission to test.
-
-[← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
+[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
 **9 named entries** · 9 active · 0 uncertain · 0 paused
 
+**Jump to:** [Disclosure policies](#disclosure-policies) (5) · [Contact only](#contact-only) (4) · [Hall of Fame](#hall-of-fame) (2)
+
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
+
+Read the organization's current terms before testing. Neither this list nor a `security.txt` grants permission to test.
 
 ## Disclosure policies
 
@@ -24,12 +26,12 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 Only a reporting channel is documented, such as a `security.txt`.
 
-|Organization|Reporting|Rewards|Notes and source|
-|---|---|---|---|
-|[Academy of Sciences of the Republic of Albania](https://akad.gov.al)|[security.txt](https://akad.gov.al/security.txt)|–|The published contact file lists itsupport@akad.gov.al and expires on 2030-05-20.<br>[Academy of Sciences contact page](https://akad.gov.al/contact/)|
-|[AEGNET](https://www.aegnet.al)|[Contact](https://www.aegnet.al/siguria.php)|–|Section 7 invites vulnerability reports for the operator's services.<br>[Albanian operator and registration number](https://www.aegnet.al/contact-us.php)|
-|[Autoriteti i Mbikeqyrjes Financiare](https://amf.gov.al) - [eSigurime](https://esigurime.amf.gov.al)|[security.txt](https://esigurime.amf.gov.al/.well-known/security.txt)|–|The contact file publishes amf@amf.gov.al and expires on 2027-11-30.<br>[AMF website](https://amf.gov.al/)|
-|[Host.al](https://host.al)|[security.txt](https://host.al/.well-known/security.txt)|–|The contact file publishes support@host.al and expires on 2027-11-16.<br>[Host.al about page](https://host.al/en/about-us/)|
+|Organization|Reporting|Notes and source|
+|---|---|---|
+|[Academy of Sciences of the Republic of Albania](https://akad.gov.al)|[security.txt](https://akad.gov.al/security.txt)|The published contact file lists itsupport@akad.gov.al and expires on 2030-05-20.<br>[Academy of Sciences contact page](https://akad.gov.al/contact/)|
+|[AEGNET](https://www.aegnet.al)|[Contact](https://www.aegnet.al/siguria.php)|Section 7 invites vulnerability reports for the operator's services.<br>[Albanian operator and registration number](https://www.aegnet.al/contact-us.php)|
+|[Autoriteti i Mbikeqyrjes Financiare](https://amf.gov.al) - [eSigurime](https://esigurime.amf.gov.al)|[security.txt](https://esigurime.amf.gov.al/.well-known/security.txt)|The contact file publishes amf@amf.gov.al and expires on 2027-11-30.<br>[AMF website](https://amf.gov.al/)|
+|[Host.al](https://host.al)|[security.txt](https://host.al/.well-known/security.txt)|The contact file publishes support@host.al and expires on 2027-11-16.<br>[Host.al about page](https://host.al/en/about-us/)|
 
 ## Hall of Fame
 
@@ -37,3 +39,5 @@ These programs may credit researchers publicly. Terms vary.
 
 - [Red Team Albania](https://www.rtacorp.co/disclosure)
 - [World Business Passport Online / AiTheory](https://aitheory.ai/legal/vulnerability-disclosure-policy)
+
+Generated from [`programs/al.yaml`](../programs/al.yaml). Do not edit this page by hand.

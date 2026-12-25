@@ -1,12 +1,14 @@
 # 🇯🇪 Jersey
 
-Generated from [`programs/je.yaml`](../programs/je.yaml). Do not edit this page by hand. Check the organization's current terms before testing: neither this list nor a `security.txt` grants permission to test.
-
-[← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
+[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
 **9 named entries** · 9 active · 0 uncertain · 0 paused
 
+**Jump to:** [Disclosure policies](#disclosure-policies) (8) · [Contact only](#contact-only) (1) · [Hall of Fame](#hall-of-fame) (3)
+
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
+
+Read the organization's current terms before testing. Neither this list nor a `security.txt` grants permission to test.
 
 ## Disclosure policies
 
@@ -27,9 +29,9 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 Only a reporting channel is documented, such as a `security.txt`.
 
-|Organization|Reporting|Rewards|Notes and source|
-|---|---|---|---|
-|[iTrack Ventures](https://itrackaml.com) - iTrackAML|[Contact](https://itrackaml.com/acceptable-use)|–|The published policy directs users to report vulnerabilities. The service terms identify the Jersey company.|
+|Organization|Reporting|Notes and source|
+|---|---|---|
+|[iTrack Ventures](https://itrackaml.com) - iTrackAML|[Contact](https://itrackaml.com/acceptable-use)|The published policy directs users to report vulnerabilities. The service terms identify the Jersey company.|
 
 ## Hall of Fame
 
@@ -38,3 +40,5 @@ These programs may credit researchers publicly. Terms vary.
 - [C5 Alliance](https://www.c5alliance.com/vulnerability-disclosure-policy)
 - [Cyber Tec Security](https://cybertecsecurity.com/vulnerability-disclosure-policy)
 - [Helix Technologies / VibeSafe](https://vibesafe.net/security)
+
+Generated from [`programs/je.yaml`](../programs/je.yaml). Do not edit this page by hand.

@@ -1,12 +1,14 @@
 # 🇷🇺 Russia
 
-Generated from [`programs/ru.yaml`](../programs/ru.yaml). Do not edit this page by hand. Check the organization's current terms before testing: neither this list nor a `security.txt` grants permission to test.
-
-[← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
+[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
 **24 named entries** · 24 active · 0 uncertain · 0 paused
 
+**Jump to:** [Public bug bounties](#public-bug-bounties) (21) · [Disclosure policies](#disclosure-policies) (3) · [Hall of Fame](#hall-of-fame) (1)
+
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
+
+Read the organization's current terms before testing. Neither this list nor a `security.txt` grants permission to test.
 
 ## Public bug bounties
 
@@ -51,3 +53,5 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 These programs may credit researchers publicly. Terms vary.
 
 - [Domodedovo Airport](https://dme.ru/security/disclosure-policy/)
+
+Generated from [`programs/ru.yaml`](../programs/ru.yaml). Do not edit this page by hand.

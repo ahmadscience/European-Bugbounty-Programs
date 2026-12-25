@@ -1,12 +1,14 @@
 # 🇵🇱 Poland
 
-Generated from [`programs/pl.yaml`](../programs/pl.yaml). Do not edit this page by hand. Check the organization's current terms before testing: neither this list nor a `security.txt` grants permission to test.
-
-[← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
+[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
 **34 named entries** · 31 active · 3 uncertain · 0 paused
 
+**Jump to:** [Public bug bounties](#public-bug-bounties) (17) · [Disclosure policies](#disclosure-policies) (5) · [Contact only](#contact-only) (12)
+
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
+
+Read the organization's current terms before testing. Neither this list nor a `security.txt` grants permission to test.
 
 ## Public bug bounties
 
@@ -28,9 +30,9 @@ Active programs with cash rewards · **16**
 |[NASK](https://nask.pl)|[Policy](https://hack.cert.pl/programs/nask-pib/nask/editions/2/)<br>[security.txt](https://nask.pl/.well-known/security.txt)|<span title="Money">💰</span>|Run in monthly editions on CERT Polska's hack.cert.pl platform. Rewards up to 20,000 PLN.<br>Launched Nov 2026|
 |[Release Management](https://www.releasemanagement.app)|[Bugcrowd](https://bugcrowd.com/engagements/releasemanagement)|<span title="Money">💰</span>|Atlassian Marketplace app vendor Y2 ENGR.|
 |[SaaSJet](https://saasjet.com)|[Bugcrowd](https://bugcrowd.com/engagements/saasjet)|<span title="Money">💰</span>|Atlassian Marketplace app vendor.|
-|[Shoper](https://www.shoper.pl) <span title="Uncertain status">⚠️</span>|[Policy](https://www.shoper.pl/bug-bounty/)|Unspecified|The page blocks automated requests. It is known only from a search result on shoper.pl, so its reward terms are unverified.|
 |[SolDevelo](https://www.soldevelo.com)|[Bugcrowd](https://bugcrowd.com/engagements/soldevelo)|<span title="Money">💰</span>|Atlassian Marketplace app vendor.|
 |[Xopero Software](https://xopero.com)|[Bugcrowd](https://bugcrowd.com/engagements/xopero-software-marketplace)|<span title="Money">💰</span>|Atlassian Marketplace apps.|
+|[Shoper](https://www.shoper.pl) <span title="Uncertain status">⚠️</span>|[Policy](https://www.shoper.pl/bug-bounty/)|Unspecified|The page blocks automated requests. It is known only from a search result on shoper.pl, so its reward terms are unverified.|
 
 ## Disclosure policies
 
@@ -38,27 +40,29 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
-|[Brainly](https://brainly.com) <span title="Uncertain status">⚠️</span>|[Policy](https://brainly.com/responsible-disclosure-program)<br>[security.txt](https://brainly.com/.well-known/security.txt)|–|The security.txt points to this policy, but the page blocks automated requests, so its terms are unverified.|
 |[CERT Polska](https://cert.pl)|[Policy](https://cert.pl/en/cvd/)<br>[security.txt](https://cert.pl/.well-known/security.txt)|–|National CVD coordinator. The policy also routes reports to CSIRT GOV and CSIRT MON where they are responsible.|
 |[InPost](https://inpost.pl)|[Policy](https://vdp.inpost.pl/p/Policy?lang=en-gb)<br>[security.txt](https://inpost.pl/.well-known/security.txt)|–|Self-hosted VDP portal. Reward terms could not be read, as the portal needs JavaScript.|
 |[Komputronik](https://www.komputronik.pl)|[Policy](https://www.komputronik.pl/bezpieczenstwo-produktow)|–|The Polish company publishes a dedicated form for reporting vulnerabilities.|
 |[Żabka Group](https://zabkagroup.com)|[Intigriti](https://app.intigriti.com/programs/zabkapolska/zabkagroup-vdp/detail)<br>[security.txt](https://zabka.pl/.well-known/security.txt)|–|–|
+|[Brainly](https://brainly.com) <span title="Uncertain status">⚠️</span>|[Policy](https://brainly.com/responsible-disclosure-program)<br>[security.txt](https://brainly.com/.well-known/security.txt)|–|The security.txt points to this policy, but the page blocks automated requests, so its terms are unverified.|
 
 ## Contact only
 
 Only a reporting channel is documented, such as a `security.txt`.
 
-|Organization|Reporting|Rewards|Notes and source|
-|---|---|---|---|
-|[CD Projekt](https://www.cdprojekt.com)|–|–|Reports go through a web form. The security.txt has no Expires field.<br>[security.txt](https://cdprojekt.com/.well-known/security.txt)|
-|[CD Projekt](https://www.cdprojekt.com) - [GOG](https://www.gog.com)|–|–|The security.txt has no Expires field.<br>[security.txt](https://gog.com/.well-known/security.txt)|
-|[Ceneo](https://www.ceneo.pl) <span title="Uncertain status">⚠️</span>|–|–|The file uses a nonstandard expiry format and gives 31 January 2023 as its expiry date.<br>[Historical security.txt](https://www.ceneo.pl/.well-known/security.txt)|
-|[Docplanner](https://www.docplanner.com) - [ZnanyLekarz](https://www.znanylekarz.pl)|–|–|The security.txt has no Expires field.<br>[security.txt](https://znanylekarz.pl/.well-known/security.txt)|
-|[Empik](https://www.empik.com)|–|–|The security.txt has no Expires field.<br>[security.txt](https://empik.com/.well-known/security.txt)|
-|[home.pl](https://home.pl)|[security.txt](https://home.pl/.well-known/security.txt)|–|–|
-|[IAI](https://www.idosell.com) - [IdoSell](https://www.idosell.com)|[security.txt](https://iai-sa.com/.well-known/security.txt)|–|–|
-|[mBank](https://www.mbank.pl)|[Contact](https://www.mbank.pl/bezpieczenstwo/cert/)|–|CERT mBank accepts reports of vulnerabilities. The security.txt has no Expires field.<br>[security.txt](https://mbank.pl/.well-known/security.txt)|
-|[Onet](https://www.onet.pl)|–|–|Contact is Ringier Axel Springer Polska. The security.txt has no Expires field.<br>[security.txt](https://www.onet.pl/.well-known/security.txt)|
-|[PKO Bank Polski](https://www.pkobp.pl)|[Contact](https://www.pkobp.pl/en/cert)|–|CERT PKO BP publishes an incident reporting address.|
-|[Terg](https://www.mediaexpert.pl) - [Media Expert](https://www.mediaexpert.pl)|[security.txt](https://mediaexpert.pl/.well-known/security.txt)|–|–|
-|[Wirtualna Polska](https://www.wp.pl)|[security.txt](https://holding.wp.pl/.well-known/security.txt)|–|–|
+|Organization|Reporting|Notes and source|
+|---|---|---|
+|[CD Projekt](https://www.cdprojekt.com)|–|Reports go through a web form. The security.txt has no Expires field.<br>[security.txt](https://cdprojekt.com/.well-known/security.txt)|
+|[CD Projekt](https://www.cdprojekt.com) - [GOG](https://www.gog.com)|–|The security.txt has no Expires field.<br>[security.txt](https://gog.com/.well-known/security.txt)|
+|[Docplanner](https://www.docplanner.com) - [ZnanyLekarz](https://www.znanylekarz.pl)|–|The security.txt has no Expires field.<br>[security.txt](https://znanylekarz.pl/.well-known/security.txt)|
+|[Empik](https://www.empik.com)|–|The security.txt has no Expires field.<br>[security.txt](https://empik.com/.well-known/security.txt)|
+|[home.pl](https://home.pl)|[security.txt](https://home.pl/.well-known/security.txt)|–|
+|[IAI](https://www.idosell.com) - [IdoSell](https://www.idosell.com)|[security.txt](https://iai-sa.com/.well-known/security.txt)|–|
+|[mBank](https://www.mbank.pl)|[Contact](https://www.mbank.pl/bezpieczenstwo/cert/)|CERT mBank accepts reports of vulnerabilities. The security.txt has no Expires field.<br>[security.txt](https://mbank.pl/.well-known/security.txt)|
+|[Onet](https://www.onet.pl)|–|Contact is Ringier Axel Springer Polska. The security.txt has no Expires field.<br>[security.txt](https://www.onet.pl/.well-known/security.txt)|
+|[PKO Bank Polski](https://www.pkobp.pl)|[Contact](https://www.pkobp.pl/en/cert)|CERT PKO BP publishes an incident reporting address.|
+|[Terg](https://www.mediaexpert.pl) - [Media Expert](https://www.mediaexpert.pl)|[security.txt](https://mediaexpert.pl/.well-known/security.txt)|–|
+|[Wirtualna Polska](https://www.wp.pl)|[security.txt](https://holding.wp.pl/.well-known/security.txt)|–|
+|[Ceneo](https://www.ceneo.pl) <span title="Uncertain status">⚠️</span>|–|The file uses a nonstandard expiry format and gives 31 January 2023 as its expiry date.<br>[Historical security.txt](https://www.ceneo.pl/.well-known/security.txt)|
+
+Generated from [`programs/pl.yaml`](../programs/pl.yaml). Do not edit this page by hand.

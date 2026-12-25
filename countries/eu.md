@@ -1,12 +1,14 @@
 # 🇪🇺 European Union institutions
 
-Generated from [`programs/eu.yaml`](../programs/eu.yaml). Do not edit this page by hand. Check the organization's current terms before testing: neither this list nor a `security.txt` grants permission to test.
-
-[← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
+[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
 **8 named entries** · 4 active · 1 uncertain · 0 paused · 3 closed
 
+**Jump to:** [Public bug bounties](#public-bug-bounties) (3) · [Disclosure policies](#disclosure-policies) (4) · [Contact only](#contact-only) (1) · [Hall of Fame](#hall-of-fame) (2)
+
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
+
+Read the organization's current terms before testing. Neither this list nor a `security.txt` grants permission to test.
 
 ## Public bug bounties
 
@@ -33,9 +35,9 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 Only a reporting channel is documented, such as a `security.txt`.
 
-|Organization|Reporting|Rewards|Notes and source|
-|---|---|---|---|
-|[European External Action Service](https://www.eeas.europa.eu) <span title="Uncertain status">⚠️</span>|–|–|The security.txt expired in April 2026.<br>[Expired security.txt](https://www.eeas.europa.eu/.well-known/security.txt)|
+|Organization|Reporting|Notes and source|
+|---|---|---|
+|[European External Action Service](https://www.eeas.europa.eu) <span title="Uncertain status">⚠️</span>|–|The security.txt expired in April 2026.<br>[Expired security.txt](https://www.eeas.europa.eu/.well-known/security.txt)|
 
 ## Hall of Fame
 
@@ -43,3 +45,5 @@ These programs may credit researchers publicly. Terms vary.
 
 - [CERT-EU](https://cert.europa.eu/coordinated-vulnerability-disclosure-policy)
 - [European Union Agency for Cybersecurity](https://www.enisa.europa.eu/responsible-disclosure-policy)
+
+Generated from [`programs/eu.yaml`](../programs/eu.yaml). Do not edit this page by hand.

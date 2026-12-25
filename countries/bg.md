@@ -1,12 +1,14 @@
 # 🇧🇬 Bulgaria
 
-Generated from [`programs/bg.yaml`](../programs/bg.yaml). Do not edit this page by hand. Check the organization's current terms before testing: neither this list nor a `security.txt` grants permission to test.
-
-[← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
+[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
 **15 named entries** · 14 active · 1 uncertain · 0 paused
 
+**Jump to:** [Public bug bounties](#public-bug-bounties) (3) · [Disclosure policies](#disclosure-policies) (11) · [Contact only](#contact-only) (1) · [Hall of Fame](#hall-of-fame) (7)
+
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
+
+Read the organization's current terms before testing. Neither this list nor a `security.txt` grants permission to test.
 
 ## Public bug bounties
 
@@ -40,9 +42,9 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 Only a reporting channel is documented, such as a `security.txt`.
 
-|Organization|Reporting|Rewards|Notes and source|
-|---|---|---|---|
-|[Bulgarian Cyber Security Foundation](https://csf.bg) - CSF.BG|[security.txt](https://csf.bg/.well-known/security.txt)|–|The contact file expires on 2027-08-03 and links the foundation's rules page.<br>[CSF.BG about page](https://csf.bg/za-nas)|
+|Organization|Reporting|Notes and source|
+|---|---|---|
+|[Bulgarian Cyber Security Foundation](https://csf.bg) - CSF.BG|[security.txt](https://csf.bg/.well-known/security.txt)|The contact file expires on 2027-08-03 and links the foundation's rules page.<br>[CSF.BG about page](https://csf.bg/za-nas)|
 
 ## Hall of Fame
 
@@ -55,3 +57,5 @@ These programs may credit researchers publicly. Terms vary.
 - [Paypercut](https://paypercut.com/security/vulnerability-disclosure-policy)
 - [SiteGround](https://www.siteground.com/term/92.htm)
 - [Tech Art / OfSec](https://ofsec.org/en/vulnerability-disclosure)
+
+Generated from [`programs/bg.yaml`](../programs/bg.yaml). Do not edit this page by hand.

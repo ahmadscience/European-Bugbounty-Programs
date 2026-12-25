@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Validate programs/*.yaml and render README.md and countries/*.md.
 
+countries/all.md lists every organization from every country on one page.
+
 Each file in programs/ holds the entries for one country, named by its
 lowercase ISO 3166-1 alpha-2 code (programs/de.yaml), plus programs/eu.yaml
 for EU institutions and programs/int.yaml for other international bodies
@@ -12,6 +14,7 @@ Usage: render.py [--validate | --check]
 import re
 import subprocess
 import sys
+import unicodedata
 from pathlib import Path
 
 import yaml
@@ -19,6 +22,7 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "programs"
 PAGES = ROOT / "countries"
+ALL = PAGES / "all.md"
 README = ROOT / "README.md"
 START = "<!-- programs:start -->"
 END = "<!-- programs:end -->"
@@ -265,8 +269,19 @@ def country_cell(p):
     return f"{flag(code)} [{COUNTRIES[code]}](countries/{code}.md)"
 
 
+# Letters that Unicode does not decompose into a base letter and an accent.
+FOLD = str.maketrans({"ø": "o", "ł": "l", "đ": "d", "ð": "d", "æ": "ae", "œ": "oe", "ß": "ss", "þ": "th", "ı": "i"})
+
+
+def fold(text):
+    """Lowercase without accents, so that Šiaulių sorts and files under S."""
+    text = unicodedata.normalize("NFKD", text.lower().translate(FOLD))
+    return "".join(c for c in text if not unicodedata.combining(c))
+
+
 def sort_key(p):
-    return (p["visibility"] == "undisclosed", p.get("name", "").lower(), p.get("unit", "").lower(), p["type"])
+    """Active entries first, then by name."""
+    return (not is_active(p), fold(p.get("name", "")), fold(p.get("unit", "")), p["type"])
 
 
 COLUMNS = [
@@ -275,6 +290,7 @@ COLUMNS = [
     ("Rewards", rewards),
     ("Notes and source", details),
 ]
+CONTACT_COLUMNS = [c for c in COLUMNS if c[1] is not rewards]
 
 
 def render_table(programs, columns=COLUMNS):
@@ -307,6 +323,67 @@ def public_cash(p):
     return SECTIONS[0][2](p) and "money" in p["rewards"] and is_active(p)
 
 
+def anchor(title):
+    return "#" + title.lower().replace(" ", "-")
+
+
+def kind(p):
+    if p["type"] == "contact-only":
+        return "Contact"
+    if p["type"] != "bug-bounty":
+        return "Policy"
+    return "Private bounty" if p["visibility"] == "private-known" else "Bug bounty"
+
+
+def report_link(p):
+    """The single best link for reporting, or the reference when no channel is linked."""
+    if "program_url" in p:
+        return platform_program({k: v for k, v in p.items() if k != "security_txt"})
+    if "security_txt" in p:
+        return link("security.txt", p["security_txt"])
+    return link(p.get("source_name", "Source"), p["source"])
+
+
+def letter(p):
+    first = fold(p["name"])[0]
+    return first.upper() if "a" <= first <= "z" else "0-9 and other"
+
+
+def render_all(programs):
+    """One page with every named entry, so that a single page search finds any organization."""
+    named = [p for p in programs if p["visibility"] != "undisclosed"]
+    groups = {}
+    for p in sorted(named, key=lambda p: (fold(p["name"]), fold(p.get("unit", "")), p["type"])):
+        groups.setdefault(letter(p), []).append(p)
+
+    def name(p):
+        text = f"**{p['name']}**" + (f" / {p['unit']}" if "unit" in p else "")
+        return text if is_active(p) else f"{text} {STATUS[p['status']][0]}"
+
+    columns = [
+        ("Organization", name),
+        ("Country", lambda p: f"{flag(p['_country'])} [{COUNTRIES[p['_country']]}]({p['_country']}.md)"),
+        ("Type", lambda p: kind(p) + (" 💰" if "money" in p["rewards"] else "")),
+        ("Report", report_link),
+    ]
+    letters = sorted(groups)
+    parts = [
+        "# All organizations A–Z",
+        "[← Start page](../README.md) · [Countries](../README.md#countries)",
+        f"**{len(named)} entries.** Press Ctrl+F or ⌘F and type a name. The country page has notes, sources and "
+        "all reward details.",
+        " · ".join(f"[{c}]({anchor(c)})" for c in letters),
+        "💰 Money · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed",
+    ]
+    for c in letters:
+        rows = ["|" + "|".join(cell(p) for _, cell in columns) + "|" for p in groups[c]]
+        parts.append("\n".join([f"## {c}", "", "|" + "|".join(n for n, _ in columns) + "|",
+                                "|" + "---|" * len(columns), *rows]))
+    parts.append("Generated from [`programs/`](../programs). Do not edit this page by hand. Neither this list nor a "
+                 "`security.txt` grants permission to test.")
+    return "\n\n".join(parts) + "\n"
+
+
 LEGEND = "💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed"
 
 
@@ -319,28 +396,35 @@ def render_country(code, programs):
              f" · {counts['paused']} paused")
     if counts["closed"]:
         stats += f" · {counts['closed']} closed"
+    hof = sorted((p for p in named if "hall-of-fame" in p["rewards"] and is_active(p)), key=sort_key)
+    jumps = [(title, sum(map(match, named))) for title, _, match in SECTIONS] + [("Hall of Fame", len(hof))]
     parts = [
         f"# {flag(code)} {COUNTRIES[code]}",
-        "Generated from [`programs/{0}.yaml`](../programs/{0}.yaml). Do not edit this page by hand. "
-        "Check the organization's current terms before testing: neither this list nor a `security.txt` "
-        "grants permission to test.".format(code),
-        f"[← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)",
-        stats, LEGEND,
+        "[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · "
+        "[Add or correct an entry](../CONTRIBUTING.md)",
+        stats,
+        "**Jump to:** " + " · ".join(f"[{title}]({anchor(title)}) ({n})" for title, n in jumps if n),
+        LEGEND,
+        "Read the organization's current terms before testing. Neither this list nor a `security.txt` "
+        "grants permission to test.",
     ]
+    if not named:
+        del parts[3]
     for title, intro, match in SECTIONS:
         rows = [p for p in named if match(p)]
         if rows:
             if match is SECTIONS[0][2]:
                 intro = f"Active programs with cash rewards · **{sum(public_cash(p) for p in rows)}**"
-            parts.append(f"## {title}\n\n" + (f"{intro}\n\n" if intro else "") + render_table(rows))
+            parts.append(f"## {title}\n\n" + (f"{intro}\n\n" if intro else "") + render_table(
+                rows, CONTACT_COLUMNS if match is SECTIONS[3][2] else COLUMNS))
         if match is SECTIONS[1][2] and undisclosed:
             parts.append(f"A further {len(undisclosed)} private entries without a name are left out of the "
                          "tables and counts.")
-    hof = sorted((p for p in named if "hall-of-fame" in p["rewards"] and is_active(p)), key=sort_key)
     if hof:
         parts.append("## Hall of Fame\n\nThese programs may credit researchers publicly. Terms vary.\n\n" + "\n".join(
             f"- {link(p['name'] + (' / ' + p['unit'] if 'unit' in p else ''), p.get('program_url') or p.get('security_txt') or p['url'])}"
             for p in hof))
+    parts.append(f"Generated from [`programs/{code}.yaml`](../programs/{code}.yaml). Do not edit this page by hand.")
     return "\n\n".join(parts) + "\n"
 
 
@@ -401,6 +485,7 @@ def outputs(programs):
     for p in programs:
         by_country.setdefault(p["_country"], []).append(p)
     files = {PAGES / f"{code}.md": render_country(code, rows) for code, rows in by_country.items()}
+    files[ALL] = render_all(programs)
     files[README] = replace_between(README.read_text(encoding="utf-8"), START, END, render(programs))
     return files
 
@@ -426,7 +511,7 @@ def main():
         path.unlink()
     for path, body in files.items():
         path.write_text(body, encoding="utf-8")
-    print(f"Rendered {len(programs)} entries into README.md and {len(files) - 1} country pages")
+    print(f"Rendered {len(programs)} entries into README.md and {len(files) - 2} country pages")
 
 
 if __name__ == "__main__":

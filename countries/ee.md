@@ -1,12 +1,14 @@
 # 🇪🇪 Estonia
 
-Generated from [`programs/ee.yaml`](../programs/ee.yaml). Do not edit this page by hand. Check the organization's current terms before testing: neither this list nor a `security.txt` grants permission to test.
-
-[← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
+[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
 **8 named entries** · 8 active · 0 uncertain · 0 paused
 
+**Jump to:** [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (7) · [Hall of Fame](#hall-of-fame) (3)
+
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
+
+Read the organization's current terms before testing. Neither this list nor a `security.txt` grants permission to test.
 
 ## Private bug bounties
 
@@ -37,3 +39,5 @@ These programs may credit researchers publicly. Terms vary.
 - [Berryfoot Brewing Co. / Kuulu](https://kuulu.ee/en/security)
 - [Tehisabiline](https://tehisabiline.ee/avalikustamine/)
 - [Veriff](https://app.intigriti.com/programs/veriff/veriffbugbounty/detail)
+
+Generated from [`programs/ee.yaml`](../programs/ee.yaml). Do not edit this page by hand.

@@ -1,12 +1,14 @@
 # 🇵🇹 Portugal
 
-Generated from [`programs/pt.yaml`](../programs/pt.yaml). Do not edit this page by hand. Check the organization's current terms before testing: neither this list nor a `security.txt` grants permission to test.
-
-[← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
+[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
 **17 named entries** · 17 active · 0 uncertain · 0 paused
 
+**Jump to:** [Disclosure policies](#disclosure-policies) (7) · [Contact only](#contact-only) (10) · [Hall of Fame](#hall-of-fame) (5)
+
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
+
+Read the organization's current terms before testing. Neither this list nor a `security.txt` grants permission to test.
 
 ## Disclosure policies
 
@@ -26,18 +28,18 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 Only a reporting channel is documented, such as a `security.txt`.
 
-|Organization|Reporting|Rewards|Notes and source|
-|---|---|---|---|
-|[Critical Software](https://criticalsoftware.com)|[security.txt](https://criticalsoftware.com/.well-known/security.txt)|–|The Coimbra company's contact file gives security@lavva.pt, a mailbox on the domain of Lavva, the agency that built its website.|
-|[Feedzai](https://www.feedzai.com)|–|–|security.txt lists a CSIRT contact but has no Expires field.<br>[security.txt](https://www.feedzai.com/.well-known/security.txt)|
-|[Instituto Politécnico de Beja](https://www.ipbeja.pt)|[security.txt](https://www.ipbeja.pt/security.txt)|–|The contact file gives csirt@ipbeja.pt.|
-|[Mindera](https://mindera.com)|[security.txt](https://mindera.com/.well-known/security.txt)|–|–|
-|[REN](https://www.ren.pt)|[security.txt](https://www.ren.pt/.well-known/security.txt)|–|Contact is the SOC of the national electricity and gas grid operator.|
-|[Universidade de Aveiro](https://www.ua.pt)|[security.txt](https://www.ua.pt/security.txt)|–|–|
-|[Universidade de Coimbra](https://www.uc.pt)|[security.txt](https://www.uc.pt/.well-known/security.txt)|–|–|
-|[Universidade de Leiria e Oeste](https://www.ipleiria.pt)|[security.txt](https://www.ipleiria.pt/.well-known/security.txt)|–|The contact file gives csirt@ipleiria.pt and expires on 2026-12-31. The institution was formerly Politécnico de Leiria.|
-|[Universidade de Trás-os-Montes e Alto Douro](https://www.utad.pt)|[security.txt](https://www.utad.pt/.well-known/security.txt)|–|The contact file gives csirt@utad.pt.|
-|[Universidade de Évora](https://www.uevora.pt)|[security.txt](https://uevora.pt/.well-known/security.txt)|–|The contact file gives csirt@uevora.pt.|
+|Organization|Reporting|Notes and source|
+|---|---|---|
+|[Critical Software](https://criticalsoftware.com)|[security.txt](https://criticalsoftware.com/.well-known/security.txt)|The Coimbra company's contact file gives security@lavva.pt, a mailbox on the domain of Lavva, the agency that built its website.|
+|[Feedzai](https://www.feedzai.com)|–|security.txt lists a CSIRT contact but has no Expires field.<br>[security.txt](https://www.feedzai.com/.well-known/security.txt)|
+|[Instituto Politécnico de Beja](https://www.ipbeja.pt)|[security.txt](https://www.ipbeja.pt/security.txt)|The contact file gives csirt@ipbeja.pt.|
+|[Mindera](https://mindera.com)|[security.txt](https://mindera.com/.well-known/security.txt)|–|
+|[REN](https://www.ren.pt)|[security.txt](https://www.ren.pt/.well-known/security.txt)|Contact is the SOC of the national electricity and gas grid operator.|
+|[Universidade de Aveiro](https://www.ua.pt)|[security.txt](https://www.ua.pt/security.txt)|–|
+|[Universidade de Coimbra](https://www.uc.pt)|[security.txt](https://www.uc.pt/.well-known/security.txt)|–|
+|[Universidade de Évora](https://www.uevora.pt)|[security.txt](https://uevora.pt/.well-known/security.txt)|The contact file gives csirt@uevora.pt.|
+|[Universidade de Leiria e Oeste](https://www.ipleiria.pt)|[security.txt](https://www.ipleiria.pt/.well-known/security.txt)|The contact file gives csirt@ipleiria.pt and expires on 2026-12-31. The institution was formerly Politécnico de Leiria.|
+|[Universidade de Trás-os-Montes e Alto Douro](https://www.utad.pt)|[security.txt](https://www.utad.pt/.well-known/security.txt)|The contact file gives csirt@utad.pt.|
 
 ## Hall of Fame
 
@@ -48,3 +50,5 @@ These programs may credit researchers publicly. Terms vary.
 - [NOS Comunicações](https://www.nos.pt/en/institutional/sustainability/responsible-conduct/security-and-privacy/cybersecurity-responsible-disclosure-of-vulnerabilities)
 - [RaiaWeb](https://raiaweb.pt/legal/vulnerability-disclosure)
 - [Sonae / Worten](https://institucional.worten.pt/divulgacao-responsavel-de-vulnerabilidades/)
+
+Generated from [`programs/pt.yaml`](../programs/pt.yaml). Do not edit this page by hand.

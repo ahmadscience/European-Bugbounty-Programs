@@ -1,12 +1,14 @@
 # 🇸🇰 Slovakia
 
-Generated from [`programs/sk.yaml`](../programs/sk.yaml). Do not edit this page by hand. Check the organization's current terms before testing: neither this list nor a `security.txt` grants permission to test.
-
-[← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
+[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
 **24 named entries** · 22 active · 2 uncertain · 0 paused
 
+**Jump to:** [Public bug bounties](#public-bug-bounties) (2) · [Disclosure policies](#disclosure-policies) (22) · [Hall of Fame](#hall-of-fame) (5)
+
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
+
+Read the organization's current terms before testing. Neither this list nor a `security.txt` grants permission to test.
 
 ## Public bug bounties
 
@@ -24,15 +26,14 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
 |[ANTIK Telecom](https://www.antik.sk)|[Policy](https://www.antik.sk/pages/hlasenie-zranitelnosti)|–|The Slovak policy publishes a vulnerability reporting channel.<br>[ANTIK Telecom about page](https://www.antik.sk/pages/o-antiku)|
+|[Československá obchodná banka](https://www.csob.sk) - [365.bank](https://365.bank)|[Policy](https://365.bank/security/policy.pdf)|<span title="Hall of Fame">🏆</span>|The bank publishes a vulnerability disclosure policy and offers public credit.<br>[365.bank contacts](https://365.bank/kontakt)|
 |[Codium](https://www.codium.sk)|[Policy](https://www.codium.sk/nahlasovanie-bezpecnostnych-zranitelnosti)|–|The Slovak page explains how to report security vulnerabilities.<br>[Codium contact page](https://www.codium.sk/kontakt/)|
 |[CSIRT.SK](https://csirt.sk)|[Policy](https://csirt.sk/nahlasit-zranitelnost.html)<br>[security.txt](https://csirt.sk/.well-known/security.txt)|–|–|
-|[ESET](https://www.eset.com) <span title="Uncertain status">⚠️</span>|[Policy](https://www.eset.com/int/security-vulnerability-reporting/)|<span title="Swag">👕</span> <span title="Hall of Fame">🏆</span> ?|The policy offers a goodie bag for confirmed reports and public credit. Direct automated requests return HTTP 429 or HTTP 403, while the page loads in a browser.<br>[ESET about page](https://www.eset.com/int/about/)|
 |[Industrial Property Office](https://www.indprop.gov.sk)|[Policy](https://www.indprop.gov.sk/en/office/official-board/cyber-security)|–|The office publishes a cyber security page with reporting information.<br>[Industrial Property Office contact page](https://www.indprop.gov.sk/en/contact)|
 |[InterWay](https://www.interway.sk)|[Policy](https://www.interway.sk/sluzby-riesenia/zodpovedne-oznamovanie-zranitelnosti/)|–|The company publishes responsible vulnerability disclosure instructions.<br>[InterWay contact page](https://www.interway.sk/kontakt/)|
 |[IstroSec](https://istrosec.com)|[Policy](https://istrosec.com/sk/cvd/)|–|The Slovak coordinated disclosure page accepts vulnerability reports.<br>[IstroSec website](https://istrosec.com/)|
 |[KOMENSKY](https://www.komensky.sk) - [Zborovna](https://www.zborovna.sk)|[Policy](https://www.zborovna.sk/pomoc/security-policy.md.utf8)|–|The Zborovna platform publishes a vulnerability disclosure policy.|
 |[MH Teplárenský holding](https://www.mhth.sk)|[Policy](https://www.mhth.sk/bezpecnostne-incidenty)|–|The company publishes a security incident and vulnerability reporting page.<br>[MH Teplárenský holding about page](https://www.mhth.sk/o-nas)|
-|[Ministry of Finance of the Slovak Republic](https://www.mfsr.sk) - CSIRT MFSR <span title="Uncertain status">⚠️</span>|[Policy](https://www.mfsr.sk/sk/verejnost/csirt-mfsr/nahlasit-zranitelnost/)|–|The page accepts vulnerability reports about Ministry of Finance systems at incident@mfsr.sk. Direct automated requests time out, while the page and the RFC 2350 page load in a browser.<br>[CSIRT MFSR RFC 2350](https://mfsr.sk/sk/verejnost/csirt-mfsr/rfc-2350/)|
 |[National Security Authority](https://www.nbu.gov.sk) - National Cyber Security Centre|[Policy](https://cvd.nbu.gov.sk/)|–|The Slovak national authority publishes a coordinated vulnerability disclosure policy and reporting portal.<br>[Responsible vulnerability disclosure policy](https://www.nbu.gov.sk/politika-pre-zodpovedne-oznamovanie-zranitelnosti/)|
 |[PosAm](https://www.posam.sk)|[Policy](https://www.posam.sk/nahlasenie-bezpecnostnej-zranitelnosti)|<span title="Hall of Fame">🏆</span>|The Slovak vulnerability disclosure page offers public credit.|
 |[SK-CERT](https://www.sk-cert.sk)|[Policy](https://www.sk-cert.sk/sk/rady-a-navody/oznamovanie-zranitelnosti/index.html)|–|–|
@@ -44,14 +45,17 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[ttc, s.r.o.](https://www.ttc.sk/sk/)|[Policy](https://www.ttc.sk/sk/cra/)|–|The Slovak policy provides an email and a reporting form. The operator identifies its headquarters in Nitra.|
 |[VNET](https://www.vnet.sk)|[Policy](https://www.vnet.sk/sk/spolocne/koordinovane-zverejnovanie-zranitelnosti/)|–|The Bratislava network operator publishes coordinated disclosure instructions.|
 |[VONSCH](https://vonsch.sk)|[Policy](https://vonsch.sk/security/en)<br>[security.txt](https://vonsch.sk/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The disclosure policy offers public credit. The contact file expires on 2027-09-01.|
-|[Československá obchodná banka](https://www.csob.sk) - [365.bank](https://365.bank)|[Policy](https://365.bank/security/policy.pdf)|<span title="Hall of Fame">🏆</span>|The bank publishes a vulnerability disclosure policy and offers public credit.<br>[365.bank contacts](https://365.bank/kontakt)|
+|[ESET](https://www.eset.com) <span title="Uncertain status">⚠️</span>|[Policy](https://www.eset.com/int/security-vulnerability-reporting/)|<span title="Swag">👕</span> <span title="Hall of Fame">🏆</span> ?|The policy offers a goodie bag for confirmed reports and public credit. Direct automated requests return HTTP 429 or HTTP 403, while the page loads in a browser.<br>[ESET about page](https://www.eset.com/int/about/)|
+|[Ministry of Finance of the Slovak Republic](https://www.mfsr.sk) - CSIRT MFSR <span title="Uncertain status">⚠️</span>|[Policy](https://www.mfsr.sk/sk/verejnost/csirt-mfsr/nahlasit-zranitelnost/)|–|The page accepts vulnerability reports about Ministry of Finance systems at incident@mfsr.sk. Direct automated requests time out, while the page and the RFC 2350 page load in a browser.<br>[CSIRT MFSR RFC 2350](https://mfsr.sk/sk/verejnost/csirt-mfsr/rfc-2350/)|
 
 ## Hall of Fame
 
 These programs may credit researchers publicly. Terms vary.
 
+- [Československá obchodná banka / 365.bank](https://365.bank/security/policy.pdf)
 - [PosAm](https://www.posam.sk/nahlasenie-bezpecnostnej-zranitelnosti)
 - [Slovak Telekom](https://www.telekom.sk/wiki/ostatne/program-bug-bounty)
 - [Technical University of Košice / Formuláre TUKE](https://forms.uvt.tuke.sk/security-policy)
 - [VONSCH](https://vonsch.sk/security/en)
-- [Československá obchodná banka / 365.bank](https://365.bank/security/policy.pdf)
+
+Generated from [`programs/sk.yaml`](../programs/sk.yaml). Do not edit this page by hand.
