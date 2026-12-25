@@ -18,7 +18,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**1455 named entries** in 55 countries · 1342 active · 289 bug bounties · 705 disclosure policies · 348 contact only · Last updated 2026-12-25
+**1460 named entries** in 55 countries · 1347 active · 290 bug bounties · 708 disclosure policies · 349 contact only · Last updated 2026-12-25
 
 ## Countries
 
@@ -50,7 +50,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇬🇬 [Guernsey](countries/gg.md) | – | 5 | 1 | 6 |
 | 🇭🇺 [Hungary](countries/hu.md) | – | 10 | 1 | 11 |
 | 🇮🇸 [Iceland](countries/is.md) | 1 | 8 | 4 | 13 |
-| 🇮🇪 [Ireland](countries/ie.md) | – | 5 | – | 5 |
+| 🇮🇪 [Ireland](countries/ie.md) | 1 | 8 | 1 | 10 |
 | 🇮🇲 [Isle of Man](countries/im.md) | 1 | 4 | 2 | 7 |
 | 🇮🇹 [Italy](countries/it.md) | – | 5 | – | 5 |
 | 🇯🇪 [Jersey](countries/je.md) | – | 8 | 1 | 9 |
@@ -84,11 +84,11 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇻🇦 Vatican City | – | – | – | – |
 | 🇪🇺 [European Union institutions](countries/eu.md) | – | 4 | – | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 3 | 13 |
-| **Total** | **289** | **705** | **348** | **1342** |
+| **Total** | **290** | **708** | **349** | **1347** |
 
 ## Public bug bounties with cash rewards
 
-255 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
+256 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -166,6 +166,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Deutsche Telekom](https://www.telekom.com)|🇩🇪 [Germany](countries/de.md)|[Policy](https://www.telekom.com/bug-bounty-program)<br>[security.txt](https://www.telekom.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|–|
 |[Deutsche Telekom](https://www.telekom.com) - [T-Mobile Czech Republic](https://www.t-mobile.cz)|🇨🇿 [Czechia](countries/cz.md)|[Policy](https://www.t-mobile.cz/bug-bounty)|<span title="Money">💰</span>|Covers www.t-mobile.cz and muj.t-mobile.cz. The security.txt has no Expires field.<br>[security.txt](https://t-mobile.cz/.well-known/security.txt)|
 |[Deviniti](https://deviniti.com)|🇵🇱 [Poland](countries/pl.md)|[Bugcrowd](https://bugcrowd.com/engagements/deviniti)|<span title="Money">💰</span>|Atlassian Marketplace app vendor.|
+|[Distilled](https://www.distilled.ie)|🇮🇪 [Ireland](countries/ie.md)|[Policy](https://security.distilled.ie/hc/en-us)|<span title="Money">💰</span>|Distilled Ltd in Dublin publishes a responsible disclosure policy covering Daft.ie, DoneDeal.ie, Adverts.ie and other platforms. Bounties are paid via PayPal at its discretion.|
 |[DN](https://www.dn.no)|🇳🇴 [Norway](countries/no.md)|[Policy](https://www.dn.no/kundeservice/faq/vilkar-og-personvern/bug-bounty)|<span title="Money">💰</span>|Dagens Næringsliv. Reward based on severity, report to sikkerhet@dn.no.|
 |[Doctolib](https://www.doctolib.fr)|🇫🇷 [France](countries/fr.md)|[YesWeHack](https://yeswehack.com/programs/doctolib-public-bug-bounty-program)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|[Publisher programme announcement](https://about.doctolib.com/news/doctolib-announces-the-public-launch-of-its-bug-bounty-program/)|
 |[DPG Media](https://www.dpgmediagroup.com)|🇧🇪 [Belgium](countries/be.md)|[Intigriti](https://www.intigriti.com/programs/dpgm/dpgmedia/detail)<br>[security.txt](https://www.dpgmedia.be/.well-known/security.txt)|<span title="Money">💰</span>|Catch-all program for DPG Media sites without their own program.|

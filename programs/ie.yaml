@@ -58,3 +58,48 @@
   type: rdp
   program_url: https://www.wilsonhartnell.ie/responsible-disclosure-policy/
   rewards: []
+
+- name: Distilled
+  url: https://www.distilled.ie
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://security.distilled.ie/hc/en-us
+  rewards: [money]
+  comment: Distilled Ltd in Dublin publishes a responsible disclosure policy covering Daft.ie, DoneDeal.ie, Adverts.ie and other platforms. Bounties are paid via PayPal at its discretion.
+
+- name: RTÉ
+  url: https://www.rte.ie
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://rte.ie/.well-known/security.txt
+  comment: The contact file gives abuse@rte.ie.
+
+- name: Greencore
+  url: https://www.greencore.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://security.greencore.com/
+  rewards: []
+  comment: The Greencore Trust Center lists a responsible disclosure channel at disclosure@greencore.com; no bounty is offered.
+
+- name: Combilift
+  url: https://combilift.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://combilift.com/vulnerability-disclosure-policy/
+  rewards: []
+  comment: The Monaghan manufacturer publishes a coordinated vulnerability disclosure policy that covers its products and digital systems.
+
+- name: CORE Technology
+  url: https://coretechnology.ie
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://coretechnology.ie/vulnerability-disclosure-policy/
+  rewards: []
+  comment: The Mitchelstown company states that it pays no monetary rewards for reports.
