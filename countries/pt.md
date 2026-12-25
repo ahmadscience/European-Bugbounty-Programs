@@ -16,7 +16,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
-|[Altice Labs](https://www.alticelabs.com)|[Policy](https://www.alticelabs.com/vdp/)|–|R&D arm of Altice Portugal. Covers products it develops or distributes.|
+|[Altice Labs](https://www.alticelabs.com)|[Policy](https://www.alticelabs.com/vulnerability-report)|–|R&D arm of Altice Portugal. Covers products it develops or distributes.|
 |[Arrow Global Portugal](https://www.arrowglobal.pt)|[Policy](https://www.arrowglobal.pt/seguranca-e-privacidade/)|<span title="Hall of Fame">🏆</span>|The Lisbon company offers public recognition at its discretion and states that no financial compensation is offered.<br>[Arrow Global Portugal contacts](https://www.arrowglobal.pt/contactos/)|
 |[Atouch Winwel](https://atouch.com.pt)|[Policy](https://atouch.com.pt/politica-de-divulgacao-coordenada-de-vulnerabilidades-2/)|<span title="Hall of Fame">🏆</span>|The policy states that it is not a reward programme and offers no financial compensation; it may publicly recognise reporters with their authorization.|
 |[CyberS3c](https://www.cybers3c.pt)|[Policy](https://www.cybers3c.pt/divulgacao-de-vulnerabilidades)<br>[security.txt](https://www.cybers3c.pt/.well-known/security.txt)|–|The Loures cybersecurity firm publishes a disclosure page and gives security@cybersec.pt in its contact file.|
