@@ -2,9 +2,9 @@
 
 [← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-**126 named entries** · 118 active · 7 uncertain · 1 paused
+**127 named entries** · 119 active · 7 uncertain · 1 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (34) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (73) · [Contact only](#contact-only) (18) · [Hall of Fame](#hall-of-fame) (2)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (34) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (74) · [Contact only](#contact-only) (18) · [Hall of Fame](#hall-of-fame) (2)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -114,6 +114,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[placeB](https://www.placeb.ch)|[Policy](https://app.gobugfree.com/public/engagements/placeb-ag-org/placeb-vdp)|–|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[Prizoma](https://secbird.me) - Secbird|[Policy](https://secbird.me/security/disclosure/)<br>[security.txt](https://secbird.me/.well-known/security.txt)|–|Secbird is operated by Prizoma GmbH in Zug.|
 |[Puzzle ITC](https://www.puzzle.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/2d63f8dd-fc5f-482a-bc3e-c4c4ee60f624)<br>[security.txt](https://www.puzzle.ch/.well-known/security.txt)|–|Launched Jan 2024|
+|[Quevita](https://runningcoach.me) - [running.COACH](https://runningcoach.me)|[Policy](https://runningcoach.me/.well-known/security-policy.txt)<br>[security.txt](https://runningcoach.me/.well-known/security.txt)|–|The policy promises confirmation within 5 business days and no legal action for good-faith reports. It pays nothing by default. Quevita AG is based in Olten.<br>[running.COACH imprint](https://runningcoach.me/en/pages/imprint)|
 |[Raiffeisen Switzerland](https://www.raiffeisen.ch)|[Policy](https://www.raiffeisen.ch/vdp)<br>[security.txt](https://www.raiffeisen.ch/.well-known/security.txt)|–|A VDP is also hosted on GObugfree.|
 |[RaiseNow](https://www.raisenow.com)|[Policy](https://app.gobugfree.com/public/engagements/raisenow/raise-now-vdp-agardpstze8uiq)|–|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[Rieter](https://www.rieter.com)|[Policy](https://app.gobugfree.com/public/engagements/rieter/rieter-vdp)|–|Hosted on GObugfree, a Swiss bug bounty platform.|

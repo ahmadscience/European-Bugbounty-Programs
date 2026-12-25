@@ -363,3 +363,36 @@ Earlier passes started from searches, registers and hand-picked sites. This pass
 - Link check: a full local check of 3,753 URLs found 3,437 ok, 314 blocked and 2 dead. Both dead URLs belong to Ticked. All 16 URLs added or changed for the new entries and BPCE returned HTTP 200.
 
 Method notes for the next pass: the Common Crawl index API timed out, but its static cluster.idx and range requests for the matching index blocks return a whole country domain in under a minute. crt.sh returned HTTP 502 throughout. A contact file found by a sweep still needs an operator check, because 12 of the 18 files here belonged to a software vendor, a site builder, a link shortener or an operator in another country.
+
+## Host-inventory pass · Slovenia, Bosnia and Herzegovina and Montenegro · 2026-12-25
+
+Same method as the previous pass, starting from every host that the December 2026 Common Crawl index (CC-MAIN-2026-51) holds under .si, .ba and .me. Hosts were reduced to registrable domains, and each was asked for its well-known and root contact file. Most .me sites are foreign, so only .me domains with local-language pages or a national suffix such as .gov.me and .co.me were asked. Paths in the index that looked like disclosure, vulnerability or security pages were opened and searched in English and the local language.
+
+| Domain | Hosts in the index | Domains asked | Contact file | HTTP 403 or 429 | Unreachable or TLS failure |
+|---|---|---|---|---|---|
+| .si | 49,280 | 43,172 | 609 | 2,115 | 4,080 |
+| .ba | 9,877 | 8,314 | 70 | 286 | 834 |
+| .me | 115,910 | 5,164 | 81 | 176 | 637 |
+
+The blocked and unreachable domains stay unchecked. So do the .me domains left out by the language filter. The sources cited for each entry are in the country files.
+
+- Slovenia: 53 entries. The disclosure policies are [Register.si](https://www.register.si/en/responsible-disclosure-policy/), the .si registry run by Arnes, and [KombiGo](https://kombigo.si/varnost), run by KN MEDIA d.o.o. The others are contact files whose operator is named on the site, usually with a registration number. They include the transmission operator [ELES](https://www.eles.si/.well-known/security.txt), [Loterija Slovenije](https://www.loterija.si/files/loterija/security.txt), [Časnik Finance](https://www.finance.si/.well-known/security.txt), [MG-SOFT](https://mg-soft.si/.well-known/security.txt) and NIL, a unit of Conscia.
+- Bosnia and Herzegovina: 14 contact-only entries, among them [Devoted](https://devoted.ba/.well-known/security.txt), [CITY Group](https://citygroup.ba/.well-known/security.txt), [TV Alfa](https://alfatv.ba/.well-known/security.txt) and [FETH](https://feth.ba/.well-known/security.txt).
+- Montenegro: four contact-only entries, [B-ONE](https://b-one.me/.well-known/security.txt), [3E Travel](https://3etravel.me/.well-known/security.txt), [Mobileland](https://mobileland.me/.well-known/security.txt) and [Kupi.me](https://kupi.me/.well-known/security.txt). The Kupi.me file expires on 2027-01-01.
+- Filed under other countries: [Livesport's bug bounty](https://bugbounty.livesport.eu/) in Prague, found through its Slovenian Flashscore site; [Conscia's policy](https://conscia.com/vulnerability-reporting-and-responsible-disclosure-policy/) in Copenhagen; [Roadwise Group's policy](https://elektronskavinjeta.si/en-GB/responsible-disclosure-policy) in Utrecht; [running.COACH's policy](https://runningcoach.me/.well-known/security-policy.txt), run by Quevita AG in Olten; and [Artronic's policy](https://www.artronic.net/chask/web/SECURITY.html) in Zagreb.
+
+**Host-generated contact files.** 144 of the domains asked, 110 under .si, 33 under .me and one under .ba, serve a file with only a Contact and an Expires line, and every one expires at 2027-01-25T00:00:00Z, one month after the check. They share 55 or fewer mailboxes, mostly those of web agencies and hosting customers, and most of the servers sampled run LiteSpeed. No vendor documentation was found, so the generator is not identified, but the pattern shows the file is not evidence that the site owner set up a reporting channel. None was added.
+
+- Correction: San Marino Automazioni in San Marino and VEMA HN's PrecisionHosting in Montenegro rest on the same file and are now `unknown`. Return them to active if the company publishes its own file or policy.
+
+**Rejected**
+
+- Foreign operators on .si, which is also marketed for AI products: 3AM, SourceX, Revana, URX, RouterHub, Liba, AploSec and Atlanta College's ACLAS (United States), GovernanceOS (Canada), Thinkhard (India), Horda (Brazilian law, AKA56 Management LLC), Quinta (Polish law, no company established) and Victor Studios (a private limited company outside Slovenia). IBAN.si is Bulgarian, IgračeShop Hungarian, Sinkaos a Czech sole trader. On .me: Reeva (Israel), Curriculo (United States), BroadNet (location not established), Delacco (Croatia, contact file only).
+- No operator established: Ogrodje, BidPay, Klevo, Rekrutko, DomainHunter, AgentTwin, Kriptoban, Act Local, Mizarstvo Kovše, mojhost, Spiral Ink, Sejmi po Sloveniji, OD A-Ž, Studio 100 and Manufaktura Radovljica (HTTP 403 on recheck) in Slovenia; MM Real Estate, La Delicia, BORG and MojCazin in Bosnia and Herzegovina. MojCazin's [security page](https://mojcazin.ba/sigurnost) does accept vulnerability reports, so it qualifies once the portal names its publisher. Niah.si returned HTTP 403.
+- Another party's file: shop platforms (Shoptet, Simplia, Binargon), Webador, Bitly, Moodle, a domain seller's 94 parked names, and web agencies serving their own mailbox on customers' sites, such as 28.si on 49 domains and slovenka.net on Emend's site.
+- International groups' files on local domains, such as Henkel, L'Oréal, Bosch, Porsche Informatik, dm and Heidelberg Materials, belong to the group's own country.
+- Expired or without Expires: [ACROS](https://www.acros.si) and Lexpera's Edusinfo in Slovenia, and International University of Sarajevo, Index.ba and iNeed.ba in Bosnia and Herzegovina. Recheck these.
+
+**Security teams.** The TF-CSIRT and FIRST lists give SI-CERT, SIGOV-CERT, TSLO-CERT and Conscia MDR for Slovenia, CIRT.ME and MNE Gov CIRT for Montenegro, and CERT-RS for Bosnia and Herzegovina. SI-CERT is already listed. [SIGOV-CERT](https://www.gov.si/drzavna-uprava/vladne-sluzbe/urad-vlade-za-informacijsko-varnost/o-uradu/sigov-cert/), [CERT-RS](https://cert.aikt.rs/) and [CIRT.ME](https://www.gov.me/asb) publish incident reporting, and no vulnerability intake was found on the pages opened. No public page was found for TSLO-CERT or MNE Gov CIRT.
+
+**Leads left for later.** [Didit's policy](https://didit.me/trust/vulnerability-disclosure/) offers discretionary rewards, but its [privacy policy](https://didit.me/terms/privacy-policy/) names both a Barcelona and a Delaware company, so its headquarters needs settling. Contact files of Footshop and Hyperia, niceshops, Line Media, Gomibo and Victron Energy surfaced here and have not been assessed for their own countries.

@@ -64,3 +64,165 @@
   source: https://www.hayat.ba/impressum
   source_name: Publisher imprint
   comment: The contact file publishes mreze@hayat.ba and expires on 2027-07-17. The imprint identifies HAYAT d.o.o. Sarajevo as the publisher.
+
+- name: Detas
+  url: https://detas.ba
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://detas.ba/.well-known/security.txt
+  source: https://detas.ba/o-nama
+  source_name: Detas company profile
+  comment: The contact file gives info@detas.ba and expires on 2027-11-01. Detas d.o.o. is a watch retailer in Tuzla.
+
+- name: Bajkologija
+  url: https://bajkologija.ba
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://bajkologija.ba/.well-known/security.txt
+  source: https://bajkologija.ba/kontakt/
+  source_name: Bajkologija contact page
+  comment: The contact file gives social@bajkologija.ba and expires on 2027-09-26. Bajkologija d.o.o. is a children's publisher in Sarajevo.
+
+- name: Bloom
+  url: https://bloom.ba
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://bloom.ba/.well-known/security.txt
+  source: https://bloom.ba/privacy
+  source_name: Bloom privacy policy
+  comment: The contact file gives hello@bixie.ba and expires on 2027-11-05. Bloom d.o.o. in Sarajevo also runs Bixie, whose mailbox the file uses.
+
+- name: CITY Group
+  url: https://citygroup.ba
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://citygroup.ba/.well-known/security.txt
+  source: https://citygroup.ba/kontakt
+  source_name: CITY Group contact page
+  comment: The contact file gives gargamel@citygroup.ba and expires on 2027-10-27. CITY Group d.o.o. is an IT retailer in Sarajevo.
+
+- name: Devoted
+  url: https://devoted.ba
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://devoted.ba/.well-known/security.txt
+  source: https://devoted.ba/privacy/
+  source_name: Devoted privacy and imprint
+  comment: The contact file gives security@devoted.ba and expires on 2027-11-01. Devoted d.o.o. is a software company in Sarajevo.
+
+- name: Elektron Group
+  url: https://elektronshop.ba
+  unit: ElektronShop
+  unit_url: https://elektronshop.ba
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://elektronshop.ba/.well-known/security.txt
+  source: https://elektronshop.ba/stranica/14/o-nama
+  source_name: ElektronShop company profile
+  comment: The contact file gives info@elektronshop.ba and expires on 2027-08-05. Elektron Group d.o.o. in Derventa runs the shop.
+
+- name: FETH
+  url: https://feth.ba
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://feth.ba/.well-known/security.txt
+  source: https://feth.ba/privatnost.html
+  source_name: FETH privacy notice
+  comment: The contact file gives security@feth.ba and expires on 2027-05-20. The Sarajevo investigative outlet links the file on its contact page for reporting security flaws.
+
+- name: F Koncept
+  url: https://www.kulturaposlovanja.ba
+  unit: Kultura poslovanja
+  unit_url: https://www.kulturaposlovanja.ba
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.kulturaposlovanja.ba/.well-known/security.txt
+  source: https://www.kulturaposlovanja.ba/impresum
+  source_name: Kultura poslovanja imprint
+  comment: The contact file gives redakcija@kulturaposlovanja.ba and expires on 2027-10-01. F Koncept o.d. in Sarajevo publishes the business magazine.
+
+- name: Genijalno
+  url: https://genijalno.ba
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://genijalno.ba/.well-known/security.txt
+  source: https://genijalno.ba/
+  source_name: Genijalno company information
+  comment: The contact file gives info@genijalno.ba and expires on 2027-07-24. The software practice is based in Sarajevo.
+
+- name: INTESECO
+  url: https://serveri.ba
+  unit: Serveri.ba
+  unit_url: https://serveri.ba
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://serveri.ba/.well-known/security.txt
+  source: https://serveri.ba/uslovi-koristenja/
+  source_name: Serveri.ba terms of use
+  comment: The contact file gives info@serveri.ba and expires on 2027-11-17. INTESECO O.D. in Sarajevo runs the hosting brand.
+
+- name: BIHEXO
+  url: https://berberovic.ba
+  unit: Berberović
+  unit_url: https://berberovic.ba
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://berberovic.ba/.well-known/security.txt
+  source: https://berberovic.ba/linkovi/5/izjava-o-privatnosti
+  source_name: Berberović privacy statement
+  comment: The contact file gives info@berberovic.ba and expires on 2027-08-08. BIHEXO d.o.o. in Sarajevo runs the leather goods shop.
+
+- name: Judo Klub Ilidža
+  url: https://jkilidza.ba
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://jkilidza.ba/.well-known/security.txt
+  source: https://jkilidza.ba/
+  source_name: Judo Klub Ilidža site
+  comment: The contact file gives info@jkilidza.ba and expires on 2027-12-31. The file asks finders to email details and to hold publication until the club has responded.
+
+- name: Partnerstvo za javno zdravlje
+  url: https://pjz-pph.ba
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://pjz-pph.ba/.well-known/security.txt
+  source: https://pjz-pph.ba/kontakt
+  source_name: Partnerstvo za javno zdravlje contact page
+  comment: The contact file gives info@pjz-pph.ba and expires on 2027-06-23. The public health association is based in Sarajevo.
+
+- name: TV Alfa
+  url: https://alfatv.ba
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://alfatv.ba/.well-known/security.txt
+  source: https://tvalfa.ba/impresum
+  source_name: Alfa TV imprint
+  comment: The contact file gives redakcija@tvalfa.com and expires on 2027-08-17. TV ALFA d.o.o. in Sarajevo is part of Pink Media BH.

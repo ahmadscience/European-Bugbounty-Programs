@@ -2,13 +2,21 @@
 
 [← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-**32 named entries** · 27 active · 5 uncertain · 0 paused
+**33 named entries** · 28 active · 5 uncertain · 0 paused
 
-**Jump to:** [Disclosure policies](#disclosure-policies) (13) · [Contact only](#contact-only) (19) · [Hall of Fame](#hall-of-fame) (1)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (13) · [Contact only](#contact-only) (19) · [Hall of Fame](#hall-of-fame) (2)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
 Read the organization's current terms before testing. Neither this list nor a `security.txt` grants permission to test.
+
+## Public bug bounties
+
+Active programs with cash rewards · **0**
+
+|Organization|Reporting|Rewards|Notes and source|
+|---|---|---|---|
+|[Conscia](https://conscia.com)|[Policy](https://conscia.com/vulnerability-reporting-and-responsible-disclosure-policy/)<br>[security.txt](https://conscia.com/.well-known/security.txt)|<span title="Swag">👕</span> <span title="Hall of Fame">🏆</span>|The policy offers a reward for previously unknown issues, starting at a 50 euro gift certificate, and public credit. Conscia A/S is based in Copenhagen.<br>[Conscia headquarters](https://conscia.com/contact/)|
 
 ## Disclosure policies
 
@@ -60,6 +68,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 
 These programs may credit researchers publicly. Terms vary.
 
+- [Conscia](https://conscia.com/vulnerability-reporting-and-responsible-disclosure-policy/)
 - [Saxo Bank](https://www.home.saxo/legal/vulnerability-disclosure-policy/vulnerability-disclosure-policy)
 
 Generated from [`programs/dk.yaml`](../programs/dk.yaml). Do not edit this page by hand.
