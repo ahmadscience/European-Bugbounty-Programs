@@ -18,7 +18,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**1449 named entries** in 55 countries · 1336 active · 288 bug bounties · 703 disclosure policies · 345 contact only · Last updated 2026-12-25
+**1455 named entries** in 55 countries · 1342 active · 289 bug bounties · 705 disclosure policies · 348 contact only · Last updated 2026-12-25
 
 ## Countries
 
@@ -78,17 +78,17 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇪🇸 [Spain](countries/es.md) | 5 | 8 | 3 | 16 |
 | 🇸🇪 [Sweden](countries/se.md) | 12 | 19 | 35 | 66 |
 | 🇨🇭 [Switzerland](countries/ch.md) | 32 | 72 | 13 | 117 |
-| 🇹🇷 [Türkiye](countries/tr.md) | – | 5 | – | 5 |
+| 🇹🇷 [Türkiye](countries/tr.md) | 1 | 7 | 3 | 11 |
 | 🇺🇦 [Ukraine](countries/ua.md) | 5 | 2 | 1 | 8 |
 | 🇬🇧 [United Kingdom](countries/gb.md) | 28 | 57 | 32 | 117 |
 | 🇻🇦 Vatican City | – | – | – | – |
 | 🇪🇺 [European Union institutions](countries/eu.md) | – | 4 | – | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 3 | 13 |
-| **Total** | **288** | **703** | **345** | **1336** |
+| **Total** | **289** | **705** | **348** | **1342** |
 
 ## Public bug bounties with cash rewards
 
-254 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
+255 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -319,6 +319,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Tomorrowland](https://www.tomorrowland.com)|🇧🇪 [Belgium](countries/be.md)|[Intigriti](https://www.intigriti.com/programs/tomorrowland/tomorrowland/detail)|<span title="Money">💰</span>|–|
 |[toom Baumarkt](https://toom.de)|🇩🇪 [Germany](countries/de.md)|[YesWeHack](https://yeswehack.com/programs/toom-baumarkt-gmbh-bug-bounty-program)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|The programme pays EUR 50 to EUR 3,000 by severity and covers toom.de and api.toom.de.|
 |[Torfs](https://www.torfs.be)|🇧🇪 [Belgium](countries/be.md)|[Intigriti](https://www.intigriti.com/programs/torfs/torfs/detail)|<span title="Money">💰</span>|–|
+|[Trendyol](https://www.trendyol.com)|🇹🇷 [Türkiye](countries/tr.md)|[HackerOne](https://hackerone.com/trendyol)|<span title="Money">💰</span>|The public HackerOne programme is run by DSM Grup for Trendyol, Dolap and Trendyol Go and pays USD 50 to USD 3,000 by severity.|
 |[Trip.com Group](https://www.trip.com) - [Skyscanner](https://www.skyscanner.net)|🇬🇧 [United Kingdom](countries/gb.md)|[Bugcrowd](https://bugcrowd.com/engagements/skyscanner)<br>[security.txt](https://www.skyscanner.net/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Skyscanner is an Edinburgh-based subsidiary of Trip.com Group.|
 |[Tripadvisor](https://www.tripadvisor.com) - [TheFork](https://www.thefork.com)|🇫🇷 [France](countries/fr.md)|[Bugcrowd](https://bugcrowd.com/engagements/thefork-mbb-og)|<span title="Money">💰</span>|TheFork is based in Paris.|
 |[TrueLayer](https://truelayer.com)|🇬🇧 [United Kingdom](countries/gb.md)|[Intigriti](https://www.intigriti.com/programs/truelayer/truelayer/detail)|<span title="Money">💰</span>|–|
