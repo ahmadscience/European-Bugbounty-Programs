@@ -2,7 +2,7 @@
 
 [← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-**12 named entries** · 11 active · 1 uncertain · 0 paused
+**12 named entries** · 10 active · 2 uncertain · 0 paused
 
 **Jump to:** [Public bug bounties](#public-bug-bounties) (1) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (7) · [Contact only](#contact-only) (3) · [Hall of Fame](#hall-of-fame) (3)
 
@@ -38,7 +38,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Puki](https://www.puki.com.tr)|[Policy](https://www.puki.com.tr/guvenlik)<br>[security.txt](https://www.puki.com.tr/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|Puki Yazılım Teknoloji A.Ş. in Bursa pays no bug bounty; valid reporters are named publicly with consent.|
 |[Şahinler Tercüme](https://sahinlertercume.com.tr)|[Policy](https://sahinlertercume.com.tr/guvenlik)|<span title="Hall of Fame">🏆</span>|The Istanbul business publishes a direct disclosure channel and offers optional public thanks.<br>[Şahinler Tercüme imprint](https://sahinlertercume.com.tr/de/impressum)|
 |[TegmenSoft](https://www.tegmensoft.com.tr)|[Policy](https://www.tegmensoft.com.tr/en/responsible-disclosure)<br>[security.txt](https://www.tegmensoft.com.tr/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The Istanbul company credits reporters by name after a fix; reports go to contact@tegmensoft.com.tr.|
-|[Ticked](https://ticked.com.tr)|[Policy](https://ticked.com.tr/guvenlik)|–|The Turkish software provider publishes responsible disclosure instructions and identifies its Ankara office.<br>[Ticked company information](https://ticked.com.tr/sirket-bilgileri)|
+|[Ticked](https://ticked.com.tr) <span title="Uncertain status">⚠️</span>|[Policy](https://ticked.com.tr/guvenlik)|–|The domain redirected to another company's site, x99 Creative, and the policy returned HTTP 404 on 2026-12-25. The Ankara software provider published responsible disclosure instructions there before.<br>[Ticked company information](https://ticked.com.tr/sirket-bilgileri)|
 
 ## Contact only
 
