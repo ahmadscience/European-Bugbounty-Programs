@@ -158,3 +158,530 @@
   security_txt: https://www.axelsemrau.de/.well-known/security.txt
   rewards: []
   comment: The German operator publishes coordinated product reporting instructions and a signed contact file.
+
+- name: Otto
+  url: https://www.otto.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.otto.de/.well-known/security.txt
+  comment: The contact file gives disclosure@otto.de; the linked YesWeHack page returned HTTP 404.
+
+- name: DHL Group
+  url: https://www.dhl.com
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://www.intigriti.com/programs/dhlgroup/dhlvdp/detail
+  rewards: []
+  comment: The Intigriti VDP lists DHL Group domains such as dhl.com, deutschepost.de and dpdhl.com with no bounties.
+
+- name: Daimler Truck
+  url: https://www.daimlertruck.com
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://hackerone.com/daimler_truck
+  rewards: []
+  security_txt: https://www.daimlertruck.com/.well-known/security.txt
+  comment: HackerOne lists a response programme without bounties; the scope includes vehicles and IT systems.
+
+- name: zooplus
+  url: https://www.zooplus.com
+  platform: hackerone
+  visibility: public
+  type: bug-bounty
+  program_url: https://hackerone.com/zooplus
+  rewards: [money]
+  comment: The Munich retailer pays bounties from USD 500 to USD 5,000 by severity on HackerOne.
+
+- name: toom Baumarkt
+  url: https://toom.de
+  platform: yeswehack
+  visibility: public
+  type: bug-bounty
+  program_url: https://yeswehack.com/programs/toom-baumarkt-gmbh-bug-bounty-program
+  rewards: [money, hall-of-fame]
+  comment: The programme pays EUR 50 to EUR 3,000 by severity and covers toom.de and api.toom.de.
+
+- name: Atolls
+  url: https://atolls.com
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://www.intigriti.com/programs/atolls/atollsvdp/detail
+  rewards: []
+  comment: The VDP of Atolls Germany GmbH in Munich lists brands such as shoop.de, pepper.pl and cuponation.de with no bounties.
+
+- name: Commerzbank
+  url: https://www.commerzbank.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.commerzbank.com/security-policy.html
+  rewards: [hall-of-fame]
+  security_txt: https://commerzbank.com/.well-known/security.txt
+  comment: The coordinated disclosure policy lists reporters in a Hall of Fame.
+
+- name: DENIC
+  url: https://www.denic.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.denic.de/reporting-a-vulnerability/
+  rewards: [hall-of-fame]
+  security_txt: https://www.denic.de/.well-known/security.txt
+  comment: The registry publishes a reporting policy and a Hall of Fame for researchers.
+
+- name: AutoScout24
+  url: https://www.autoscout24.de
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://app.intigriti.com/programs/autoscout/autoscout24-vdp/detail
+  rewards: []
+  security_txt: https://www.autoscout24.de/.well-known/security.txt
+  comment: The Intigriti VDP describes a responsible disclosure program without bounties, though a later paragraph says AutoScout24 may pay at its discretion.
+
+- name: ADAC
+  url: https://www.adac.de
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://app.intigriti.com/programs/adac/adacvulnerabilitydisclosureprogram/detail
+  rewards: []
+  security_txt: https://www.adac.de/.well-known/security.txt
+  comment: The Intigriti VDP covers ADAC domains and IP ranges with no bounties.
+
+- name: Heise
+  url: https://www.heise.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://heise.de/-7513540
+  rewards: [hall-of-fame]
+  security_txt: https://www.heise.de/.well-known/security.txt
+  comment: Heise thanks reporters in a Hall of Fame and pays no fixed rewards; reports go to bugs@heise.de.
+
+- name: NDR
+  url: https://www.ndr.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.ndr.de/vulnerability-disclosure-policy
+  rewards: [hall-of-fame]
+  security_txt: https://www.ndr.de/.well-known/security.txt
+  comment: The policy covers MDR, Tagesschau, Sportschau and other ARD domains; it offers no payment, only an appreciation list.
+
+- name: SWR
+  url: https://www.swr.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.swr.de/.well-known/security.txt
+  comment: The contact file gives it-sicherheit@swr.de.
+
+- name: ZDF
+  url: https://www.zdf.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.zdf.de/.well-known/security.txt
+  comment: The contact file gives security@zdf.de.
+
+- name: Deutsche Bahn
+  url: https://www.deutschebahn.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.deutschebahn.com/.well-known/security.txt
+  comment: The contact file gives security-issues@deutschebahn.com.
+
+- name: BerlinOnline
+  url: https://www.berlinonline.net
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.berlin.de/wir-ueber-uns/security
+  rewards: []
+  security_txt: https://berlin.de/.well-known/security.txt
+  comment: BerlinOnline GmbH operates Berlin.de and publishes the portal's vulnerability disclosure policy.
+
+- name: Humboldt-Universität zu Berlin
+  url: https://www.hu-berlin.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.hu-berlin.de/.well-known/security.txt
+  comment: The contact file gives vulnerability@hu-berlin.de; the policy page blocks automated checks.
+
+- name: Technical University of Munich
+  url: https://www.tum.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://tum.de/.well-known/security.txt
+
+- name: RWTH Aachen University
+  url: https://www.rwth-aachen.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://rwth-aachen.de/.well-known/security.txt
+
+- name: University of Bonn
+  url: https://www.uni-bonn.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.uni-bonn.de/.well-known/security.txt
+
+- name: Goethe University Frankfurt
+  url: https://www.uni-frankfurt.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://uni-frankfurt.de/.well-known/security.txt
+
+- name: University of Stuttgart
+  url: https://www.uni-stuttgart.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://uni-stuttgart.de/.well-known/security.txt
+
+- name: TU Dresden
+  url: https://tu-dresden.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://tu-dresden.de/.well-known/security.txt
+
+- name: Friedrich-Alexander-Universität Erlangen-Nürnberg
+  url: https://www.fau.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.fau.de/.well-known/security.txt
+
+- name: Karlsruhe Institute of Technology
+  url: https://www.kit.edu
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.kit.edu/.well-known/security.txt
+
+- name: Technische Universität Braunschweig
+  url: https://www.tu-braunschweig.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.tu-braunschweig.de/.well-known/security.txt
+
+- name: Johannes Gutenberg University Mainz
+  url: https://www.uni-mainz.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.uni-mainz.de/.well-known/security.txt
+
+- name: Friedrich Schiller University Jena
+  url: https://www.uni-jena.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.uni-jena.de/.well-known/security.txt
+
+- name: Technische Universität Ilmenau
+  url: https://www.tu-ilmenau.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.tu-ilmenau.de/.well-known/security.txt
+
+- name: freenet
+  url: https://freenet.ag
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://freenet.ag/.well-known/security.txt
+  comment: The contact file gives security@freenet.ag.
+
+- name: CTS Eventim
+  url: https://www.eventim.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://eventim.de/.well-known/security.txt
+  comment: The contact file gives itsecurity@eventim.de.
+
+- name: Thalia
+  url: https://www.thalia.de
+  platform: none
+  visibility: private-known
+  type: bug-bounty
+  rewards: []
+  security_txt: https://thalia.de/.well-known/security.txt
+  source: https://thalia.de/.well-known/security.txt
+  source_name: security.txt
+  comment: The contact file invites researchers to request a private bug bounty invitation at security@thalia.de.
+
+- name: Scout24
+  url: https://www.scout24.com
+  platform: none
+  visibility: private-known
+  type: bug-bounty
+  rewards: []
+  security_txt: https://www.immobilienscout24.de/.well-known/security.txt
+  source: https://www.immobilienscout24.de/.well-known/security.txt
+  source_name: security.txt
+  comment: The contact file invites researchers to contact security@scout24.com for an invitation to the private bug bounty.
+
+- name: Axel Springer
+  url: https://www.axelspringer.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.axelspringer.com/.well-known/security.txt
+  comment: The contact file gives security-incident@axelspringer.de.
+
+- name: Deutsche Bank
+  url: https://www.db.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.db.com/security-disclosure
+  rewards: []
+  security_txt: https://www.db.com/.well-known/security.txt
+  comment: The bank's responsible disclosure process accepts reports; no reward is listed.
+
+- name: Allianz
+  url: https://www.allianz.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.allianz.com/security.txt
+  comment: The contact file gives security@allianz.com; the disclosure policy page blocks automated checks.
+
+- name: Mercedes-Benz
+  url: https://www.mercedes-benz.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.mercedes-benz.com/en/whitehat/
+  rewards: []
+  security_txt: https://mercedes-benz.com/.well-known/security.txt
+  comment: The vulnerability reporting programme covers Mercedes-Benz products and services; no reward is listed.
+
+- name: ZF
+  url: https://www.zf.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.zf.com/.well-known/security.txt
+  comment: The contact file gives psirt@zf.com for product security and information-security@zf.com for IT; the policy page blocks automated checks.
+
+- name: TeamViewer
+  url: https://www.teamviewer.com
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.teamviewer.com
+  rewards: []
+  security_txt: https://www.teamviewer.com/.well-known/security.txt
+  comment: The contact file links the VDP portal hosted by YesWeHack; a separate bounty link in the file returned HTTP 404.
+
+- name: Hetzner
+  url: https://www.hetzner.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.hetzner.com/.well-known/security.txt
+  comment: The contact file gives security@hetzner.com.
+
+- name: About You
+  url: https://aboutyou.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://aboutyou.com/.well-known/security.txt
+  comment: The contact file gives security@aboutyou.com.
+
+- name: Flix
+  url: https://global.flixbus.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://global.flixbus.com/responsible-disclosure
+  rewards: []
+  security_txt: https://responsible-disclosure.security.flix.tech/.well-known/security.txt
+  comment: Flix states that it does not offer bug bounties or other compensation for reports.
+
+- name: Scalable Capital
+  url: https://www.scalable.capital
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://de.scalable.capital/.well-known/security.txt
+  comment: The contact file gives security@scalable.capital.
+
+- name: Techniker Krankenkasse
+  url: https://www.tk.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.tk.de/.well-known/security.txt
+  comment: The contact file gives vulnerability-disclosure@tk.de.
+
+- name: Beiersdorf
+  url: https://www.beiersdorf.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://soc.beiersdorf.com/disclosurepolicy.html
+  rewards: []
+  security_txt: https://www.beiersdorf.com/.well-known/security.txt
+  comment: The company publishes a coordinated disclosure policy and gives security@beiersdorf.com.
+
+- name: STIHL
+  url: https://www.stihl.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://vdp.stihl.com/p/Policy
+  rewards: []
+  security_txt: https://www.stihl.com/.well-known/security.txt
+  comment: The VDP portal is hosted by YesWeHack and the contact file gives security@stihl.com.
+
+- name: Vorwerk
+  url: https://www.vorwerk.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.vorwerk.com/.well-known/security.txt
+  comment: The contact file gives security@vorwerk.com.
+
+- name: Festo
+  url: https://www.festo.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.festo.com/.well-known/security.txt
+  comment: The contact file gives psirt@festo.com.
+
+- name: TRUMPF
+  url: https://www.trumpf.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.trumpf.com/.well-known/security.txt
+  comment: The contact file gives security@trumpf.com.
+
+- name: DEUTZ
+  url: https://www.deutz.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.deutz.com/.well-known/security.txt
+  comment: The contact file gives cra-security@deutz.com and it-security@deutz.com.
+
+- name: Golem
+  url: https://www.golem.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.golem.de/.well-known/security.txt
+  comment: The contact file gives security@golem.de.
+
+- name: Bitcoin.de
+  url: https://www.bitcoin.de
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.bitcoin.de/en/bug-bounty
+  rewards: [money]
+  source: https://www.bitcoin.de/de/impressum
+  source_name: Bitcoin.de imprint
+  comment: The exchange rewards reports by relevance and gives bugs2026@bitcoin.de. The imprint identifies futurum bank AG in Frankfurt as the provider.
+
+- name: Net at Work
+  url: https://www.netatwork.de
+  unit: NoSpamProxy
+  unit_url: https://www.nospamproxy.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.nospamproxy.de/en/cybersecurity-product-security-incident-response-team-psirt/
+  rewards: []
+  security_txt: https://nospamproxy.de/.well-known/security.txt
+  comment: NoSpamProxy is the email security product of Net at Work in Paderborn; the PSIRT accepts reports at psirt@nospamproxy.com.
+
+- name: Munich Re
+  url: https://www.munichre.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.munichre.com/.well-known/security.txt
+  comment: The contact file gives sirt@munichre.com and expires on 2026-12-31.
+
+- name: Continental
+  url: https://www.continental.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.continental.com/.well-known/security.txt
+  comment: The contact file gives csirt@continental.com.
+
+- name: Lufthansa Group
+  url: https://www.lufthansagroup.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.lufthansa.com/.well-known/security.txt
+  comment: The contact file gives cert@dlh.de for the Lufthansa Group.
+
+- name: Giesecke+Devrient
+  url: https://www.gi-de.com
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://hackerone.com/giesecke_devrient
+  rewards: []
+  security_txt: https://www.gi-de.com/.well-known/security.txt
+  source: https://www.gi-de.com/en/about-us/company/facts
+  source_name: Giesecke+Devrient company facts
+  comment: The HackerOne directory page gives security-alert@gi-de.com and covers G+D and its Netcetera business; the facts page places G+D in Munich.

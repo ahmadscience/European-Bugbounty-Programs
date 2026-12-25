@@ -18,7 +18,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**1392 named entries** in 55 countries · 1279 active · 283 bug bounties · 685 disclosure policies · 311 contact only · Last updated 2026-12-25
+**1449 named entries** in 55 countries · 1336 active · 288 bug bounties · 703 disclosure policies · 345 contact only · Last updated 2026-12-25
 
 ## Countries
 
@@ -44,7 +44,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇫🇮 [Finland](countries/fi.md) | 1 | 8 | – | 9 |
 | 🇫🇷 [France](countries/fr.md) | 26 | 44 | 29 | 99 |
 | 🇬🇪 [Georgia](countries/ge.md) | – | 9 | 4 | 13 |
-| 🇩🇪 [Germany](countries/de.md) | 4 | 7 | 1 | 12 |
+| 🇩🇪 [Germany](countries/de.md) | 9 | 25 | 35 | 69 |
 | 🇬🇮 [Gibraltar](countries/gi.md) | – | 4 | 2 | 6 |
 | 🇬🇷 [Greece](countries/gr.md) | 1 | 8 | 5 | 14 |
 | 🇬🇬 [Guernsey](countries/gg.md) | – | 5 | 1 | 6 |
@@ -84,11 +84,11 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇻🇦 Vatican City | – | – | – | – |
 | 🇪🇺 [European Union institutions](countries/eu.md) | – | 4 | – | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 3 | 13 |
-| **Total** | **283** | **685** | **311** | **1279** |
+| **Total** | **288** | **703** | **345** | **1336** |
 
 ## Public bug bounties with cash rewards
 
-251 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
+254 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -125,6 +125,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Beget](https://beget.com)|🇷🇺 [Russia](countries/ru.md)|[BI.ZONE Bug Bounty](https://bugbounty.bi.zone/companies/beget/main)|<span title="Money">💰</span>|The public programme pays up to RUB 400,000. The company details place OOO Beget in Saint Petersburg.<br>[Beget company details](https://beget.com/ru/details)|
 |[Bereke Bank](https://berekebank.kz)|🇰🇿 [Kazakhstan](countries/kz.md)|[Tumar.One](https://tumar.one/programs/72)|<span title="Money">💰</span>|The Tumar.One programme pays from 200,000 KZT at high severity and lists a maximum payout of USD 400. The bank announced the public programme in 2025.<br>Launched May 2025 · [Bereke Bank about page](https://berekebank.kz/ru/about)|
 |[Bilim Land](https://bilimland.kz) - BilimClass|🇰🇿 [Kazakhstan](countries/kz.md)|[Tumar.One](https://tumar.one/programs/85)|<span title="Money">💰</span>|The Tumar.One programme pays up to 200,000 KZT at high severity and covers BilimClass and related learning platforms.<br>Launched 2026|
+|[Bitcoin.de](https://www.bitcoin.de)|🇩🇪 [Germany](countries/de.md)|[Policy](https://www.bitcoin.de/en/bug-bounty)|<span title="Money">💰</span>|The exchange rewards reports by relevance and gives bugs2026@bitcoin.de. The imprint identifies futurum bank AG in Frankfurt as the provider.<br>[Bitcoin.de imprint](https://www.bitcoin.de/de/impressum)|
 |[Bitdefender](https://www.bitdefender.com)|🇷🇴 [Romania](countries/ro.md)|[Policy](https://www.bitdefender.com/en-us/site/view/bug-bounty)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|[Bitdefender vulnerability disclosure guidelines](https://www.bitdefender.com/en-us/bitdefender_vulnerability_disclosure_program)|
 |[Bitpanda](https://www.bitpanda.com)|🇦🇹 [Austria](countries/at.md)|[Policy](https://www.bitpanda.com/en/legal/bug-bounty)|<span title="Money">💰</span>|The policy describes eligibility for payments in bitcoin.|
 |[Bitė Group](https://www.bitegroup.net)|🇱🇹 [Lithuania](countries/lt.md)|[Policy](https://www.bite.lt/atsakingas-atskleidimas)<br>[security.txt](https://www.bite.lt/security.txt)|<span title="Money">💰</span>|Covers Bitė Lietuva and Bite Latvia. Rewards are paid in euro or as Bitė shop vouchers. The policy page returned HTTP 403 to plain automated requests.<br>[Bitė Group about page](https://www.bitegroup.net/group/about)|
@@ -316,6 +317,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Thurgauer Kantonalbank](https://www.tkb.ch)|🇨🇭 [Switzerland](countries/ch.md)|[Policy](https://app.gobugfree.com/public/engagements/thurgauer-kantonalbank/thurgauer-kantonalbank)<br>[security.txt](https://www.tkb.ch/.well-known/security.txt)|<span title="Money">💰</span>|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[TIMEWEB](https://timeweb.com)|🇷🇺 [Russia](countries/ru.md)|[BI.ZONE Bug Bounty](https://bugbounty.bi.zone/companies/timeweb/main)|<span title="Money">💰</span>|The public programme pays up to RUB 500,000. The contacts place AO Timeweb in Saint Petersburg. A Standoff 365 listing also exists.<br>[TIMEWEB contacts](https://timeweb.com/ru/contacts)|
 |[Tomorrowland](https://www.tomorrowland.com)|🇧🇪 [Belgium](countries/be.md)|[Intigriti](https://www.intigriti.com/programs/tomorrowland/tomorrowland/detail)|<span title="Money">💰</span>|–|
+|[toom Baumarkt](https://toom.de)|🇩🇪 [Germany](countries/de.md)|[YesWeHack](https://yeswehack.com/programs/toom-baumarkt-gmbh-bug-bounty-program)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|The programme pays EUR 50 to EUR 3,000 by severity and covers toom.de and api.toom.de.|
 |[Torfs](https://www.torfs.be)|🇧🇪 [Belgium](countries/be.md)|[Intigriti](https://www.intigriti.com/programs/torfs/torfs/detail)|<span title="Money">💰</span>|–|
 |[Trip.com Group](https://www.trip.com) - [Skyscanner](https://www.skyscanner.net)|🇬🇧 [United Kingdom](countries/gb.md)|[Bugcrowd](https://bugcrowd.com/engagements/skyscanner)<br>[security.txt](https://www.skyscanner.net/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Skyscanner is an Edinburgh-based subsidiary of Trip.com Group.|
 |[Tripadvisor](https://www.tripadvisor.com) - [TheFork](https://www.thefork.com)|🇫🇷 [France](countries/fr.md)|[Bugcrowd](https://bugcrowd.com/engagements/thefork-mbb-og)|<span title="Money">💰</span>|TheFork is based in Paris.|
@@ -343,6 +345,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[YooMoney](https://yoomoney.ru)|🇷🇺 [Russia](countries/ru.md)|[Standoff 365](https://bugbounty.standoff365.com/en-US/programs/yoomoney)|<span title="Money">💰</span>|The public programme pays up to RUB 400,000. The legal details page identifies OOO NKO YooMoney at Sadovnicheskaya 82 in Moscow.<br>[YooMoney legal details](https://yoomoney.ru/document/rekviziti-ooo-nko-yoomoney?lang=ru)|
 |[Yoti](https://www.yoti.com)|🇬🇧 [United Kingdom](countries/gb.md)|[HackerOne](https://hackerone.com/yoti)|<span title="Money">💰</span>|–|
 |[Zecible](https://www.zecible.fr)|🇫🇷 [France](countries/fr.md)|[YesWeHack](https://yeswehack.com/programs/zecible-public-bug-bounty-program)<br>[security.txt](https://zecible.fr/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|–|
+|[zooplus](https://www.zooplus.com)|🇩🇪 [Germany](countries/de.md)|[HackerOne](https://hackerone.com/zooplus)|<span title="Money">💰</span>|The Munich retailer pays bounties from USD 500 to USD 5,000 by severity on HackerOne.|
 |[ZOZO](https://corp.zozo.com) - [Lyst](https://www.lyst.com)|🇬🇧 [United Kingdom](countries/gb.md)|[HackerOne](https://hackerone.com/lyst)|<span title="Money">💰</span>|Lyst is a London-based subsidiary of the Japanese ZOZO group since 2025.|
 |[Zürcher Kantonalbank](https://www.zkb.ch)|🇨🇭 [Switzerland](countries/ch.md)|[Policy](https://www.zkb.ch/reporting-security-vulnerabilities)<br>[security.txt](https://www.zkb.ch/.well-known/security.txt)|<span title="Money">💰</span>|–|
 <!-- programs:end -->
