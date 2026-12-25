@@ -48,11 +48,11 @@ Write notes (`comment`) in English, as one or two short sentences. Text fields m
 | `url` | yes (except undisclosed) | Organization's website. |
 | `unit` | no | Subsidiary or brand, e.g. a national subsidiary of a group. |
 | `unit_url` | no | Website of the unit. Requires `unit`. |
-| `platform` | yes | `hackerone` · `intigriti` · `bugcrowd` · `yeswehack` · `synack` · `zerocopter` · `hackrate` · `hackenproof` · `bugbountych` · `immunefi` · `standoff365` · `bizone` · `huntr` · `openbugbounty` · `qarabug` · `tumar` · `none` (self-hosted). Missing a platform? Add it to `PLATFORMS` in [`scripts/render.py`](scripts/render.py). |
+| `platform` | yes | `hackerone` · `intigriti` · `bugcrowd` · `yeswehack` · `synack` · `zerocopter` · `hackrate` · `hackenproof` · `bugbountych` · `immunefi` · `standoff365` · `bizone` · `huntr` · `openbugbounty` · `qarabug` · `tumar` · `none` (self-hosted). Use the platform that runs the reporting portal, including custom `vdp.` domains; for example, use `yeswehack` for a VDP portal that displays YesWeHack infrastructure. Missing a platform? Add it to `PLATFORMS` in [`scripts/render.py`](scripts/render.py). |
 | `visibility` | yes | `public` · `private-known` (private, but publicly known to exist) · `undisclosed` |
 | `type` | yes | `bug-bounty` · `vdp` (vulnerability disclosure policy) · `rdp` (responsible disclosure page) · `contact-only` (only a `security.txt` or a security contact) |
 | `program_url` | no | Link to the program or policy. |
-| `rewards` | yes | List of `money` · `hall-of-fame` · `swag`. An empty list means no reward is listed. `money` requires `type: bug-bounty`. |
+| `rewards` | yes | List of `money` · `hall-of-fame` · `swag`. An empty list means no reward is listed. `money` requires `type: bug-bounty`. Add `hall-of-fame` when the policy offers public recognition or credit, even if optional or at its discretion. |
 | `security_txt` | no | Link to the organization's `security.txt`. |
 | `launched` | no | `YYYY`, `YYYY-MM`, or `"<= YYYY"` if only an upper bound is known. |
 | `source` | no | Link documenting the program. Required for `private-known` without a `program_url`. |

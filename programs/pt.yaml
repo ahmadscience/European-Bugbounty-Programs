@@ -106,7 +106,7 @@
   type: contact-only
   rewards: []
   security_txt: https://criticalsoftware.com/.well-known/security.txt
-  comment: The Coimbra company's contact file gives security@lavva.pt.
+  comment: The Coimbra company's contact file gives security@lavva.pt, a mailbox on the domain of Lavva, the agency that built its website.
 
 - name: Universidade de Leiria e Oeste
   url: https://www.ipleiria.pt
@@ -154,5 +154,5 @@
   visibility: public
   type: vdp
   program_url: https://atouch.com.pt/politica-de-divulgacao-coordenada-de-vulnerabilidades-2/
-  rewards: []
-  comment: The policy states that it is not a reward programme and offers no financial compensation.
+  rewards: [hall-of-fame]
+  comment: The policy states that it is not a reward programme and offers no financial compensation; it may publicly recognise reporters with their authorization.

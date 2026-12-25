@@ -32,7 +32,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Oesterreichische Nationalbank](https://www.oenb.at)|[Policy](https://www.oenb.at/serviceportal/responsible-disclosure)<br>[security.txt](https://www.oenb.at/.well-known/security.txt)|–|The bank's signed contact file links its current disclosure policy.|
 |[ORF](https://orf.at)|[Policy](https://der.orf.at/vdp100.html)<br>[security.txt](https://orf.at/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The policy states that ORF cannot pay a bounty because of its funding structure, but thanks reporters in a Hall of Fame and offers a token of appreciation.|
 |[Schrack Technik](https://www.schrack.com)|[Policy](https://www.schrack.com/schrack-technik/product-safety-risk-reporting)|–|[Serbian version of the group policy](https://www.schrack.rs/footer-navigation/prijava-rizika-po-sajber-bezbednost-proizvoda)|
-|[willhaben](https://www.willhaben.at)|[Policy](https://vdp.willhaben.at)<br>[security.txt](https://www.willhaben.at/.well-known/security.txt)|–|The policy page is a JavaScript form; the contact file lists it as the policy.|
+|[willhaben](https://www.willhaben.at)|[YesWeHack](https://vdp.willhaben.at)<br>[security.txt](https://www.willhaben.at/.well-known/security.txt)|–|The policy page is a JavaScript form on a VDP portal hosted by YesWeHack; the contact file lists it as the policy.|
 
 ## Contact only
 

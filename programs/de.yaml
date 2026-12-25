@@ -242,7 +242,7 @@
   program_url: https://app.intigriti.com/programs/autoscout/autoscout24-vdp/detail
   rewards: []
   security_txt: https://www.autoscout24.de/.well-known/security.txt
-  comment: The Intigriti VDP describes a responsible disclosure program without bounties, though a later paragraph says AutoScout24 may pay at its discretion.
+  comment: The Intigriti VDP lists no bounties but says bounties are not guaranteed and may be awarded at its discretion for exceptionally impactful findings. A 23 December 2026 update says new High, Critical and Exceptional findings are eligible for bounties.
 
 - name: ADAC
   url: https://www.adac.de
@@ -571,7 +571,7 @@
 
 - name: STIHL
   url: https://www.stihl.com
-  platform: none
+  platform: yeswehack
   visibility: public
   type: vdp
   program_url: https://vdp.stihl.com/p/Policy

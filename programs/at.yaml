@@ -71,13 +71,13 @@
 
 - name: willhaben
   url: https://www.willhaben.at
-  platform: none
+  platform: yeswehack
   visibility: public
   type: vdp
   program_url: https://vdp.willhaben.at
   rewards: []
   security_txt: https://www.willhaben.at/.well-known/security.txt
-  comment: The policy page is a JavaScript form; the contact file lists it as the policy.
+  comment: The policy page is a JavaScript form on a VDP portal hosted by YesWeHack; the contact file lists it as the policy.
 
 - name: Objective Development
   url: https://obdev.at
