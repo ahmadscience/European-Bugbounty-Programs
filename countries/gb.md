@@ -4,7 +4,7 @@ Generated from [`programs/gb.yaml`](../programs/gb.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**121 named entries** · 117 active · 3 uncertain · 1 paused
+**122 named entries** · 118 active · 3 uncertain · 1 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -103,6 +103,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Ofgem](https://www.ofgem.gov.uk)|[HackerOne](https://www.ofgem.gov.uk/report-vulnerability)|–|–|
 |[OVO](https://www.ovoenergy.com)|[Policy](https://www.ovoenergy.com/security)<br>[security.txt](https://www.ovoenergy.com/.well-known/security.txt)|–|–|
 |[Paddle](https://www.paddle.com)|[Policy](https://www.paddle.com/vulnerability-disclosure-policy)<br>[security.txt](https://www.paddle.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|–|
+|[Payhawk](https://payhawk.com)|[Policy](https://payhawk.com/security/disclosure)<br>[security.txt](https://payhawk.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|Payhawk Limited in London offers no paid bounty, but lists qualifying reporters on its acknowledgments page.|
 |[QinetiQ](https://www.qinetiq.com)|[HackerOne](https://hackerone.com/qinetiq)|–|–|
 |[Revolut](https://www.revolut.com)|[Intigriti](https://www.intigriti.com/programs/revolut/revolutvdp/detail)<br>[security.txt](https://www.revolut.com/.well-known/security.txt)|–|–|
 |[Scottish Government](https://www.gov.scot)|[HackerOne](https://www.gov.scot/publications/vulnerability-disclosure-policy/)<br>[security.txt](https://www.gov.scot/.well-known/security.txt)|–|–|
@@ -176,6 +177,7 @@ These programs may credit researchers publicly. Terms vary.
 - [Nationwide Building Society](https://www.nationwide.co.uk/help/fraud-and-security/report-security-vulnerability)
 - [Paddle](https://yeswehack.com/programs/paddle-com-public-bug-bounty-program)
 - [Paddle](https://www.paddle.com/vulnerability-disclosure-policy)
+- [Payhawk](https://payhawk.com/security/disclosure)
 - [Trip.com Group / Skyscanner](https://bugcrowd.com/engagements/skyscanner)
 - [University of York](https://www.york.ac.uk/it-services/about/policies/vulnerability-disclosure/)
 - [Wise](https://bugcrowd.com/engagements/wise)

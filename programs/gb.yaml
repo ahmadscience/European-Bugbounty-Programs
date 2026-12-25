@@ -1107,3 +1107,13 @@
   program_url: https://www.ccw.org.uk/vulnerability-reporting/
   rewards: []
   comment: The official reporting policy directs submissions to the organisation's HackerOne form.
+
+- name: Payhawk
+  url: https://payhawk.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://payhawk.com/security/disclosure
+  rewards: [hall-of-fame]
+  security_txt: https://payhawk.com/.well-known/security.txt
+  comment: Payhawk Limited in London offers no paid bounty, but lists qualifying reporters on its acknowledgments page.
