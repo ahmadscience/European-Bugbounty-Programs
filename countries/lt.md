@@ -4,13 +4,13 @@ Generated from [`programs/lt.yaml`](../programs/lt.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**20 named entries** · 18 active · 2 uncertain · 0 paused
+**21 named entries** · 19 active · 2 uncertain · 0 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
 ## Public bug bounties
 
-Active programs with cash rewards · **7**
+Active programs with cash rewards · **8**
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
@@ -20,6 +20,7 @@ Active programs with cash rewards · **7**
 |[Komerza](https://komerza.com)|[Policy](https://komerza.com/legal/security)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|The Vilnius company offers discretionary bounties and optional public credit. Its contact file expired on 2026-08-29.<br>[Komerza legal information](https://komerza.com/legal)|
 |[MB GRIMM.LT](https://grimm.lt) - [PDVS](https://pdvs.lt)|[Policy](https://pdvs.lt/pazeidziamumu-atskleidimas/)<br>[security.txt](https://pdvs.lt/.well-known/security.txt)|<span title="Money">💰</span>|Version 3 of the disclosure policy, effective 5 December 2026, offers cash rewards by severity up to EUR 2,000.<br>[Operator and registered address](https://pdvs.lt/privatumo-politika/)|
 |[NOD Baltic](https://nodbaltic.com)|[Policy](https://nodbaltic.com/bug-bounty-bug-bounty-programa/)|<span title="Money">💰</span>|The policy accepts reports at support@nodbaltic.com. Payout amounts are set at the Vilnius company's discretion.<br>[NOD Baltic privacy policy and operator](https://nodbaltic.com/privatumo-politika/)|
+|[Paysera](https://www.paysera.com)|[Policy](https://www.paysera.com/v2/en/safety/bug-bounty-program)|<span title="Money">💰</span>|The Lithuanian payment institution publishes the programme and sets reward amounts by the harm a vulnerability could cause; reports go to security@paysera.com.|
 |[Vinted](https://www.vinted.com)|[Bugcrowd](https://bugcrowd.com/engagements/vinted-uab-mbb)|<span title="Money">💰</span>|–|
 
 ## Disclosure policies
