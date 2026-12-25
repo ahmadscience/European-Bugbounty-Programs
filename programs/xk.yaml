@@ -44,7 +44,7 @@
   rewards: []
   source: https://crea-ko.com/legal-notices
   source_name: CREA-KO legal notices
-  comment: The reporting page accepts reports at info@crea-ko.com for CREA-KO public services. The contact file expires on 2027-07-23 and the footer places the company in Pristina.
+  comment: The reporting page gives security@crea-ko.com, while the contact file lists info@crea-ko.com and expires on 2027-07-23. The footer places the company in Pristina.
 
 - name: StarPRO
   unit: FaturaPRO
