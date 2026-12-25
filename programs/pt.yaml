@@ -71,3 +71,88 @@
   type: contact-only
   rewards: []
   security_txt: https://www.uc.pt/.well-known/security.txt
+
+- name: Universidade de Évora
+  url: https://www.uevora.pt
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://uevora.pt/.well-known/security.txt
+  comment: The contact file gives csirt@uevora.pt.
+
+- name: Universidade de Trás-os-Montes e Alto Douro
+  url: https://www.utad.pt
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.utad.pt/.well-known/security.txt
+  comment: The contact file gives csirt@utad.pt.
+
+- name: Instituto Politécnico de Beja
+  url: https://www.ipbeja.pt
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.ipbeja.pt/security.txt
+  comment: The contact file gives csirt@ipbeja.pt.
+
+- name: Critical Software
+  url: https://criticalsoftware.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://criticalsoftware.com/.well-known/security.txt
+  comment: The Coimbra company's contact file gives security@lavva.pt.
+
+- name: Universidade de Leiria e Oeste
+  url: https://www.ipleiria.pt
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.ipleiria.pt/.well-known/security.txt
+  comment: The contact file gives csirt@ipleiria.pt and expires on 2026-12-31. The institution was formerly Politécnico de Leiria.
+
+- name: CyberS3c
+  url: https://www.cybers3c.pt
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.cybers3c.pt/divulgacao-de-vulnerabilidades
+  rewards: []
+  security_txt: https://www.cybers3c.pt/.well-known/security.txt
+  comment: The Loures cybersecurity firm publishes a disclosure page and gives security@cybersec.pt in its contact file.
+
+- name: RaiaWeb
+  url: https://raiaweb.pt
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://raiaweb.pt/legal/vulnerability-disclosure
+  rewards: [hall-of-fame]
+  security_txt: https://raiaweb.pt/.well-known/security.txt
+  comment: The Portuguese sole trader offers public credit on request for reports sent to security@raiaweb.pt.
+
+- name: Arrow Global Portugal
+  url: https://www.arrowglobal.pt
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.arrowglobal.pt/seguranca-e-privacidade/
+  rewards: [hall-of-fame]
+  source: https://www.arrowglobal.pt/contactos/
+  source_name: Arrow Global Portugal contacts
+  comment: The Lisbon company offers public recognition at its discretion and states that no financial compensation is offered.
+
+- name: Atouch Winwel
+  url: https://atouch.com.pt
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://atouch.com.pt/politica-de-divulgacao-coordenada-de-vulnerabilidades-2/
+  rewards: []
+  comment: The policy states that it is not a reward programme and offers no financial compensation.
