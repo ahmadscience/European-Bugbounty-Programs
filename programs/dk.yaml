@@ -284,3 +284,15 @@
   program_url: https://enklsound.dk/pages/product-security
   rewards: []
   comment: The Copenhagen manufacturer accepts reports for its connected products and online services.
+
+- name: Conscia
+  url: https://conscia.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://conscia.com/vulnerability-reporting-and-responsible-disclosure-policy/
+  rewards: [swag, hall-of-fame]
+  security_txt: https://conscia.com/.well-known/security.txt
+  source: https://conscia.com/contact/
+  source_name: Conscia headquarters
+  comment: The policy offers a reward for previously unknown issues, starting at a 50 euro gift certificate, and public credit. Conscia A/S is based in Copenhagen.

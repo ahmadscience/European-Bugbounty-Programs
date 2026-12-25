@@ -1164,3 +1164,14 @@
   type: contact-only
   rewards: []
   security_txt: https://www.sunweb.nl/.well-known/security.txt
+
+- name: Roadwise Group
+  url: https://elektronskavinjeta.si
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://elektronskavinjeta.si/en-GB/responsible-disclosure-policy
+  rewards: [swag, hall-of-fame]
+  source: https://elektronskavinjeta.si/en-GB/terms-and-conditions
+  source_name: Roadwise Group terms
+  comment: The e-vignette seller offers a reward for previously unknown issues, starting at a 50 euro gift certificate, and public credit. Roadwise Group B.V. is based in Utrecht and the policy is on its Slovenian shop.

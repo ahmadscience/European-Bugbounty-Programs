@@ -67,7 +67,7 @@ After a squash merge, run `git switch main` and `git pull --ff-only origin main`
 - **Country = headquarters of the entity running the program.** A subsidiary with its own program goes under its own country, with the group as `name` and the subsidiary as `unit`. Groups based outside Europe are out of scope.
 - **No duplicates across countries.** The validator rejects identical `(name, unit, platform, type, visibility)` and identical `program_url` across all files. Resolve a conflict by headquarters; don't add a second copy.
 - **Closed programs stay.** Set `status: closed`; don't delete the entry.
-- **A contact file is not proof of an operator.** Site builders, hosting software and link shorteners serve their own `security.txt` on customers' domains (Moodle, Nextcloud, Webador, Bitly). Check that the contact belongs to the organization, and read the imprint: a ccTLD does not show where it is based.
+- **A contact file is not proof of an operator.** Site builders, hosting software and link shorteners serve their own `security.txt` on customers' domains (Moodle, Nextcloud, Webador, Bitly). Some web hosts also generate a bare file with only `Contact` and a midnight `Expires` one month ahead. Check that the contact belongs to the organization, and read the imprint: a ccTLD does not show where it is based.
 - **YAML gotchas.** Quote names YAML would misread: `"On"`, `"Yes"`, `"1177"`, `"<= 2022"`. Text fields may not contain `| [ ] < > ( )` or backticks.
 - **Privacy.** When sweeping from your own machine, set `SECURITYTXT_UA` to a generic value if you don't want to send the repository URL to third-party sites.
 
