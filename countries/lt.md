@@ -1,12 +1,14 @@
 # 🇱🇹 Lithuania
 
-Generated from [`programs/lt.yaml`](../programs/lt.yaml). Do not edit this page by hand. Check the organization's current terms before testing: neither this list nor a `security.txt` grants permission to test.
-
-[← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
+[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
 **21 named entries** · 19 active · 2 uncertain · 0 paused
 
+**Jump to:** [Public bug bounties](#public-bug-bounties) (8) · [Disclosure policies](#disclosure-policies) (10) · [Contact only](#contact-only) (3) · [Hall of Fame](#hall-of-fame) (5)
+
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
+
+Read the organization's current terms before testing. Neither this list nor a `security.txt` grants permission to test.
 
 ## Public bug bounties
 
@@ -32,23 +34,23 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Aldarna](https://www.aldarna.lt)|[Policy](https://www.aldarna.lt/en/security.html)<br>[security.txt](https://www.aldarna.lt/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The policy gives security reporting instructions and optional public credit. The page identifies Aldarna MB in Kaunas district.|
 |[CyberMind](https://cybermind.lt)|[Policy](https://cybermind.lt/security/disclosure-policy.html)<br>[security.txt](https://cybermind.lt/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The Kaunas company accepts reports at security@cybermind.lt and offers public recognition and a referral letter. No cash bounty is offered.<br>[CyberMind privacy policy and operator](https://cybermind.lt/privacy-policy.html)|
 |[Edukamentas](https://edukamentas.lt)|[Policy](https://edukamentas.lt/saugumas)|–|The policy gives labas@edukamentas.lt and covers the website and mobile apps. The terms identify MB Uncascade in Vilnius.<br>[Edukamentas terms and operator](https://edukamentas.lt/en/tos)|
-|[Klaipėda State Seaport Authority](https://portofklaipeda.lt) <span title="Uncertain status">⚠️</span>|[Policy](https://portofklaipeda.lt/pranesti-apie-spraga/)|–|The port's indexed first-party policy includes a reporting form. Direct automated requests returned HTTP 403.|
 |[Litgrid](https://www.litgrid.eu)|[Policy](https://www.litgrid.eu/en/responsible-disclosure-of-vulnerabilities-in-information-systems)|–|The policy gives incidentai@litgrid.eu. The page footer identifies Litgrid AB in Vilnius.|
-|[National Cyber Security Centre Lithuania](https://www.nksc.lt) <span title="Uncertain status">⚠️</span>|[Policy](https://www.nksc.lt/pranesti-spraga.html)|–|The primary source was readable through web search, but the direct automated check was blocked.|
 |[Oxylabs](https://oxylabs.io)|[Policy](https://oxylabs.io/legal/vulnerability-disclosure-policy)|–|The policy pauses the full-scope programme and asks researchers to report only critical issues to security@oxylabs.io.<br>[Oxylabs general conditions and operator](https://oxylabs.io/legal/oxylabs-general-conditions)|
 |[RelyShield](https://relyshield.com)|[Policy](https://relyshield.com/vulnerability-disclosure/)<br>[security.txt](https://relyshield.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span> <span title="Swag">👕</span>|The Klaipėda company offers a public Hall of Fame and possible branded goods. No paid bug bounty is offered.<br>[Relyshield legal notice](https://relyshield.com/lt/impressum/)|
 |[SEB bankas](https://www.seb.lt)|[Policy](https://www.seb.lt/en/vulnerability-reporting)|–|AB SEB bankas in Vilnius accepts vulnerability reports at vulnerability.reporting@seb.lt. No financial reward is offered.<br>[SEB bankas contacts](https://www.seb.lt/en/contacts)|
 |[Teltonika Telematics](https://www.teltonika-gps.com)|[Policy](https://www.teltonika-gps.com/support/cybersecurity-center)|–|The cybersecurity centre gives telematics.security@teltonika.lt for product reports. The contacts page places UAB Teltonika Telematics in Vilnius.<br>[Teltonika Telematics contacts](https://www.teltonika-gps.com/about-us/contacts)|
+|[Klaipėda State Seaport Authority](https://portofklaipeda.lt) <span title="Uncertain status">⚠️</span>|[Policy](https://portofklaipeda.lt/pranesti-apie-spraga/)|–|The port's indexed first-party policy includes a reporting form. Direct automated requests returned HTTP 403.|
+|[National Cyber Security Centre Lithuania](https://www.nksc.lt) <span title="Uncertain status">⚠️</span>|[Policy](https://www.nksc.lt/pranesti-spraga.html)|–|The primary source was readable through web search, but the direct automated check was blocked.|
 
 ## Contact only
 
 Only a reporting channel is documented, such as a `security.txt`.
 
-|Organization|Reporting|Rewards|Notes and source|
-|---|---|---|---|
-|[Ignitis](https://ignitis.lt)|[Contact](https://ignitis.lt/security.txt)|–|The contact file at the non-standard path publishes soc@ignitis.lt. The group contacts identify AB Ignitis grupė in Vilnius.<br>[Ignitis group contacts](https://ignitisgrupe.lt/kontaktai)|
-|[IThink](https://ithink.lt)|[Contact](https://ithink.lt/en/trust/)<br>[security.txt](https://ithink.lt/.well-known/security.txt)|–|The trust page and contact file give info@ithink.lt for the Vilnius company.|
-|[MAXIMA LT](https://www.maxima.lt)|[Contact](https://www.maxima.lt/.well-known/security.txt)|–|The contact file publishes soc@franmax.eu. The company page identifies Maxima LT UAB in Vilnius.<br>[MAXIMA LT contacts and company details](https://www.maxima.lt/en/contacts-and-details)|
+|Organization|Reporting|Notes and source|
+|---|---|---|
+|[Ignitis](https://ignitis.lt)|[Contact](https://ignitis.lt/security.txt)|The contact file at the non-standard path publishes soc@ignitis.lt. The group contacts identify AB Ignitis grupė in Vilnius.<br>[Ignitis group contacts](https://ignitisgrupe.lt/kontaktai)|
+|[IThink](https://ithink.lt)|[Contact](https://ithink.lt/en/trust/)<br>[security.txt](https://ithink.lt/.well-known/security.txt)|The trust page and contact file give info@ithink.lt for the Vilnius company.|
+|[MAXIMA LT](https://www.maxima.lt)|[Contact](https://www.maxima.lt/.well-known/security.txt)|The contact file publishes soc@franmax.eu. The company page identifies Maxima LT UAB in Vilnius.<br>[MAXIMA LT contacts and company details](https://www.maxima.lt/en/contacts-and-details)|
 
 ## Hall of Fame
 
@@ -59,3 +61,5 @@ These programs may credit researchers publicly. Terms vary.
 - [CYBORA](https://cybora.tech/resources/bug-bounty-program)
 - [Komerza](https://komerza.com/legal/security)
 - [RelyShield](https://relyshield.com/vulnerability-disclosure/)
+
+Generated from [`programs/lt.yaml`](../programs/lt.yaml). Do not edit this page by hand.

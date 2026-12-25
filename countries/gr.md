@@ -1,12 +1,14 @@
 # 🇬🇷 Greece
 
-Generated from [`programs/gr.yaml`](../programs/gr.yaml). Do not edit this page by hand. Check the organization's current terms before testing: neither this list nor a `security.txt` grants permission to test.
-
-[← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
+[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
 **15 named entries** · 14 active · 1 uncertain · 0 paused
 
+**Jump to:** [Public bug bounties](#public-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (9) · [Contact only](#contact-only) (5) · [Hall of Fame](#hall-of-fame) (2)
+
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
+
+Read the organization's current terms before testing. Neither this list nor a `security.txt` grants permission to test.
 
 ## Public bug bounties
 
@@ -27,22 +29,22 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Design Chama](https://www.chama.gr)|[Policy](https://www.chama.gr/security)<br>[security.txt](https://www.chama.gr/.well-known/security.txt)|–|The policy publishes a dedicated reporting address. The legal notice identifies the operator in Keratea.|
 |[Elvictor Group](https://www.elvictorgroup.com) - [Elvictor Group Hellas](https://www.elvictor.com)|[Policy](https://www.elvictor.com/site/legal/security.html)|<span title="Hall of Fame">🏆</span>|The Greek subsidiary is the operational headquarters and accepts reports at security@elvictorgroup.com. Public credit requires consent.<br>[Elvictor legal notice](https://www.elvictor.com/site/legal/legal-notice.html)|
 |[f society](https://www.fsociety.gr)|[Policy](https://www.fsociety.gr/en/security/)<br>[security.txt](https://www.fsociety.gr/.well-known/security.txt)|–|–|
-|[GLP Law](https://glplaw.gr) <span title="Uncertain status">⚠️</span>|[Policy](https://glplaw.gr/vulnerability-disclosure-policy/)|–|The policy was readable through web search. The direct automated check returned a gateway error.|
 |[Novus Digital](https://novusdigital.gr) - [Kiros](https://kiros.gr)|[Policy](https://kiros.gr/security/)|–|The policy invites reports to contact@kiros.gr. The terms identify NOVUS DIGITAL Single Member P.C. in Volos.<br>[Novus Digital registered seat](https://novusdigital.gr/en/terms/)|
 |[Rythmisis](https://rythmisis.gr)|[Policy](https://rythmisis.gr/%CF%80%CE%BF%CE%BB%CE%B9%CF%84%CE%B9%CE%BA%CE%B7/%CE%B1%CF%83%CF%86%CE%B1%CE%BB%CE%B5%CE%B9%CE%B1%CF%82-%CE%B9%CF%83%CF%84%CE%BF%CF%80%CE%BF%CF%85/)<br>[security.txt](https://rythmisis.gr/.well-known/security.txt)|–|The Athens non-profit publishes reporting instructions and the contact file gives security@privacytechnologies.co.<br>[Rythmisis contact and address](https://rythmisis.gr/%CE%B5%CF%80%CE%B9%CE%BA%CE%BF%CE%B9%CE%BD%CF%89%CE%BD%CE%B9%CE%B1/)|
 |[Viva.com](https://www.viva.com)|[Policy](https://www.viva.com/en-gr/responsible-vulnerability-disclosure)|–|–|
+|[GLP Law](https://glplaw.gr) <span title="Uncertain status">⚠️</span>|[Policy](https://glplaw.gr/vulnerability-disclosure-policy/)|–|The policy was readable through web search. The direct automated check returned a gateway error.|
 
 ## Contact only
 
 Only a reporting channel is documented, such as a `security.txt`.
 
-|Organization|Reporting|Rewards|Notes and source|
-|---|---|---|---|
-|[City of Athens](https://www.cityofathens.gr)|[Contact](https://www.cityofathens.gr/.well-known/security.txt)|–|The contact file publishes noc@noc.cityofathens.gr for the Municipality of Athens. The main site returns HTTP 403 to automated requests.|
-|[Ergobyte](https://ergobyte.gr) - [Galinos.gr](https://www.galinos.gr)|[Contact](https://www.galinos.gr/.well-known/security.txt)|–|The contact file publishes gnikolaidis@ergobyte.gr. The terms identify Ergobyte Informatics S.A. in Thessaloniki.<br>[Galinos terms and operator](https://www.galinos.gr/web/drugs/main/content/usageTerms)|
-|[EWORX](https://www.eworx.gr)|[Contact](https://www.eworx.gr/.well-known/security.txt)|–|The contact file publishes sysadm@eworx.gr. The privacy notice identifies EWORX S.A. in Chalandri.<br>[EWORX privacy notice with address](https://www.eworx.gr/?i=eworx.en.privacy)|
-|[Hellenic Railways](https://www.hellenicrailways.gr)|[Contact](https://www.hellenicrailways.gr/.well-known/security.txt)|–|The contact file invites responsible vulnerability reports. The company page identifies Hellenic Railways S.A. in Athens.<br>[Hellenic Railways company information](https://www.hellenicrailways.gr/en/company)|
-|[Phaistos Networks](https://phaistos.eu/en) - [BestPrice.gr](https://www.bestprice.gr)|[Contact](https://www.bestprice.gr/.well-known/security.txt)|–|The contact file points to the site contact page. The terms identify Phaistos Networks S.A. in Moires, Crete.<br>[BestPrice terms and operator](https://www.bestprice.gr/policies/terms)|
+|Organization|Reporting|Notes and source|
+|---|---|---|
+|[City of Athens](https://www.cityofathens.gr)|[Contact](https://www.cityofathens.gr/.well-known/security.txt)|The contact file publishes noc@noc.cityofathens.gr for the Municipality of Athens. The main site returns HTTP 403 to automated requests.|
+|[Ergobyte](https://ergobyte.gr) - [Galinos.gr](https://www.galinos.gr)|[Contact](https://www.galinos.gr/.well-known/security.txt)|The contact file publishes gnikolaidis@ergobyte.gr. The terms identify Ergobyte Informatics S.A. in Thessaloniki.<br>[Galinos terms and operator](https://www.galinos.gr/web/drugs/main/content/usageTerms)|
+|[EWORX](https://www.eworx.gr)|[Contact](https://www.eworx.gr/.well-known/security.txt)|The contact file publishes sysadm@eworx.gr. The privacy notice identifies EWORX S.A. in Chalandri.<br>[EWORX privacy notice with address](https://www.eworx.gr/?i=eworx.en.privacy)|
+|[Hellenic Railways](https://www.hellenicrailways.gr)|[Contact](https://www.hellenicrailways.gr/.well-known/security.txt)|The contact file invites responsible vulnerability reports. The company page identifies Hellenic Railways S.A. in Athens.<br>[Hellenic Railways company information](https://www.hellenicrailways.gr/en/company)|
+|[Phaistos Networks](https://phaistos.eu/en) - [BestPrice.gr](https://www.bestprice.gr)|[Contact](https://www.bestprice.gr/.well-known/security.txt)|The contact file points to the site contact page. The terms identify Phaistos Networks S.A. in Moires, Crete.<br>[BestPrice terms and operator](https://www.bestprice.gr/policies/terms)|
 
 ## Hall of Fame
 
@@ -50,3 +52,5 @@ These programs may credit researchers publicly. Terms vary.
 
 - [Aegean Airlines](https://hackerone.com/aegean_airlines_vdp)
 - [Elvictor Group / Elvictor Group Hellas](https://www.elvictor.com/site/legal/security.html)
+
+Generated from [`programs/gr.yaml`](../programs/gr.yaml). Do not edit this page by hand.

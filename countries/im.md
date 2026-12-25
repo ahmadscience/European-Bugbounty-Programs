@@ -1,12 +1,14 @@
 # 🇮🇲 Isle of Man
 
-Generated from [`programs/im.yaml`](../programs/im.yaml). Do not edit this page by hand. Check the organization's current terms before testing: neither this list nor a `security.txt` grants permission to test.
-
-[← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
+[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
 **7 named entries** · 7 active · 0 uncertain · 0 paused
 
+**Jump to:** [Public bug bounties](#public-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (4) · [Contact only](#contact-only) (2) · [Hall of Fame](#hall-of-fame) (1)
+
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
+
+Read the organization's current terms before testing. Neither this list nor a `security.txt` grants permission to test.
 
 ## Public bug bounties
 
@@ -31,13 +33,15 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 Only a reporting channel is documented, such as a `security.txt`.
 
-|Organization|Reporting|Rewards|Notes and source|
-|---|---|---|---|
-|[ConnexOS Solutions](https://www.connexos.com)|[Contact](https://www.connexos.com/about)<br>[security.txt](https://connexos.com/.well-known/security.txt)|–|The company identifies its Isle of Man registered office and publishes a direct security contact.|
-|[Omega IT](https://omegait.im)|[Contact](https://omegait.im/.well-known/security.txt)|–|The contact file lists talktous@omegait.im and a telephone number. The terms place the company in Douglas.<br>[Isle of Man operator terms](https://omegait.im/terms)|
+|Organization|Reporting|Notes and source|
+|---|---|---|
+|[ConnexOS Solutions](https://www.connexos.com)|[Contact](https://www.connexos.com/about)<br>[security.txt](https://connexos.com/.well-known/security.txt)|The company identifies its Isle of Man registered office and publishes a direct security contact.|
+|[Omega IT](https://omegait.im)|[Contact](https://omegait.im/.well-known/security.txt)|The contact file lists talktous@omegait.im and a telephone number. The terms place the company in Douglas.<br>[Isle of Man operator terms](https://omegait.im/terms)|
 
 ## Hall of Fame
 
 These programs may credit researchers publicly. Terms vary.
 
 - [GG International Limited / GGPoker](https://ggpoker.com/ggpoker-bug-bounty-program/)
+
+Generated from [`programs/im.yaml`](../programs/im.yaml). Do not edit this page by hand.

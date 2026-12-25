@@ -1,12 +1,14 @@
 # 🇬🇪 Georgia
 
-Generated from [`programs/ge.yaml`](../programs/ge.yaml). Do not edit this page by hand. Check the organization's current terms before testing: neither this list nor a `security.txt` grants permission to test.
-
-[← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
+[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
 **14 named entries** · 13 active · 1 uncertain · 0 paused
 
+**Jump to:** [Disclosure policies](#disclosure-policies) (10) · [Contact only](#contact-only) (4) · [Hall of Fame](#hall-of-fame) (1)
+
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
+
+Read the organization's current terms before testing. Neither this list nor a `security.txt` grants permission to test.
 
 ## Disclosure policies
 
@@ -16,7 +18,6 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |---|---|---|---|
 |[Bitsec](https://bitsec.ge)|[Policy](https://bitsec.ge/responsible-disclosure)|–|The responsible disclosure page accepts vulnerability reports.<br>[Bitsec contact page](https://bitsec.ge/contact)|
 |[Craftwebstudio](https://craftwebstudio.ge)|[Policy](https://craftwebstudio.ge/en/security-policy)<br>[security.txt](https://craftwebstudio.ge/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The policy offers public credit. The contact file publishes info@craftwebstudio.ge and expires on 2027-05-01.<br>[Craftwebstudio privacy policy](https://craftwebstudio.ge/en/privacy)|
-|[Diallo](https://diallo.ge) <span title="Uncertain status">⚠️</span>|[Policy](https://diallo.ge/en/legal/security)|–|The security section accepts reports at envmotion@gmail.com and names Individual Entrepreneur Aleksandra Ilina in Georgia. Direct automated requests time out, while the page loads in a browser.<br>[Diallo legal terms](https://diallo.ge/en/legal/terms)|
 |[GeoCasting](https://geocasting.ge)|[Policy](https://geocasting.ge/en/legal/security)|–|The Georgian casting service publishes an email reporting contact and coordinated disclosure instructions.<br>[GeoCasting operator and terms](https://geocasting.ge/en/legal/terms)|
 |[PayProbe](https://www.payprobe.io)|[Policy](https://www.payprobe.io/security)<br>[security.txt](https://payprobe.io/.well-known/security.txt)|–|The company identifies Tbilisi as its headquarters.|
 |[ProAuto](https://proauto.ge)|[Policy](https://proauto.ge/en/security)|–|The security policy identifies the Tbilisi address and publishes an email reporting route.|
@@ -24,20 +25,23 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Verify.ge](https://verify.ge)|[Policy](https://verify.ge/en/security)|–|The security page accepts vulnerability reports.<br>[Verify.ge terms](https://verify.ge/en/terms)|
 |[Wox Studio](https://wox.ge)|[Policy](https://wox.ge/en/security)<br>[security.txt](https://wox.ge/.well-known/security.txt)|–|The policy identifies Wox Studio LLC and accepts reports. The contact file expires on 2027-08-01.|
 |[ZeroLink Studio](https://www.zerolink.ge)|[Policy](https://www.zerolink.ge/security)|–|The security page accepts vulnerability reports.<br>[ZeroLink Studio terms](https://www.zerolink.ge/terms)|
+|[Diallo](https://diallo.ge) <span title="Uncertain status">⚠️</span>|[Policy](https://diallo.ge/en/legal/security)|–|The security section accepts reports at envmotion@gmail.com and names Individual Entrepreneur Aleksandra Ilina in Georgia. Direct automated requests time out, while the page loads in a browser.<br>[Diallo legal terms](https://diallo.ge/en/legal/terms)|
 
 ## Contact only
 
 Only a reporting channel is documented, such as a `security.txt`.
 
-|Organization|Reporting|Rewards|Notes and source|
-|---|---|---|---|
-|[CorX](https://corx.ge)|[security.txt](https://corx.ge/.well-known/security.txt)|–|The contact file publishes info@corx.ge and expires on 2027-12-13.<br>[CorX terms](https://corx.ge/terms.html)|
-|[findjobs.ge](https://findjobs.ge)|[security.txt](https://findjobs.ge/.well-known/security.txt)|–|The contact file expires on 2027-10-01.<br>[findjobs.ge terms](https://findjobs.ge/en/terms)|
-|[Netstat](https://netstat.ge)|[security.txt](https://netstat.ge/.well-known/security.txt)|–|The contact file expires on 2026-12-31.<br>[Netstat about page](https://netstat.ge/en/about)|
-|[Nutrio](https://nutrio.ge)|[security.txt](https://nutrio.ge/.well-known/security.txt)|–|The contact file publishes info@vweb.digital and expires on 2030-01-01. The contact page places the shop in Tbilisi.<br>[Nutrio contact page](https://nutrio.ge/ka/contact)|
+|Organization|Reporting|Notes and source|
+|---|---|---|
+|[CorX](https://corx.ge)|[security.txt](https://corx.ge/.well-known/security.txt)|The contact file publishes info@corx.ge and expires on 2027-12-13.<br>[CorX terms](https://corx.ge/terms.html)|
+|[findjobs.ge](https://findjobs.ge)|[security.txt](https://findjobs.ge/.well-known/security.txt)|The contact file expires on 2027-10-01.<br>[findjobs.ge terms](https://findjobs.ge/en/terms)|
+|[Netstat](https://netstat.ge)|[security.txt](https://netstat.ge/.well-known/security.txt)|The contact file expires on 2026-12-31.<br>[Netstat about page](https://netstat.ge/en/about)|
+|[Nutrio](https://nutrio.ge)|[security.txt](https://nutrio.ge/.well-known/security.txt)|The contact file publishes info@vweb.digital and expires on 2030-01-01. The contact page places the shop in Tbilisi.<br>[Nutrio contact page](https://nutrio.ge/ka/contact)|
 
 ## Hall of Fame
 
 These programs may credit researchers publicly. Terms vary.
 
 - [Craftwebstudio](https://craftwebstudio.ge/en/security-policy)
+
+Generated from [`programs/ge.yaml`](../programs/ge.yaml). Do not edit this page by hand.

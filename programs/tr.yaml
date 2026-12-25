@@ -41,12 +41,13 @@
   platform: none
   visibility: public
   type: rdp
+  status: unknown
   program_url: https://ticked.com.tr/guvenlik
   source: https://ticked.com.tr/sirket-bilgileri
   source_name: Ticked company information
   rewards: []
-  comment: The Turkish software provider publishes responsible disclosure instructions and identifies its Ankara
-    office.
+  comment: The domain redirected to another company's site, x99 Creative, and the policy returned HTTP 404 on 2026-12-25.
+    The Ankara software provider published responsible disclosure instructions there before.
 - name: Şahinler Tercüme
   url: https://sahinlertercume.com.tr
   platform: none

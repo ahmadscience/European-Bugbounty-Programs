@@ -2,7 +2,11 @@
 
 Start here if you are taking over this repository. Read this file, then [QA.md](QA.md) for the current coverage and gaps, then [CONTRIBUTING.md](CONTRIBUTING.md) for the data rules.
 
-`AGENTS.md` is the shared guide for Codex and Claude Code. Keep [`CLAUDE.md`](CLAUDE.md) linked to it and edit the shared instructions here.
+`AGENTS.md` is the shared guide for every coding agent. Edit the shared instructions here only:
+
+- Codex, Cursor and other tools that support `AGENTS.md` read this file directly.
+- [`CLAUDE.md`](CLAUDE.md) (Claude Code) and [`GEMINI.md`](GEMINI.md) (Gemini CLI) are symlinks to it. Keep them as symlinks.
+- [`.github/copilot-instructions.md`](.github/copilot-instructions.md) (GitHub Copilot) is a short pointer with the key rules. Update it only if one of those rules changes.
 
 ## One milestone at a time
 
@@ -24,6 +28,7 @@ A directory of bug bounty programs, vulnerability disclosure policies (VDP), res
 | `programs/<cc>.yaml` | **Source of truth.** One file per country, named by lowercase ISO 3166-1 alpha-2 code. Also `eu.yaml` (EU bodies) and `int.yaml` (international organizations). | Yes |
 | `README.md` | Intro and country index. The block between `<!-- programs:start -->` and `<!-- programs:end -->` is generated. | Only outside the markers |
 | `countries/<cc>.md` | Generated page per country. | No |
+| `countries/all.md` | Generated A–Z page with every organization, for searching by name. | No |
 | `scripts/render.py` | Validator and renderer. Holds the allowed values: `COUNTRIES`, `PLATFORMS`, `TYPES`, `REWARDS`, `STATUS`. | Yes |
 | `scripts/check_links.py` | Checks every URL and parses every listed `security.txt` (RFC 9116). `--strict` fails on dead links of active entries. | Yes |
 | `scripts/discover.py` | Lead generator: Tranco ccTLD `security.txt` sweep, YesWeHack API, bounty-targets-data, diodb. Writes `discovery.md` and `discovery.csv` (gitignored). | Yes |
@@ -62,6 +67,7 @@ After a squash merge, run `git switch main` and `git pull --ff-only origin main`
 - **Country = headquarters of the entity running the program.** A subsidiary with its own program goes under its own country, with the group as `name` and the subsidiary as `unit`. Groups based outside Europe are out of scope.
 - **No duplicates across countries.** The validator rejects identical `(name, unit, platform, type, visibility)` and identical `program_url` across all files. Resolve a conflict by headquarters; don't add a second copy.
 - **Closed programs stay.** Set `status: closed`; don't delete the entry.
+- **A contact file is not proof of an operator.** Site builders, hosting software and link shorteners serve their own `security.txt` on customers' domains (Moodle, Nextcloud, Webador, Bitly). Check that the contact belongs to the organization, and read the imprint: a ccTLD does not show where it is based.
 - **YAML gotchas.** Quote names YAML would misread: `"On"`, `"Yes"`, `"1177"`, `"<= 2022"`. Text fields may not contain `| [ ] < > ( )` or backticks.
 - **Privacy.** When sweeping from your own machine, set `SECURITYTXT_UA` to a generic value if you don't want to send the repository URL to third-party sites.
 

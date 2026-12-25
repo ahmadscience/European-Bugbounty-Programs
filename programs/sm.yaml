@@ -31,3 +31,14 @@
   source: https://www.methody.io/termini
   source_name: Methody terms and conditions
   comment: The published security.txt lists a reporting contact and expires on 2027-09-23. The terms identify Methody SRL in Domagnano as the operator.
+
+- name: San Marino Automazioni
+  url: https://www.sanmarinoautomazioni.sm
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://sanmarinoautomazioni.sm/.well-known/security.txt
+  source: https://www.sanmarinoautomazioni.sm/contatti/
+  source_name: San Marino Automazioni contact page
+  comment: The published security.txt lists a reporting contact and expires on 2027-01-25. The contact page identifies the S.r.l. in Serravalle.

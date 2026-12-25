@@ -34,6 +34,24 @@ class DirectoryTests(unittest.TestCase):
         for name in ("Paid privately", "No cash", "Closed"):
             self.assertNotIn(f"[{name}]", table)
 
+    def test_all_page_lists_every_named_entry_with_a_reporting_link(self):
+        rows = [self.entry, dict(self.entry, name="Šiaulių bankas", type="contact-only", rewards=[], _country="lt",
+                                 security_txt="https://s.lt/security.txt", status="unknown"),
+                dict(platform="none", visibility="undisclosed", type="bug-bounty", rewards=[], _country="de")]
+        del rows[1]["program_url"]
+        page = render.render_all(rows)
+        self.assertIn("**2 entries.**", page)
+        self.assertIn("|**Example**|🇩🇪 [Germany](de.md)|Bug bounty 💰|[Policy](https://example.org/report)|", page)
+        self.assertIn("## S\n", page)
+        self.assertIn("|**Šiaulių bankas** ⚠️|🇱🇹 [Lithuania](lt.md)|Contact|[security.txt](https://s.lt/security.txt)|", page)
+
+    def test_country_page_jump_links_and_active_first(self):
+        rows = [dict(self.entry, name="Aaa", status="closed", program_url="https://a.org"), self.entry]
+        page = render.render_country("de", rows)
+        self.assertIn("[Public bug bounties](#public-bug-bounties) (2)", page)
+        self.assertNotIn("(#contact-only)", page)
+        self.assertLess(page.index("|[Example]"), page.index("|~~[Aaa]"))
+
     def test_country_index_covers_every_country(self):
         index = render.country_index({"de": [self.entry]})
         for code, name in render.COUNTRIES.items():

@@ -1,12 +1,14 @@
 # 🇫🇷 France
 
-Generated from [`programs/fr.yaml`](../programs/fr.yaml). Do not edit this page by hand. Check the organization's current terms before testing: neither this list nor a `security.txt` grants permission to test.
+[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-[← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
+**107 named entries** · 100 active · 7 uncertain · 0 paused
 
-**107 named entries** · 99 active · 8 uncertain · 0 paused
+**Jump to:** [Public bug bounties](#public-bug-bounties) (24) · [Private bug bounties](#private-bug-bounties) (5) · [Disclosure policies](#disclosure-policies) (47) · [Contact only](#contact-only) (31) · [Hall of Fame](#hall-of-fame) (21)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
+
+Read the organization's current terms before testing. Neither this list nor a `security.txt` grants permission to test.
 
 ## Public bug bounties
 
@@ -46,10 +48,10 @@ Participation requires an invitation from the organization or the platform.
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
 |[Contentsquare](https://contentsquare.com)|YesWeHack<br>[security.txt](https://contentsquare.com/.well-known/security.txt)|<span title="Money">💰</span>|Valid reports sent by email lead to an invitation to the private YesWeHack program.<br>[Contentsquare](https://contentsquare.com/disclosure)|
+|[SNCF Voyageurs](https://www.sncf-voyageurs.com) - [SNCF Connect](https://www.sncf-connect.com)|YesWeHack|<span title="Money">💰</span>|The help page describes the YesWeHack bounty, but its program page is not publicly listed now.<br>[SNCF Connect](https://www.sncf-connect.com/aide/declaration-de-failles-securite)|
 |[DINUM](https://www.numerique.gouv.fr) <span title="Uncertain status">⚠️</span>|YesWeHack|<span title="Money">💰</span> ?|Bounties for Tchap, FranceConnect and ProConnect, announced in 2025. The program pages are no longer publicly listed.<br>Launched no later than 2025 · [YesWeHack](https://www.yeswehack.com/news/french-government-bounty-grid-boost)|
 |[France Identité](https://france-identite.gouv.fr) <span title="Uncertain status">⚠️</span>|YesWeHack|<span title="Money">💰</span> ?|Run by the Ministry of the Interior. A public phase was announced, but the program is not publicly listed now.<br>Launched Jun 2022 · [YesWeHack](https://www.yeswehack.com/news/the-french-governments-digital-identity-application-under-bug-bounty-program-on-yeswehack)|
 |[Ministry of the Armed Forces](https://www.defense.gouv.fr) <span title="Uncertain status">⚠️</span>|YesWeHack|<span title="Money">💰</span> ?|Announced in 2019 with COMCYBER for researchers in the cyber operational reserve; current status unknown.<br>Launched Feb 2019 · [YesWeHack](https://www.yeswehack.com/news/french-armed-forces-ministry-launches-a-bug-bounty-program)|
-|[SNCF Voyageurs](https://www.sncf-voyageurs.com) - [SNCF Connect](https://www.sncf-connect.com)|YesWeHack|<span title="Money">💰</span>|The help page describes the YesWeHack bounty, but its program page is not publicly listed now.<br>[SNCF Connect](https://www.sncf-connect.com/aide/declaration-de-failles-securite)|
 
 ## Disclosure policies
 
@@ -63,6 +65,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[ANSSI](https://cyber.gouv.fr) - [CERT-FR](https://cert.cyber.gouv.fr)|[Policy](https://cert.cyber.gouv.fr/contact/)<br>[security.txt](https://cert.cyber.gouv.fr/.well-known/security.txt)|–|National reporting channel for vulnerabilities in third-party systems, with protection of the reporter's identity.<br>[CERT-FR RFC 2350](https://cert.cyber.gouv.fr/uploads/CERT-FR_RFC2350_EN.pdf)|
 |[Assurance Maladie](https://www.ameli.fr)|[YesWeHack](https://assurance-maladie.vulnerability-disclosure.com)|–|VDP run by the CSIRT of the national health insurance fund CNAM.|
 |[Bouygues Telecom](https://www.bouyguestelecom.fr)|[Policy](https://app.yogosha.com/cvd/bouygues-telecom/PkK9PX6Iia0Ts5ya8A5dl)<br>[security.txt](https://www.bouyguestelecom.fr/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|Disclosure form hosted on Yogosha; security.txt links an acknowledgements page.|
+|[BPCE](https://www.groupebpce.com)|[Policy](https://app.yogosha.com/cvd/bpce-sa-cert/boYG4zQy7o72BFdpp1Gk1)<br>[security.txt](https://www.banquepopulaire.fr/.well-known/security.txt)|–|Reports go through a disclosure form hosted on Yogosha, linked from the group CERT security.txt on the Banque Populaire and Caisse d'Epargne sites. The copy on groupebpce.com expired on 2025-12-31.|
 |[Caisse des Dépôts](https://www.caissedesdepots.fr)|[YesWeHack](https://vdp.caissedesdepots.fr)|–|–|
 |[Capgemini](https://www.capgemini.com)|[YesWeHack](https://capgemini.vulnerability-disclosure.com/p/Policy)|–|[Publisher reporting instructions](https://www.capgemini.com/security-vulnerability-notification/)|
 |[Carrefour](https://www.carrefour.com)|[Policy](https://www.carrefour.com/disclosure)<br>[security.txt](https://www.carrefour.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|–|
@@ -86,7 +89,6 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Kering](https://www.kering.com)|[YesWeHack](https://vdp.kering.com)|–|Covers Kering and all brands of the group.|
 |[L'Oréal](https://www.loreal.com)|[YesWeHack](https://vdp.loreal.com)<br>[security.txt](https://loreal.com/.well-known/security.txt)|–|–|
 |[La Poste](https://www.lapostegroupe.com)|[YesWeHack](https://vdp.laposte.fr/p/Security-Information)<br>[security.txt](https://laposte.fr/.well-known/security.txt)|–|Covers La Poste S.A. and its subsidiaries, incl. La Banque Postale.|
-|[Legrand](https://www.legrand.com) <span title="Uncertain status">⚠️</span>|[Policy](https://www.legrand.com/cybersecurity/en/cvd-policy)<br>[security.txt](https://www.legrand.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span> ?|The signed security.txt is valid and links policy and wall of thanks, but those pages block automated requests.|
 |[lemlist](https://www.lemlist.com)|[HackerOne](https://hackerone.com/lemlist)<br>[security.txt](https://www.lemlist.com/.well-known/security.txt)|–|–|
 |[Michelin](https://www.michelin.com)|[Policy](https://cert.michelin.com/vulnerability-disclosure-policy)|<span title="Hall of Fame">🏆</span>|Reports go to the Michelin CERT, which credits researchers on its hall of fame.<br>[Michelin CERT hall of fame](https://cert.michelin.com/hall-of-fame)|
 |[Mirakl](https://www.mirakl.com)|[YesWeHack](https://vdp.mirakl.com)|–|–|
@@ -100,48 +102,48 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Ubisoft](https://www.ubisoft.com)|[Intigriti](https://www.intigriti.com/programs/ubisoft/ubisoftvdp/detail)|–|–|
 |[University of Strasbourg](https://www.unistra.fr)|[Policy](https://unistra.fr/.well-known/policy.txt)<br>[security.txt](https://www.unistra.fr/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|–|
 |[Veepee](https://www.veepee.fr)|[Policy](https://app.yogosha.com/cvd/veepee/2n0EdN0bx3TyqXwcxWJr40)<br>[security.txt](https://www.veepee.fr/.well-known/security.txt)|–|Disclosure form hosted on Yogosha, linked from security.txt.|
-|[Veolia](https://www.veolia.com) <span title="Uncertain status">⚠️</span>|[Policy](https://www.veolia.com/fr/formulaire-signalement-vulnerabilite)|–|Vulnerability report form found via search; the page blocks automated requests.|
 |[YesWeHack](https://www.yeswehack.com)|[YesWeHack](https://vdp.yeswehack.com)<br>[security.txt](https://yeswehack.com/.well-known/security.txt)|–|–|
 |[YesWeHack](https://www.yeswehack.com) - [Dojo](https://dojo-yeswehack.com)|[YesWeHack](https://yeswehack.com/programs/dojo)|<span title="Hall of Fame">🏆</span>|Program for the Dojo training platform, without bounties.|
+|[Legrand](https://www.legrand.com) <span title="Uncertain status">⚠️</span>|[Policy](https://www.legrand.com/cybersecurity/en/cvd-policy)<br>[security.txt](https://www.legrand.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span> ?|The signed security.txt is valid and links policy and wall of thanks, but those pages block automated requests.|
+|[Veolia](https://www.veolia.com) <span title="Uncertain status">⚠️</span>|[Policy](https://www.veolia.com/fr/formulaire-signalement-vulnerabilite)|–|Vulnerability report form found via search; the page blocks automated requests.|
 
 ## Contact only
 
 Only a reporting channel is documented, such as a `security.txt`.
 
-|Organization|Reporting|Rewards|Notes and source|
-|---|---|---|---|
-|[AG2R La Mondiale](https://www.ag2rlamondiale.fr)|[security.txt](https://www.aidonslesnotres.fr/.well-known/security.txt)|–|The security.txt served for ag2rlamondiale.fr names the group CERT.|
-|[Alan](https://alan.com)|[security.txt](https://alan.com/.well-known/security.txt)|–|–|
-|[Atos](https://atos.net)|[security.txt](https://www.atos.ai/.well-known/security.txt)|–|security.txt names the Atos CERT; Eviden serves the same file.|
-|[Auchan](https://www.auchan.fr)|[security.txt](https://www.auchan.fr/.well-known/security.txt)|–|–|
-|[AXA](https://www.axa.com)|[Contact](https://cert.axa/)<br>[security.txt](https://www.axa.fr/.well-known/security.txt)|–|Reports go to the AXA group CERT.|
-|[Back Market](https://www.backmarket.com)|[security.txt](https://www.backmarket.com/.well-known/security.txt)|–|–|
-|[BPCE](https://www.groupebpce.com) <span title="Uncertain status">⚠️</span>|–|–|security.txt expired on 2025-12-31.<br>[Expired security.txt](https://www.groupebpce.com/.well-known/security.txt)|
-|[Bpifrance](https://www.bpifrance.fr)|[security.txt](https://www.bpifrance.fr/.well-known/security.txt)|–|–|
-|[Clever Cloud](https://www.clever.cloud)|[security.txt](https://clever.cloud/.well-known/security.txt)|–|–|
-|[Criteo](https://www.criteo.com)|[security.txt](https://criteo.com/.well-known/security.txt)|–|–|
-|[Crédit Mutuel Arkéa](https://www.cm-arkea.com)|[Contact](https://cert.arkea.com/#contact)|–|The group CERT publishes its contact and encryption details. Fortuneo directs security reports to the same team.|
-|[Cultura](https://www.cultura.com)|[security.txt](https://www.cultura.com/.well-known/security.txt)|–|–|
-|[Gameloft](https://www.gameloft.com)|[security.txt](https://www.gameloft.com/.well-known/security.txt)|–|–|
-|[HiPay](https://www.hipay.com)|[security.txt](https://www.hipay.com/.well-known/security.txt)|–|–|
-|[LVMH](https://www.lvmh.com) <span title="Uncertain status">⚠️</span>|–|–|security.txt expired on 2025-12-31.<br>[Expired security.txt](https://www.lvmh.com/.well-known/security.txt)|
-|[Lydia Solutions](https://lydia-app.com) - [Sumeria](https://sumeria.eu)|[security.txt](https://lydia-app.com/.well-known/security.txt)|–|–|
-|[M6 Group](https://www.groupem6.fr)|[security.txt](https://www.m6.fr/.well-known/security.txt)|–|Contact goes to Bedrock Streaming, the M6 streaming technology company.|
-|[Matmut](https://www.matmut.fr) <span title="Uncertain status">⚠️</span>|–|–|security.txt expired on 2024-05-05.<br>[Expired security.txt](https://www.matmut.fr/.well-known/security.txt)|
-|[Ministry of Justice](https://www.justice.gouv.fr)|[security.txt](https://www.justice.gouv.fr/.well-known/security.txt)|–|–|
-|[MSA](https://www.msa.fr)|[security.txt](https://www.msa.fr/.well-known/security.txt)|–|Agricultural social security fund; contact includes the CERT of the social security bodies.|
-|[Orange](https://www.orange.com)|[security.txt](https://www.orange.fr/.well-known/security.txt)|–|–|
-|[Qonto](https://qonto.com)|[security.txt](https://qonto.com/.well-known/security.txt)|–|–|
-|[Qwant](https://www.qwant.com)|[security.txt](https://www.qwant.com/.well-known/security.txt)|–|security.txt also links a YesWeHack program that is no longer publicly listed.|
-|[Radio France](https://www.radiofrance.fr)|[security.txt](https://www.radiofrance.fr/.well-known/security.txt)|–|–|
-|[RENATER](https://www.renater.fr)|[Contact](https://www.renater.fr/hall-of-fame.html)<br>[security.txt](https://www.renater.fr/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|National research and education network.|
-|[Saint-Gobain](https://www.saint-gobain.com)|[security.txt](https://www.saint-gobain.com/.well-known/security.txt)|–|–|
-|[Service-Public.fr](https://www.service-public.fr)|[security.txt](https://www.service-public.fr/.well-known/security.txt)|–|Official public services portal; security.txt points to its bug report form.|
-|[SFR](https://www.sfr.fr)|[security.txt](https://www.sfr.fr/.well-known/security.txt)|–|–|
-|[Sopra Steria](https://www.soprasteria.com)|[security.txt](https://www.soprasteria.com/.well-known/security.txt)|–|–|
-|[Thales](https://www.thalesgroup.com)|[security.txt](https://www.thalesgroup.com/.well-known/security.txt)|–|security.txt names the Thales CERT and links the group PSIRT page.|
-|[Vestiaire Collective](https://www.vestiairecollective.com)|[security.txt](https://www.vestiairecollective.com/.well-known/security.txt)|–|–|
-|[VINCI](https://www.vinci.com) - [VINCI Autoroutes](https://www.vinci-autoroutes.com)|[security.txt](https://www.vinci-autoroutes.com/.well-known/security.txt)|–|–|
+|Organization|Reporting|Notes and source|
+|---|---|---|
+|[AG2R La Mondiale](https://www.ag2rlamondiale.fr)|[security.txt](https://www.aidonslesnotres.fr/.well-known/security.txt)|The security.txt served for ag2rlamondiale.fr names the group CERT.|
+|[Alan](https://alan.com)|[security.txt](https://alan.com/.well-known/security.txt)|–|
+|[Atos](https://atos.net)|[security.txt](https://www.atos.ai/.well-known/security.txt)|security.txt names the Atos CERT; Eviden serves the same file.|
+|[Auchan](https://www.auchan.fr)|[security.txt](https://www.auchan.fr/.well-known/security.txt)|–|
+|[AXA](https://www.axa.com)|[Contact](https://cert.axa/)<br>[security.txt](https://www.axa.fr/.well-known/security.txt)|Reports go to the AXA group CERT.|
+|[Back Market](https://www.backmarket.com)|[security.txt](https://www.backmarket.com/.well-known/security.txt)|–|
+|[Bpifrance](https://www.bpifrance.fr)|[security.txt](https://www.bpifrance.fr/.well-known/security.txt)|–|
+|[Clever Cloud](https://www.clever.cloud)|[security.txt](https://clever.cloud/.well-known/security.txt)|–|
+|[Crédit Mutuel Arkéa](https://www.cm-arkea.com)|[Contact](https://cert.arkea.com/#contact)|The group CERT publishes its contact and encryption details. Fortuneo directs security reports to the same team.|
+|[Criteo](https://www.criteo.com)|[security.txt](https://criteo.com/.well-known/security.txt)|–|
+|[Cultura](https://www.cultura.com)|[security.txt](https://www.cultura.com/.well-known/security.txt)|–|
+|[Gameloft](https://www.gameloft.com)|[security.txt](https://www.gameloft.com/.well-known/security.txt)|–|
+|[HiPay](https://www.hipay.com)|[security.txt](https://www.hipay.com/.well-known/security.txt)|–|
+|[Lydia Solutions](https://lydia-app.com) - [Sumeria](https://sumeria.eu)|[security.txt](https://lydia-app.com/.well-known/security.txt)|–|
+|[M6 Group](https://www.groupem6.fr)|[security.txt](https://www.m6.fr/.well-known/security.txt)|Contact goes to Bedrock Streaming, the M6 streaming technology company.|
+|[Ministry of Justice](https://www.justice.gouv.fr)|[security.txt](https://www.justice.gouv.fr/.well-known/security.txt)|–|
+|[MSA](https://www.msa.fr)|[security.txt](https://www.msa.fr/.well-known/security.txt)|Agricultural social security fund; contact includes the CERT of the social security bodies.|
+|[Orange](https://www.orange.com)|[security.txt](https://www.orange.fr/.well-known/security.txt)|–|
+|[Qonto](https://qonto.com)|[security.txt](https://qonto.com/.well-known/security.txt)|–|
+|[Qwant](https://www.qwant.com)|[security.txt](https://www.qwant.com/.well-known/security.txt)|security.txt also links a YesWeHack program that is no longer publicly listed.|
+|[Radio France](https://www.radiofrance.fr)|[security.txt](https://www.radiofrance.fr/.well-known/security.txt)|–|
+|[RENATER](https://www.renater.fr)|[Contact](https://www.renater.fr/hall-of-fame.html)<br>[security.txt](https://www.renater.fr/.well-known/security.txt)|National research and education network.|
+|[Saint-Gobain](https://www.saint-gobain.com)|[security.txt](https://www.saint-gobain.com/.well-known/security.txt)|–|
+|[Service-Public.fr](https://www.service-public.fr)|[security.txt](https://www.service-public.fr/.well-known/security.txt)|Official public services portal; security.txt points to its bug report form.|
+|[SFR](https://www.sfr.fr)|[security.txt](https://www.sfr.fr/.well-known/security.txt)|–|
+|[Sopra Steria](https://www.soprasteria.com)|[security.txt](https://www.soprasteria.com/.well-known/security.txt)|–|
+|[Thales](https://www.thalesgroup.com)|[security.txt](https://www.thalesgroup.com/.well-known/security.txt)|security.txt names the Thales CERT and links the group PSIRT page.|
+|[Vestiaire Collective](https://www.vestiairecollective.com)|[security.txt](https://www.vestiairecollective.com/.well-known/security.txt)|–|
+|[VINCI](https://www.vinci.com) - [VINCI Autoroutes](https://www.vinci-autoroutes.com)|[security.txt](https://www.vinci-autoroutes.com/.well-known/security.txt)|–|
+|[LVMH](https://www.lvmh.com) <span title="Uncertain status">⚠️</span>|–|security.txt expired on 2025-12-31.<br>[Expired security.txt](https://www.lvmh.com/.well-known/security.txt)|
+|[Matmut](https://www.matmut.fr) <span title="Uncertain status">⚠️</span>|–|security.txt expired on 2024-05-05.<br>[Expired security.txt](https://www.matmut.fr/.well-known/security.txt)|
 
 ## Hall of Fame
 
@@ -168,3 +170,5 @@ These programs may credit researchers publicly. Terms vary.
 - [YesWeHack](https://yeswehack.com/programs/yes-we-hack)
 - [YesWeHack / Dojo](https://yeswehack.com/programs/dojo)
 - [Zecible](https://yeswehack.com/programs/zecible-public-bug-bounty-program)
+
+Generated from [`programs/fr.yaml`](../programs/fr.yaml). Do not edit this page by hand.

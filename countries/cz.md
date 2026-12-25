@@ -1,12 +1,14 @@
 # 🇨🇿 Czechia
 
-Generated from [`programs/cz.yaml`](../programs/cz.yaml). Do not edit this page by hand. Check the organization's current terms before testing: neither this list nor a `security.txt` grants permission to test.
-
-[← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
+[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
 **30 named entries** · 29 active · 0 uncertain · 1 paused
 
+**Jump to:** [Public bug bounties](#public-bug-bounties) (9) · [Disclosure policies](#disclosure-policies) (6) · [Contact only](#contact-only) (15) · [Hall of Fame](#hall-of-fame) (4)
+
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
+
+Read the organization's current terms before testing. Neither this list nor a `security.txt` grants permission to test.
 
 ## Public bug bounties
 
@@ -41,23 +43,23 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 Only a reporting channel is documented, such as a `security.txt`.
 
-|Organization|Reporting|Rewards|Notes and source|
-|---|---|---|---|
-|[Charles University](https://cuni.cz)|[Contact](https://csirt.cuni.cz/en/incident_reporting)<br>[security.txt](https://cuni.cz/.well-known/security.txt)|–|CSIRT-CUNI publishes an acknowledgements page.|
-|[Comgate](https://www.comgate.cz)|[security.txt](https://comgate.cz/.well-known/security.txt)|–|–|
-|[CSIRT.CZ](https://csirt.cz)|–|–|National CSIRT operated by CZ.NIC. The security.txt has no Expires field.<br>[security.txt](https://csirt.cz/.well-known/security.txt)|
-|[CZ.NIC](https://www.nic.cz)|[security.txt](https://nic.cz/.well-known/security.txt)|–|–|
-|[Erste Group](https://www.erstegroup.com) - [Česká spořitelna](https://www.csas.cz)|[security.txt](https://csas.cz/.well-known/security.txt)|–|–|
-|[KBC Group](https://www.kbc.com) - [ČSOB](https://www.csob.cz)|–|–|The security.txt has no Expires field.<br>[security.txt](https://csob.cz/.well-known/security.txt)|
-|[O2 Czech Republic](https://www.o2.cz)|[security.txt](https://www.o2.cz/.well-known/security.txt)|–|The security.txt contact is the web agency Etnetera.|
-|[Portál veřejné správy](https://gov.cz)|[security.txt](https://gov.cz/.well-known/security.txt)|–|–|
-|[Rohlik](https://www.rohlik.cz)|–|–|The security.txt has no Expires field.<br>[security.txt](https://rohlik.cz/.well-known/security.txt)|
-|[Rossum](https://rossum.ai)|[security.txt](https://rossum.ai/.well-known/security.txt)|–|–|
-|[Shoptet](https://www.shoptet.cz)|[security.txt](https://www.shoptet.cz/.well-known/security.txt)|–|–|
-|[Société Générale](https://www.societegenerale.com) - [Komerční banka](https://www.kb.cz)|[security.txt](https://kb.cz/.well-known/security.txt)|–|–|
-|[WEDOS](https://www.wedos.cz)|[security.txt](https://wedos.cz/.well-known/security.txt)|–|The policy and hall of fame URLs in the security.txt return 404.|
-|[Česká televize](https://www.ceskatelevize.cz)|[security.txt](https://www.ceskatelevize.cz/.well-known/security.txt)|–|–|
-|[ČSFD](https://www.csfd.cz)|–|–|The security.txt points to a developer page that is behind a bot check. It has no Expires field.<br>[security.txt](https://csfd.cz/.well-known/security.txt)|
+|Organization|Reporting|Notes and source|
+|---|---|---|
+|[Česká televize](https://www.ceskatelevize.cz)|[security.txt](https://www.ceskatelevize.cz/.well-known/security.txt)|–|
+|[Charles University](https://cuni.cz)|[Contact](https://csirt.cuni.cz/en/incident_reporting)<br>[security.txt](https://cuni.cz/.well-known/security.txt)|CSIRT-CUNI publishes an acknowledgements page.|
+|[Comgate](https://www.comgate.cz)|[security.txt](https://comgate.cz/.well-known/security.txt)|–|
+|[ČSFD](https://www.csfd.cz)|–|The security.txt points to a developer page that is behind a bot check. It has no Expires field.<br>[security.txt](https://csfd.cz/.well-known/security.txt)|
+|[CSIRT.CZ](https://csirt.cz)|–|National CSIRT operated by CZ.NIC. The security.txt has no Expires field.<br>[security.txt](https://csirt.cz/.well-known/security.txt)|
+|[CZ.NIC](https://www.nic.cz)|[security.txt](https://nic.cz/.well-known/security.txt)|–|
+|[Erste Group](https://www.erstegroup.com) - [Česká spořitelna](https://www.csas.cz)|[security.txt](https://csas.cz/.well-known/security.txt)|–|
+|[KBC Group](https://www.kbc.com) - [ČSOB](https://www.csob.cz)|–|The security.txt has no Expires field.<br>[security.txt](https://csob.cz/.well-known/security.txt)|
+|[O2 Czech Republic](https://www.o2.cz)|[security.txt](https://www.o2.cz/.well-known/security.txt)|The security.txt contact is the web agency Etnetera.|
+|[Portál veřejné správy](https://gov.cz)|[security.txt](https://gov.cz/.well-known/security.txt)|–|
+|[Rohlik](https://www.rohlik.cz)|–|The security.txt has no Expires field.<br>[security.txt](https://rohlik.cz/.well-known/security.txt)|
+|[Rossum](https://rossum.ai)|[security.txt](https://rossum.ai/.well-known/security.txt)|–|
+|[Shoptet](https://www.shoptet.cz)|[security.txt](https://www.shoptet.cz/.well-known/security.txt)|–|
+|[Société Générale](https://www.societegenerale.com) - [Komerční banka](https://www.kb.cz)|[security.txt](https://kb.cz/.well-known/security.txt)|–|
+|[WEDOS](https://www.wedos.cz)|[security.txt](https://wedos.cz/.well-known/security.txt)|The policy and hall of fame URLs in the security.txt return 404.|
 
 ## Hall of Fame
 
@@ -67,3 +69,5 @@ These programs may credit researchers publicly. Terms vary.
 - [Notino](https://www.notino.com/vulnerability-disclosure/)
 - [NÚKIB](https://nukib.gov.cz/cs/kontakty/cvd-politika/)
 - [Seznam.cz](https://www.seznam.cz/.well-known/security-policy.html)
+
+Generated from [`programs/cz.yaml`](../programs/cz.yaml). Do not edit this page by hand.

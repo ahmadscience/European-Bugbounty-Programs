@@ -1,12 +1,14 @@
 # 🇦🇲 Armenia
 
-Generated from [`programs/am.yaml`](../programs/am.yaml). Do not edit this page by hand. Check the organization's current terms before testing: neither this list nor a `security.txt` grants permission to test.
-
-[← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
+[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
 **10 named entries** · 9 active · 0 uncertain · 0 paused · 1 closed
 
+**Jump to:** [Public bug bounties](#public-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (6) · [Contact only](#contact-only) (3) · [Hall of Fame](#hall-of-fame) (1)
+
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
+
+Read the organization's current terms before testing. Neither this list nor a `security.txt` grants permission to test.
 
 ## Public bug bounties
 
@@ -33,14 +35,16 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 Only a reporting channel is documented, such as a `security.txt`.
 
-|Organization|Reporting|Rewards|Notes and source|
-|---|---|---|---|
-|[AM-CERT](https://am-cert.am)|[Contact](https://am-cert.am/en/contact-details)|–|The national CERT accepts vulnerability reports under its RFC 2350 and publishes cert@am-cert.am. The published security.txt is expired.<br>[AM-CERT RFC 2350](https://am-cert.am/files/AM-CERT_RFC2350_EN.pdf)|
-|[CySec LLC](https://cysec.am)|[Contact](https://cysec.am/.well-known/security.txt)|–|The contact file publishes info@cysec.am for the Yerevan company.<br>[Company details and Yerevan office](https://cysec.am/en/pages/about.html)|
-|[Prom-Test](https://promtest.am)|[Contact](https://promtest.am/.well-known/security.txt)|–|The contact file publishes tech@promtest.am for the Yerevan laboratory network.<br>[Yerevan laboratory contacts](https://www.promtest.am/contact)|
+|Organization|Reporting|Notes and source|
+|---|---|---|
+|[AM-CERT](https://am-cert.am)|[Contact](https://am-cert.am/en/contact-details)|The national CERT accepts vulnerability reports under its RFC 2350 and publishes cert@am-cert.am. The published security.txt is expired.<br>[AM-CERT RFC 2350](https://am-cert.am/files/AM-CERT_RFC2350_EN.pdf)|
+|[CySec LLC](https://cysec.am)|[Contact](https://cysec.am/.well-known/security.txt)|The contact file publishes info@cysec.am for the Yerevan company.<br>[Company details and Yerevan office](https://cysec.am/en/pages/about.html)|
+|[Prom-Test](https://promtest.am)|[Contact](https://promtest.am/.well-known/security.txt)|The contact file publishes tech@promtest.am for the Yerevan laboratory network.<br>[Yerevan laboratory contacts](https://www.promtest.am/contact)|
 
 ## Hall of Fame
 
 These programs may credit researchers publicly. Terms vary.
 
 - [BookMap Services](https://bookmap.am/security-policy)
+
+Generated from [`programs/am.yaml`](../programs/am.yaml). Do not edit this page by hand.

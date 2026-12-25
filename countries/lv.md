@@ -1,12 +1,14 @@
 # 🇱🇻 Latvia
 
-Generated from [`programs/lv.yaml`](../programs/lv.yaml). Do not edit this page by hand. Check the organization's current terms before testing: neither this list nor a `security.txt` grants permission to test.
-
-[← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
+[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
 **33 named entries** · 33 active · 0 uncertain · 0 paused
 
+**Jump to:** [Disclosure policies](#disclosure-policies) (33)
+
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
+
+Read the organization's current terms before testing. Neither this list nor a `security.txt` grants permission to test.
 
 ## Disclosure policies
 
@@ -38,8 +40,8 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[OffSeq](https://offseq.com)|[Policy](https://cvd.cert.lv/programs/view/101)|–|–|
 |[Riga East Clinical University Hospital](https://aslimnica.lv)|[Policy](https://cvd.cert.lv/programs/view/106)|–|–|
 |[Riga Technical University](https://www.rtu.lv)|[Policy](https://cvd.cert.lv/programs/view/58)|–|–|
-|[Ropaži Municipality](https://www.ropazi.lv)|[Policy](https://cvd.cert.lv/programs/view/23)|–|–|
 |[Rīgas meži](https://rigasmezi.lv)|[Policy](https://cvd.cert.lv/programs/view/62)|–|–|
+|[Ropaži Municipality](https://www.ropazi.lv)|[Policy](https://cvd.cert.lv/programs/view/23)|–|–|
 |[Sadales tīkls](https://sadalestikls.lv)|[Policy](https://cvd.cert.lv/programs/view/107)|–|–|
 |[State Emergency Medical Service](https://www.nmpd.gov.lv)|[Policy](https://cvd.cert.lv/programs/view/95)|–|–|
 |[State Revenue Service](https://www.vid.gov.lv/en)|[Policy](https://cvd.cert.lv/programs/view/74)|–|The Latvian agency publishes a dedicated program on the CERT.LV reporting platform.|
@@ -47,3 +49,5 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[University of Latvia](https://www.lu.lv)|[Policy](https://cvd.cert.lv/programs/view/117)|–|–|
 |[University of Latvia Institute of Mathematics and Computer Science](https://www.lumii.lv)|[Policy](https://cvd.cert.lv/programs/view/113)|–|–|
 |[Vidzemes slimnīca](https://www.vidzemesslimnica.lv)|[Policy](https://cvd.cert.lv/programs/view/56)|–|–|
+
+Generated from [`programs/lv.yaml`](../programs/lv.yaml). Do not edit this page by hand.

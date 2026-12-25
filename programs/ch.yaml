@@ -1183,3 +1183,16 @@
   rewards: []
   source: https://www.unibesecure.unibe.ch/reporting_incidents/index_eng.html
   source_name: University of Bern vulnerability reporting
+
+- name: BPER Banca
+  url: https://www.bper.it
+  unit: BPS Suisse
+  unit_url: https://www.bps-suisse.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.bps-suisse.ch/.well-known/security.txt
+  source: https://www.bps-suisse.ch/chi-siamo.php
+  source_name: BPS Suisse company profile
+  comment: The Lugano bank has its own reporting mailbox, which its Monaco site also publishes. The file expires on 2027-02-11.

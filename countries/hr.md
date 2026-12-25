@@ -1,12 +1,14 @@
 # 🇭🇷 Croatia
 
-Generated from [`programs/hr.yaml`](../programs/hr.yaml). Do not edit this page by hand. Check the organization's current terms before testing: neither this list nor a `security.txt` grants permission to test.
-
-[← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
+[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
 **11 named entries** · 11 active · 0 uncertain · 0 paused
 
+**Jump to:** [Disclosure policies](#disclosure-policies) (8) · [Contact only](#contact-only) (3) · [Hall of Fame](#hall-of-fame) (1)
+
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
+
+Read the organization's current terms before testing. Neither this list nor a `security.txt` grants permission to test.
 
 ## Disclosure policies
 
@@ -27,14 +29,16 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 Only a reporting channel is documented, such as a `security.txt`.
 
-|Organization|Reporting|Rewards|Notes and source|
-|---|---|---|---|
-|[Kompare online](https://kompare.hr)|[Contact](https://kompare.hr/.well-known/security.txt)|–|The contact file publishes security@kompare.hr for the Rijeka operator.<br>[Croatian company details](https://kompare.hr/o-nama/poslovni-podaci/)|
-|[MagMe Media](https://magme.hr)|[Contact](https://magme.hr/.well-known/security.txt)|–|The contact file lists mag.me@magme.hr for the Zagreb publisher.<br>[Terms and publisher details](https://magme.hr/uvjeti-koristenja/)|
-|[UNCONDITIONAL](https://www.zoocity.hr) - ZOOCITY|[Contact](https://www.zoocity.hr/.well-known/security.txt)|–|The contact file lists the webshop mailbox and a security mailbox at favicode.net.<br>[ZOOCITY operator terms](https://www.zoocity.hr/opci-uvjeti/)|
+|Organization|Reporting|Notes and source|
+|---|---|---|
+|[Kompare online](https://kompare.hr)|[Contact](https://kompare.hr/.well-known/security.txt)|The contact file publishes security@kompare.hr for the Rijeka operator.<br>[Croatian company details](https://kompare.hr/o-nama/poslovni-podaci/)|
+|[MagMe Media](https://magme.hr)|[Contact](https://magme.hr/.well-known/security.txt)|The contact file lists mag.me@magme.hr for the Zagreb publisher.<br>[Terms and publisher details](https://magme.hr/uvjeti-koristenja/)|
+|[UNCONDITIONAL](https://www.zoocity.hr) - ZOOCITY|[Contact](https://www.zoocity.hr/.well-known/security.txt)|The contact file lists the webshop mailbox and a security mailbox at favicode.net.<br>[ZOOCITY operator terms](https://www.zoocity.hr/opci-uvjeti/)|
 
 ## Hall of Fame
 
 These programs may credit researchers publicly. Terms vary.
 
 - [Ctrl Alt Grow](https://ctrlaltgrow.hr/security)
+
+Generated from [`programs/hr.yaml`](../programs/hr.yaml). Do not edit this page by hand.

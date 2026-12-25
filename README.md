@@ -2,12 +2,17 @@
 
 Find out where to report a vulnerability to an organization based in Europe: bug bounties, vulnerability disclosure policies (VDP), responsible disclosure pages and published security contacts, for every European country, not only the EU. Always read the organization's current terms first. Neither this directory nor a [`security.txt`](https://www.rfc-editor.org/rfc/rfc9116#section-5.5) grants permission to test.
 
-[Countries](#countries) · [Public bug bounties with cash rewards](#public-bug-bounties-with-cash-rewards) · [How this list is built](#how-this-list-is-built) · [Contribute](#contribute)
+| I want to… | Go to |
+|---|---|
+| Report a bug to a specific organization | [All organizations A–Z](countries/all.md), then search the page with Ctrl+F or ⌘F |
+| See everything in one country | [Countries](#countries) |
+| Find programs that pay | [Public bug bounties with cash rewards](#public-bug-bounties-with-cash-rewards) |
+| Add or correct an entry | [Contribute](#contribute) |
 
 <details>
 <summary>How to use this directory</summary>
 
-Pick a country below. Each country page lists public bug bounties, invite-only programs whose existence is public, disclosure policies and reporting contacts. Follow the links under **Reporting** to report an issue. **Rewards** shows possible rewards; *Unspecified* means the program does not state them. **Notes and source** holds caveats and the reference for the entry.
+Search the [A–Z page](countries/all.md) or pick a country below. Each country page lists public bug bounties, invite-only programs whose existence is public, disclosure policies and reporting contacts. Follow the links under **Reporting** to report an issue. **Rewards** shows possible rewards; *Unspecified* means the program does not state them. **Notes and source** holds caveats and the reference for the entry.
 
 An organization is listed under the country where the entity running the program is based. EU institutions and agencies have their own page, as do other international organizations based in Europe.
 
@@ -18,7 +23,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**1484 named entries** in 55 countries · 1371 active · 291 bug bounties · 723 disclosure policies · 357 contact only · Last updated 2026-12-25
+**1488 named entries** in 55 countries · 1375 active · 291 bug bounties · 724 disclosure policies · 360 contact only · Last updated 2026-12-25
 
 ## Countries
 
@@ -42,7 +47,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇪🇪 [Estonia](countries/ee.md) | 1 | 7 | – | 8 |
 | 🇫🇴 [Faroe Islands](countries/fo.md) | – | 1 | 9 | 10 |
 | 🇫🇮 [Finland](countries/fi.md) | 1 | 8 | – | 9 |
-| 🇫🇷 [France](countries/fr.md) | 26 | 44 | 29 | 99 |
+| 🇫🇷 [France](countries/fr.md) | 26 | 45 | 29 | 100 |
 | 🇬🇪 [Georgia](countries/ge.md) | – | 9 | 4 | 13 |
 | 🇩🇪 [Germany](countries/de.md) | 9 | 25 | 35 | 69 |
 | 🇬🇮 [Gibraltar](countries/gi.md) | – | 4 | 2 | 6 |
@@ -62,7 +67,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇱🇺 [Luxembourg](countries/lu.md) | 1 | 10 | 3 | 14 |
 | 🇲🇹 [Malta](countries/mt.md) | 1 | 6 | – | 7 |
 | 🇲🇩 [Moldova](countries/md.md) | – | 5 | 4 | 9 |
-| 🇲🇨 [Monaco](countries/mc.md) | – | – | 1 | 1 |
+| 🇲🇨 [Monaco](countries/mc.md) | – | – | 2 | 2 |
 | 🇲🇪 [Montenegro](countries/me.md) | – | 1 | 4 | 5 |
 | 🇳🇱 [Netherlands](countries/nl.md) | 22 | 82 | 17 | 121 |
 | 🇲🇰 [North Macedonia](countries/mk.md) | – | 3 | 4 | 7 |
@@ -71,20 +76,20 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇵🇹 [Portugal](countries/pt.md) | – | 7 | 10 | 17 |
 | 🇷🇴 [Romania](countries/ro.md) | 2 | 11 | 5 | 18 |
 | 🇷🇺 [Russia](countries/ru.md) | 21 | 3 | – | 24 |
-| 🇸🇲 [San Marino](countries/sm.md) | – | – | 3 | 3 |
+| 🇸🇲 [San Marino](countries/sm.md) | – | – | 4 | 4 |
 | 🇷🇸 [Serbia](countries/rs.md) | – | 8 | 3 | 11 |
 | 🇸🇰 [Slovakia](countries/sk.md) | 2 | 20 | – | 22 |
 | 🇸🇮 [Slovenia](countries/si.md) | – | 5 | 1 | 6 |
 | 🇪🇸 [Spain](countries/es.md) | 5 | 8 | 3 | 16 |
 | 🇸🇪 [Sweden](countries/se.md) | 12 | 19 | 35 | 66 |
-| 🇨🇭 [Switzerland](countries/ch.md) | 32 | 72 | 13 | 117 |
-| 🇹🇷 [Türkiye](countries/tr.md) | 1 | 7 | 3 | 11 |
+| 🇨🇭 [Switzerland](countries/ch.md) | 32 | 72 | 14 | 118 |
+| 🇹🇷 [Türkiye](countries/tr.md) | 1 | 6 | 3 | 10 |
 | 🇺🇦 [Ukraine](countries/ua.md) | 5 | 2 | 1 | 8 |
-| 🇬🇧 [United Kingdom](countries/gb.md) | 28 | 58 | 32 | 118 |
+| 🇬🇧 [United Kingdom](countries/gb.md) | 28 | 59 | 32 | 119 |
 | 🇻🇦 Vatican City | – | – | – | – |
 | 🇪🇺 [European Union institutions](countries/eu.md) | – | 4 | – | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 3 | 13 |
-| **Total** | **291** | **723** | **357** | **1371** |
+| **Total** | **291** | **724** | **360** | **1375** |
 
 ## Public bug bounties with cash rewards
 
@@ -127,8 +132,8 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Bilim Land](https://bilimland.kz) - BilimClass|🇰🇿 [Kazakhstan](countries/kz.md)|[Tumar.One](https://tumar.one/programs/85)|<span title="Money">💰</span>|The Tumar.One programme pays up to 200,000 KZT at high severity and covers BilimClass and related learning platforms.<br>Launched 2026|
 |[Bitcoin.de](https://www.bitcoin.de)|🇩🇪 [Germany](countries/de.md)|[Policy](https://www.bitcoin.de/en/bug-bounty)|<span title="Money">💰</span>|The exchange rewards reports by relevance and gives bugs2026@bitcoin.de. The imprint identifies futurum bank AG in Frankfurt as the provider.<br>[Bitcoin.de imprint](https://www.bitcoin.de/de/impressum)|
 |[Bitdefender](https://www.bitdefender.com)|🇷🇴 [Romania](countries/ro.md)|[Policy](https://www.bitdefender.com/en-us/site/view/bug-bounty)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|[Bitdefender vulnerability disclosure guidelines](https://www.bitdefender.com/en-us/bitdefender_vulnerability_disclosure_program)|
-|[Bitpanda](https://www.bitpanda.com)|🇦🇹 [Austria](countries/at.md)|[Policy](https://www.bitpanda.com/en/legal/bug-bounty)|<span title="Money">💰</span>|The policy describes eligibility for payments in bitcoin.|
 |[Bitė Group](https://www.bitegroup.net)|🇱🇹 [Lithuania](countries/lt.md)|[Policy](https://www.bite.lt/atsakingas-atskleidimas)<br>[security.txt](https://www.bite.lt/security.txt)|<span title="Money">💰</span>|Covers Bitė Lietuva and Bite Latvia. Rewards are paid in euro or as Bitė shop vouchers. The policy page returned HTTP 403 to plain automated requests.<br>[Bitė Group about page](https://www.bitegroup.net/group/about)|
+|[Bitpanda](https://www.bitpanda.com)|🇦🇹 [Austria](countries/at.md)|[Policy](https://www.bitpanda.com/en/legal/bug-bounty)|<span title="Money">💰</span>|The policy describes eligibility for payments in bitcoin.|
 |[BlaBlaCar](https://www.blablacar.com)|🇫🇷 [France](countries/fr.md)|[YesWeHack](https://yeswehack.com/programs/bug-bounty-program-blablacar)<br>[security.txt](https://www.blablacar.fr/.well-known/security.txt)|<span title="Money">💰</span>|–|
 |[Blockchain.com](https://www.blockchain.com)|🇬🇧 [United Kingdom](countries/gb.md)|[Bugcrowd](https://bugcrowd.com/engagements/blockchain-dot-com)<br>[security.txt](https://www.blockchain.com/.well-known/security.txt)|<span title="Money">💰</span>|Global headquarters in London.|
 |[BMW Group](https://www.bmwgroup.com)|🇩🇪 [Germany](countries/de.md)|[Intigriti](https://app.intigriti.com/programs/bmw/bmwgroup/detail)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|[BMW Group Security](https://www.bmwgroup.com/de/general/Security.html)|

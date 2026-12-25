@@ -1,12 +1,14 @@
 # 🇬🇬 Guernsey
 
-Generated from [`programs/gg.yaml`](../programs/gg.yaml). Do not edit this page by hand. Check the organization's current terms before testing: neither this list nor a `security.txt` grants permission to test.
-
-[← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
+[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
 **6 named entries** · 6 active · 0 uncertain · 0 paused
 
+**Jump to:** [Disclosure policies](#disclosure-policies) (5) · [Contact only](#contact-only) (1)
+
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
+
+Read the organization's current terms before testing. Neither this list nor a `security.txt` grants permission to test.
 
 ## Disclosure policies
 
@@ -24,6 +26,8 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 Only a reporting channel is documented, such as a `security.txt`.
 
-|Organization|Reporting|Rewards|Notes and source|
-|---|---|---|---|
-|[Guernsey Financial Services Commission](https://gfsc.gg)|[Contact](https://gfsc.gg/.well-known/security.txt)|–|–|
+|Organization|Reporting|Notes and source|
+|---|---|---|
+|[Guernsey Financial Services Commission](https://gfsc.gg)|[Contact](https://gfsc.gg/.well-known/security.txt)|–|
+
+Generated from [`programs/gg.yaml`](../programs/gg.yaml). Do not edit this page by hand.

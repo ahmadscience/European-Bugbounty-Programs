@@ -1,12 +1,14 @@
 # 🇷🇴 Romania
 
-Generated from [`programs/ro.yaml`](../programs/ro.yaml). Do not edit this page by hand. Check the organization's current terms before testing: neither this list nor a `security.txt` grants permission to test.
-
-[← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
+[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
 **19 named entries** · 18 active · 1 uncertain · 0 paused
 
+**Jump to:** [Public bug bounties](#public-bug-bounties) (2) · [Disclosure policies](#disclosure-policies) (12) · [Contact only](#contact-only) (5) · [Hall of Fame](#hall-of-fame) (8)
+
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
+
+Read the organization's current terms before testing. Neither this list nor a `security.txt` grants permission to test.
 
 ## Public bug bounties
 
@@ -23,7 +25,6 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
-|[Banca Transilvania](https://www.bancatransilvania.ro) <span title="Uncertain status">⚠️</span>|[Policy](https://www.bancatransilvania.ro/responsible-disclosure-policy)|–|The official policy was readable through web search. Direct automated access returned 403.|
 |[CAI Technology](https://caitech.eu) - [Auditope](https://auditope.com)|[Policy](https://auditope.com/legal/vdp)<br>[security.txt](https://auditope.com/.well-known/security.txt)|<span title="Swag">👕</span> <span title="Hall of Fame">🏆</span>|The Bucharest company offers a Hall of Fame, signed certificates and merchandise. No cash bounty is offered.<br>[Auditope privacy notice and operator](https://auditope.com/legal/privacy)|
 |[CAI Technology](https://caitech.eu) - [Sport365](https://sport365.app)|[Policy](https://sport365.app/en/vdp)|<span title="Swag">👕</span> <span title="Hall of Fame">🏆</span>|The English policy offers a Hall of Fame, signed certificates and merchandise for the Bucharest company. No cash bounty is offered.<br>[Sport365 legal notice and operator](https://sport365.app/legal-notice)|
 |[certSIGN](https://www.certsign.ro) - [cyberTENANT](https://cybertenant.ro)|[Policy](https://cybertenant.ro/en/security/)<br>[security.txt](https://cybertenant.ro/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The policy gives cybertenant@certsign.ro and offers credit in security notes. The contacts place certSIGN in Bucharest.<br>[certSIGN contacts](https://www.certsign.ro/ro/contact/)|
@@ -35,18 +36,19 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[ProDefence](https://www.prodefence.ro)|[Policy](https://www.prodefence.ro/en/responsible-disclosure/)<br>[security.txt](https://www.prodefence.ro/.well-known/security.txt)|–|–|
 |[VITAL S.A.](https://vitalmm.ro)|[Policy](https://vitalmm.ro/ro/informatii-publice/divulgare-vulnerabilitati)<br>[security.txt](https://vitalmm.ro/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The Baia Mare water utility accepts reports at securitate@vitalmm.ro and offers public thanks with consent. No monetary rewards are offered.|
 |[Zero Day Technologies](https://zer0day.ro)|[Policy](https://zer0day.ro/security)<br>[security.txt](https://zer0day.ro/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The Bucharest company gives security@zer0day.ro and offers public credit. No bug bounty is offered.<br>[Zero Day Technologies terms and operator](https://zer0day.ro/en/terms-and-conditions)|
+|[Banca Transilvania](https://www.bancatransilvania.ro) <span title="Uncertain status">⚠️</span>|[Policy](https://www.bancatransilvania.ro/responsible-disclosure-policy)|–|The official policy was readable through web search. Direct automated access returned 403.|
 
 ## Contact only
 
 Only a reporting channel is documented, such as a `security.txt`.
 
-|Organization|Reporting|Rewards|Notes and source|
-|---|---|---|---|
-|[Directoratul Național de Securitate Cibernetică](https://www.dnsc.ro)|[Contact](https://www.dnsc.ro/.well-known/security.txt)|–|The national CVD coordinator accepts reports at cvd@dnsc.ro. The policy page returned HTTP 403 to plain automated requests, so the valid contact file is the reporting link.<br>[DNSC coordinated vulnerability disclosure page](https://www.dnsc.ro/pagini/CVD)|
-|[eJobs Group](https://ejobs.ro)|[Contact](https://ejobs.ro/.well-known/security.txt)|–|The contact file publishes security@ejobsgroup.ro. The terms place the company in Bucharest.<br>[eJobs terms and operator](https://www.ejobs.ro/termeni)|
-|[LIBRIS](https://www.libris.ro)|[Contact](https://www.libris.ro/.well-known/security.txt)|–|The contact file publishes security@libris.ro for the Brașov company.<br>[LIBRIS contacts and operator](https://www.libris.ro/contact)|
-|[Realmedia Network](https://www.imobiliare.ro) - Imobiliare.ro|[Contact](https://www.imobiliare.ro/.well-known/security.txt)|–|The contact file publishes security@imobiliare.ro. The terms identify the company in Timișoara.<br>[Imobiliare.ro terms and operator](https://www.imobiliare.ro/termeni-si-conditii)|
-|[Romgaz](https://romgaz.ro)|[Contact](https://romgaz.ro/.well-known/security.txt)|–|The contact file publishes cert@romgaz.ro. The contacts identify SNGN Romgaz SA in Mediaș.<br>[Romgaz contacts and operator](https://www.romgaz.ro/en/contact-us)|
+|Organization|Reporting|Notes and source|
+|---|---|---|
+|[Directoratul Național de Securitate Cibernetică](https://www.dnsc.ro)|[Contact](https://www.dnsc.ro/.well-known/security.txt)|The national CVD coordinator accepts reports at cvd@dnsc.ro. The policy page returned HTTP 403 to plain automated requests, so the valid contact file is the reporting link.<br>[DNSC coordinated vulnerability disclosure page](https://www.dnsc.ro/pagini/CVD)|
+|[eJobs Group](https://ejobs.ro)|[Contact](https://ejobs.ro/.well-known/security.txt)|The contact file publishes security@ejobsgroup.ro. The terms place the company in Bucharest.<br>[eJobs terms and operator](https://www.ejobs.ro/termeni)|
+|[LIBRIS](https://www.libris.ro)|[Contact](https://www.libris.ro/.well-known/security.txt)|The contact file publishes security@libris.ro for the Brașov company.<br>[LIBRIS contacts and operator](https://www.libris.ro/contact)|
+|[Realmedia Network](https://www.imobiliare.ro) - Imobiliare.ro|[Contact](https://www.imobiliare.ro/.well-known/security.txt)|The contact file publishes security@imobiliare.ro. The terms identify the company in Timișoara.<br>[Imobiliare.ro terms and operator](https://www.imobiliare.ro/termeni-si-conditii)|
+|[Romgaz](https://romgaz.ro)|[Contact](https://romgaz.ro/.well-known/security.txt)|The contact file publishes cert@romgaz.ro. The contacts identify SNGN Romgaz SA in Mediaș.<br>[Romgaz contacts and operator](https://www.romgaz.ro/en/contact-us)|
 
 ## Hall of Fame
 
@@ -60,3 +62,5 @@ These programs may credit researchers publicly. Terms vary.
 - [Loteria Română](https://www.loto.ro/storage/2025/07/Politica-de-divulgare-vulnerabilitati.pdf)
 - [VITAL S.A.](https://vitalmm.ro/ro/informatii-publice/divulgare-vulnerabilitati)
 - [Zero Day Technologies](https://zer0day.ro/security)
+
+Generated from [`programs/ro.yaml`](../programs/ro.yaml). Do not edit this page by hand.

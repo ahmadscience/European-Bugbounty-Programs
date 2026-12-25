@@ -1,12 +1,14 @@
 # 🇨🇾 Cyprus
 
-Generated from [`programs/cy.yaml`](../programs/cy.yaml). Do not edit this page by hand. Check the organization's current terms before testing: neither this list nor a `security.txt` grants permission to test.
-
-[← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
+[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
 **17 named entries** · 17 active · 0 uncertain · 0 paused
 
+**Jump to:** [Public bug bounties](#public-bug-bounties) (5) · [Disclosure policies](#disclosure-policies) (12) · [Hall of Fame](#hall-of-fame) (4)
+
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
+
+Read the organization's current terms before testing. Neither this list nor a `security.txt` grants permission to test.
 
 ## Public bug bounties
 
@@ -47,3 +49,5 @@ These programs may credit researchers publicly. Terms vary.
 - [Cloud Shelter](https://www.cloud-shelter.com/security/vulnerability-disclosure)
 - [Euronodes](https://kb.euronodes.com/bounties/security-bounty/)
 - [Monitoreal](https://monitoreal.com/security/)
+
+Generated from [`programs/cy.yaml`](../programs/cy.yaml). Do not edit this page by hand.
