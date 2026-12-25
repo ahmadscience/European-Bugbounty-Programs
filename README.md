@@ -18,7 +18,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**1349 named entries** in 55 countries · 1237 active · 280 bug bounties · 664 disclosure policies · 293 contact only · Last updated 2026-12-24
+**1368 named entries** in 55 countries · 1255 active · 282 bug bounties · 680 disclosure policies · 293 contact only · Last updated 2026-12-24
 
 ## Countries
 
@@ -73,7 +73,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇷🇺 [Russia](countries/ru.md) | 21 | 3 | – | 24 |
 | 🇸🇲 [San Marino](countries/sm.md) | – | – | 3 | 3 |
 | 🇷🇸 [Serbia](countries/rs.md) | – | 8 | 3 | 11 |
-| 🇸🇰 [Slovakia](countries/sk.md) | – | 4 | – | 4 |
+| 🇸🇰 [Slovakia](countries/sk.md) | 2 | 20 | – | 22 |
 | 🇸🇮 [Slovenia](countries/si.md) | – | 5 | 1 | 6 |
 | 🇪🇸 [Spain](countries/es.md) | 5 | 8 | 3 | 16 |
 | 🇸🇪 [Sweden](countries/se.md) | 12 | 19 | 35 | 66 |
@@ -84,11 +84,11 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇻🇦 Vatican City | – | – | – | – |
 | 🇪🇺 [European Union institutions](countries/eu.md) | – | 4 | – | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 3 | 13 |
-| **Total** | **280** | **664** | **293** | **1237** |
+| **Total** | **282** | **680** | **293** | **1255** |
 
 ## Public bug bounties with cash rewards
 
-248 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
+250 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -288,6 +288,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Site.pro](https://site.pro)|🇨🇾 [Cyprus](countries/cy.md)|[Policy](https://site.pro/bounty/)|<span title="Money">💰</span>|The bounty page pays for verified reports. It identifies Site.pro Ltd in Limassol.|
 |[SIX Group](https://www.six-group.com)|🇨🇭 [Switzerland](countries/ch.md)|[HackerOne](https://hackerone.com/six-group)|<span title="Money">💰</span>|security.txt expired on 2025-12-31.|
 |[Skroutz](https://www.skroutz.gr)|🇬🇷 [Greece](countries/gr.md)|[Bugcrowd](https://bugcrowd.com/engagements/skroutz)|<span title="Money">💰</span>|Public managed Bugcrowd bounty for Skroutz S.A. in Athens. The main site returns HTTP 403 to automated requests.<br>Launched Jan 2022 · [Skroutz corporate site](https://corporate.skroutz.gr/en)|
+|[Slovak Telekom](https://www.telekom.sk)|🇸🇰 [Slovakia](countries/sk.md)|[Policy](https://www.telekom.sk/wiki/ostatne/program-bug-bounty)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|The self-hosted bug bounty pays cash rewards and offers public credit.<br>Launched 2018 · [Slovak Telekom company page](https://www.telekom.sk/o-spolocnosti)|
 |[Smart Guess](https://smartguess.is)|🇮🇸 [Iceland](countries/is.md)|[Bugcrowd](https://bugcrowd.com/engagements/envision-ehf)|<span title="Money">💰</span>|Atlassian Marketplace bug bounty covering its Jira apps. The company's security policy says all its apps have been enrolled since 2022.<br>Launched Dec 2022|
 |[Social Deal](https://www.socialdeal.nl)|🇳🇱 [Netherlands](countries/nl.md)|[Intigriti](https://www.intigriti.com/programs/socialdeal/socialdeal/detail)|<span title="Money">💰</span>|–|
 |[SolDevelo](https://www.soldevelo.com)|🇵🇱 [Poland](countries/pl.md)|[Bugcrowd](https://bugcrowd.com/engagements/soldevelo)|<span title="Money">💰</span>|Atlassian Marketplace app vendor.|
@@ -330,6 +331,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[VK](https://vk.company) - [VKontakte](https://vk.com)|🇷🇺 [Russia](countries/ru.md)|[Standoff 365](https://bugbounty.standoff365.com/en-US/programs/vkontakte_vk)|<span title="Money">💰</span>|–|
 |[VRT](https://www.vrt.be)|🇧🇪 [Belgium](countries/be.md)|[Intigriti](https://www.intigriti.com/programs/vrtnv/vrtnv/detail)|<span title="Money">💰</span>|–|
 |[Wallbox](https://wallbox.com)|🇪🇸 [Spain](countries/es.md)|[Policy](https://wallbox.com/.well-known/security-policy.html)<br>[security.txt](https://wallbox.com/.well-known/security.txt)|<span title="Money">💰</span>|–|
+|[WebSupport](https://www.websupport.sk)|🇸🇰 [Slovakia](countries/sk.md)|[Policy](https://www.websupport.sk/support/kb/nahlasenie-zranitelnosti/)|<span title="Money">💰</span>|The Slovak bounty page pays cash rewards for valid reports.<br>[WebSupport contact page](https://www.websupport.sk/kontakt/)|
 |[Wildberries](https://www.wildberries.ru)|🇷🇺 [Russia](countries/ru.md)|[Standoff 365](https://bugbounty.standoff365.com/en-US/programs/wildberries)|<span title="Money">💰</span>|The public programme pays up to RUB 500,000. A separate NTE programme is also active. The agreement identifies OOO RVB in Podolsk.<br>[Wildberries operator agreement](https://digital.wildberries.ru/info/agreement)|
 |[Wise](https://wise.com)|🇬🇧 [United Kingdom](countries/gb.md)|[Bugcrowd](https://bugcrowd.com/engagements/wise)<br>[security.txt](https://wise.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|–|
 |[WithSecure](https://www.withsecure.com)|🇫🇮 [Finland](countries/fi.md)|[Policy](https://www.withsecure.com/en/about-us/vulnerability-reward-program/)|<span title="Money">💰</span>|–|

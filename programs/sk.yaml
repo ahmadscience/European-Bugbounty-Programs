@@ -9,14 +9,13 @@
   rewards: []
 
 - name: "CSIRT.SK"
-  url: https://www.csirt.gov.sk
+  url: https://csirt.sk
   platform: none
   visibility: public
   type: vdp
-  status: unknown
-  program_url: https://www.csirt.gov.sk/nahlasit-zranitelnost.html
+  program_url: https://csirt.sk/nahlasit-zranitelnost.html
+  security_txt: https://csirt.sk/.well-known/security.txt
   rewards: []
-  comment: "The primary source was readable through web search, but the direct automated check was blocked."
 
 - name: Slovenská elektrizačná prenosová sústava
   url: https://www.sepsas.sk
@@ -44,3 +43,211 @@
   program_url: https://www.ttc.sk/sk/cra/
   rewards: []
   comment: The Slovak policy provides an email and a reporting form. The operator identifies its headquarters in Nitra.
+
+- name: ANTIK Telecom
+  url: https://www.antik.sk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.antik.sk/pages/hlasenie-zranitelnosti
+  rewards: []
+  source: https://www.antik.sk/pages/o-antiku
+  source_name: ANTIK Telecom about page
+  comment: The Slovak policy publishes a vulnerability reporting channel.
+
+- name: ESET
+  url: https://www.eset.com
+  platform: none
+  visibility: public
+  type: vdp
+  status: unknown
+  program_url: https://www.eset.com/int/security-vulnerability-reporting/
+  rewards: [swag, hall-of-fame]
+  source: https://www.eset.com/int/about/
+  source_name: ESET about page
+  comment: The policy offers a goodie bag for confirmed reports and public credit. Direct automated requests return HTTP 429 or HTTP 403, while the page loads in a browser.
+
+- name: WebSupport
+  url: https://www.websupport.sk
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.websupport.sk/support/kb/nahlasenie-zranitelnosti/
+  rewards: [money]
+  source: https://www.websupport.sk/kontakt/
+  source_name: WebSupport contact page
+  comment: The Slovak bounty page pays cash rewards for valid reports.
+
+- name: Codium
+  url: https://www.codium.sk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.codium.sk/nahlasovanie-bezpecnostnych-zranitelnosti
+  rewards: []
+  source: https://www.codium.sk/kontakt/
+  source_name: Codium contact page
+  comment: The Slovak page explains how to report security vulnerabilities.
+
+- name: VONSCH
+  url: https://vonsch.sk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://vonsch.sk/security/en
+  security_txt: https://vonsch.sk/.well-known/security.txt
+  rewards: [hall-of-fame]
+  comment: The disclosure policy offers public credit. The contact file expires on 2027-09-01.
+
+- name: IstroSec
+  url: https://istrosec.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://istrosec.com/sk/cvd/
+  rewards: []
+  source: https://istrosec.com/
+  source_name: IstroSec website
+  comment: The Slovak coordinated disclosure page accepts vulnerability reports.
+
+- name: KOMENSKY
+  unit: Zborovna
+  url: https://www.komensky.sk
+  unit_url: https://www.zborovna.sk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.zborovna.sk/pomoc/security-policy.md.utf8
+  rewards: []
+  comment: The Zborovna platform publishes a vulnerability disclosure policy.
+
+- name: Slovenský vodohospodársky podnik
+  url: https://www.svp.sk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.svp.sk/oznamovanie-zranitelnosti/
+  rewards: []
+  source: https://www.svp.sk/podnik/kontakty/
+  source_name: SVP contacts
+  comment: The state water management company publishes a vulnerability reporting page.
+
+- name: Sociálna poisťovňa
+  url: https://www.socpoist.sk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.socpoist.sk/kontakty/it-bezpecnost-hlasenie-incidentov
+  rewards: []
+  comment: The social insurance agency publishes an IT security incident and vulnerability reporting contact.
+
+- name: MH Teplárenský holding
+  url: https://www.mhth.sk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.mhth.sk/bezpecnostne-incidenty
+  rewards: []
+  source: https://www.mhth.sk/o-nas
+  source_name: MH Teplárenský holding about page
+  comment: The company publishes a security incident and vulnerability reporting page.
+
+- name: InterWay
+  url: https://www.interway.sk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.interway.sk/sluzby-riesenia/zodpovedne-oznamovanie-zranitelnosti/
+  rewards: []
+  source: https://www.interway.sk/kontakt/
+  source_name: InterWay contact page
+  comment: The company publishes responsible vulnerability disclosure instructions.
+
+- name: SWIDA Innovative
+  url: https://swida.sk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://swida.sk/sk/bezpecnostne-informacie
+  rewards: []
+  comment: The security information page accepts vulnerability reports.
+
+- name: National Security Authority
+  unit: National Cyber Security Centre
+  url: https://www.nbu.gov.sk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://cvd.nbu.gov.sk/
+  rewards: []
+  source: https://www.nbu.gov.sk/politika-pre-zodpovedne-oznamovanie-zranitelnosti/
+  source_name: Responsible vulnerability disclosure policy
+  comment: The Slovak national authority publishes a coordinated vulnerability disclosure policy and reporting portal.
+
+- name: Československá obchodná banka
+  unit: 365.bank
+  url: https://www.csob.sk
+  unit_url: https://365.bank
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://365.bank/security/policy.pdf
+  rewards: [hall-of-fame]
+  source: https://365.bank/kontakt
+  source_name: 365.bank contacts
+  comment: The bank publishes a vulnerability disclosure policy and offers public credit.
+
+- name: Slovak Telekom
+  url: https://www.telekom.sk
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.telekom.sk/wiki/ostatne/program-bug-bounty
+  rewards: [money, hall-of-fame]
+  launched: 2018
+  source: https://www.telekom.sk/o-spolocnosti
+  source_name: Slovak Telekom company page
+  comment: The self-hosted bug bounty pays cash rewards and offers public credit.
+
+- name: PosAm
+  url: https://www.posam.sk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.posam.sk/nahlasenie-bezpecnostnej-zranitelnosti
+  rewards: [hall-of-fame]
+  comment: The Slovak vulnerability disclosure page offers public credit.
+
+- name: Technical University of Košice
+  unit: Formuláre TUKE
+  url: https://www.tuke.sk
+  unit_url: https://forms.uvt.tuke.sk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://forms.uvt.tuke.sk/security-policy
+  security_txt: https://forms.uvt.tuke.sk/.well-known/security.txt
+  rewards: [hall-of-fame]
+  comment: The policy offers public credit. The contact file expires on 2027-06-04.
+
+- name: Ministry of Finance of the Slovak Republic
+  unit: CSIRT MFSR
+  url: https://www.mfsr.sk
+  platform: none
+  visibility: public
+  type: rdp
+  status: unknown
+  program_url: https://www.mfsr.sk/sk/verejnost/csirt-mfsr/nahlasit-zranitelnost/
+  rewards: []
+  comment: The page accepts vulnerability reports about Ministry of Finance systems at incident@mfsr.sk. Direct automated requests time out, while the page loads in a browser.
+
+- name: Industrial Property Office
+  url: https://www.indprop.gov.sk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.indprop.gov.sk/en/office/official-board/cyber-security
+  rewards: []
+  source: https://www.indprop.gov.sk/en/contact
+  source_name: Industrial Property Office contact page
+  comment: The office publishes a cyber security page with reporting information.
