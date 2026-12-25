@@ -44,3 +44,116 @@
   security_txt: https://www.3carsevocoldcar.it/.well-known/security.txt
   rewards: [hall-of-fame]
   comment: The platform policy offers optional credit and gives separate instructions for physical devices.
+
+- name: Namirial
+  url: https://www.namirial.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://namirial.com/en/vulnerability-reporting/
+  rewards: []
+  comment: The trust service provider registered in Ancona gives csirt.reporting@namirial.com. Its contact file expired in 2025.
+
+- name: Fastweb
+  url: https://www.fastweb.it
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.fastweb.it/corporate/responsible-disclosure/
+  rewards: [hall-of-fame]
+  comment: The policy offers Hall of Fame credit and no compensation; reports go to csirt@fastweb.it.
+
+- name: Aruba
+  url: https://www.aruba.it
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.aruba.it/.well-known/security.txt
+  comment: The contact file gives vulnerability@aruba.it.
+
+- name: TeamSystem
+  url: https://www.teamsystem.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.teamsystem.com/.well-known/security.txt
+  comment: The contact file gives cyber@teamsystem.com.
+
+- name: University of Genoa
+  url: https://unige.it
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://unige.it/.well-known/security.txt
+  comment: The contact file gives incidenti.ict@unige.it.
+
+- name: Nexim
+  url: https://nexim.it
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://nexim.it/bug-bounty
+  rewards: []
+  comment: Nexim Italia S.r.l. in Milan states that the vulnerability disclosure programme offers no rewards.
+
+- name: IoTReady
+  url: https://iotready.it
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.iotready.it/politica-divulgazione-coordinata-vulnerabilita/
+  rewards: [hall-of-fame]
+  security_txt: https://iotready.it/.well-known/security.txt
+  comment: IOTREADY S.r.l. in Pedrengo offers credit in advisories but no paid bug bounty; reports go to support@iotready.it.
+
+- name: E-project
+  url: https://e-projectsrl.it
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://e-projectsrl.it/responsible-disclosure.html
+  rewards: [hall-of-fame]
+  security_txt: https://e-projectsrl.it/.well-known/security.txt
+  comment: The policy offers public credit on request and no paid bug bounty; reports go to security@e-projectsrl.it.
+
+- name: AIMAG
+  url: https://www.aimag.it
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.aimag.it/vulnerability-disclosure-policy/
+  rewards: []
+  comment: The multi-utility states that it offers no bug bounty and no compensation for reports.
+
+- name: Vivaldi
+  url: https://vivaldigroup.it
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://vivaldigroup.it/it/security-policy.html
+  rewards: [hall-of-fame]
+  security_txt: https://vivaldigroup.it/.well-known/security.txt
+  comment: Vivaldi s.r.l. credits reporters with consent; the policy link in its contact file returned HTTP 404, so the current policy page is linked.
+
+- name: GVision
+  url: https://gvision.it
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://gvision.it/security-policy/
+  rewards: []
+  security_txt: https://gvision.it/.well-known/security.txt
+  comment: GVision Italia S.r.l. gives security@gvision.it and lists no rewards.
+
+- name: Sabiana
+  url: https://www.sabiana.it
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.sabiana.it/it/node/3431
+  rewards: []
+  security_txt: https://www.sabiana.it/.well-known/security.txt
+  comment: Sabiana S.p.A. states that it pays no compensation for reports.
