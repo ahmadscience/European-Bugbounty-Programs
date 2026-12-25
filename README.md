@@ -18,7 +18,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**1368 named entries** in 55 countries · 1255 active · 282 bug bounties · 680 disclosure policies · 293 contact only · Last updated 2026-12-25
+**1392 named entries** in 55 countries · 1279 active · 283 bug bounties · 685 disclosure policies · 311 contact only · Last updated 2026-12-25
 
 ## Countries
 
@@ -29,7 +29,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇦🇱 [Albania](countries/al.md) | – | 5 | 4 | 9 |
 | 🇦🇩 [Andorra](countries/ad.md) | – | 2 | 6 | 8 |
 | 🇦🇲 [Armenia](countries/am.md) | – | 6 | 3 | 9 |
-| 🇦🇹 [Austria](countries/at.md) | 1 | 5 | – | 6 |
+| 🇦🇹 [Austria](countries/at.md) | 2 | 10 | 18 | 30 |
 | 🇦🇿 [Azerbaijan](countries/az.md) | 2 | 3 | 1 | 6 |
 | 🇧🇾 [Belarus](countries/by.md) | – | 1 | 6 | 7 |
 | 🇧🇪 [Belgium](countries/be.md) | 36 | 28 | 3 | 67 |
@@ -84,11 +84,11 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇻🇦 Vatican City | – | – | – | – |
 | 🇪🇺 [European Union institutions](countries/eu.md) | – | 4 | – | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 3 | 13 |
-| **Total** | **282** | **680** | **293** | **1255** |
+| **Total** | **283** | **685** | **311** | **1279** |
 
 ## Public bug bounties with cash rewards
 
-250 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
+251 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -146,6 +146,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Centralny Ośrodek Informatyki](https://www.gov.pl/web/coi) - [Portal gov.pl](https://www.gov.pl)|🇵🇱 [Poland](countries/pl.md)|[Policy](https://hack.cert.pl/programs/centralny-osrodek-informatyki/portal-www-gov-pl/editions/1/)|<span title="Money">💰</span>|Run in monthly editions on CERT Polska's hack.cert.pl platform. Rewards up to 20,000 PLN.<br>Launched Nov 2026|
 |[CERT Polska](https://cert.pl)|🇵🇱 [Poland](countries/pl.md)|[Policy](https://hack.cert.pl/programs/cert-polska/bug-bounty-cert-polska/editions/2/)<br>[security.txt](https://cert.pl/.well-known/security.txt)|<span title="Money">💰</span>|Run in monthly editions on CERT Polska's own hack.cert.pl platform, which also hosts programs of other public bodies. Rewards up to 20,000 PLN.<br>Launched Nov 2026|
 |[Childcare.co.uk](https://www.childcare.co.uk)|🇬🇧 [United Kingdom](countries/gb.md)|[Policy](https://www.childcare.co.uk/responsible-disclosure-policy)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Cash or voucher rewards at its discretion.|
+|[City of Vienna](https://www.wien.gv.at)|🇦🇹 [Austria](countries/at.md)|[Bugcrowd](https://bugcrowd.com/engagements/city-of-vienna-mbb-og)<br>[security.txt](https://www.wien.gv.at/.well-known/security.txt)|<span title="Money">💰</span>|The public managed bug bounty pays USD 200 to USD 3,500 by priority and covers wien.gv.at, the city health group and city apps.|
 |[Cloud.ru](https://cloud.ru)|🇷🇺 [Russia](countries/ru.md)|[Standoff 365](https://bugbounty.standoff365.com/en-US/programs/cloud_ru)|<span title="Money">💰</span>|The public programme pays up to RUB 400,000. The contacts place OOO Cloud Technologies in Moscow.<br>[Cloud.ru contacts](https://cloud.ru/contacts)|
 |[CloudPayments](https://cloudpayments.ru)|🇷🇺 [Russia](countries/ru.md)|[BI.ZONE Bug Bounty](https://bugbounty.bi.zone/companies/cloudpayments/main)|<span title="Money">💰</span>|The public programme pays up to RUB 600,000. The contacts place OOO CloudPayments in Moscow.<br>[CloudPayments contacts](https://cloudpayments.ru/contacts)|
 |[CM.com](https://www.cm.com)|🇳🇱 [Netherlands](countries/nl.md)|[Intigriti](https://www.intigriti.com/programs/cmcom/cmcom/detail)<br>[security.txt](https://www.cm.com/.well-known/security.txt)|<span title="Money">💰</span>|[CM.com](https://www.cm.com/responsible-disclosure-policy/)|

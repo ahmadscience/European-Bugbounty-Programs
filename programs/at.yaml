@@ -58,3 +58,220 @@
   rewards: []
   source: https://www.schrack.rs/footer-navigation/prijava-rizika-po-sajber-bezbednost-proizvoda
   source_name: Serbian version of the group policy
+
+- name: ORF
+  url: https://orf.at
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://der.orf.at/vdp100.html
+  rewards: [hall-of-fame]
+  security_txt: https://orf.at/.well-known/security.txt
+  comment: The policy states that ORF cannot pay a bounty because of its funding structure, but thanks reporters in a Hall of Fame and offers a token of appreciation.
+
+- name: willhaben
+  url: https://www.willhaben.at
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://vdp.willhaben.at
+  rewards: []
+  security_txt: https://www.willhaben.at/.well-known/security.txt
+  comment: The policy page is a JavaScript form; the contact file lists it as the policy.
+
+- name: Objective Development
+  url: https://obdev.at
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://obdev.at/cve/vulnerability-disclosure-policy.html
+  rewards: []
+  security_txt: https://obdev.at/.well-known/security.txt
+  comment: The Vienna maker of Little Snitch publishes a vulnerability disclosure policy for its products.
+
+- name: City of Vienna
+  url: https://www.wien.gv.at
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/city-of-vienna-mbb-og
+  rewards: [money]
+  security_txt: https://www.wien.gv.at/.well-known/security.txt
+  comment: The public managed bug bounty pays USD 200 to USD 3,500 by priority and covers wien.gv.at, the city health group and city apps.
+
+- name: University of Vienna
+  url: https://www.univie.ac.at
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://univie.ac.at/.well-known/security.txt
+
+- name: TU Graz
+  url: https://www.tugraz.at
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.tugraz.at/.well-known/security.txt
+
+- name: University of Innsbruck
+  url: https://www.uibk.ac.at
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://uibk.ac.at/.well-known/security.txt
+
+- name: JKU Linz
+  url: https://www.jku.at
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.jku.at/.well-known/security.txt
+
+- name: Montanuniversität Leoben
+  url: https://www.unileoben.ac.at
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://unileoben.ac.at/.well-known/security.txt
+
+- name: Austrian Post
+  url: https://www.post.at
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.post.at/.well-known/security.txt
+  comment: The contact file points to the Post CSIRT RFC 2350 page, which gives csirt@post.at.
+
+- name: OMV
+  url: https://www.omv.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.omv.com/.well-known/security.txt
+  comment: The contact file gives security@omv.com.
+
+- name: Wien Energie
+  url: https://www.wienenergie.at
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.wienenergie.at/.well-known/security.txt
+  comment: The contact file gives IT.Security@wienenergie.at.
+
+- name: Wiener Stadtwerke
+  url: https://www.wienerstadtwerke.at
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.wienerstadtwerke.at/.well-known/security.txt
+  comment: The contact file gives it-security@wienerstadtwerke.at.
+
+- name: Frequentis
+  url: https://www.frequentis.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.frequentis.com/security
+  rewards: []
+  security_txt: https://www.frequentis.com/.well-known/security.txt
+  comment: The security page states that Frequentis offers no rewards and runs no bug bounty; reports go through its contact form.
+
+- name: Donau Versicherung
+  url: https://www.donauversicherung.at
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.donauversicherung.at/.well-known/security.txt
+  comment: The contact file gives security2027@donauversicherung.at; the policy page in the file returned HTTP 404 on recheck.
+
+- name: Swarovski
+  url: https://swarovski.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://swarovski.com/.well-known/security.txt
+  comment: The contact file gives security.txt@swarovski.com.
+
+- name: Doka
+  url: https://www.doka.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.doka.com/.well-known/security.txt
+  comment: The contact file routes reports about Doka systems to security@umdaschgroup.com.
+
+- name: AdSimple
+  url: https://www.adsimple.at
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://adsimple.at/.well-known/security.txt
+  comment: The contact file gives office@adsimple.at for the Austrian agency.
+
+- name: dm drogerie markt
+  url: https://www.dm.at
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.dm.at/.well-known/security.txt
+  comment: The contact file gives disclosure@dm.de for the Austrian drugstore chain.
+
+- name: Land Oberösterreich
+  url: https://www.land-oberoesterreich.gv.at
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.land-oberoesterreich.gv.at/security.txt
+  comment: The provincial government publishes its contact file at a non-standard path and gives Security@ooe.gv.at.
+
+- name: Land Tirol
+  url: https://www.tirol.gv.at
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://tirol.gv.at/.well-known/security.txt
+  comment: The contact file points to the IT service centre of the province for security reports.
+
+- name: Bundeskanzleramt
+  url: https://www.bundeskanzleramt.gv.at
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.bundeskanzleramt.gv.at/.well-known/security.txt
+  comment: The contact file gives cybersicherheit@bka.gv.at.
+
+- name: Bundesministerium für Inneres
+  url: https://www.bmi.gv.at
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.bmi.gv.at/security-policy/
+  rewards: []
+  security_txt: https://www.bmi.gv.at/.well-known/security.txt
+  comment: The ministry's CVD policy covers its systems and states that it runs no commercial bug bounty and pays no compensation.
+
+- name: TU Wien
+  url: https://www.tuwien.ac.at
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://tuwien.ac.at/.well-known/security.txt
+  comment: The contact file gives security@tuwien.ac.at and is valid until 2026-12-31.

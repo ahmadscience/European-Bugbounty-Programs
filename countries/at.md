@@ -4,17 +4,18 @@ Generated from [`programs/at.yaml`](../programs/at.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**6 named entries** · 6 active · 0 uncertain · 0 paused
+**30 named entries** · 30 active · 0 uncertain · 0 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
 ## Public bug bounties
 
-Active programs with cash rewards · **1**
+Active programs with cash rewards · **2**
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
 |[Bitpanda](https://www.bitpanda.com)|[Policy](https://www.bitpanda.com/en/legal/bug-bounty)|<span title="Money">💰</span>|The policy describes eligibility for payments in bitcoin.|
+|[City of Vienna](https://www.wien.gv.at)|[Bugcrowd](https://bugcrowd.com/engagements/city-of-vienna-mbb-og)<br>[security.txt](https://www.wien.gv.at/.well-known/security.txt)|<span title="Money">💰</span>|The public managed bug bounty pays USD 200 to USD 3,500 by priority and covers wien.gv.at, the city health group and city apps.|
 
 ## Disclosure policies
 
@@ -23,7 +24,43 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
 |[A1 Telekom Austria Group](https://a1.com)|[Policy](https://www.a1.net/ueber-a1/responsible-disclosure)|–|A1 Serbia and A1 North Macedonia publish local disclosure instructions that route reports to the same group inbox.<br>[A1 Serbia disclosure instructions](https://a1.rs/o-a1/o_nama/odgovorno-obelodanjivanje)|
+|[Bundesministerium für Inneres](https://www.bmi.gv.at)|[Policy](https://www.bmi.gv.at/security-policy/)<br>[security.txt](https://www.bmi.gv.at/.well-known/security.txt)|–|The ministry's CVD policy covers its systems and states that it runs no commercial bug bounty and pays no compensation.|
 |[CERT.at](https://www.cert.at)|[Policy](https://www.cert.at/en/services/report-vulnerability/)<br>[security.txt](https://www.cert.at/.well-known/security.txt)|–|Austria's national vulnerability coordination channel.|
 |[Erste Bank und Sparkasse](https://www.sparkasse.at/erstebank/privatkunden)|[Policy](https://www.sparkasse.at/sicherheitscenter/melden-von-sicherheitsluecken-und-schwachstellen)|–|The Austrian banking network publishes a dedicated vulnerability reporting address.|
+|[Frequentis](https://www.frequentis.com)|[Policy](https://www.frequentis.com/security)<br>[security.txt](https://www.frequentis.com/.well-known/security.txt)|–|The security page states that Frequentis offers no rewards and runs no bug bounty; reports go through its contact form.|
+|[Objective Development](https://obdev.at)|[Policy](https://obdev.at/cve/vulnerability-disclosure-policy.html)<br>[security.txt](https://obdev.at/.well-known/security.txt)|–|The Vienna maker of Little Snitch publishes a vulnerability disclosure policy for its products.|
 |[Oesterreichische Nationalbank](https://www.oenb.at)|[Policy](https://www.oenb.at/serviceportal/responsible-disclosure)<br>[security.txt](https://www.oenb.at/.well-known/security.txt)|–|The bank's signed contact file links its current disclosure policy.|
+|[ORF](https://orf.at)|[Policy](https://der.orf.at/vdp100.html)<br>[security.txt](https://orf.at/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The policy states that ORF cannot pay a bounty because of its funding structure, but thanks reporters in a Hall of Fame and offers a token of appreciation.|
 |[Schrack Technik](https://www.schrack.com)|[Policy](https://www.schrack.com/schrack-technik/product-safety-risk-reporting)|–|[Serbian version of the group policy](https://www.schrack.rs/footer-navigation/prijava-rizika-po-sajber-bezbednost-proizvoda)|
+|[willhaben](https://www.willhaben.at)|[Policy](https://vdp.willhaben.at)<br>[security.txt](https://www.willhaben.at/.well-known/security.txt)|–|The policy page is a JavaScript form; the contact file lists it as the policy.|
+
+## Contact only
+
+Only a reporting channel is documented, such as a `security.txt`.
+
+|Organization|Reporting|Rewards|Notes and source|
+|---|---|---|---|
+|[AdSimple](https://www.adsimple.at)|[security.txt](https://adsimple.at/.well-known/security.txt)|–|The contact file gives office@adsimple.at for the Austrian agency.|
+|[Austrian Post](https://www.post.at)|[security.txt](https://www.post.at/.well-known/security.txt)|–|The contact file points to the Post CSIRT RFC 2350 page, which gives csirt@post.at.|
+|[Bundeskanzleramt](https://www.bundeskanzleramt.gv.at)|[security.txt](https://www.bundeskanzleramt.gv.at/.well-known/security.txt)|–|The contact file gives cybersicherheit@bka.gv.at.|
+|[dm drogerie markt](https://www.dm.at)|[security.txt](https://www.dm.at/.well-known/security.txt)|–|The contact file gives disclosure@dm.de for the Austrian drugstore chain.|
+|[Doka](https://www.doka.com)|[security.txt](https://www.doka.com/.well-known/security.txt)|–|The contact file routes reports about Doka systems to security@umdaschgroup.com.|
+|[Donau Versicherung](https://www.donauversicherung.at)|[security.txt](https://www.donauversicherung.at/.well-known/security.txt)|–|The contact file gives security2027@donauversicherung.at; the policy page in the file returned HTTP 404 on recheck.|
+|[JKU Linz](https://www.jku.at)|[security.txt](https://www.jku.at/.well-known/security.txt)|–|–|
+|[Land Oberösterreich](https://www.land-oberoesterreich.gv.at)|[security.txt](https://www.land-oberoesterreich.gv.at/security.txt)|–|The provincial government publishes its contact file at a non-standard path and gives Security@ooe.gv.at.|
+|[Land Tirol](https://www.tirol.gv.at)|[security.txt](https://tirol.gv.at/.well-known/security.txt)|–|The contact file points to the IT service centre of the province for security reports.|
+|[Montanuniversität Leoben](https://www.unileoben.ac.at)|[security.txt](https://unileoben.ac.at/.well-known/security.txt)|–|–|
+|[OMV](https://www.omv.com)|[security.txt](https://www.omv.com/.well-known/security.txt)|–|The contact file gives security@omv.com.|
+|[Swarovski](https://swarovski.com)|[security.txt](https://swarovski.com/.well-known/security.txt)|–|The contact file gives security.txt@swarovski.com.|
+|[TU Graz](https://www.tugraz.at)|[security.txt](https://www.tugraz.at/.well-known/security.txt)|–|–|
+|[TU Wien](https://www.tuwien.ac.at)|[security.txt](https://tuwien.ac.at/.well-known/security.txt)|–|The contact file gives security@tuwien.ac.at and is valid until 2026-12-31.|
+|[University of Innsbruck](https://www.uibk.ac.at)|[security.txt](https://uibk.ac.at/.well-known/security.txt)|–|–|
+|[University of Vienna](https://www.univie.ac.at)|[security.txt](https://univie.ac.at/.well-known/security.txt)|–|–|
+|[Wien Energie](https://www.wienenergie.at)|[security.txt](https://www.wienenergie.at/.well-known/security.txt)|–|The contact file gives IT.Security@wienenergie.at.|
+|[Wiener Stadtwerke](https://www.wienerstadtwerke.at)|[security.txt](https://www.wienerstadtwerke.at/.well-known/security.txt)|–|The contact file gives it-security@wienerstadtwerke.at.|
+
+## Hall of Fame
+
+These programs may credit researchers publicly. Terms vary.
+
+- [ORF](https://der.orf.at/vdp100.html)
