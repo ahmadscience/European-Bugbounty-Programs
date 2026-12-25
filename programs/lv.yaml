@@ -258,3 +258,12 @@
   type: vdp
   program_url: https://cvd.cert.lv/programs/view/119
   rewards: []
+
+- name: Eleving Group
+  url: https://www.eleving.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.eleving.com/responsible-vulnerability-disclosure
+  rewards: []
+  comment: The Riga company offers no financial compensation but may promote a reporter's work.

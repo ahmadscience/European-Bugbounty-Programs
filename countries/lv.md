@@ -4,7 +4,7 @@ Generated from [`programs/lv.yaml`](../programs/lv.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**32 named entries** · 32 active · 0 uncertain · 0 paused
+**33 named entries** · 33 active · 0 uncertain · 0 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -22,6 +22,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[CERT.LV](https://cert.lv) - National CVD coordination|[Policy](https://cvd.cert.lv/)|–|National vulnerability reporting platform for eligible Latvian systems.|
 |[Cyber Intelligence and Defence Centre](https://www.kiac.lv)|[Policy](https://cvd.cert.lv/programs/view/119)|–|–|
 |[DelfinGroup](https://www.delfingroup.lv)|[Policy](https://cvd.cert.lv/programs/view/29)|–|–|
+|[Eleving Group](https://www.eleving.com)|[Policy](https://www.eleving.com/responsible-vulnerability-disclosure)|–|The Riga company offers no financial compensation but may promote a reporter's work.|
 |[Higher Education and Science IT Shared Services Centre](https://vpc.lv/lv/)|[Policy](https://cvd.cert.lv/programs/view/77)|–|–|
 |[Jūrmala State City Municipality](https://www.jurmala.lv)|[Policy](https://cvd.cert.lv/programs/view/11)|–|–|
 |[Jūrmalas slimnīca](https://www.jurmalasslimnica.lv)|[Policy](https://cvd.cert.lv/programs/view/88)|–|–|
