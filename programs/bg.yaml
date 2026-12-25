@@ -111,7 +111,7 @@
   rewards: [hall-of-fame]
   source: https://ofsec.org/en/company/
   source_name: OfSec company page
-  comment: The disclosure policy offers public credit. The contact file expires on 2027-12-24 and its Policy field links the disclosure page.
+  comment: The disclosure policy offers public credit. The contact file expires on 2027-12-25 and its Policy field links the disclosure page.
 
 - name: Bulgarian Cyber Security Foundation
   unit: CSF.BG
@@ -168,4 +168,6 @@
   status: unknown
   program_url: https://bugbounty.ue-varna.bg/?lang=en
   rewards: [swag]
+  source: https://ue-varna.bg/
+  source_name: University of Economics – Varna website
   comment: The programme offers prizes such as a t-shirt, bottle and ceramic cup and publishes a report form. Direct automated requests return HTTP 403.

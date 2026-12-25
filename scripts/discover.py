@@ -56,7 +56,7 @@ AMBIGUOUS = {"me", "gg", "im", "am", "md", "fm", "eu"}
 TLD_TO_COUNTRY = {tld: code for code, tlds in TLDS.items() for tld in tlds}
 
 PLATFORM_HOSTS = {"hackerone.com", "app.intigriti.com", "intigriti.com", "bugcrowd.com", "yeswehack.com",
-                  "synack.com", "openbugbounty.org", "zerocopter.com", "hackenproof.com", "immunefi.com"}
+                  "synack.com", "openbugbounty.org", "zerocopter.com", "hackenproof.com", "immunefi.com", "tumar.one"}
 
 
 def get(url, timeout=120):

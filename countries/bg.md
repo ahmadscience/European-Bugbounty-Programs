@@ -16,7 +16,7 @@ Active programs with cash rewards · **2**
 |---|---|---|---|
 |[Nemetschek Bulgaria](https://www.nemetschek.bg)|[Bugcrowd](https://bugcrowd.com/engagements/nemetschek)|<span title="Money">💰</span>|The public Bugcrowd engagement pays cash rewards. The privacy policy identifies the Bulgarian operator.<br>Launched 2020 · [Nemetschek Bulgaria privacy policy](https://www.nemetschek.bg/privacy-policy)|
 |[tbi bank](https://tbibank.bg)|[Policy](https://tbibank.bg/bug-bounty-program)|<span title="Money">💰</span>|The bank publishes its own bug bounty programme.<br>[tbi bank contact page](https://tbibank.bg/kontakti)|
-|[University of Economics – Varna](https://ue-varna.bg) <span title="Uncertain status">⚠️</span>|[Policy](https://bugbounty.ue-varna.bg/?lang=en)|<span title="Swag">👕</span> ?|The programme offers prizes such as a t-shirt, bottle and ceramic cup and publishes a report form. Direct automated requests return HTTP 403.|
+|[University of Economics – Varna](https://ue-varna.bg) <span title="Uncertain status">⚠️</span>|[Policy](https://bugbounty.ue-varna.bg/?lang=en)|<span title="Swag">👕</span> ?|The programme offers prizes such as a t-shirt, bottle and ceramic cup and publishes a report form. Direct automated requests return HTTP 403.<br>[University of Economics – Varna website](https://ue-varna.bg/)|
 
 ## Disclosure policies
 
@@ -34,7 +34,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Mag Vision](https://dentaflow.bg) - DentaFlow|[Policy](https://dentaflow.bg/en/security)|–|The security page explains how to report vulnerabilities. The terms identify the Bulgarian operator.<br>[DentaFlow terms](https://dentaflow.bg/en/terms)|
 |[Paypercut](https://paypercut.com)|[Policy](https://paypercut.com/security/vulnerability-disclosure-policy)<br>[security.txt](https://paypercut.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The disclosure policy offers public credit. The contact file publishes security@paypercut.co and expires on 2029-08-19.<br>[Paypercut privacy policy](https://paypercut.com/privacy-policy)|
 |[SiteGround](https://www.siteground.com)|[Policy](https://www.siteground.com/term/92.htm)|<span title="Hall of Fame">🏆</span>|The responsible disclosure policy publishes responsible-disclosure@siteground.com and an Honor Roll for valid reports. The company information page places its headquarters in Sofia.<br>[SiteGround company information](https://www.siteground.com/llm-info)|
-|[Tech Art](https://ofsec.org) - OfSec|[Policy](https://ofsec.org/en/vulnerability-disclosure)<br>[security.txt](https://ofsec.org/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The disclosure policy offers public credit. The contact file expires on 2027-12-24 and its Policy field links the disclosure page.<br>[OfSec company page](https://ofsec.org/en/company/)|
+|[Tech Art](https://ofsec.org) - OfSec|[Policy](https://ofsec.org/en/vulnerability-disclosure)<br>[security.txt](https://ofsec.org/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The disclosure policy offers public credit. The contact file expires on 2027-12-25 and its Policy field links the disclosure page.<br>[OfSec company page](https://ofsec.org/en/company/)|
 
 ## Contact only
 

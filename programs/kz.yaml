@@ -19,7 +19,7 @@
   launched: 2025-05
   source: https://berekebank.kz/ru/about
   source_name: Bereke Bank about page
-  comment: The Tumar.One programme pays up to 500,000 KZT at high severity. The bank announced the public programme in 2025.
+  comment: The Tumar.One programme pays from 200,000 KZT at high severity and lists a maximum payout of USD 400. The bank announced the public programme in 2025.
 
 - name: Freedom Bank Kazakhstan
   url: https://bankffin.kz
@@ -154,7 +154,7 @@
   program_url: https://tumar.one/programs/33
   rewards: [money]
   launched: 2024
-  comment: The Tumar.One programme pays up to 200,000 KZT and above for high severity and covers the DMed medical information system.
+  comment: The Tumar.One programme pays from 200,000 KZT at high severity and covers the DMed medical information system.
 
 - name: Halyk Bank
   unit: Online banking services

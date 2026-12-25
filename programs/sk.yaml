@@ -239,7 +239,9 @@
   status: unknown
   program_url: https://www.mfsr.sk/sk/verejnost/csirt-mfsr/nahlasit-zranitelnost/
   rewards: []
-  comment: The page accepts vulnerability reports about Ministry of Finance systems at incident@mfsr.sk. Direct automated requests time out, while the page loads in a browser.
+  source: https://mfsr.sk/sk/verejnost/csirt-mfsr/rfc-2350/
+  source_name: CSIRT MFSR RFC 2350
+  comment: The page accepts vulnerability reports about Ministry of Finance systems at incident@mfsr.sk. Direct automated requests time out, while the page and the RFC 2350 page load in a browser.
 
 - name: Industrial Property Office
   url: https://www.indprop.gov.sk
