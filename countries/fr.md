@@ -4,7 +4,7 @@ Generated from [`programs/fr.yaml`](../programs/fr.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**107 named entries** · 99 active · 8 uncertain · 0 paused
+**107 named entries** · 100 active · 7 uncertain · 0 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -63,6 +63,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[ANSSI](https://cyber.gouv.fr) - [CERT-FR](https://cert.cyber.gouv.fr)|[Policy](https://cert.cyber.gouv.fr/contact/)<br>[security.txt](https://cert.cyber.gouv.fr/.well-known/security.txt)|–|National reporting channel for vulnerabilities in third-party systems, with protection of the reporter's identity.<br>[CERT-FR RFC 2350](https://cert.cyber.gouv.fr/uploads/CERT-FR_RFC2350_EN.pdf)|
 |[Assurance Maladie](https://www.ameli.fr)|[YesWeHack](https://assurance-maladie.vulnerability-disclosure.com)|–|VDP run by the CSIRT of the national health insurance fund CNAM.|
 |[Bouygues Telecom](https://www.bouyguestelecom.fr)|[Policy](https://app.yogosha.com/cvd/bouygues-telecom/PkK9PX6Iia0Ts5ya8A5dl)<br>[security.txt](https://www.bouyguestelecom.fr/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|Disclosure form hosted on Yogosha; security.txt links an acknowledgements page.|
+|[BPCE](https://www.groupebpce.com)|[Policy](https://app.yogosha.com/cvd/bpce-sa-cert/boYG4zQy7o72BFdpp1Gk1)<br>[security.txt](https://www.banquepopulaire.fr/.well-known/security.txt)|–|Reports go through a disclosure form hosted on Yogosha, linked from the group CERT security.txt on the Banque Populaire and Caisse d'Epargne sites. The copy on groupebpce.com expired on 2025-12-31.|
 |[Caisse des Dépôts](https://www.caissedesdepots.fr)|[YesWeHack](https://vdp.caissedesdepots.fr)|–|–|
 |[Capgemini](https://www.capgemini.com)|[YesWeHack](https://capgemini.vulnerability-disclosure.com/p/Policy)|–|[Publisher reporting instructions](https://www.capgemini.com/security-vulnerability-notification/)|
 |[Carrefour](https://www.carrefour.com)|[Policy](https://www.carrefour.com/disclosure)<br>[security.txt](https://www.carrefour.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|–|
@@ -116,7 +117,6 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Auchan](https://www.auchan.fr)|[security.txt](https://www.auchan.fr/.well-known/security.txt)|–|–|
 |[AXA](https://www.axa.com)|[Contact](https://cert.axa/)<br>[security.txt](https://www.axa.fr/.well-known/security.txt)|–|Reports go to the AXA group CERT.|
 |[Back Market](https://www.backmarket.com)|[security.txt](https://www.backmarket.com/.well-known/security.txt)|–|–|
-|[BPCE](https://www.groupebpce.com) <span title="Uncertain status">⚠️</span>|–|–|security.txt expired on 2025-12-31.<br>[Expired security.txt](https://www.groupebpce.com/.well-known/security.txt)|
 |[Bpifrance](https://www.bpifrance.fr)|[security.txt](https://www.bpifrance.fr/.well-known/security.txt)|–|–|
 |[Clever Cloud](https://www.clever.cloud)|[security.txt](https://clever.cloud/.well-known/security.txt)|–|–|
 |[Criteo](https://www.criteo.com)|[security.txt](https://criteo.com/.well-known/security.txt)|–|–|

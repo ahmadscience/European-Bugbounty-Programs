@@ -4,7 +4,7 @@ Generated from [`programs/gb.yaml`](../programs/gb.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**122 named entries** · 118 active · 3 uncertain · 1 paused
+**123 named entries** · 119 active · 3 uncertain · 1 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -93,6 +93,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Nationwide Building Society](https://www.nationwide.co.uk) - [Virgin Money](https://uk.virginmoney.com)|[Policy](https://uk.virginmoney.com/disclosure-policy.html)|–|The security.txt expired in 2025; the policy page is current.|
 |[NatWest Group](https://www.natwestgroup.com)|Bugcrowd<br>[security.txt](https://www.natwest.com/.well-known/security.txt)|–|–|
 |[NCC Group](https://www.nccgroup.com)|[Policy](https://www.nccgroup.com/vulnerability-disclosure-programme/)|–|–|
+|[Nepotism](https://nepoti.sm)|[Policy](https://nepoti.sm/security)<br>[security.txt](https://nepoti.sm/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|Nepotism Ltd is registered in England and Wales despite the San Marino domain. The policy sets out scope and safe harbour, offers thanks by name and states that there is no paid bounty.<br>[Nepotism terms of service](https://nepoti.sm/terms)|
 |[News Corp](https://newscorp.com) - [News UK](https://www.news.co.uk)|[Policy](https://www.news.co.uk/vulnerability-disclosure/)|–|–|
 |[NHS Business Services Authority](https://www.nhsbsa.nhs.uk)|[HackerOne](https://www.nhsbsa.nhs.uk/our-policies/policies-and-procedures/security-vulnerability-disclosure-policy)|–|The security.txt expired in November 2026; the policy page is current.|
 |[Nominet](https://www.nominet.uk)|[HackerOne](https://hackerone.com/nominet)|–|–|
@@ -175,6 +176,7 @@ These programs may credit researchers publicly. Terms vary.
 - [Moneybox](https://yeswehack.com/programs/moneybox-bug-bounty)
 - [National Cyber Security Centre](https://vulnerability-reporting.service.security.gov.uk/)
 - [Nationwide Building Society](https://www.nationwide.co.uk/help/fraud-and-security/report-security-vulnerability)
+- [Nepotism](https://nepoti.sm/security)
 - [Paddle](https://yeswehack.com/programs/paddle-com-public-bug-bounty-program)
 - [Paddle](https://www.paddle.com/vulnerability-disclosure-policy)
 - [Payhawk](https://payhawk.com/security/disclosure)

@@ -8,3 +8,14 @@
   rewards: []
   program_url: https://amsn.gouv.mc/content/download/06457a597ebb9d5c854d5655ed003e54/file/20261210%20RFC%202350%20v2.1.pdf?inLanguage=fre-FR&version=12#page=14
   comment: "Section 5.3 of the current RFC 2350 describes how to report a vulnerability to the national team by email."
+
+- name: NEWS.MC
+  url: https://news.mc
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://news.mc/.well-known/security.txt
+  source: https://news.mc/about/
+  source_name: NEWS.MC company information
+  comment: The published security.txt lists a reporting contact and expires on 2027-11-12. The site footer identifies NEWS SARL in Monaco as the operator.

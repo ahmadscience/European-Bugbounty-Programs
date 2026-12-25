@@ -4,7 +4,7 @@ Generated from [`programs/ch.yaml`](../programs/ch.yaml). Do not edit this page 
 
 [← All countries](../README.md#countries) · [Contribute](../CONTRIBUTING.md)
 
-**125 named entries** · 117 active · 7 uncertain · 1 paused
+**126 named entries** · 118 active · 7 uncertain · 1 paused
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -145,6 +145,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |---|---|---|---|
 |[Axpo](https://www.axpo.com)|[security.txt](https://www.axpo.com/.well-known/security.txt)|–|–|
 |[BKW](https://www.bkw.ch)|[security.txt](https://www.bkw.ch/.well-known/security.txt)|–|–|
+|[BPER Banca](https://www.bper.it) - [BPS Suisse](https://www.bps-suisse.ch)|[security.txt](https://www.bps-suisse.ch/.well-known/security.txt)|–|The Lugano bank has its own reporting mailbox, which its Monaco site also publishes. The file expires on 2027-02-11.<br>[BPS Suisse company profile](https://www.bps-suisse.ch/chi-siamo.php)|
 |[Canton of Basel-Stadt](https://www.bs.ch) <span title="Uncertain status">⚠️</span>|–|–|security.txt expired on 2025-12-31.<br>[Expired security.txt](https://www.bs.ch/.well-known/security.txt)|
 |[Canton of Vaud](https://www.vd.ch)|[security.txt](https://www.vd.ch/.well-known/security.txt)|–|security.txt links to a VDP form that was unavailable when checked.|
 |[CSS](https://www.css.ch)|[security.txt](https://www.css.ch/.well-known/security.txt)|–|–|

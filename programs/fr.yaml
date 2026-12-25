@@ -156,12 +156,11 @@
   url: https://www.groupebpce.com
   platform: none
   visibility: public
-  type: contact-only
-  status: unknown
+  type: vdp
+  program_url: https://app.yogosha.com/cvd/bpce-sa-cert/boYG4zQy7o72BFdpp1Gk1
   rewards: []
-  source: https://www.groupebpce.com/.well-known/security.txt
-  source_name: Expired security.txt
-  comment: security.txt expired on 2025-12-31.
+  security_txt: https://www.banquepopulaire.fr/.well-known/security.txt
+  comment: Reports go through a disclosure form hosted on Yogosha, linked from the group CERT security.txt on the Banque Populaire and Caisse d'Epargne sites. The copy on groupebpce.com expired on 2025-12-31.
 
 - name: Bpifrance
   url: https://www.bpifrance.fr
