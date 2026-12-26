@@ -294,3 +294,14 @@
   security_txt: https://cypheron.cz/.well-known/security.txt
   rewards: []
   comment: The Czech policy specifies coordinated reporting and the company lists its Prague office.
+
+- name: Livesport
+  url: https://www.livesport.eu
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.livesport.eu/
+  rewards: [money, hall-of-fame]
+  source: https://www.livesport.eu/en/
+  source_name: Livesport company details
+  comment: Self-hosted program covering Flashscore and other brands. Pays up to 2,000 US dollars for critical findings and keeps a Hall of Fame.

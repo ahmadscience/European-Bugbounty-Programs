@@ -41,4 +41,5 @@
   security_txt: https://sanmarinoautomazioni.sm/.well-known/security.txt
   source: https://www.sanmarinoautomazioni.sm/contatti/
   source_name: San Marino Automazioni contact page
-  comment: The published security.txt lists a reporting contact and expires on 2027-01-25. The contact page identifies the S.r.l. in Serravalle.
+  status: unknown
+  comment: The contact file has the same form and expiry date as 144 unrelated sites, which suggests the web host generates it. Otherwise only a general contact page was found.

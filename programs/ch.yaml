@@ -1196,3 +1196,17 @@
   source: https://www.bps-suisse.ch/chi-siamo.php
   source_name: BPS Suisse company profile
   comment: The Lugano bank has its own reporting mailbox, which its Monaco site also publishes. The file expires on 2027-02-11.
+
+- name: Quevita
+  url: https://runningcoach.me
+  unit: running.COACH
+  unit_url: https://runningcoach.me
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://runningcoach.me/.well-known/security-policy.txt
+  rewards: []
+  security_txt: https://runningcoach.me/.well-known/security.txt
+  source: https://runningcoach.me/en/pages/imprint
+  source_name: running.COACH imprint
+  comment: The policy promises confirmation within 5 business days and no legal action for good-faith reports. It pays nothing by default. Quevita AG is based in Olten.

@@ -116,3 +116,13 @@
   source_name: ZOOCITY operator terms
   rewards: []
   comment: The contact file lists the webshop mailbox and a security mailbox at favicode.net.
+
+- name: Artronic
+  url: https://www.artronic.net
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.artronic.net/chask/web/SECURITY.html
+  rewards: []
+  security_txt: https://www.artronic.net/.well-known/security.txt
+  comment: The bilingual policy covers SkyTrack ChaSK WEB and asks for coordinated disclosure. Artronic d.o.o. is based in Zagreb.

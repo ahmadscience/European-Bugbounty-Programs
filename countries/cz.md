@@ -2,9 +2,9 @@
 
 [← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-**30 named entries** · 29 active · 0 uncertain · 1 paused
+**31 named entries** · 30 active · 0 uncertain · 1 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (9) · [Disclosure policies](#disclosure-policies) (6) · [Contact only](#contact-only) (15) · [Hall of Fame](#hall-of-fame) (4)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (10) · [Disclosure policies](#disclosure-policies) (6) · [Contact only](#contact-only) (15) · [Hall of Fame](#hall-of-fame) (5)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -12,7 +12,7 @@ Read the organization's current terms before testing. Neither this list nor a `s
 
 ## Public bug bounties
 
-Active programs with cash rewards · **8**
+Active programs with cash rewards · **9**
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
@@ -21,6 +21,7 @@ Active programs with cash rewards · **8**
 |[CoinMate](https://coinmate.io)|[HackerOne](https://hackerone.com/coinmate)<br>[security.txt](https://coinmate.io/.well-known/security.txt)|<span title="Money">💰</span>|–|
 |[Deutsche Telekom](https://www.telekom.com) - [T-Mobile Czech Republic](https://www.t-mobile.cz)|[Policy](https://www.t-mobile.cz/bug-bounty)|<span title="Money">💰</span>|Covers www.t-mobile.cz and muj.t-mobile.cz. The security.txt has no Expires field.<br>[security.txt](https://t-mobile.cz/.well-known/security.txt)|
 |[Kiwi.com](https://www.kiwi.com)|[HackerOne](https://hackerone.com/kiwicom)|<span title="Money">💰</span> <span title="Swag">👕</span>|[Kiwi.com](https://www.kiwi.com/us/pages/security)|
+|[Livesport](https://www.livesport.eu)|[Policy](https://bugbounty.livesport.eu/)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Self-hosted program covering Flashscore and other brands. Pays up to 2,000 US dollars for critical findings and keeps a Hall of Fame.<br>[Livesport company details](https://www.livesport.eu/en/)|
 |[SatoshiLabs](https://satoshilabs.com) - [Trezor](https://trezor.io)|[Policy](https://trezor.io/security)|<span title="Money">💰</span>|Rewards up to 100,000 USD for critical issues. The security.txt has no Expires field.<br>[security.txt](https://trezor.io/.well-known/security.txt)|
 |[Seznam.cz](https://www.seznam.cz)|[Policy](https://www.seznam.cz/.well-known/security-policy.html)<br>[security.txt](https://seznam.cz/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Rewards for high or critical issues. The hall of fame lists rewards paid in CZK.|
 |[Sykora IT](https://www.sykorait.com)|[Bugcrowd](https://bugcrowd.com/engagements/sykora-it-market)|<span title="Money">💰</span>|Atlassian Marketplace app vendor.|
@@ -65,6 +66,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 
 These programs may credit researchers publicly. Terms vary.
 
+- [Livesport](https://bugbounty.livesport.eu/)
 - [Masaryk University](https://security.muni.cz/en/responsible_disclosure)
 - [Notino](https://www.notino.com/vulnerability-disclosure/)
 - [NÚKIB](https://nukib.gov.cz/cs/kontakty/cvd-politika/)

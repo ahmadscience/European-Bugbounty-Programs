@@ -23,7 +23,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**1488 named entries** in 55 countries · 1375 active · 291 bug bounties · 724 disclosure policies · 360 contact only · Last updated 2026-12-25
+**1564 named entries** in 55 countries · 1449 active · 294 bug bounties · 728 disclosure policies · 427 contact only · Last updated 2026-12-25
 
 ## Countries
 
@@ -38,12 +38,12 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇦🇿 [Azerbaijan](countries/az.md) | 2 | 3 | 1 | 6 |
 | 🇧🇾 [Belarus](countries/by.md) | – | 1 | 6 | 7 |
 | 🇧🇪 [Belgium](countries/be.md) | 36 | 28 | 3 | 67 |
-| 🇧🇦 [Bosnia and Herzegovina](countries/ba.md) | – | 3 | 3 | 6 |
+| 🇧🇦 [Bosnia and Herzegovina](countries/ba.md) | – | 3 | 17 | 20 |
 | 🇧🇬 [Bulgaria](countries/bg.md) | 2 | 11 | 1 | 14 |
-| 🇭🇷 [Croatia](countries/hr.md) | – | 8 | 3 | 11 |
+| 🇭🇷 [Croatia](countries/hr.md) | – | 9 | 3 | 12 |
 | 🇨🇾 [Cyprus](countries/cy.md) | 5 | 12 | – | 17 |
-| 🇨🇿 [Czechia](countries/cz.md) | 8 | 6 | 15 | 29 |
-| 🇩🇰 [Denmark](countries/dk.md) | – | 11 | 16 | 27 |
+| 🇨🇿 [Czechia](countries/cz.md) | 9 | 6 | 15 | 30 |
+| 🇩🇰 [Denmark](countries/dk.md) | 1 | 11 | 16 | 28 |
 | 🇪🇪 [Estonia](countries/ee.md) | 1 | 7 | – | 8 |
 | 🇫🇴 [Faroe Islands](countries/fo.md) | – | 1 | 9 | 10 |
 | 🇫🇮 [Finland](countries/fi.md) | 1 | 8 | – | 9 |
@@ -68,32 +68,32 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇲🇹 [Malta](countries/mt.md) | 1 | 6 | – | 7 |
 | 🇲🇩 [Moldova](countries/md.md) | – | 5 | 4 | 9 |
 | 🇲🇨 [Monaco](countries/mc.md) | – | – | 2 | 2 |
-| 🇲🇪 [Montenegro](countries/me.md) | – | 1 | 4 | 5 |
-| 🇳🇱 [Netherlands](countries/nl.md) | 22 | 82 | 17 | 121 |
+| 🇲🇪 [Montenegro](countries/me.md) | – | 1 | 7 | 8 |
+| 🇳🇱 [Netherlands](countries/nl.md) | 23 | 82 | 17 | 122 |
 | 🇲🇰 [North Macedonia](countries/mk.md) | – | 3 | 4 | 7 |
 | 🇳🇴 [Norway](countries/no.md) | 21 | 54 | 13 | 88 |
 | 🇵🇱 [Poland](countries/pl.md) | 16 | 4 | 11 | 31 |
 | 🇵🇹 [Portugal](countries/pt.md) | – | 7 | 10 | 17 |
 | 🇷🇴 [Romania](countries/ro.md) | 2 | 11 | 5 | 18 |
 | 🇷🇺 [Russia](countries/ru.md) | 21 | 3 | – | 24 |
-| 🇸🇲 [San Marino](countries/sm.md) | – | – | 4 | 4 |
+| 🇸🇲 [San Marino](countries/sm.md) | – | – | 3 | 3 |
 | 🇷🇸 [Serbia](countries/rs.md) | – | 8 | 3 | 11 |
 | 🇸🇰 [Slovakia](countries/sk.md) | 2 | 20 | – | 22 |
-| 🇸🇮 [Slovenia](countries/si.md) | – | 5 | 1 | 6 |
+| 🇸🇮 [Slovenia](countries/si.md) | – | 7 | 52 | 59 |
 | 🇪🇸 [Spain](countries/es.md) | 5 | 8 | 3 | 16 |
 | 🇸🇪 [Sweden](countries/se.md) | 12 | 19 | 35 | 66 |
-| 🇨🇭 [Switzerland](countries/ch.md) | 32 | 72 | 14 | 118 |
+| 🇨🇭 [Switzerland](countries/ch.md) | 32 | 73 | 14 | 119 |
 | 🇹🇷 [Türkiye](countries/tr.md) | 1 | 6 | 3 | 10 |
 | 🇺🇦 [Ukraine](countries/ua.md) | 5 | 2 | 1 | 8 |
 | 🇬🇧 [United Kingdom](countries/gb.md) | 28 | 59 | 32 | 119 |
 | 🇻🇦 Vatican City | – | – | – | – |
 | 🇪🇺 [European Union institutions](countries/eu.md) | – | 4 | – | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 3 | 13 |
-| **Total** | **291** | **724** | **360** | **1375** |
+| **Total** | **294** | **728** | **427** | **1449** |
 
 ## Public bug bounties with cash rewards
 
-257 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
+258 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -239,6 +239,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[LCX](https://lcx.li)|🇱🇮 [Liechtenstein](countries/li.md)|[HackenProof](https://hackenproof.com/programs/lcx)|<span title="Money">💰</span>|[LCX bug bounty overview](https://lcx.com/en/bug-bounty)|
 |[Ledger](https://www.ledger.com)|🇫🇷 [France](countries/fr.md)|[Policy](https://donjon.ledger.com/bounty/)|<span title="Money">💰</span>|Run by the Ledger Donjon security team; covers devices, Ledger Wallet apps and web services.|
 |[Liechtenstein National Administration](https://www.llv.li) - Public Bug Bounty|🇱🇮 [Liechtenstein](countries/li.md)|[Policy](https://app.gobugfree.com/public/engagements/llv/llv-pub)|<span title="Money">💰</span>|GObugfree hosts this paid public programme alongside the administration's separate disclosure policy.|
+|[Livesport](https://www.livesport.eu)|🇨🇿 [Czechia](countries/cz.md)|[Policy](https://bugbounty.livesport.eu/)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Self-hosted program covering Flashscore and other brands. Pays up to 2,000 US dollars for critical findings and keeps a Hall of Fame.<br>[Livesport company details](https://www.livesport.eu/en/)|
 |[Logitech](https://www.logitech.com)|🇨🇭 [Switzerland](countries/ch.md)|[HackerOne](https://hackerone.com/logitech)<br>[security.txt](https://www.logitech.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|–|
 |[Louis Vuitton](https://www.louisvuitton.com)|🇫🇷 [France](countries/fr.md)|[YesWeHack](https://yeswehack.com/programs/louis-vuitton-malletier-public-bug-bounty-program)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Louis Vuitton Malletier, part of LVMH.|
 |[Magic Apps](https://magicapps.io)|🇵🇱 [Poland](countries/pl.md)|[Bugcrowd](https://bugcrowd.com/engagements/magic-apps)|<span title="Money">💰</span>|Atlassian Marketplace app vendor.|

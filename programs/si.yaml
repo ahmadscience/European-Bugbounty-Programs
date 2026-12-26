@@ -59,3 +59,611 @@
   security_txt: https://www.bankart.si/.well-known/security.txt
   source: https://www.bankart.si/en/contact-us/
   source_name: Slovenian operator and address
+
+- name: ELES
+  url: https://eles.si
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://eles.si/.well-known/security.txt
+  source: https://www.eles.si/
+  source_name: ELES site
+  comment: The contact file gives voc@eles.si and expires on 2121-12-31. ELES d.o.o. in Ljubljana runs the national electricity transmission system.
+
+- name: SIEL
+  url: https://siel.si
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://siel.si/.well-known/security.txt
+  source: https://siel.si/about
+  source_name: SIEL company page
+  comment: The contact file gives podpora@siel.si and expires on 2027-12-01. SIEL d.o.o. in Polzela is a cloud and hosting provider.
+
+- name: Časnik Finance
+  url: https://finance.si
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://finance.si/.well-known/security.txt
+  source: https://www.finance.si/o-nas
+  source_name: Finance company page
+  comment: The contact file gives admin@finance.si and expires on 2027-06-23. Časnik Finance d.o.o. in Ljubljana publishes the business daily and also serves the file on its sister titles.
+
+- name: MG-SOFT
+  url: https://mg-soft.si
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://mg-soft.si/.well-known/security.txt
+  source: https://www.mg-soft.si/profile-contact.html
+  source_name: MG-SOFT contact page
+  comment: The contact file gives security@mg-soft.si and expires on 2027-11-12. The network management software maker is based in Ruše.
+
+- name: Tax-Fin-Lex
+  url: https://tax-fin-lex.si
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://tax-fin-lex.si/.well-known/security.txt
+  source: https://www.tax-fin-lex.si/Home/Vsebina?id=PogojUporabe
+  source_name: Tax-Fin-Lex terms of use
+  comment: The contact file gives info@tax-fin-lex.si and expires on 2027-03-23. Tax-Fin-Lex d.o.o. in Ljubljana runs the legal information portal.
+
+- name: Optimus IT
+  url: https://optimus.si
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://optimus.si/.well-known/security.txt
+  source: https://www.optimus.si/sl/politika-zasebnosti
+  source_name: Optimus IT privacy policy
+  comment: The contact file gives sistem@optimus.si and expires on 2027-06-23. Optimus IT d.o.o. is an IT services company in Ljubljana.
+
+- name: IMS merilni sistemi
+  url: https://ims.si
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ims.si/.well-known/security.txt
+  source: https://ims.si/kontakt
+  source_name: IMS contact page
+  comment: The contact file gives info@ims.si and expires on 2027-12-31. IMS merilni sistemi d.o.o. in Ljubljana supplies measuring systems.
+
+- name: Vektor
+  url: https://vektor.si
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://vektor.si/.well-known/security.txt
+  source: https://vektor.si/pravno/
+  source_name: Vektor legal notice
+  comment: The contact file gives info@vektor.si and expires on 2027-08-31. Vektor is a web studio in Ljubljana run by a registered sole trader.
+
+- name: Practic
+  url: https://practic.si
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://practic.si/.well-known/security.txt
+  source: https://www.practic.si/kontakt
+  source_name: Practic contact page
+  comment: The contact file gives info@practic.si and expires on 2027-11-19. Practic d.o.o. in Ljubljana manages residential buildings.
+
+- name: KinetiQ
+  url: https://xsport.si
+  unit: Xsport
+  unit_url: https://xsport.si
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://xsport.si/.well-known/security.txt
+  source: https://www.xsport.si/o-nas
+  source_name: Xsport company page
+  comment: The contact file gives security@xsport.si and expires on 2027-03-07. KinetiQ d.o.o. in Maribor runs the adventure booking site.
+
+- name: GE-KO
+  url: https://spletiva.si
+  unit: Spletiva
+  unit_url: https://spletiva.si
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://spletiva.si/.well-known/security.txt
+  source: https://spletiva.si/pogoji-uporabe
+  source_name: Spletiva terms of use
+  comment: The contact file gives podpora@spletiva.si and expires on 2027-12-24. GE-KO, a registered sole trader in Jesenice, runs the website directory.
+
+- name: Asantis
+  url: https://asantis.si
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://asantis.si/.well-known/security.txt
+  source: https://asantis.si/pogoji-uporabe
+  source_name: Asantis terms of use
+  comment: The contact file gives dpo@asantis.si and expires on 2027-12-31. Asantis d.o.o. runs a private medical centre in Ljubljana.
+
+- name: Integralis
+  url: https://integralis.si
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://integralis.si/.well-known/security.txt
+  source: https://www.integralis.si/sl
+  source_name: Integralis site
+  comment: The contact file gives matjaz.kovacec@integralis.si and expires on 2030-01-01. Integralis d.o.o. is an IT infrastructure and security company.
+
+- name: Studio 404
+  url: https://domainspace.si
+  unit: DomainSpace
+  unit_url: https://domainspace.si
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://domainspace.si/.well-known/security.txt
+  source: https://domainspace.si/contact
+  source_name: DomainSpace contact page
+  comment: The contact file gives security@domainspace.si and expires on 2027-12-25. Studio 404 d.o.o. in Vrhnika runs the domain registration service.
+
+- name: C-AT-H
+  url: https://callsec.si
+  unit: CallSec
+  unit_url: https://callsec.si
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://callsec.si/.well-known/security.txt
+  source: https://callsec.si/legal
+  source_name: CallSec legal notice
+  comment: The contact file gives info@callsec.si and expires on 2027-12-17. C-AT-H d.o.o. in Ljubljana develops the encrypted calling product.
+
+- name: KUEM
+  url: https://kuem.si
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://kuem.si/.well-known/security.txt
+  source: https://www.kuem.si/o-nas/
+  source_name: KUEM company page
+  comment: The contact file gives info@kuem.si and expires on 2027-09-16. KUEM d.o.o. in Kranj digitalizes infrastructure management.
+
+- name: Starmax
+  url: https://starmax.si
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://starmax.si/.well-known/security.txt
+  source: https://starmax.si/pogoji-poslovanja/
+  source_name: Starmax terms of business
+  comment: The contact file gives info@starmax.si and expires on 2027-11-29. The registered company runs a billiards club in Maribor.
+
+- name: Rdeč Kameleon
+  url: https://rdeckameleon.si
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://rdeckameleon.si/.well-known/security.txt
+  source: https://rdeckameleon.si/kontakt/
+  source_name: Rdeč Kameleon contact page
+  comment: The contact file gives info@rdeckameleon.si and expires on 2027-12-24. Rdeč Kameleon is a web shop developer in Maribor run by a registered sole trader.
+
+- name: Defibrilator
+  url: https://defibrilator-aed.si
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://defibrilator-aed.si/.well-known/security.txt
+  source: https://defibrilator-aed.si/pogoji-poslovanja/
+  source_name: Defibrilator terms of business
+  comment: The contact file gives info@defibrilator-aed.si and expires on 2027-10-12. Defibrilator d.o.o. sells and services defibrillators.
+
+- name: Društvo prostovoljcev VZD
+  url: https://drustvo-vzd.si
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://drustvo-vzd.si/.well-known/security.txt
+  source: https://drustvo-vzd.si/
+  source_name: Društvo prostovoljcev VZD site
+  comment: The contact file gives info@drustvo-vzd.si and expires on 2027-07-08. The volunteer association runs a day centre for homeless people in Ljubljana.
+
+- name: Kiron
+  url: https://kiron.si
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://kiron.si/.well-known/security.txt
+  source: https://kiron.si/
+  source_name: Kiron site
+  comment: The contact file gives a contact page and expires on 2027-09-29. Kiron d.o.o. is a web studio in Celje.
+
+- name: Alternativa
+  url: https://mediastream.si
+  unit: mediastream
+  unit_url: https://mediastream.si
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://mediastream.si/.well-known/security.txt
+  source: https://mediastream.si/kontakt/
+  source_name: mediastream contact page
+  comment: The contact file gives staff@mediastream.si and expires on 2027-10-23. Alternativa d.o.o. in Ljubljana runs the live streaming service.
+
+- name: HoT mobil
+  url: https://hot.si
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://hot.si/.well-known/security.txt
+  source: https://www.hot.si/o-podjetju/
+  source_name: HoT company page
+  comment: The contact file gives info@hot.si and expires on 2028-01-31. HoT mobil d.o.o. in Ljubljana is a registered mobile operator.
+
+- name: KK Elita Champ Academy
+  url: https://elitechampacademy.si
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://elitechampacademy.si/.well-known/security.txt
+  source: https://elitechampacademy.si/zasebnost
+  source_name: Elite Champ Academy privacy notice
+  comment: The contact file gives the club and its web developer, and expires on 2027-10-29. The registered basketball club is based in Kranj.
+
+- name: TV Idea
+  url: https://tvidea.si
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://tvidea.si/.well-known/security.txt
+  source: https://www.tvidea.si/kontakt
+  source_name: TV Idea contact page
+  comment: The contact file gives info@tvidea.si and expires on 2027-10-04. TV Idea – Kanal 10 d.o.o. is a regional broadcaster in Murska Sobota.
+
+- name: VB-Informatika
+  url: https://vb-informatika.si
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://vb-informatika.si/.well-known/security.txt
+  source: https://vb-informatika.si/
+  source_name: VB-Informatika site
+  comment: The contact file gives info@vb-informatika.si and expires on 2027-11-03. VB-Informatika d.o.o. in Renče develops business software.
+
+- name: Primorske novice
+  url: https://primorske.si
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://primorske.si/.well-known/security.txt
+  source: https://primorske.si/izjava-o-zasebnosti/
+  source_name: Primorske novice privacy statement
+  comment: The contact file gives help@primorske.si and expires on 2030-01-01. Primorske novice d.o.o. in Koper publishes the regional daily.
+
+- name: SIM PARK
+  url: https://drivezone.si
+  unit: DRIVE ZONE
+  unit_url: https://drivezone.si
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://drivezone.si/.well-known/security.txt
+  source: https://www.drivezone.si/pogoji-poslovanja
+  source_name: DRIVE ZONE terms of business
+  comment: The contact file gives drive@drivezone.si and expires on 2027-11-17. SIM PARK d.o.o. in Radomlje runs the driving simulator centre.
+
+- name: Ovtar24
+  url: https://ovtar24.si
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ovtar24.si/.well-known/security.txt
+  source: https://ovtar24.si/splosni-pogoji-poslovanja
+  source_name: Ovtar24 terms of business
+  comment: The contact file gives urednik@ovtar24.si and expires on 2027-07-19. Ovtar24 d.o.o. in Lenart publishes the regional news portal.
+
+- name: Glowy
+  url: https://glowy.si
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://glowy.si/.well-known/security.txt
+  source: https://glowy.si/politika-zasebnosti/
+  source_name: Glowy privacy policy
+  comment: The contact file gives a contact page and expires on 2027-05-26. Glowy is a beauty studio in Maribor run by a registered sole trader.
+
+- name: Vrata Marguč
+  url: https://vrata-marguc.si
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://vrata-marguc.si/.well-known/security.txt
+  source: https://vrata-marguc.si/o-nas/
+  source_name: Vrata Marguč company page
+  comment: The contact file gives vrata.marguc@gmail.com and expires on 2027-11-15. Vrata Marguč is a door installer in Loče run by a registered sole trader.
+
+- name: Agencija Pakt
+  url: https://pakt.si
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://pakt.si/.well-known/security.txt
+  source: https://www.pakt.si/
+  source_name: Agencija Pakt site
+  comment: The contact file gives info@pakt.si and expires on 2027-11-05. Agencija Pakt d.o.o. is a marketing agency in Komenda.
+
+- name: Športno društvo Gorje
+  url: https://sd-gorje.si
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://sd-gorje.si/.well-known/security.txt
+  source: https://sd-gorje.si/
+  source_name: Športno društvo Gorje site
+  comment: The contact file gives info@sd-gorje.si and expires on 2027-11-22. The sports association is based in Gorje near Bled.
+
+- name: ZUMZUM
+  url: https://zumzum.si
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://zumzum.si/.well-known/security.txt
+  source: https://www.zumzum.si/en/contact/
+  source_name: ZUMZUM contact page
+  comment: The contact file gives a contact page and expires on 2027-11-22. ZUMZUM d.o.o. is a holding company in Rogašovci.
+
+- name: Elektro Žibret
+  url: https://elektro-zibret.si
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://elektro-zibret.si/.well-known/security.txt
+  source: https://elektro-zibret.si/kontakt/
+  source_name: Elektro Žibret contact page
+  comment: The contact file gives info@elektro-zibret.si and expires on 2027-12-31. Elektro Žibret is a solar installer in Ponikva run by a registered sole trader.
+
+- name: Najmojster
+  url: https://najmojster.si
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://najmojster.si/.well-known/security.txt
+  source: https://najmojster.si/zasebnost
+  source_name: Najmojster privacy notice
+  comment: The contact file gives info@najmojster.si and expires on 2027-12-31. A registered sole trader in Maribor runs the tradesperson marketplace.
+
+- name: CNJ
+  url: https://kjejesonce.si
+  unit: Kje je sonce
+  unit_url: https://kjejesonce.si
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://kjejesonce.si/.well-known/security.txt
+  source: https://kjejesonce.si/zasebnost
+  source_name: Kje je sonce privacy notice
+  comment: The contact file gives info@cnj.si and expires on 2027-12-01. CNJ d.o.o. in Ljubljana runs the weather site.
+
+- name: EP1C
+  url: https://agencijaepic.si
+  unit: Agencija EPIC
+  unit_url: https://agencijaepic.si
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://agencijaepic.si/.well-known/security.txt
+  source: https://agencijaepic.si/
+  source_name: Agencija EPIC site
+  comment: The contact file gives razvoj@agencijaepic.si and expires on 2027-12-16. EP1C d.o.o. is a digital agency in Ljubljana.
+
+- name: Kader
+  url: https://rskader.si
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://rskader.si/.well-known/security.txt
+  source: https://rskader.si/politika-zasebnosti
+  source_name: Kader privacy notice
+  comment: The contact file gives kader@siol.net and expires on 2027-12-31. Kader is an accounting firm in Petrovče run by a registered sole trader.
+
+- name: CEPRIS
+  url: https://cepris.si
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://cepris.si/.well-known/security.txt
+  source: https://cepris.si/kontakt/
+  source_name: CEPRIS contact page
+  comment: The contact file gives info@cepris.si and expires on 2027-12-01. CEPRIS d.o.o. in Maribor does IT audit and forensics.
+
+- name: Space Labs
+  url: https://spacelabs.si
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://spacelabs.si/.well-known/security.txt
+  source: https://spacelabs.si/privacy/
+  source_name: Space Labs privacy notice
+  comment: The contact file gives info@spacelabs.si and expires on 2027-12-16. SPACE LABS d.o.o. is a software company in Ljubljana.
+
+- name: eGlasbenaŠola
+  url: https://eglasbenasola.si
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://eglasbenasola.si/.well-known/security.txt
+  source: https://eglasbenasola.si/login
+  source_name: eGlasbenaŠola sign-in page
+  comment: The contact file gives info@eglasbenasola.si and expires on 2027-10-31. eGlasbenaŠola d.o.o. runs an information system for music schools.
+
+- name: Šahovsko društvo Čaven
+  url: https://sahcaven.si
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://sahcaven.si/.well-known/security.txt
+  source: https://sahcaven.si/kontakt
+  source_name: Šahovsko društvo Čaven contact page
+  comment: The contact file gives sahcaven@gmail.com and expires on 2027-12-31. The chess club is based in Ajdovščina.
+
+- name: Avtomehanika Papež
+  url: https://avtomehanika-papez.si
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://avtomehanika-papez.si/.well-known/security.txt
+  source: https://avtomehanika-papez.si/pravilnik-o-zasebnosti/
+  source_name: Avtomehanika Papež privacy notice
+  comment: The contact file gives lidija@avtomehanika-papez.si and expires on 2027-09-01. Avtomehanika Papež d.o.o. is a car repair shop in Kočevje.
+
+- name: Grens-tim
+  url: https://prevajalska-agencija.si
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://prevajalska-agencija.si/.well-known/security.txt
+  source: https://www.prevajalska-agencija.si/pravno-obvestilo/
+  source_name: Grens-tim legal notice
+  comment: The contact file gives sonja@grens-tim.si and expires on 2027-01-04. Grens-tim d.o.o. is a translation agency in Ljubljana.
+
+- name: UC Design
+  url: https://majacankar.si
+  unit: Maja Cankar
+  unit_url: https://majacankar.si
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://majacankar.si/.well-known/security.txt
+  source: https://majacankar.si/pogoji-poslovanja/
+  source_name: Maja Cankar terms of business
+  comment: The contact file gives info@majacankar.si and expires on 2027-12-23. A registered sole trader in Poljane nad Škofjo Loko runs the shop.
+
+- name: GZDBK
+  url: https://src-edih.si
+  unit: SRC-EDIH
+  unit_url: https://src-edih.si
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://src-edih.si/.well-known/security.txt
+  source: https://src-edih.si/splosni-pogoji-uporabe
+  source_name: SRC-EDIH terms of use
+  comment: The contact file gives gzdbk@gzdbk.si and expires on 2027-08-01. The file gives the regional chamber of commerce, a controller of the Novo mesto digital hub.
+
+- name: Arnes
+  url: https://www.arnes.si
+  unit: Register.si
+  unit_url: https://www.register.si
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.register.si/en/responsible-disclosure-policy/
+  rewards: []
+  security_txt: https://www.register.si/.well-known/security.txt
+  comment: The .si domain registry accepts reports by email with PGP, promises a reply within 10 working days and no legal action if the rules are followed. It offers no money or Hall of Fame.
+
+- name: KN MEDIA
+  url: https://kombigo.si
+  unit: KombiGo
+  unit_url: https://kombigo.si
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://kombigo.si/varnost
+  rewards: []
+  source: https://kombigo.si/kontakt
+  source_name: KombiGo contact page
+  comment: The policy gives varnost@kombigo.si, asks for coordinated disclosure and promises confirmation within 5 working days. KN MEDIA d.o.o. in Slovenj Gradec runs the van rental marketplace.
+
+- name: Conscia
+  url: https://conscia.com
+  unit: NIL
+  unit_url: https://www.nil.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://nil.com/.well-known/security.txt
+  source: https://www.nil.com/
+  source_name: NIL site
+  comment: The contact file gives ciso@nil.com and expires on 2027-04-01. NIL d.o.o. in Ljubljana follows the disclosure policy of its Danish group, listed under Denmark.
+
+- name: Loterija Slovenije
+  url: https://www.loterija.si
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.loterija.si/files/loterija/security.txt
+  source: https://www.loterija.si/
+  source_name: Loterija Slovenije site
+  comment: The contact file gives security@loterija.si with a PGP key and expires on 2027-05-20. Loterija Slovenije d.d. in Ljubljana is the national lottery.
+
+- name: KSP Litija
+  url: https://www.ksp-litija.si
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ksp-litija.si/security.txt
+  source: https://www.ksp-litija.si/
+  source_name: KSP Litija site
+  comment: The contact file gives info@ksp-litija.si and expires on 2027-12-31. The public utility company is based in Litija.
+
+- name: Adria Media Ljubljana
+  url: https://www.adriamedia.si
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.adriamedia.si/.well-known/security.txt
+  source: https://www.adriamedia.si/o-nas/
+  source_name: Adria Media company page
+  comment: The contact file gives security@adriadigital.si and expires on 2027-06-24. The publisher also serves it on its magazine sites, such as Metropolitan and Sensa.

@@ -53,4 +53,51 @@
   rewards: []
   source: https://izradawebsajta.me/en/kontakt
   source_name: VEMA HN contact page
-  comment: The contact file expires on 2027-01-25. The contact page identifies VEMA HN DOO in Bijela, Herceg Novi.
+  status: unknown
+  comment: The contact file has the same form and expiry date as 144 unrelated sites, which suggests the web host generates it. Otherwise only a general contact page was found.
+
+- name: 3E Travel
+  url: https://3etravel.me
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://3etravel.me/.well-known/security.txt
+  source: https://3etravel.me/terms-and-conditions/
+  source_name: 3E Travel terms and conditions
+  comment: The contact file gives security@3etravel.me and expires on 2027-06-01. 3etravel d.o.o. is a tour operator in Podgorica.
+
+- name: B-ONE
+  url: https://b-one.me
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://b-one.me/.well-known/security.txt
+  source: https://b-one.me/privatnost
+  source_name: B-ONE privacy policy
+  comment: The contact file gives security@b-one.me and renews its one-year expiry automatically. B-ONE d.o.o. in Podgorica builds business software for the public sector.
+
+- name: Nik Consulting
+  url: https://kupi.me
+  unit: Kupi.me
+  unit_url: https://kupi.me
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://kupi.me/.well-known/security.txt
+  source: https://kupi.me/
+  source_name: Kupi.me company details
+  comment: The contact file gives novosti@kupi.me and expires on 2027-01-01. Nik Consulting DOO in Podgorica runs the price comparison site.
+
+- name: Mobileland
+  url: https://mobileland.me
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://mobileland.me/.well-known/security.txt
+  source: https://mobileland.me/o-nama
+  source_name: Mobileland company profile
+  comment: The contact file gives info@mobileland.me and expires on 2027-06-23. Mobileland DOO in Bar also serves the file on its Xenoni.me shop.

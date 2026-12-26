@@ -2,9 +2,9 @@
 
 [← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-**11 named entries** · 11 active · 0 uncertain · 0 paused
+**12 named entries** · 12 active · 0 uncertain · 0 paused
 
-**Jump to:** [Disclosure policies](#disclosure-policies) (8) · [Contact only](#contact-only) (3) · [Hall of Fame](#hall-of-fame) (1)
+**Jump to:** [Disclosure policies](#disclosure-policies) (9) · [Contact only](#contact-only) (3) · [Hall of Fame](#hall-of-fame) (1)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -17,6 +17,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
 |[AresISEC](https://aresisec.hr)|[Policy](https://aresisec.hr/en/responsible-disclosure/)<br>[security.txt](https://aresisec.hr/.well-known/security.txt)|–|–|
+|[Artronic](https://www.artronic.net)|[Policy](https://www.artronic.net/chask/web/SECURITY.html)<br>[security.txt](https://www.artronic.net/.well-known/security.txt)|–|The bilingual policy covers SkyTrack ChaSK WEB and asks for coordinated disclosure. Artronic d.o.o. is based in Zagreb.|
 |[BUBA Usluge](https://aegis.hr) - Aegis|[Policy](https://aegis.hr/security)<br>[security.txt](https://aegis.hr/.well-known/security.txt)|–|The policy page identifies BUBA Usluge d.o.o. in Križ as the operator and gives noc@bu.hr.|
 |[Ctrl Alt Grow](https://ctrlaltgrow.hr)|[Policy](https://ctrlaltgrow.hr/security)<br>[security.txt](https://ctrlaltgrow.hr/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The Split company publishes a signed disclosure policy and an optional public Hall of Fame. No cash reward is offered.|
 |[Dalmos Systems](https://dalmossystems.com)|[Policy](https://dalmossystems.com/sigurnost/)<br>[security.txt](https://dalmossystems.com/.well-known/security.txt)|–|[Croatian registration and address](https://dalmossystems.com/impresum/)|

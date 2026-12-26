@@ -2,9 +2,9 @@
 
 [← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-**126 named entries** · 121 active · 5 uncertain · 0 paused
+**127 named entries** · 122 active · 5 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (18) · [Private bug bounties](#private-bug-bounties) (4) · [Disclosure policies](#disclosure-policies) (87) · [Contact only](#contact-only) (17) · [Hall of Fame](#hall-of-fame) (29)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (19) · [Private bug bounties](#private-bug-bounties) (4) · [Disclosure policies](#disclosure-policies) (87) · [Contact only](#contact-only) (17) · [Hall of Fame](#hall-of-fame) (30)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -31,6 +31,7 @@ Active programs with cash rewards · **18**
 |[NCSC-NL](https://www.ncsc.nl)|[Policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd)<br>[security.txt](https://www.ncsc.nl/.well-known/security.txt)|<span title="Money">💰</span> <span title="Swag">👕</span> <span title="Hall of Fame">🏆</span>|Central CVD desk for central government; many ministries and agencies, e.g. DigiD, Logius, Defensie and Rijkswaterstaat, refer here. Rewards range from a T-shirt to a gift voucher.|
 |[NHG](https://www.nhg.org)|[Policy](https://www.nhg.org/coordinatedvulnerabilitydisclosure/)<br>[security.txt](https://www.thuisarts.nl/.well-known/security.txt)|<span title="Money">💰</span>|Dutch College of General Practitioners, also runs Thuisarts.nl. Minimum reward is a 50 euro voucher.|
 |[Prosus](https://www.prosus.com)|[Bugcrowd](https://bugcrowd.com/engagements/prosus-og)|<span title="Money">💰</span>|–|
+|[Roadwise Group](https://elektronskavinjeta.si)|[Policy](https://elektronskavinjeta.si/en-GB/responsible-disclosure-policy)|<span title="Swag">👕</span> <span title="Hall of Fame">🏆</span>|The e-vignette seller offers a reward for previously unknown issues, starting at a 50 euro gift certificate, and public credit. Roadwise Group B.V. is based in Utrecht and the policy is on its Slovenian shop.<br>[Roadwise Group terms](https://elektronskavinjeta.si/en-GB/terms-and-conditions)|
 |[Social Deal](https://www.socialdeal.nl)|[Intigriti](https://www.intigriti.com/programs/socialdeal/socialdeal/detail)|<span title="Money">💰</span>|–|
 |[Sqills](https://www.sqills.com)|[Intigriti](https://www.intigriti.com/programs/sqills/sqillscorporatewebsite/detail)|<span title="Money">💰</span>|–|
 |[University of Amsterdam](https://www.uva.nl)|[Zerocopter](https://www.uva.nl/en/about-the-university/information-for-suppliers-and-external-contacts/security-working-safely-online/coordinated-vulnerability-disclosure)|<span title="Money">💰</span> <span title="Swag">👕</span>|Rewards range from a small token of appreciation to gift cards.|
@@ -187,6 +188,7 @@ These programs may credit researchers publicly. Terms vary.
 - [Philips](https://www.philips.com/a-w/security/coordinated-vulnerability-disclosure.html)
 - [Pixelbar](https://pixelbar.nl/responsibledisclosure/)
 - [Radboud University](https://www.ru.nl/over-ons/beleid-en-regelingen/privacy-en-informatieveiligheid/kwetsbaarheid-melden)
+- [Roadwise Group](https://elektronskavinjeta.si/en-GB/responsible-disclosure-policy)
 - [Saxion](https://www.saxion.nl/over-saxion/organisatie/coordinated-vulnerability-disclosure)
 - [Signify](https://www.signify.com/global/product-security/coordinated-vulnerability-disclosure)
 - [SURF](https://www.surf.nl/en/responsible-disclosure)
