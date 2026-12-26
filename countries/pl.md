@@ -66,3 +66,5 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Ceneo](https://www.ceneo.pl) <span title="Uncertain status">⚠️</span>|–|The file uses a nonstandard expiry format and gives 31 January 2023 as its expiry date.<br>[Historical security.txt](https://www.ceneo.pl/.well-known/security.txt)|
 
 Generated from [`programs/pl.yaml`](../programs/pl.yaml). Do not edit this page by hand.
+
+**Credit is required if you share this page or its data:** name [Ahmad](https://ahmad.science/) as the author, link to https://ahmad.science/ and to [this repository](https://github.com/ahmadscience/European-Bugbounty-Programs), and name the license, [CC BY 4.0](../LICENSE). [Full terms](../README.md#credit-is-required)

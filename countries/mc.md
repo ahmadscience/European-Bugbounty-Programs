@@ -20,3 +20,5 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[NEWS.MC](https://news.mc)|[security.txt](https://news.mc/.well-known/security.txt)|The published security.txt lists a reporting contact and expires on 2027-11-12. The site footer identifies NEWS SARL in Monaco as the operator.<br>[NEWS.MC company information](https://news.mc/about/)|
 
 Generated from [`programs/mc.yaml`](../programs/mc.yaml). Do not edit this page by hand.
+
+**Credit is required if you share this page or its data:** name [Ahmad](https://ahmad.science/) as the author, link to https://ahmad.science/ and to [this repository](https://github.com/ahmadscience/European-Bugbounty-Programs), and name the license, [CC BY 4.0](../LICENSE). [Full terms](../README.md#credit-is-required)

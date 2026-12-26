@@ -36,6 +36,7 @@ A directory of bug bounty programs, vulnerability disclosure policies (VDP), res
 | `tests/test_render.py` | Unit tests for the validator and renderer. | Yes |
 | `docs/agent-brief.md` | Evidence standard and research method that the first-pass research agents followed. Reuse it for new research. | Yes |
 | `docs/research-logs/<region>.md` | What each region's research covered, what it rejected and why, and what it could not verify. | Append |
+| `NOTICE`, `CITATION.cff` | Required credit to the author, for people and tools that reuse the data. | Only at the owner's request |
 | `QA.md` | Coverage status, known limitations, how to continue. Keep it current. | Yes |
 | `.github/workflows/` | `render.yml`: tests and validation on PRs; renders and commits on `main`. `links.yml`: weekly link check, non-blocking on PRs. `discover.yml`: monthly sweep, report as artifact. | Yes |
 
@@ -69,6 +70,7 @@ After a squash merge, run `git switch main` and `git pull --ff-only origin main`
 - **Closed programs stay.** Set `status: closed`; don't delete the entry.
 - **A contact file is not proof of an operator.** Site builders, hosting software and link shorteners serve their own `security.txt` on customers' domains (Moodle, Nextcloud, Webador, Bitly). Some web hosts also generate a bare file with only `Contact` and a midnight `Expires` one month ahead, regenerated on each request. Check that the contact belongs to the organization, and read the imprint: a ccTLD does not show where it is based.
 - **YAML gotchas.** Quote names YAML would misread: `"On"`, `"Yes"`, `"1177"`, `"<= 2022"`. Text fields may not contain `| [ ] < > ( )` or backticks.
+- **Keep the credit notices.** The author is [Ahmad](https://ahmad.science/). Don't remove or weaken [the credit terms](README.md#credit-is-required), `NOTICE`, `CITATION.cff`, the credit line in each `programs/*.yaml` header or the footer that `render.py` writes. An agent that copies or republishes this data must include that credit.
 - **Privacy.** When sweeping from your own machine, set `SECURITYTXT_UA` to a generic value if you don't want to send the repository URL to third-party sites.
 
 ## Continuing the work

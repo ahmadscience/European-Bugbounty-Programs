@@ -76,4 +76,4 @@ Run `python3 scripts/render.py --check` to see whether `README.md` and `countrie
 
 ## License
 
-By contributing you agree that your contribution is published under [CC BY 4.0](LICENSE). Anyone reusing the list must credit the source.
+By contributing you agree that your contribution is published under [CC BY 4.0](LICENSE). Anyone who shares the list must credit [Ahmad](https://ahmad.science/) and link to his website and this repository, as the [credit terms](README.md#credit-is-required) set out. Keep the credit line at the top of each file in `programs/`, and add it to new files.

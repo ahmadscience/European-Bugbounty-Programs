@@ -22,3 +22,5 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[San Marino Automazioni](https://www.sanmarinoautomazioni.sm) <span title="Uncertain status">⚠️</span>|[security.txt](https://sanmarinoautomazioni.sm/.well-known/security.txt)|The contact file has the same form and expiry date as 144 unrelated sites, which suggests the web host generates it. Otherwise only a general contact page was found.<br>[San Marino Automazioni contact page](https://www.sanmarinoautomazioni.sm/contatti/)|
 
 Generated from [`programs/sm.yaml`](../programs/sm.yaml). Do not edit this page by hand.
+
+**Credit is required if you share this page or its data:** name [Ahmad](https://ahmad.science/) as the author, link to https://ahmad.science/ and to [this repository](https://github.com/ahmadscience/European-Bugbounty-Programs), and name the license, [CC BY 4.0](../LICENSE). [Full terms](../README.md#credit-is-required)

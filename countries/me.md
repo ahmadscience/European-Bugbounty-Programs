@@ -34,3 +34,5 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[VEMA HN](https://izradawebsajta.me) - [PrecisionHosting](https://precisionhosting.net) <span title="Uncertain status">⚠️</span>|[security.txt](https://precisionhosting.net/.well-known/security.txt)|The contact file has the same form and expiry date as 144 unrelated sites, which suggests the web host generates it. Otherwise only a general contact page was found.<br>[VEMA HN contact page](https://izradawebsajta.me/en/kontakt)|
 
 Generated from [`programs/me.yaml`](../programs/me.yaml). Do not edit this page by hand.
+
+**Credit is required if you share this page or its data:** name [Ahmad](https://ahmad.science/) as the author, link to https://ahmad.science/ and to [this repository](https://github.com/ahmadscience/European-Bugbounty-Programs), and name the license, [CC BY 4.0](../LICENSE). [Full terms](../README.md#credit-is-required)

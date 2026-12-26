@@ -34,3 +34,5 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Vaadin](https://vaadin.com)|[Policy](https://vaadin.com/security)|–|Vaadin's official security page publishes its product and service vulnerability reporting channel.<br>[CVE Program partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/Vaadin)|
 
 Generated from [`programs/fi.yaml`](../programs/fi.yaml). Do not edit this page by hand.
+
+**Credit is required if you share this page or its data:** name [Ahmad](https://ahmad.science/) as the author, link to https://ahmad.science/ and to [this repository](https://github.com/ahmadscience/European-Bugbounty-Programs), and name the license, [CC BY 4.0](../LICENSE). [Full terms](../README.md#credit-is-required)

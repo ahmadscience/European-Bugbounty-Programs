@@ -1,4 +1,5 @@
 import unittest
+from pathlib import Path
 
 import yaml
 
@@ -121,6 +122,13 @@ class DirectoryTests(unittest.TestCase):
 
     def test_contact_only_has_no_implied_program(self):
         self.assertEqual(render.platform_program({"type": "contact-only", "platform": "none"}), "–")
+
+    def test_credit_travels_with_data_and_pages(self):
+        root = Path(render.__file__).resolve().parent.parent
+        for path in (root / "programs").glob("*.yaml"):
+            self.assertIn("https://ahmad.science/", path.read_text(encoding="utf-8")[:400], path.name)
+        for page in (render.render_all([]), render.render_country("no", [])):
+            self.assertIn("https://ahmad.science/", page)
 
     def test_flags(self):
         self.assertEqual(render.flag("gb"), "🇬🇧")

@@ -54,3 +54,5 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[lifecell](https://www.lifecell.ua) <span title="Uncertain status">⚠️</span>|[security.txt](https://www.lifecell.ua/.well-known/security.txt)|The security.txt names a bounty mailbox but has no Expires field and no policy. The site blocked a later recheck.|
 
 Generated from [`programs/ua.yaml`](../programs/ua.yaml). Do not edit this page by hand.
+
+**Credit is required if you share this page or its data:** name [Ahmad](https://ahmad.science/) as the author, link to https://ahmad.science/ and to [this repository](https://github.com/ahmadscience/European-Bugbounty-Programs), and name the license, [CC BY 4.0](../LICENSE). [Full terms](../README.md#credit-is-required)

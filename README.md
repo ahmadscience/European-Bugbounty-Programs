@@ -8,6 +8,10 @@ Find out where to report a vulnerability to an organization based in Europe: bug
 | See everything in one country | [Countries](#countries) |
 | Find programs that pay | [Public bug bounties with cash rewards](#public-bug-bounties-with-cash-rewards) |
 | Add or correct an entry | [Contribute](#contribute) |
+| Reuse the list or its data | [Credit is required](#credit-is-required) |
+
+> [!IMPORTANT]
+> **Credit is required.** If you share this list, its data or any substantial part of it, you must credit **[Ahmad](https://ahmad.science/)** with a link to **https://ahmad.science/** and to this repository. [Read the terms](#credit-is-required).
 
 <details>
 <summary>How to use this directory</summary>
@@ -387,8 +391,26 @@ Is an entry missing or wrong? [Open an issue](../../issues/new/choose) with a li
 
 </details>
 
+## Credit is required
+
+This directory is the work of [Ahmad](https://ahmad.science/) and contributors. It is free to use, including commercially, under [CC BY 4.0](LICENSE). Credit is a condition of that license, not a courtesy. It applies to websites, apps, datasets, articles, forks and AI-generated copies that share the list or a substantial part of it, changed or not.
+
+You must:
+
+1. name **Ahmad** as the author and link to **https://ahmad.science/**;
+2. link to [this repository](https://github.com/ahmadscience/European-Bugbounty-Programs);
+3. name the license and link to it;
+4. say so if you changed anything;
+5. keep the credit where readers of your version can find it, and keep existing credit notices in copied files.
+
+Copy this line:
+
+```markdown
+Source: [European Bugbounty Programs](https://github.com/ahmadscience/European-Bugbounty-Programs) by [Ahmad](https://ahmad.science/) and contributors, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+```
+
+If you share the material without the required credit, your license to it [ends automatically](LICENSE). It is restored if you fix the credit within 30 days of discovering the problem. Looking up a contact or reporting a vulnerability needs no credit.
+
 ---
 
-When reusing the list, credit ahmadscience and contributors and link to this repository.
-
-[Data](programs) · [Data review](QA.md) · [Handoff guide](AGENTS.md) · [CC BY 4.0](LICENSE) © ahmadscience and contributors
+[Data](programs) · [Data review](QA.md) · [Handoff guide](AGENTS.md) · [CC BY 4.0](LICENSE) © [Ahmad](https://ahmad.science/) and contributors

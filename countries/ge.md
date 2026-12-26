@@ -45,3 +45,5 @@ These programs may credit researchers publicly. Terms vary.
 - [Craftwebstudio](https://craftwebstudio.ge/en/security-policy)
 
 Generated from [`programs/ge.yaml`](../programs/ge.yaml). Do not edit this page by hand.
+
+**Credit is required if you share this page or its data:** name [Ahmad](https://ahmad.science/) as the author, link to https://ahmad.science/ and to [this repository](https://github.com/ahmadscience/European-Bugbounty-Programs), and name the license, [CC BY 4.0](../LICENSE). [Full terms](../README.md#credit-is-required)

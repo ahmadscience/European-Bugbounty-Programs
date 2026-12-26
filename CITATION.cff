@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: Credit is required when you share this material. Name the author and link to https://ahmad.science/ and to the repository.
+title: European Bugbounty Programs
+type: dataset
+authors:
+  - name: Ahmad
+    website: https://ahmad.science/
+url: https://ahmad.science/
+repository-code: https://github.com/ahmadscience/European-Bugbounty-Programs
+license: CC-BY-4.0
