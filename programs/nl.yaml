@@ -1199,3 +1199,14 @@
   source: https://qreate.gg/legal/privacy
   source_name: Qreate privacy policy
   comment: The contact file gives security@qreate.gg and expires on 2027-11-10. An individual operator in the Netherlands runs the Discord bot.
+
+- name: Musicians Without Borders
+  url: https://www.musicianswithoutborders.org
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.musicianswithoutborders.org/.well-known/security.txt
+  source: https://www.musicianswithoutborders.org/contact/
+  source_name: Musicians Without Borders contact page
+  comment: The contact file gives security@musicianswithoutborders.org and expires on 2035-01-28. The foundation is based in Amsterdam and also serves the file for the Mitrovica Rock School.

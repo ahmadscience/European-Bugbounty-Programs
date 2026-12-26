@@ -2,9 +2,9 @@
 
 [← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-**7 named entries** · 7 active · 0 uncertain · 0 paused
+**8 named entries** · 8 active · 0 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (4) · [Contact only](#contact-only) (2) · [Hall of Fame](#hall-of-fame) (1)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (4) · [Contact only](#contact-only) (3) · [Hall of Fame](#hall-of-fame) (1)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -35,6 +35,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 
 |Organization|Reporting|Notes and source|
 |---|---|---|
+|[Alex Scott](https://scott.co.im)|[security.txt](https://scott.co.im/.well-known/security.txt)|The contact file gives alex@scott.co.im and expires on 2027-11-11. The file covers the site and apps of an individual app developer on the island.<br>[Alex Scott privacy policy](https://scott.co.im/privacy-policy/)|
 |[ConnexOS Solutions](https://www.connexos.com)|[Contact](https://www.connexos.com/about)<br>[security.txt](https://connexos.com/.well-known/security.txt)|The company identifies its Isle of Man registered office and publishes a direct security contact.|
 |[Omega IT](https://omegait.im)|[Contact](https://omegait.im/.well-known/security.txt)|The contact file lists talktous@omegait.im and a telephone number. The terms place the company in Douglas.<br>[Isle of Man operator terms](https://omegait.im/terms)|
 

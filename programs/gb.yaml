@@ -1168,3 +1168,16 @@
   source: https://www.chitchat.gg/terms/
   source_name: Chitchat terms
   comment: The contact file gives security@chitchat.gg and expires on 2030-12-04. Befriendswith Ltd, registered in England, runs the chat service.
+
+- name: Keen Property 1
+  url: https://planningportal.im
+  unit: Planning Portal IoM
+  unit_url: https://planningportal.im
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://planningportal.im/.well-known/security.txt
+  source: https://planningportal.im/about
+  source_name: Planning Portal IoM about page
+  comment: The contact file gives contact@planningportal.im and expires on 2027-12-01. Keen Property 1 Ltd in London runs the independent planning data site for the Isle of Man.

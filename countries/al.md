@@ -2,9 +2,9 @@
 
 [← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-**9 named entries** · 9 active · 0 uncertain · 0 paused
+**10 named entries** · 10 active · 0 uncertain · 0 paused
 
-**Jump to:** [Disclosure policies](#disclosure-policies) (5) · [Contact only](#contact-only) (4) · [Hall of Fame](#hall-of-fame) (2)
+**Jump to:** [Disclosure policies](#disclosure-policies) (5) · [Contact only](#contact-only) (5) · [Hall of Fame](#hall-of-fame) (2)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -32,6 +32,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[AEGNET](https://www.aegnet.al)|[Contact](https://www.aegnet.al/siguria.php)|Section 7 invites vulnerability reports for the operator's services.<br>[Albanian operator and registration number](https://www.aegnet.al/contact-us.php)|
 |[Autoriteti i Mbikeqyrjes Financiare](https://amf.gov.al) - [eSigurime](https://esigurime.amf.gov.al)|[security.txt](https://esigurime.amf.gov.al/.well-known/security.txt)|The contact file publishes amf@amf.gov.al and expires on 2027-11-30.<br>[AMF website](https://amf.gov.al/)|
 |[Host.al](https://host.al)|[security.txt](https://host.al/.well-known/security.txt)|The contact file publishes support@host.al and expires on 2027-11-16.<br>[Host.al about page](https://host.al/en/about-us/)|
+|[Vatra](https://www.vatra.net)|[security.txt](https://vatra-ks.net/.well-known/security.txt)|The contact file gives info@vatra.net and expires on 2027-10-19. Vatra is a branding agency with its head office in Tirana and serves this file on its Kosovo site.<br>[Vatra contact page](https://www.vatra-ks.net/contact/)|
 
 ## Hall of Fame
 

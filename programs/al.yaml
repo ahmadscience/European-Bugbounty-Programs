@@ -104,3 +104,14 @@
   source: https://aitheory.ai/legal/impressum/
   source_name: AiTheory impressum
   comment: The policy offers acknowledgement with consent and states that no paid bounty runs. The joint operators are WBPO LLC in Durrës and WBP Online GmbH in Vienna.
+
+- name: Vatra
+  url: https://www.vatra.net
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://vatra-ks.net/.well-known/security.txt
+  source: https://www.vatra-ks.net/contact/
+  source_name: Vatra contact page
+  comment: The contact file gives info@vatra.net and expires on 2027-10-19. Vatra is a branding agency with its head office in Tirana and serves this file on its Kosovo site.

@@ -2,9 +2,9 @@
 
 [← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-**7 named entries** · 6 active · 1 uncertain · 0 paused
+**14 named entries** · 13 active · 1 uncertain · 0 paused
 
-**Jump to:** [Disclosure policies](#disclosure-policies) (3) · [Contact only](#contact-only) (4)
+**Jump to:** [Disclosure policies](#disclosure-policies) (3) · [Contact only](#contact-only) (11)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -26,9 +26,16 @@ Only a reporting channel is documented, such as a `security.txt`.
 
 |Organization|Reporting|Notes and source|
 |---|---|---|
+|[AutoScan](https://autoscan-ks.com)|[security.txt](https://autoscan-ks.com/.well-known/security.txt)|The contact file gives autoscan.01@gmail.com and expires on 2027-11-23. The registered business near Gjilan offers engine control unit file services.<br>[AutoScan contact page](https://autoscan-ks.com/contact)|
+|[Brickos](https://brickos-ks.com)|[security.txt](https://brickos-ks.com/.well-known/security.txt)|The contact file gives info@brickos-ks.com and expires on 2027-10-27. Brickos sh.p.k. makes clay blocks in Kamenica.<br>[Brickos site](https://brickos-ks.com/)|
 |[ERAM Group](https://www.eram-group.net)|–|The contact directory publishes a dedicated inbox for responsible disclosure.<br>[Security contact](https://www.eram-group.net/contact.html)|
+|[Ewwwolution](https://nacew.com) - [wecan](https://nacew.com)|[security.txt](https://nacew.com/.well-known/security.txt)|The contact file gives hello@nacew.com and expires on 2027-06-30. Ewwwolution L.L.C. runs the digital studio in Gjilan.<br>[wecan contact page](https://nacew.com/contact)|
 |[GovCERT Kosovo](https://govcert.rks-gov.net)|[Contact](https://govcert.rks-gov.net/.well-known/security.txt)|[GovCERT contact and encryption details](https://govcert.rks-gov.net/contact.php)|
 |[Horizon Plus](https://horizonplus.eu)|[security.txt](https://horizonplus.eu/.well-known/security.txt)|The contact file publishes info@horizonplus.eu and a contact page, and expires on 2027-12-25.<br>[Horizon Plus contact page](https://horizonplus.eu/contact/)|
+|[Kosova Post](https://kosovapost.net)|[security.txt](https://kosovapost.net/.well-known/security.txt)|The contact file gives info@kosovapost.net and expires on 2027-06-24. The news agency is based in Pristina.<br>[Kosova Post contact page](https://kosovapost.net/kontakti/)|
+|[LOG Group](https://log-ks.com)|[security.txt](https://log-ks.com/.well-known/security.txt)|The contact file gives info@log-ks.com and expires on 2027-10-26. LOG Group is a freight forwarder with its head office in Pristina.<br>[LOG Group contact page](https://log-ks.com/contact)|
 |[Telekom Slovenije](https://www.telekom.si) - [IPKO](https://www.ipko.com)|[Contact](https://www.ipko.com/en/private/contact-of-the-it-security-officer/)|The Kosovo subsidiary's IT security page asks readers to report discovered vulnerabilities to itsecurity@ipko.com. Telekom Slovenije owns IPKO Telecommunications LLC, based in Pristina.<br>[Telekom Slovenije notice on its IPKO subsidiary](https://www.telekom.si/en/about-us/investor-relations/public-releases/merger-of-the-subsidiary-siol-prishtina-llc-into-the-subsidiary-ipko-telecommunications-llc)|
+|[tre plus](https://treplus.dev)|[security.txt](https://treplus.dev/.well-known/security.txt)|The contact file gives rens@treplus.dev and expires on 2027-10-21. The registered software company is based in Pristina.<br>[tre plus contact page](https://treplus.dev/en/contact)|
+|[Universum International College](https://universum-ks.org)|[security.txt](https://universum-ks.org/.well-known/security.txt)|The contact file gives it-helpdesk@universum-ks.org and expires on 2027-06-07. The private college is based near Pristina.<br>[Universum site](https://universum-ks.org/sq)|
 
 Generated from [`programs/xk.yaml`](../programs/xk.yaml). Do not edit this page by hand.

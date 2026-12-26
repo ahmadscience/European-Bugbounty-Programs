@@ -2,9 +2,9 @@
 
 [← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-**126 named entries** · 122 active · 3 uncertain · 1 paused
+**127 named entries** · 123 active · 3 uncertain · 1 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (28) · [Private bug bounties](#private-bug-bounties) (2) · [Disclosure policies](#disclosure-policies) (63) · [Contact only](#contact-only) (33) · [Hall of Fame](#hall-of-fame) (21)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (28) · [Private bug bounties](#private-bug-bounties) (2) · [Disclosure policies](#disclosure-policies) (63) · [Contact only](#contact-only) (34) · [Hall of Fame](#hall-of-fame) (21)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -145,6 +145,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Form3](https://www.form3.tech)|[security.txt](https://www.form3.tech/.well-known/security.txt)|–|
 |[GSK](https://www.gsk.com)|[security.txt](https://www.gsk.com/.well-known/security.txt)|The security.txt contact is the GSK Speak Up reporting portal.|
 |[Hargreaves Lansdown](https://www.hl.co.uk)|[security.txt](https://www.hl.co.uk/.well-known/security.txt)|The security.txt points to a hosted vulnerability disclosure portal.|
+|[Keen Property 1](https://planningportal.im) - [Planning Portal IoM](https://planningportal.im)|[security.txt](https://planningportal.im/.well-known/security.txt)|The contact file gives contact@planningportal.im and expires on 2027-12-01. Keen Property 1 Ltd in London runs the independent planning data site for the Isle of Man.<br>[Planning Portal IoM about page](https://planningportal.im/about)|
 |[Lancaster University](https://www.lancaster.ac.uk)|[security.txt](https://www.lancaster.ac.uk/.well-known/security.txt)|–|
 |[Lloyd's of London](https://www.lloyds.com)|[security.txt](https://www.lloyds.com/.well-known/security.txt)|–|
 |[Manchester Airports Group](https://www.magairports.com)|[security.txt](https://www.manchesterairport.co.uk/.well-known/security.txt)|Also published on stansted.co.uk.|

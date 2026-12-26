@@ -2,9 +2,9 @@
 
 [← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-**75 named entries** · 71 active · 4 uncertain · 0 paused
+**76 named entries** · 72 active · 4 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (7) · [Private bug bounties](#private-bug-bounties) (3) · [Disclosure policies](#disclosure-policies) (27) · [Contact only](#contact-only) (38) · [Hall of Fame](#hall-of-fame) (9)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (7) · [Private bug bounties](#private-bug-bounties) (3) · [Disclosure policies](#disclosure-policies) (28) · [Contact only](#contact-only) (38) · [Hall of Fame](#hall-of-fame) (10)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -60,6 +60,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Infineon Technologies](https://www.infineon.com)|[Policy](https://www.infineon.com/quality/security/psirt)<br>[security.txt](https://www.infineon.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|Public recognition is opt-in for validated reports about internet-facing IT systems.<br>[Infineon Security Wall of Fame](https://www.infineon.com/about/company/cybersecurity/wall-of-fame)|
 |[Mercedes-Benz](https://www.mercedes-benz.com)|[Policy](https://www.mercedes-benz.com/en/whitehat/)<br>[security.txt](https://mercedes-benz.com/.well-known/security.txt)|–|The vulnerability reporting programme covers Mercedes-Benz products and services; no reward is listed.|
 |[NDR](https://www.ndr.de)|[Policy](https://www.ndr.de/vulnerability-disclosure-policy)<br>[security.txt](https://www.ndr.de/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The policy covers MDR, Tagesschau, Sportschau and other ARD domains; it offers no payment, only an appreciation list.|
+|[Nema](https://nema.im)|[Policy](https://nema.im/security)<br>[security.txt](https://nema.im/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The contact file gives support@nema.im and expires on 2027-11-06. A registered sole proprietor in Cologne makes the AI products. The policy offers safe harbour and optional credit.<br>[Nema imprint](https://nema.im/legal/imprint)|
 |[Net at Work](https://www.netatwork.de) - [NoSpamProxy](https://www.nospamproxy.de)|[Policy](https://www.nospamproxy.de/en/cybersecurity-product-security-incident-response-team-psirt/)<br>[security.txt](https://nospamproxy.de/.well-known/security.txt)|–|NoSpamProxy is the email security product of Net at Work in Paderborn; the PSIRT accepts reports at psirt@nospamproxy.com.|
 |[Siemens](https://www.siemens.com)|[Policy](https://cert-portal.siemens.com/vulnerability-handling-and-disclosure-process/)<br>[security.txt](https://www.siemens.com/.well-known/security.txt)|–|–|
 |[STIHL](https://www.stihl.com)|[YesWeHack](https://vdp.stihl.com/p/Policy)<br>[security.txt](https://www.stihl.com/.well-known/security.txt)|–|The VDP portal is hosted by YesWeHack and the contact file gives security@stihl.com.|
@@ -125,6 +126,7 @@ These programs may credit researchers publicly. Terms vary.
 - [Heise](https://heise.de/-7513540)
 - [Infineon Technologies](https://www.infineon.com/quality/security/psirt)
 - [NDR](https://www.ndr.de/vulnerability-disclosure-policy)
+- [Nema](https://nema.im/security)
 - [toom Baumarkt](https://yeswehack.com/programs/toom-baumarkt-gmbh-bug-bounty-program)
 
 Generated from [`programs/de.yaml`](../programs/de.yaml). Do not edit this page by hand.
