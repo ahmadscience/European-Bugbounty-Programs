@@ -429,3 +429,5 @@ The blocked and unreachable domains stay unchecked. Each entry cites the page th
 **Security teams.** TF-CSIRT and FIRST list AzScienceCERT, CERT.AZ, CERT.GOV.AZ, Cyberpoint CERT, FinCERT.AZ, the AzInTelecom transport team and Azercell's TelcoCERT.az for Azerbaijan, a joint team for Jersey and Guernsey, and none for Gibraltar. No public vulnerability intake was found on the CERT.AZ, CERT.GOV.AZ, Cyberpoint or AzInTelecom homepages. FinCERT.AZ and AzScienceCERT were unreachable.
 
 **Recheck soon.** STP (security@stp.az) and French Community Agency (security@fca.gg) have valid files that expire on 2026-12-31 and were not added. Paralov's and Azercosmos's files expire on 2027-01-01. AzInTelecom, CERT.GOV.AZ and both Gibraltar registers need an ordinary browser.
+
+- Link check: a full local check of 4,127 URLs found 3,820 ok, 304 blocked and 3 dead, all belonging to Ticked. None of the new entries' URLs was blocked or dead.
