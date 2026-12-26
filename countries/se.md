@@ -2,9 +2,9 @@
 
 [← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-**73 named entries** · 66 active · 7 uncertain · 0 paused
+**74 named entries** · 67 active · 7 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (11) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (22) · [Contact only](#contact-only) (39) · [Hall of Fame](#hall-of-fame) (7)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (11) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (23) · [Contact only](#contact-only) (39) · [Hall of Fame](#hall-of-fame) (8)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -45,6 +45,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[BankID](https://www.bankid.com)|[Policy](https://www.bankid.com/en/disclosure)<br>[security.txt](https://www.bankid.com/.well-known/security.txt)|–|Swedish BankID. The policy page is rendered client-side.|
 |[Canon](https://global.canon) - [Axis Communications](https://www.axis.com)|[Policy](https://help.axis.com/en-us/axis-vulnerability-management-policy)<br>[security.txt](https://www.axis.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|–|
 |[curl](https://curl.se)|[HackerOne](https://hackerone.com/curl)<br>[security.txt](https://curl.se/.well-known/security.txt)|–|Open-source project led from Sweden. The project states it offers no bug bounty.<br>[curl](https://curl.se/dev/vuln-disclosure.html)|
+|[eclean Labs](https://eclean.gg)|[Policy](https://eclean.gg/legal/security/)<br>[security.txt](https://eclean.gg/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The contact file gives security@eclean.gg and expires on 2028-10-01. eclean Labs AB in Skellefteå makes a Windows cleaning app. Its policy offers safe harbour and optional credit.<br>[eclean imprint](https://eclean.gg/legal/impressum/)|
 |[Einride](https://www.einride.tech)|[Policy](https://www.einride.tech/security/vulnerability-disclosure-policy)|–|–|
 |[Essity](https://www.essity.com)|[HackerOne](https://hackerone.com/essity)|–|–|
 |[Evolution](https://www.evolution.com)|[Policy](https://www.evolution.com/legal/vdp-policy)<br>[security.txt](https://www.evolution.com/.well-known/security.txt)|–|The policy has a Rewards section whose terms could not be read.|
@@ -118,6 +119,7 @@ These programs may credit researchers publicly. Terms vary.
 - [ATG](https://yeswehack.com/programs/atg-public-bug-bounty-program)
 - [BookBeat](https://yeswehack.com/programs/bookbeat)
 - [Canon / Axis Communications](https://help.axis.com/en-us/axis-vulnerability-management-policy)
+- [eclean Labs](https://eclean.gg/legal/security/)
 - [Mullvad VPN](https://mullvad.net/en/help/how-report-bug-or-vulnerability/)
 - [Spotify](https://hackerone.com/spotify)
 - [Telenor / Telenor Sweden](https://yeswehack.com/programs/telenor-sweden-public-bug-bounty-program)

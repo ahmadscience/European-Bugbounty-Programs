@@ -1000,3 +1000,15 @@
   rewards: []
   comment: The Norwegian policy provides a reporting address, and the privacy notice identifies Gadder AS in
     Kristiansand.
+
+- name: Paralov
+  url: https://paralov.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://paralov.com/security-policy
+  rewards: [hall-of-fame]
+  security_txt: https://paralov.com/.well-known/security.txt
+  source: https://studs.gg/terms-of-service
+  source_name: Studs terms of service
+  comment: The contact file gives security@paralov.com and expires on 2027-01-01. Paralov AS runs Studs, the game maker. Its policy offers safe harbour and optional credit.

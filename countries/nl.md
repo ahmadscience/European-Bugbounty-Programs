@@ -2,9 +2,9 @@
 
 [← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-**127 named entries** · 122 active · 5 uncertain · 0 paused
+**129 named entries** · 124 active · 5 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (19) · [Private bug bounties](#private-bug-bounties) (4) · [Disclosure policies](#disclosure-policies) (87) · [Contact only](#contact-only) (17) · [Hall of Fame](#hall-of-fame) (30)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (19) · [Private bug bounties](#private-bug-bounties) (4) · [Disclosure policies](#disclosure-policies) (87) · [Contact only](#contact-only) (19) · [Hall of Fame](#hall-of-fame) (30)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -157,7 +157,9 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Maastricht University](https://www.maastrichtuniversity.nl)|[security.txt](https://www.maastrichtuniversity.nl/.well-known/security.txt)|–|
 |[Nictiz](https://www.nictiz.nl)|[security.txt](https://www.nictiz.nl/.well-known/security.txt)|–|
 |[NLnet Foundation](https://nlnet.nl)|[security.txt](https://www.nlnet.nl/.well-known/security.txt)|–|
+|[Qreate](https://qreate.gg)|[security.txt](https://qreate.gg/.well-known/security.txt)|The contact file gives security@qreate.gg and expires on 2027-11-10. An individual operator in the Netherlands runs the Discord bot.<br>[Qreate privacy policy](https://qreate.gg/legal/privacy)|
 |[RET](https://www.ret.nl)|[security.txt](https://www.ret.nl/.well-known/security.txt)|Rotterdam public transport operator.|
+|[Simulator Corporate](https://liquidfc.gg) - [Liquid FC](https://liquidfc.gg)|[security.txt](https://liquidfc.gg/.well-known/security.txt)|The contact file gives info@teamliquid.com and expires on 2027-04-15. The mailbox belongs to Team Liquid. Simulator Corporate B.V. in Alkmaar runs the academy site.<br>[Liquid FC privacy policy](https://liquidfc.gg/privacy-policy)|
 |[Stedin](https://www.stedin.net)|[security.txt](https://www.stedin.net/.well-known/security.txt)|–|
 |[Sunweb Group](https://www.sunweb.nl)|[security.txt](https://www.sunweb.nl/.well-known/security.txt)|–|
 |[TenneT](https://www.tennet.eu)|[security.txt](https://www.tennet.eu/.well-known/security.txt)|–|

@@ -2,9 +2,9 @@
 
 [← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-**101 named entries** · 88 active · 12 uncertain · 1 paused
+**102 named entries** · 89 active · 12 uncertain · 1 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (9) · [Private bug bounties](#private-bug-bounties) (13) · [Disclosure policies](#disclosure-policies) (61) · [Contact only](#contact-only) (18) · [Hall of Fame](#hall-of-fame) (22)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (9) · [Private bug bounties](#private-bug-bounties) (13) · [Disclosure policies](#disclosure-policies) (62) · [Contact only](#contact-only) (18) · [Hall of Fame](#hall-of-fame) (23)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -86,6 +86,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Norsk Hydro](https://www.hydro.com)|[HackerOne](https://hackerone.com/norskhydroasa)|<span title="Hall of Fame">🏆</span>|–|
 |[NRK](https://nrk.no)|[Policy](https://info.nrk.no/responsible-disclosure-policy/)<br>[security.txt](https://nrk.no/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|–|
 |[Oslo kommune](https://www.oslo.kommune.no)|[Policy](https://www.oslo.kommune.no/security-policy/)<br>[security.txt](https://www.oslo.kommune.no/.well-known/security.txt)|–|–|
+|[Paralov](https://paralov.com)|[Policy](https://paralov.com/security-policy)<br>[security.txt](https://paralov.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The contact file gives security@paralov.com and expires on 2027-01-01. Paralov AS runs Studs, the game maker. Its policy offers safe harbour and optional credit.<br>[Studs terms of service](https://studs.gg/terms-of-service)|
 |[Postkodelotteriet](https://www.postkodelotteriet.no)|[Intigriti](https://app.intigriti.com/programs/postcodelotterygroup/postcodelotterygroupvdp/detail)|–|Report through the group program. No cash reward.<br>[Postkodelotteriet](https://www.postkodelotteriet.no/ovrigt/responsible-disclosure.html)|
 |[PostNord](https://www.postnord.com)|[YesWeHack](https://vdp.postnord.com/)<br>[security.txt](https://www.postnord.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|–|
 |[Preppio](https://www.preppio.com)|[Policy](https://www.preppio.com/vulnerability-disclosure-program)|–|Rewards are discretionary.|
@@ -157,6 +158,7 @@ These programs may credit researchers publicly. Terms vary.
 - [Norsk Helsenett / Helsenorge](https://www.nhn.no/.well-known/vulnerability-disclosure.html)
 - [Norsk Hydro](https://hackerone.com/norskhydroasa)
 - [NRK](https://info.nrk.no/responsible-disclosure-policy/)
+- [Paralov](https://paralov.com/security-policy)
 - [PostNord](https://vdp.postnord.com/)
 - [Promon](https://trust.promon.io/)
 - [reMarkable](https://support.remarkable.com/s/article/Vulnerability-Disclosure-Policy)

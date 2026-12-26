@@ -2,9 +2,9 @@
 
 [← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-**20 named entries** · 16 active · 3 uncertain · 1 paused
+**21 named entries** · 17 active · 3 uncertain · 1 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (5) · [Private bug bounties](#private-bug-bounties) (3) · [Disclosure policies](#disclosure-policies) (9) · [Contact only](#contact-only) (3) · [Hall of Fame](#hall-of-fame) (1)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (5) · [Private bug bounties](#private-bug-bounties) (3) · [Disclosure policies](#disclosure-policies) (9) · [Contact only](#contact-only) (4) · [Hall of Fame](#hall-of-fame) (1)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -55,6 +55,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |Organization|Reporting|Notes and source|
 |---|---|---|
 |[Amadeus](https://amadeus.com)|[security.txt](https://amadeus.com/.well-known/security.txt)|security.txt points to a VDP portal at vdp.amadeus.com, which blocked automated access on check.|
+|[Delegas Labs](https://cassette.gg) - [Cassette](https://cassette.gg)|[security.txt](https://cassette.gg/.well-known/security.txt)|The contact file gives info@delegas.com and expires on 2027-10-30. Delegas Labs S.L. in Madrid runs the browser game store.<br>[Cassette legal notice](https://cassette.gg/legal)|
 |[Delivery Hero](https://www.deliveryhero.com) - [Glovo](https://glovoapp.com)|–|Glovo's security.txt lists a security contact and refers to Delivery Hero's group disclosure policy. It has no Expires field.<br>[security.txt](https://glovoapp.com/.well-known/security.txt)|
 |[PcComponentes](https://www.pccomponentes.com)|[security.txt](https://www.pccomponentes.com/.well-known/security.txt)|–|
 

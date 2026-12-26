@@ -68,3 +68,82 @@
   source: https://chimerascope.com/en/imprint
   source_name: Imprint with Gibraltar operator details
   comment: The policy accepts reports through a secure form and coordinates disclosure. It acknowledges researchers on its security advisories page and states that it does not run a paid bounty.
+
+- name: Asymmetric Intelligence
+  url: https://a-i.gi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://a-i.gi/.well-known/security.txt
+  source: https://a-i.gi/legal/
+  source_name: Asymmetric Intelligence legal page
+  comment: The contact file gives a contact page and expires on 2027-10-22. Asymmetric Intelligence Limited is registered in Gibraltar and serves the same contact on its regulatory monitor sites.
+
+- name: Ramparts
+  url: https://ramparts.gi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ramparts.gi/.well-known/security.txt
+  source: https://ramparts.gi/contact/
+  source_name: Ramparts contact page
+  comment: The contact file gives security@a-i.gi and expires on 2027-11-17. The mailbox belongs to Asymmetric Intelligence at the same address and the file also gives the firm’s own contact page. Ramparts is a law firm in Gibraltar.
+
+- name: Resilience Group
+  url: https://www.resilience.gi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.resilience.gi/.well-known/security.txt
+  source: https://www.resilience.gi/contact/
+  source_name: Resilience Group contact page
+  comment: The contact file gives security@a-i.gi and expires on 2027-11-15. The mailbox belongs to Asymmetric Intelligence at the same address. Resilience Group is a fiduciary and fund administrator in Gibraltar.
+
+- name: Specifix
+  url: https://specifix.gi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://specifix.gi/.well-known/security.txt
+  source: https://specifix.gi/.well-known/rfc2350.txt
+  source_name: Specifix RFC 2350 document
+  comment: The contact file gives cert@specifix.gi and expires on 2027-12-31. Specifix Limited is an IT services company in Gibraltar.
+
+- name: Government of Gibraltar
+  url: https://residency.gov.gi
+  unit: Residency in Gibraltar
+  unit_url: https://residency.gov.gi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://residency.gov.gi/.well-known/security.txt
+  source: https://residency.gov.gi/residency/privacy/
+  source_name: Residency site privacy policy
+  comment: The contact file gives pressoffice@gibraltar.gov.gi and expires on 2027-08-03. The file on the government’s residency site gives the press office.
+
+- name: Casino.gi Group
+  url: https://casino.gi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://casino.gi/.well-known/security.txt
+  source: https://casino.gi/contact
+  source_name: Casino.gi contact page
+  comment: The contact file gives info@casino.gi and expires on 2027-11-01. The iGaming news publisher is based in Gibraltar.
+
+- name: Stronghold Security
+  url: https://strongholdsecurity.gi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://strongholdsecurity.gi/.well-known/security.txt
+  source: https://strongholdsecurity.gi/privacy
+  source_name: Stronghold privacy policy
+  comment: The contact file gives abuse@strongholdsecurity.gi and expires on 2027-12-01. The one-time secret service names Gibraltar law and the Gibraltar regulator. No registered company is named.

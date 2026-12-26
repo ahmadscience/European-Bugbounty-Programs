@@ -2,9 +2,9 @@
 
 [← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-**73 named entries** · 69 active · 4 uncertain · 0 paused
+**75 named entries** · 71 active · 4 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (7) · [Private bug bounties](#private-bug-bounties) (3) · [Disclosure policies](#disclosure-policies) (27) · [Contact only](#contact-only) (36) · [Hall of Fame](#hall-of-fame) (9)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (7) · [Private bug bounties](#private-bug-bounties) (3) · [Disclosure policies](#disclosure-policies) (27) · [Contact only](#contact-only) (38) · [Hall of Fame](#hall-of-fame) (9)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -77,7 +77,9 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[About You](https://aboutyou.com)|[security.txt](https://aboutyou.com/.well-known/security.txt)|The contact file gives security@aboutyou.com.|
 |[Allianz](https://www.allianz.com)|[security.txt](https://www.allianz.com/security.txt)|The contact file gives security@allianz.com; the disclosure policy page blocks automated checks.|
 |[Axel Springer](https://www.axelspringer.com)|[security.txt](https://www.axelspringer.com/.well-known/security.txt)|The contact file gives security-incident@axelspringer.de.|
+|[BlueBottle](https://bluebottle.gg)|[security.txt](https://bluebottle.gg/.well-known/security.txt)|The contact file gives contact@bluebottle.gg and expires on 2027-08-08. BlueBottle GmbH is a studio in Bruckmühl.<br>[BlueBottle site](https://bluebottle.gg/)|
 |[Continental](https://www.continental.com)|[security.txt](https://www.continental.com/.well-known/security.txt)|The contact file gives csirt@continental.com.|
+|[CS Tech](https://keys.gg) - [Keys.gg](https://keys.gg)|[security.txt](https://keys.gg/.well-known/security.txt)|The contact file gives security@keys.gg and expires on 2034-01-01. CS Tech GmbH in Monheim am Rhein runs the game price comparison site.<br>[Keys.gg imprint](https://keys.gg/imprint)|
 |[CTS Eventim](https://www.eventim.de)|[security.txt](https://eventim.de/.well-known/security.txt)|The contact file gives itsecurity@eventim.de.|
 |[Deutsche Bahn](https://www.deutschebahn.com)|[security.txt](https://www.deutschebahn.com/.well-known/security.txt)|The contact file gives security-issues@deutschebahn.com.|
 |[DEUTZ](https://www.deutz.com)|[security.txt](https://www.deutz.com/.well-known/security.txt)|The contact file gives cra-security@deutz.com and it-security@deutz.com.|

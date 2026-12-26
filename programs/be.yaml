@@ -771,3 +771,16 @@
   rewards: []
   source: https://www.daikin.rs/sr_rs/vulnerability-reporting-and-disclosure-policy.html
   source_name: Serbian version of the group policy
+
+- name: Quare
+  url: https://maki.gg
+  unit: Maki
+  unit_url: https://maki.gg
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://maki.gg/.well-known/security.txt
+  source: https://maki.gg/contact
+  source_name: Maki contact page
+  comment: The contact file gives a contact page and expires on 2099-12-31. Quare CommV in Gentbrugge runs the Discord bot.

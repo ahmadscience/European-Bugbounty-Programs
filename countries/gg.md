@@ -2,9 +2,9 @@
 
 [← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-**6 named entries** · 6 active · 0 uncertain · 0 paused
+**7 named entries** · 7 active · 0 uncertain · 0 paused
 
-**Jump to:** [Disclosure policies](#disclosure-policies) (5) · [Contact only](#contact-only) (1)
+**Jump to:** [Disclosure policies](#disclosure-policies) (5) · [Contact only](#contact-only) (2)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -28,6 +28,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 
 |Organization|Reporting|Notes and source|
 |---|---|---|
+|[Employment and Equal Opportunities Service](https://eeos.gg)|[security.txt](https://eeos.gg/.well-known/security.txt)|The contact file gives hello@buzz.gg and expires on 2027-11-11. The mailbox belongs to Buzz, a Guernsey web agency. The service advises on employment and discrimination law from St Peter Port.<br>[EEOS about page](https://eeos.gg/about-us)|
 |[Guernsey Financial Services Commission](https://gfsc.gg)|[Contact](https://gfsc.gg/.well-known/security.txt)|–|
 
 Generated from [`programs/gg.yaml`](../programs/gg.yaml). Do not edit this page by hand.

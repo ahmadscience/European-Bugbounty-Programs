@@ -2,9 +2,9 @@
 
 [← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-**82 named entries** · 67 active · 8 uncertain · 7 paused
+**83 named entries** · 68 active · 8 uncertain · 7 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (37) · [Private bug bounties](#private-bug-bounties) (5) · [Disclosure policies](#disclosure-policies) (36) · [Contact only](#contact-only) (4) · [Hall of Fame](#hall-of-fame) (3)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (37) · [Private bug bounties](#private-bug-bounties) (5) · [Disclosure policies](#disclosure-policies) (36) · [Contact only](#contact-only) (5) · [Hall of Fame](#hall-of-fame) (3)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -118,6 +118,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Isabel Group](https://www.isabel.eu)|[security.txt](https://www.isabel.eu/.well-known/security.txt)|The security.txt has no Expires field.|
 |[itsme](https://www.itsme-id.com)|[security.txt](https://www.itsme-id.com/.well-known/security.txt)|Belgian Mobile ID. The security.txt has no Expires field.|
 |[Lufthansa Group](https://www.lufthansagroup.com) - [Brussels Airlines](https://www.brusselsairlines.com)|[security.txt](https://www.brusselsairlines.com/.well-known/security.txt)|The security.txt refers to the Lufthansa Group cybersecurity policy.|
+|[Quare](https://maki.gg) - [Maki](https://maki.gg)|[security.txt](https://maki.gg/.well-known/security.txt)|The contact file gives a contact page and expires on 2099-12-31. Quare CommV in Gentbrugge runs the Discord bot.<br>[Maki contact page](https://maki.gg/contact)|
 |[Roularta Media Group](https://www.roularta.be) <span title="Uncertain status">⚠️</span>|–|The security.txt expired in July 2024.<br>[Expired security.txt](https://www.roularta.com/.well-known/security.txt)|
 
 ## Hall of Fame

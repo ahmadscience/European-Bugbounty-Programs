@@ -194,3 +194,16 @@
   rewards: []
   comment: The invoice software publishes a security reporting address. The legal notice identifies its operator
     in Granada.
+
+- name: Delegas Labs
+  url: https://cassette.gg
+  unit: Cassette
+  unit_url: https://cassette.gg
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://cassette.gg/.well-known/security.txt
+  source: https://cassette.gg/legal
+  source_name: Cassette legal notice
+  comment: The contact file gives info@delegas.com and expires on 2027-10-30. Delegas Labs S.L. in Madrid runs the browser game store.
