@@ -42,3 +42,5 @@ These programs may credit researchers publicly. Terms vary.
 - [Helix Technologies / VibeSafe](https://vibesafe.net/security)
 
 Generated from [`programs/je.yaml`](../programs/je.yaml). Do not edit this page by hand.
+
+**Credit is required if you share this page or its data:** name [Ahmad](https://ahmad.science/) as the author, link to https://ahmad.science/ and to [this repository](https://github.com/ahmadscience/European-Bugbounty-Programs), and name the license, [CC BY 4.0](../LICENSE). [Full terms](../README.md#credit-is-required)

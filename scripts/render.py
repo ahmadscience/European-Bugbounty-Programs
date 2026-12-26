@@ -349,6 +349,12 @@ def letter(p):
     return first.upper() if "a" <= first <= "z" else "0-9 and other"
 
 
+CREDIT = ("**Credit is required if you share this page or its data:** name [Ahmad](https://ahmad.science/) as the author, "
+          "link to https://ahmad.science/ and to [this repository]"
+          "(https://github.com/ahmadscience/European-Bugbounty-Programs), and name the license, "
+          "[CC BY 4.0](../LICENSE). [Full terms](../README.md#credit-is-required)")
+
+
 def render_all(programs):
     """One page with every named entry, so that a single page search finds any organization."""
     named = [p for p in programs if p["visibility"] != "undisclosed"]
@@ -381,6 +387,7 @@ def render_all(programs):
                                 "|" + "---|" * len(columns), *rows]))
     parts.append("Generated from [`programs/`](../programs). Do not edit this page by hand. Neither this list nor a "
                  "`security.txt` grants permission to test.")
+    parts.append(CREDIT)
     return "\n\n".join(parts) + "\n"
 
 
@@ -425,6 +432,7 @@ def render_country(code, programs):
             f"- {link(p['name'] + (' / ' + p['unit'] if 'unit' in p else ''), p.get('program_url') or p.get('security_txt') or p['url'])}"
             for p in hof))
     parts.append(f"Generated from [`programs/{code}.yaml`](../programs/{code}.yaml). Do not edit this page by hand.")
+    parts.append(CREDIT)
     return "\n\n".join(parts) + "\n"
 
 

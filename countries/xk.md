@@ -39,3 +39,5 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Universum International College](https://universum-ks.org)|[security.txt](https://universum-ks.org/.well-known/security.txt)|The contact file gives it-helpdesk@universum-ks.org and expires on 2027-06-07. The private college is based near Pristina.<br>[Universum site](https://universum-ks.org/sq)|
 
 Generated from [`programs/xk.yaml`](../programs/xk.yaml). Do not edit this page by hand.
+
+**Credit is required if you share this page or its data:** name [Ahmad](https://ahmad.science/) as the author, link to https://ahmad.science/ and to [this repository](https://github.com/ahmadscience/European-Bugbounty-Programs), and name the license, [CC BY 4.0](../LICENSE). [Full terms](../README.md#credit-is-required)

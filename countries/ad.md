@@ -34,3 +34,5 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Becser Assegurances](https://becser.ad) <span title="Uncertain status">⚠️</span>|[security.txt](https://becser.ad/.well-known/security.txt)|The listed contact file expired on 2026-10-26 and published sistemes@seidor.ad. No current reporting route was verified.<br>[Becser Assegurances website](https://becser.ad)|
 
 Generated from [`programs/ad.yaml`](../programs/ad.yaml). Do not edit this page by hand.
+
+**Credit is required if you share this page or its data:** name [Ahmad](https://ahmad.science/) as the author, link to https://ahmad.science/ and to [this repository](https://github.com/ahmadscience/European-Bugbounty-Programs), and name the license, [CC BY 4.0](../LICENSE). [Full terms](../README.md#credit-is-required)

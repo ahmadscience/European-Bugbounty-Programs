@@ -49,3 +49,5 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Telecom Liechtenstein](https://www.fl1.li) - FL1|[security.txt](https://fl1.li/.well-known/security.txt)|The contact file publishes security@telecom.li and expires on 2030-12-31.<br>[FL1 imprint](https://www.fl1.li/rechtliches/impressum/)|
 
 Generated from [`programs/li.yaml`](../programs/li.yaml). Do not edit this page by hand.
+
+**Credit is required if you share this page or its data:** name [Ahmad](https://ahmad.science/) as the author, link to https://ahmad.science/ and to [this repository](https://github.com/ahmadscience/European-Bugbounty-Programs), and name the license, [CC BY 4.0](../LICENSE). [Full terms](../README.md#credit-is-required)
