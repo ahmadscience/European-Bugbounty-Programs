@@ -431,3 +431,34 @@ The blocked and unreachable domains stay unchecked. Each entry cites the page th
 **Recheck soon.** STP (security@stp.az) and French Community Agency (security@fca.gg) have valid files that expire on 2026-12-31 and were not added. Paralov's and Azercosmos's files expire on 2027-01-01. AzInTelecom, CERT.GOV.AZ and both Gibraltar registers need an ordinary browser.
 
 - Link check: a full local check of 4,127 URLs found 3,820 ok, 304 blocked and 3 dead, all belonging to Ticked. None of the new entries' URLs was blocked or dead.
+
+## Host-inventory pass · Belarus, Kosovo and the Isle of Man · 2026-12-26
+
+Same method, starting from every host that CC-MAIN-2026-51 holds under .by and .im. Kosovo has no country domain. Its list came from the October to December 2026 Common Crawl web graph: domains whose name contains Kosovo, a Kosovan city or an ending such as -ks, plus the sites on the [STIKK member pages](https://stikk.org/en/members/) and a hand-picked set of banks, media and utilities. For the Isle of Man, 209 more domains were asked by name: gaming, finance, telecoms and public bodies. Domains that timed out on the first pass were asked again more slowly.
+
+| List | Domains asked | Contact file | HTTP 403 or 429 | Timeout, connection or TLS failure |
+|---|---|---|---|---|
+| .by | 41,680 | 135 | 2,146 | 4,432 |
+| .im | 4,459 | 86 | 299 | 705 |
+| Kosovo | 4,403 | 27 | 166 | 1,868 |
+
+The blocked and unreachable domains stay unchecked. Many unreachable names on the Kosovo list may no longer exist, because the web graph keeps names that other sites still link to.
+
+- Belarus: 32 entries. Two publish reporting rules: [Defiant](https://defiant.by/security/policy), with safe harbour and an acknowledgements page, and [BelFarmManager](https://belfarmmanager.by/security). The others are contact files. Most operators were matched to the company name and tax number that Belarusian sites publish. Energy Retail serves files on at least nine shops and is listed once.
+- Kosovo: seven contact-only entries: AutoScan, Brickos, LOG Group, Kosova Post, tre plus, wecan and Universum International College.
+- Isle of Man: one entry, [Alex Scott](https://scott.co.im/privacy-policy/), an app developer on the island. Nearly all other .im contact files belong to foreign gambling sites, a link shortener or private individuals.
+- Filed under other countries: [Nema's policy](https://nema.im/security) in Germany, [Planning Portal IoM](https://planningportal.im/about) in the United Kingdom, [GenTwo](https://gentwo.com/) in Switzerland, [Musicians Without Borders](https://www.musicianswithoutborders.org/contact/) in the Netherlands and [Vatra](https://www.vatra-ks.net/contact/) in Albania, whose Kosovo site gives a head office in Tirana.
+
+**Rejected**
+
+- No operator or location established: [Klar's security page](https://klar.im/security) accepts reports and offers credit but names only its developer. [Aegis](https://aegis.im/security) accepts reports and names two companies without a country. [Evolution CMS](https://evo.im/bugs-security.html) is a community project. Also dev.by, PurpleLabs, MeTravel, Web/Brand, Web/Admin, Zagranica.by, ZORNA and Digital Passport in Belarus. dev.by's file gives security@devby.io, so recheck its legal notice.
+- Not checked further: Thunderpick's [bug bounty page](https://thunderpick.io/bug-bounty) returned HTTP 403, and SharkScope's site timed out in the browser.
+- Operators outside Europe: Accountable (Circo, Inc.) and Reverie in the United States, Fibonacci Impact in the United Arab Emirates, Broadcast in South Korea and OASIS in Canada.
+- Another party's file: the parts platform abcp.online on 13 .by car parts shops, Webador, site.pro, Bitly, Moodle, Volt Europa, mijndomein.nl, and the Henkel, Roche, Daikin, Ozon, Yandex, Dr.Web, Bitrix24, Dodo and VINCI group files. Isle of Man Bank uses NatWest's programme.
+- Host-generated files that expire at midnight one month ahead: 18 .by sites and six .im sites, including Byron's restaurant in Port Erin.
+- A named employee's mailbox only: Kliffort Group in Belarus and Sigma VIG's Kosovo branch.
+- Expired or without Expires: Volt Kosovo, BDO Kosovo, Toyota Kosovo, byweb.by, fcfortuna.by and mygadjet.by.
+
+**Security teams.** TF-CSIRT and FIRST list eight teams in Belarus and Kosovo and none on the Isle of Man. GovCERT Kosovo and UBT CERT are already in the directory. CERT.BY publishes incident reporting only, as earlier passes found, and the [KOS-CERT](https://kos-cert.org/) front page carries alerts but no vulnerability intake; neither serves a contact file. BC-CERT.BY and ICT Academy CERT could not be reached. The Kosovo Police and Kosovo Security Force teams have no website in either list.
+
+**Recheck soon.** Augustovo-Company's file expires on 2026-12-31 and Baltinstrument's on 2027-01-01, so neither was added. Strike.by's listed file expires on 2027-01-01.

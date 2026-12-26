@@ -79,3 +79,14 @@
   source_name: Isle of Man operator terms
   rewards: []
   comment: The contact file lists talktous@omegait.im and a telephone number. The terms place the company in Douglas.
+
+- name: Alex Scott
+  url: https://scott.co.im
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://scott.co.im/.well-known/security.txt
+  source: https://scott.co.im/privacy-policy/
+  source_name: Alex Scott privacy policy
+  comment: The contact file gives alex@scott.co.im and expires on 2027-11-11. The file covers the site and apps of an individual app developer on the island.

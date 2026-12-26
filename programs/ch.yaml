@@ -1223,3 +1223,14 @@
   source: https://dc.gg/terms
   source_name: DC.GG terms
   comment: The contact file gives contact@dc.gg and expires on 2027-09-01. Cilooth in Geneva runs the Discord link service.
+
+- name: GenTwo
+  url: https://gentwo.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://gentwo.com/.well-known/security.txt
+  source: https://gentwo.com/
+  source_name: GenTwo site
+  comment: The contact file gives security@gentwo.com and expires on 2027-12-31. GenTwo in Zurich runs a platform for investment products.

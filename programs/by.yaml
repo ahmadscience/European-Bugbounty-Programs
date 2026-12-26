@@ -77,3 +77,380 @@
   source: https://strike.by/contacts/
   source_name: Contact page with Minsk address
   comment: The contact file publishes info@strike.by and expires on 2027-01-01. The contact page gives an address in Minsk.
+
+- name: Defiant
+  url: https://defiant.by
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://defiant.by/security/policy
+  rewards: [hall-of-fame]
+  security_txt: https://defiant.by/.well-known/security.txt
+  source: https://defiant.by/ru
+  source_name: Defiant site
+  comment: The contact file gives security@defiant.by and expires on 2027-05-04. Defiant LLC in Brest builds CRM systems. Its policy offers safe harbour and an acknowledgements page.
+
+- name: SoftUnique Plus
+  url: https://smsp.by
+  unit: SMSp.by
+  unit_url: https://smsp.by
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://smsp.by/.well-known/security.txt
+  source: https://smsp.by/
+  source_name: SMSp.by site
+  comment: The contact file gives info@smsp.by and expires on 2030-01-01. The registered company in Minsk runs the bulk messaging service.
+
+- name: Metro Club
+  url: https://metroclub.by
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://metroclub.by/.well-known/security.txt
+  source: https://metroclub.by/rekvizity
+  source_name: Metro Club company details
+  comment: The contact file gives info@metroclub.by and expires on 2027-07-01. Metro Club LLC runs a bowling club in Grodno.
+
+- name: Energy Retail
+  url: https://motoland-shop.by
+  unit: MotoLand
+  unit_url: https://motoland-shop.by
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://motoland-shop.by/.well-known/security.txt
+  source: https://motoland-shop.by/kontakty
+  source_name: MotoLand contact page
+  comment: The contact file gives info@motoland-shop.by and expires on 2027-11-01. Energy Retail LLC in Minsk also serves its own contact files on its other motorcycle shops, such as enduromoto.by, regulmotoshop.by and qmctrader.by.
+
+- name: Umitkom
+  url: https://umitkom.by
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://umitkom.by/.well-known/security.txt
+  source: https://umitkom.by/
+  source_name: Umitkom site
+  comment: The contact file gives umitkom@mail.ru and expires on 2027-12-31. Umitkom LLC in Minsk distributes cosmetics and supplements.
+
+- name: TimBarley
+  url: https://giraf.by
+  unit: Giraf.by
+  unit_url: https://giraf.by
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://giraf.by/.well-known/security.txt
+  source: https://giraf.by/kontakty/
+  source_name: Giraf.by contact page
+  comment: The contact file gives post@giraf.by and expires on 2027-12-31. The registered company in Orsha runs the home furnishing shop.
+
+- name: Stellar Trading
+  url: https://encarrus.by
+  unit: EncarRus
+  unit_url: https://encarrus.by
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://encarrus.by/security.txt
+  source: https://encarrus.by/about/
+  source_name: EncarRus company page
+  comment: The contact file gives info@encarrus.ru and expires on 2027-05-15. The registered company in Minsk imports cars from Korea.
+
+- name: Groomers.by
+  url: https://groomers.by
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://groomers.by/.well-known/security.txt
+  source: https://groomers.by/
+  source_name: Groomers.by site
+  comment: The contact file gives info@groomers.by and expires on 2027-12-31. A registered seller in Minsk runs the pet grooming shop.
+
+- name: Global Age
+  url: https://gezatone.by
+  unit: Gezatone
+  unit_url: https://gezatone.by
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://gezatone.by/.well-known/security.txt
+  source: https://gezatone.by/contacts/
+  source_name: Gezatone contact page
+  comment: The contact file gives info@beautystyle.by and expires on 2027-12-02. The registered company in Minsk sells beauty devices.
+
+- name: ITS
+  url: https://its.by
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://its.by/.well-known/security.txt
+  source: https://www.its.by/contacts/
+  source_name: ITS contact page
+  comment: The contact file gives webinfo@its.by and expires on 2027-11-12. IT Support LLC in Minsk is an IT outsourcing company.
+
+- name: Pro Razvitie
+  url: https://proprofi.by
+  unit: PROPROFI.BY
+  unit_url: https://proprofi.by
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://proprofi.by/.well-known/security.txt
+  source: https://proprofi.by/
+  source_name: PROPROFI.BY site
+  comment: The contact file gives prorazvitie.online@gmail.com and expires on 2027-12-19. The registered company in Pinsk runs the online course marketplace.
+
+- name: Ampera Group
+  url: https://a-g.by
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://a-g.by/.well-known/security.txt
+  source: https://www.a-g.by/
+  source_name: Ampera Group site
+  comment: The contact file gives mail@a-g.by and expires on 2027-11-17. Ampera Group LLC in Minsk makes electric vehicle chargers.
+
+- name: RemTech Electronics
+  url: https://remteh.by
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://remteh.by/.well-known/security.txt
+  source: https://remteh.by/kontakty/serebryanka
+  source_name: RemTech contact page
+  comment: The contact file gives service@remteh.by and expires on 2027-07-19. The registered company in Minsk repairs phones and laptops.
+
+- name: KaskadTex
+  url: https://kaskadtex.by
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://kaskadtex.by/.well-known/security.txt
+  source: https://kaskadtex.by/about/
+  source_name: KaskadTex company page
+  comment: The contact file gives golodok_07@mail.ru and expires on 2027-06-19. The registered company in Minsk sells fabrics wholesale.
+
+- name: BYCOM Systems
+  url: https://bycom.by
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://bycom.by/.well-known/security.txt
+  source: https://www.bycom.by/
+  source_name: BYCOM Systems site
+  comment: The contact file gives claim@bycom.by and expires on 2027-12-12. BYCOM Systems LLC is an IT company in Minsk.
+
+- name: Aliva
+  url: https://aliva.by
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://aliva.by/.well-known/security.txt
+  source: https://aliva.by/kontakty
+  source_name: Aliva contact page
+  comment: The contact file gives info@aliva.by and expires on 2027-12-15. The registered web studio is based in Minsk.
+
+- name: Atevi Systems
+  url: https://atevi.by
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://atevi.by/.well-known/security.txt
+  source: https://atevi.by/company/contacts/
+  source_name: Atevi contact page
+  comment: The contact file gives security@atevi.by and expires on 2027-12-31. Atevi Systems LLC in Minsk implements Bitrix24.
+
+- name: Ecopress
+  url: https://ecopress.by
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ecopress.by/.well-known/security.txt
+  source: https://www.ecopress.by/contacts
+  source_name: Ecopress contact page
+  comment: The contact file gives finans@ecopress.by and expires on 2027-12-26. Ecopress in Minsk runs the financial news agency.
+
+- name: EcoTEK
+  url: https://ecotek.by
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ecotek.by/security.txt
+  source: https://ecotek.by/contacts
+  source_name: EcoTEK contact page
+  comment: The contact file gives security@ecotek.pro and is regenerated with a new expiry on each request. EcoTEK LLC is a registered wind power contractor.
+
+- name: PrimeAutoSolution
+  url: https://laocar.by
+  unit: LaoCar
+  unit_url: https://laocar.by
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://laocar.by/.well-known/security.txt
+  source: https://laocar.by/
+  source_name: LaoCar site
+  comment: The contact file gives admin@laocar.by and expires on 2027-07-11. The registered company in Minsk runs the car rental service.
+
+- name: Doverka Fintech
+  url: https://doverka.by
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://doverka.by/.well-known/security.txt
+  source: https://doverka.by/
+  source_name: Doverka Fintech site
+  comment: The contact file gives info@doverka.com and expires on 2027-12-25. Doverka Fintech LLC in Minsk is a registered payment service provider.
+
+- name: BelkraiTourism
+  url: https://leksta.by
+  unit: Leksta
+  unit_url: https://leksta.by
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://leksta.by/.well-known/security.txt
+  source: https://leksta.by/
+  source_name: Leksta site
+  comment: The contact file gives contact@leksta.ai and expires on 2027-11-29. The registered company in Minsk runs the speech analytics service.
+
+- name: Hecby
+  url: https://hec.by
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://hec.by/.well-known/security.txt
+  source: https://hec.by/
+  source_name: HEC.BY site
+  comment: The contact file gives hec.by@mail.ru and expires on 2027-06-14. Hecby LLC in Minsk makes branded clothing.
+
+- name: Smartbook
+  url: https://gaidukfin.by
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://gaidukfin.by/.well-known/security.txt
+  source: https://gaidukfin.by/
+  source_name: Smartbook site
+  comment: The contact file gives security@gaidukfin.by and expires on 2027-05-23. Smartbook LLC in Mogilev runs a financial literacy centre.
+
+- name: UC Guard
+  url: https://belautocenter.by
+  unit: Belavto Center
+  unit_url: https://belautocenter.by
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://belautocenter.by/.well-known/security.txt
+  source: https://belautocenter.by/
+  source_name: Belavto Center site
+  comment: The contact file gives belautocen@gmail.com and expires on 2027-11-28. The registered company runs a used car dealership in Minsk.
+
+- name: Delaem s umom
+  url: https://goodwood.by
+  unit: Goodwood
+  unit_url: https://goodwood.by
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://goodwood.by/.well-known/security.txt
+  source: https://goodwood.by/
+  source_name: Goodwood site
+  comment: The contact file gives eastplusrb@gmail.com and expires on 2027-10-10. The registered company in Polotsk sells wooden cots.
+
+- name: Dana Travel
+  url: https://belarustours.by
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://belarustours.by/.well-known/security.txt
+  source: https://belarustours.by/
+  source_name: Dana Travel site
+  comment: The contact file gives danatravel.by@gmail.com and expires on 2027-12-31. A registered sole trader runs the travel agency.
+
+- name: Pokhoronnoe Byuro
+  url: https://ritualnye-uslugi-minsk.by
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ritualnye-uslugi-minsk.by/.well-known/security.txt
+  source: https://ritualnye-uslugi-minsk.by/kontakty
+  source_name: Pokhoronnoe Byuro contact page
+  comment: The contact file gives info@ritualnye-uslugi-minsk.by and expires on 2027-04-16. The registered company is a funeral home in Minsk.
+
+- name: Bel TFI
+  url: https://tfi.by
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://tfi.by/.well-known/security.txt
+  source: https://tfi.by/
+  source_name: Bel TFI site
+  comment: The contact file gives a contact page and expires on 2027-12-26. Bel TFI LLC in Minsk makes industrial cutting tools.
+
+- name: KingKonri
+  url: https://wov.by
+  unit: WOV.BY
+  unit_url: https://wov.by
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://wov.by/.well-known/security.txt
+  source: https://wov.by/
+  source_name: WOV.BY site
+  comment: The contact file gives info@wov.by and expires on 2027-10-31. The registered company in Minsk runs the vape shop.
+
+- name: 401 Group
+  url: https://401.by
+  unit: 401 Dental
+  unit_url: https://401.by
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://401.by/.well-known/security.txt
+  source: https://401.by/o-klinike/pravovaya-informacziya/
+  source_name: 401 legal information
+  comment: The contact file gives info@401.by and expires on 2027-10-14. 401 Group LLC runs dental clinics in Minsk.
+
+- name: BelFarmManager
+  url: https://belfarmmanager.by
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://belfarmmanager.by/security
+  rewards: []
+  source: https://belfarmmanager.by/contacts
+  source_name: BelFarmManager contact page
+  comment: The security page asks for vulnerability reports with steps to reproduce and sets testing limits. BelFarmManager LLC in Brest makes farm management software.

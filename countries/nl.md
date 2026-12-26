@@ -2,9 +2,9 @@
 
 [← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-**129 named entries** · 124 active · 5 uncertain · 0 paused
+**130 named entries** · 125 active · 5 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (19) · [Private bug bounties](#private-bug-bounties) (4) · [Disclosure policies](#disclosure-policies) (87) · [Contact only](#contact-only) (19) · [Hall of Fame](#hall-of-fame) (30)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (19) · [Private bug bounties](#private-bug-bounties) (4) · [Disclosure policies](#disclosure-policies) (87) · [Contact only](#contact-only) (20) · [Hall of Fame](#hall-of-fame) (30)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -155,6 +155,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Gemeente Eindhoven](https://www.eindhoven.nl)|[security.txt](https://www.eindhoven.nl/.well-known/security.txt)|–|
 |[Maastricht UMC+](https://www.mumc.nl)|[security.txt](https://www.mumc.nl/.well-known/security.txt)|–|
 |[Maastricht University](https://www.maastrichtuniversity.nl)|[security.txt](https://www.maastrichtuniversity.nl/.well-known/security.txt)|–|
+|[Musicians Without Borders](https://www.musicianswithoutborders.org)|[security.txt](https://www.musicianswithoutborders.org/.well-known/security.txt)|The contact file gives security@musicianswithoutborders.org and expires on 2035-01-28. The foundation is based in Amsterdam and also serves the file for the Mitrovica Rock School.<br>[Musicians Without Borders contact page](https://www.musicianswithoutborders.org/contact/)|
 |[Nictiz](https://www.nictiz.nl)|[security.txt](https://www.nictiz.nl/.well-known/security.txt)|–|
 |[NLnet Foundation](https://nlnet.nl)|[security.txt](https://www.nlnet.nl/.well-known/security.txt)|–|
 |[Qreate](https://qreate.gg)|[security.txt](https://qreate.gg/.well-known/security.txt)|The contact file gives security@qreate.gg and expires on 2027-11-10. An individual operator in the Netherlands runs the Discord bot.<br>[Qreate privacy policy](https://qreate.gg/legal/privacy)|

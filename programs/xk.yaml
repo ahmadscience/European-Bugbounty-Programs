@@ -83,3 +83,82 @@
   source: https://csp.ubt-uni.net/en/about
   source_name: UBT Cyber Security and Privacy about page
   comment: The CERT page accepts vulnerability reports at cert.incident@ubt-uni.net and lists a Pristina address. Direct automated requests return HTTP 503, while the page loads in a browser.
+
+- name: AutoScan
+  url: https://autoscan-ks.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://autoscan-ks.com/.well-known/security.txt
+  source: https://autoscan-ks.com/contact
+  source_name: AutoScan contact page
+  comment: The contact file gives autoscan.01@gmail.com and expires on 2027-11-23. The registered business near Gjilan offers engine control unit file services.
+
+- name: Brickos
+  url: https://brickos-ks.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://brickos-ks.com/.well-known/security.txt
+  source: https://brickos-ks.com/
+  source_name: Brickos site
+  comment: The contact file gives info@brickos-ks.com and expires on 2027-10-27. Brickos sh.p.k. makes clay blocks in Kamenica.
+
+- name: LOG Group
+  url: https://log-ks.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://log-ks.com/.well-known/security.txt
+  source: https://log-ks.com/contact
+  source_name: LOG Group contact page
+  comment: The contact file gives info@log-ks.com and expires on 2027-10-26. LOG Group is a freight forwarder with its head office in Pristina.
+
+- name: Kosova Post
+  url: https://kosovapost.net
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://kosovapost.net/.well-known/security.txt
+  source: https://kosovapost.net/kontakti/
+  source_name: Kosova Post contact page
+  comment: The contact file gives info@kosovapost.net and expires on 2027-06-24. The news agency is based in Pristina.
+
+- name: tre plus
+  url: https://treplus.dev
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://treplus.dev/.well-known/security.txt
+  source: https://treplus.dev/en/contact
+  source_name: tre plus contact page
+  comment: The contact file gives rens@treplus.dev and expires on 2027-10-21. The registered software company is based in Pristina.
+
+- name: Ewwwolution
+  url: https://nacew.com
+  unit: wecan
+  unit_url: https://nacew.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://nacew.com/.well-known/security.txt
+  source: https://nacew.com/contact
+  source_name: wecan contact page
+  comment: The contact file gives hello@nacew.com and expires on 2027-06-30. Ewwwolution L.L.C. runs the digital studio in Gjilan.
+
+- name: Universum International College
+  url: https://universum-ks.org
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://universum-ks.org/.well-known/security.txt
+  source: https://universum-ks.org/sq
+  source_name: Universum site
+  comment: The contact file gives it-helpdesk@universum-ks.org and expires on 2027-06-07. The private college is based near Pristina.

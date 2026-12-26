@@ -709,3 +709,15 @@
   source: https://bluebottle.gg/
   source_name: BlueBottle site
   comment: The contact file gives contact@bluebottle.gg and expires on 2027-08-08. BlueBottle GmbH is a studio in Bruckmühl.
+
+- name: Nema
+  url: https://nema.im
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://nema.im/security
+  rewards: [hall-of-fame]
+  security_txt: https://nema.im/.well-known/security.txt
+  source: https://nema.im/legal/imprint
+  source_name: Nema imprint
+  comment: The contact file gives support@nema.im and expires on 2027-11-06. A registered sole proprietor in Cologne makes the AI products. The policy offers safe harbour and optional credit.
