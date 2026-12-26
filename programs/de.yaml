@@ -685,3 +685,27 @@
   source: https://www.gi-de.com/en/about-us/company/facts
   source_name: Giesecke+Devrient company facts
   comment: The HackerOne directory page gives security-alert@gi-de.com and covers G+D and its Netcetera business; the facts page places G+D in Munich.
+
+- name: CS Tech
+  url: https://keys.gg
+  unit: Keys.gg
+  unit_url: https://keys.gg
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://keys.gg/.well-known/security.txt
+  source: https://keys.gg/imprint
+  source_name: Keys.gg imprint
+  comment: The contact file gives security@keys.gg and expires on 2034-01-01. CS Tech GmbH in Monheim am Rhein runs the game price comparison site.
+
+- name: BlueBottle
+  url: https://bluebottle.gg
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://bluebottle.gg/.well-known/security.txt
+  source: https://bluebottle.gg/
+  source_name: BlueBottle site
+  comment: The contact file gives contact@bluebottle.gg and expires on 2027-08-08. BlueBottle GmbH is a studio in Bruckmühl.

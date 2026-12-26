@@ -675,3 +675,15 @@
   type: contact-only
   rewards: []
   security_txt: https://www.umu.se/.well-known/security.txt
+
+- name: eclean Labs
+  url: https://eclean.gg
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://eclean.gg/legal/security/
+  rewards: [hall-of-fame]
+  security_txt: https://eclean.gg/.well-known/security.txt
+  source: https://eclean.gg/legal/impressum/
+  source_name: eclean imprint
+  comment: The contact file gives security@eclean.gg and expires on 2028-10-01. eclean Labs AB in Skellefteå makes a Windows cleaning app. Its policy offers safe harbour and optional credit.

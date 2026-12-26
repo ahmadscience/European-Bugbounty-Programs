@@ -2,9 +2,9 @@
 
 [← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-**107 named entries** · 100 active · 7 uncertain · 0 paused
+**111 named entries** · 104 active · 7 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (24) · [Private bug bounties](#private-bug-bounties) (5) · [Disclosure policies](#disclosure-policies) (47) · [Contact only](#contact-only) (31) · [Hall of Fame](#hall-of-fame) (21)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (25) · [Private bug bounties](#private-bug-bounties) (5) · [Disclosure policies](#disclosure-policies) (48) · [Contact only](#contact-only) (33) · [Hall of Fame](#hall-of-fame) (22)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -12,7 +12,7 @@ Read the organization's current terms before testing. Neither this list nor a `s
 
 ## Public bug bounties
 
-Active programs with cash rewards · **24**
+Active programs with cash rewards · **25**
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
@@ -36,6 +36,7 @@ Active programs with cash rewards · **24**
 |[Sorare](https://sorare.com)|[HackerOne](https://hackerone.com/sorare)<br>[security.txt](https://sorare.com/.well-known/security.txt)|<span title="Money">💰</span>|–|
 |[Swapcard](https://www.swapcard.com)|[YesWeHack](https://yeswehack.com/programs/swapcard)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|–|
 |[Thales](https://www.thalesgroup.com)|[Bugcrowd](https://bugcrowd.com/engagements/imperva-mbb)<br>[security.txt](https://www.thalesgroup.com/.well-known/security.txt)|<span title="Money">💰</span>|Covers Thales cyber security products, incl. Imperva.|
+|[TopV](https://topv.gg)|[security.txt](https://topv.gg/.well-known/security.txt)|<span title="Hall of Fame">🏆</span> <span title="Money">💰</span>|The contact file gives contact@topv.gg and expires on 2027-12-31. The security contact file carries the rules. It offers public credit, premium access and case-by-case payment for critical issues.<br>[TopV legal notice](https://topv.gg/mentions-legales)|
 |[Tripadvisor](https://www.tripadvisor.com) - [TheFork](https://www.thefork.com)|[Bugcrowd](https://bugcrowd.com/engagements/thefork-mbb-og)|<span title="Money">💰</span>|TheFork is based in Paris.|
 |[VINCI](https://www.vinci.com)|[YesWeHack](https://yeswehack.com/programs/vincisa-public-program)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|–|
 |[YesWeHack](https://www.yeswehack.com)|[YesWeHack](https://yeswehack.com/programs/yes-we-hack)<br>[security.txt](https://yeswehack.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|–|
@@ -77,6 +78,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Decathlon](https://www.decathlon.com)|[YesWeHack](https://vdp.decathlon.net)<br>[security.txt](https://www.decathlon.fr/.well-known/security.txt)|–|Covers connected sport products and European e-commerce sites.|
 |[Deezer](https://www.deezer.com)|[YesWeHack](https://vdp.deezer.com/)|–|The security.txt expired on 2023-07-30 and still names a YesWeHack bounty that is no longer public.|
 |[DINUM](https://www.numerique.gouv.fr)|[YesWeHack](https://vdp.numerique.gouv.fr/p/Policy)<br>[security.txt](https://beta.gouv.fr/.well-known/security.txt)|–|Interministerial digital directorate of the French state.|
+|[DraftBot](https://www.draftbot.gg)|[Policy](https://www.draftbot.gg/legal/security)<br>[security.txt](https://www.draftbot.gg/.well-known/security.txt)|–|The contact file gives contact@draftman.fr and is regenerated with a new expiry on each request. The Discord bot is run by an independent French developer. The page explains how to report a flaw and says no bounty is paid.<br>[DraftMan site](https://draftman.fr/)|
 |[Dust](https://dust.tt)|[HackerOne](https://hackerone.com/dust)|–|–|
 |[EDF](https://www.edf.fr)|[YesWeHack](https://vdp.edf.fr)<br>[security.txt](https://www.edf.fr/.well-known/security.txt)|–|–|
 |[ENGIE](https://www.engie.com)|[YesWeHack](https://vdp.engie.com/)<br>[security.txt](https://www.engie.com/.well-known/security.txt)|–|–|
@@ -115,6 +117,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |---|---|---|
 |[AG2R La Mondiale](https://www.ag2rlamondiale.fr)|[security.txt](https://www.aidonslesnotres.fr/.well-known/security.txt)|The security.txt served for ag2rlamondiale.fr names the group CERT.|
 |[Alan](https://alan.com)|[security.txt](https://alan.com/.well-known/security.txt)|–|
+|[Arkya Networks](https://arkya.gg)|–|The security page asks for vulnerability reports through the contact form with steps to reproduce. It has no scope or safe harbour. The legal notice names ARKYA NETWORKS SASU in Paris.<br>[Arkya security page](https://arkya.gg/en/security)|
 |[Atos](https://atos.net)|[security.txt](https://www.atos.ai/.well-known/security.txt)|security.txt names the Atos CERT; Eviden serves the same file.|
 |[Auchan](https://www.auchan.fr)|[security.txt](https://www.auchan.fr/.well-known/security.txt)|–|
 |[AXA](https://www.axa.com)|[Contact](https://cert.axa/)<br>[security.txt](https://www.axa.fr/.well-known/security.txt)|Reports go to the AXA group CERT.|
@@ -125,6 +128,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Criteo](https://www.criteo.com)|[security.txt](https://criteo.com/.well-known/security.txt)|–|
 |[Cultura](https://www.cultura.com)|[security.txt](https://www.cultura.com/.well-known/security.txt)|–|
 |[Gameloft](https://www.gameloft.com)|[security.txt](https://www.gameloft.com/.well-known/security.txt)|–|
+|[Grasp](https://grasp.gg)|[security.txt](https://grasp.gg/.well-known/security.txt)|The contact file gives support@grasp.gg and expires on 2027-12-15. Grasp SAS in Tours makes media buying software.<br>[Grasp privacy statement](https://grasp.gg/privacy)|
 |[HiPay](https://www.hipay.com)|[security.txt](https://www.hipay.com/.well-known/security.txt)|–|
 |[Lydia Solutions](https://lydia-app.com) - [Sumeria](https://sumeria.eu)|[security.txt](https://lydia-app.com/.well-known/security.txt)|–|
 |[M6 Group](https://www.groupem6.fr)|[security.txt](https://www.m6.fr/.well-known/security.txt)|Contact goes to Bedrock Streaming, the M6 streaming technology company.|
@@ -165,6 +169,7 @@ These programs may credit researchers publicly. Terms vary.
 - [RENATER](https://www.renater.fr/hall-of-fame.html)
 - [Swapcard](https://yeswehack.com/programs/swapcard)
 - [Swile](https://swile.co/security/disclosure-policy.txt)
+- [TopV](https://topv.gg/.well-known/security.txt)
 - [University of Strasbourg](https://unistra.fr/.well-known/policy.txt)
 - [VINCI](https://yeswehack.com/programs/vincisa-public-program)
 - [YesWeHack](https://yeswehack.com/programs/yes-we-hack)

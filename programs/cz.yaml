@@ -305,3 +305,16 @@
   source: https://www.livesport.eu/en/
   source_name: Livesport company details
   comment: Self-hosted program covering Flashscore and other brands. Pays up to 2,000 US dollars for critical findings and keeps a Hall of Fame.
+
+- name: MN Media
+  url: https://freesolitaire.gg
+  unit: FreeSolitaire.gg
+  unit_url: https://freesolitaire.gg
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://freesolitaire.gg/.well-known/security.txt
+  source: https://freesolitaire.gg/privacy
+  source_name: FreeSolitaire.gg privacy policy
+  comment: The contact file gives info@mnmedia.io and expires on 2027-06-11. MN Media s.r.o. in Prague runs the game site.

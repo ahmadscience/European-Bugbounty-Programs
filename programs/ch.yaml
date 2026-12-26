@@ -1210,3 +1210,16 @@
   source: https://runningcoach.me/en/pages/imprint
   source_name: running.COACH imprint
   comment: The policy promises confirmation within 5 business days and no legal action for good-faith reports. It pays nothing by default. Quevita AG is based in Olten.
+
+- name: Cilooth
+  url: https://dc.gg
+  unit: DC.GG
+  unit_url: https://dc.gg
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://dc.gg/.well-known/security.txt
+  source: https://dc.gg/terms
+  source_name: DC.GG terms
+  comment: The contact file gives contact@dc.gg and expires on 2027-09-01. Cilooth in Geneva runs the Discord link service.

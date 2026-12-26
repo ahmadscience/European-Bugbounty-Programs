@@ -275,3 +275,14 @@
   rewards: []
   security_txt: https://tuwien.ac.at/.well-known/security.txt
   comment: The contact file gives security@tuwien.ac.at and is valid until 2026-12-31.
+
+- name: GGEZ.GG
+  url: https://ggez.gg
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ggez.gg/.well-known/security.txt
+  source: https://ggez.gg/impressum
+  source_name: GGEZ.GG imprint
+  comment: The contact file gives security@ggez.gg and expires on 2027-03-31. A registered sole trader in Vienna runs the game statistics site.

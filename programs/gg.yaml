@@ -65,3 +65,14 @@
   source_name: ODPA about page
   rewards: []
   comment: The authority publishes a security policy for vulnerability reports and states that it runs no formal bug bounty programme.
+
+- name: Employment and Equal Opportunities Service
+  url: https://eeos.gg
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://eeos.gg/.well-known/security.txt
+  source: https://eeos.gg/about-us
+  source_name: EEOS about page
+  comment: The contact file gives hello@buzz.gg and expires on 2027-11-11. The mailbox belongs to Buzz, a Guernsey web agency. The service advises on employment and discrimination law from St Peter Port.

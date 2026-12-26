@@ -991,3 +991,47 @@
   source: https://www.fdjunited.com/legal-notice/
   source_name: FDJ United legal notice
   comment: The public programme covers the Online Betting and Gaming business, the former Kindred Group, including Unibet, Maria Casino, Vlad Cazino and 32Red. The legal notice gives Française des Jeux in Boulogne-Billancourt.
+
+- name: Grasp
+  url: https://grasp.gg
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://grasp.gg/.well-known/security.txt
+  source: https://grasp.gg/privacy
+  source_name: Grasp privacy statement
+  comment: The contact file gives support@grasp.gg and expires on 2027-12-15. Grasp SAS in Tours makes media buying software.
+
+- name: DraftBot
+  url: https://www.draftbot.gg
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.draftbot.gg/legal/security
+  rewards: []
+  security_txt: https://www.draftbot.gg/.well-known/security.txt
+  source: https://draftman.fr/
+  source_name: DraftMan site
+  comment: The contact file gives contact@draftman.fr and is regenerated with a new expiry on each request. The Discord bot is run by an independent French developer. The page explains how to report a flaw and says no bounty is paid.
+
+- name: TopV
+  url: https://topv.gg
+  platform: none
+  visibility: public
+  type: bug-bounty
+  rewards: [hall-of-fame, money]
+  security_txt: https://topv.gg/.well-known/security.txt
+  source: https://topv.gg/mentions-legales
+  source_name: TopV legal notice
+  comment: The contact file gives contact@topv.gg and expires on 2027-12-31. The security contact file carries the rules. It offers public credit, premium access and case-by-case payment for critical issues.
+
+- name: Arkya Networks
+  url: https://arkya.gg
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  source: https://arkya.gg/en/security
+  source_name: Arkya security page
+  comment: The security page asks for vulnerability reports through the contact form with steps to reproduce. It has no scope or safe harbour. The legal notice names ARKYA NETWORKS SASU in Paris.

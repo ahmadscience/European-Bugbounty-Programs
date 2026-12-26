@@ -2,9 +2,9 @@
 
 [← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-**123 named entries** · 119 active · 3 uncertain · 1 paused
+**126 named entries** · 122 active · 3 uncertain · 1 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (28) · [Private bug bounties](#private-bug-bounties) (2) · [Disclosure policies](#disclosure-policies) (61) · [Contact only](#contact-only) (32) · [Hall of Fame](#hall-of-fame) (20)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (28) · [Private bug bounties](#private-bug-bounties) (2) · [Disclosure policies](#disclosure-policies) (63) · [Contact only](#contact-only) (33) · [Hall of Fame](#hall-of-fame) (21)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -81,6 +81,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Hack The Box](https://www.hackthebox.com)|[HackerOne](https://hackerone.com/hack_the_box)<br>[security.txt](https://www.hackthebox.com/.well-known/security.txt)|–|–|
 |[John Lewis Partnership](https://www.johnlewispartnership.co.uk)|[Policy](https://hackerone.com/john_lewis)|–|Policy listed in the HackerOne directory; reports go by email.|
 |[Kape Technologies](https://www.kape.com)|[Policy](https://www.kape.com/vulnerability-disclosure-program/)<br>[security.txt](https://www.kape.com/.well-known/security.txt)|–|–|
+|[KORDU](https://changelog.gg) - [Changelog.gg](https://changelog.gg)|[Policy](https://changelog.gg/security)<br>[security.txt](https://changelog.gg/.well-known/security.txt)|–|The contact file gives security@kordu.gg and expires on 2027-06-24. KORDU LTD in London publishes a disclosure policy with safe harbour. It promises neither payment nor credit.<br>[Changelog.gg terms of service](https://changelog.gg/terms-of-service)|
 |[Kroo](https://kroo.com)|[Policy](https://kroo.com/responsible-disclosure)<br>[security.txt](https://kroo.com/.well-known/security.txt)|–|–|
 |[Liverpool Victoria](https://www.lv.com)|[HackerOne](https://hackerone.com/liverpool_victoria)|–|–|
 |[Met Office](https://www.metoffice.gov.uk)|[HackerOne](https://www.metoffice.gov.uk/policies/vulnerability-disclosure-policy)<br>[security.txt](https://www.metoffice.gov.uk/.well-known/security.txt)|–|–|
@@ -107,6 +108,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Paddle](https://www.paddle.com)|[Policy](https://www.paddle.com/vulnerability-disclosure-policy)<br>[security.txt](https://www.paddle.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|–|
 |[Payhawk](https://payhawk.com)|[Policy](https://payhawk.com/security/disclosure)<br>[security.txt](https://payhawk.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|Payhawk Limited in London offers no paid bounty, but lists qualifying reporters on its acknowledgments page.|
 |[QinetiQ](https://www.qinetiq.com)|[HackerOne](https://hackerone.com/qinetiq)|–|–|
+|[Renewly](https://renewly.gg)|[Policy](https://renewly.gg/security/disclosure)<br>[security.txt](https://renewly.gg/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The contact file gives security@renewly.gg and expires on 2027-04-27. Renewly Limited in London publishes a disclosure policy with safe harbour and credit but no payment.<br>[Renewly terms](https://renewly.gg/terms)|
 |[Revolut](https://www.revolut.com)|[Intigriti](https://www.intigriti.com/programs/revolut/revolutvdp/detail)<br>[security.txt](https://www.revolut.com/.well-known/security.txt)|–|–|
 |[Scottish Government](https://www.gov.scot)|[HackerOne](https://www.gov.scot/publications/vulnerability-disclosure-policy/)<br>[security.txt](https://www.gov.scot/.well-known/security.txt)|–|–|
 |[Starling Bank](https://www.starlingbank.com)|[Policy](https://www.starlingbank.com/security/disclosure/)|–|–|
@@ -132,6 +134,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Alan Turing Institute](https://www.turing.ac.uk)|[security.txt](https://www.turing.ac.uk/.well-known/security.txt)|The security.txt links a vulnerability disclosure policy page that blocks automated access.|
 |[Andrews & Arnold](https://www.aa.net.uk)|[security.txt](https://www.aa.net.uk/.well-known/security.txt)|–|
 |[Barclays](https://home.barclays)|[security.txt](https://home.barclays/.well-known/security.txt)|The security.txt also points to a responsible disclosure portal that blocks automated access.|
+|[Befriendswith](https://www.chitchat.gg) - [Chitchat](https://www.chitchat.gg)|[security.txt](https://www.chitchat.gg/.well-known/security.txt)|The contact file gives security@chitchat.gg and expires on 2030-12-04. Befriendswith Ltd, registered in England, runs the chat service.<br>[Chitchat terms](https://www.chitchat.gg/terms/)|
 |[Burberry](https://www.burberry.com)|[security.txt](https://www.burberry.com/.well-known/security.txt)|–|
 |[ClearBank](https://clear.bank)|[security.txt](https://www.clear.bank/.well-known/security.txt)|–|
 |[Colt Technology Services](https://www.colt.net)|[security.txt](https://www.colt.net/.well-known/security.txt)|–|
@@ -182,6 +185,7 @@ These programs may credit researchers publicly. Terms vary.
 - [Paddle](https://yeswehack.com/programs/paddle-com-public-bug-bounty-program)
 - [Paddle](https://www.paddle.com/vulnerability-disclosure-policy)
 - [Payhawk](https://payhawk.com/security/disclosure)
+- [Renewly](https://renewly.gg/security/disclosure)
 - [Trip.com Group / Skyscanner](https://bugcrowd.com/engagements/skyscanner)
 - [University of York](https://www.york.ac.uk/it-services/about/policies/vulnerability-disclosure/)
 - [Wise](https://bugcrowd.com/engagements/wise)

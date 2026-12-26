@@ -18,6 +18,7 @@
   status: paused
   program_url: https://bugbounty.oyu.edu.az/en
   rewards: [money]
+  security_txt: https://oyu.edu.az/.well-known/security.txt
   comment: The program page says the round is paused and new reports are not accepted during the pause.
 
 - name: CyberStar
@@ -86,3 +87,233 @@
   source: https://tr.linkedin.com/posts/qarabug_az%C9%99rbaycan%C4%B1n-kibert%C9%99hl%C3%BCk%C9%99sizlik-t%C9%99dqiqat%C3%A7%C4%B1lar%C4%B1-activity-7528080349520826368-ENuP
   source_name: Qarabug announcement of the ministry programme
   comment: The announcement names edu.az web resources as scope and states cash rewards up to 2,133.70 AZN for critical findings.
+
+- name: Charge.AZ
+  url: https://charge.az
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://charge.az/.well-known/security.txt
+  source: https://charge.az/privacy-policy
+  source_name: Charge.AZ privacy policy
+  comment: The contact file gives info@charge.az and expires on 2027-11-11. Charge.AZ MMC in Baku runs electric vehicle charging points.
+
+- name: KOVAA Group
+  url: https://kovaa.az
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://kovaa.az/.well-known/security.txt
+  source: https://kovaa.az/
+  source_name: KOVAA site
+  comment: The contact file gives info@kovaa.az and expires on 2027-12-24. Kovaa MMC is an architecture firm in Baku.
+
+- name: Saf-Travel
+  url: https://saftravel.az
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://saftravel.az/.well-known/security.txt
+  source: https://saftravel.az/haqqimizda
+  source_name: Saf-Travel company page
+  comment: The contact file gives office@saftravel.az and expires on 2027-12-31. Saf-Travel MMC is a travel agency in Baku.
+
+- name: ONE DIGITAL
+  url: https://besthost.az
+  unit: Best Host
+  unit_url: https://besthost.az
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://besthost.az/.well-known/security.txt
+  source: https://besthost.az/
+  source_name: Best Host site
+  comment: The contact file gives info@besthost.az and expires on 2027-09-05. ONE DIGITAL MMC in Baku runs the hosting and domain service.
+
+- name: 166 Tech
+  url: https://neqliyyatcrm.az
+  unit: NəqliyyatCRM
+  unit_url: https://neqliyyatcrm.az
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://neqliyyatcrm.az/.well-known/security.txt
+  source: https://neqliyyatcrm.az/sirket/tehlukesizlik-ve-melumatlar
+  source_name: NəqliyyatCRM security page
+  comment: The contact file gives info@166tech.az and expires on 2027-08-25. 166 Tech in Baku makes the fleet management software. Its security page describes controls, not a reporting policy.
+
+- name: SUN Corporation
+  url: https://suncorporation.az
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://suncorporation.az/.well-known/security.txt
+  source: https://suncorporation.az/legal/privacy.html
+  source_name: SUN Corporation privacy policy
+  comment: The contact file gives security@suncorporation.az and expires on 2027-05-16. SUN Corporation MMC is a software company in Baku. The policy page named in the file returned HTTP 404.
+
+- name: Netspare
+  url: https://netspare.net
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://netspare.net/.well-known/security.txt
+  source: https://netspare.net/az
+  source_name: Netspare site
+  comment: The contact file gives info@netspare.net and expires on 2027-05-17. Netspare LLC is a hosting provider in Baku.
+
+- name: AEEC
+  url: https://aeec.az
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://aeec.az/.well-known/security.txt
+  source: https://aeec.az/haqqimizda/
+  source_name: AEEC company page
+  comment: The contact file gives office@aeec.az and expires on 2027-10-03. AEEC MMC is an energy engineering and consulting company.
+
+- name: Learning Machine
+  url: https://voices.az
+  unit: Voices.az
+  unit_url: https://voices.az
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://voices.az/.well-known/security.txt
+  source: https://voices.az/page/terms
+  source_name: Voices.az terms of use
+  comment: The contact file gives info@voices.az and expires on 2027-10-22. Learning Machine MMC in Baku runs the text-to-speech service.
+
+- name: CYBERSIGN
+  url: https://cybersign.az
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://cybersign.az/.well-known/security.txt
+  source: https://www.cybersign.az/about
+  source_name: CYBERSIGN company page
+  comment: The contact file gives info@cybersign.az and expires on 2027-12-26. CYBERSIGN is a cybersecurity services and training company in Baku.
+
+- name: Prokon
+  url: https://prokon.az
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://prokon.az/.well-known/security.txt
+  source: https://prokon.az/
+  source_name: Prokon site
+  comment: The contact file gives info@prokon.az and expires on 2027-09-10. Prokon is an engineering contractor based in Baku.
+
+- name: JSM Solutions
+  url: https://easybusiness.az
+  unit: Easy Business
+  unit_url: https://easybusiness.az
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://easybusiness.az/.well-known/security.txt
+  source: https://easybusiness.az/
+  source_name: Easy Business site
+  comment: The contact file gives office@easybusiness.az and expires on 2027-11-30. JSM Solutions MMC runs the business app.
+
+- name: SAMURAI
+  url: https://nometa.az
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://nometa.az/.well-known/security.txt
+  source: https://nometa.az/en/privacy/
+  source_name: SAMURAI privacy policy
+  comment: The contact file gives security@nometa.az and expires on 2027-08-01. The network monitoring product is run by a team in Baku. No registered company is named.
+
+- name: Mobius
+  url: https://www.mobius.az
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.mobius.az/.well-known/security.txt
+  source: https://www.mobius.az/
+  source_name: Mobius site
+  comment: The contact file gives security@mobius.az and is regenerated with a new expiry on each request. Mobius is a digital agency working for Azerbaijani clients. The same address is served on sites it builds, which are not listed separately.
+
+- name: PASHA Holding
+  url: https://pasha-holding.az
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://pasha-holding.az/.well-known/security.txt
+  source: https://pasha-holding.az/en/contacts/
+  source_name: PASHA Holding contact page
+  comment: The contact file gives abuse-mbx@pasha-technology.com and expires on 2030-01-01. The mailbox belongs to PASHA Technology, a company of the group. The holding is based in Baku.
+
+- name: Embedded.az
+  url: https://embedded.az
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://embedded.az/.well-known/security.txt
+  source: https://embedded.az/en/contact
+  source_name: Embedded.az contact page
+  comment: The contact file gives info@embedded.az and expires on 2027-12-18. The registered sole trader in Baku sells and repairs electronics.
+
+- name: Meslehetci.az
+  url: https://meslehetci.az
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://meslehetci.az/.well-known/security.txt
+  source: https://meslehetci.az/
+  source_name: Meslehetci.az site
+  comment: The contact file gives info@meslehetci.az and expires on 2027-09-12. The accounting and audit firm is based in Baku.
+
+- name: Ivy Group
+  url: https://www.ivygroup.az
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.ivygroup.az/.well-known/security.txt
+  source: https://www.ivygroup.az/p/about-us
+  source_name: Ivy Group company page
+  comment: The contact file gives tech@ivygroup.az and expires on 2028-09-03. Ivy Group is a hotel and restaurant network based in Baku.
+
+- name: Ivy Group
+  url: https://www.metrocityhotel.az
+  unit: Metro City Hotel
+  unit_url: https://www.metrocityhotel.az
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.metrocityhotel.az/.well-known/security.txt
+  source: https://www.metrocityhotel.az/contact
+  source_name: Metro City Hotel contact page
+  comment: The contact file gives tech@metrocityhotel.az and expires on 2028-09-02. The hotel in Baku has its own address and belongs to the Ivy Group network.
+
+- name: IT Innovations Academy
+  url: https://itinnovations.az
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://itinnovations.az/.well-known/security.txt
+  source: https://itinnovations.az/az/home
+  source_name: IT Innovations Academy site
+  comment: The contact file gives info@itinnovations.az and expires on 2027-12-26. The academy teaches programming and robotics in Baku.

@@ -1129,3 +1129,42 @@
   source: https://nepoti.sm/terms
   source_name: Nepotism terms of service
   comment: Nepotism Ltd is registered in England and Wales despite the San Marino domain. The policy sets out scope and safe harbour, offers thanks by name and states that there is no paid bounty.
+
+- name: Renewly
+  url: https://renewly.gg
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://renewly.gg/security/disclosure
+  rewards: [hall-of-fame]
+  security_txt: https://renewly.gg/.well-known/security.txt
+  source: https://renewly.gg/terms
+  source_name: Renewly terms
+  comment: The contact file gives security@renewly.gg and expires on 2027-04-27. Renewly Limited in London publishes a disclosure policy with safe harbour and credit but no payment.
+
+- name: KORDU
+  url: https://changelog.gg
+  unit: Changelog.gg
+  unit_url: https://changelog.gg
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://changelog.gg/security
+  rewards: []
+  security_txt: https://changelog.gg/.well-known/security.txt
+  source: https://changelog.gg/terms-of-service
+  source_name: Changelog.gg terms of service
+  comment: The contact file gives security@kordu.gg and expires on 2027-06-24. KORDU LTD in London publishes a disclosure policy with safe harbour. It promises neither payment nor credit.
+
+- name: Befriendswith
+  url: https://www.chitchat.gg
+  unit: Chitchat
+  unit_url: https://www.chitchat.gg
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.chitchat.gg/.well-known/security.txt
+  source: https://www.chitchat.gg/terms/
+  source_name: Chitchat terms
+  comment: The contact file gives security@chitchat.gg and expires on 2030-12-04. Befriendswith Ltd, registered in England, runs the chat service.

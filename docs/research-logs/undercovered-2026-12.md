@@ -398,3 +398,36 @@ The blocked and unreachable domains stay unchecked. So do the .me domains left o
 **Leads left for later.** [Didit's policy](https://didit.me/trust/vulnerability-disclosure/) offers discretionary rewards, but its [privacy policy](https://didit.me/terms/privacy-policy/) names both a Barcelona and a Delaware company, so its headquarters needs settling. Contact files of Footshop and Hyperia, niceshops, Line Media, Gomibo and Victron Energy surfaced here and have not been assessed for their own countries.
 
 - Link check: a full local check of 3,984 URLs found 3,681 ok, 301 blocked and 2 dead, both belonging to Ticked. All 231 URLs in the new entries returned HTTP 200.
+
+## Host-inventory pass · Azerbaijan, Gibraltar and Guernsey · 2026-12-26
+
+Same method, starting from every host that CC-MAIN-2026-51 holds under .az, .gi and .gg. Paths that looked like security or disclosure pages were opened too. Another 147 domains were asked by name: licensees in the Alderney Gambling Control Commission's register, and banks, insurers, gaming firms and public bodies picked by hand for Gibraltar and Guernsey. They gave no new entry. The Gibraltar Financial Services Commission site returned HTTP 403 and the Gambling Division site was unreachable, so neither Gibraltar licence register was read.
+
+| Domain | Hosts in the index | Domains asked | Contact file | HTTP 403 or 429 | Timeout, connection or TLS failure |
+|---|---|---|---|---|---|
+| .az | 9,657 | 8,463 | 85 | 676 | 958 |
+| .gi | 535 | 483 | 14 | 9 | 184 |
+| .gg | 9,355 | 7,114 | 251 | 344 | 889 |
+
+The blocked and unreachable domains stay unchecked. Each entry cites the page that names or locates its operator.
+
+- Azerbaijan: 20 contact-only entries, among them [PASHA Holding](https://pasha-holding.az/.well-known/security.txt), [Charge.AZ](https://charge.az/.well-known/security.txt), [Netspare](https://netspare.net/.well-known/security.txt) and [Prokon](https://prokon.az/.well-known/security.txt). No new disclosure policy was found. Odlar Yurdu University gained its [contact file](https://oyu.edu.az/.well-known/security.txt), valid to 2027-09-30. Its bounty portal returned HTTP 403 on this check, so the entry stays `paused`.
+- Gibraltar: seven contact-only entries. [Specifix](https://specifix.gi/.well-known/rfc2350.txt) runs its own CERT mailbox. Asymmetric Intelligence, Ramparts and Resilience Group share one address and one mailbox.
+- Guernsey: one entry, the [Employment and Equal Opportunities Service](https://eeos.gg/about-us). Its file gives the mailbox of its web agency, Buzz. Nearly all other .gg contact files belong to gaming sites run from elsewhere.
+- Filed under other countries: disclosure policies of [Renewly](https://renewly.gg/security/disclosure) and [KORDU](https://changelog.gg/security) in the United Kingdom, [eclean Labs](https://eclean.gg/legal/security/) in Sweden, [Paralov](https://paralov.com/security-policy) in Norway and [DraftBot](https://www.draftbot.gg/legal/security) in France. [TopV](https://topv.gg/.well-known/security.txt) in France offers case-by-case payment in the contact file itself. Twelve contact-only entries went to Germany, the Netherlands, France, Austria, Spain, Belgium, Czechia, Switzerland and the United Kingdom.
+
+**Host-generated contact files, confirmed.** Files that expired at 2027-01-25T00:00:00Z on 25 December gave 2027-01-26T00:00:00Z on 26 December. This was seen on all five sites rechecked: precisionhosting.net, sanmarinoautomazioni.sm, interlog.me, uzor.me and ria24.az. The date is generated on request, so nobody maintains the file. A generated Expires alone is not a reason to reject a file: Mobius and DraftBot also generate theirs, but with their own address and other fields.
+
+**Rejected**
+
+- No operator or location established: [comps.gg](https://comps.gg/security/), which pays £50 to £1,000 for valid reports and prices in pounds but names no company. It qualifies once the operator is known. Also Euronet, AzTEAM, Showmedia, İndiAl, WESA, Ehome, Invitation.az and İstiftaat in Azerbaijan, and Rewardly, Keylist, TopPlayer, DeckRoyale, Bumped, remo.gg and MEKASMITH's tav.gg.
+- Operators outside Europe: [Eldorado.gg's bug bounty](https://www.eldorado.gg/bug-bounty) (GWD Processing FZCO, United Arab Emirates), Snipp (United States law), Spiced, Yapin, YourBot, Grit, exact.gg, Contrarian and PackLab (United States), Apollo Studio (Pte. Ltd.), Accord (Pty Ltd), ICC (Brazil), CS2 Tracker (Canada), and Offerwall and ReTarget (Costa Rica). Apollo Studio, Accord and exact.gg were placed by company form or footer only.
+- Another party's file: Juniper Education's on more than ten Guernsey school sites, webto.dk's on bseen.gg, Mobius's on its customers' sites, the British Red Cross address on the Gibraltar Red Cross site, and Bitly, Google, Yandex, Moodle and Henkel files.
+- Doctors' personal practice sites with a contact file were left out.
+- Betway's file has an Expires that cannot be parsed and dates from 2022. Tombola's expired on 2026-09-30 and LMAX's has no Expires.
+
+**Security teams.** TF-CSIRT and FIRST list AzScienceCERT, CERT.AZ, CERT.GOV.AZ, Cyberpoint CERT, FinCERT.AZ, the AzInTelecom transport team and Azercell's TelcoCERT.az for Azerbaijan, a joint team for Jersey and Guernsey, and none for Gibraltar. No public vulnerability intake was found on the CERT.AZ, CERT.GOV.AZ, Cyberpoint or AzInTelecom homepages. FinCERT.AZ and AzScienceCERT were unreachable.
+
+**Recheck soon.** STP (security@stp.az) and French Community Agency (security@fca.gg) have valid files that expire on 2026-12-31 and were not added. Paralov's and Azercosmos's files expire on 2027-01-01. AzInTelecom, CERT.GOV.AZ and both Gibraltar registers need an ordinary browser.
+
+- Link check: a full local check of 4,127 URLs found 3,820 ok, 304 blocked and 3 dead, all belonging to Ticked. None of the new entries' URLs was blocked or dead.

@@ -1175,3 +1175,27 @@
   source: https://elektronskavinjeta.si/en-GB/terms-and-conditions
   source_name: Roadwise Group terms
   comment: The e-vignette seller offers a reward for previously unknown issues, starting at a 50 euro gift certificate, and public credit. Roadwise Group B.V. is based in Utrecht and the policy is on its Slovenian shop.
+
+- name: Simulator Corporate
+  url: https://liquidfc.gg
+  unit: Liquid FC
+  unit_url: https://liquidfc.gg
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://liquidfc.gg/.well-known/security.txt
+  source: https://liquidfc.gg/privacy-policy
+  source_name: Liquid FC privacy policy
+  comment: The contact file gives info@teamliquid.com and expires on 2027-04-15. The mailbox belongs to Team Liquid. Simulator Corporate B.V. in Alkmaar runs the academy site.
+
+- name: Qreate
+  url: https://qreate.gg
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://qreate.gg/.well-known/security.txt
+  source: https://qreate.gg/legal/privacy
+  source_name: Qreate privacy policy
+  comment: The contact file gives security@qreate.gg and expires on 2027-11-10. An individual operator in the Netherlands runs the Discord bot.

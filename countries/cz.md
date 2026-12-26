@@ -2,9 +2,9 @@
 
 [← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-**31 named entries** · 30 active · 0 uncertain · 1 paused
+**32 named entries** · 31 active · 0 uncertain · 1 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (10) · [Disclosure policies](#disclosure-policies) (6) · [Contact only](#contact-only) (15) · [Hall of Fame](#hall-of-fame) (5)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (10) · [Disclosure policies](#disclosure-policies) (6) · [Contact only](#contact-only) (16) · [Hall of Fame](#hall-of-fame) (5)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -54,6 +54,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[CZ.NIC](https://www.nic.cz)|[security.txt](https://nic.cz/.well-known/security.txt)|–|
 |[Erste Group](https://www.erstegroup.com) - [Česká spořitelna](https://www.csas.cz)|[security.txt](https://csas.cz/.well-known/security.txt)|–|
 |[KBC Group](https://www.kbc.com) - [ČSOB](https://www.csob.cz)|–|The security.txt has no Expires field.<br>[security.txt](https://csob.cz/.well-known/security.txt)|
+|[MN Media](https://freesolitaire.gg) - [FreeSolitaire.gg](https://freesolitaire.gg)|[security.txt](https://freesolitaire.gg/.well-known/security.txt)|The contact file gives info@mnmedia.io and expires on 2027-06-11. MN Media s.r.o. in Prague runs the game site.<br>[FreeSolitaire.gg privacy policy](https://freesolitaire.gg/privacy)|
 |[O2 Czech Republic](https://www.o2.cz)|[security.txt](https://www.o2.cz/.well-known/security.txt)|The security.txt contact is the web agency Etnetera.|
 |[Portál veřejné správy](https://gov.cz)|[security.txt](https://gov.cz/.well-known/security.txt)|–|
 |[Rohlik](https://www.rohlik.cz)|–|The security.txt has no Expires field.<br>[security.txt](https://rohlik.cz/.well-known/security.txt)|
