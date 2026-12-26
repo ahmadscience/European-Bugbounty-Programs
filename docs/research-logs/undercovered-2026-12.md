@@ -462,3 +462,5 @@ The blocked and unreachable domains stay unchecked. Many unreachable names on th
 **Security teams.** TF-CSIRT and FIRST list eight teams in Belarus and Kosovo and none on the Isle of Man. GovCERT Kosovo and UBT CERT are already in the directory. CERT.BY publishes incident reporting only, as earlier passes found, and the [KOS-CERT](https://kos-cert.org/) front page carries alerts but no vulnerability intake; neither serves a contact file. BC-CERT.BY and ICT Academy CERT could not be reached. The Kosovo Police and Kosovo Security Force teams have no website in either list.
 
 **Recheck soon.** Augustovo-Company's file expires on 2026-12-31 and Baltinstrument's on 2027-01-01, so neither was added. Strike.by's listed file expires on 2027-01-01.
+
+**Link check.** All 137 URLs in the new entries returned HTTP 200. The local check of 4,264 URLs found 3,947 responding, 314 blocked and 3 dead, all from the Ticked entry that is already `unknown`.
