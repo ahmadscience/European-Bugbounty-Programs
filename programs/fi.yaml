@@ -94,3 +94,1509 @@
   source: https://www.sanoma.com/en/contacts/
   source_name: Sanoma contacts
   comment: The statement takes reports at cert@sanoma.com. The media and learning group is based in Helsinki. Its contact file expired on 2025-12-31.
+
+- name: Wolt
+  url: https://wolt.com
+  platform: hackerone
+  visibility: public
+  type: bug-bounty
+  program_url: https://hackerone.com/wolt
+  rewards: [money]
+  security_txt: https://wolt.com/.well-known/security.txt
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=2646674-9
+  source_name: Finnish business register
+  comment: The contact file points to HackerOne and expires on 2027-07-31. The delivery company is based in Helsinki.
+
+- name: S-Pankki
+  url: https://www.s-pankki.fi
+  platform: hackerone
+  visibility: public
+  type: bug-bounty
+  program_url: https://hackerone.com/s-pankki
+  rewards: [money]
+  security_txt: https://www.s-pankki.fi/.well-known/security.txt
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=2557308-3
+  source_name: Finnish business register
+  comment: The contact file writes its mailbox as turvallisuus at s-pankki.fi, so automated tools cannot read it. The bank is based in Helsinki.
+
+- name: Finnair
+  url: https://finnair.com
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://hackerone.com/finnair_vdp
+  rewards: []
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=0108023-3
+  source_name: Finnish business register
+  comment: The airline is based in Vantaa.
+
+- name: Aiven
+  url: https://aiven.io
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/aiven-mbb-og
+  rewards: [money]
+  source: https://aiven.io/contact
+  source_name: Aiven contact page
+  comment: The programme lists rewards of up to 25,000 USD. The cloud data platform has its head office in Helsinki.
+
+- name: VR Group
+  url: https://vr.fi
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/vr-group-mbb-og1
+  rewards: [money, hall-of-fame]
+  security_txt: https://vr.fi/.well-known/security.txt
+  source: https://www.vr.fi/tietosuoja
+  source_name: VR Group company details
+  comment: The contact file gives security@vr.fi and expires on 2027-12-27. The programme lists rewards of up to 5,000 USD. The state railway company is based in Helsinki.
+
+- name: Posti
+  url: https://posti.fi
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.intigriti.com/programs/posti/postibugbounty/detail
+  rewards: [money]
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=1531864-4
+  source_name: Finnish business register
+  comment: Rewards run from 100 to 2,000 EUR. The postal company is based in Helsinki.
+
+- name: OURA
+  url: https://ouraring.com
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://www.intigriti.com/programs/ourahealthoy/ouravulnerabilitydisclosureprogram/detail
+  rewards: []
+  source: https://ouraring.com/terms-and-conditions
+  source_name: Oura terms and conditions
+  comment: Oura Health Oy makes the Oura Ring and is based in Oulu.
+
+- name: Wärtsilä
+  url: https://wartsila.com
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://www.intigriti.com/programs/wartsila/wartsila-vdp/detail
+  rewards: []
+  security_txt: https://www.wartsila.com/.well-known/security.txt
+  source: https://www.wartsila.com/contact
+  source_name: Wärtsilä contact page
+  comment: The contact file gives psirt@wartsila.com and expires on 2027-12-10. Reports can also go to the company's own page at www.wartsila.com/contact/report-vulnerability, which promises no legal action for good faith research. Head office in Helsinki.
+
+- name: Dude
+  url: https://dude.fi
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://handbook.dude.fi/security-policy
+  rewards: [money]
+  security_txt: https://dude.fi/.well-known/security.txt
+  source: https://www.dude.fi/yhteystiedot
+  source_name: Dude contact page
+  comment: The contact file gives security@dude.fi and expires on 2030-01-01. The policy covers the web agency's own systems and client sites. It usually pays 10 to 50 USD through PayPal. The agency is based in Jyväskylä.
+
+- name: Tuonetti
+  url: https://tuonetti.fi
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://oma.tuonetti.fi/knowledgebase/112/Bug-Bounty--ohjelma.html?language=english
+  rewards: [money]
+  security_txt: https://tuonetti.fi/.well-known/security.txt
+  source: https://www.tuonetti.fi/
+  source_name: Tuonetti company details
+  comment: The contact file gives security@tuonetti.fi and expires on 2029-01-01. The policy offers bounty payments but gives no amounts, and asks for permission before intrusive testing. The web host is based in Hamina.
+
+- name: LähiTapiola
+  url: https://lahitapiola.fi
+  platform: hackerone
+  visibility: public
+  type: bug-bounty
+  rewards: [money]
+  status: unknown
+  source: https://www.lahitapiola.fi/tietoa-lahitapiolasta/uutishuone/ajankohtaista/1310388874909/
+  source_name: LähiTapiola news on the programme
+  comment: The insurer opened a public bug bounty on HackerOne in 2015. The HackerOne page now asks for a login, so its current state is unconfirmed. The contact file writes its mailbox as security at lahitapiola.fi and has no Expires field.
+
+- name: Aktia
+  url: https://aktia.fi
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.aktia.fi/fi/aktia-responsible-disclosure
+  rewards: []
+  security_txt: https://aktia.fi/security.txt
+  source: https://www.aktia.fi/
+  source_name: Aktia company details
+  comment: The contact file gives security@aktia.fi and expires on 2044-03-31. The policy offers safe harbour. The bank is based in Helsinki.
+
+- name: Basware
+  url: https://www.basware.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.basware.com/en/footer/reporting-security-issues
+  rewards: []
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=0592542-4
+  source_name: Finnish business register
+  comment: The page explains how to report security problems in the invoicing services. The company is based in Espoo.
+
+- name: Veikkaus
+  url: https://www.veikkaus.fi
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.veikkausgroup.com/en/veikkaus-vulnerability-disclosure-policy-vdp
+  rewards: []
+  security_txt: https://www.veikkaus.fi/.well-known/security.txt
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=2765220-1
+  source_name: Finnish business register
+  comment: The contact file gives haavoittuvuudet@veikkaus.fi and has no Expires field. The policy offers safe harbour and covers websites, apps and gaming machines. The state gambling company is based in Helsinki.
+
+- name: Finnish Tax Administration
+  url: https://www.vero.fi
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://vdp.vero.fi/p/Policy
+  rewards: []
+  security_txt: https://www.vero.fi/.well-known/security.txt
+  source: https://www.vero.fi/en/About-us/contact-us/
+  source_name: Finnish Tax Administration contact page
+  comment: The contact file points to the report form and expires on 2028-12-31. Reports go through that form and no reward is paid.
+
+- name: KONE
+  url: https://www.kone.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.kone.com/global/en/company/cybersecurity/vulnerability.html
+  rewards: []
+  security_txt: https://www.kone.com/.well-known/security.txt
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=1927400-1
+  source_name: Finnish business register
+  comment: The contact file gives security@kone.com and expires on 2027-12-31. The page describes coordinated disclosure for products and connected services. The lift maker is Finnish.
+
+- name: Valmet
+  url: https://www.valmet.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.valmet.com/company/innovation/advisories/
+  rewards: [hall-of-fame]
+  security_txt: https://www.valmet.com/.well-known/security.txt
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=2553019-8
+  source_name: Finnish business register
+  comment: The contact file points to the same page and expires on 2027-12-31. The page publishes advisories and credits finders. The machinery and automation company is based in Espoo.
+
+- name: Normet
+  url: https://www.normet.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.normet.com/en/security/cvd
+  rewards: []
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=1514200-1
+  source_name: Finnish business register
+  comment: The policy covers mining and tunnelling machines and says there is no bug bounty. The company is based in Iisalmi.
+
+- name: Mirka
+  url: https://mirka.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.mirka.com/en/vdp/
+  rewards: []
+  security_txt: https://www.mirka.com/.well-known/security.txt
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=0721789-4
+  source_name: Finnish business register
+  comment: The contact file gives security@mirka.com and expires on 2027-12-31. The policy authorises research done in good faith. The abrasives maker is based in Jepua.
+
+- name: Valamis
+  url: https://www.valamis.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.valamis.com/security
+  rewards: []
+  source: https://www.valamis.com/contact
+  source_name: Valamis contact page
+  comment: The page lists testing rules and what reporters can expect. The learning platform company is based in Joensuu.
+
+- name: Aiforia
+  url: https://aiforia.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.aiforia.com/security/vulnerability-disclosure
+  rewards: [hall-of-fame]
+  security_txt: https://www.aiforia.com/.well-known/security.txt
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=2534910-2
+  source_name: Finnish business register
+  comment: The contact file gives security@aiforia.com and expires on 2027-08-17. The policy covers the pathology image software and offers credit. The company is based in Helsinki.
+
+- name: Glaston
+  url: https://glaston.net
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://glaston.net/coordinated-vulnerability-disclosure/
+  rewards: []
+  security_txt: https://glaston.net/.well-known/security.txt
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=1651585-0
+  source_name: Finnish business register
+  comment: The contact file gives psirt@glaston.net and has no Expires field. The policy covers glass processing machines and services. The company is based in Helsinki.
+
+- name: AIATELLA
+  url: https://aiatella.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.aiatella.com/security
+  rewards: []
+  security_txt: https://aiatella.com/.well-known/security.txt
+  source: https://aiatella.com/privacy
+  source_name: AIATELLA company details
+  comment: The contact file gives security@aiatella.com and expires on 2027-11-04. The company promises no legal action for good faith reports. It makes medical imaging software in Helsinki.
+
+- name: Choicely
+  url: https://choicely.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.choicely.com/security/vulnerability-disclosure
+  rewards: [hall-of-fame]
+  security_txt: https://www.choicely.com/.well-known/security.txt
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=2562070-8
+  source_name: Finnish business register
+  comment: The contact file gives security@choicely.com and expires on 2027-04-13. The policy covers the app builder and offers public credit. The company is based in Helsinki.
+
+- name: Verda
+  url: https://verda.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://vdp.verda.com/p/Policy
+  rewards: []
+  security_txt: https://verda.com/.well-known/security.txt
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=2886809-8
+  source_name: Finnish business register
+  comment: The contact file gives security@verda.com and expires on 2026-12-31. Reports go through a web form. The AI cloud provider is based in Helsinki.
+
+- name: Bluefors
+  url: https://bluefors.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://bluefors.com/security-and-vulnerability-disclosure-policy/
+  rewards: []
+  security_txt: https://bluefors.com/.well-known/security.txt
+  source: https://bluefors.com/contact/
+  source_name: Bluefors contact page
+  comment: The contact file gives ict-security@bluefors.com and expires on 2030-12-31. The policy covers cryogenic systems and pays no rewards. The company is based in Helsinki.
+
+- name: Bertin Environics
+  url: https://www.environics.fi
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.environics.fi/vulnerability-reporting/
+  rewards: []
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=0660329-1
+  source_name: Finnish business register
+  comment: The policy covers chemical and radiation detectors. Environics Oy is based in Mikkeli.
+
+- name: Summa Defence
+  url: https://summadefence.fi
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://summadefence.fi/sijoittajille/hallinnointi/ilmoita-haavoittuvuudesta/
+  rewards: []
+  source: https://summadefence.fi/yhteystiedot/
+  source_name: Summa Defence contact page
+  comment: The page sets out coordinated disclosure under the EU Cyber Resilience Act. The company is based in Espoo.
+
+- name: Bronto Skylift
+  url: https://brontoskylift.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://brontoskylift.com/vulnerability-disclosure-policy/
+  rewards: []
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=1016431-6
+  source_name: Finnish business register
+  comment: The policy promises a reply in three business days and no legal action. The rescue lift maker is based in Tampere.
+
+- name: Optomed
+  url: https://www.optomed.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.optomed.com/vulnerability-disclosure-policy/
+  rewards: []
+  source: https://www.optomed.com/contact/
+  source_name: Optomed contact page
+  comment: The policy covers eye cameras and offers safe harbour. The company is based in Oulu.
+
+- name: StellarQ
+  url: https://stellarq.fi
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://stellarq.fi/en/security/
+  rewards: []
+  security_txt: https://stellarq.fi/.well-known/security.txt
+  source: https://stellarq.fi/yhteystiedot/
+  source_name: StellarQ contact page
+  comment: The contact file gives security@stellarq.com and expires on 2027-08-18. The page promises a reply in five business days and accepts anonymous reports. The medical software company is based in Turku.
+
+- name: all3D
+  url: https://all3d.fi
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.all3d.fi/en/security-vulnerability-policy
+  rewards: [hall-of-fame]
+  security_txt: https://www.all3d.fi/.well-known/security.txt
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=2590182-5
+  source_name: Finnish business register
+  comment: The contact file gives incident-report@all3d.fi and expires on 2027-09-11. The policy offers credit to finders. The industrial 3D software company is based in Pori.
+
+- name: Eminus Industries
+  url: https://eminus.fi
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://eminus.fi/vulnerability-disclosure-policy/
+  rewards: []
+  security_txt: https://eminus.fi/.well-known/security.txt
+  source: https://eminus.fi/tietosuojaseloste/
+  source_name: Eminus Industries company details
+  comment: The contact file gives compliance@eminus.fi and expires on 2027-11-30. The policy promises a reply in five business days and accepts anonymous reports. The software company is based in Espoo.
+
+- name: Hartela
+  url: https://hartela.fi
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://hartela.fi/fi/tietoturvahaavoittuvuuksien-ilmoittaminen
+  rewards: []
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=0196430-3
+  source_name: Finnish business register
+  comment: The page takes reports at security@hartela.fi and pays no money. The construction company is based in Helsinki.
+
+- name: Finago
+  url: https://finago.fi
+  unit: Finago Oy
+  unit_url: https://finago.fi
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://finago.fi/luottamuskeskus/tietoturva/
+  rewards: []
+  security_txt: https://finago.fi/.well-known/security.txt
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=0836922-4
+  source_name: Finnish business register
+  comment: The contact file gives vulnerabilities@finago.com and has no Expires field. The page asks for reports by email and says there is no public bug bounty. The accounting software company is based in Espoo.
+
+- name: Logoteknia
+  url: https://logoteknia.fi
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.lionrapid.com/security
+  rewards: []
+  security_txt: https://www.lionrapid.com/.well-known/security.txt
+  source: https://www.lionrapid.com/contact
+  source_name: Lionrapid contact page
+  comment: The contact file gives a contact page and expires on 2027-07-01. The translation company in Kuopio runs the Lionrapid localisation service and practises coordinated disclosure.
+
+- name: Porter
+  url: https://www.porter.fi
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.porter.fi/security
+  rewards: []
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=1702326-8
+  source_name: Finnish business register
+  comment: The page asks for vulnerability reports at security@porter.fi. Jaagon Oy in Helsinki runs the document service.
+
+- name: Gosoft
+  url: https://gosoft.fi
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://gosoft.fi/sv/security
+  rewards: []
+  security_txt: https://gosoft.fi/.well-known/security.txt
+  source: https://gosoft.fi/fi
+  source_name: Gosoft company details
+  comment: The contact file gives abuse@gosoft.fi and expires on 2027-10-05. The page names the mailbox for vulnerability reports. The software company is based in Helsinki.
+
+- name: Tietoturva ry
+  url: https://tietoturva.fi
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://tietoturva.fi/en/tietoturva-ry-vulnerability-disclosure-policy
+  rewards: [hall-of-fame]
+  security_txt: https://tietoturva.fi/.well-known/security.txt
+  source: https://tietoturva.fi/en/tietoturva-ry-vulnerability-disclosure-policy
+  source_name: Tietoturva ry disclosure policy
+  comment: The contact file gives info@tietoturva.fi and expires on 2027-12-31. The information security association pays no rewards but can give reporters visibility.
+
+- name: Solita
+  url: https://solita.fi
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.solita.fi/security-policy.txt
+  rewards: []
+  security_txt: https://www.solita.fi/.well-known/security.txt
+  source: https://www.solita.fi/privacy-policy/
+  source_name: Solita company details
+  comment: The contact file gives security@solita.fi and expires on 2028-01-27. The short policy welcomes reports made in good faith and says there is no bug bounty. The IT company is based in Tampere.
+
+- name: SpinDrive
+  url: https://spindrive.fi
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://spindrive.com/product-vulnerability-disclosure-policy/
+  rewards: []
+  security_txt: https://spindrive.fi/.well-known/security.txt
+  source: https://spindrive.com/privacy-policy/
+  source_name: SpinDrive privacy policy
+  comment: The contact file gives security@spindrive.fi and expires on 2027-11-01. The policy covers magnetic bearing products. The company is based in Lappeenranta.
+
+- name: DFIRe
+  url: https://dfire.fi
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://dfire.fi/security_policy.txt
+  rewards: []
+  security_txt: https://dfire.fi/.well-known/security.txt
+  source: https://dfire.fi/terms
+  source_name: DFIRe terms
+  comment: The contact file gives antti@dfire.fi and expires on 2027-08-01. The policy covers the incident response case software. The company is based in Espoo.
+
+- name: VakaCloud
+  url: https://vakacloud.fi
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://vakacloud.fi/security/vulnerability-disclosure/
+  rewards: []
+  security_txt: https://vakacloud.fi/.well-known/security.txt
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=3449438-7
+  source_name: Finnish business register
+  comment: The contact file gives security@vakacloud.fi and expires on 2027-11-27. The policy covers the childcare software that Hanhinen.net Consulting Oy runs.
+
+- name: Moosedog
+  url: https://moosedog.fi
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://moosedog.fi/.well-known/disclosure-policy.txt
+  rewards: [hall-of-fame]
+  security_txt: https://moosedog.fi/.well-known/security.txt
+  source: https://moosedog.fi/
+  source_name: Moosedog company details
+  comment: The contact file gives security@moosedog.fi and expires on 2028-06-30. The file also links to a hall of fame. The consultancy is based in Turku.
+
+- name: Stationify
+  url: https://stationify.fi
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://stationify.fi/security/
+  rewards: []
+  security_txt: https://stationify.fi/.well-known/security.txt
+  source: https://stationify.fi/
+  source_name: Stationify company details
+  comment: The contact file gives security@stationify.fi and expires on 2027-12-11. The page promises a reply in three working days. The app and game studio is based in Helsinki.
+
+- name: Sulle
+  url: https://sulle.fi
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://sulle.fi/fi/haavoittuvuudet/
+  rewards: []
+  security_txt: https://sulle.fi/.well-known/security.txt
+  source: https://sulle.fi/
+  source_name: Sulle company details
+  comment: The contact file gives security@sulle.fi and expires on 2027-09-30. The page explains how to report and what the service promises in return. Puida Oy in Lahti runs it.
+
+- name: Meshly
+  url: https://meshly.fi
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://meshly.fi/trust
+  rewards: []
+  security_txt: https://meshly.fi/.well-known/security.txt
+  source: https://meshly.fi/
+  source_name: Meshly company details
+  comment: The contact file gives hello@meshly.fi and expires on 2027-05-17. The trust page has a section on reporting vulnerabilities. The software company is based in Helsinki.
+
+- name: RehtIO
+  url: https://rehtio.fi
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://rehtio.fi/vulnerability-disclosure
+  rewards: []
+  security_txt: https://rehtio.fi/.well-known/security.txt
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=3637302-8
+  source_name: Finnish business register
+  comment: The contact file gives security@rehtio.fi and expires on 2027-06-17. The policy covers the whistleblowing service and its website. The company is based in Porvoo.
+
+- name: Thril
+  url: https://thril.fi
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://thril.fi/security-policy.txt
+  rewards: []
+  security_txt: https://thril.fi/.well-known/security.txt
+  source: https://thril.fi/
+  source_name: Thril site
+  comment: The contact file gives security@thril.fi and expires on 2027-11-23. The policy promises a reply in five working days. Sportribe Oy runs the sports booking service.
+
+- name: Presentor
+  url: https://presentor.fi
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://presentor.fi/security-policy/
+  rewards: []
+  security_txt: https://presentor.fi/.well-known/security.txt
+  source: https://presentor.fi/
+  source_name: Presentor site
+  comment: The contact file gives contact@presentor.fi and expires on 2027-09-09. The policy covers the OwnPresentor sales app. The company is based in Helsinki.
+
+- name: Web Your Services
+  url: https://wys.fi
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.wys.fi/security
+  rewards: []
+  security_txt: https://www.wys.fi/.well-known/security.txt
+  source: https://www.wys.fi/
+  source_name: Web Your Services site
+  comment: The contact file gives helpdesk@wys.fi and expires on 2027-12-18. The page covers the WYS Platform and its third party components. The company is based in Helsinki.
+
+- name: Wiurila Manor
+  url: https://wiurilankartano.fi
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://wiurilankartano.fi/luottamus
+  rewards: []
+  security_txt: https://wiurilankartano.fi/.well-known/security.txt
+  source: https://wiurilankartano.fi/
+  source_name: Wiurila Manor site
+  comment: The contact file gives security@wiurilankartano.fi and expires on 2027-06-12. The page promises a reply within 72 hours. The manor in Salo runs a restaurant, museums and lodging.
+
+- name: Suncomet
+  url: https://suncomet.fi
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://suncomet.fi/tietoturvailmoitus/
+  rewards: []
+  security_txt: https://suncomet.fi/.well-known/security.txt
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=3170518-5
+  source_name: Finnish business register
+  comment: The contact file points to the same page and expires on 2027-07-10. The page has a report form and promises a reply in three working days. The web host is based in Sysmä.
+
+- name: Matriculation Examination Board
+  url: https://www.ylioppilastutkinto.fi
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.abitti.fi/security/
+  rewards: []
+  security_txt: https://www.abitti.fi/.well-known/security.txt
+  source: https://www.abitti.fi/security/
+  source_name: Abitti security page
+  comment: The contact file gives a contact page and expires on 2027-03-29. The page covers the Abitti exam system and says rewards are not normally paid. The state board runs the Finnish school leaving exam.
+
+- name: Quanscient
+  url: https://quanscient.com
+  platform: openbugbounty
+  visibility: public
+  type: bug-bounty
+  program_url: https://openbugbounty.org/bugbounty/Quanscient/
+  rewards: []
+  security_txt: https://quanscient.com/.well-known/security.txt
+  source: https://quanscient.com/about-us
+  source_name: Quanscient company details
+  comment: The contact file gives security@quanscient.com and expires on 2027-12-01. Reports go through Open Bug Bounty, whose page has a bot check. The simulation software company is based in Tampere.
+
+- name: City of Helsinki
+  url: https://www.hel.fi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.hel.fi/.well-known/security.txt
+  source: https://www.hel.fi/fi
+  source_name: City of Helsinki site
+  comment: The contact file gives csirt@hel.fi and expires on 2027-10-09. The file covers the city's own services.
+
+- name: City of Espoo
+  url: https://www.espoo.fi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.espooavustukset.fi/.well-known/security.txt
+  source: https://www.espooavustukset.fi/
+  source_name: Espoo grant service
+  comment: The contact file gives tietoturva@espoo.fi and its expiry changes from day to day. The file is served on the city's grant service.
+
+- name: City of Ylivieska
+  url: https://www.ylivieska.fi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.ylivieska.fi/.well-known/security.txt
+  source: https://www.ylivieska.fi/
+  source_name: City of Ylivieska site
+  comment: The contact file gives soc@jict.fi and expires on 2028-11-05. JICT, the municipal IT company of the region, receives the reports.
+
+- name: Municipality of Sulkava
+  url: https://sulkava.fi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://sulkava.fi/.well-known/security.txt
+  source: https://sulkava.fi/
+  source_name: Municipality of Sulkava site
+  comment: The contact file gives tietoturva@sulkava.fi and expires on 2027-11-01. The municipality is in South Savo.
+
+- name: Kela
+  url: https://www.kela.fi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.kela.fi/.well-known/security.txt
+  source: https://www.kela.fi/contact-us
+  source_name: Kela contact page
+  comment: The contact file gives tilannekuvakeskus@kela.fi and expires on 2028-04-01. Kela is the Social Insurance Institution of Finland.
+
+- name: Digital and Population Data Services Agency
+  url: https://dvv.fi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.suomi.fi/.well-known/security.txt
+  source: https://www.suomi.fi/
+  source_name: Suomi.fi site
+  comment: The contact file gives turvallisuus@dvv.fi and expires on 2027-05-31. The file is served on Suomi.fi, the state service portal. The agency ran a paid bug bounty for Suomi.fi from October 2022 to April 2023.
+
+- name: Ministry for Foreign Affairs of Finland
+  url: https://um.fi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://um.fi/.well-known/security.txt
+  source: https://um.fi/etusivu
+  source_name: Ministry for Foreign Affairs of Finland site
+  comment: The contact file gives tietoturva.um@gov.fi and has no Expires field. This is the ministry's own mailbox.
+
+- name: HUS Helsinki University Hospital
+  url: https://www.hus.fi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.hus.fi/.well-known/security.txt
+  source: https://www.hus.fi/
+  source_name: HUS Helsinki University Hospital site
+  comment: The contact file gives tietoturva@hus.fi and expires on 2026-12-31. The public hospital group serves the Helsinki region.
+
+- name: Finnish Centre for Pensions
+  url: https://www.etk.fi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.telp.fi/.well-known/security.txt
+  source: https://www.etk.fi/en/
+  source_name: Finnish Centre for Pensions site
+  comment: The contact file gives security@etk.fi and expires on 2030-12-31. The file is served on the telp.fi service of the public pension body.
+
+- name: Finavia
+  url: https://www.finavia.fi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.finavia.fi/.well-known/security.txt
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=2302570-2
+  source_name: Finnish business register
+  comment: The contact file points to a secure mail form and expires on 2027-12-31. The state airport company is based in Vantaa.
+
+- name: Arctia
+  url: https://arctia.fi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://arctia.fi/security.txt
+  source: https://www.arctia.fi/ota-yhteytta.html
+  source_name: Arctia contact page
+  comment: The contact file gives sirt@arctia.fi and expires on 2027-03-31. The state icebreaker company is based in Helsinki.
+
+- name: Yle
+  url: https://yle.fi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://yle.fi/.well-known/security.txt
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=0215438-8
+  source_name: Finnish business register
+  comment: The contact file gives netsec@yle.fi and expires on 2026-12-31. Yle is the national broadcaster and is based in Helsinki.
+
+- name: CSC
+  url: https://csc.fi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://csc.fi/.well-known/security.txt
+  source: https://csc.fi/tietoa-meista/yhteystiedot/
+  source_name: CSC contact page
+  comment: The contact file gives security@csc.fi and expires on 2027-11-30. CSC is the state IT centre for science and is based in Espoo.
+
+- name: University of Turku
+  url: https://www.utu.fi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://utu.fi/.well-known/security.txt
+  source: https://www.utu.fi/fi
+  source_name: University of Turku site
+  comment: The contact file gives security@utu.fi and expires on 2027-01-01. The file covers the university's websites.
+
+- name: University of Oulu
+  url: https://www.oulu.fi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.oulu.fi/.well-known/security.txt
+  source: https://www.oulu.fi/fi
+  source_name: University of Oulu site
+  comment: The contact file gives security@oulu.fi and expires on 2029-02-02. The file covers the university's websites.
+
+- name: University of Helsinki
+  url: https://www.helsinki.fi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.helsinki.fi/.well-known/security.txt
+  source: https://www.helsinki.fi/fi
+  source_name: University of Helsinki site
+  comment: The contact file gives grp-nxstage-tech@helsinki.fi and expires on 2027-12-30. The mailbox belongs to the web team.
+
+- name: Kuntarahoitus
+  url: https://kuntarahoitus.fi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.kuntarahoitus.fi/security.txt
+  source: https://www.kuntarahoitus.fi/tietoa-meista/yhteystiedot
+  source_name: Kuntarahoitus contact page
+  comment: The contact file gives security@kuntarahoitus.fi and expires on 2036-02-25. The public sector lender, also called MuniFin, is based in Helsinki.
+
+- name: Kraftnät Åland
+  url: https://kraftnat.ax
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://kraftnat.ax/.well-known/security.txt
+  source: https://kraftnat.ax/
+  source_name: Kraftnät Åland site
+  comment: The contact file gives security@kraftnat.ax and expires on 2030-01-01. The company runs the power grid of the Åland Islands.
+
+- name: Kymen Vesi
+  url: https://kymenvesi.fi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://kymenvesi.fi/.well-known/security.txt
+  source: https://kymenvesi.fi/yhteystiedot/
+  source_name: Kymen Vesi contact page
+  comment: The contact file gives ttr@kymenvesi.fi and expires on 2027-12-31. The water company is based in Kotka.
+
+- name: Lappeenrannan Energia
+  url: https://www.lappeenrannanenergia.fi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.lappeenrannanenergia.fi/.well-known/security.txt
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=1796558-9
+  source_name: Finnish business register
+  comment: The contact file gives tietoturva@lreoy.fi and expires on 2027-10-13. The city energy company is based in Lappeenranta.
+
+- name: Rosk'n Roll
+  url: https://rosknroll.fi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://rosknroll.fi/security.txt
+  source: https://rosknroll.fi/tietosuoja/
+  source_name: Rosk'n Roll privacy page
+  comment: The contact file gives tietoturva@rosknroll.fi and expires on 2027-12-01. The municipal waste company is based in Lohja.
+
+- name: Suomen Huoltovarmuusdata
+  url: https://www.huoltovarmuusdata.fi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.huoltovarmuusdata.fi/.well-known/security.txt
+  source: https://www.huoltovarmuusdata.fi/
+  source_name: Suomen Huoltovarmuusdata site
+  comment: The contact file gives tietoturva@nesadata.fi and expires on 2028-10-31. The company provides secure data services for critical infrastructure and is based in Helsinki.
+
+- name: Vaisala
+  url: https://www.vaisala.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.vaisala.com/.well-known/security.txt
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=0124416-2
+  source_name: Finnish business register
+  comment: The contact file gives security@vaisala.com and has no Expires field. The weather and measurement company is based in Vantaa.
+
+- name: Ponsse
+  url: https://www.ponsse.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.ponsse.com/.well-known/security.txt
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=0934209-0
+  source_name: Finnish business register
+  comment: The contact file gives vulnerabilityreporting@ponsse.com and expires on 2027-08-31. The forest machine maker is based in Vieremä.
+
+- name: F-Secure
+  url: https://www.f-secure.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.f-secure.com/.well-known/security.txt
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=3269349-7
+  source_name: Finnish business register
+  comment: The contact file gives security@f-secure.com and has no Expires field. The consumer security company is based in Helsinki. Its former reward programme page now redirects to the front page.
+
+- name: Kesko
+  url: https://www.kesko.fi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.k-citymarket.fi/.well-known/security.txt
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=0109862-8
+  source_name: Finnish business register
+  comment: The contact file gives security@kesko.fi and expires on 2030-02-06. The file is served on the retail group's K-Citymarket site. Kesko is based in Helsinki.
+
+- name: Fortum
+  url: https://www.fortum.fi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.fortum.fi/.well-known/security.txt
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=1463611-4
+  source_name: Finnish business register
+  comment: The contact file gives security.alert@fortum.com and expires on 2026-12-31. The energy company is based in Espoo.
+
+- name: Fazer
+  url: https://www.fazer.fi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.fazer.fi/.well-known/security.txt
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=0202669-3
+  source_name: Finnish business register
+  comment: The contact file gives information.security@fazer.com and expires on 2027-12-01. The food company is based in Vantaa.
+
+- name: Amer Sports
+  url: https://www.amersports.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.amersports.com/.well-known/security.txt
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=0131505-5
+  source_name: Finnish business register
+  comment: The contact file gives security@amersports.com and expires on 2026-12-31. The sports equipment company is based in Helsinki.
+
+- name: DNA
+  url: https://www.dna.fi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.dna.fi/.well-known/security.txt
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=0592509-6
+  source_name: Finnish business register
+  comment: The contact file gives security@dnaip.fi and has no Expires field. The telecom operator is based in Helsinki.
+
+- name: Elenia
+  url: https://www.elenia.fi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.elenia.fi/.well-known/security.txt
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=3001882-6
+  source_name: Finnish business register
+  comment: The contact file gives tietoturva@elenia.fi and expires on 2027-12-16. The power grid company is based in Tampere.
+
+- name: Terveystalo
+  url: https://www.terveystalo.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://omaep.fi/.well-known/security.txt
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=2575979-3
+  source_name: Finnish business register
+  comment: The contact file gives csc@terveystalo.com and expires on 2028-01-31. The file is served on the OmaEP patient service. The healthcare company is based in Helsinki and says it has no active bug bounty.
+
+- name: Mehiläinen
+  url: https://www.mehilainen.fi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.omakymenlaakso.fi/.well-known/security.txt
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=1927556-5
+  source_name: Finnish business register
+  comment: The contact file gives security@mehilainen.fi and has no Expires field. The file is served on a regional patient service and says there is no bug bounty. The healthcare company is based in Helsinki.
+
+- name: Fennia
+  url: https://www.fennia.fi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.fennia.fi/security.txt
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=0196826-7
+  source_name: Finnish business register
+  comment: The contact file gives security@fennia.fi and expires on 2026-12-31. The mutual insurer is based in Helsinki.
+
+- name: Epassi
+  url: https://epassi.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://epassi.com/.well-known/security.txt
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=3220764-7
+  source_name: Finnish business register
+  comment: The contact file gives security@epassi.com and expires on 2030-08-09. The employee benefits company is based in Helsinki.
+
+- name: Supermetrics
+  url: https://supermetrics.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://supermetrics.com/.well-known/security.txt
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=2552282-5
+  source_name: Finnish business register
+  comment: The contact file gives security@supermetrics.com and expires on 2027-01-31. The marketing data company is based in Helsinki.
+
+- name: ICEYE
+  url: https://www.iceye.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.iceye.com/.well-known/security.txt
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=2639822-1
+  source_name: Finnish business register
+  comment: The contact file gives security_reports@iceye.fi and expires on 2028-01-01. The radar satellite company is based in Espoo.
+
+- name: Hoxhunt
+  url: https://hoxhunt.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://hoxhunt.com/.well-known/security.txt
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=2758722-7
+  source_name: Finnish business register
+  comment: The contact file gives security@hoxhunt.com and expires on 2027-12-01. The security training company is based in Helsinki.
+
+- name: Swappie
+  url: https://swappie.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://swappie.com/.well-known/security.txt
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=2692328-4
+  source_name: Finnish business register
+  comment: The contact file gives security@swappie.com and expires on 2027-09-04. The refurbished phone seller is based in Helsinki.
+
+- name: Yousician
+  url: https://yousician.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://yousician.com/.well-known/security.txt
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=2374364-0
+  source_name: Finnish business register
+  comment: The contact file gives security@yousician.com and expires on 2030-12-31. The music learning app company is based in Helsinki.
+
+- name: Polar
+  url: https://www.polar.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.polar.com/.well-known/security.txt
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=0209911-2
+  source_name: Finnish business register
+  comment: The contact file gives security@polar.com and has no Expires field. The sports watch maker is based in Kempele.
+
+- name: Genelec
+  url: https://www.genelec.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.genelec.com/.well-known/security.txt
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=0201193-4
+  source_name: Finnish business register
+  comment: The contact file gives security@genelec.com and has no Expires field. The loudspeaker maker is based in Iisalmi.
+
+- name: Sitowise
+  url: https://www.sitowise.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.sitowise.com/security.txt
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=2767842-8
+  source_name: Finnish business register
+  comment: The contact file gives security@sitowise.com and expires on 2044-03-31. The engineering company is based in Espoo.
+
+- name: Loihde
+  url: https://www.loihde.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://loihde.com/security.txt
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=0747682-9
+  source_name: Finnish business register
+  comment: The contact file gives tietoturva@loihde.com and expires on 2030-01-09. The security and data company is based in Vaasa.
+
+- name: Vertex Systems
+  url: https://vertex.fi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://vertex.fi/.well-known/security.txt
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=0289214-5
+  source_name: Finnish business register
+  comment: The contact file gives security@vertex.fi and expires on 2027-12-31. The CAD software company is based in Tampere.
+
+- name: Lyyti
+  url: https://www.lyyti.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.lyyti.fi/.well-known/security.txt
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=2117752-6
+  source_name: Finnish business register
+  comment: The contact file gives security@lyyti.com and has no Expires field. The event software company is based in Turku.
+
+- name: Mint Security
+  url: https://mintsecurity.fi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.mintsecurity.fi/security.txt
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=2731258-1
+  source_name: Finnish business register
+  comment: The contact file gives security@mintsecurity.fi and expires on 2026-12-30. The security consultancy is based in Espoo.
+
+- name: Broman Group
+  url: https://www.motonet.fi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.motonet.fi/.well-known/security.txt
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=0699457-9
+  source_name: Finnish business register
+  comment: The contact file gives security@bromangroup.fi and expires on 2027-12-31. The file is served on the Motonet store. The car parts retailer is based in Joensuu.
+
+- name: Metos
+  url: https://metos.fi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.metos.fi/.well-known/security.txt
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=0108466-4
+  source_name: Finnish business register
+  comment: The contact file gives product-security@metos.com and expires on 2027-09-10. The mailbox is for product security. The professional kitchen maker is based in Kerava.
+
+- name: TPE Turun Pelti ja Eristys
+  url: https://www.tpe.fi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.tpe.fi/.well-known/security.txt
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=2379699-6
+  source_name: Finnish business register
+  comment: The contact file gives security@tpe.fi and expires on 2035-01-01. The facade contractor is based in Piikkiö.
+
+- name: Coinmotion
+  url: https://coinmotion.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://coinmotion.com/.well-known/security.txt
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=2469683-1
+  source_name: Finnish business register
+  comment: The contact file gives a contact page and expires on 2027-08-25. The crypto broker is based in Jyväskylä.
+
+- name: Global Wire
+  url: https://gw.fi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.gw.fi/.well-known/security.txt
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=1476453-8
+  source_name: Finnish business register
+  comment: The contact file gives security-alert@gw.fi and expires on 2027-03-27. The network security company is based in Ylivieska.
+
+- name: Sim Finland
+  url: https://sim.fi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://sim.fi/.well-known/security.txt
+  source: https://sim.fi/
+  source_name: Sim Finland site
+  comment: The contact file gives security@sim.fi and expires on 2027-06-30. The hair product maker is based in Tampere.
+
+- name: A-lehdet
+  url: https://a-lehdet.fi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://a-lehdet.fi/.well-known/security.txt
+  source: https://www.a-lehdet.fi/artikkelit/tietosuojaseloste
+  source_name: A-lehdet company details
+  comment: The contact file gives IT-security@a-lehdet.fi and has no Expires field. The magazine publisher is based in Helsinki.
+
+- name: Aimosti
+  url: https://aimosti.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://aimosti.com/.well-known/security.txt
+  source: https://www.aimosti.com/
+  source_name: Aimosti company details
+  comment: The contact file gives security@aimosti.com and expires on 2027-12-31. The company in Oulu sells reports on personal genome data.
+
+- name: Coronaria
+  url: https://coronaria.fi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://coronaria.fi/security.txt
+  source: https://www.coronaria.fi/yhteystiedot/yritykset-ja-laskutusosoitteet/
+  source_name: Coronaria company details
+  comment: The contact file gives security@coronaria.fi and expires on 2029-12-31. The healthcare company is Finnish and has its head office in Oulu.
+
+- name: Framery
+  url: https://framery.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://framery.com/.well-known/security.txt
+  source: https://framery.com/fi/tietosuojakaytanto/
+  source_name: Framery company details
+  comment: The contact file gives security@framery.com and expires on 2030-12-31. The office pod maker is based in Tampere.
+
+- name: Isolta
+  url: https://isolta.fi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://isolta.fi/.well-known/security.txt
+  source: https://www.isolta.fi/yritys/
+  source_name: Isolta company details
+  comment: The contact file gives security@isolta.com and has no Expires field. The invoicing software company is based in Espoo.
+
+- name: Kannustalo
+  url: https://kannustalo.fi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://kannustalo.fi/.well-known/security.txt
+  source: https://www.kannustalo.fi/ota-yhteytta/
+  source_name: Kannustalo company details
+  comment: The contact file gives tietoturva@kannustalo.fi and expires on 2027-12-31. The house builder is based in Kannus.
+
+- name: Lemonsoft
+  url: https://lemonsoft.fi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://lemonsoft.fi/.well-known/security.txt
+  source: https://lemonsoft.fi/
+  source_name: Lemonsoft company details
+  comment: The contact file gives security@lemonsoft.fi and has no Expires field. The business software company is based in Vaasa.
+
+- name: Neova
+  url: https://neova-group.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://neova-group.com/.well-known/security.txt
+  source: https://www.neova-group.com/contact/
+  source_name: Neova company details
+  comment: The contact file gives security@neova-group.com and expires on 2027-10-26. The peat and growing media company is based in Jyväskylä.
+
+- name: Nitor
+  url: https://nitor.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://nitor.com/.well-known/security.txt
+  source: https://nitor.com/fi
+  source_name: Nitor company details
+  comment: The contact file gives security@nitor.com and expires on 2027-10-02. The software consultancy is based in Helsinki.
+
+- name: NovaSolu
+  url: https://novasolu.fi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://novasolu.fi/.well-known/security.txt
+  source: https://novasolu.fi/yhteystiedot
+  source_name: NovaSolu company details
+  comment: The contact file gives security@novasolu.fi and expires on 2027-12-23. The digital agency is based in Korkeakoski.
+
+- name: Oobu
+  url: https://oobu.fi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://oobu.fi/.well-known/security.txt
+  source: https://www.oobu.fi/meista
+  source_name: Oobu company details
+  comment: The contact file gives security@oobu.fi and expires on 2027-10-28. Le Grazie Catering Oy runs the restaurant in Turku.
+
+- name: Phenomenal
+  url: https://phenomenal.fi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://phenomenal.fi/.well-known/security.txt
+  source: https://phenomenal.fi/
+  source_name: Phenomenal company details
+  comment: The contact file gives security@phenomenal.fi and expires on 2027-08-19. The software company is based in Rauma.
+
+- name: Ruokaboksi
+  url: https://ruokaboksi.fi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ruokaboksi.fi/.well-known/security.txt
+  source: https://ruokaboksi.fi/
+  source_name: Ruokaboksi company details
+  comment: The contact file gives security@ruokaboksi.fi and has no Expires field. The meal kit company is based in Helsinki.
+
+- name: Seravo
+  url: https://seravo.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://seravo.com/.well-known/security.txt
+  source: https://seravo.com/fi/ota-yhteytta/
+  source_name: Seravo company details
+  comment: The contact file gives security@seravo.com and has no Expires field. The WordPress host is based in Tampere.
+
+- name: Supercell
+  url: https://supercell.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://supercell.com/.well-known/security.txt
+  source: https://supercell.com/en/terms-of-service/
+  source_name: Supercell company details
+  comment: The contact file gives vulncoord@supercell.com and expires on 2026-12-30. The mobile game company is based in Helsinki.
+
+- name: Svenska Teatern
+  url: https://svenskateatern.fi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://svenskateatern.fi/.well-known/security.txt
+  source: https://svenskateatern.fi/kontaktuppgifter/
+  source_name: Svenska Teatern company details
+  comment: The contact file gives security@svenskateatern.fi and expires on 2028-12-30. The Swedish language theatre is in Helsinki.
+
+- name: Valio
+  url: https://valio.fi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://valio.fi/.well-known/security.txt
+  source: https://www.valio.fi/privacy-statement-for-valios-visitors/
+  source_name: Valio company details
+  comment: The contact file gives security@valio.fi and expires on 2027-09-23. The dairy company is based in Helsinki.
+
+- name: Valu Digital
+  url: https://valu.fi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://valu.fi/.well-known/security.txt
+  source: https://www.valu.fi/
+  source_name: Valu Digital company details
+  comment: The contact file gives tietoturva@valu.fi and expires on 2027-09-24. The web agency is based in Jyväskylä.
+
+- name: Verkkokauppa.com
+  url: https://verkkokauppa.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://verkkokauppa.com/.well-known/security.txt
+  source: https://www.verkkokauppa.com/yhteystiedot
+  source_name: Verkkokauppa.com company details
+  comment: The contact file gives security@verkkokauppa.com and expires on 2027-02-01. The online retailer is based in Helsinki.
+
+- name: Vertisk
+  url: https://vertisk.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://vertisk.com/.well-known/security.txt
+  source: https://www.vertisk.com/
+  source_name: Vertisk company details
+  comment: The contact file gives security@vertisk.com and expires on 2027-11-04. The company in Vaasa makes an analysis service for the lift industry.
+
+- name: Wapice
+  url: https://wapice.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://wapice.com/.well-known/security.txt
+  source: https://wapice.com/fi/yhteystiedot/
+  source_name: Wapice company details
+  comment: The contact file gives sirt@wapice.com and expires on 2027-12-31. The industrial software company is based in Vaasa.
+
+- name: Webcat
+  url: https://webcat.fi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://webcat.fi/.well-known/security.txt
+  source: https://webcat.fi/
+  source_name: Webcat company details
+  comment: The contact file gives security@webcat.fi and expires on 2027-12-31. Clouden Oy in Helsinki runs the domain and web hosting service.
+
+- name: Zapflow
+  url: https://zapflow.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://zapflow.com/.well-known/security.txt
+  source: https://www.zapflow.com/
+  source_name: Zapflow company details
+  comment: The contact file gives security@zapflow.com and expires on 2027-10-18. The investment software company is based in Espoo.
+
+- name: NexPath
+  url: https://nexpath.fi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://nexpath.fi/.well-known/security.txt
+  source: https://nexpath.fi/
+  source_name: NexPath company details
+  comment: The contact file gives security@nexpath.eu and expires on 2027-09-01. The FAQ also explains how to report a security issue. The career guidance company is based in Helsinki.
+
+- name: Nordea
+  url: https://www.nordea.com
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://hackerone.com/nordea
+  rewards: [hall-of-fame]
+  source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=2858394-9
+  source_name: Finnish business register
+  comment: The bank covers the whole Nordic region. Its parent, Nordea Bank Abp, is registered in Finland.

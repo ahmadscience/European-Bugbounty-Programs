@@ -1182,3 +1182,14 @@
   source: https://planningportal.im/about
   source_name: Planning Portal IoM about page
   comment: The contact file gives contact@planningportal.im and expires on 2027-12-01. Keen Property 1 Ltd in London runs the independent planning data site for the Isle of Man.
+
+- name: Tiquo
+  url: https://www.tiquo.co
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.tiquo.co/fi/bug-bounty
+  rewards: [money]
+  source: https://www.tiquo.co/fi/legals/privacy-policy
+  source_name: Tiquo privacy policy
+  comment: The programme sets rewards case by case and pays within 30 days of rating a report. Tiquo Ltd runs the venue management software from London.
