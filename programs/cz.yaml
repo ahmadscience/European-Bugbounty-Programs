@@ -319,3 +319,16 @@
   source: https://freesolitaire.gg/privacy
   source_name: FreeSolitaire.gg privacy policy
   comment: The contact file gives info@mnmedia.io and expires on 2027-06-11. MN Media s.r.o. in Prague runs the game site.
+
+- name: WebGroup Czech Republic
+  url: https://www.xvideos.com
+  unit: XVIDEOS
+  unit_url: https://www.xvideos.com
+  platform: hackerone
+  visibility: public
+  type: bug-bounty
+  program_url: https://hackerone.com/xvideos
+  rewards: [money]
+  source: https://info.xvideos.net/legal/tos
+  source_name: XVIDEOS terms
+  comment: Adult video sites. The operator is registered in Prague.

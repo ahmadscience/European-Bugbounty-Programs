@@ -33,7 +33,7 @@ A directory of bug bounty programs, vulnerability disclosure policies (VDP), res
 | `scripts/render.py` | Validator and renderer. Holds the allowed values: `COUNTRIES`, `PLATFORMS`, `TYPES`, `REWARDS`, `STATUS`. | Yes |
 | `scripts/build_site.py`, `site/` | Builds the website into `_site/` (gitignored) from the same data: a page per country, paid programs, A to Z, search and sitemap. It takes its questions and answers from the README. `site/` holds the styles, search script, icon and share image. | Yes |
 | `scripts/check_links.py` | Checks every URL and parses every listed `security.txt` (RFC 9116). `--strict` fails on dead links of active entries. | Yes |
-| `scripts/discover.py` | Lead generator: Tranco ccTLD `security.txt` sweep, YesWeHack API, bounty-targets-data, diodb. Writes `discovery.md` and `discovery.csv` (gitignored). | Yes |
+| `scripts/discover.py` | Lead generator: Tranco ccTLD `security.txt` sweep, YesWeHack and Intigriti APIs, bounty-targets-data, diodb. Reports every platform program that is not listed, `?` if its country is unclear. Writes `discovery.md` and `discovery.csv` (gitignored). | Yes |
 | `scripts/securitytxt.py` | Shared `security.txt` fetch and parse. User agent overridable with `SECURITYTXT_UA`. | Yes |
 | `tests/` | Unit tests for the validator, the renderer and the website. | Yes |
 | `docs/agent-brief.md` | Evidence standard and research method that the first-pass research agents followed. Reuse it for new research. | Yes |

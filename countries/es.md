@@ -4,9 +4,9 @@
 
 Where to report a security vulnerability to organizations based in Spain: 5 bug bounties, 9 disclosure policies and 4 security contacts, each with a link to its source.
 
-**22 named entries** · 18 active · 3 uncertain · 1 paused
+**23 named entries** · 18 active · 3 uncertain · 2 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (5) · [Private bug bounties](#private-bug-bounties) (3) · [Disclosure policies](#disclosure-policies) (10) · [Contact only](#contact-only) (4) · [Hall of Fame](#hall-of-fame) (1)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (6) · [Private bug bounties](#private-bug-bounties) (3) · [Disclosure policies](#disclosure-policies) (10) · [Contact only](#contact-only) (4) · [Hall of Fame](#hall-of-fame) (1)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -23,6 +23,7 @@ Active programs with cash rewards · **4**
 |[Marketplace Expert SL](https://marketplace.atlassian.com/vendors/1210926)|[Bugcrowd](https://bugcrowd.com/engagements/marketplaceexpert)|<span title="Money">💰</span>|Madrid-based Atlassian Marketplace vendor, also known as Kintosoft. Covers its Jira apps.|
 |[Wallbox](https://wallbox.com)|[Policy](https://wallbox.com/.well-known/security-policy.html)<br>[security.txt](https://wallbox.com/.well-known/security.txt)|<span title="Money">💰</span>|-|
 |[Cabify](https://cabify.com) <span title="Paused">⏸️</span>|[Policy](https://cabify.com/.well-known/bounty.txt)<br>[security.txt](https://cabify.com/.well-known/security.txt)|Unspecified|Paused from November 2026 until the end of Q1 2027 because of a flood of LLM-generated reports.|
+|[Salto Systems](https://saltosystems.com) - [Salto Home Solutions](https://saltosystems.com) <span title="Paused">⏸️</span>|[Intigriti](https://www.intigriti.com/programs/saltosystems/saltohomesolutions/detail)|<span title="Money">💰</span>|Rewards from 5 to 2,000 EUR for the home lock products. The company is based in Oiartzun. Intigriti showed the program as suspended on 2026-12-27.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/959800Z1W7FEU0H5C437)|
 
 ## Private bug bounties
 

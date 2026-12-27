@@ -114,11 +114,11 @@
   platform: bugcrowd
   visibility: private-known
   type: bug-bounty
-  status: unknown
-  rewards: []
+  program_url: https://bugcrowd.com/engagements/sap-private-invite
+  rewards: [money]
   source: https://www.sap.com/about/trust-center/security/incident-management.html
   source_name: SAP Trust Center
-  comment: SAP confirms the invitation-only program. The linked platform page was inaccessible on recheck.
+  comment: Invitation only. Bugcrowd shows the program page and the roster lists rewards of up to 20,000 USD. SAP customers, partners and employees cannot take part.
 
 - name: Siemens
   url: https://www.siemens.com
@@ -734,3 +734,348 @@
   source: https://verdigado.com/impressum/
   source_name: verdigado imprint
   comment: The contact file gives security@verdigado.com and expires on 2027-01-25. The policy sets rewards by severity and also covers services run by Netzbegrünung. The cooperative hosts IT for the German Greens and is registered in Nuremberg.
+
+- name: Nextcloud
+  url: https://nextcloud.com
+  platform: hackerone
+  visibility: public
+  type: bug-bounty
+  program_url: https://hackerone.com/nextcloud
+  rewards: [money]
+  source: https://nextcloud.com/impressum/
+  source_name: Nextcloud imprint
+  comment: Covers the server, the desktop and mobile clients and many apps of the self-hosted file and collaboration platform.
+
+- name: SoundCloud
+  url: https://soundcloud.com
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/soundcloud
+  rewards: [money]
+  source: https://soundcloud.com/imprint
+  source_name: SoundCloud imprint
+  comment: Rewards of up to 4,500 USD on the roster. The music platform is registered in Berlin.
+
+- name: Henkel
+  url: https://www.henkel.com
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://hackerone.com/henkel_vdp
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/549300VZCL1HTH4O4Y49
+  source_name: LEI register record
+  comment: No rewards. The consumer goods and adhesives group is based in Düsseldorf.
+
+- name: GetYourGuide
+  url: https://www.getyourguide.com
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://hackerone.com/getyourguide_vdp
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/529900G9NC38P4F10R54
+  source_name: LEI register record
+  comment: No rewards. The operating company of the tour booking site is in Berlin; the parent company is registered in Zürich.
+
+- name: Fresenius
+  url: https://www.fresenius.com
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://hackerone.com/fresenius
+  rewards: []
+  source: https://www.fresenius.com/Imprint
+  source_name: Fresenius imprint
+  comment: No rewards. The healthcare group is based in Bad Homburg.
+
+- name: Beiersdorf
+  url: https://www.beiersdorf.com
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://hackerone.com/beiersdorf
+  rewards: [swag]
+  source: https://soc.beiersdorf.com/disclosurepolicy.html
+  source_name: Beiersdorf disclosure policy
+  comment: HackerOne listing that runs next to the policy on Beiersdorf's own site.
+
+- name: Common Codes
+  url: https://eudi-wallet.gov.de
+  unit: German EUDI Wallet
+  unit_url: https://eudi-wallet.gov.de
+  platform: hackerone
+  visibility: public
+  type: bug-bounty
+  program_url: https://hackerone.com/common_codes
+  rewards: [money]
+  source: https://eudi-wallet.gov.de/impressum
+  source_name: EUDI Wallet imprint
+  comment: "Bug bounty for the German EUDI Wallet: the d-you test apps, the EUDI hub and the identity data provider. Common Codes GmbH in Berlin runs it."
+
+- name: Volkswagen Group
+  url: https://www.volkswagen-group.com
+  unit: Volkswagen Financial Services
+  unit_url: https://www.vwfs.de
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/volkswagen-vwfs-mbb-og
+  rewards: [money]
+  source: https://www.vwfs.de/metaseiten/impressum.html
+  source_name: VWFS imprint
+  comment: Covers the vwfs.de website, with rewards of up to 2,500 USD on the roster.
+
+- name: Axel Springer
+  url: https://www.axelspringer.com
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://www.intigriti.com/programs/axelspringerse/axelspringersevulnerabilitydisclosureprogram/detail
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/529900PXZU3YHO6HMD80
+  source_name: LEI register record
+  comment: Covers the group's own domains. No rewards.
+
+- name: Axel Springer
+  url: https://www.axelspringer.com
+  unit: National Media and Tech
+  unit_url: https://www.axelspringer.com
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.intigriti.com/programs/axelspringerse/nmt/detail
+  rewards: [money]
+  source: https://api.gleif.org/api/v1/lei-records/529900PXZU3YHO6HMD80
+  source_name: LEI register record
+  comment: Rewards from 15 to 2,500 EUR.
+
+- name: HRS
+  url: https://www.hrs.com
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://www.intigriti.com/programs/hrsgroup/hrsgroupvdp/detail
+  rewards: []
+  source: https://www.hrs.com/en/imprint
+  source_name: HRS imprint
+  comment: No rewards. The business travel company is based in Cologne.
+
+- name: InnoGames
+  url: https://www.innogames.com
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.intigriti.com/programs/innogames/innogames/detail
+  rewards: [money]
+  source: https://legal.innogames.com/portal/en/imprint
+  source_name: InnoGames imprint
+  comment: Rewards from 50 to 4,500 EUR. The games studio is based in Hamburg.
+
+- name: Comcast
+  url: https://corporate.comcast.com
+  unit: Sky DACH
+  unit_url: https://www.sky.de
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/sky-plc-mbb-og2
+  rewards: [money]
+  source: https://api.gleif.org/api/v1/lei-records/529900034RC8M0V1CY60
+  source_name: LEI register record
+  comment: Named a VDP, but the roster lists rewards of up to 1,000 USD. The program page still names Comcast as the parent company.
+
+- name: Bytera
+  url: https://bytera.tech
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/bytera-market
+  rewards: [money]
+  source: https://marketplace.atlassian.com/vendors/1056332092
+  source_name: Atlassian Marketplace vendor address
+  comment: Atlassian Marketplace app vendor in Berlin. Rewards of up to 1,500 USD on the roster.
+
+- name: codecentric
+  url: https://www.codecentric.de
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/codecentric
+  rewards: [money]
+  source: https://marketplace.atlassian.com/vendors/1211675
+  source_name: Atlassian Marketplace vendor address
+  comment: Atlassian Marketplace app vendor in Solingen. Rewards of up to 1,500 USD on the roster.
+
+- name: codeclou
+  url: https://codeclou.io
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/codeclou
+  rewards: [money]
+  source: https://marketplace.atlassian.com/vendors/1210693
+  source_name: Atlassian Marketplace vendor address
+  comment: Atlassian Marketplace app vendor in Roethenbach An Der Pegnitz. Rewards of up to 1,500 USD on the roster.
+
+- name: codefortynine
+  url: https://codefortynine.com
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/codefortynine
+  rewards: [money]
+  source: https://marketplace.atlassian.com/vendors/1213041
+  source_name: Atlassian Marketplace vendor address
+  comment: Atlassian Marketplace app vendor in Karlsruhe. Rewards of up to 1,500 USD on the roster.
+
+- name: Craft Coders
+  url: https://craft-coders.app
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/craftcoders
+  rewards: [money]
+  source: https://marketplace.atlassian.com/vendors/1218596
+  source_name: Atlassian Marketplace vendor address
+  comment: Atlassian Marketplace app vendor in Karlsruhe. Rewards of up to 1,500 USD on the roster.
+
+- name: Decadis
+  url: https://www.decadis.de
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/decadisag
+  rewards: [money]
+  source: https://marketplace.atlassian.com/vendors/1210905
+  source_name: Atlassian Marketplace vendor address
+  comment: Atlassian Marketplace app vendor in Koblenz. Rewards of up to 1,500 USD on the roster.
+
+- name: APTIS
+  url: https://aptis-solutions.com
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/epicsumup
+  rewards: [money]
+  source: https://marketplace.atlassian.com/vendors/1211721
+  source_name: Atlassian Marketplace vendor address
+  comment: Atlassian Marketplace app vendor in Uedem. Rewards of up to 1,500 USD on the roster.
+
+- name: K15t
+  url: https://www.k15t.com
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/k15t
+  rewards: [money]
+  source: https://marketplace.atlassian.com/vendors/7016
+  source_name: Atlassian Marketplace vendor address
+  comment: Atlassian Marketplace app vendor in Stuttgart. Rewards of up to 1,500 USD on the roster.
+
+- name: resolution
+  url: https://www.resolution.de
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/resolutionde
+  rewards: [money]
+  source: https://marketplace.atlassian.com/vendors/1210947
+  source_name: Atlassian Marketplace vendor address
+  comment: Atlassian Marketplace app vendor in Zweibrücken. Rewards of up to 1,500 USD on the roster.
+
+- name: savignano software solutions
+  url: https://www.savignano.net
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/savignano
+  rewards: [money]
+  source: https://marketplace.atlassian.com/vendors/1215056
+  source_name: Atlassian Marketplace vendor address
+  comment: Atlassian Marketplace app vendor in Ludwigsburg. Rewards of up to 1,500 USD on the roster.
+
+- name: STAGIL
+  url: https://www.stagil.com
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/stagil
+  rewards: [money]
+  source: https://marketplace.atlassian.com/vendors/1212444
+  source_name: Atlassian Marketplace vendor address
+  comment: Atlassian Marketplace app vendor in Cologne. Rewards of up to 1,500 USD on the roster.
+
+- name: weweave
+  url: https://weweave.net
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/we-weave
+  rewards: [money]
+  source: https://marketplace.atlassian.com/vendors/1216573
+  source_name: Atlassian Marketplace vendor address
+  comment: Atlassian Marketplace app vendor in Idstein. Rewards of up to 1,500 USD on the roster.
+
+- name: RAMPF
+  url: https://www.rampf-group.com
+  platform: intigriti
+  visibility: private-known
+  type: bug-bounty
+  program_url: https://www.intigriti.com/programs/rampf/rampfbugbounty/detail
+  rewards: [money]
+  security_txt: https://www.rampf-group.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900N3E2PF086GRL07
+  source_name: LEI register record
+  comment: Rewards from 25 to 3,500 EUR. The machine and resin maker is based in Grafenberg and also publishes a contact file with security@rampf-group.com, which expires on 2027-05-06. Researchers must apply to join.
+
+- name: Leapsome
+  url: https://www.leapsome.com
+  platform: intigriti
+  visibility: private-known
+  type: bug-bounty
+  status: paused
+  program_url: https://www.intigriti.com/programs/leapsome/leapsome/detail
+  rewards: [money]
+  source: https://api.gleif.org/api/v1/lei-records/391200OZGYECJGYC7F52
+  source_name: LEI register record
+  comment: Rewards from 60 to 3,000 EUR. The HR software company is based in Berlin. Researchers must apply to join. Intigriti showed the program as suspended on 2026-12-27.
+
+- name: ADAC
+  url: https://www.adac.de
+  platform: intigriti
+  visibility: private-known
+  type: bug-bounty
+  status: paused
+  program_url: https://www.intigriti.com/programs/adac/adacbugbountyprogram/detail
+  rewards: [money]
+  source: https://api.gleif.org/api/v1/lei-records/529900ZTED2IMYY4ME51
+  source_name: LEI register record
+  comment: Rewards from 100 to 5,000 EUR. Runs next to the motoring club's public disclosure program. Researchers must apply to join. Intigriti showed the program as suspended on 2026-12-27.
+
+- name: Personio
+  url: https://www.personio.com
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  status: paused
+  program_url: https://www.intigriti.com/programs/personio/personio/detail
+  rewards: [money]
+  source: https://api.gleif.org/api/v1/lei-records/8945001OIB4XWY7NNA54
+  source_name: LEI register record
+  comment: Rewards from 50 to 5,000 EUR. The HR software company is based in Munich. Intigriti showed the program as suspended on 2026-12-27.
+
+- name: Volkswagen Group
+  url: https://www.volkswagen-group.com
+  unit: CARIAD
+  unit_url: https://cariad.technology
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://www.intigriti.com/programs/skodaauto/cariadvdp/detail
+  rewards: []
+  security_txt: https://cariad.technology/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900WOC79AX06POL23
+  source_name: LEI register record
+  comment: No rewards. The group's software company is based in Wolfsburg. Its contact file, which expires on 2029-01-30, gives sirt@cariad.technology.

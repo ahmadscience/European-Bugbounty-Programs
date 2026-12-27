@@ -172,3 +172,36 @@
   source: https://ue-varna.bg/
   source_name: University of Economics - Varna website
   comment: The programme offers prizes such as a t-shirt, bottle and ceramic cup and publishes a report form. Direct automated requests return HTTP 403.
+
+- name: Aelbox
+  url: https://aelbox.com
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/aelbox
+  rewards: [money]
+  source: https://marketplace.atlassian.com/vendors/1215786
+  source_name: Atlassian Marketplace vendor address
+  comment: Atlassian Marketplace app vendor in Sofia. Rewards of up to 1,500 USD on the roster.
+
+- name: DevAcrobats
+  url: https://devacrobats.com
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/devacrobats-market
+  rewards: [money]
+  source: https://marketplace.atlassian.com/vendors/1215335
+  source_name: Atlassian Marketplace vendor address
+  comment: Atlassian Marketplace app vendor in Sofia. Rewards of up to 1,500 USD on the roster.
+
+- name: Deview Studios
+  url: https://deview-studios.com
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/deviewstudios-market
+  rewards: [money]
+  source: https://marketplace.atlassian.com/vendors/1223296
+  source_name: Atlassian Marketplace vendor address
+  comment: Atlassian Marketplace app vendor in Sofia. Rewards of up to 1,500 USD on the roster.

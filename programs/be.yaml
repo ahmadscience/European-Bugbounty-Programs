@@ -117,8 +117,10 @@
   platform: intigriti
   visibility: public
   type: bug-bounty
+  status: paused
   program_url: https://www.intigriti.com/programs/colruyt/colruytgroupidcheck/detail
   rewards: [money]
+  comment: Intigriti showed the program as suspended on 2026-12-27.
 
 - name: Colruyt Group
   url: https://www.colruytgroup.com
@@ -148,9 +150,10 @@
   platform: intigriti
   visibility: public
   type: vdp
+  status: paused
   program_url: https://www.intigriti.com/programs/cybersecuritycoalition/cybersecuritycoalition/detail
   rewards: []
-  comment: Covers cybersecuritycoalition.be and safeonweb.be.
+  comment: Covers cybersecuritycoalition.be and safeonweb.be. Intigriti showed the program as suspended on 2026-12-27.
 
 - name: Delen Private Bank
   url: https://www.delen.bank
@@ -174,19 +177,21 @@
   platform: intigriti
   visibility: private-known
   type: bug-bounty
+  status: paused
   program_url: https://www.intigriti.com/programs/doccle/doccle/detail
   rewards: [money]
-  comment: Listed on Intigriti; researchers must apply to join. Its security.txt expired in December 2025.
+  comment: Listed on Intigriti; researchers must apply to join. Its security.txt expired in December 2025. Intigriti showed the program as suspended on 2026-12-27.
 
 - name: DPG Media
   url: https://www.dpgmediagroup.com
   platform: intigriti
   visibility: public
   type: bug-bounty
+  status: paused
   program_url: https://www.intigriti.com/programs/dpgm/dpgmedia/detail
   rewards: [money]
   security_txt: https://www.dpgmedia.be/.well-known/security.txt
-  comment: Catch-all program for DPG Media sites without their own program.
+  comment: Catch-all program for DPG Media sites without their own program. Intigriti showed the program as suspended on 2026-12-27.
 
 - name: DPG Media
   url: https://www.dpgmediagroup.com
@@ -216,9 +221,11 @@
   platform: intigriti
   visibility: public
   type: bug-bounty
+  status: paused
   program_url: https://www.intigriti.com/programs/dpgm/hetlaatstenieuws/detail
   rewards: [money]
   security_txt: https://hln.be/.well-known/security.txt
+  comment: Intigriti showed the program as suspended on 2026-12-27.
 
 - name: DPG Media
   url: https://www.dpgmediagroup.com
@@ -463,8 +470,10 @@
   platform: intigriti
   visibility: public
   type: bug-bounty
+  status: paused
   program_url: https://www.intigriti.com/programs/nexuzhealth/nexuzhealth/detail
   rewards: [money]
+  comment: Intigriti showed the program as suspended on 2026-12-27.
 
 - name: Nexuzhealth
   url: https://www.nexuzhealth.com
@@ -497,8 +506,10 @@
   platform: intigriti
   visibility: public
   type: vdp
+  status: paused
   program_url: https://www.intigriti.com/programs/partenaprofessional/partenaprofessionalvdp/detail
   rewards: []
+  comment: Intigriti showed the program as suspended on 2026-12-27.
 
 - name: Port of Antwerp-Bruges
   url: https://www.portofantwerpbruges.com
@@ -632,8 +643,10 @@
   platform: intigriti
   visibility: public
   type: bug-bounty
+  status: paused
   program_url: https://www.intigriti.com/programs/tomorrowland/tomorrowland/detail
   rewards: [money]
+  comment: Intigriti showed the program as suspended on 2026-12-27.
 
 - name: Torfs
   url: https://www.torfs.be
@@ -658,9 +671,10 @@
   platform: intigriti
   visibility: public
   type: bug-bounty
+  status: paused
   program_url: https://www.intigriti.com/programs/uz%20leuven/uzleuven/detail
   rewards: [money]
-  comment: Its security.txt expired in November 2026.
+  comment: Its security.txt expired in November 2026. Intigriti showed the program as suspended on 2026-12-27.
 
 - name: UZ Leuven
   url: https://www.uzleuven.be
@@ -714,8 +728,10 @@
   platform: intigriti
   visibility: public
   type: bug-bounty
+  status: paused
   program_url: https://www.intigriti.com/programs/vrtnv/vrtnv/detail
   rewards: [money]
+  comment: Intigriti showed the program as suspended on 2026-12-27.
 
 - name: VRT
   url: https://www.vrt.be

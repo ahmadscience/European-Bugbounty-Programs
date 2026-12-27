@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Switzerland: 32 bug bounties, 76 disclosure policies and 18 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Switzerland: 33 bug bounties, 75 disclosure policies and 18 security contacts, each with a link to its source.
 
-**134 named entries** · 126 active · 7 uncertain · 1 paused
+**135 named entries** · 126 active · 7 uncertain · 2 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (34) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (77) · [Contact only](#contact-only) (22) · [Hall of Fame](#hall-of-fame) (4)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (35) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (77) · [Contact only](#contact-only) (22) · [Hall of Fame](#hall-of-fame) (4)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -14,7 +14,7 @@ Read the organization's current terms before testing. Neither this list nor a `s
 
 ## Public bug bounties
 
-Active programs with cash rewards · **31**
+Active programs with cash rewards · **32**
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
@@ -48,6 +48,7 @@ Active programs with cash rewards · **31**
 |[TX Group](https://tx.group) - [20 Minuten](https://www.20min.ch)|[Bugcrowd](https://bugcrowd.com/engagements/twentyminuten)|<span title="Money">💰</span>|-|
 |[TX Group](https://tx.group) - [Tamedia](https://www.tamedia.ch)|[Bugcrowd](https://bugcrowd.com/engagements/tamedia)|<span title="Money">💰</span>|-|
 |[Unique AI](https://www.unique.ai)|[Policy](https://app.gobugfree.com/public/engagements/unique-ag-org/unique-1)|<span title="Money">💰</span>|Hosted on GObugfree, a Swiss bug bounty platform.|
+|[VFS Global](https://www.vfsglobal.com)|[YesWeHack](https://yeswehack.com/programs/vfs-global-bug-bounty-program)|<span title="Money">💰</span>|Rewards of up to 1,500 EUR. The visa application company has headquarters in Zürich and Dubai.<br>[VFS Global about page](https://www.vfsglobal.com/en/general/about.html)|
 |[Zürcher Kantonalbank](https://www.zkb.ch)|[Policy](https://www.zkb.ch/reporting-security-vulnerabilities)<br>[security.txt](https://www.zkb.ch/.well-known/security.txt)|<span title="Money">💰</span>|-|
 |[advact](https://www.advact.ch) <span title="Paused">⏸️</span>|[Policy](https://app.gobugfree.com/public/engagements/advact-ch-ml8nua/advact-ag-bug-bounty)<br>[security.txt](https://www.advact.ch/.well-known/security.txt)|<span title="Money">💰</span>|Suspended since 2 September 2026 per the policy page. Hosted on GObugfree.|
 |[Shift Crypto](https://bitbox.swiss) <span title="Uncertain status">⚠️</span>|[Policy](https://bitbox.swiss/policies/bug-bounty-policy/)<br>[security.txt](https://bitbox.swiss/.well-known/security.txt)|Unspecified|Maker of the BitBox wallet. The policy page returned 403 when checked.|
@@ -138,12 +139,12 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Threema](https://threema.com)|[Policy](https://app.gobugfree.com/public/engagements/threema-org/threema-vdp-kmszpichxhd9)<br>[security.txt](https://threema.com/.well-known/security.txt)|-|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[Thurgauer Kantonalbank](https://www.tkb.ch)|[Policy](https://app.gobugfree.com/public/engagements/thurgauer-kantonalbank/thurgauer-kantonalbank-vdp)<br>[security.txt](https://www.tkb.ch/.well-known/security.txt)|-|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[University Hospital Zurich](https://www.usz.ch)|[Intigriti](https://www.intigriti.com/programs/universitatsspitalzurich/usz-vdp/detail)|-|-|
-|[University of Basel](https://www.unibas.ch)|[Intigriti](https://www.intigriti.com/programs/universityofbasel/universityofbaselvdp/detail)|-|-|
 |[univote](https://univote.ch)|[Policy](https://app.gobugfree.com/public/engagements/univote/univote-vdp)|-|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[Valiant Bank](https://www.valiant.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/26ed354b-a1b8-4180-9668-71c58f419812)<br>[security.txt](https://www.valiant.ch/.well-known/security.txt)|-|Launched Jul 2024|
 |[ylah](https://ylah.ch)|[Policy](https://app.gobugfree.com/public/engagements/ylah/ylah-vdp)<br>[security.txt](https://static.ylah.ch/.well-known/security.txt)|-|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[Zurich Insurance](https://www.zurich.com)|[HackerOne](https://hackerone.com/zurich-insurance)|-|-|
 |[Roche](https://www.roche.com) <span title="Uncertain status">⚠️</span>|HackerOne|-|security.txt points to a HackerOne policy, but the programme is not in the public HackerOne directory and the file has no Expires.<br>[security.txt](https://www.roche.com/.well-known/security.txt)|
+|[University of Basel](https://www.unibas.ch) <span title="Paused">⏸️</span>|[Intigriti](https://www.intigriti.com/programs/universityofbasel/universityofbaselvdp/detail)|-|Intigriti showed the program as suspended on 2026-12-27.|
 
 ## Contact only
 

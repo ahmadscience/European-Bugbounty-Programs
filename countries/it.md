@@ -2,15 +2,24 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Italy: 14 disclosure policies and 3 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Italy: 2 bug bounties, 14 disclosure policies and 3 security contacts, each with a link to its source.
 
-**17 named entries** · 17 active · 0 uncertain · 0 paused
+**19 named entries** · 19 active · 0 uncertain · 0 paused
 
-**Jump to:** [Disclosure policies](#disclosure-policies) (14) · [Contact only](#contact-only) (3) · [Hall of Fame](#hall-of-fame) (6)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (2) · [Disclosure policies](#disclosure-policies) (14) · [Contact only](#contact-only) (3) · [Hall of Fame](#hall-of-fame) (6)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
 Read the organization's current terms before testing. Neither this list nor a `security.txt` grants permission to test.
+
+## Public bug bounties
+
+Active programs with cash rewards · **2**
+
+|Organization|Reporting|Rewards|Notes and source|
+|---|---|---|---|
+|[Comcast](https://corporate.comcast.com) - [Sky Italy](https://www.sky.it)|[Bugcrowd](https://bugcrowd.com/engagements/sky-plc-mbb-og1)|<span title="Money">💰</span>|Named a VDP, but the roster lists rewards of up to 1,000 USD.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/5493003OK4OVGR5LGJ29)|
+|[Presago](https://presago.com)|[Bugcrowd](https://bugcrowd.com/engagements/presago)|<span title="Money">💰</span>|Atlassian Marketplace app vendor in Catania. Rewards of up to 1,500 USD on the roster.<br>[Atlassian Marketplace vendor address](https://marketplace.atlassian.com/vendors/1218238)|
 
 ## Disclosure policies
 

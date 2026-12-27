@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Estonia: 4 bug bounties, 26 disclosure policies and 52 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Estonia: 7 bug bounties, 26 disclosure policies and 52 security contacts, each with a link to its source.
 
-**82 named entries** · 82 active · 0 uncertain · 0 paused
+**85 named entries** · 85 active · 0 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (3) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (26) · [Contact only](#contact-only) (52) · [Hall of Fame](#hall-of-fame) (9)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (6) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (26) · [Contact only](#contact-only) (52) · [Hall of Fame](#hall-of-fame) (9)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -14,12 +14,15 @@ Read the organization's current terms before testing. Neither this list nor a `s
 
 ## Public bug bounties
 
-Active programs with cash rewards · **3**
+Active programs with cash rewards · **6**
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
+|[Bolt](https://bolt.eu)|[Bugcrowd](https://bugcrowd.com/engagements/bolt-og)|<span title="Money">💰</span>|Rewards of up to 6,500 USD on the roster.<br>[Bolt vulnerability page](https://bolt.eu/en/security/public-vulnerability/)|
 |[Capgo](https://capgo.app)|[Policy](https://capgo.app/bug-bounty/)<br>[security.txt](https://capgo.app/.well-known/security.txt)|<span title="Money">💰</span>|Rewards are capped at 150 USD, and reports go through GitHub Security Advisories. Digital Shift in Tallinn and a sister company in the United States run the service.<br>[Capgo terms](https://capgo.app/tos/)|
 |[Patchstack](https://patchstack.com) - [WordPress and npm bounty](https://patchstack.com/bug-bounty/)|[Policy](https://patchstack.com/bug-bounty/)|<span title="Money">💰</span>|Pays for vulnerabilities in third-party WordPress and npm software and handles disclosure with the vendor. Payouts reach 33,000 USD.<br>[Patchstack privacy policy](https://patchstack.com/privacy-policy/)|
+|[Raley Apps](https://www.raleyapps.com)|[Bugcrowd](https://bugcrowd.com/engagements/raleyapps)|<span title="Money">💰</span>|Atlassian Marketplace app vendor in Tallinn. Rewards of up to 1,500 USD on the roster.<br>[Atlassian Marketplace vendor address](https://marketplace.atlassian.com/vendors/1212475)|
+|[Stiltsoft](https://stiltsoft.com)|[Bugcrowd](https://bugcrowd.com/engagements/stiltsoft)|<span title="Money">💰</span>|Atlassian Marketplace app vendor in Tallinn. Rewards of up to 3,000 USD on the roster.<br>[Atlassian Marketplace vendor address](https://marketplace.atlassian.com/vendors/1216111)|
 |[TrustSig](https://trustsig.eu)|[Policy](https://trustsig.eu/vulnerabilities/)<br>[security.txt](https://trustsig.eu/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|The program pays EUR 500 for critical and EUR 250 for high severity findings, with public credit and safe harbour. The operator is registered in Tallinn.<br>[TrustSig privacy policy](https://trustsig.eu/privacy/)|
 
 ## Private bug bounties

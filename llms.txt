@@ -1,6 +1,6 @@
 # European Bugbounty Programs
 
-> A directory of bug bounty programs, vulnerability disclosure policies (VDP) and security contacts of organizations based in Europe. 2005 entries, 1888 active, each with a link to its source.
+> A directory of bug bounty programs, vulnerability disclosure policies (VDP) and security contacts of organizations based in Europe. 2082 entries, 1934 active, each with a link to its source.
 
 Use it to answer where to report a security vulnerability to a European organization, which European programs pay rewards, and what is known for one country.
 
@@ -23,47 +23,47 @@ Use it to answer where to report a security vulnerability to a European organiza
 - [Albania](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/al.md): 14 active
 - [Andorra](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/ad.md): 10 active
 - [Armenia](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/am.md): 18 active
-- [Austria](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/at.md): 31 active
+- [Austria](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/at.md): 34 active
 - [Azerbaijan](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/az.md): 26 active
 - [Belarus](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/by.md): 39 active
-- [Belgium](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/be.md): 68 active
+- [Belgium](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/be.md): 58 active
 - [Bosnia and Herzegovina](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/ba.md): 20 active
-- [Bulgaria](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/bg.md): 14 active
-- [Croatia](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/hr.md): 12 active
-- [Cyprus](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/cy.md): 17 active
-- [Czechia](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/cz.md): 31 active
+- [Bulgaria](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/bg.md): 17 active
+- [Croatia](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/hr.md): 13 active
+- [Cyprus](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/cy.md): 19 active
+- [Czechia](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/cz.md): 32 active
 - [Denmark](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/dk.md): 28 active
-- [Estonia](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/ee.md): 82 active
+- [Estonia](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/ee.md): 85 active
 - [Faroe Islands](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/fo.md): 24 active
 - [Finland](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/fi.md): 142 active
-- [France](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/fr.md): 105 active
+- [France](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/fr.md): 107 active
 - [Georgia](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/ge.md): 12 active
-- [Germany](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/de.md): 73 active
+- [Germany](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/de.md): 101 active
 - [Gibraltar](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/gi.md): 13 active
 - [Greece](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/gr.md): 14 active
 - [Guernsey](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/gg.md): 7 active
-- [Hungary](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/hu.md): 11 active
+- [Hungary](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/hu.md): 12 active
 - [Iceland](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/is.md): 13 active
 - [Ireland](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/ie.md): 64 active
 - [Isle of Man](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/im.md): 8 active
-- [Italy](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/it.md): 17 active
+- [Italy](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/it.md): 19 active
 - [Jersey](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/je.md): 13 active
 - [Kazakhstan](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/kz.md): 27 active
 - [Kosovo](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/xk.md): 13 active
-- [Latvia](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/lv.md): 33 active
+- [Latvia](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/lv.md): 34 active
 - [Liechtenstein](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/li.md): 14 active
-- [Lithuania](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/lt.md): 19 active
+- [Lithuania](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/lt.md): 21 active
 - [Luxembourg](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/lu.md): 14 active
 - [Malta](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/mt.md): 14 active
 - [Moldova](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/md.md): 28 active
 - [Monaco](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/mc.md): 2 active
 - [Montenegro](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/me.md): 8 active
-- [Netherlands](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/nl.md): 126 active
+- [Netherlands](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/nl.md): 128 active
 - [North Macedonia](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/mk.md): 16 active
-- [Norway](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/no.md): 89 active
-- [Poland](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/pl.md): 32 active
+- [Norway](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/no.md): 84 active
+- [Poland](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/pl.md): 31 active
 - [Portugal](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/pt.md): 17 active
-- [Romania](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/ro.md): 19 active
+- [Romania](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/ro.md): 20 active
 - [Russia](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/ru.md): 24 active
 - [San Marino](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/sm.md): 4 active
 - [Serbia](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/rs.md): 11 active
@@ -74,7 +74,7 @@ Use it to answer where to report a security vulnerability to a European organiza
 - [Switzerland](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/ch.md): 126 active
 - [Türkiye](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/tr.md): 10 active
 - [Ukraine](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/ua.md): 8 active
-- [United Kingdom](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/gb.md): 125 active
+- [United Kingdom](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/gb.md): 135 active
 - [European Union institutions](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/eu.md): 4 active
 - [International organisations](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/int.md): 13 active
 

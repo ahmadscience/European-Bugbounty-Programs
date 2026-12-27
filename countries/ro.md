@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Romania: 2 bug bounties, 11 disclosure policies and 6 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Romania: 3 bug bounties, 11 disclosure policies and 6 security contacts, each with a link to its source.
 
-**20 named entries** · 19 active · 1 uncertain · 0 paused
+**21 named entries** · 20 active · 1 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (2) · [Disclosure policies](#disclosure-policies) (12) · [Contact only](#contact-only) (6) · [Hall of Fame](#hall-of-fame) (8)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (3) · [Disclosure policies](#disclosure-policies) (12) · [Contact only](#contact-only) (6) · [Hall of Fame](#hall-of-fame) (8)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -14,11 +14,12 @@ Read the organization's current terms before testing. Neither this list nor a `s
 
 ## Public bug bounties
 
-Active programs with cash rewards · **2**
+Active programs with cash rewards · **3**
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
 |[Bitdefender](https://www.bitdefender.com)|[Policy](https://www.bitdefender.com/en-us/site/view/bug-bounty)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|[Bitdefender vulnerability disclosure guidelines](https://www.bitdefender.com/en-us/bitdefender_vulnerability_disclosure_program)|
+|[StonikByte](https://stonikbyte.com)|[Bugcrowd](https://bugcrowd.com/engagements/stonikbyte)|<span title="Money">💰</span>|Atlassian Marketplace app vendor in Bucharest. Rewards of up to 1,500 USD on the roster.<br>[Atlassian Marketplace vendor address](https://marketplace.atlassian.com/vendors/1210523)|
 |[Superbet](https://superbet.ro)|[HackerOne](https://hackerone.com/superbet)|<span title="Money">💰</span>|The public HackerOne programme covers superbet.ro, maxbet.ro and napoleongames.ro. The Romanian licence is held by Superbet Entertainment Limited through its Bucharest branch.<br>Launched Dec 2022 · [Superbet Romania operator details](https://superbet.ro/llms.txt)|
 
 ## Disclosure policies

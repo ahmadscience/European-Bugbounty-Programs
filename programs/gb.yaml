@@ -608,13 +608,12 @@
   platform: intigriti
   visibility: public
   type: bug-bounty
-  status: paused
   program_url: https://app.intigriti.com/programs/monzobank/monzopublicbugbountyprogram/detail
   rewards: [money]
   security_txt: https://monzo.com/.well-known/security.txt
   source: https://www.intigriti.com/blog/customer-stories/monzo-launches-public-bug-bounty-program-to-strengthen-digital-security
   source_name: Intigriti public programme announcement
-  comment: Intigriti lists the public programme as suspended. The bank's file still publishes its security email and encryption keys.
+  comment: The bank's contact file also publishes its security email and encryption keys.
 
 - name: National Cyber Security Centre
   url: https://www.ncsc.gov.uk
@@ -993,8 +992,10 @@
   platform: intigriti
   visibility: public
   type: bug-bounty
+  status: paused
   program_url: https://www.intigriti.com/programs/truelayer/truelayer/detail
   rewards: [money]
+  comment: Intigriti showed the program as suspended on 2026-12-27.
 
 - name: TrueLayer
   url: https://truelayer.com
@@ -1204,3 +1205,143 @@
   source: https://cloudsmith.com/company/about
   source_name: Cloudsmith about page
   comment: The programme covers the web app, API and main website, and may pay a reward. The package hosting company is based in Belfast.
+
+- name: Judge.me
+  url: https://judge.me
+  platform: hackerone
+  visibility: public
+  type: bug-bounty
+  program_url: https://hackerone.com/judgeme
+  rewards: [money, swag]
+  source: https://judge.me/terms
+  source_name: Judge.me terms
+  comment: The product review app for online shops is run by Judge.me Ltd in London.
+
+- name: Entain
+  url: https://www.entaingroup.com
+  unit: Game logic flaws
+  unit_url: https://www.entaingroup.com
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/entain-glf-mbb-og
+  rewards: [money]
+  source: https://bugcrowd.com/engagements/entain-public-mbb-og
+  source_name: Entain main program
+  comment: A separate program for flaws in casino game logic, with rewards of up to 6,500 USD on the roster.
+
+- name: Electroneum
+  url: https://electroneum.com
+  unit: Legacy blockchain
+  unit_url: https://electroneum.com
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/legacy-blockchain-mbb-og
+  rewards: [money]
+  source: https://bugcrowd.com/engagements/smartchain-mbb-og
+  source_name: Electroneum Smart Chain program
+  comment: Covers the old Electroneum blockchain, which is marked end of life. Rewards of up to 12,000 USD on the roster.
+
+- name: AgilePulse
+  url: https://agilepulse.co
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/agile-pulse
+  rewards: [money]
+  source: https://marketplace.atlassian.com/vendors/1225397
+  source_name: Atlassian Marketplace vendor address
+  comment: Atlassian Marketplace app vendor in Waterlooville. Rewards of up to 1,500 USD on the roster.
+
+- name: Broken Build
+  url: https://www.brokenbuild.net
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/brokenbuild
+  rewards: [money]
+  source: https://marketplace.atlassian.com/vendors/1210856
+  source_name: Atlassian Marketplace vendor address
+  comment: Atlassian Marketplace app vendor in London. Rewards of up to 1,500 USD on the roster.
+
+- name: Capable Works
+  url: https://www.gocapable.com
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/capableforconfluence-market
+  rewards: [money]
+  source: https://marketplace.atlassian.com/vendors/1223389
+  source_name: Atlassian Marketplace vendor address
+  comment: Atlassian Marketplace app vendor in Poole. Rewards of up to 1,500 USD on the roster.
+
+- name: RadBee
+  url: https://radbee.com
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/radbee
+  rewards: [money]
+  source: https://marketplace.atlassian.com/vendors/1216508
+  source_name: Atlassian Marketplace vendor address
+  comment: Atlassian Marketplace app vendor in Cambridge. Rewards of up to 1,500 USD on the roster.
+
+- name: SecureFlag
+  url: https://www.secureflag.com/index.html
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/secureflag-mbb-market
+  rewards: [money]
+  source: https://marketplace.atlassian.com/vendors/1220664
+  source_name: Atlassian Marketplace vendor address
+  comment: Atlassian Marketplace app vendor in London. Rewards of up to 1,500 USD on the roster.
+
+- name: Farfetch
+  url: https://www.farfetch.com
+  platform: intigriti
+  visibility: private-known
+  type: bug-bounty
+  program_url: https://www.intigriti.com/programs/farfetch/farfetchbugbounty/detail
+  rewards: [money]
+  source: https://api.gleif.org/api/v1/lei-records/213800TERBZOQVEYA710
+  source_name: LEI register record
+  comment: Rewards from 100 to 2,000 EUR. The fashion marketplace is run by Farfetch UK Limited in London. Researchers must apply to join.
+
+- name: Wireless Logic
+  url: https://wirelesslogic.com
+  platform: intigriti
+  visibility: private-known
+  type: bug-bounty
+  program_url: https://www.intigriti.com/programs/wl/wirelesslogic/detail
+  rewards: [money]
+  source: https://api.gleif.org/api/v1/lei-records/2138005RQ7JMGWEFB808
+  source_name: LEI register record
+  comment: Rewards from 50 to 3,000 EUR. The connectivity company is registered in Reading. Researchers must apply to join.
+
+- name: Harrods
+  url: https://www.harrods.com
+  platform: intigriti
+  visibility: public
+  type: vdp
+  status: paused
+  program_url: https://www.intigriti.com/programs/harrods/harrodsvdp/detail
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/5493008RA4OOIBGMKJ06
+  source_name: LEI register record
+  comment: No rewards. The department store is in London. Intigriti showed the program as suspended on 2026-12-27.
+
+- name: Arm
+  url: https://www.arm.com
+  unit: Trusted Firmware
+  unit_url: https://www.arm.com
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  status: paused
+  program_url: https://www.intigriti.com/programs/arm/trustedfirmware/detail
+  rewards: [money]
+  source: https://api.gleif.org/api/v1/lei-records/213800N7TCCA6F7ZTX84
+  source_name: LEI register record
+  comment: Rewards from 1,000 to 20,000 EUR for the Trusted Firmware code. Intigriti showed the program as suspended on 2026-12-27.

@@ -127,3 +127,14 @@
   rewards: []
   security_txt: https://www.artronic.net/.well-known/security.txt
   comment: The bilingual policy covers SkyTrack ChaSK WEB and asks for coordinated disclosure. Artronic d.o.o. is based in Zagreb.
+
+- name: Caelor
+  url: https://www.caelor.com
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/caelor-group-market
+  rewards: [money]
+  source: https://marketplace.atlassian.com/vendors/1219251
+  source_name: Atlassian Marketplace vendor address
+  comment: Atlassian Marketplace app vendor in Split. Rewards of up to 1,500 USD on the roster.

@@ -2,9 +2,9 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Poland: 16 bug bounties, 4 disclosure policies and 12 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Poland: 15 bug bounties, 4 disclosure policies and 12 security contacts, each with a link to its source.
 
-**35 named entries** · 32 active · 3 uncertain · 0 paused
+**35 named entries** · 31 active · 3 uncertain · 1 paused
 
 **Jump to:** [Public bug bounties](#public-bug-bounties) (17) · [Disclosure policies](#disclosure-policies) (5) · [Contact only](#contact-only) (13)
 
@@ -14,11 +14,10 @@ Read the organization's current terms before testing. Neither this list nor a `s
 
 ## Public bug bounties
 
-Active programs with cash rewards · **16**
+Active programs with cash rewards · **15**
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
-|[Allegro](https://allegro.pl)|[Intigriti](https://app.intigriti.com/programs/allegro/allegrobugbounty/detail)|<span title="Money">💰</span>|Covers allegro.pl, allegro.cz and allegro.sk. The security.txt has no Expires field.<br>[security.txt](https://allegro.pl/.well-known/security.txt)|
 |[Almarise](https://almarise.com)|[Bugcrowd](https://bugcrowd.com/engagements/almarise-market)|<span title="Money">💰</span>|Atlassian Marketplace app vendor.|
 |[AppLiger](https://appliger.com)|[Bugcrowd](https://bugcrowd.com/engagements/appliger)|<span title="Money">💰</span>|Atlassian Marketplace app vendor.|
 |[Appsvio](https://appsvio.com)|[Bugcrowd](https://bugcrowd.com/engagements/appsvio)|<span title="Money">💰</span>|Atlassian Marketplace app vendor.|
@@ -34,6 +33,7 @@ Active programs with cash rewards · **16**
 |[SaaSJet](https://saasjet.com)|[Bugcrowd](https://bugcrowd.com/engagements/saasjet)|<span title="Money">💰</span>|Atlassian Marketplace app vendor.|
 |[SolDevelo](https://www.soldevelo.com)|[Bugcrowd](https://bugcrowd.com/engagements/soldevelo)|<span title="Money">💰</span>|Atlassian Marketplace app vendor.|
 |[Xopero Software](https://xopero.com)|[Bugcrowd](https://bugcrowd.com/engagements/xopero-software-marketplace)|<span title="Money">💰</span>|Atlassian Marketplace apps.|
+|[Allegro](https://allegro.pl) <span title="Paused">⏸️</span>|[Intigriti](https://app.intigriti.com/programs/allegro/allegrobugbounty/detail)|<span title="Money">💰</span>|Covers allegro.pl, allegro.cz and allegro.sk. The security.txt has no Expires field. Intigriti showed the program as suspended on 2026-12-27.<br>[security.txt](https://allegro.pl/.well-known/security.txt)|
 |[Shoper](https://www.shoper.pl) <span title="Uncertain status">⚠️</span>|[Policy](https://www.shoper.pl/bug-bounty/)|Unspecified|The page blocks automated requests. It is known only from a search result on shoper.pl, so its reward terms are unverified.|
 
 ## Disclosure policies

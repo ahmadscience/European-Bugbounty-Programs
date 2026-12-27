@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Bulgaria: 2 bug bounties, 11 disclosure policies and 1 security contact, each with a link to its source.
+Where to report a security vulnerability to organizations based in Bulgaria: 5 bug bounties, 11 disclosure policies and 1 security contact, each with a link to its source.
 
-**15 named entries** · 14 active · 1 uncertain · 0 paused
+**18 named entries** · 17 active · 1 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (3) · [Disclosure policies](#disclosure-policies) (11) · [Contact only](#contact-only) (1) · [Hall of Fame](#hall-of-fame) (7)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (6) · [Disclosure policies](#disclosure-policies) (11) · [Contact only](#contact-only) (1) · [Hall of Fame](#hall-of-fame) (7)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -14,10 +14,13 @@ Read the organization's current terms before testing. Neither this list nor a `s
 
 ## Public bug bounties
 
-Active programs with cash rewards · **2**
+Active programs with cash rewards · **5**
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
+|[Aelbox](https://aelbox.com)|[Bugcrowd](https://bugcrowd.com/engagements/aelbox)|<span title="Money">💰</span>|Atlassian Marketplace app vendor in Sofia. Rewards of up to 1,500 USD on the roster.<br>[Atlassian Marketplace vendor address](https://marketplace.atlassian.com/vendors/1215786)|
+|[DevAcrobats](https://devacrobats.com)|[Bugcrowd](https://bugcrowd.com/engagements/devacrobats-market)|<span title="Money">💰</span>|Atlassian Marketplace app vendor in Sofia. Rewards of up to 1,500 USD on the roster.<br>[Atlassian Marketplace vendor address](https://marketplace.atlassian.com/vendors/1215335)|
+|[Deview Studios](https://deview-studios.com)|[Bugcrowd](https://bugcrowd.com/engagements/deviewstudios-market)|<span title="Money">💰</span>|Atlassian Marketplace app vendor in Sofia. Rewards of up to 1,500 USD on the roster.<br>[Atlassian Marketplace vendor address](https://marketplace.atlassian.com/vendors/1223296)|
 |[Nemetschek Bulgaria](https://www.nemetschek.bg)|[Bugcrowd](https://bugcrowd.com/engagements/nemetschek)|<span title="Money">💰</span>|The public Bugcrowd engagement pays cash rewards. The privacy policy identifies the Bulgarian operator.<br>Launched 2020 · [Nemetschek Bulgaria privacy policy](https://www.nemetschek.bg/privacy-policy)|
 |[tbi bank](https://tbibank.bg)|[Policy](https://tbibank.bg/bug-bounty-program)|<span title="Money">💰</span>|The bank publishes its own bug bounty programme.<br>[tbi bank contact page](https://tbibank.bg/kontakti)|
 |[University of Economics - Varna](https://ue-varna.bg) <span title="Uncertain status">⚠️</span>|[Policy](https://bugbounty.ue-varna.bg/?lang=en)|<span title="Swag">👕</span> ?|The programme offers prizes such as a t-shirt, bottle and ceramic cup and publishes a report form. Direct automated requests return HTTP 403.<br>[University of Economics - Varna website](https://ue-varna.bg/)|

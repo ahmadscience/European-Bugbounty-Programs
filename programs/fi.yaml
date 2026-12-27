@@ -1595,8 +1595,20 @@
   platform: hackerone
   visibility: public
   type: vdp
+  status: unknown
   program_url: https://hackerone.com/nordea
-  rewards: [hall-of-fame]
+  rewards: []
   source: https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=2858394-9
   source_name: Finnish business register
-  comment: The bank covers the whole Nordic region. Its parent, Nordea Bank Abp, is registered in Finland.
+  comment: The bank covers the whole Nordic region. Its parent, Nordea Bank Abp, is registered in Finland. HackerOne only has a placeholder page that says it knows no reporting guidelines for the company, and no other reporting route was found.
+
+- name: UpCloud
+  url: https://upcloud.com
+  platform: intigriti
+  visibility: private-known
+  type: bug-bounty
+  program_url: https://www.intigriti.com/programs/upcloud/upcloud/detail
+  rewards: [money]
+  source: https://www.intigriti.com/programs/upcloud/upcloud/detail
+  source_name: UpCloud program preview
+  comment: Rewards from 50 to 5,000 EUR. The cloud provider is based in Helsinki. Researchers must apply to join.

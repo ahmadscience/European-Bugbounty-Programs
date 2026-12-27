@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in France: 27 bug bounties, 46 disclosure policies and 32 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in France: 29 bug bounties, 46 disclosure policies and 32 security contacts, each with a link to its source.
 
-**112 named entries** · 105 active · 7 uncertain · 0 paused
+**114 named entries** · 107 active · 7 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (25) · [Private bug bounties](#private-bug-bounties) (5) · [Disclosure policies](#disclosure-policies) (48) · [Contact only](#contact-only) (34) · [Hall of Fame](#hall-of-fame) (22)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (27) · [Private bug bounties](#private-bug-bounties) (5) · [Disclosure policies](#disclosure-policies) (48) · [Contact only](#contact-only) (34) · [Hall of Fame](#hall-of-fame) (22)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -14,7 +14,7 @@ Read the organization's current terms before testing. Neither this list nor a `s
 
 ## Public bug bounties
 
-Active programs with cash rewards · **25**
+Active programs with cash rewards · **27**
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
@@ -23,8 +23,10 @@ Active programs with cash rewards · **25**
 |[Assurance Maladie](https://www.ameli.fr) - [Mon Espace Santé](https://www.monespacesante.fr)|[YesWeHack](https://yeswehack.com/programs/mon-espace-sante-mes)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|-|
 |[BlaBlaCar](https://www.blablacar.com)|[YesWeHack](https://yeswehack.com/programs/bug-bounty-program-blablacar)<br>[security.txt](https://www.blablacar.fr/.well-known/security.txt)|<span title="Money">💰</span>|-|
 |[BoursoBank](https://www.boursobank.com)|[YesWeHack](https://yeswehack.com/programs/boursobank-bug-bounty-program)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|-|
+|[Creativas](https://creativas.io)|[Bugcrowd](https://bugcrowd.com/engagements/creativas)|<span title="Money">💰</span>|Atlassian Marketplace app vendor in Paris. Rewards of up to 1,500 USD on the roster.<br>[Atlassian Marketplace vendor address](https://marketplace.atlassian.com/vendors/1214340)|
 |[Dassault Systèmes](https://www.3ds.com) - [3DS Outscale](https://www.outscale.com)|[YesWeHack](https://yeswehack.com/programs/outscale)|<span title="Money">💰</span>|-|
 |[DataDome](https://datadome.co)|[YesWeHack](https://yeswehack.com/programs/datadome-bug-bounty)|<span title="Money">💰</span>|A separate public Bot Bounty program on YesWeHack rewards bypasses of the bot protection.|
+|[DataDome](https://datadome.co) - [Bot Bounty](https://datadome.co)|[YesWeHack](https://yeswehack.com/programs/datadome-bot-bounty)|<span title="Money">💰</span>|A separate challenge that pays from 200 to 1,000 EUR for getting past the bot protection.<br>[DataDome main program](https://yeswehack.com/programs/datadome-bug-bounty)|
 |[Decathlon](https://www.decathlon.com)|[YesWeHack](https://yeswehack.com/programs/decathlon)<br>[security.txt](https://www.decathlon.fr/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|-|
 |[Doctolib](https://www.doctolib.fr)|[YesWeHack](https://yeswehack.com/programs/doctolib-public-bug-bounty-program)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|[Publisher programme announcement](https://about.doctolib.com/news/doctolib-announces-the-public-launch-of-its-bug-bounty-program/)|
 |[Elements](https://elements-apps.com)|[Bugcrowd](https://bugcrowd.com/engagements/elements)|<span title="Money">💰</span>|Atlassian Marketplace app vendor based in Toulouse.|
