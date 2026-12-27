@@ -2,6 +2,8 @@
 
 This directory shows where to report a security vulnerability to an organization based in Europe. It lists bug bounty programs, vulnerability disclosure policies (VDP), responsible disclosure pages and `security.txt` contacts, sorted by country, for all of Europe and not only the EU. Every entry links to the organization's own page or another public source. Always read the organization's current terms first. Neither this directory nor a [`security.txt`](https://www.rfc-editor.org/rfc/rfc9116#section-5.5) grants permission to test.
 
+**[Search the directory on the website](https://ahmadscience.github.io/European-Bugbounty-Programs/)** by name, country or type.
+
 | I want to… | Go to |
 |---|---|
 | Report a bug to a specific organization | [All organizations A to Z](countries/all.md), then search the page with Ctrl+F or ⌘F |
@@ -444,4 +446,4 @@ If you share the material without the required credit, your license to it [ends 
 
 ---
 
-[Data](programs) · [JSON](data/programs.json) · [llms.txt](llms.txt) · [Data review](QA.md) · [Handoff guide](AGENTS.md) · [CC BY 4.0](LICENSE) © [Ahmad](https://ahmad.science/) and contributors
+[Website](https://ahmadscience.github.io/European-Bugbounty-Programs/) · [Data](programs) · [JSON](data/programs.json) · [llms.txt](llms.txt) · [Data review](QA.md) · [Handoff guide](AGENTS.md) · [CC BY 4.0](LICENSE) © [Ahmad](https://ahmad.science/) and contributors
