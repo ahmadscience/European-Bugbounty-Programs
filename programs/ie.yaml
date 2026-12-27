@@ -104,3 +104,615 @@
   program_url: https://coretechnology.ie/vulnerability-disclosure-policy/
   rewards: []
   comment: The Mitchelstown company states that it pays no monetary rewards for reports.
+
+- name: Flipdish
+  url: https://www.flipdish.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.flipdish.com/security
+  rewards: [money]
+  security_txt: https://flipdish.com/.well-known/security.txt
+  source: https://opendata.cro.ie/api/3/action/datastore_search?resource_id=3fef41bc-b8f4-4b10-8434-ce51c29b1bba&limit=1&filters=%7B%22company_num%22%3A555703%7D
+  source_name: Irish companies register
+  comment: The contact file gives security@flipdish.com and expires on 2027-09-07. The policy pays for reports that qualify and offers safe harbour. The restaurant ordering company is based in Dublin.
+
+- name: Glen Dimplex
+  url: https://www.glendimplex.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.glendimplex.com/en-ie/responsible-vulnerability-policy
+  rewards: []
+  source: https://www.glendimplex.com/en-ie/contact
+  source_name: Glen Dimplex contact page
+  comment: The policy covers products of every group company and pays no reward. Its contact file expired on 2026-09-15. The heating and appliance maker is based in Dublin.
+
+- name: National Broadband Ireland
+  url: https://nbi.ie
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://nbi.ie/security-vulnerability-disclosure-program-and-guidelines/
+  rewards: []
+  source: https://nbi.ie/security-vulnerability-disclosure-program-and-guidelines/
+  source_name: National Broadband Ireland policy page
+  comment: Reports go through a form linked from the page. There is no reward or public credit. The company builds the state-backed rural fibre network and is based in Dublin.
+
+- name: Irish Centre for High-End Computing
+  url: https://www.ichec.ie
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.ichec.ie/itsecurity/responsible-disclosure
+  rewards: []
+  source: https://www.ichec.ie/about
+  source_name: ICHEC about page
+  comment: The page promises a first reply within one working day. ICHEC is the national supercomputing centre.
+
+- name: AxxonSoft
+  url: https://www.axxonsoft.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.axxonsoft.com/legal/axxonsoft-vulnerability-disclosure-policy
+  rewards: []
+  source: https://opendata.cro.ie/api/3/action/datastore_search?resource_id=3fef41bc-b8f4-4b10-8434-ce51c29b1bba&limit=1&filters=%7B%22company_num%22%3A703205%7D
+  source_name: Irish companies register
+  comment: Reports about its video surveillance software go to security@axxonsoft.com. AxxonSoft Limited is registered in Ireland and is a CVE Numbering Authority there.
+
+- name: STERIS
+  url: https://www.steris.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.steris.com/about/product-cybersecurity/coordinated-vulnerability-disclosure-process-at-steris
+  rewards: []
+  source: https://opendata.cro.ie/api/3/action/datastore_search?resource_id=3fef41bc-b8f4-4b10-8434-ce51c29b1bba&limit=1&filters=%7B%22company_num%22%3A595593%7D
+  source_name: Irish companies register
+  comment: The process covers its medical devices and software. STERIS plc has its registered office in Dublin and most of its operations in the United States.
+
+- name: Medtronic
+  url: https://www.medtronic.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.medtronic.com/en-us/e/product-security/coordinated-disclosure-process.html
+  rewards: [hall-of-fame]
+  source: https://data.sec.gov/submissions/CIK0001613103.json
+  source_name: US securities filings record
+  comment: The process covers its medical devices. Medtronic plc gives Galway as its head office in filings and has most of its operations in the United States.
+
+- name: Accenture
+  url: https://www.accenture.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.accenture.com/us-en/support/company/accenture-responsible-disclosure
+  rewards: []
+  source: https://data.sec.gov/submissions/CIK0001467373.json
+  source_name: US securities filings record
+  comment: Reports go through a portal run by Synack and no reward is paid. Accenture plc has its head office in Dublin.
+
+- name: Trane Technologies
+  url: https://www.tranetechnologies.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.tranetechnologies.com/en/index/company/corporate-governance/policies-practices-disclosures/product-security.html
+  rewards: []
+  source: https://data.sec.gov/submissions/CIK0001466258.json
+  source_name: US securities filings record
+  comment: The page takes reports about its heating and cooling products. Trane Technologies plc has its registered head office near Dublin and most of its operations in the United States.
+
+- name: Johnson Controls
+  url: https://www.johnsoncontrols.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.johnsoncontrols.com/trust-center/cybersecurity/response
+  rewards: [hall-of-fame]
+  security_txt: https://www.johnsoncontrols.com/.well-known/security.txt
+  source: https://data.sec.gov/submissions/CIK0000833444.json
+  source_name: US securities filings record
+  comment: The contact file gives trustcenter@jci.com and expires on 2027-09-14. The page covers its building products and keeps a wall of thanks. Johnson Controls International plc has its head office in Cork and most of its operations in the United States.
+
+- name: Allegion
+  url: https://www.allegion.com
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://hackerone.com/allegion
+  rewards: []
+  security_txt: https://www.allegion.com/.well-known/security.txt
+  source: https://www.allegion.com/en/about
+  source_name: Allegion about page
+  comment: The contact file gives a contact page and expires on 2027-07-15. The security products company describes itself as headquartered in Ireland.
+
+- name: Aon
+  url: https://www.aon.com
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://hackerone.com/aon
+  rewards: []
+  source: https://data.sec.gov/submissions/CIK0000315293.json
+  source_name: US securities filings record
+  comment: HackerOne lists the programme as open without rewards. Aon plc gives Dublin as its head office in filings.
+
+- name: Experian
+  url: https://www.experian.com
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://hackerone.com/experian
+  rewards: []
+  source: https://www.experianplc.com/about-us/
+  source_name: Experian plc about page
+  comment: HackerOne lists the programme as open without rewards. Experian plc has its corporate office in Dublin.
+
+- name: AXA
+  url: https://www.layahealthcare.ie
+  unit: Laya Healthcare
+  unit_url: https://www.layahealthcare.ie
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.layahealthcare.ie/privacypolicy/
+  rewards: []
+  security_txt: https://www.layahealthcare.ie/.well-known/security.txt
+  source: https://opendata.cro.ie/api/3/action/datastore_search?resource_id=3fef41bc-b8f4-4b10-8434-ce51c29b1bba&limit=1&filters=%7B%22company_num%22%3A242048%7D
+  source_name: Irish companies register
+  comment: The contact file gives security@layahealthcare.ie and has no Expires field. The responsible disclosure section is part of the privacy policy. Laya is a Cork health insurer owned by AXA.
+
+- name: Mercantile Entertainment Group
+  url: https://mercantilegroup.ie
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://mercantilegroup.ie/security-policy/
+  rewards: []
+  security_txt: https://mercantilegroup.ie/.well-known/security.txt
+  source: https://opendata.cro.ie/api/3/action/datastore_search?resource_id=3fef41bc-b8f4-4b10-8434-ce51c29b1bba&limit=1&filters=%7B%22company_num%22%3A497340%7D
+  source_name: Irish companies register
+  comment: The contact file gives a contact page and expires on 2027-06-20. The policy covers its venue and ticket sites, and reports go through a form. The group runs bars and venues in Dublin.
+
+- name: KSI Computer Services
+  url: https://ksi.ie
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://ksi.ie/vdp.html
+  rewards: []
+  security_txt: https://ksi.ie/.well-known/security.txt
+  source: https://opendata.cro.ie/api/3/action/datastore_search?resource_id=3fef41bc-b8f4-4b10-8434-ce51c29b1bba&limit=1&filters=%7B%22company_num%22%3A438926%7D
+  source_name: Irish companies register
+  comment: The contact file gives a contact page and has no Expires field. The policy covers every system the company owns or runs. It makes human resources software.
+
+- name: xTrace
+  url: https://www.xtrace.ie
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.xtrace.ie/security/
+  rewards: []
+  security_txt: https://xtrace.ie/.well-known/security.txt
+  source: https://opendata.cro.ie/api/3/action/datastore_search?resource_id=3fef41bc-b8f4-4b10-8434-ce51c29b1bba&limit=1&filters=%7B%22company_num%22%3A690758%7D
+  source_name: Irish companies register
+  comment: The contact file gives info@xtrace.ie and expires on 2027-12-06. The policy covers its food traceability software and refers to the EU Cyber Resilience Act.
+
+- name: Mersus Technologies
+  url: https://mersus.ie
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://mersus.ie/security/
+  rewards: []
+  security_txt: https://mersus.ie/.well-known/security.txt
+  source: https://opendata.cro.ie/api/3/action/datastore_search?resource_id=3fef41bc-b8f4-4b10-8434-ce51c29b1bba&limit=1&filters=%7B%22company_num%22%3A624394%7D
+  source_name: Irish companies register
+  comment: The contact file gives security@mersus.ie and expires on 2027-11-30. The policy sets scope and testing rules for its virtual reality training platform. The company is based in Athlone.
+
+- name: FrontDesk.ie
+  url: https://frontdesk.ie
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://frontdesk.ie/security-policy/
+  rewards: []
+  security_txt: https://frontdesk.ie/.well-known/security.txt
+  source: https://opendata.cro.ie/api/3/action/datastore_search?resource_id=3fef41bc-b8f4-4b10-8434-ce51c29b1bba&limit=1&filters=%7B%22company_num%22%3A798461%7D
+  source_name: Irish companies register
+  comment: The contact file gives security@frontdesk.ie and expires on 2027-09-06. The policy covers its AI receptionist service. Creatizo Media Holdings Limited runs it.
+
+- name: FiorLab
+  url: https://www.fiorlab.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.fiorlab.com/security
+  rewards: []
+  security_txt: https://fiorlab.com/.well-known/security.txt
+  source: https://opendata.cro.ie/api/3/action/datastore_search?resource_id=3fef41bc-b8f4-4b10-8434-ce51c29b1bba&limit=1&filters=%7B%22company_num%22%3A813471%7D
+  source_name: Irish companies register
+  comment: The contact file gives security@fiorlab.com and expires on 2027-06-01. The page asks for responsible disclosure and FiorLab promises a reply within one business day. It makes supplier risk software in Dublin.
+
+- name: A1RO Technologies
+  url: https://a1ro.ie
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://a1ro.ie/security
+  rewards: []
+  security_txt: https://a1ro.ie/.well-known/security.txt
+  source: https://opendata.cro.ie/api/3/action/datastore_search?resource_id=3fef41bc-b8f4-4b10-8434-ce51c29b1bba&limit=1&filters=%7B%22company_num%22%3A814764%7D
+  source_name: Irish companies register
+  comment: The contact file gives security@a1ro.ie and expires on 2027-11-10. The page sets testing rules, promises no action against good faith reports and pays no reward. A1RO makes recruitment software.
+
+- name: PlanningLeads
+  url: https://planningleads.ie
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://planningleads.ie/security
+  rewards: []
+  security_txt: https://planningleads.ie/.well-known/security.txt
+  source: https://planningleads.ie/privacy
+  source_name: PlanningLeads privacy notice
+  comment: The contact file gives security@planningleads.ie and expires on 2027-06-30. The page explains how to report a vulnerability in its Irish planning data service.
+
+- name: Get2Drive
+  url: https://get2drive.ie
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://get2drive.ie/policies/vulnerability-disclosure-policy/
+  rewards: []
+  security_txt: https://get2drive.ie/.well-known/security.txt
+  source: https://get2drive.ie/about/
+  source_name: Get2Drive about page
+  comment: The contact file gives enquiries@get2drive.ie and expires on 2027-12-01. The policy covers the website and apps of a driving school in County Donegal.
+
+- name: Eclyde
+  url: https://www.eclyde.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.eclyde.com/security
+  rewards: []
+  security_txt: https://eclyde.com/.well-known/security.txt
+  source: https://opendata.cro.ie/api/3/action/datastore_search?resource_id=3fef41bc-b8f4-4b10-8434-ce51c29b1bba&limit=1&filters=%7B%22company_num%22%3A810069%7D
+  source_name: Irish companies register
+  comment: The contact file gives hello@eclyde.com and expires on 2027-12-03. The page explains how to report a security weakness. The technology company is based in Dublin.
+
+- name: Cortona3D
+  url: https://cortona3d.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://cortona3d.com/en/support
+  rewards: []
+  source: https://cortona3d.com/en/contacts
+  source_name: Cortona3D contact page
+  comment: The page takes reports about its technical documentation software. Parallel Graphics Limited runs it from Malahide, County Dublin.
+
+- name: Phorest
+  url: https://www.phorest.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.phorest.com/security/
+  rewards: []
+  source: https://opendata.cro.ie/api/3/action/datastore_search?resource_id=3fef41bc-b8f4-4b10-8434-ce51c29b1bba&limit=1&filters=%7B%22company_num%22%3A369210%7D
+  source_name: Irish companies register
+  comment: The page gives security@phorest.com for reports. The salon software company is based in Dublin.
+
+- name: LetsGetChecked
+  url: https://www.letsgetchecked.ie
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://letsgetchecked.ie/security.txt
+  source: https://opendata.cro.ie/api/3/action/datastore_search?resource_id=3fef41bc-b8f4-4b10-8434-ce51c29b1bba&limit=1&filters=%7B%22company_num%22%3A531029%7D
+  source_name: Irish companies register
+  comment: The contact file gives security@letsgetchecked.com and expires on 2027-12-01. The home health testing company is run by PrivaPath Diagnostics Limited in Dublin.
+
+- name: Ryanair
+  url: https://www.ryanair.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.ryanair.com/.well-known/security.txt
+  source: https://opendata.cro.ie/api/3/action/datastore_search?resource_id=3fef41bc-b8f4-4b10-8434-ce51c29b1bba&limit=1&filters=%7B%22company_num%22%3A249885%7D
+  source_name: Irish companies register
+  comment: The contact file gives wh_is_disclosure@ryanair.com and has no Expires field. The airline is based in Swords, County Dublin.
+
+- name: Grafton Group
+  url: https://www.graftonplc.com
+  unit: Woodie's
+  unit_url: https://www.graftonplc.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.woodies.ie/.well-known/security.txt
+  source: https://opendata.cro.ie/api/3/action/datastore_search?resource_id=3fef41bc-b8f4-4b10-8434-ce51c29b1bba&limit=1&filters=%7B%22company_num%22%3A8149%7D
+  source_name: Irish companies register
+  comment: The contact file gives security-reports@graftonplc.com and has no Expires field. Woodie's is the group's DIY chain. Grafton Group plc is based in Dublin and its own contact file expired on 2025-12-31.
+
+- name: Teamwork.com
+  url: https://www.teamwork.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.teamwork.com/.well-known/security.txt
+  source: https://opendata.cro.ie/api/3/action/datastore_search?resource_id=3fef41bc-b8f4-4b10-8434-ce51c29b1bba&limit=1&filters=%7B%22company_num%22%3A313652%7D
+  source_name: Irish companies register
+  comment: The contact file gives security@teamwork.com and expires on 2027-07-17. The project management software company is based in Cork.
+
+- name: Bon Secours Health System
+  url: https://www.bonsecours.ie
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.bonsecours.ie/.well-known/security.txt
+  source: https://www.bonsecours.ie/
+  source_name: Bon Secours site
+  comment: The contact file gives informationsecurity@bonsecours.ie and has no Expires field. The group runs private hospitals in Ireland.
+
+- name: Greenlink Interconnector
+  url: https://greenlink.ie
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.greenlink.ie/.well-known/security.txt
+  source: https://opendata.cro.ie/api/3/action/datastore_search?resource_id=3fef41bc-b8f4-4b10-8434-ce51c29b1bba&limit=1&filters=%7B%22company_num%22%3A536954%7D
+  source_name: Irish companies register
+  comment: The contact file gives operations@greenlink.ie and expires on 2036-10-31. The company runs the 500 MW power cable between Ireland and Wales.
+
+- name: VSware
+  url: https://vsware.ie
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://vsware.ie/.well-known/security.txt
+  source: https://opendata.cro.ie/api/3/action/datastore_search?resource_id=3fef41bc-b8f4-4b10-8434-ce51c29b1bba&limit=1&filters=%7B%22company_num%22%3A492315%7D
+  source_name: Irish companies register
+  comment: The contact file gives support@vsware.ie and expires on 2027-10-01. The company makes management software for Irish schools and is based in Dublin.
+
+- name: NeoFertility
+  url: https://neofertility.ie
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://neofertility.ie/.well-known/security.txt
+  source: https://opendata.cro.ie/api/3/action/datastore_search?resource_id=3fef41bc-b8f4-4b10-8434-ce51c29b1bba&limit=1&filters=%7B%22company_num%22%3A833160%7D
+  source_name: Irish companies register
+  comment: The contact file gives security@neofertility.ie and expires on 2027-09-23. The fertility clinic is in Dublin.
+
+- name: O'Flaherty Funeral Directors
+  url: https://oflahertyfunerals.ie
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://oflahertyfunerals.ie/.well-known/security.txt
+  source: https://opendata.cro.ie/api/3/action/datastore_search?resource_id=3fef41bc-b8f4-4b10-8434-ce51c29b1bba&limit=1&filters=%7B%22company_num%22%3A29284%7D
+  source_name: Irish companies register
+  comment: The contact file gives security@oflahertyfunerals.ie and expires on 2027-05-04. The funeral director is based in Galway.
+
+- name: Vegvisir Systems
+  url: https://vegvisir.ie
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://vegvisir.ie/.well-known/security.txt
+  source: https://opendata.cro.ie/api/3/action/datastore_search?resource_id=3fef41bc-b8f4-4b10-8434-ce51c29b1bba&limit=1&filters=%7B%22company_num%22%3A739905%7D
+  source_name: Irish companies register
+  comment: The contact file gives security@vegvisir.ie and expires on 2027-10-08. The company makes network traffic software and is based in Limerick.
+
+- name: CallMeIE
+  url: https://callmeie.ie
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://callmeie.ie/.well-known/security.txt
+  source: https://opendata.cro.ie/api/3/action/datastore_search?resource_id=3fef41bc-b8f4-4b10-8434-ce51c29b1bba&limit=1&filters=%7B%22company_num%22%3A784516%7D
+  source_name: Irish companies register
+  comment: The contact file gives security@callmeie.ie and expires on 2027-06-03. Ledgyr Limited runs the AI phone receptionist from County Wicklow.
+
+- name: CourseCompass
+  url: https://coursecompass.ie
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://coursecompass.ie/.well-known/security.txt
+  source: https://opendata.cro.ie/api/3/action/datastore_search?resource_id=3fef41bc-b8f4-4b10-8434-ce51c29b1bba&limit=1&filters=%7B%22company_num%22%3A810847%7D
+  source_name: Irish companies register
+  comment: The contact file gives security@coursecompass.ie and expires on 2026-12-31. The company makes career guidance software for schools.
+
+- name: Eirtight
+  url: https://eirtight.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://chat.ie/.well-known/security.txt
+  source: https://opendata.cro.ie/api/3/action/datastore_search?resource_id=3fef41bc-b8f4-4b10-8434-ce51c29b1bba&limit=1&filters=%7B%22company_num%22%3A455988%7D
+  source_name: Irish companies register
+  comment: The contact file gives security@eirtight.com and expires on 2027-12-31. The software company is based in Dublin and also runs Chat.ie.
+
+- name: FourWinds Digital
+  url: https://fourwinds.ie
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://fourwinds.ie/.well-known/security.txt
+  source: https://opendata.cro.ie/api/3/action/datastore_search?resource_id=3fef41bc-b8f4-4b10-8434-ce51c29b1bba&limit=1&filters=%7B%22company_num%22%3A831429%7D
+  source_name: Irish companies register
+  comment: The contact file gives security@fourwindsdigital.com and expires on 2027-08-18. Osajan Limited runs the compliance consultancy from County Wicklow.
+
+- name: Nomad AI
+  url: https://nomadai.ie
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://nomadai.ie/.well-known/security.txt
+  source: https://opendata.cro.ie/api/3/action/datastore_search?resource_id=3fef41bc-b8f4-4b10-8434-ce51c29b1bba&limit=1&filters=%7B%22company_num%22%3A796268%7D
+  source_name: Irish companies register
+  comment: The contact file gives security@nomad.sc and expires on 2027-11-13. The AI consultancy is based in Dublin.
+
+- name: Asbestos.ie
+  url: https://asbestos.ie
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://asbestos.ie/.well-known/security.txt
+  source: https://asbestos.ie/about/
+  source_name: Asbestos.ie about page
+  comment: The contact file gives security@asbestos.ie and expires on 2027-05-08. S5 Ltd publishes this guide to asbestos rules and services in Ireland.
+
+- name: Artane Partners
+  url: https://artanepartners.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://artanepartners.com/.well-known/security.txt
+  source: https://opendata.cro.ie/api/3/action/datastore_search?resource_id=3fef41bc-b8f4-4b10-8434-ce51c29b1bba&limit=1&filters=%7B%22company_num%22%3A795432%7D
+  source_name: Irish companies register
+  comment: The contact file includes security@artanepartners.com and expires on 2027-05-14. The corporate finance firm is registered in Ireland.
+
+- name: KF.Social
+  url: https://kf.social
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://kf.social/.well-known/security.txt
+  source: https://opendata.cro.ie/api/3/action/datastore_search?resource_id=3fef41bc-b8f4-4b10-8434-ce51c29b1bba&limit=1&filters=%7B%22company_num%22%3A680584%7D
+  source_name: Irish companies register
+  comment: The contact file gives security@kf.social and expires on 2027-12-11. KaneFilous Limited runs the social app and is registered in Ireland.
+
+- name: Aqta Technologies
+  url: https://aqta.ai
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://testera.org/.well-known/security.txt
+  source: https://opendata.cro.ie/api/3/action/datastore_search?resource_id=3fef41bc-b8f4-4b10-8434-ce51c29b1bba&limit=1&filters=%7B%22company_num%22%3A807530%7D
+  source_name: Irish companies register
+  comment: The contact file gives security@aqta.ai and expires on 2027-11-30. The contact file is on its Testera site. The company makes AI testing tools and is based in Dublin.
+
+- name: Evervault
+  url: https://evervault.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://evervault.com/.well-known/security.txt
+  source: https://opendata.cro.ie/api/3/action/datastore_search?resource_id=3fef41bc-b8f4-4b10-8434-ce51c29b1bba&limit=1&filters=%7B%22company_num%22%3A633206%7D
+  source_name: Irish companies register
+  comment: The contact file gives security@evervault.com, with an expiry in June 2028 that is not in the required date format. The payments security company is registered in Ireland.
+
+- name: Pragmatic Security
+  url: https://pragmaticsecurity.ie
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://pragmaticsecurity.ie/.well-known/security.txt
+  source: https://opendata.cro.ie/api/3/action/datastore_search?resource_id=3fef41bc-b8f4-4b10-8434-ce51c29b1bba&limit=1&filters=%7B%22company_num%22%3A608450%7D
+  source_name: Irish companies register
+  comment: The contact file gives info@pragmaticsecurity.ie and expires on 2027-04-03. The policy page it links to is missing. The company gives security advice to Irish businesses.
+
+- name: Rits Information Security
+  url: https://www.ritsgroup.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://rits.ie/.well-known/security.txt
+  source: https://www.ritsgroup.com/
+  source_name: Rits site
+  comment: The contact file gives info@ritsgroup.com and expires on 2027-11-02. The security consultancy is based in Dublin.
+
+- name: Sorcery
+  url: https://sorcery.ie
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://sorcery.ie/.well-known/security.txt
+  source: https://opendata.cro.ie/api/3/action/datastore_search?resource_id=3fef41bc-b8f4-4b10-8434-ce51c29b1bba&limit=1&filters=%7B%22company_num%22%3A674894%7D
+  source_name: Irish companies register
+  comment: The contact file gives security@sorcery.ie and expires on 2030-01-01. The company offers cyber security and software services.
+
+- name: WebSell
+  url: https://websell.io
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://websell.io/.well-known/security.txt
+  source: https://websell.io/about-us
+  source_name: WebSell about page
+  comment: The contact file gives security@websell.io and has no Expires field. The web shop software company, formerly NitroSell, is based in Cork. Its contact file also appears on customer shops under the old address.
+
+- name: TryBluff
+  url: https://www.trybluff.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.trybluff.com/.well-known/security.txt
+  source: https://opendata.cro.ie/api/3/action/datastore_search?resource_id=3fef41bc-b8f4-4b10-8434-ce51c29b1bba&limit=1&filters=%7B%22company_num%22%3A806006%7D
+  source_name: Irish companies register
+  comment: The contact file gives security@trybluff.com and expires on 2027-03-31. The poker training app is run from Dublin. The policy page it links to is missing.
+
+- name: Stratavor
+  url: https://www.stratavor.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.stratavor.com/.well-known/security.txt
+  source: https://opendata.cro.ie/api/3/action/datastore_search?resource_id=3fef41bc-b8f4-4b10-8434-ce51c29b1bba&limit=1&filters=%7B%22company_num%22%3A790565%7D
+  source_name: Irish companies register
+  comment: The contact file gives a contact page and expires on 2027-11-22. The finance software company is based in Limerick.
+
+- name: EcoVision
+  url: https://ecovision.ie
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ecovision.ie/.well-known/security.txt
+  source: https://ecovision.ie/
+  source_name: EcoVision site
+  comment: The contact file gives security@ecovision.ie and expires on 2026-12-31. Energy Communities Tipperary Cooperative runs this not-for-profit home energy service.
+
+- name: SOLAS
+  url: https://www.solas.ie
+  platform: none
+  visibility: public
+  type: contact-only
+  security_txt: https://www.solas.ie/.well-known/security.txt
+  rewards: []
+  source: https://www.solas.ie/
+  source_name: SOLAS site
+  comment: The contact file gives info@solas.ie and expires on 2027-08-27. SOLAS is the state agency for further education and training.

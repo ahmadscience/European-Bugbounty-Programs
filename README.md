@@ -31,7 +31,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**1932 named entries** in 55 countries · 1815 active · 309 bug bounties · 814 disclosure policies · 692 contact only · Last updated 2026-12-27
+**2005 named entries** in 55 countries · 1888 active · 311 bug bounties · 839 disclosure policies · 738 contact only · Last updated 2026-12-27
 
 ## Countries
 
@@ -39,7 +39,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 
 | Country | Bug bounties | Disclosure policies | Contact only | Total |
 |---|---|---|---|---|
-| 🇦🇱 [Albania](countries/al.md) | - | 5 | 5 | 10 |
+| 🇦🇱 [Albania](countries/al.md) | - | 5 | 9 | 14 |
 | 🇦🇩 [Andorra](countries/ad.md) | - | 2 | 8 | 10 |
 | 🇦🇲 [Armenia](countries/am.md) | - | 8 | 10 | 18 |
 | 🇦🇹 [Austria](countries/at.md) | 2 | 10 | 19 | 31 |
@@ -53,7 +53,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇨🇿 [Czechia](countries/cz.md) | 9 | 6 | 16 | 31 |
 | 🇩🇰 [Denmark](countries/dk.md) | 1 | 11 | 16 | 28 |
 | 🇪🇪 [Estonia](countries/ee.md) | 4 | 26 | 52 | 82 |
-| 🇫🇴 [Faroe Islands](countries/fo.md) | - | 1 | 9 | 10 |
+| 🇫🇴 [Faroe Islands](countries/fo.md) | - | 1 | 23 | 24 |
 | 🇫🇮 [Finland](countries/fi.md) | 9 | 56 | 77 | 142 |
 | 🇫🇷 [France](countries/fr.md) | 27 | 46 | 32 | 105 |
 | 🇬🇪 [Georgia](countries/ge.md) | - | 8 | 4 | 12 |
@@ -63,7 +63,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇬🇬 [Guernsey](countries/gg.md) | - | 5 | 2 | 7 |
 | 🇭🇺 [Hungary](countries/hu.md) | - | 10 | 1 | 11 |
 | 🇮🇸 [Iceland](countries/is.md) | 1 | 8 | 4 | 13 |
-| 🇮🇪 [Ireland](countries/ie.md) | 1 | 8 | 1 | 10 |
+| 🇮🇪 [Ireland](countries/ie.md) | 2 | 33 | 29 | 64 |
 | 🇮🇲 [Isle of Man](countries/im.md) | 1 | 4 | 3 | 8 |
 | 🇮🇹 [Italy](countries/it.md) | - | 14 | 3 | 17 |
 | 🇯🇪 [Jersey](countries/je.md) | - | 8 | 5 | 13 |
@@ -93,15 +93,15 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇨🇭 [Switzerland](countries/ch.md) | 32 | 76 | 18 | 126 |
 | 🇹🇷 [Türkiye](countries/tr.md) | 1 | 6 | 3 | 10 |
 | 🇺🇦 [Ukraine](countries/ua.md) | 5 | 2 | 1 | 8 |
-| 🇬🇧 [United Kingdom](countries/gb.md) | 29 | 61 | 34 | 124 |
+| 🇬🇧 [United Kingdom](countries/gb.md) | 30 | 61 | 34 | 125 |
 | 🇻🇦 Vatican City | - | - | - | - |
 | 🇪🇺 [European Union institutions](countries/eu.md) | - | 4 | - | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 3 | 13 |
-| **Total** | **309** | **814** | **692** | **1815** |
+| **Total** | **311** | **839** | **738** | **1888** |
 
 ## Public bug bounties with cash rewards
 
-272 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
+274 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -165,6 +165,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[City of Vienna](https://www.wien.gv.at)|🇦🇹 [Austria](countries/at.md)|[Bugcrowd](https://bugcrowd.com/engagements/city-of-vienna-mbb-og)<br>[security.txt](https://www.wien.gv.at/.well-known/security.txt)|<span title="Money">💰</span>|The public managed bug bounty pays USD 200 to USD 3,500 by priority and covers wien.gv.at, the city health group and city apps.|
 |[Cloud.ru](https://cloud.ru)|🇷🇺 [Russia](countries/ru.md)|[Standoff 365](https://bugbounty.standoff365.com/en-US/programs/cloud_ru)|<span title="Money">💰</span>|The public programme pays up to RUB 400,000. The contacts place OOO Cloud Technologies in Moscow.<br>[Cloud.ru contacts](https://cloud.ru/contacts)|
 |[CloudPayments](https://cloudpayments.ru)|🇷🇺 [Russia](countries/ru.md)|[BI.ZONE Bug Bounty](https://bugbounty.bi.zone/companies/cloudpayments/main)|<span title="Money">💰</span>|The public programme pays up to RUB 600,000. The contacts place OOO CloudPayments in Moscow.<br>[CloudPayments contacts](https://cloudpayments.ru/contacts)|
+|[Cloudsmith](https://cloudsmith.com)|🇬🇧 [United Kingdom](countries/gb.md)|[Policy](https://docs.cloudsmith.com/resources/bug-bounty-program)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|The programme covers the web app, API and main website, and may pay a reward. The package hosting company is based in Belfast.<br>[Cloudsmith about page](https://cloudsmith.com/company/about)|
 |[CM.com](https://www.cm.com)|🇳🇱 [Netherlands](countries/nl.md)|[Intigriti](https://www.intigriti.com/programs/cmcom/cmcom/detail)<br>[security.txt](https://www.cm.com/.well-known/security.txt)|<span title="Money">💰</span>|[CM.com](https://www.cm.com/responsible-disclosure-policy/)|
 |[CoinMate](https://coinmate.io)|🇨🇿 [Czechia](countries/cz.md)|[HackerOne](https://hackerone.com/coinmate)<br>[security.txt](https://coinmate.io/.well-known/security.txt)|<span title="Money">💰</span>|-|
 |[Collibra](https://www.collibra.com)|🇧🇪 [Belgium](countries/be.md)|[Policy](https://www.collibra.com/legal/documents/collibra-bug-bounty-program-rules)<br>[security.txt](https://www.collibra.com/.well-known/security.txt)|<span title="Money">💰</span>|Rewards of 10 to 500 USD per vulnerability.|
@@ -210,6 +211,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[FDJ United](https://www.fdjunited.com)|🇫🇷 [France](countries/fr.md)|[YesWeHack](https://yeswehack.com/programs/fdj-united-online-betting-gaming-bug-bounty-program)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|The public programme covers the Online Betting and Gaming business, the former Kindred Group, including Unibet, Maria Casino, Vlad Cazino and 32Red. The legal notice gives Française des Jeux in Boulogne-Billancourt.<br>[FDJ United legal notice](https://www.fdjunited.com/legal-notice/)|
 |[fidentity](https://fidentity.ch)|🇨🇭 [Switzerland](countries/ch.md)|[Policy](https://app.gobugfree.com/public/engagements/fidentity-org/fidentity)<br>[security.txt](https://www.fidentity.ch/.well-known/security.txt)|<span title="Money">💰</span>|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[FindOut InfoVis](https://dependency-map.com)|🇸🇪 [Sweden](countries/se.md)|[Bugcrowd](https://bugcrowd.com/engagements/FindOut-infovis)|<span title="Money">💰</span>|Atlassian Marketplace apps such as Dependency Map for Jira.|
+|[Flipdish](https://www.flipdish.com)|🇮🇪 [Ireland](countries/ie.md)|[Policy](https://www.flipdish.com/security)<br>[security.txt](https://flipdish.com/.well-known/security.txt)|<span title="Money">💰</span>|The contact file gives security@flipdish.com and expires on 2027-09-07. The policy pays for reports that qualify and offers safe harbour. The restaurant ordering company is based in Dublin.<br>[Irish companies register](https://opendata.cro.ie/api/3/action/datastore_search?resource_id=3fef41bc-b8f4-4b10-8434-ce51c29b1bba&limit=1&filters=%7B%22company_num%22%3A555703%7D)|
 |[Flutter Entertainment](https://www.flutter.com) - Flutter UK and Ireland|🇬🇧 [United Kingdom](countries/gb.md)|[HackerOne](https://hackerone.com/flutteruki)|<span title="Money">💰</span>|Covers UK and Ireland brands such as Betfair, Paddy Power and Sky Betting and Gaming.|
 |[Fluvius](https://www.fluvius.be)|🇧🇪 [Belgium](countries/be.md)|[Intigriti](https://www.intigriti.com/programs/fluvius/fluvius/detail)|<span title="Money">💰</span>|-|
 |[Freedom Holding Corp](https://freedomholdingcorp.com)|🇰🇿 [Kazakhstan](countries/kz.md)|[Tumar.One](https://tumar.one/programs/78)|<span title="Money">💰</span>|The Tumar.One programme pays up to 300,000 KZT and covers group brands including ftel.kz, bankffin.kz and ticketon.kz.<br>Launched 2026|

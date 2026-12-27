@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in the United Kingdom: 29 bug bounties, 61 disclosure policies and 34 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in the United Kingdom: 30 bug bounties, 61 disclosure policies and 34 security contacts, each with a link to its source.
 
-**128 named entries** · 124 active · 3 uncertain · 1 paused
+**129 named entries** · 125 active · 3 uncertain · 1 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (29) · [Private bug bounties](#private-bug-bounties) (2) · [Disclosure policies](#disclosure-policies) (63) · [Contact only](#contact-only) (34) · [Hall of Fame](#hall-of-fame) (21)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (30) · [Private bug bounties](#private-bug-bounties) (2) · [Disclosure policies](#disclosure-policies) (63) · [Contact only](#contact-only) (34) · [Hall of Fame](#hall-of-fame) (22)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -14,7 +14,7 @@ Read the organization's current terms before testing. Neither this list nor a `s
 
 ## Public bug bounties
 
-Active programs with cash rewards · **28**
+Active programs with cash rewards · **29**
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
@@ -25,6 +25,7 @@ Active programs with cash rewards · **28**
 |[Blockchain.com](https://www.blockchain.com)|[Bugcrowd](https://bugcrowd.com/engagements/blockchain-dot-com)<br>[security.txt](https://www.blockchain.com/.well-known/security.txt)|<span title="Money">💰</span>|Global headquarters in London.|
 |[Canva](https://www.canva.com) - [Flourish](https://flourish.studio)|[Bugcrowd](https://bugcrowd.com/engagements/flourish)|<span title="Money">💰</span>|Flourish is a London-based data visualisation company owned by Canva.|
 |[Childcare.co.uk](https://www.childcare.co.uk)|[Policy](https://www.childcare.co.uk/responsible-disclosure-policy)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Cash or voucher rewards at its discretion.|
+|[Cloudsmith](https://cloudsmith.com)|[Policy](https://docs.cloudsmith.com/resources/bug-bounty-program)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|The programme covers the web app, API and main website, and may pay a reward. The package hosting company is based in Belfast.<br>[Cloudsmith about page](https://cloudsmith.com/company/about)|
 |[Comcast](https://corporate.comcast.com) - [Sky UK and Ireland](https://www.sky.com)|[Bugcrowd](https://bugcrowd.com/engagements/sky-plc-mbb-og)|<span title="Money">💰</span>|Named a VDP, but Bugcrowd lists rewards of up to 1000.|
 |[Electroneum](https://electroneum.com)|[Bugcrowd](https://bugcrowd.com/engagements/smartchain-mbb-og)|<span title="Money">💰</span>|Covers the Electroneum Smart Chain. A second Bugcrowd engagement covers the end-of-life legacy blockchain.|
 |[Entain](https://www.entaingroup.com)|[Bugcrowd](https://bugcrowd.com/engagements/entain-public-mbb-og)|<span title="Money">💰</span>|Covers brands such as Ladbrokes, Coral and partypoker. A separate Bugcrowd engagement covers casino game logic flaws.|
@@ -176,6 +177,7 @@ These programs may credit researchers publicly. Terms vary.
 - [BT Group](https://www.bt.com/about/contact-bt/responsible-disclosure)
 - [Cabinet Office / GOV.UK](https://www.gov.uk/help/report-vulnerability)
 - [Childcare.co.uk](https://www.childcare.co.uk/responsible-disclosure-policy)
+- [Cloudsmith](https://docs.cloudsmith.com/resources/bug-bounty-program)
 - [Evri](https://www.evri.com/responsible-disclosure-policy)
 - [Kape Technologies / CyberGhost](https://yeswehack.com/programs/cyberghost-bug-bounty-program)
 - [Kape Technologies / ExpressVPN](https://yeswehack.com/programs/expressvpn-bug-bounty-program)

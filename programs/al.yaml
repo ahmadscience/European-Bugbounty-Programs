@@ -116,3 +116,49 @@
   source: https://www.vatra-ks.net/contact/
   source_name: Vatra contact page
   comment: The contact file gives info@vatra.net and expires on 2027-10-19. Vatra is a branding agency with its head office in Tirana and serves this file on its Kosovo site.
+
+- name: Impact Studio
+  url: https://impactstudio.al
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://impactstudio.al/.well-known/security.txt
+  source: https://impactstudio.al/
+  source_name: Impact Studio site
+  comment: The contact file gives security@impactstudio.al and expires on 2027-09-01. The design and web agency is based in Tirana.
+
+- name: Square Software
+  url: https://square.al
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://square.al/.well-known/security.txt
+  source: https://square.al/contact
+  source_name: Square Software contact page
+  comment: The contact file gives info@square.al and expires on 2027-08-01. The software company is based in Tirana.
+
+- name: CERT.AL
+  url: https://cert.al
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://cert.al/.well-known/security.txt
+  source: https://cert.al/privacy.html
+  source_name: CERT.AL privacy notice
+  comment: The contact file gives info@cert.al and expires on 2027-10-28. This is a private security consultancy in Tirana and not the national response team.
+
+- name: Eleving Group
+  url: https://www.kredo.al
+  unit: Kredo Finance
+  unit_url: https://www.kredo.al
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.kredo.al/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/894500BZVSDPUEKGAB39
+  source_name: LEI register record
+  comment: The contact file gives security@kredo.al and expires on 2026-12-31. The policy page it links to blocks automated checks. Kredo Finance is a lender in Tirana.
