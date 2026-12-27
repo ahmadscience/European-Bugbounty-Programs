@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Poland: 16 bug bounties, 6 disclosure policies and 12 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Poland: 16 bug bounties, 6 disclosure policies and 13 security contacts, each with a link to its source.
 
-**38 named entries** · 34 active · 3 uncertain · 1 paused
+**39 named entries** · 35 active · 3 uncertain · 1 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (18) · [Disclosure policies](#disclosure-policies) (7) · [Contact only](#contact-only) (13)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (18) · [Disclosure policies](#disclosure-policies) (7) · [Contact only](#contact-only) (14)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -69,6 +69,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[PKO Bank Polski](https://www.pkobp.pl)|[Contact](https://www.pkobp.pl/en/cert)|CERT PKO BP publishes an incident reporting address.|
 |[Terg](https://www.mediaexpert.pl) - [Media Expert](https://www.mediaexpert.pl)|[security.txt](https://mediaexpert.pl/.well-known/security.txt)|-|
 |[Wirtualna Polska](https://www.wp.pl)|[security.txt](https://holding.wp.pl/.well-known/security.txt)|-|
+|[XTB](https://www.xtb.com)|[security.txt](https://www.xtb.com/.well-known/security.txt)|The contact file of the Warsaw broker gives security@xtb.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/259400AVUPSABLEXNT19)|
 |[Ceneo](https://www.ceneo.pl) <span title="Uncertain status">⚠️</span>|-|The file uses a nonstandard expiry format and gives 31 January 2023 as its expiry date.<br>[Historical security.txt](https://www.ceneo.pl/.well-known/security.txt)|
 
 Generated from [`programs/pl.yaml`](../programs/pl.yaml). Do not edit this page by hand.

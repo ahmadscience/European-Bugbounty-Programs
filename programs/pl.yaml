@@ -384,3 +384,14 @@
   source: https://woodpecker.co/cold-email-camp/terms/
   source_name: Woodpecker terms
   comment: Rewards are not promised. Reports go to bugbounty@woodpecker.co. The email software company is based in Wrocław.
+
+- name: XTB
+  url: https://www.xtb.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.xtb.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/259400AVUPSABLEXNT19
+  source_name: LEI register record
+  comment: The contact file of the Warsaw broker gives security@xtb.com.

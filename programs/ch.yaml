@@ -1400,3 +1400,14 @@
   source: https://typo3.org/legal-notice
   source_name: TYPO3 legal notice
   comment: The security team of the open source content management system takes reports at security@typo3.org. The TYPO3 Association is based in Baar.
+
+- name: Alpiq
+  url: https://www.alpiq.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.alpiq.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/5299006COKGB66PUHW42
+  source_name: LEI register record
+  comment: The contact file of the Lausanne energy group gives vulnerabilities@alpiq.com.

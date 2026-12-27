@@ -120,3 +120,36 @@
   source_name: Privredna.rs contacts and operator
   rewards: [hall-of-fame]
   comment: The policy gives office@privredna.rs and offers public credit with consent. The contacts identify PRAVNA DOO in Pančevo.
+
+- name: PEB
+  url: https://peb.rs
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://peb.rs/.well-known/security.txt
+  source: https://peb.rs/privacy
+  source_name: PEB privacy policy
+  comment: The contact file of the Belgrade software studio gives security@peb.rs.
+
+- name: Serbito
+  url: https://serbito.rs
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://serbito.rs/.well-known/security.txt
+  source: https://serbito.rs/en/items/about/
+  source_name: Serbito about page
+  comment: The contact file of the classified ads site gives security@serbito.rs. A small team in Belgrade makes it.
+
+- name: SmartScan
+  url: https://www.smartscan.rs
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.smartscan.rs/bezbednost
+  rewards: []
+  source: https://www.smartscan.rs/politika-privatnosti
+  source_name: SmartScan privacy policy
+  comment: The security page has a section for reporting security problems to info@smartscan.rs. The guest check-in app comes from PR Data AI Solutions in Niš.

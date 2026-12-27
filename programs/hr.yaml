@@ -371,3 +371,14 @@
   source: https://finshop.hr/
   source_name: FINSHOP website
   comment: The security page explains how to report a problem. The contact file gives sigurnost@finshop.hr. The web shop platform is made for Croatian sellers.
+
+- name: Delacco
+  url: https://delacco.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://delacco.com/.well-known/security.txt
+  source: https://delacco.com
+  source_name: Delacco website
+  comment: The contact file of the lifting equipment supplier in Jastrebarsko gives security@delacco.com.

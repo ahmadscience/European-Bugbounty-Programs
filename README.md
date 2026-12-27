@@ -31,7 +31,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**2316 named entries** in 55 countries · 2160 active · 389 bug bounties · 974 disclosure policies · 797 contact only · Last updated 2026-12-27
+**2391 named entries** in 55 countries · 2234 active · 390 bug bounties · 1009 disclosure policies · 835 contact only · Last updated 2026-12-27
 
 ## Countries
 
@@ -47,9 +47,9 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇧🇾 [Belarus](countries/by.md) | - | 3 | 36 | 39 |
 | 🇧🇪 [Belgium](countries/be.md) | 29 | 28 | 4 | 61 |
 | 🇧🇦 [Bosnia and Herzegovina](countries/ba.md) | - | 3 | 17 | 20 |
-| 🇧🇬 [Bulgaria](countries/bg.md) | 5 | 11 | 1 | 17 |
-| 🇭🇷 [Croatia](countries/hr.md) | 1 | 11 | 22 | 34 |
-| 🇨🇾 [Cyprus](countries/cy.md) | 7 | 12 | - | 19 |
+| 🇧🇬 [Bulgaria](countries/bg.md) | 5 | 15 | 9 | 29 |
+| 🇭🇷 [Croatia](countries/hr.md) | 1 | 11 | 23 | 35 |
+| 🇨🇾 [Cyprus](countries/cy.md) | 8 | 13 | 3 | 24 |
 | 🇨🇿 [Czechia](countries/cz.md) | 10 | 9 | 16 | 35 |
 | 🇩🇰 [Denmark](countries/dk.md) | 2 | 15 | 17 | 34 |
 | 🇪🇪 [Estonia](countries/ee.md) | 8 | 28 | 52 | 88 |
@@ -57,11 +57,11 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇫🇮 [Finland](countries/fi.md) | 10 | 56 | 77 | 143 |
 | 🇫🇷 [France](countries/fr.md) | 33 | 51 | 33 | 117 |
 | 🇬🇪 [Georgia](countries/ge.md) | - | 8 | 4 | 12 |
-| 🇩🇪 [Germany](countries/de.md) | 36 | 55 | 41 | 132 |
+| 🇩🇪 [Germany](countries/de.md) | 36 | 56 | 42 | 134 |
 | 🇬🇮 [Gibraltar](countries/gi.md) | - | 4 | 9 | 13 |
-| 🇬🇷 [Greece](countries/gr.md) | 1 | 12 | 10 | 23 |
+| 🇬🇷 [Greece](countries/gr.md) | 1 | 12 | 11 | 24 |
 | 🇬🇬 [Guernsey](countries/gg.md) | - | 5 | 2 | 7 |
-| 🇭🇺 [Hungary](countries/hu.md) | 2 | 17 | 15 | 34 |
+| 🇭🇺 [Hungary](countries/hu.md) | 2 | 18 | 15 | 35 |
 | 🇮🇸 [Iceland](countries/is.md) | 1 | 8 | 4 | 13 |
 | 🇮🇪 [Ireland](countries/ie.md) | 2 | 34 | 29 | 65 |
 | 🇮🇲 [Isle of Man](countries/im.md) | 1 | 4 | 3 | 8 |
@@ -77,31 +77,31 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇲🇩 [Moldova](countries/md.md) | - | 9 | 19 | 28 |
 | 🇲🇨 [Monaco](countries/mc.md) | - | - | 2 | 2 |
 | 🇲🇪 [Montenegro](countries/me.md) | - | 1 | 7 | 8 |
-| 🇳🇱 [Netherlands](countries/nl.md) | 29 | 123 | 29 | 181 |
+| 🇳🇱 [Netherlands](countries/nl.md) | 29 | 123 | 30 | 182 |
 | 🇲🇰 [North Macedonia](countries/mk.md) | - | 3 | 13 | 16 |
 | 🇳🇴 [Norway](countries/no.md) | 19 | 54 | 15 | 88 |
-| 🇵🇱 [Poland](countries/pl.md) | 16 | 6 | 12 | 34 |
+| 🇵🇱 [Poland](countries/pl.md) | 16 | 6 | 13 | 35 |
 | 🇵🇹 [Portugal](countries/pt.md) | - | 7 | 10 | 17 |
 | 🇷🇴 [Romania](countries/ro.md) | 3 | 11 | 6 | 20 |
 | 🇷🇺 [Russia](countries/ru.md) | 21 | 3 | - | 24 |
 | 🇸🇲 [San Marino](countries/sm.md) | - | - | 4 | 4 |
-| 🇷🇸 [Serbia](countries/rs.md) | - | 8 | 3 | 11 |
+| 🇷🇸 [Serbia](countries/rs.md) | - | 9 | 5 | 14 |
 | 🇸🇰 [Slovakia](countries/sk.md) | 2 | 21 | - | 23 |
 | 🇸🇮 [Slovenia](countries/si.md) | - | 7 | 52 | 59 |
 | 🇪🇸 [Spain](countries/es.md) | 6 | 12 | 4 | 22 |
 | 🇸🇪 [Sweden](countries/se.md) | 12 | 25 | 37 | 74 |
-| 🇨🇭 [Switzerland](countries/ch.md) | 35 | 80 | 19 | 134 |
-| 🇹🇷 [Türkiye](countries/tr.md) | 1 | 6 | 3 | 10 |
+| 🇨🇭 [Switzerland](countries/ch.md) | 35 | 80 | 20 | 135 |
+| 🇹🇷 [Türkiye](countries/tr.md) | 1 | 32 | 21 | 54 |
 | 🇺🇦 [Ukraine](countries/ua.md) | 5 | 2 | 1 | 8 |
-| 🇬🇧 [United Kingdom](countries/gb.md) | 48 | 75 | 36 | 159 |
+| 🇬🇧 [United Kingdom](countries/gb.md) | 48 | 76 | 37 | 161 |
 | 🇻🇦 Vatican City | - | - | - | - |
 | 🇪🇺 [European Union institutions](countries/eu.md) | - | 4 | - | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 3 | 13 |
-| **Total** | **389** | **974** | **797** | **2160** |
+| **Total** | **390** | **1009** | **835** | **2234** |
 
 ## Public bug bounties with cash rewards
 
-339 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
+340 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -408,6 +408,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[toom Baumarkt](https://toom.de)|🇩🇪 [Germany](countries/de.md)|[YesWeHack](https://yeswehack.com/programs/toom-baumarkt-gmbh-bug-bounty-program)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|The programme pays EUR 50 to EUR 3,000 by severity and covers toom.de and api.toom.de.|
 |[TopV](https://topv.gg)|🇫🇷 [France](countries/fr.md)|[security.txt](https://topv.gg/.well-known/security.txt)|<span title="Hall of Fame">🏆</span> <span title="Money">💰</span>|The contact file gives contact@topv.gg and expires on 2027-12-31. The security contact file carries the rules. It offers public credit, premium access and case-by-case payment for critical issues.<br>[TopV legal notice](https://topv.gg/mentions-legales)|
 |[Torfs](https://www.torfs.be)|🇧🇪 [Belgium](countries/be.md)|[Intigriti](https://www.intigriti.com/programs/torfs/torfs/detail)|<span title="Money">💰</span>|-|
+|[Tothemoon](https://tothemoon.com)|🇨🇾 [Cyprus](countries/cy.md)|[HackenProof](https://hackenproof.com/programs/tothemoon-web)<br>[security.txt](https://tothemoon.com/.well-known/security.txt)|<span title="Money">💰</span>|The crypto platform pays 50 to 50,000 US dollars through HackenProof. Brilliantscope Trading Limited in Limassol runs it for the European Economic Area, and a Panama company may serve other regions.<br>[Tothemoon terms](https://tothemoon.com/faq/terms-of-use-43000509173)|
 |[Trendyol](https://www.trendyol.com)|🇹🇷 [Türkiye](countries/tr.md)|[HackerOne](https://hackerone.com/trendyol)|<span title="Money">💰</span>|The public HackerOne programme is run by DSM Grup for Trendyol, Dolap and Trendyol Go and pays USD 50 to USD 3,000 by severity.|
 |[Trip.com Group](https://www.trip.com) - [Skyscanner](https://www.skyscanner.net)|🇬🇧 [United Kingdom](countries/gb.md)|[Bugcrowd](https://bugcrowd.com/engagements/skyscanner)<br>[security.txt](https://www.skyscanner.net/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Skyscanner is an Edinburgh-based subsidiary of Trip.com Group.|
 |[Tripadvisor](https://www.tripadvisor.com) - [TheFork](https://www.thefork.com)|🇫🇷 [France](countries/fr.md)|[Bugcrowd](https://bugcrowd.com/engagements/thefork-mbb-og)|<span title="Money">💰</span>|TheFork is based in Paris.|

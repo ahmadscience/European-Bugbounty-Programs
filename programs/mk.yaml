@@ -114,7 +114,9 @@
   comment: The contact file gives info@piom.com.mk and expires on 2027-11-27. The state fund is based in Skopje, and the file says the address takes security flaws of the website.
 
 - name: Credissimo
-  url: https://credissimo.mk
+  url: https://credissimo.bg
+  unit: Credissimo North Macedonia
+  unit_url: https://credissimo.mk
   platform: none
   visibility: public
   type: contact-only

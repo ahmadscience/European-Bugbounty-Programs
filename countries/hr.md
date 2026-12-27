@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Croatia: 1 bug bounty, 11 disclosure policies and 22 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Croatia: 1 bug bounty, 11 disclosure policies and 23 security contacts, each with a link to its source.
 
-**34 named entries** · 34 active · 0 uncertain · 0 paused
+**35 named entries** · 35 active · 0 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (11) · [Contact only](#contact-only) (22) · [Hall of Fame](#hall-of-fame) (1)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (11) · [Contact only](#contact-only) (23) · [Hall of Fame](#hall-of-fame) (1)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -50,6 +50,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Bibinjac](https://bibinjac.hr)|[security.txt](https://bibinjac.hr/.well-known/security.txt)|The contact file gives sigurnost@bibinjac.hr. The company runs municipal services in Bibinje.<br>[Bibinjac company page](https://bibinjac.hr/o-nama/op%C4%87e-informacije)|
 |[Chamber of Trades of Zadar County](https://www.obrtnicka-komora-zadar.hr)|[security.txt](https://www.obrtnicka-komora-zadar.hr/.well-known/security.txt)|The contact file gives sigurnost@obrtnicka-komora-zadar.hr. The chamber is based in Zadar.<br>[Chamber website](https://www.obrtnicka-komora-zadar.hr/)|
 |[City of Obrovac](https://obrovac.hr)|[security.txt](https://obrovac.hr/.well-known/security.txt)|The contact file gives sigurnost@obrovac.hr.<br>[City of Obrovac website](https://obrovac.hr)|
+|[Delacco](https://delacco.com)|[security.txt](https://delacco.com/.well-known/security.txt)|The contact file of the lifting equipment supplier in Jastrebarsko gives security@delacco.com.<br>[Delacco website](https://delacco.com)|
 |[Institute of Emergency Medicine of Zadar County](https://zhmzz.hr)|[security.txt](https://zhmzz.hr/.well-known/security.txt)|The contact file of the ambulance service gives sigurnost@zhmzz.hr.<br>[Institute website](https://zhmzz.hr/)|
 |[Jasenice Tourist Board](https://visitjasenice.hr)|[security.txt](https://visitjasenice.hr/.well-known/security.txt)|The contact file gives sigurnost@visitjasenice.hr.<br>[Jasenice Tourist Board website](https://visitjasenice.hr/hr/)|
 |[Kompare online](https://kompare.hr)|[Contact](https://kompare.hr/.well-known/security.txt)|The contact file publishes security@kompare.hr for the Rijeka operator.<br>[Croatian company details](https://kompare.hr/o-nama/poslovni-podaci/)|

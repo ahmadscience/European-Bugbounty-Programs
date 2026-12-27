@@ -288,3 +288,14 @@
   source: https://enafood.ab.gr/security
   source_name: ENA policy page
   comment: The policy for the ENA cash and carry shop offers a reward, from a T-shirt upwards.
+
+- name: Libre Space Foundation
+  url: https://libre.space
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.libre.space/.well-known/security.txt
+  source: https://www.libre.space/legal/
+  source_name: Libre Space Foundation legal page
+  comment: The contact file of the open-source space technology foundation gives security@libre.space. It has been registered in Greece since 2015.

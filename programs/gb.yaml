@@ -1642,3 +1642,26 @@
   source: https://api.gleif.org/api/v1/lei-records/549300E7OCR4VG0TY333
   source_name: LEI register record
   comment: Rewards are at the company's discretion. Reports go to bugbounty@infobip.com. The messaging company grew out of Vodnjan in Croatia, and its parent is registered in London.
+
+- name: Treatwell
+  url: https://www.treatwell.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.treatwell.co.uk/.well-known/security.txt
+  source: https://www.treatwell.co.uk/info/terms-of-use/
+  source_name: Treatwell terms
+  comment: The contact file of the salon booking site gives security@treatwell.com. Treatwell Limited in London runs it.
+
+- name: Keepnet Labs
+  url: https://keepnetlabs.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://doc.keepnetlabs.com/legal-hub/for-everyone/security-policy
+  rewards: []
+  security_txt: https://keepnetlabs.com/.well-known/security.txt
+  source: https://keepnetlabs.com/contact-us
+  source_name: Keepnet contact page
+  comment: The London security training company takes good-faith reports at security@keepnetlabs.com. Testing needs its written authorization, and there is no bug bounty.

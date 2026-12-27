@@ -1913,3 +1913,14 @@
   program_url: https://www.portofamsterdam.com/en/coordinated-vulnerability-disclosure-statement
   rewards: []
   comment: The port authority has a disclosure statement with a form for reports. The site blocks automated reading, so the page was only seen through a web search.
+
+- name: Corendon
+  url: https://www.corendon.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.corendon.nl/.well-known/security.txt
+  source: https://www.corendon.nl/contact
+  source_name: Corendon contact page
+  comment: The contact file of the Badhoevedorp travel company gives vulnerability@corendon.nl.

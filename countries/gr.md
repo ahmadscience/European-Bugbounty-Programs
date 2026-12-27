@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Greece: 1 bug bounty, 12 disclosure policies and 10 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Greece: 1 bug bounty, 12 disclosure policies and 11 security contacts, each with a link to its source.
 
-**24 named entries** · 23 active · 1 uncertain · 0 paused
+**25 named entries** · 24 active · 1 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (13) · [Contact only](#contact-only) (10) · [Hall of Fame](#hall-of-fame) (2)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (13) · [Contact only](#contact-only) (11) · [Hall of Fame](#hall-of-fame) (2)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -51,6 +51,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[EWORX](https://www.eworx.gr)|[Contact](https://www.eworx.gr/.well-known/security.txt)|The contact file publishes sysadm@eworx.gr. The privacy notice identifies EWORX S.A. in Chalandri.<br>[EWORX privacy notice with address](https://www.eworx.gr/?i=eworx.en.privacy)|
 |[Hellenic Railways](https://www.hellenicrailways.gr)|[Contact](https://www.hellenicrailways.gr/.well-known/security.txt)|The contact file invites responsible vulnerability reports. The company page identifies Hellenic Railways S.A. in Athens.<br>[Hellenic Railways company information](https://www.hellenicrailways.gr/en/company)|
 |[Idea Fos](https://www.idea-fos.gr)|[security.txt](https://www.idea-fos.gr/.well-known/security.txt)|The contact file of the Greek lighting shop gives security@idea-fos.gr.<br>[Idea Fos website](https://www.idea-fos.gr/)|
+|[Libre Space Foundation](https://libre.space)|[security.txt](https://www.libre.space/.well-known/security.txt)|The contact file of the open-source space technology foundation gives security@libre.space. It has been registered in Greece since 2015.<br>[Libre Space Foundation legal page](https://www.libre.space/legal/)|
 |[noris Greece](https://noris.gr)|[security.txt](https://noris.gr/.well-known/security.txt)|The contact file gives soc@noris.gr. The IT service company is based in Thessaloniki.<br>[noris website](https://noris.gr/)|
 |[Ortem Hellas](https://www.ortemhellas.gr)|[security.txt](https://www.ortemhellas.gr/.well-known/security.txt)|The contact file gives security@ortemhellas.gr. The company supplies service robots in Greece.<br>[Ortem Hellas website](https://www.ortemhellas.gr/)|
 |[Phaistos Networks](https://phaistos.eu/en) - [BestPrice.gr](https://www.bestprice.gr)|[Contact](https://www.bestprice.gr/.well-known/security.txt)|The contact file points to the site contact page. The terms identify Phaistos Networks S.A. in Moires, Crete.<br>[BestPrice terms and operator](https://www.bestprice.gr/policies/terms)|

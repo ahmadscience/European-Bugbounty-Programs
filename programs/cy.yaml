@@ -206,3 +206,61 @@
   source: https://skin.club
   source_name: SKIN.CLUB company details
   comment: Rewards of up to 3,000 USD on the roster. Moontain Limited in Nicosia runs the game item site.
+
+- name: Tothemoon
+  url: https://tothemoon.com
+  platform: hackenproof
+  visibility: public
+  type: bug-bounty
+  program_url: https://hackenproof.com/programs/tothemoon-web
+  rewards: [money]
+  security_txt: https://tothemoon.com/.well-known/security.txt
+  source: https://tothemoon.com/faq/terms-of-use-43000509173
+  source_name: Tothemoon terms
+  comment: The crypto platform pays 50 to 50,000 US dollars through HackenProof. Brilliantscope Trading Limited in Limassol runs it for the European Economic Area, and a Panama company may serve other regions.
+
+- name: HyperLife Technologies
+  url: https://hyperlife.com.cy
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://hyperlife.com.cy/.well-known/security.txt
+  source: https://hyperlife.com.cy/about
+  source_name: HyperLife about page
+  comment: The contact file of the Nicosia IT company gives security@hyperlife.com.cy and aims to confirm a report within one business day.
+
+- name: Island Electronics
+  url: https://islandelectronics.cy
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://islandelectronics.cy/.well-known/security.txt
+  source: https://islandelectronics.cy
+  source_name: Island Electronics website
+  comment: The contact file gives security@islandelectronics.cy. Tech Doodads Ltd in Limassol runs the electronics maker.
+
+- name: Mantle
+  url: https://mantle.eu
+  platform: none
+  visibility: public
+  type: contact-only
+  program_url: https://mantle.eu/en/security
+  rewards: []
+  security_txt: https://mantle.cy/.well-known/security.txt
+  source: https://mantle.eu/en/fine-print/privacy-policy
+  source_name: Mantle privacy policy
+  comment: The security page and the contact file give security@mantle.eu. Mantle Technologies Limited in Limassol makes the business software.
+
+- name: Veritas
+  url: https://veritas.cy
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://veritas.cy/security
+  rewards: []
+  security_txt: https://veritas.cy/.well-known/security.txt
+  source: https://veritas.cy/fine-print/privacy-policy
+  source_name: Veritas privacy policy
+  comment: The security page asks for vulnerability reports at security@veritas.cy and gives fix times by severity. The operator is G.D. Positive Veritas Limited in Limassol.
