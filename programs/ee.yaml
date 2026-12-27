@@ -81,3 +81,873 @@
   rewards: []
   security_txt: https://c9group.dev/.well-known/security.txt
   comment: The reporting page identifies C9 Group OÜ in Tallinn as the operator.
+
+- name: TrustSig
+  url: https://trustsig.eu
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://trustsig.eu/vulnerabilities/
+  rewards: [money, hall-of-fame]
+  security_txt: https://trustsig.eu/.well-known/security.txt
+  source: https://trustsig.eu/privacy/
+  source_name: TrustSig privacy policy
+  comment: The program pays EUR 500 for critical and EUR 250 for high severity findings, with public credit and safe harbour. The operator is registered in Tallinn.
+
+- name: Capgo
+  url: https://capgo.app
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://capgo.app/bug-bounty/
+  rewards: [money]
+  security_txt: https://capgo.app/.well-known/security.txt
+  source: https://capgo.app/tos/
+  source_name: Capgo terms
+  comment: Rewards are capped at 150 USD, and reports go through GitHub Security Advisories. Digital Shift in Tallinn and a sister company in the United States run the service.
+
+- name: Patchstack
+  url: https://patchstack.com
+  unit: WordPress and npm bounty
+  unit_url: https://patchstack.com/bug-bounty/
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://patchstack.com/bug-bounty/
+  rewards: [money]
+  source: https://patchstack.com/privacy-policy/
+  source_name: Patchstack privacy policy
+  comment: Pays for vulnerabilities in third-party WordPress and npm software and handles disclosure with the vendor. Payouts reach 33,000 USD.
+
+- name: Patchstack
+  url: https://patchstack.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://patchstack.com/vulnerability-disclosure-policy/
+  rewards: []
+  source: https://patchstack.com/privacy-policy/
+  source_name: Patchstack privacy policy
+  comment: Covers Patchstack's own website, plugin and APIs, with safe harbour. Rewards are at its discretion.
+
+- name: Luminor
+  url: https://luminor.ee
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://hackerone.com/luminor
+  rewards: [swag]
+  source: https://www.fi.ee/en/banking-and-credit/banking-and-credit/credit-institutions/licensed-credit-institutions-estonia/luminor-bank
+  source_name: Estonian financial supervisor
+  comment: Covers the bank's sites in Estonia, Latvia and Lithuania. The bank has its head office in Tallinn.
+
+- name: Telia
+  url: https://www.telia.ee
+  unit: Telia Eesti
+  unit_url: https://www.telia.ee
+  platform: hackerone
+  visibility: private-known
+  type: vdp
+  rewards: []
+  security_txt: https://www.telia.ee/.well-known/security.txt
+  source: https://www.telia.ee/ettevottest/uldinfo
+  source_name: Telia Eesti company details
+  comment: The contact file sends reports to a HackerOne program named telia_eesti, whose page is not visible without signing in.
+
+- name: LHV Pank
+  url: https://www.lhv.ee
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.lhv.ee/et/turvanorkustest-teatamine/
+  rewards: []
+  source: https://www.lhv.ee/en/security
+  source_name: LHV security page
+  comment: The policy sets testing rules and says there is no public bug bounty. LHV may recognize a report at its discretion. The Expires date in its contact file is not in a valid format.
+
+- name: SEB Pank
+  url: https://www.seb.ee
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.seb.ee/en/vulnerability-reporting
+  rewards: []
+  source: https://www.seb.ee/en/contacts
+  source_name: SEB Pank contacts
+  comment: The Estonian bank accepts anonymous reports and pays no financial reward.
+
+- name: Eleving Group
+  url: https://www.mogo.ee
+  unit: Mogo Estonia
+  unit_url: https://www.mogo.ee
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.mogo.ee/en/responsible-vulnerability-disclosure
+  rewards: []
+  security_txt: https://www.mogo.ee/.well-known/security.txt
+  source: https://www.mogo.ee/en/contacts
+  source_name: Mogo Estonia company details
+  comment: The policy sets scope and request limits and offers no financial compensation. Primero Finance in Tallinn runs the site.
+
+- name: Eleving Group
+  url: https://www.primero.ee
+  unit: Primero
+  unit_url: https://www.primero.ee
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.primero.ee/en/responsible-vulnerability-disclosure
+  rewards: []
+  security_txt: https://www.primero.ee/.well-known/security.txt
+  source: https://www.primero.ee/en/contacts
+  source_name: Primero company details
+  comment: The policy sets scope and request limits and offers no financial compensation. Primero Finance in Tallinn runs the site.
+
+- name: Skeleton Technologies
+  url: https://www.skeletontech.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.skeletontech.com/security/vulnerability-disclosure-policy
+  rewards: [hall-of-fame]
+  security_txt: https://www.skeletontech.com/.well-known/security.txt
+  source: https://www.skeletontech.com/contact
+  source_name: Skeleton Technologies offices
+  comment: The policy covers products and public web services and names reporters in advisories if they wish. The company has offices in Tallinn and in Germany.
+
+- name: Salv
+  url: https://salv.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://salv.com/bug-bounty/
+  rewards: [hall-of-fame]
+  security_txt: https://salv.com/.well-known/security.txt
+  source: https://salv.com/privacy-policy/
+  source_name: Salv privacy policy
+  comment: The page is titled bug bounty but offers a hall of fame and safe harbour, with no payment. The registered operator is in Tallinn.
+
+- name: Scoro
+  url: https://www.scoro.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.scoro.com/security/
+  rewards: []
+  source: https://www.scoro.com/terms-of-use/
+  source_name: Scoro terms
+  comment: The program calls itself a VDP, not a bug bounty, and may give a token of appreciation. Scoro Software is registered in Tallinn. Its contact file expires on 2026-12-31.
+
+- name: Plausible Analytics
+  url: https://plausible.io
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://plausible.io/vulnerability-disclosure-program
+  rewards: []
+  source: https://plausible.io/imprint
+  source_name: Plausible imprint
+  comment: The program offers safe harbour. Plausible Insights is registered in Tartu.
+
+- name: Cryptee
+  url: https://crypt.ee
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://github.com/cryptee/web-client/blob/v3/security.md
+  rewards: [hall-of-fame]
+  security_txt: https://crypt.ee/.well-known/security.txt
+  source: https://crypt.ee/about
+  source_name: Cryptee about page
+  comment: The policy offers safe harbour and a public acknowledgements page. The Estonian company Svartlab runs the service.
+
+- name: eID Easy
+  url: https://www.eideasy.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.eideasy.com/legal/responsible-disclosure
+  rewards: []
+  source: https://www.eideasy.com/legal/privacy-policy
+  source_name: eID Easy privacy policy
+  comment: The policy promises no legal action when followed and offers no bounty. The registered company is based in Tallinn.
+
+- name: Breeze
+  url: https://www.breeze.pm
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.breeze.pm/vulnerability-disclosure
+  rewards: [hall-of-fame]
+  source: https://www.breeze.pm/terms
+  source_name: Breeze terms
+  comment: Offers credit but no payment. Template OÜ in Tallinn runs the project management service.
+
+- name: RaulWalter
+  url: https://raulwalter.com
+  unit: Cybsis
+  unit_url: https://cybsis.ee
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://cybsis.ee/en/trust/security
+  rewards: []
+  security_txt: https://cybsis.ee/.well-known/security.txt
+  source: https://cybsis.ee/en/terms
+  source_name: Cybsis terms
+  comment: The page promises an acknowledgement within 24 hours and no action against good-faith research, and offers no paid bounty.
+
+- name: Arveldaja
+  url: https://www.palgakalkulaator.ee
+  unit: Palgakalkulaator
+  unit_url: https://www.palgakalkulaator.ee
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.palgakalkulaator.ee/turvalisus
+  rewards: []
+  security_txt: https://www.palgakalkulaator.ee/.well-known/security.txt
+  source: https://www.palgakalkulaator.ee/kasutustingimused
+  source_name: Palgakalkulaator terms
+  comment: The security page promises no legal steps against good-faith reporters. The registered company in Tallinn runs the salary calculator.
+
+- name: Autojoy
+  url: https://autotools.ee
+  unit: Autotools
+  unit_url: https://autotools.ee
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://autotools.ee/en/security
+  rewards: []
+  security_txt: https://autotools.ee/.well-known/security.txt
+  source: https://autotools.ee/en
+  source_name: Autotools site
+  comment: The page promises no legal action when its rules are followed and may give a discount code. The registered company in Tallinn publishes the same rules for its detailing studio.
+
+- name: Karu Kombucha
+  url: https://www.karukombucha.ee
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.karukombucha.ee/en/security
+  rewards: []
+  security_txt: https://www.karukombucha.ee/.well-known/security.txt
+  source: https://www.karukombucha.ee/en
+  source_name: Karu Kombucha site
+  comment: The page promises no legal action when its rules are followed and may give a discount code.
+
+- name: Elisa
+  url: https://www.elisa.ee
+  unit: Elisa Eesti
+  unit_url: https://www.elisa.ee
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.elisa.ee/security.txt
+  source: https://www.elisa.ee/et/elisast/esindused-ja-kontaktid
+  source_name: Elisa Eesti contacts
+  comment: The contact file gives security@elisa.ee, links the policy of the Finnish parent and expires on 2027-12-31.
+
+- name: Estonian Public Broadcasting
+  url: https://www.err.ee
+  unit: ERR
+  unit_url: https://www.err.ee
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.err.ee/.well-known/security.txt
+  source: https://info.err.ee/kontaktid
+  source_name: ERR contacts
+  comment: The contact file writes the address as words, security at err ee, and expires on 2027-02-01. ERR serves it on its radio and television sites too.
+
+- name: Coop Pank
+  url: https://www.cooppank.ee
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.cooppank.ee/.well-known/security.txt
+  source: https://www.cooppank.ee/investorile/kontakt
+  source_name: Coop Pank contacts
+  comment: The contact file gives bug@cooppank.ee and expires on 2029-08-01. The bank has its head office in Tallinn.
+
+- name: Eesti Energia
+  url: https://www.enefit.ee
+  unit: Enefit
+  unit_url: https://www.enefit.ee
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.enefit.ee/.well-known/security.txt
+  source: https://www.enefit.com/et/kontaktid
+  source_name: Enefit contacts
+  comment: The contact file gives security@enefit.com and expires on 2027-05-29. The state-owned energy group has its head office in Tallinn.
+
+- name: Ekspress Grupp
+  url: https://egrupp.ee
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://delfi.ee/.well-known/security.txt
+  source: https://egrupp.ee/kontakt/
+  source_name: Ekspress Grupp contacts
+  comment: The contact file gives security@egrupp.ee and expires on 2027-12-31. The Tallinn media group serves the file on its news sites, such as delfi.ee, ekspress.ee and arileht.ee.
+
+- name: State Electoral Office
+  url: https://www.valimised.ee
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.valimised.ee/.well-known/security.txt
+  source: https://www.valimised.ee/et/kontaktandmed
+  source_name: Elections site contacts
+  comment: The contact file gives webmaster@valimised.ee and expires on 2028-12-31. The office in Tallinn runs the national elections site.
+
+- name: Dealum
+  url: https://dealum.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://dealum.com/.well-known/security.txt
+  source: https://dealum.com/contact
+  source_name: Dealum contact page
+  comment: The contact file gives a contact page and expires on 2027-12-31. Dealum in Tartu makes software for angel investor groups.
+
+- name: First In Service
+  url: https://firstinservice.ee
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://firstinservice.ee/.well-known/security.txt
+  source: https://firstinservice.ee/en/contact
+  source_name: First In Service contact page
+  comment: The contact file gives info@firstinservice.ee and expires on 2027-10-18. The company in Tallinn makes heavy steel structures and pressure equipment.
+
+- name: Trailermate
+  url: https://trailermate.ee
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://trailermate.ee/.well-known/security.txt
+  source: https://trailermate.ee/kontakt/
+  source_name: Trailermate contact page
+  comment: The contact file gives info@trailermate.ee and expires on 2027-10-17. The registered Estonian company sells trailers and trailer parts.
+
+- name: Marmes
+  url: https://www.marmes.ee
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.marmes.ee/.well-known/security.txt
+  source: https://www.marmes.ee/kontakt/
+  source_name: Marmes contact page
+  comment: The contact file gives a contact page and expires on 2035-12-31. The registered company is based near Tartu.
+
+- name: Forloop
+  url: https://digiklass.ee
+  unit: Digiklass
+  unit_url: https://digiklass.ee
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://digiklass.ee/.well-known/security.txt
+  source: https://digiklass.ee/privacy-policy-et.php
+  source_name: Digiklass privacy policy
+  comment: The contact file gives mikk@digiklass.ee and expires on 2027-11-18. The registered Estonian company runs classroom web tools and serves the same file on digiaed.ee.
+
+- name: Häälmeedia
+  url: https://jutusta.ee
+  unit: Jutusta
+  unit_url: https://jutusta.ee
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://jutusta.ee/.well-known/security.txt
+  source: https://jutusta.ee/
+  source_name: Jutusta site
+  comment: The contact file gives security@jutusta.ee and expires on 2027-05-27. The registered company in Tallinn runs the Estonian speech service.
+
+- name: Virtuaal.com
+  url: https://www.virtuaal.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.virtuaal.com/.well-known/security.txt
+  source: https://www.virtuaal.com/kontakt/
+  source_name: Virtuaal.com contact page
+  comment: The contact file gives support@virtuaal.com and expires on 2027-11-30. The registered company in Tallinn is a web host.
+
+- name: Domino Invest
+  url: https://eestihinnad.ee
+  unit: Eestihinnad
+  unit_url: https://eestihinnad.ee
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://eestihinnad.ee/.well-known/security.txt
+  source: https://eestihinnad.ee/
+  source_name: Eestihinnad site
+  comment: The contact file gives info@eestihinnad.ee and expires on 2027-12-27. The registered Estonian company runs the price comparison site.
+
+- name: KindlustusEst
+  url: https://kindlustusest.ee
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://kindlustusest.ee/.well-known/security.txt
+  source: https://www.kindlustusest.ee/
+  source_name: KindlustusEst site
+  comment: The contact file gives info@kindlustusest.ee and expires on 2027-11-01. KindlustusEst Kindlustusmaakler is an Estonian insurance broker.
+
+- name: Vesimentor
+  url: https://vesimentor.ee
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://vesimentor.ee/.well-known/security.txt
+  source: https://vesimentor.ee/en/
+  source_name: Vesimentor site
+  comment: The contact file gives info@vesimentor.ee and expires on 2027-04-09. The company in Pärnu makes plastic components.
+
+- name: Teknet Arvutid
+  url: https://teknet.ee
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://teknet.ee/.well-known/security.txt
+  source: https://teknet.ee/
+  source_name: Teknet site
+  comment: The contact file gives admin@teknet.ee and expires on 2027-12-27. The registered Estonian company makes software for apartment associations.
+
+- name: Tsstbox
+  url: https://pi-pi.ee
+  unit: Pi-Pi
+  unit_url: https://pi-pi.ee
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://pi-pi.ee/.well-known/security.txt
+  source: https://pi-pi.ee/en/
+  source_name: Pi-Pi site
+  comment: The contact file gives security@pi-pi.ee and expires on 2027-05-17. The registered company in Tallinn sells portable urinals.
+
+- name: Coursy Technology
+  url: https://coursy.ee
+  unit: Coursy
+  unit_url: https://coursy.ee
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://coursy.ee/.well-known/security.txt
+  source: https://coursy.io/terms
+  source_name: Coursy terms
+  comment: The contact file gives info@coursy.io and expires on 2027-09-23. The registered Estonian company runs the online course platform.
+
+- name: Weirix
+  url: https://evaluation.ee
+  unit: Evaluation.ee
+  unit_url: https://evaluation.ee
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://evaluation.ee/.well-known/security.txt
+  source: https://evaluation.ee/
+  source_name: Evaluation.ee site
+  comment: The contact file gives info@evaluation.ee and expires on 2027-09-01. The registered company in Tallinn makes audit software for restaurants and franchises.
+
+- name: Reniardo
+  url: https://4camper.ee
+  unit: 4Camper
+  unit_url: https://4camper.ee
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://4camper.ee/.well-known/security.txt
+  source: https://4camper.ee/
+  source_name: 4Camper site
+  comment: The contact file gives info@4camper.ee and expires on 2027-11-01. The registered Estonian company runs the camper equipment shop.
+
+- name: Uus Tarvik
+  url: https://uustarvik.ee
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://uustarvik.ee/.well-known/security.txt
+  source: https://uustarvik.ee/
+  source_name: Uus Tarvik site
+  comment: The contact file gives info@uustarvik.ee and expires on 2027-09-24. The registered Estonian company sells tools.
+
+- name: Medtransport Teenus
+  url: https://medtransportteenus.ee
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://medtransportteenus.ee/.well-known/security.txt
+  source: https://medtransportteenus.ee/
+  source_name: Medtransport Teenus site
+  comment: The contact file gives info@medtransportteenus.ee and expires on 2027-04-30. The company in Tartu provides medical transport.
+
+- name: Orient Office
+  url: https://kontorikaubad.ee
+  unit: Kontorikaubad.ee
+  unit_url: https://kontorikaubad.ee
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://kontorikaubad.ee/.well-known/security.txt
+  source: https://kontorikaubad.ee/
+  source_name: Kontorikaubad.ee site
+  comment: The contact file gives info@okt.ee and expires on 2027-12-24. The registered Estonian company runs the office supplies shop.
+
+- name: Goyoga Estonia
+  url: https://www.goyoga.ee
+  unit: Goyoga
+  unit_url: https://www.goyoga.ee
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.goyoga.ee/.well-known/security.txt
+  source: https://www.goyoga.ee/
+  source_name: Goyoga site
+  comment: The contact file gives info@goyoga.ee and expires on 2027-08-27. The registered company runs a yoga studio in Tallinn.
+
+- name: Tööriistamaailm
+  url: https://www.tooriistamaailm.ee
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.tooriistamaailm.ee/.well-known/security.txt
+  source: https://www.tooriistamaailm.ee/kontakt
+  source_name: Tööriistamaailm contact page
+  comment: The contact file gives itsys@tooriistamaailm.ee and expires on 2027-12-31. The registered company near Tallinn sells tools.
+
+- name: Tallinna Iluuisutamiskool
+  url: https://www.iluuisutamiskool.ee
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.iluuisutamiskool.ee/.well-known/security.txt
+  source: https://www.iluuisutamiskool.ee/en/
+  source_name: Tallinna Iluuisutamiskool site
+  comment: The contact file gives info@iluuisutamiskool.ee and expires on 2027-10-01. The non-profit figure skating school is based in Tallinn.
+
+- name: Luft-Tec
+  url: https://www.luft-tec.ee
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.luft-tec.ee/.well-known/security.txt
+  source: https://www.luft-tec.ee/kontakt/
+  source_name: Luft-Tec contact page
+  comment: The contact file gives info@luft-tec.ee and expires on 2027-12-31. The registered company in Pärnu installs and cleans ventilation systems.
+
+- name: Vaskseib
+  url: https://vaskseib.ee
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://vaskseib.ee/.well-known/security.txt
+  source: https://vaskseib.ee/
+  source_name: Vaskseib site
+  comment: The contact file gives info@vaskseib.ee and expires on 2027-11-23. The registered company in Pärnu County writes software.
+
+- name: KB Auto Eesti
+  url: https://kbrent.ee
+  unit: KB Rent
+  unit_url: https://kbrent.ee
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://kbrent.ee/.well-known/security.txt
+  source: https://kbrent.ee/kontakt
+  source_name: KB Rent contact page
+  comment: The contact file gives info@kbrent.ee and expires on 2027-10-05. The registered company in Rummu rents out heavy machinery.
+
+- name: Pagi Technologies
+  url: https://pagi.ee
+  unit: Pagi
+  unit_url: https://pagi.ee
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://pagi.ee/.well-known/security.txt
+  source: https://pagi.ee/contact
+  source_name: Pagi contact page
+  comment: The contact file gives info@pagi.ee and expires on 2027-09-30. The registered company near Tallinn makes a testing app for Jira.
+
+- name: 24EE
+  url: https://bauhunt.ee
+  unit: BauHunt
+  unit_url: https://bauhunt.ee
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://bauhunt.ee/.well-known/security.txt
+  source: https://bauhunt.ee/contact
+  source_name: BauHunt contact page
+  comment: The contact file gives hunt@bauhunt.ee and expires on 2027-08-25. The registered company in Tallinn runs the building materials price service.
+
+- name: Garniis
+  url: https://bassein.ee
+  unit: Bassein.ee
+  unit_url: https://bassein.ee
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://bassein.ee/.well-known/security.txt
+  source: https://bassein.ee/meist/
+  source_name: Bassein.ee about page
+  comment: The contact file gives g@bassein.ee and expires on 2027-10-19. The registered company in Tartu builds swimming pools.
+
+- name: Autopost Terminal
+  url: https://autopost.ee
+  unit: Autopost
+  unit_url: https://autopost.ee
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://autopost.ee/.well-known/security.txt
+  source: https://autopost.ee/privaatsuspoliitika
+  source_name: Autopost privacy policy
+  comment: The contact file gives info@autopost.ee and expires on 2027-11-06. The registered company in Tallinn is a parcel carrier.
+
+- name: J&L Serverid
+  url: https://hindaai.ee
+  unit: HindaAI
+  unit_url: https://hindaai.ee
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://hindaai.ee/.well-known/security.txt
+  source: https://hindaai.ee/et/contact?intent=business
+  source_name: HindaAI contact page
+  comment: The contact file gives info@hindaai.ee and expires on 2027-12-06. The registered company near Tartu runs the property valuation service.
+
+- name: Easy Service
+  url: https://easyservice.ee
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://easyservice.ee/.well-known/security.txt
+  source: https://easyservice.ee/privaatsus
+  source_name: Easy Service privacy policy
+  comment: The contact file gives info@easyservice.ee and expires on 2027-12-31. The registered company in Tallinn does renovation work.
+
+- name: Kasseta
+  url: https://kasseta.ee
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://kasseta.ee/.well-known/security.txt
+  source: https://kasseta.ee/privaatsuspoliitika/
+  source_name: Kasseta privacy policy
+  comment: The contact file gives info@kasseta.ee and expires on 2027-12-31. The registered company in Tallinn digitizes tapes, film and photos.
+
+- name: TopAI
+  url: https://topai.ee
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://topai.ee/.well-known/security.txt
+  source: https://topai.ee/privaatsuspoliitika
+  source_name: TopAI privacy policy
+  comment: The contact file gives info@topai.ee and is regenerated with a new expiry on each request. The registered company in Tallinn runs an AI training directory.
+
+- name: Veebimets
+  url: https://veebimets.ee
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://veebimets.ee/.well-known/security.txt
+  source: https://veebimets.ee/tingimused.php
+  source_name: Veebimets terms
+  comment: The contact file gives info@veebimets.ee and expires on 2027-09-11. The registered web studio is based near Tallinn.
+
+- name: Confide
+  url: https://confide.ee
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://confide.ee/.well-known/security.txt
+  source: https://confide.ee/privaatsus/
+  source_name: Confide privacy policy
+  comment: The contact file gives info@confide.ee and expires on 2027-09-28. The registered company in Tallinn sells outsourced sales services.
+
+- name: Digikapital
+  url: https://vaataja.ee
+  unit: Vaataja
+  unit_url: https://vaataja.ee
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://vaataja.ee/.well-known/security.txt
+  source: https://vaataja.ee/privaatsus/
+  source_name: Vaataja privacy policy
+  comment: The contact file gives privaatsus@vaataja.ee and expires on 2027-12-27. The registered Estonian company runs the streaming guide.
+
+- name: Tantsukool Ciara
+  url: https://tantsukoolciara.ee
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://tantsukoolciara.ee/.well-known/security.txt
+  source: https://tantsukoolciara.ee/meist
+  source_name: Tantsukool Ciara about page
+  comment: The contact file gives info@tantsukoolciara.ee and expires on 2027-07-01. The non-profit dance school is based in Tartu.
+
+- name: Särevärin
+  url: https://alakonnuralli.ee
+  unit: Alakonnu Ralli
+  unit_url: https://alakonnuralli.ee
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://alakonnuralli.ee/.well-known/security.txt
+  source: https://alakonnuralli.ee/privacy/et
+  source_name: Alakonnu Ralli privacy policy
+  comment: The contact file gives security@alakonnuralli.ee and expires on 2200-12-31. The non-profit in Valga organizes the motorcycle rally.
+
+- name: Terrat
+  url: https://www.terrat.ee
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.terrat.ee/.well-known/security.txt
+  source: https://www.terrat.ee/kontakt
+  source_name: Terrat contact page
+  comment: The contact file gives info@terrat.ee and expires on 2027-11-01. The registered company near Tallinn builds water and sewer networks.
+
+- name: Sandler Koolituskeskus
+  url: https://sandler.ee
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://sandler.ee/.well-known/security.txt
+  source: https://sandler.ee/
+  source_name: Sandler Koolituskeskus site
+  comment: The contact file gives info@sandler.ee and expires on 2027-09-29. The non-profit training centre is based in Narva.
+
+- name: Tagasi Kooli
+  url: https://www.tagasikooli.ee
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.tagasikooli.ee/.well-known/security.txt
+  source: https://www.tagasikooli.ee/
+  source_name: Tagasi Kooli site
+  comment: The contact file gives info@tagasikooli.ee and expires on 2027-07-23. The education programme in Tallinn brings guest teachers to schools.
+
+- name: Dispak
+  url: https://riidestkotid.ee
+  unit: Riidest kotid
+  unit_url: https://riidestkotid.ee
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://riidestkotid.ee/.well-known/security.txt
+  source: https://riidestkotid.ee/meist/
+  source_name: Riidest kotid about page
+  comment: The contact file gives info@riidestkotid.ee and expires on 2027-12-22. The registered company in Tallinn makes printed fabric bags.
+
+- name: Camozon
+  url: https://camozon.ee
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://camozon.ee/.well-known/security.txt
+  source: https://camozon.ee/tingimused-ja-tasumine/
+  source_name: Camozon terms
+  comment: The contact file gives admin@camozon.ee and expires on 2027-12-08. The registered company in Tallinn sells tactical clothing.
+
+- name: Offsite
+  url: https://offsite.ee
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://offsite.ee/.well-known/security.txt
+  source: https://offsite.ee/
+  source_name: Offsite site
+  comment: The contact file gives allie@offsite.ee and expires on 2027-12-01. The registered company in Pärnu makes AI and Shopify products.
+
+- name: Medifur
+  url: https://medifur.ee
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://medifur.ee/.well-known/security.txt
+  source: https://medifur.ee/
+  source_name: Medifur site
+  comment: The contact file gives info@medifur.ee and expires on 2027-11-09. The registered company is based near Tallinn.
+
+- name: AirGuru
+  url: https://airguru.ee
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://airguru.ee/.well-known/security.txt
+  source: https://airguru.ee/
+  source_name: AirGuru site
+  comment: The contact file gives tere@airguru.ee and expires on 2027-10-20. The travel agency is based in Tallinn.
+
+- name: Sipnordic
+  url: https://sipnordic.ee
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://sipnordic.ee/.well-known/security.txt
+  source: https://sipnordic.ee/
+  source_name: Sipnordic site
+  comment: The contact file gives info@sipnordic.ee and expires on 2027-11-26. The registered company is based in Keila.

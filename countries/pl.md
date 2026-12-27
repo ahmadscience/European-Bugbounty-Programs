@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Poland: 16 bug bounties, 4 disclosure policies and 11 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Poland: 16 bug bounties, 4 disclosure policies and 12 security contacts, each with a link to its source.
 
-**34 named entries** · 31 active · 3 uncertain · 0 paused
+**35 named entries** · 32 active · 3 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (17) · [Disclosure policies](#disclosure-policies) (5) · [Contact only](#contact-only) (12)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (17) · [Disclosure policies](#disclosure-policies) (5) · [Contact only](#contact-only) (13)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -61,6 +61,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[home.pl](https://home.pl)|[security.txt](https://home.pl/.well-known/security.txt)|-|
 |[IAI](https://www.idosell.com) - [IdoSell](https://www.idosell.com)|[security.txt](https://iai-sa.com/.well-known/security.txt)|-|
 |[mBank](https://www.mbank.pl)|[Contact](https://www.mbank.pl/bezpieczenstwo/cert/)|CERT mBank accepts reports of vulnerabilities. The security.txt has no Expires field.<br>[security.txt](https://mbank.pl/.well-known/security.txt)|
+|[Medup Technology](https://kello.md) - [Kello](https://kello.md)|[security.txt](https://kello.md/.well-known/security.txt)|The contact file gives support@kello.md and expires on 2027-10-06. The registered company in Starachowice makes the medical software.<br>[Kello contact page](https://kello.md/kontakt)|
 |[Onet](https://www.onet.pl)|-|Contact is Ringier Axel Springer Polska. The security.txt has no Expires field.<br>[security.txt](https://www.onet.pl/.well-known/security.txt)|
 |[PKO Bank Polski](https://www.pkobp.pl)|[Contact](https://www.pkobp.pl/en/cert)|CERT PKO BP publishes an incident reporting address.|
 |[Terg](https://www.mediaexpert.pl) - [Media Expert](https://www.mediaexpert.pl)|[security.txt](https://mediaexpert.pl/.well-known/security.txt)|-|

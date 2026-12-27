@@ -110,3 +110,237 @@
   source_name: WebSupport privacy policy and operator
   rewards: []
   comment: The contact file publishes security@websupport.md. The privacy policy identifies WebSupport SRL in Chișinău.
+
+- name: Eleving Group
+  url: https://www.mogo.md
+  unit: Mogo Moldova
+  unit_url: https://www.mogo.md
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.mogo.md/responsible-vulnerability-disclosure
+  rewards: []
+  security_txt: https://www.mogo.md/.well-known/security.txt
+  source: https://www.mogo.md/contacte
+  source_name: Mogo Moldova company details
+  comment: The policy sets scope and request limits and offers no payment. Mogo Loans runs the Moldovan lender.
+
+- name: Mega Promoting
+  url: https://mform.md
+  unit: mform
+  unit_url: https://mform.md
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://mform.md/security
+  rewards: [hall-of-fame]
+  security_txt: https://mform.md/.well-known/security.txt
+  source: https://mform.md/legal
+  source_name: mform legal page
+  comment: The policy sets scope and offers safe harbour and a hall of fame, with no paid rewards. The registered company is based in Ialoveni district.
+
+- name: TECHPLANET
+  url: https://techplanet.md
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://techplanet.md/informatii/securitate/
+  rewards: []
+  source: https://techplanet.md/informatii/confidentialitate/
+  source_name: TECHPLANET privacy policy
+  comment: The security page takes vulnerability reports at info@techplanet.md and asks reporters not to exploit the flaw. The registered company is based in Moldova.
+
+- name: XCORE Web Solutions
+  url: https://xcore.md
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://xcore.md/.well-known/security.txt
+  rewards: []
+  security_txt: https://xcore.md/.well-known/security.txt
+  source: https://xcore.md/about
+  source_name: XCORE about page
+  comment: The disclosure rules, with 90 days to fix, are inside the contact file, which expires on 2027-04-07. The registered company is based in Chișinău.
+
+- name: Top Light
+  url: https://smartlight.md
+  unit: SmartLight
+  unit_url: https://smartlight.md
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://smartlight.md/.well-known/security.txt
+  source: https://smartlight.md/privacy.html
+  source_name: SmartLight privacy policy
+  comment: The contact file gives lumina@smartlight.md and expires on 2027-05-17. The registered company in Chișinău sells lighting and smart home systems.
+
+- name: Eurohome Construct
+  url: https://e-lex.md
+  unit: e-Lex
+  unit_url: https://e-lex.md
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://e-lex.md/.well-known/security.txt
+  source: https://e-lex.md/despre
+  source_name: e-Lex about page
+  comment: The contact file gives contact@e-lex.md and expires on 2027-10-01. The registered company in Ungheni runs the legislation database.
+
+- name: Immobiliare Investment
+  url: https://immobiliare.md
+  unit: Immobiliare.md
+  unit_url: https://immobiliare.md
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://immobiliare.md/.well-known/security.txt
+  source: https://immobiliare.md/
+  source_name: Immobiliare.md site
+  comment: The contact file gives security@immobiliare.md and expires on 2027-12-31. The registered Moldovan company runs the property agency.
+
+- name: KVINT
+  url: https://kvint.md
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://kvint.md/.well-known/security.txt
+  source: https://www.kvint.md/contacts
+  source_name: KVINT contacts
+  comment: The contact file gives kvint@kvint.md and expires on 2027-12-01. KVINT is a distillery in Tiraspol.
+
+- name: CERTMATCON
+  url: https://certmatcon.md
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://certmatcon.md/.well-known/security.txt
+  source: https://certmatcon.md/contacte/
+  source_name: CERTMATCON contact page
+  comment: The contact file gives office@certmatcon.md and expires on 2027-12-28. The accredited certification body is based in Chișinău.
+
+- name: Zlatovtrans
+  url: https://carshop.md
+  unit: CarShop
+  unit_url: https://carshop.md
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://carshop.md/.well-known/security.txt
+  source: https://carshop.md/
+  source_name: CarShop site
+  comment: The contact file gives carshop.md@yahoo.com and expires on 2027-12-01. The registered company in Chișinău runs the car parts shop.
+
+- name: Rockstar Trade
+  url: https://212.md
+  unit: 212 Moldova
+  unit_url: https://212.md
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://212.md/.well-known/security.txt
+  source: https://212.md/
+  source_name: 212 Moldova site
+  comment: The contact file gives info@212.md and expires on 2027-11-25. The registered company in Chișinău distributes vehicles.
+
+- name: Compass
+  url: https://abcd.md
+  unit: ABCD.md
+  unit_url: https://abcd.md
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://abcd.md/.well-known/security.txt
+  source: https://abcd.md/contacte.html
+  source_name: ABCD.md contact page
+  comment: The contact file gives info@amper.md and expires on 2027-12-01. The contact page of the shop, run by Compass, gives the same mailbox and a Moldovan phone number.
+
+- name: Limagrain
+  url: https://lgseeds.md
+  unit: Limagrain Moldova
+  unit_url: https://lgseeds.md
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://lgseeds.md/.well-known/security.txt
+  source: https://lgseeds.md/ro/termeni-conditii/
+  source_name: LG Seeds terms
+  comment: The contact file gives lg.moldova@limagrain.com and expires on 2027-12-31. The Moldovan company of the French seed group uses its own mailbox.
+
+- name: Pentest.md
+  url: https://pentest.md
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://pentest.md/.well-known/security.txt
+  source: https://pentest.md/
+  source_name: Pentest.md site
+  comment: The contact file gives contact@pentest.md and expires on 2027-09-23. The registered Moldovan company sells penetration testing.
+
+- name: Talisman Grup
+  url: https://talisman.md
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://talisman.md/.well-known/security.txt
+  source: https://talisman.md/en/politica-confidentialitate
+  source_name: Talisman Grup privacy policy
+  comment: The contact file gives office@talisman.md and expires on 2027-07-04. The registered company processes data under Moldovan law.
+
+- name: Teleradio-Moldova
+  url: https://eurovision.md
+  unit: Eurovision Moldova
+  unit_url: https://eurovision.md
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://eurovision.md/.well-known/security.txt
+  source: https://eurovision.md/dropdown/politica-de-confidentialitate
+  source_name: Eurovision Moldova privacy policy
+  comment: The contact file gives admin@trm.md and expires on 2027-11-15. The public broadcaster in Chișinău runs the national selection site.
+
+- name: ADEPT
+  url: https://alegeri.md
+  unit: Alegeri.md
+  unit_url: https://alegeri.md
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://alegeri.md/.well-known/security.txt
+  source: https://www.alegeri.md/
+  source_name: Alegeri.md site
+  comment: The contact file gives alegerimd@gmail.com and expires on 2027-10-01. The Association for Participatory Democracy ADEPT runs the Moldovan elections archive.
+
+- name: Incorpore
+  url: https://incorpore.md
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://incorpore.md/.well-known/security.txt
+  source: https://incorpore.md/en/about-us/
+  source_name: Incorpore about page
+  comment: The contact file gives info@incorpore.md and expires on 2027-05-02. The corporate adviser is based in Chișinău.
+
+- name: Garda Națională de Mediu
+  url: https://gnm.md
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://gnm.md/.well-known/security.txt
+  source: https://gnm.md/
+  source_name: Garda Națională de Mediu site
+  comment: The contact file gives info@gnm.md and expires on 2027-11-16. The registered Moldovan environmental association is not a state body.

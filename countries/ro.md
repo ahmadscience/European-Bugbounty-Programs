@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Romania: 2 bug bounties, 11 disclosure policies and 5 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Romania: 2 bug bounties, 11 disclosure policies and 6 security contacts, each with a link to its source.
 
-**19 named entries** · 18 active · 1 uncertain · 0 paused
+**20 named entries** · 19 active · 1 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (2) · [Disclosure policies](#disclosure-policies) (12) · [Contact only](#contact-only) (5) · [Hall of Fame](#hall-of-fame) (8)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (2) · [Disclosure policies](#disclosure-policies) (12) · [Contact only](#contact-only) (6) · [Hall of Fame](#hall-of-fame) (8)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -51,6 +51,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[LIBRIS](https://www.libris.ro)|[Contact](https://www.libris.ro/.well-known/security.txt)|The contact file publishes security@libris.ro for the Brașov company.<br>[LIBRIS contacts and operator](https://www.libris.ro/contact)|
 |[Realmedia Network](https://www.imobiliare.ro) - Imobiliare.ro|[Contact](https://www.imobiliare.ro/.well-known/security.txt)|The contact file publishes security@imobiliare.ro. The terms identify the company in Timișoara.<br>[Imobiliare.ro terms and operator](https://www.imobiliare.ro/termeni-si-conditii)|
 |[Romgaz](https://romgaz.ro)|[Contact](https://romgaz.ro/.well-known/security.txt)|The contact file publishes cert@romgaz.ro. The contacts identify SNGN Romgaz SA in Mediaș.<br>[Romgaz contacts and operator](https://www.romgaz.ro/en/contact-us)|
+|[SND Team](https://carinfo.ro) - [CarInfo](https://carinfo.ro)|[security.txt](https://carinfo.ro/.well-known/security.txt)|The contact file gives contact@carinfo.ro and expires on 2027-12-01. The registered company near Sibiu runs the vehicle check service and its Moldovan site.<br>[CarInfo privacy policy](https://carinfo.ro/confidentialitate)|
 
 ## Hall of Fame
 

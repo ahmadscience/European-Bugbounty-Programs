@@ -464,3 +464,40 @@ The blocked and unreachable domains stay unchecked. Many unreachable names on th
 **Recheck soon.** Augustovo-Company's file expires on 2026-12-31 and Baltinstrument's on 2027-01-01, so neither was added. Strike.by's listed file expires on 2027-01-01.
 
 **Link check.** All 137 URLs in the new entries returned HTTP 200. The local check of 4,264 URLs found 3,947 responding, 314 blocked and 3 dead, all from the Ticked entry that is already `unknown`.
+
+## Host-inventory pass · Estonia, North Macedonia and Moldova · 2026-12-27
+
+Same method, starting from every host that CC-MAIN-2026-51 holds under .ee, .mk and .md. Domains that timed out were asked again more slowly. The HackerOne, Bugcrowd, Intigriti and YesWeHack program lists were searched for the three countries, and a [software directory's list of Estonian bounties](https://saasbrowser.com/en/bug-bounty-programs-in-ee) supplied leads that were then checked at each publisher.
+
+| Domain | Domains asked | Contact file | HTTP 403 or 429 | Timeout, connection or TLS failure |
+|---|---|---|---|---|
+| .ee | 51,109 | 479 | 1,918 | 5,200 |
+| .mk | 8,703 | 59 | 304 | 797 |
+| .md | 10,969 | 246 | 478 | 975 |
+
+The blocked and unreachable domains stay unchecked. Each entry cites the page that names or locates its operator.
+
+- Estonia: 73 entries. Three pay: [TrustSig](https://trustsig.eu/vulnerabilities/) (EUR 250 and 500), [Capgo](https://capgo.app/bug-bounty/) (up to 150 USD) and [Patchstack's WordPress and npm bounty](https://patchstack.com/bug-bounty/). Another 18 publish disclosure rules or run a program, among them [Luminor](https://hackerone.com/luminor), [LHV Pank](https://www.lhv.ee/et/turvanorkustest-teatamine/), [SEB Pank](https://www.seb.ee/en/vulnerability-reporting), [Skeleton Technologies](https://www.skeletontech.com/security/vulnerability-disclosure-policy), [Plausible](https://plausible.io/vulnerability-disclosure-program), [Cryptee](https://github.com/cryptee/web-client/blob/v3/security.md) and [Salv](https://salv.com/bug-bounty/). The other 52 are contact files, from Coop Pank, Enefit, Elisa Eesti and the public broadcaster ERR down to small shops.
+- Telia Eesti's [contact file](https://www.telia.ee/.well-known/security.txt) names a HackerOne program whose page returned HTTP 404 without signing in, so the entry is `private-known` and cites the file.
+- North Macedonia: nine contact-only entries, among them the [Pension and Disability Insurance Fund](https://www.piom.com.mk/.well-known/security.txt), the Civil Aviation Agency's [drone portal](https://drone.gov.mk/.well-known/security.txt) and Credissimo. No new disclosure policy was found.
+- Moldova: 19 entries. Four publish rules: [Mogo Moldova](https://www.mogo.md/responsible-vulnerability-disclosure), [mform](https://mform.md/security), [TECHPLANET](https://techplanet.md/informatii/securitate/) and [XCORE](https://xcore.md/.well-known/security.txt), whose rules are inside the contact file. The others are contact files.
+- Filed under other countries: [Skrift](https://skrift.md/security) in Norway, [Kello](https://kello.md/kontakt) in Poland and [CarInfo](https://carinfo.ro/confidentialitate) in Romania.
+
+**Rejected**
+
+- No operator established: [0.mk](https://app.0.mk/security), [Billberry](https://billberry.ee/security/) and [Stacktree](https://stacktr.ee/security) accept reports but name no company. [RynIQ's terms](https://ryniqo.com/legal/terms.html) still have a placeholder for the registry code. Also CatCosta, a-z.md, UusKorter and Eestispordiennustus. Aventurine Tech gives no legal name.
+- Operators outside Europe: iSchedule, Drape and s.ee (United States), HackenProof, Inc., and Glia, whose [bounty](https://www.glia.com/security-bounty) belongs to its New York head office.
+- Shop platform file: Gomag shops all serve `Expires: 2027-07-01T00:00:00Z` with the languages ro and en, seen on ten .md shops. Treat that pair as generated.
+- Another party's file: a domain seller's 49 parked .md names, Webador, Bitly, Shoptet, Moodle, Line Media, and web agencies' mailboxes on customers' sites, such as sols.mk on Alkaloid's site.
+- International groups' files belong to the group's own country: Swedbank, Tele2, Saint-Gobain, Henkel, Daikin, KION, Danish Agro and Barbora.
+- Host-generated files that expire at midnight one month ahead, here 2027-01-27.
+- Private individuals' sites, and files that give only a named person's mailbox at another domain.
+- Expired, without Expires or not parseable: Tallinna Sadam, Selver, Zone, CERT-EE, NCSC Moldova, Toyota Moldova and BDO Eesti.
+
+**Security teams.** FIRST lists CERT-EE, MKD-CIRT, MKD-GOV-CSIRT, CERT-GOV-MD, Moldova's cybersecurity agency and FideLiR. MKD-CIRT is already listed. The [interior ministry](https://mvr.gov.mk/en-GB/ministerstvo/cybersecurity) and [MKD-GOV-CSIRT](https://mdt.gov.mk/mk-mk/mkd-gov-csirt) pages in North Macedonia describe the teams, and no vulnerability intake was found on them. CERT-EE publishes incident reporting. Moldova's agency, asc.gov.md, returned HTTP 403. The Trusted Introducer list could not be read this time.
+
+**Leads left for later.** Bigbank announced a [disclosure program on Bugcrowd](https://www.bugcrowd.com/blog/bigbank-launches-vulnerability-disclosure-program/), but the program page was not found and bigbank.ee returned HTTP 403. Patchstack keeps a directory of disclosure programs it runs for software makers, which could give leads in every country. Delacco and Comistar have not been assessed further. The Apollo Kino, CreditBun and Metal Storm sites returned HTTP 403 and Estateguru's returned 520, so their operators could not be confirmed.
+
+**Recheck soon.** Files that expire within days and were not used: Scoro, Eesti Raudtee, Estonian Air Navigation Services, Tigo.mk and gig.md on 2026-12-31, and Tallinn University of Applied Sciences, Elektrilevi, Popularno.mk and Rotmar on 2027-01-01. The listed file of Request expires on 2026-12-31, SONK's on 2027-01-16 and ERR's on 2027-02-01.
+
+**Link check.** The 325 URLs in the new entries returned HTTP 200 except two: luminor.ee blocks automated access, and Cryptee's GitHub policy was blocked for the command-line check but opened in a browser. The local check of 4,589 URLs found 4,265 responding, 315 blocked and 9 dead, none of them in the new entries. Three belong to Ticked, already `unknown`. Three belong to Verify.ge in Georgia, whose whole site returned HTTP 404 and which moved to `unknown`. Three belong to GOVCERT.LU, whose TLS certificate has expired; it stays active, so recheck it.

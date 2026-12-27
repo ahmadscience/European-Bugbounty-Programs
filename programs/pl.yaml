@@ -336,3 +336,16 @@
   program_url: https://www.komputronik.pl/bezpieczenstwo-produktow
   rewards: []
   comment: The Polish company publishes a dedicated form for reporting vulnerabilities.
+
+- name: Medup Technology
+  url: https://kello.md
+  unit: Kello
+  unit_url: https://kello.md
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://kello.md/.well-known/security.txt
+  source: https://kello.md/kontakt
+  source_name: Kello contact page
+  comment: The contact file gives support@kello.md and expires on 2027-10-06. The registered company in Starachowice makes the medical software.

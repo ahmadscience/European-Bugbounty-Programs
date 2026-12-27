@@ -29,7 +29,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**1655 named entries** in 55 countries · 1540 active · 295 bug bounties · 736 disclosure policies · 509 contact only · Last updated 2026-12-26
+**1759 named entries** in 55 countries · 1643 active · 298 bug bounties · 758 disclosure policies · 587 contact only · Last updated 2026-12-27
 
 ## Countries
 
@@ -50,11 +50,11 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇨🇾 [Cyprus](countries/cy.md) | 5 | 12 | - | 17 |
 | 🇨🇿 [Czechia](countries/cz.md) | 9 | 6 | 16 | 31 |
 | 🇩🇰 [Denmark](countries/dk.md) | 1 | 11 | 16 | 28 |
-| 🇪🇪 [Estonia](countries/ee.md) | 1 | 7 | - | 8 |
+| 🇪🇪 [Estonia](countries/ee.md) | 4 | 25 | 52 | 81 |
 | 🇫🇴 [Faroe Islands](countries/fo.md) | - | 1 | 9 | 10 |
 | 🇫🇮 [Finland](countries/fi.md) | 1 | 8 | - | 9 |
 | 🇫🇷 [France](countries/fr.md) | 27 | 46 | 31 | 104 |
-| 🇬🇪 [Georgia](countries/ge.md) | - | 9 | 4 | 13 |
+| 🇬🇪 [Georgia](countries/ge.md) | - | 8 | 4 | 12 |
 | 🇩🇪 [Germany](countries/de.md) | 9 | 26 | 37 | 72 |
 | 🇬🇮 [Gibraltar](countries/gi.md) | - | 4 | 9 | 13 |
 | 🇬🇷 [Greece](countries/gr.md) | 1 | 8 | 5 | 14 |
@@ -72,15 +72,15 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇱🇹 [Lithuania](countries/lt.md) | 8 | 8 | 3 | 19 |
 | 🇱🇺 [Luxembourg](countries/lu.md) | 1 | 10 | 3 | 14 |
 | 🇲🇹 [Malta](countries/mt.md) | 1 | 6 | - | 7 |
-| 🇲🇩 [Moldova](countries/md.md) | - | 5 | 4 | 9 |
+| 🇲🇩 [Moldova](countries/md.md) | - | 9 | 19 | 28 |
 | 🇲🇨 [Monaco](countries/mc.md) | - | - | 2 | 2 |
 | 🇲🇪 [Montenegro](countries/me.md) | - | 1 | 7 | 8 |
 | 🇳🇱 [Netherlands](countries/nl.md) | 23 | 82 | 20 | 125 |
-| 🇲🇰 [North Macedonia](countries/mk.md) | - | 3 | 4 | 7 |
-| 🇳🇴 [Norway](countries/no.md) | 21 | 55 | 13 | 89 |
-| 🇵🇱 [Poland](countries/pl.md) | 16 | 4 | 11 | 31 |
+| 🇲🇰 [North Macedonia](countries/mk.md) | - | 3 | 13 | 16 |
+| 🇳🇴 [Norway](countries/no.md) | 21 | 56 | 13 | 90 |
+| 🇵🇱 [Poland](countries/pl.md) | 16 | 4 | 12 | 32 |
 | 🇵🇹 [Portugal](countries/pt.md) | - | 7 | 10 | 17 |
-| 🇷🇴 [Romania](countries/ro.md) | 2 | 11 | 5 | 18 |
+| 🇷🇴 [Romania](countries/ro.md) | 2 | 11 | 6 | 19 |
 | 🇷🇺 [Russia](countries/ru.md) | 21 | 3 | - | 24 |
 | 🇸🇲 [San Marino](countries/sm.md) | - | - | 3 | 3 |
 | 🇷🇸 [Serbia](countries/rs.md) | - | 8 | 3 | 11 |
@@ -95,11 +95,11 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇻🇦 Vatican City | - | - | - | - |
 | 🇪🇺 [European Union institutions](countries/eu.md) | - | 4 | - | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 3 | 13 |
-| **Total** | **295** | **736** | **509** | **1540** |
+| **Total** | **298** | **758** | **587** | **1643** |
 
 ## Public bug bounties with cash rewards
 
-259 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
+262 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -153,6 +153,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Bybit](https://www.bybit.kz) - Kazakhstan|🇰🇿 [Kazakhstan](countries/kz.md)|[Policy](https://www.bybit.kz/en-KAZ/help-center/article/Bybit-Bug-Bounty-Program-T-C)|<span title="Money">💰</span>|The help article offers USDT rewards and directs reports to a security web form. The AFSA register lists Bybit Limited in Astana.<br>[AFSA public register listing](https://publicreg.myafsa.com/details/211140900046)|
 |[Canon](https://global.canon) - [Axis Communications](https://www.axis.com)|🇸🇪 [Sweden](countries/se.md)|[Bugcrowd](https://bugcrowd.com/engagements/axis-os-public)<br>[security.txt](https://www.axis.com/.well-known/security.txt)|<span title="Money">💰</span>|Covers AXIS OS-based products.|
 |[Canva](https://www.canva.com) - [Flourish](https://flourish.studio)|🇬🇧 [United Kingdom](countries/gb.md)|[Bugcrowd](https://bugcrowd.com/engagements/flourish)|<span title="Money">💰</span>|Flourish is a London-based data visualisation company owned by Canva.|
+|[Capgo](https://capgo.app)|🇪🇪 [Estonia](countries/ee.md)|[Policy](https://capgo.app/bug-bounty/)<br>[security.txt](https://capgo.app/.well-known/security.txt)|<span title="Money">💰</span>|Rewards are capped at 150 USD, and reports go through GitHub Security Advisories. Digital Shift in Tallinn and a sister company in the United States run the service.<br>[Capgo terms](https://capgo.app/tos/)|
 |[Capital.com](https://capital.com)|🇨🇾 [Cyprus](countries/cy.md)|[Intigriti](https://app.intigriti.com/programs/capitalcom/capitalcom/detail)|<span title="Money">💰</span>|The public Intigriti programme pays cash rewards.<br>[Capital.com investor relations](https://capital.com/en-eu/about-us/investor-relations)|
 |[Cappsule](https://cappsule.io)|🇨🇭 [Switzerland](countries/ch.md)|[Bugcrowd](https://bugcrowd.com/engagements/cappsule-sarl)|<span title="Money">💰</span>|Atlassian Marketplace partner programme.|
 |[Centralny Ośrodek Informatyki](https://www.gov.pl/web/coi) - [Portal gov.pl](https://www.gov.pl)|🇵🇱 [Poland](countries/pl.md)|[Policy](https://hack.cert.pl/programs/centralny-osrodek-informatyki/portal-www-gov-pl/editions/1/)|<span title="Money">💰</span>|Run in monthly editions on CERT Polska's hack.cert.pl platform. Rewards up to 20,000 PLN.<br>Launched Nov 2026|
@@ -279,6 +280,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[OVHcloud](https://www.ovhcloud.com)|🇫🇷 [France](countries/fr.md)|[YesWeHack](https://yeswehack.com/programs/ovh)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span> <span title="Swag">👕</span>|-|
 |[Ozon](https://corp.ozon.ru)|🇷🇺 [Russia](countries/ru.md)|[Standoff 365](https://bugbounty.standoff365.com/en-US/programs/ozon)|<span title="Money">💰</span>|The public programme pays up to RUB 1,000,000. Ozon's help page lists Standoff 365 and BI.ZONE, and the operator is OOO Internet Resheniya in Moscow.<br>[Ozon bug bounty help page](https://docs.ozon.ru/common/my-settings/bezopasnost/bugbounty/)|
 |[Paddle](https://www.paddle.com)|🇬🇧 [United Kingdom](countries/gb.md)|[YesWeHack](https://yeswehack.com/programs/paddle-com-public-bug-bounty-program)<br>[security.txt](https://www.paddle.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|-|
+|[Patchstack](https://patchstack.com) - [WordPress and npm bounty](https://patchstack.com/bug-bounty/)|🇪🇪 [Estonia](countries/ee.md)|[Policy](https://patchstack.com/bug-bounty/)|<span title="Money">💰</span>|Pays for vulnerabilities in third-party WordPress and npm software and handles disclosure with the vendor. Payouts reach 33,000 USD.<br>[Patchstack privacy policy](https://patchstack.com/privacy-policy/)|
 |[Paysera](https://www.paysera.com)|🇱🇹 [Lithuania](countries/lt.md)|[Policy](https://www.paysera.com/v2/en/safety/bug-bounty-program)|<span title="Money">💰</span>|The Lithuanian payment institution publishes the programme and sets reward amounts by the harm a vulnerability could cause; reports go to security@paysera.com.|
 |[Port of Antwerp-Bruges](https://www.portofantwerpbruges.com)|🇧🇪 [Belgium](countries/be.md)|[Intigriti](https://www.intigriti.com/programs/portofantwerp/portofantwerp/detail)<br>[security.txt](https://portofantwerpbruges.com/.well-known/security.txt)|<span title="Money">💰</span>|-|
 |[PortSwigger](https://portswigger.net)|🇬🇧 [United Kingdom](countries/gb.md)|[HackerOne](https://hackerone.com/portswigger)|<span title="Money">💰</span>|-|
@@ -338,6 +340,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Trip.com Group](https://www.trip.com) - [Skyscanner](https://www.skyscanner.net)|🇬🇧 [United Kingdom](countries/gb.md)|[Bugcrowd](https://bugcrowd.com/engagements/skyscanner)<br>[security.txt](https://www.skyscanner.net/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Skyscanner is an Edinburgh-based subsidiary of Trip.com Group.|
 |[Tripadvisor](https://www.tripadvisor.com) - [TheFork](https://www.thefork.com)|🇫🇷 [France](countries/fr.md)|[Bugcrowd](https://bugcrowd.com/engagements/thefork-mbb-og)|<span title="Money">💰</span>|TheFork is based in Paris.|
 |[TrueLayer](https://truelayer.com)|🇬🇧 [United Kingdom](countries/gb.md)|[Intigriti](https://www.intigriti.com/programs/truelayer/truelayer/detail)|<span title="Money">💰</span>|-|
+|[TrustSig](https://trustsig.eu)|🇪🇪 [Estonia](countries/ee.md)|[Policy](https://trustsig.eu/vulnerabilities/)<br>[security.txt](https://trustsig.eu/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|The program pays EUR 500 for critical and EUR 250 for high severity findings, with public credit and safe harbour. The operator is registered in Tallinn.<br>[TrustSig privacy policy](https://trustsig.eu/privacy/)|
 |[TX Group](https://tx.group) - [20 Minuten](https://www.20min.ch)|🇨🇭 [Switzerland](countries/ch.md)|[Bugcrowd](https://bugcrowd.com/engagements/twentyminuten)|<span title="Money">💰</span>|-|
 |[TX Group](https://tx.group) - [Tamedia](https://www.tamedia.ch)|🇨🇭 [Switzerland](countries/ch.md)|[Bugcrowd](https://bugcrowd.com/engagements/tamedia)|<span title="Money">💰</span>|-|
 |[Unique AI](https://www.unique.ai)|🇨🇭 [Switzerland](countries/ch.md)|[Policy](https://app.gobugfree.com/public/engagements/unique-ag-org/unique-1)|<span title="Money">💰</span>|Hosted on GObugfree, a Swiss bug bounty platform.|
