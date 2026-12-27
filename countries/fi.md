@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Finland: 10 bug bounties, 55 disclosure policies and 77 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Finland: 10 bug bounties, 56 disclosure policies and 77 security contacts, each with a link to its source.
 
-**144 named entries** · 142 active · 2 uncertain · 0 paused
+**145 named entries** · 143 active · 2 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (10) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (56) · [Contact only](#contact-only) (77) · [Hall of Fame](#hall-of-fame) (7)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (10) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (57) · [Contact only](#contact-only) (77) · [Hall of Fame](#hall-of-fame) (7)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -78,6 +78,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Presentor](https://presentor.fi)|[Policy](https://presentor.fi/security-policy/)<br>[security.txt](https://presentor.fi/.well-known/security.txt)|-|The contact file gives contact@presentor.fi and expires on 2027-09-09. The policy covers the OwnPresentor sales app. The company is based in Helsinki.<br>[Presentor site](https://presentor.fi/)|
 |[Qt Group](https://www.qt.io)|[Policy](https://www.qt.io/terms-conditions/coordinated-vulnerability-disclosure-policy-2026-09)|-|The Finnish software company publishes coordinated reporting and handling instructions.<br>[Qt vulnerability management](https://www.qt.io/cyber-resilience-act/vulnerability-management)|
 |[RehtIO](https://rehtio.fi)|[Policy](https://rehtio.fi/vulnerability-disclosure)<br>[security.txt](https://rehtio.fi/.well-known/security.txt)|-|The contact file gives security@rehtio.fi and expires on 2027-06-17. The policy covers the whistleblowing service and its website. The company is based in Porvoo.<br>[Finnish business register](https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=3637302-8)|
+|[Salestrail](https://www.salestrail.io)|[Policy](https://www.salestrail.io/vulnerability)|-|The call tracking app is run from Helsinki.<br>[Salestrail contact page](https://www.salestrail.io/contact)|
 |[Sanoma](https://www.sanoma.com)|[Policy](https://www.sanoma.com/en/responsible-disclosure-statement/)|-|The statement takes reports at cert@sanoma.com. The media and learning group is based in Helsinki. Its contact file expired on 2025-12-31.<br>[Sanoma contacts](https://www.sanoma.com/en/contacts/)|
 |[Solita](https://solita.fi)|[Policy](https://www.solita.fi/security-policy.txt)<br>[security.txt](https://www.solita.fi/.well-known/security.txt)|-|The contact file gives security@solita.fi and expires on 2028-01-27. The short policy welcomes reports made in good faith and says there is no bug bounty. The IT company is based in Tampere.<br>[Solita company details](https://www.solita.fi/privacy-policy/)|
 |[SpinDrive](https://spindrive.fi)|[Policy](https://spindrive.com/product-vulnerability-disclosure-policy/)<br>[security.txt](https://spindrive.fi/.well-known/security.txt)|-|The contact file gives security@spindrive.fi and expires on 2027-11-01. The policy covers magnetic bearing products. The company is based in Lappeenranta.<br>[SpinDrive privacy policy](https://spindrive.com/privacy-policy/)|

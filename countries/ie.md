@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Ireland: 2 bug bounties, 33 disclosure policies and 29 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Ireland: 2 bug bounties, 34 disclosure policies and 29 security contacts, each with a link to its source.
 
-**65 named entries** · 64 active · 1 uncertain · 0 paused
+**66 named entries** · 65 active · 1 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (2) · [Disclosure policies](#disclosure-policies) (34) · [Contact only](#contact-only) (29) · [Hall of Fame](#hall-of-fame) (3)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (2) · [Disclosure policies](#disclosure-policies) (35) · [Contact only](#contact-only) (29) · [Hall of Fame](#hall-of-fame) (3)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -53,6 +53,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[National Broadband Ireland](https://nbi.ie)|[Policy](https://nbi.ie/security-vulnerability-disclosure-program-and-guidelines/)|-|Reports go through a form linked from the page. There is no reward or public credit. The company builds the state-backed rural fibre network and is based in Dublin.|
 |[National Cyber Security Centre Ireland](https://www.ncsc.gov.ie)|[Policy](https://www.ncsc.gov.ie/NCSC_CVD/)<br>[security.txt](https://www.ncsc.gov.ie/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|Applies to NCSC systems.|
 |[National Cyber Security Centre Ireland](https://www.ncsc.gov.ie) - National CVD coordination|[Policy](https://ncsc.gov.ie/cvdcoord/)<br>[security.txt](https://www.ncsc.gov.ie/.well-known/security.txt)|-|National coordination for reports concerning Irish digital products or services.|
+|[OnePageCRM](https://www.onepagecrm.com)|[Policy](https://www.onepagecrm.com/vulnerability-disclosure/)|-|The CRM company is based in Galway.<br>[OnePageCRM privacy policy](https://www.onepagecrm.com/privacy/)|
 |[Phorest](https://www.phorest.com)|[Policy](https://www.phorest.com/security/)|-|The page gives security@phorest.com for reports. The salon software company is based in Dublin.<br>[Irish companies register](https://opendata.cro.ie/api/3/action/datastore_search?resource_id=3fef41bc-b8f4-4b10-8434-ce51c29b1bba&limit=1&filters=%7B%22company_num%22%3A369210%7D)|
 |[PlanningLeads](https://planningleads.ie)|[Policy](https://planningleads.ie/security)<br>[security.txt](https://planningleads.ie/.well-known/security.txt)|-|The contact file gives security@planningleads.ie and expires on 2027-06-30. The page explains how to report a vulnerability in its Irish planning data service.<br>[PlanningLeads privacy notice](https://planningleads.ie/privacy)|
 |[STERIS](https://www.steris.com)|[Policy](https://www.steris.com/about/product-cybersecurity/coordinated-vulnerability-disclosure-process-at-steris)|-|The process covers its medical devices and software. STERIS plc has its registered office in Dublin and most of its operations in the United States.<br>[Irish companies register](https://opendata.cro.ie/api/3/action/datastore_search?resource_id=3fef41bc-b8f4-4b10-8434-ce51c29b1bba&limit=1&filters=%7B%22company_num%22%3A595593%7D)|

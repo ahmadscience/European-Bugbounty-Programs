@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Denmark: 1 bug bounty, 11 disclosure policies and 16 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Denmark: 2 bug bounties, 15 disclosure policies and 17 security contacts, each with a link to its source.
 
-**33 named entries** · 28 active · 5 uncertain · 0 paused
+**39 named entries** · 34 active · 5 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (13) · [Contact only](#contact-only) (19) · [Hall of Fame](#hall-of-fame) (2)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (2) · [Disclosure policies](#disclosure-policies) (17) · [Contact only](#contact-only) (20) · [Hall of Fame](#hall-of-fame) (2)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -14,11 +14,12 @@ Read the organization's current terms before testing. Neither this list nor a `s
 
 ## Public bug bounties
 
-Active programs with cash rewards · **0**
+Active programs with cash rewards · **1**
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
 |[Conscia](https://conscia.com)|[Policy](https://conscia.com/vulnerability-reporting-and-responsible-disclosure-policy/)<br>[security.txt](https://conscia.com/.well-known/security.txt)|<span title="Swag">👕</span> <span title="Hall of Fame">🏆</span>|The policy offers a reward for previously unknown issues, starting at a 50 euro gift certificate, and public credit. Conscia A/S is based in Copenhagen.<br>[Conscia headquarters](https://conscia.com/contact/)|
+|[elmah.io](https://elmah.io)|[Policy](https://docs.elmah.io/vulnerability-disclosure-program/)<br>[security.txt](https://elmah.io/.well-known/security.txt)|<span title="Money">💰</span> <span title="Swag">👕</span>|Rewards depend on severity. Reports go to info@elmah.io. The error logging service is based in Laasby.<br>[elmah.io about page](https://elmah.io/about/)|
 
 ## Disclosure policies
 
@@ -26,10 +27,13 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
+|[Danfoss](https://www.danfoss.com)|[Policy](https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/)|-|No monetary rewards. The engineering group is based in Nordborg.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/5493007I2KABJNYPD639)|
 |[Danske Bank](https://danskebank.com)|[Policy](https://danskebank.com/responsible-disclosure)|-|No monetary rewards, discounts or other compensation.|
 |[DFDS](https://www.dfds.com)|[Policy](https://www.dfds.com/en/legal/responsible-disclosure-policy)|-|No monetary rewards.|
 |[Enkl Sound](https://enklsound.dk)|[Policy](https://enklsound.dk/pages/product-security)|-|The Copenhagen manufacturer accepts reports for its connected products and online services.|
+|[Idura](https://idura.eu)|[Policy](https://idura.eu/legal/vulnerability-disclosure-policy)<br>[security.txt](https://idura.eu/.well-known/security.txt)|-|Rewards have been paused since 2026-10-26, but reports are still welcome at cvd@idura.eu. The digital identity company is based in Copenhagen.|
 |[IT University of Copenhagen](https://www.itu.dk)|[Policy](https://www.itu.dk/.well-known/security-policy.txt)|-|No bug bounty.|
+|[Lunar](https://www.lunar.app)|[Policy](https://www.lunar.app/.well-known/vulnerability-disclosure-policy.txt)|-|Reports go to security@lunar.app. The online bank is based in Aarhus.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/98450084D5AL4091AA36)|
 |[METRO THERM](https://www.metrotherm.dk)|[Policy](https://www.metrotherm.dk/om-metro-therm/cybersikkerhed)|-|The Danish heating equipment provider publishes a confidential reporting channel.|
 |[Netcompany](https://www.netcompany.com)|[Policy](https://www.netcompany.com/responsible-disclosure)<br>[security.txt](https://netcompany.com/.well-known/security.txt)|-|No bug bounty or hall of fame.|
 |[Novo Nordisk](https://www.novonordisk.com)|[Policy](https://www.novonordisk.com/contact-us/report-a-security-vulnerability.html)|-|-|
@@ -37,6 +41,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Punktum dk](https://punktum.dk)|[Policy](https://punktum.dk/en/societal-responsibility/a-secure-dk/security-in-punktum-dk/responsible-disclosure-of-security-vulnerabilities)<br>[security.txt](https://punktum.dk/.well-known/security.txt)|-|Registry for the .dk domain, formerly DK Hostmaster.|
 |[Saxo Bank](https://www.home.saxo)|[Policy](https://www.home.saxo/legal/vulnerability-disclosure-policy/vulnerability-disclosure-policy)|<span title="Hall of Fame">🏆</span>|-|
 |[Tryg](https://tryg.com)|[Policy](https://tryg.com/en/responsible-disclosure/)|-|-|
+|[Umbraco](https://umbraco.com)|[Policy](https://umbraco.com/trust-center/security-and-umbraco/how-to-report-a-vulnerability-in-umbraco/)<br>[security.txt](https://umbraco.com/.well-known/security.txt)|-|Reports go to security@umbraco.com. The content management company is based in Odense.<br>[Umbraco contact page](https://umbraco.com/contact-us/)|
 |[LEGO](https://www.lego.com) <span title="Uncertain status">⚠️</span>|[Policy](https://www.lego.com/en-us/legal/notices-and-policies/responsible-disclosure-policy)|-|Policy found via search on lego.com, but the page blocked automated access in December 2026.|
 |[Ørsted](https://orsted.com) <span title="Uncertain status">⚠️</span>|[Policy](https://orsted.com/.well-known/vulnerability-disclosure-policy.html)|-|Policy found via search on orsted.com, but the page blocked automated access in December 2026.|
 
@@ -52,6 +57,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Bankdata](https://www.bankdata.dk)|[security.txt](https://www.bankdata.dk/.well-known/security.txt)|-|
 |[DR](https://www.dr.dk)|[security.txt](https://www.dr.dk/.well-known/security.txt)|Danish public broadcaster.|
 |[DSB](https://www.dsb.dk)|[security.txt](https://www.dsb.dk/.well-known/security.txt)|The policy page linked from security.txt returned 404 in December 2026.|
+|[Flatpay](https://flatpay.com)|[security.txt](https://flatpay.com/.well-known/security.txt)|The Danish card terminal company's contact file gives security@flatpay.com and expires on 2026-12-31.<br>[Flatpay privacy policy](https://flatpay.com/privacy-policy)|
 |[JYSK](https://www.jysk.com)|[security.txt](https://www.jysk.com/.well-known/security.txt)|-|
 |[Københavns Kommune](https://www.kk.dk)|[security.txt](https://www.kk.dk/.well-known/security.txt)|City of Copenhagen.|
 |[Norlys](https://norlys.dk)|[security.txt](https://norlys.dk/.well-known/security.txt)|-|

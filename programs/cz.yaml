@@ -332,3 +332,49 @@
   source: https://info.xvideos.net/legal/tos
   source_name: XVIDEOS terms
   comment: Adult video sites. The operator is registered in Prague.
+
+- name: JetBrains
+  url: https://www.jetbrains.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.jetbrains.com/legal/docs/terms/coordinated-disclosure/
+  rewards: []
+  security_txt: https://jetbrains.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/315700YRC3KOX362XM20
+  source_name: LEI register record
+  comment: There is no formal bug bounty, but the company says it often rewards reports based on severity. It is based in Prague.
+
+- name: Kontent.ai
+  url: https://kontent.ai
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://kontent.ai/vulnerability-disclosure-policy/
+  rewards: []
+  security_txt: https://kontent.ai/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/31570020O5TECISRL094
+  source_name: LEI register record
+  comment: Reports go to security@kontent.ai. The content management company is based in Brno.
+
+- name: Weblate
+  url: https://weblate.org
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://docs.weblate.org/en/latest/contributing/issues.html#security
+  rewards: []
+  security_txt: https://weblate.org/.well-known/security.txt
+  source: https://weblate.org/en/about/
+  source_name: Weblate about page
+  comment: Reports go to security@weblate.org or GitHub. The translation service is run by Weblate s.r.o. in Cvikov.
+
+- name: MONETA Money Bank
+  url: https://www.moneta.cz
+  platform: none
+  visibility: public
+  type: bug-bounty
+  status: unknown
+  program_url: https://www.moneta.cz/bug-bounty
+  rewards: []
+  comment: The page asks for reports to bugbounty@moneta.cz and covers the website, internet banking and the Smart Banka app. The bank's site blocks automated reading, so the page was only seen through a web search.

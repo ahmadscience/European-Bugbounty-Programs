@@ -182,3 +182,49 @@
   source: https://marketplace.atlassian.com/vendors/1218238
   source_name: Atlassian Marketplace vendor address
   comment: Atlassian Marketplace app vendor in Catania. Rewards of up to 1,500 USD on the roster.
+
+- name: AirVPN
+  url: https://airvpn.org
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://airvpn.org/security_policy/
+  rewards: [money]
+  security_txt: https://airvpn.org/.well-known/security.txt
+  source: https://airvpn.org/privacy/
+  source_name: AirVPN privacy notice
+  comment: Critical reports earn at least 300 EUR. Reports go to security@airvpn.org. The VPN service is registered in Perugia.
+
+- name: Clipperz
+  url: https://clipperz.is
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://clipperz.is/security_privacy/responsible_disclosure_policy/
+  rewards: []
+  source: https://clipperz.is/about/
+  source_name: Clipperz about page
+  comment: Reports go to security@clipperz.is. The password manager is run from Imola.
+
+- name: Deltatre
+  url: https://www.deltatre.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.deltatre.com/coordinated-vulnerability-disclosure
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/8156002D9911B010B463
+  source_name: LEI register record
+  comment: Reports go to security@deltatre.com. The sports media technology company is based in Turin.
+
+- name: Prima
+  url: https://www.helloprima.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.helloprima.com/security
+  rewards: []
+  security_txt: https://helloprima.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/815600C649A0B4FF8592
+  source_name: LEI register record
+  comment: No rewards. Reports go to security-report@prima.it. The insurance company is based in Milan.

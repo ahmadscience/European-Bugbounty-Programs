@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Sweden: 11 bug bounties, 20 disclosure policies and 36 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Sweden: 12 bug bounties, 25 disclosure policies and 36 security contacts, each with a link to its source.
 
-**78 named entries** · 67 active · 7 uncertain · 4 paused
+**85 named entries** · 73 active · 8 uncertain · 4 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (14) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (23) · [Contact only](#contact-only) (40) · [Hall of Fame](#hall-of-fame) (8)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (15) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (29) · [Contact only](#contact-only) (40) · [Hall of Fame](#hall-of-fame) (10)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -14,11 +14,12 @@ Read the organization's current terms before testing. Neither this list nor a `s
 
 ## Public bug bounties
 
-Active programs with cash rewards · **11**
+Active programs with cash rewards · **12**
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
 |[55 Degrees](https://55degrees.se)|[Bugcrowd](https://bugcrowd.com/engagements/fiftyfivedegrees)|<span title="Money">💰</span>|Atlassian Marketplace apps such as ActionableAgile.|
+|[Accodeing to you](https://accodeing.com)|[Policy](https://accodeing.com/security/policy)<br>[security.txt](https://accodeing.com/.well-known/security.txt)|<span title="Money">💰</span>|The minimum reward is 20 EUR. Reports go to security@accodeing.com. The software company is based in Stockholm.<br>[Accodeing website](https://accodeing.com/)|
 |[ATG](https://www.atg.se)|[YesWeHack](https://yeswehack.com/programs/atg-public-bug-bounty-program)<br>[security.txt](https://www.atg.se/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|KYC verification on YesWeHack is required.|
 |[BOJA Consulting](https://bojaconsulting.com)|[Bugcrowd](https://bugcrowd.com/engagements/boja)|<span title="Money">💰</span>|Atlassian Marketplace apps.|
 |[BookBeat](https://www.bookbeat.com)|[YesWeHack](https://yeswehack.com/programs/bookbeat)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|-|
@@ -47,22 +48,27 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
+|[84codes](https://www.84codes.com)|[Policy](https://www.84codes.com/security/)|-|Reports go to security@84codes.com. The company, which runs CloudAMQP, is based in Stockholm.<br>[84codes about page](https://www.84codes.com/about)|
 |[BankID](https://www.bankid.com)|[Policy](https://www.bankid.com/en/disclosure)<br>[security.txt](https://www.bankid.com/.well-known/security.txt)|-|Swedish BankID. The policy page is rendered client-side.|
 |[Canon](https://global.canon) - [Axis Communications](https://www.axis.com)|[Policy](https://help.axis.com/en-us/axis-vulnerability-management-policy)<br>[security.txt](https://www.axis.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
 |[curl](https://curl.se)|[HackerOne](https://hackerone.com/curl)<br>[security.txt](https://curl.se/.well-known/security.txt)|-|Open-source project led from Sweden. The project states it offers no bug bounty.<br>[curl](https://curl.se/dev/vuln-disclosure.html)|
+|[Custellence](https://www.custellence.com)|[Policy](https://www.custellence.com/responsible-disclosure-policy/)|<span title="Hall of Fame">🏆</span>|Reports go to security@custellence.com. The customer journey software is made in Stockholm.<br>[Custellence contact page](https://www.custellence.com/contact-us/)|
 |[eclean Labs](https://eclean.gg)|[Policy](https://eclean.gg/legal/security/)<br>[security.txt](https://eclean.gg/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The contact file gives security@eclean.gg and expires on 2028-10-01. eclean Labs AB in Skellefteå makes a Windows cleaning app. Its policy offers safe harbour and optional credit.<br>[eclean imprint](https://eclean.gg/legal/impressum/)|
 |[Einride](https://www.einride.tech)|[Policy](https://www.einride.tech/security/vulnerability-disclosure-policy)|-|-|
 |[Essity](https://www.essity.com)|[HackerOne](https://hackerone.com/essity)|-|-|
 |[Evolution](https://www.evolution.com)|[Policy](https://www.evolution.com/legal/vdp-policy)<br>[security.txt](https://www.evolution.com/.well-known/security.txt)|-|The policy has a Rewards section whose terms could not be read.|
+|[Fluxer](https://fluxer.com)|[Policy](https://fluxer.com/security)|-|No bug bounty. Reports go to security@fluxer.com. The chat app is run by Fluxer Platform AB in Haninge.|
 |[Glesys](https://www.glesys.com)|[Policy](https://docs.glesys.com/security/security-overview/responsible-disclosure-and-vulnerability-reporting)<br>[security.txt](https://www.glesys.com/.well-known/security.txt)|-|No formal bounty or hall of fame; a small discretionary token of appreciation is possible.|
 |[Hexagon](https://hexagon.com)|[HackerOne](https://hackerone.com/hexagon_vdp)|-|-|
 |[Lovable](https://lovable.dev)|[HackerOne](https://hackerone.com/lovable-vdp)<br>[security.txt](https://lovable.dev/.well-known/security.txt)|-|-|
 |[Lysa](https://www.lysa.se)|[Policy](https://www.lysa.se/.well-known/security.txt)|-|The disclosure policy is written inside security.txt. No bug bounty.|
 |[Mullvad VPN](https://mullvad.net)|[Policy](https://mullvad.net/en/help/how-report-bug-or-vulnerability/)<br>[security.txt](https://mullvad.net/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|No bug bounty. Reporters are named on request when the fix is published.|
+|[Polestar](https://www.polestar.com)|[Policy](https://www.polestar.com/global/vulnerability-disclosure/)<br>[security.txt](https://polestar.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|Reports go to vdp@polestar.com, or psirt@polestar.com for cars. The car maker is based in Gothenburg.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900B82PQQIJYYGY91)|
 |[SBAB](https://www.sbab.se)|[Policy](https://www.sbab.se/1/sidfotsmeny_2/sakerhet/responsible_disclosure.html)<br>[security.txt](https://sbab.se/.well-known/security.txt)|-|-|
 |[Skandia](https://www.skandia.se)|[Policy](https://www.skandia.se/responsible-disclosure/)<br>[security.txt](https://www.skandia.se/.well-known/security.txt)|-|-|
 |[Storytel](https://www.storytel.com)|[Policy](https://security.storytel.com/)|-|Generally no cash rewards. The site's security.txt expired in August 2025.|
 |[Swedbank](https://www.swedbank.se)|[Policy](https://www.swedbank.se/bedrageri-och-sakerhet/report-a-security-flaw.html)<br>[security.txt](https://www.swedbank.se/.well-known/security.txt)|-|-|
+|[Syncthing](https://syncthing.net)|[Policy](https://syncthing.net/security/)<br>[security.txt](https://syncthing.net/.well-known/security.txt)|-|Reports go to security@syncthing.net. The file sync software is backed by a Swedish foundation.<br>[Syncthing Foundation page](https://syncthing.net/foundation/)|
 |[Telenor](https://www.telenor.com) - [Telenor Sweden](https://www.telenor.se)|[YesWeHack](https://vdp.telenor.se/)<br>[security.txt](https://www.telenor.se/.well-known/security.txt)|-|-|
 |[TV4](https://www.tv4.se)|[Policy](https://responsible-disclosure.tv4.se/01-policy.html)<br>[security.txt](https://www.tv4.se/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|No money or swag.|
 |[Voi](https://www.voi.com)|[Intigriti](https://www.intigriti.com/programs/voi/voivulnerabilitydisclosureprogram/detail)|-|-|
@@ -70,6 +76,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Ericsson](https://www.ericsson.com) - Enterprise IT <span title="Uncertain status">⚠️</span>|[Policy](https://www.ericsson.com/en/about-us/security/enterprise-it-vulnerability-disclosure-program)|-|Enterprise IT program. Found via search on ericsson.com; the page blocked automated access in December 2026.|
 |[Ericsson](https://www.ericsson.com) - Product security <span title="Uncertain status">⚠️</span>|[Policy](https://www.ericsson.com/en/about-us/security/ericsson-product-security-and-vulnerability-disclosure-policy)|<span title="Hall of Fame">🏆</span> ?|Product PSIRT policy. Found via search on ericsson.com; the page blocked automated access in December 2026.<br>[Ericsson acknowledgements](https://www.ericsson.com/en/about-us/security/vulnerability-reporting-form/acknowledgements)|
 |[Hemnet](https://www.hemnet.se) <span title="Uncertain status">⚠️</span>|[Policy](https://www.hemnet.se/responsible-disclosure)<br>[security.txt](https://www.hemnet.se/.well-known/security.txt)|-|Policy linked from a current security.txt, but the page blocked automated access in December 2026.|
+|[Volvo Cars](https://www.volvocars.com) <span title="Uncertain status">⚠️</span>|[Policy](https://www.volvocars.com/intl/l/legal/vulnerability-reporting/)|-|No rewards. IT reports go to responsible-disclosure@volvocars.com and car reports to psirt@volvocars.com. The site blocks automated reading, so the page was only seen through a web search.|
 
 ## Contact only
 
@@ -125,8 +132,10 @@ These programs may credit researchers publicly. Terms vary.
 - [ATG](https://yeswehack.com/programs/atg-public-bug-bounty-program)
 - [BookBeat](https://yeswehack.com/programs/bookbeat)
 - [Canon / Axis Communications](https://help.axis.com/en-us/axis-vulnerability-management-policy)
+- [Custellence](https://www.custellence.com/responsible-disclosure-policy/)
 - [eclean Labs](https://eclean.gg/legal/security/)
 - [Mullvad VPN](https://mullvad.net/en/help/how-report-bug-or-vulnerability/)
+- [Polestar](https://www.polestar.com/global/vulnerability-disclosure/)
 - [Spotify](https://hackerone.com/spotify)
 - [Telenor / Telenor Sweden](https://yeswehack.com/programs/telenor-sweden-public-bug-bounty-program)
 - [TV4](https://responsible-disclosure.tv4.se/01-policy.html)

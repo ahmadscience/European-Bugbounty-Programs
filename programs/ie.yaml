@@ -716,3 +716,14 @@
   source: https://www.solas.ie/
   source_name: SOLAS site
   comment: The contact file gives info@solas.ie and expires on 2027-08-27. SOLAS is the state agency for further education and training.
+
+- name: OnePageCRM
+  url: https://www.onepagecrm.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.onepagecrm.com/vulnerability-disclosure/
+  rewards: []
+  source: https://www.onepagecrm.com/privacy/
+  source_name: OnePageCRM privacy policy
+  comment: The CRM company is based in Galway.

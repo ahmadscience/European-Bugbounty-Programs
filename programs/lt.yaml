@@ -266,3 +266,14 @@
   source: https://api.gleif.org/api/v1/lei-records/894500QM0U6LWXLTOR14
   source_name: LEI register record
   comment: A second, time-limited program with rewards from 100 to 25,000 EUR. Intigriti showed the program as suspended on 2026-12-27.
+
+- name: Omnisend
+  url: https://www.omnisend.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.omnisend.com/bug-bounty/
+  rewards: [money]
+  source: https://api.gleif.org/api/v1/lei-records/25490026IWC1A9RM4U51
+  source_name: LEI register record
+  comment: Rewards from 100 to 1,000 EUR. The marketing software company is based in Vilnius.

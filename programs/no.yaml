@@ -1029,3 +1029,51 @@
   source: https://api.gleif.org/api/v1/lei-records/213800TR2QUHTOHDPR41
   source_name: LEI register record
   comment: No rewards. Covers the mail and logistics group's bring.com and mybring.com services.
+
+- name: itslearning
+  url: https://itslearning.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://itslearning.com/privacy-commitment
+  rewards: [hall-of-fame]
+  security_txt: https://itslearning.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/5493002ONR2ZOD2IRI53
+  source_name: LEI register record
+  comment: The school platform is based in Bergen.
+
+- name: Neat
+  url: https://neat.no
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://support.neat.no/article/security-vulnerability-reporting-policy-at-neat/
+  rewards: []
+  security_txt: https://neat.no/.well-known/security.txt
+  source: https://neat.no/contact
+  source_name: Neat contact page
+  comment: No monetary rewards. The Norwegian maker of video meeting devices takes reports at security@neat.no.
+
+- name: Pexip
+  url: https://www.pexip.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.pexip.com/trust-center/vulnerability-disclosure
+  rewards: []
+  security_txt: https://pexip.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/549300Y1KLIPPT7PLJ47
+  source_name: LEI register record
+  comment: Reports go to securityreports@pexip.com. The video meeting company is based in Oslo.
+
+- name: Secure Practice
+  url: https://securepractice.co
+  platform: none
+  visibility: public
+  type: contact-only
+  program_url: https://securepractice.co/support
+  rewards: []
+  security_txt: https://securepractice.co/.well-known/security.txt
+  source: https://securepractice.co/support
+  source_name: Secure Practice support page
+  comment: The support page gives security@securepractice.co for possible vulnerabilities. The security training company is registered in Norway.

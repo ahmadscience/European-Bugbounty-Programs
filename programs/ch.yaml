@@ -1305,3 +1305,98 @@
   source: https://www.vfsglobal.com/en/general/about.html
   source_name: VFS Global about page
   comment: Rewards of up to 1,500 EUR. The visa application company has headquarters in Zürich and Dubai.
+
+- name: Compass Security
+  url: https://www.compass-security.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.compass-security.com/service-details.html?id=3
+  rewards: [money]
+  security_txt: https://compass-security.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/506700E5I60633H65O45
+  source_name: LEI register record
+  comment: Rewards from 100 to 5,000 CHF. The security firm runs the program on its own platform and is based in Rapperswil.
+
+- name: Compass Security
+  url: https://www.compass-security.com
+  unit: Hacking-Lab
+  unit_url: https://www.hacking-lab.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.compass-security.com/service-details.html?id=4
+  rewards: [money]
+  source: https://api.gleif.org/api/v1/lei-records/506700E5I60633H65O45
+  source_name: LEI register record
+  comment: Rewards from 100 to 5,000 CHF for the training platform.
+
+- name: WISeKey
+  url: https://www.wisekey.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.wisekey.com/vulnerabilities/
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/529900Y5PNKBOZG3YE28
+  source_name: LEI register record
+  comment: Reports go to vulnerabilities@wisekey.com. The security company is based in Zug.
+
+- name: Zitadel
+  url: https://zitadel.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://zitadel.com/vulnerability
+  rewards: []
+  security_txt: https://zitadel.com/.well-known/security.txt
+  source: https://zitadel.com/legal/terms-of-service
+  source_name: Zitadel terms of service
+  comment: The identity software company is based in St. Gallen.
+
+- name: Skribble
+  url: https://www.skribble.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.skribble.com/security/disclosure
+  rewards: []
+  security_txt: https://skribble.com/.well-known/security.txt
+  source: https://www.skribble.com/en-eu/imprint/
+  source_name: Skribble imprint
+  comment: Monetary rewards are not usual. Reports go to security@skribble.com. The e-signature company is registered in Zurich.
+
+- name: Tezos Foundation
+  url: https://tezos.foundation
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://tezos.foundation/security/
+  rewards: []
+  security_txt: https://tezos.foundation/.well-known/security.txt
+  source: https://tezos.foundation/terms-of-use/
+  source_name: Tezos Foundation terms of use
+  comment: The foundation behind the Tezos blockchain works under Swiss law. Its contact file gives security@tezos.com.
+
+- name: Oviva
+  url: https://oviva.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://oviva.com/.well-known/security.txt
+  source: https://oviva.com/global/en/about-us/
+  source_name: Oviva about page
+  comment: The digital health company is Swiss. Its contact file gives security@oviva.com and links to a security page that blocks automated reading.
+
+- name: TYPO3
+  url: https://typo3.org
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://typo3.community/contribute/teams-committees/security/security-in-typo3
+  rewards: []
+  security_txt: https://typo3.org/.well-known/security.txt
+  source: https://typo3.org/legal-notice
+  source_name: TYPO3 legal notice
+  comment: The security team of the open source content management system takes reports at security@typo3.org. The TYPO3 Association is based in Baar.

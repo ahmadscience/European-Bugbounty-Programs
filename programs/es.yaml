@@ -235,3 +235,49 @@
   source: https://api.gleif.org/api/v1/lei-records/959800Z1W7FEU0H5C437
   source_name: LEI register record
   comment: Rewards from 5 to 2,000 EUR for the home lock products. The company is based in Oiartzun. Intigriti showed the program as suspended on 2026-12-27.
+
+- name: Athento
+  url: https://www.athento.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.athento.com/bug-bounty-program-en/
+  rewards: []
+  source: https://www.athento.com/bug-bounty-program-en/
+  source_name: Athento bug bounty page
+  comment: The page lists what is not eligible for a reward but gives no amounts. The document software company is based in Málaga.
+
+- name: Hellomatik
+  url: https://hellomatik.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://hellomatik.com/en/legal/security
+  rewards: []
+  security_txt: https://hellomatik.com/.well-known/security.txt
+  source: https://hellomatik.com/en/legal/privacy
+  source_name: Hellomatik privacy policy
+  comment: Reports go to administracion@hellomatik.com. Run by the Spanish company Hellomatik S.L.
+
+- name: Mailsuite
+  url: https://mailsuite.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://mailsuite.com/en/responsible-vulnerability
+  rewards: []
+  source: https://mailsuite.com/en/responsible-vulnerability
+  source_name: Mailsuite policy page
+  comment: The policy says not to ask for payment. Reports go to security-report@mailsuite.com. The email tool, once called Mailtrack, is run by the Spanish company Mailsuite S.L.
+
+- name: Stalwart Labs
+  url: https://stalw.art
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://stalw.art/legal/security/
+  rewards: [hall-of-fame]
+  security_txt: https://stalw.art/.well-known/security.txt
+  source: https://stalw.art/legal/privacy
+  source_name: Stalwart privacy policy
+  comment: No paid bug bounty. Reports go to security@stalw.art. The mail server maker is the Spanish company Stalwart Labs S.L.

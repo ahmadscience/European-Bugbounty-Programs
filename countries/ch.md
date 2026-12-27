@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Switzerland: 33 bug bounties, 75 disclosure policies and 18 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Switzerland: 35 bug bounties, 80 disclosure policies and 19 security contacts, each with a link to its source.
 
-**135 named entries** · 126 active · 7 uncertain · 2 paused
+**143 named entries** · 134 active · 7 uncertain · 2 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (35) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (77) · [Contact only](#contact-only) (22) · [Hall of Fame](#hall-of-fame) (4)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (37) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (82) · [Contact only](#contact-only) (23) · [Hall of Fame](#hall-of-fame) (4)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -14,7 +14,7 @@ Read the organization's current terms before testing. Neither this list nor a `s
 
 ## Public bug bounties
 
-Active programs with cash rewards · **32**
+Active programs with cash rewards · **34**
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
@@ -22,6 +22,8 @@ Active programs with cash rewards · **32**
 |[Acronis](https://www.acronis.com)|[HackerOne](https://hackerone.com/acronis)|<span title="Money">💰</span>|-|
 |[BDO Switzerland](https://www.bdo.ch)|[Policy](https://app.gobugfree.com/public/engagements/bdo/bdo)<br>[security.txt](https://www.bdo.ch/.well-known/security.txt)|<span title="Money">💰</span>|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[Cappsule](https://cappsule.io)|[Bugcrowd](https://bugcrowd.com/engagements/cappsule-sarl)|<span title="Money">💰</span>|Atlassian Marketplace partner programme.|
+|[Compass Security](https://www.compass-security.com)|[Policy](https://bugbounty.compass-security.com/service-details.html?id=3)<br>[security.txt](https://compass-security.com/.well-known/security.txt)|<span title="Money">💰</span>|Rewards from 100 to 5,000 CHF. The security firm runs the program on its own platform and is based in Rapperswil.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/506700E5I60633H65O45)|
+|[Compass Security](https://www.compass-security.com) - [Hacking-Lab](https://www.hacking-lab.com)|[Policy](https://bugbounty.compass-security.com/service-details.html?id=4)|<span title="Money">💰</span>|Rewards from 100 to 5,000 CHF for the training platform.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/506700E5I60633H65O45)|
 |[Exoscale](https://www.exoscale.com)|[Intigriti](https://www.intigriti.com/programs/exoscale/excoscalebugbounty/detail)<br>[security.txt](https://www.exoscale.com/.well-known/security.txt)|<span title="Money">💰</span>|Part of A1 Digital.|
 |[fidentity](https://fidentity.ch)|[Policy](https://app.gobugfree.com/public/engagements/fidentity-org/fidentity)<br>[security.txt](https://www.fidentity.ch/.well-known/security.txt)|<span title="Money">💰</span>|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[GObugfree](https://gobugfree.com)|[Policy](https://app.gobugfree.com/public/engagements/gobugfree-org/bbh)<br>[security.txt](https://gobugfree.com/.well-known/security.txt)|<span title="Money">💰</span>|The platform's own programme.|
@@ -127,6 +129,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Schwyzer Kantonalbank](https://www.szkb.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/8e0b15d5-9916-497d-ae1f-639e78a772fd)<br>[security.txt](https://www.szkb.ch/.well-known/security.txt)|-|Also covers the cantonal pension fund of Schwyz.<br>Launched Apr 2024|
 |[Sensirion](https://sensirion.com)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/1783d3b1-7d98-4971-8dd0-0754c08b053a)|-|Launched Sep 2026|
 |[SignalFisher](https://signalfisher.com)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/de64822a-60a2-45be-96ba-cd24a48bca24)<br>[security.txt](https://signalfisher.com/.well-known/security.txt)|-|Formerly Bug Bounty Switzerland.<br>Launched Jan 2023|
+|[Skribble](https://www.skribble.com)|[Policy](https://www.skribble.com/security/disclosure)<br>[security.txt](https://skribble.com/.well-known/security.txt)|-|Monetary rewards are not usual. Reports go to security@skribble.com. The e-signature company is registered in Zurich.<br>[Skribble imprint](https://www.skribble.com/en-eu/imprint/)|
 |[SonarSource](https://www.sonarsource.com)|[Policy](https://community.sonarsource.com/t/responsible-vulnerability-disclosure/9317)<br>[security.txt](https://www.sonarsource.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
 |[St. Gallisch-Appenzellische Kraftwerke](https://www.sak.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/1a3bae31-f20f-43fe-a3ce-ff4f59595076)|-|Launched Mar 2025|
 |[Stadler Rail](https://www.stadlerrail.com)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/815cf11b-5835-4f8c-94f7-1cfb11f9943f)<br>[security.txt](https://www.stadlerrail.com/.well-known/security.txt)|-|Launched Jun 2026|
@@ -136,12 +139,16 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Swiss Marketplace Group](https://swissmarketplace.group)|[Policy](https://swissmarketplace.group/vulnerability-disclosure-program/)<br>[security.txt](https://www.homegate.ch/.well-known/security.txt)|-|Covers Homegate, ImmoScout24 and other SMG marketplaces.|
 |[Swiss Post](https://www.post.ch)|[Policy](https://vdp.post.ch/p/Information-Security)<br>[security.txt](https://www.post.ch/.well-known/security.txt)|-|-|
 |[Talus Informatik](https://www.talus.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/4311aa09-78ed-44f4-8005-f4dc6a0e4e3d)<br>[security.txt](https://www.talus.ch/.well-known/security.txt)|-|Launched Mar 2024|
+|[Tezos Foundation](https://tezos.foundation)|[Policy](https://tezos.foundation/security/)<br>[security.txt](https://tezos.foundation/.well-known/security.txt)|-|The foundation behind the Tezos blockchain works under Swiss law. Its contact file gives security@tezos.com.<br>[Tezos Foundation terms of use](https://tezos.foundation/terms-of-use/)|
 |[Threema](https://threema.com)|[Policy](https://app.gobugfree.com/public/engagements/threema-org/threema-vdp-kmszpichxhd9)<br>[security.txt](https://threema.com/.well-known/security.txt)|-|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[Thurgauer Kantonalbank](https://www.tkb.ch)|[Policy](https://app.gobugfree.com/public/engagements/thurgauer-kantonalbank/thurgauer-kantonalbank-vdp)<br>[security.txt](https://www.tkb.ch/.well-known/security.txt)|-|Hosted on GObugfree, a Swiss bug bounty platform.|
+|[TYPO3](https://typo3.org)|[Policy](https://typo3.community/contribute/teams-committees/security/security-in-typo3)<br>[security.txt](https://typo3.org/.well-known/security.txt)|-|The security team of the open source content management system takes reports at security@typo3.org. The TYPO3 Association is based in Baar.<br>[TYPO3 legal notice](https://typo3.org/legal-notice)|
 |[University Hospital Zurich](https://www.usz.ch)|[Intigriti](https://www.intigriti.com/programs/universitatsspitalzurich/usz-vdp/detail)|-|-|
 |[univote](https://univote.ch)|[Policy](https://app.gobugfree.com/public/engagements/univote/univote-vdp)|-|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[Valiant Bank](https://www.valiant.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/26ed354b-a1b8-4180-9668-71c58f419812)<br>[security.txt](https://www.valiant.ch/.well-known/security.txt)|-|Launched Jul 2024|
+|[WISeKey](https://www.wisekey.com)|[Policy](https://www.wisekey.com/vulnerabilities/)|-|Reports go to vulnerabilities@wisekey.com. The security company is based in Zug.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900Y5PNKBOZG3YE28)|
 |[ylah](https://ylah.ch)|[Policy](https://app.gobugfree.com/public/engagements/ylah/ylah-vdp)<br>[security.txt](https://static.ylah.ch/.well-known/security.txt)|-|Hosted on GObugfree, a Swiss bug bounty platform.|
+|[Zitadel](https://zitadel.com)|[Policy](https://zitadel.com/vulnerability)<br>[security.txt](https://zitadel.com/.well-known/security.txt)|-|The identity software company is based in St. Gallen.<br>[Zitadel terms of service](https://zitadel.com/legal/terms-of-service)|
 |[Zurich Insurance](https://www.zurich.com)|[HackerOne](https://hackerone.com/zurich-insurance)|-|-|
 |[Roche](https://www.roche.com) <span title="Uncertain status">⚠️</span>|HackerOne|-|security.txt points to a HackerOne policy, but the programme is not in the public HackerOne directory and the file has no Expires.<br>[security.txt](https://www.roche.com/.well-known/security.txt)|
 |[University of Basel](https://www.unibas.ch) <span title="Paused">⏸️</span>|[Intigriti](https://www.intigriti.com/programs/universityofbasel/universityofbaselvdp/detail)|-|Intigriti showed the program as suspended on 2026-12-27.|
@@ -164,6 +171,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[green.ch](https://www.green.ch)|[security.txt](https://www.green.ch/.well-known/security.txt)|-|
 |[Julius Baer](https://www.juliusbaer.com)|[security.txt](https://www.juliusbaer.com/.well-known/security.txt)|-|
 |[Migros](https://www.migros.ch)|[security.txt](https://www.migros.ch/.well-known/security.txt)|-|
+|[Oviva](https://oviva.com)|[security.txt](https://oviva.com/.well-known/security.txt)|The digital health company is Swiss. Its contact file gives security@oviva.com and links to a security page that blocks automated reading.<br>[Oviva about page](https://oviva.com/global/en/about-us/)|
 |[PostFinance](https://www.postfinance.ch)|[security.txt](https://www.postfinance.ch/.well-known/security.txt)|-|
 |[SwissSign](https://www.swisssign.com)|[security.txt](https://www.swisssign.com/.well-known/security.txt)|-|
 |[SWITCH](https://www.switch.ch)|[security.txt](https://www.switch.ch/.well-known/security.txt)|SWITCH-CERT, also the .ch and .li registry.|

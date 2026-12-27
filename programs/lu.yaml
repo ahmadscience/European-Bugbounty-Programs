@@ -156,3 +156,15 @@
   source: https://cegecom.lu/de/impressum
   source_name: Cegecom imprint
   comment: The contact file publishes security@eon.com and expires on 2028-03-31.
+
+- name: Passbolt
+  url: https://www.passbolt.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.passbolt.com/docs/contribute/security/vulnerability/
+  rewards: []
+  security_txt: https://passbolt.com/.well-known/security.txt
+  source: https://www.passbolt.com/about
+  source_name: Passbolt about page
+  comment: The page describes the bug bounty scope and points to security@passbolt.com. The password manager company is based in Luxembourg.

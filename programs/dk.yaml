@@ -297,3 +297,72 @@
   source: https://conscia.com/contact/
   source_name: Conscia headquarters
   comment: The policy offers a reward for previously unknown issues, starting at a 50 euro gift certificate, and public credit. Conscia A/S is based in Copenhagen.
+
+- name: Danfoss
+  url: https://www.danfoss.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/5493007I2KABJNYPD639
+  source_name: LEI register record
+  comment: No monetary rewards. The engineering group is based in Nordborg.
+
+- name: elmah.io
+  url: https://elmah.io
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://docs.elmah.io/vulnerability-disclosure-program/
+  rewards: [money, swag]
+  security_txt: https://elmah.io/.well-known/security.txt
+  source: https://elmah.io/about/
+  source_name: elmah.io about page
+  comment: Rewards depend on severity. Reports go to info@elmah.io. The error logging service is based in Laasby.
+
+- name: Idura
+  url: https://idura.eu
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://idura.eu/legal/vulnerability-disclosure-policy
+  rewards: []
+  security_txt: https://idura.eu/.well-known/security.txt
+  source: https://idura.eu/legal/vulnerability-disclosure-policy
+  source_name: Idura policy page
+  comment: Rewards have been paused since 2026-10-26, but reports are still welcome at cvd@idura.eu. The digital identity company is based in Copenhagen.
+
+- name: Lunar
+  url: https://www.lunar.app
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.lunar.app/.well-known/vulnerability-disclosure-policy.txt
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/98450084D5AL4091AA36
+  source_name: LEI register record
+  comment: Reports go to security@lunar.app. The online bank is based in Aarhus.
+
+- name: Umbraco
+  url: https://umbraco.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://umbraco.com/trust-center/security-and-umbraco/how-to-report-a-vulnerability-in-umbraco/
+  rewards: []
+  security_txt: https://umbraco.com/.well-known/security.txt
+  source: https://umbraco.com/contact-us/
+  source_name: Umbraco contact page
+  comment: Reports go to security@umbraco.com. The content management company is based in Odense.
+
+- name: Flatpay
+  url: https://flatpay.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://flatpay.com/.well-known/security.txt
+  source: https://flatpay.com/privacy-policy
+  source_name: Flatpay privacy policy
+  comment: The Danish card terminal company's contact file gives security@flatpay.com and expires on 2026-12-31.

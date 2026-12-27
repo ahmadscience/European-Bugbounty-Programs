@@ -350,3 +350,37 @@
   source: https://kello.md/kontakt
   source_name: Kello contact page
   comment: The contact file gives support@kello.md and expires on 2027-10-06. The registered company in Starachowice makes the medical software.
+
+- name: Netguru
+  url: https://www.netguru.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.netguru.com/report-a-vulnerability
+  rewards: [swag]
+  security_txt: https://netguru.com/.well-known/security.txt
+  source: https://www.netguru.com/estimate-project
+  source_name: Netguru contact page
+  comment: Rewards are swag only. Reports go to security@netguru.com. The software company is based in Poznań.
+
+- name: Nozbe
+  url: https://nozbe.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://nozbe.com/bug-bounty/
+  rewards: [money]
+  source: https://nozbe.com/terms
+  source_name: Nozbe terms
+  comment: Critical reports earn 800 USD or more and high severity 300 USD or more. The task app is made by a Polish company.
+
+- name: Woodpecker
+  url: https://woodpecker.co
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://woodpecker.co/vulnerability-disclosure-program/
+  rewards: []
+  source: https://woodpecker.co/cold-email-camp/terms/
+  source_name: Woodpecker terms
+  comment: Rewards are not promised. Reports go to bugbounty@woodpecker.co. The email software company is based in Wrocław.

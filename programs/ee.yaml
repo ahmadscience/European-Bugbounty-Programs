@@ -995,3 +995,38 @@
   source: https://marketplace.atlassian.com/vendors/1216111
   source_name: Atlassian Marketplace vendor address
   comment: Atlassian Marketplace app vendor in Tallinn. Rewards of up to 3,000 USD on the roster.
+
+- name: Crowdin
+  url: https://crowdin.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://support.crowdin.com/vulnerability-policy/
+  rewards: []
+  security_txt: https://crowdin.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/6488XL3LN2H5D28H6174
+  source_name: LEI register record
+  comment: The policy says a private HackerOne program is being set up and tells researchers how to ask for access. The translation service is based in Tallinn.
+
+- name: Soldera
+  url: https://www.soldera.org
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.soldera.org/terms/vdp
+  rewards: []
+  security_txt: https://soldera.org/.well-known/security.txt
+  source: https://www.soldera.org/terms/vdp
+  source_name: Soldera policy page
+  comment: No monetary rewards. Reports go to security@soldera.org. The energy certificate platform is run by Soldera OÜ.
+
+- name: JD Services
+  url: https://jd-services.eu
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://jd-services.eu/vdp/
+  rewards: [money]
+  source: https://api.gleif.org/api/v1/lei-records/984500C074709EDDEF51
+  source_name: LEI register record
+  comment: Payment is at the company's discretion. The Spanish-language web host is run by JD Services B2B OÜ in Tallinn.

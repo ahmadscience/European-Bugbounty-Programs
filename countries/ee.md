@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Estonia: 7 bug bounties, 26 disclosure policies and 52 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Estonia: 8 bug bounties, 28 disclosure policies and 52 security contacts, each with a link to its source.
 
-**85 named entries** · 85 active · 0 uncertain · 0 paused
+**88 named entries** · 88 active · 0 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (6) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (26) · [Contact only](#contact-only) (52) · [Hall of Fame](#hall-of-fame) (9)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (7) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (28) · [Contact only](#contact-only) (52) · [Hall of Fame](#hall-of-fame) (9)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -14,12 +14,13 @@ Read the organization's current terms before testing. Neither this list nor a `s
 
 ## Public bug bounties
 
-Active programs with cash rewards · **6**
+Active programs with cash rewards · **7**
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
 |[Bolt](https://bolt.eu)|[Bugcrowd](https://bugcrowd.com/engagements/bolt-og)|<span title="Money">💰</span>|Rewards of up to 6,500 USD on the roster.<br>[Bolt vulnerability page](https://bolt.eu/en/security/public-vulnerability/)|
 |[Capgo](https://capgo.app)|[Policy](https://capgo.app/bug-bounty/)<br>[security.txt](https://capgo.app/.well-known/security.txt)|<span title="Money">💰</span>|Rewards are capped at 150 USD, and reports go through GitHub Security Advisories. Digital Shift in Tallinn and a sister company in the United States run the service.<br>[Capgo terms](https://capgo.app/tos/)|
+|[JD Services](https://jd-services.eu)|[Policy](https://jd-services.eu/vdp/)|<span title="Money">💰</span>|Payment is at the company's discretion. The Spanish-language web host is run by JD Services B2B OÜ in Tallinn.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/984500C074709EDDEF51)|
 |[Patchstack](https://patchstack.com) - [WordPress and npm bounty](https://patchstack.com/bug-bounty/)|[Policy](https://patchstack.com/bug-bounty/)|<span title="Money">💰</span>|Pays for vulnerabilities in third-party WordPress and npm software and handles disclosure with the vendor. Payouts reach 33,000 USD.<br>[Patchstack privacy policy](https://patchstack.com/privacy-policy/)|
 |[Raley Apps](https://www.raleyapps.com)|[Bugcrowd](https://bugcrowd.com/engagements/raleyapps)|<span title="Money">💰</span>|Atlassian Marketplace app vendor in Tallinn. Rewards of up to 1,500 USD on the roster.<br>[Atlassian Marketplace vendor address](https://marketplace.atlassian.com/vendors/1212475)|
 |[Stiltsoft](https://stiltsoft.com)|[Bugcrowd](https://bugcrowd.com/engagements/stiltsoft)|<span title="Money">💰</span>|Atlassian Marketplace app vendor in Tallinn. Rewards of up to 3,000 USD on the roster.<br>[Atlassian Marketplace vendor address](https://marketplace.atlassian.com/vendors/1216111)|
@@ -47,6 +48,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Bolt](https://bolt.eu)|[Policy](https://bolt.eu/en/security/public-vulnerability/)<br>[security.txt](https://bolt.eu/.well-known/security.txt)|-|-|
 |[Breeze](https://www.breeze.pm)|[Policy](https://www.breeze.pm/vulnerability-disclosure)|<span title="Hall of Fame">🏆</span>|Offers credit but no payment. Template OÜ in Tallinn runs the project management service.<br>[Breeze terms](https://www.breeze.pm/terms)|
 |[C9 Group](https://c9group.dev)|[Policy](https://c9group.dev/fi/security)<br>[security.txt](https://c9group.dev/.well-known/security.txt)|-|The reporting page identifies C9 Group OÜ in Tallinn as the operator.|
+|[Crowdin](https://crowdin.com)|[Policy](https://support.crowdin.com/vulnerability-policy/)<br>[security.txt](https://crowdin.com/.well-known/security.txt)|-|The policy says a private HackerOne program is being set up and tells researchers how to ask for access. The translation service is based in Tallinn.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/6488XL3LN2H5D28H6174)|
 |[Cryptee](https://crypt.ee)|[Policy](https://github.com/cryptee/web-client/blob/v3/security.md)<br>[security.txt](https://crypt.ee/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The policy offers safe harbour and a public acknowledgements page. The Estonian company Svartlab runs the service.<br>[Cryptee about page](https://crypt.ee/about)|
 |[eID Easy](https://www.eideasy.com)|[Policy](https://www.eideasy.com/legal/responsible-disclosure)|-|The policy promises no legal action when followed and offers no bounty. The registered company is based in Tallinn.<br>[eID Easy privacy policy](https://www.eideasy.com/legal/privacy-policy)|
 |[Eleving Group](https://www.mogo.ee) - [Mogo Estonia](https://www.mogo.ee)|[Policy](https://www.mogo.ee/en/responsible-vulnerability-disclosure)<br>[security.txt](https://www.mogo.ee/.well-known/security.txt)|-|The policy sets scope and request limits and offers no financial compensation. Primero Finance in Tallinn runs the site.<br>[Mogo Estonia company details](https://www.mogo.ee/en/contacts)|
@@ -63,6 +65,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Scoro](https://www.scoro.com)|[Policy](https://www.scoro.com/security/)|-|The program calls itself a VDP, not a bug bounty, and may give a token of appreciation. Scoro Software is registered in Tallinn. Its contact file expires on 2026-12-31.<br>[Scoro terms](https://www.scoro.com/terms-of-use/)|
 |[SEB Pank](https://www.seb.ee)|[Policy](https://www.seb.ee/en/vulnerability-reporting)|-|The Estonian bank accepts anonymous reports and pays no financial reward.<br>[SEB Pank contacts](https://www.seb.ee/en/contacts)|
 |[Skeleton Technologies](https://www.skeletontech.com)|[Policy](https://www.skeletontech.com/security/vulnerability-disclosure-policy)<br>[security.txt](https://www.skeletontech.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The policy covers products and public web services and names reporters in advisories if they wish. The company has offices in Tallinn and in Germany.<br>[Skeleton Technologies offices](https://www.skeletontech.com/contact)|
+|[Soldera](https://www.soldera.org)|[Policy](https://www.soldera.org/terms/vdp)<br>[security.txt](https://soldera.org/.well-known/security.txt)|-|No monetary rewards. Reports go to security@soldera.org. The energy certificate platform is run by Soldera OÜ.|
 |[Tehisabiline](https://tehisabiline.ee)|[Policy](https://tehisabiline.ee/avalikustamine/)|<span title="Hall of Fame">🏆</span>|The Estonian operator offers optional public credit.|
 |[Telia](https://www.telia.ee) - [Telia Eesti](https://www.telia.ee)|HackerOne<br>[security.txt](https://www.telia.ee/.well-known/security.txt)|-|The contact file sends reports to a HackerOne program named telia_eesti, whose page is not visible without signing in.<br>[Telia Eesti company details](https://www.telia.ee/ettevottest/uldinfo)|
 

@@ -1079,3 +1079,366 @@
   source: https://api.gleif.org/api/v1/lei-records/529900WOC79AX06POL23
   source_name: LEI register record
   comment: No rewards. The group's software company is based in Wolfsburg. Its contact file, which expires on 2029-01-30, gives sirt@cariad.technology.
+
+- name: Ada Health
+  url: https://ada.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://ada.com/security-vulnerability-disclosure-policy/
+  rewards: []
+  security_txt: https://ada.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/39120043RS8DQ56BHO08
+  source_name: LEI register record
+  comment: Rewards are not guaranteed. Reports go to security@ada.com. The health app company is based in Berlin.
+
+- name: BASF
+  url: https://www.basf.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.basf.com/global/en/legal/responsible-disclosure-statement
+  rewards: [hall-of-fame]
+  security_txt: https://basf.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900PM64WH8AF1E917
+  source_name: LEI register record
+  comment: The chemicals group is based in Ludwigshafen and thanks reporters by name on the page.
+
+- name: Billie
+  url: https://www.billie.io
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://docs.billie.io/page/billies-coordinated-vulnerability-disclosure-policy
+  rewards: [money]
+  security_txt: https://billie.io/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/8945001GNTGCADBMA528
+  source_name: LEI register record
+  comment: Rewards are at the company's discretion. Its contact file gives disclosure@billie.io and expires on 2026-12-31. The payment company is based in Berlin.
+
+- name: Checkly
+  url: https://www.checklyhq.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.checklyhq.com/security-response/
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/984500DA5HDF840BBC40
+  source_name: LEI register record
+  comment: Reports go to security@checklyhq.com. The monitoring company is based in Berlin.
+
+- name: Checkmk
+  url: https://checkmk.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://checkmk.com/vulnerability-disclosure-policy
+  rewards: []
+  security_txt: https://checkmk.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/9845006CB958B4AF3961
+  source_name: LEI register record
+  comment: No bounties until further notice, and replies are slow because of the number of reports. The monitoring software company is based in Munich.
+
+- name: deepset
+  url: https://www.deepset.ai
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.deepset.ai/disclosure
+  rewards: []
+  security_txt: https://deepset.ai/.well-known/security.txt
+  source: https://www.deepset.ai/imprint
+  source_name: deepset imprint
+  comment: No formal bug bounty. Reports go to security@deepset.ai. The maker of Haystack is based in Berlin.
+
+- name: G DATA
+  url: https://www.gdata-software.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.gdata-software.com/vulnerability-disclosure
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/5299001CAA46X68HYO37
+  source_name: LEI register record
+  comment: The antivirus maker is based in Bochum. Its contact file expired in 2022.
+
+- name: Ona
+  url: https://ona.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://ona.com/docs/ona/security/report
+  rewards: []
+  source: https://ona.com/legal/imprint
+  source_name: Ona imprint
+  comment: No bug bounty. Reports go to security@ona.com. Ona was called Gitpod and is run by Gitpod GmbH in Kiel.
+
+- name: GMX
+  url: https://www.gmx.net
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.gmx.net/
+  rewards: [money, hall-of-fame]
+  security_txt: https://gmx.net/.well-known/security.txt
+  source: https://www.gmx.net/impressum/
+  source_name: GMX imprint
+  comment: The reward depends on the effect on users. The email service is run by 1&1 Mail & Media GmbH.
+
+- name: WEB.DE
+  url: https://web.de
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.web.de/english.html
+  rewards: [hall-of-fame]
+  security_txt: https://web.de/.well-known/security.txt
+  source: https://bugbounty.web.de/english.html
+  source_name: WEB.DE bug bounty page
+  comment: The email service belongs to United Internet, like GMX.
+
+- name: Greenbone
+  url: https://www.greenbone.net
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.greenbone.net/en/security-response-team/
+  rewards: []
+  security_txt: https://greenbone.net/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/984500E15DC6E540S513
+  source_name: LEI register record
+  comment: The vulnerability scanner maker is based in Osnabrück. Its contact file gives security@greenbone.net and expires on 2027-01-01.
+
+- name: Domain-Offensive
+  url: https://www.do.de
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.do.de/bug-bounty/
+  rewards: [money]
+  security_txt: https://do.de/.well-known/security.txt
+  source: https://www.do.de/impressum/
+  source_name: Domain-Offensive imprint
+  comment: The reward depends on severity. The domain registrar is run by Greenmark IT GmbH.
+
+- name: Icinga
+  url: https://icinga.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://icinga.com/company/contact/security-issues/
+  rewards: []
+  security_txt: https://icinga.com/.well-known/security.txt
+  source: https://icinga.com/company/imprint
+  source_name: Icinga imprint
+  comment: No paid bug bounty. Reports go to security@icinga.com. The monitoring software company is registered in Nuremberg.
+
+- name: IDnow
+  url: https://www.idnow.io
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://idnow.io/vulnerability-disclosure-policy/
+  rewards: []
+  security_txt: https://idnow.io/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/391200MJALPOHNSRCM45
+  source_name: LEI register record
+  comment: Reports go to security@idnow.io. The identity verification company is based in Munich.
+
+- name: KDE
+  url: https://kde.org
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://kde.org/info/security/
+  rewards: []
+  security_txt: https://kde.org/.well-known/security.txt
+  source: https://ev.kde.org/contact/
+  source_name: KDE e.V. contact page
+  comment: No bug bounty. Reports go to security@kde.org. The association behind the free desktop software is registered in Germany.
+
+- name: Kirby
+  url: https://getkirby.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://getkirby.com/security
+  rewards: []
+  security_txt: https://getkirby.com/.well-known/security.txt
+  source: https://getkirby.com/contact
+  source_name: Kirby contact page
+  comment: Reports go to security@getkirby.com. The content management system is made by Content Folder GmbH & Co. KG.
+
+- name: IONOS
+  url: https://www.ionos.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.ionos.com/it-security
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/54930038KPLOYRDHV375
+  source_name: LEI register record
+  comment: Reports go to security@ionos.com. The web host is based in Montabaur. Its contact file expired in February 2026.
+
+- name: STRATO
+  url: https://www.strato.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.strato.de/it-security
+  rewards: []
+  security_txt: https://strato.de/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/391200NI7XX02EZ49K32
+  source_name: LEI register record
+  comment: Reports go to security@strato.de. The web host is based in Berlin.
+
+- name: N26
+  url: https://n26.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://n26.com/en-eu/bug-bounty-program
+  rewards: [money]
+  source: https://api.gleif.org/api/v1/lei-records/529900OB0TVCQ6XDEK96
+  source_name: LEI register record
+  comment: Cash rewards. The online bank is based in Berlin and takes reports at bugbounty@n26.com.
+
+- name: n8n
+  url: https://n8n.io
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://n8n.io/report-a-vulnerability/
+  rewards: []
+  security_txt: https://n8n.io/.well-known/security.txt
+  source: https://n8n.io/imprint/
+  source_name: n8n imprint
+  comment: The workflow automation company is registered in Berlin.
+
+- name: Paessler
+  url: https://www.paessler.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.paessler.com/trust-center
+  rewards: []
+  security_txt: https://paessler.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/8945008GPRC4AWI0EJ43
+  source_name: LEI register record
+  comment: Reports go to security@paessler.com. The maker of PRTG is based in Nuremberg.
+
+- name: Password Depot
+  url: https://www.password-depot.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.password-depot.de/en/resources/trust-center/vulnerability-disclosure-policy.htm
+  rewards: []
+  security_txt: https://password-depot.de/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/3912009KA3TZY47G4G86
+  source_name: LEI register record
+  comment: No bounties unless announced. The password manager is made by AceBIT GmbH in Darmstadt.
+
+- name: Pitch
+  url: https://pitch.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://pitch.com/security-disclosure-policy
+  rewards: []
+  security_txt: https://pitch.com/.well-known/security.txt
+  source: https://pitch.com/legal-notice
+  source_name: Pitch legal notice
+  comment: No paid bug bounty. Reports go to security@pitch.com. The presentation software company is registered in Berlin.
+
+- name: Raidboxes
+  url: https://raidboxes.io
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://raidboxes.io/vulnerability-disclosure-program/
+  rewards: [hall-of-fame]
+  source: https://raidboxes.io/legal/legal-notice/
+  source_name: Raidboxes imprint
+  comment: No money. Reports go to security@raidboxes.io. The WordPress host is based in Münster.
+
+- name: S-Communication Services
+  url: https://www.s-communication.de
+  platform: none
+  visibility: public
+  type: contact-only
+  program_url: https://www.s-communication.de/BugBounty.html
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/391200PNFCORNF5NP527
+  source_name: LEI register record
+  comment: The company runs communication services for the German savings banks from Berlin. Its bug bounty page gives bugbounty@s-communication.de.
+
+- name: Transloadit
+  url: https://transloadit.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://transloadit.com/security/
+  rewards: [hall-of-fame, swag]
+  source: https://transloadit.com/legal/imprint/
+  source_name: Transloadit imprint
+  comment: Swag for severe cases. The file processing service is based in Berlin.
+
+- name: urlscan
+  url: https://urlscan.io
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://urlscan.io/security/
+  rewards: [hall-of-fame]
+  security_txt: https://urlscan.io/.well-known/security.txt
+  source: https://urlscan.io/security/
+  source_name: urlscan security page
+  comment: Run by urlscan GmbH. The contact file gives security@urlscan.io.
+
+- name: XING
+  url: https://www.xing.com
+  platform: none
+  visibility: public
+  type: contact-only
+  program_url: https://www.xing.com/.well-known/rfc-2350.txt
+  rewards: []
+  security_txt: https://xing.com/.well-known/security.txt
+  source: https://www.xing.com/legalnotice
+  source_name: XING legal notice
+  comment: The security team takes reports at security-reports@xing.com. The careers network is registered in Hamburg.
+
+- name: Beckhoff
+  url: https://www.beckhoff.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://beckhoff.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/391200Q447PVKNMP5R36
+  source_name: LEI register record
+  comment: The automation company is based in Verl. Its contact file gives security@beckhoff.com and expires on 2027-02-02. The policy page blocks automated reading.
+
+- name: flatexDEGIRO
+  url: https://www.flatexdegiro.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.flatexdegiro.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900IRBZTADXJB6757
+  source_name: LEI register record
+  comment: The online broker is based in Frankfurt. Its contact file gives vulnerability@flatexdegiro.com. The policy page blocks automated reading.
+
+- name: Volkswagen Group
+  url: https://www.volkswagen-group.com
+  unit: Audi
+  unit_url: https://www.audi.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.audi.com/en/legal/cyber-security-audi-vulnerability-reporting-policy.html
+  rewards: []
+  source: https://www.audi.com/en/legal/cyber-security-audi-vulnerability-reporting-policy.html
+  source_name: Audi reporting policy
+  comment: Audi takes reports about its cars, websites and apps at vulnerability@audi.de, in German or English.
