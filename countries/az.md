@@ -1,6 +1,8 @@
-# 🇦🇿 Azerbaijan
+# 🇦🇿 Bug bounty and vulnerability disclosure programs in Azerbaijan
 
-[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
+[← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
+
+Where to report a security vulnerability to organizations based in Azerbaijan: 2 bug bounties, 3 disclosure policies and 21 security contacts, each with a link to its source.
 
 **28 named entries** · 26 active · 0 uncertain · 1 paused · 1 closed
 
@@ -27,8 +29,8 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
-|[Azercosmos](https://azercosmos.az)|[Policy](https://azercosmos.az/.well-known/security-policy.txt)<br>[security.txt](https://azercosmos.az/.well-known/security.txt)|–|The published vulnerability disclosure policy gives security@azercosmos.az and offers acknowledgement within three business days. The privacy policy identifies the Space Agency of the Republic of Azerbaijan in Baku.<br>[Azercosmos privacy policy with Baku registration](https://azercosmos.az/en/privacy-policy)|
-|[Azərlotereya](https://www.azerlotereya.com)|[Policy](https://www.azerlotereya.com/mesuliyetli-aciqlama)|–|The responsible disclosure policy invites reports to info@azerlotereya.com. The participation agreement identifies Azərlotereya ASC in Baku.<br>[Participation agreement with Baku address](https://www.azerlotereya.com/ishtirak-muqavilesi)|
+|[Azercosmos](https://azercosmos.az)|[Policy](https://azercosmos.az/.well-known/security-policy.txt)<br>[security.txt](https://azercosmos.az/.well-known/security.txt)|-|The published vulnerability disclosure policy gives security@azercosmos.az and offers acknowledgement within three business days. The privacy policy identifies the Space Agency of the Republic of Azerbaijan in Baku.<br>[Azercosmos privacy policy with Baku registration](https://azercosmos.az/en/privacy-policy)|
+|[Azərlotereya](https://www.azerlotereya.com)|[Policy](https://www.azerlotereya.com/mesuliyetli-aciqlama)|-|The responsible disclosure policy invites reports to info@azerlotereya.com. The participation agreement identifies Azərlotereya ASC in Baku.<br>[Participation agreement with Baku address](https://www.azerlotereya.com/ishtirak-muqavilesi)|
 |[CyberStar](https://cyberstar.az)|[Policy](https://cyberstar.az/en/security-txt)|<span title="Hall of Fame">🏆</span>|The Baku operator offers optional public credit for confirmed reports.|
 
 ## Contact only

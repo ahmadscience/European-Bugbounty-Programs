@@ -1,6 +1,8 @@
-# 🇬🇪 Georgia
+# 🇬🇪 Bug bounty and vulnerability disclosure programs in Georgia
 
-[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
+[← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
+
+Where to report a security vulnerability to organizations based in Georgia: 9 disclosure policies and 4 security contacts, each with a link to its source.
 
 **14 named entries** · 13 active · 1 uncertain · 0 paused
 
@@ -16,16 +18,16 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
-|[Bitsec](https://bitsec.ge)|[Policy](https://bitsec.ge/responsible-disclosure)|–|The responsible disclosure page accepts vulnerability reports.<br>[Bitsec contact page](https://bitsec.ge/contact)|
+|[Bitsec](https://bitsec.ge)|[Policy](https://bitsec.ge/responsible-disclosure)|-|The responsible disclosure page accepts vulnerability reports.<br>[Bitsec contact page](https://bitsec.ge/contact)|
 |[Craftwebstudio](https://craftwebstudio.ge)|[Policy](https://craftwebstudio.ge/en/security-policy)<br>[security.txt](https://craftwebstudio.ge/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The policy offers public credit. The contact file publishes info@craftwebstudio.ge and expires on 2027-05-01.<br>[Craftwebstudio privacy policy](https://craftwebstudio.ge/en/privacy)|
-|[GeoCasting](https://geocasting.ge)|[Policy](https://geocasting.ge/en/legal/security)|–|The Georgian casting service publishes an email reporting contact and coordinated disclosure instructions.<br>[GeoCasting operator and terms](https://geocasting.ge/en/legal/terms)|
-|[PayProbe](https://www.payprobe.io)|[Policy](https://www.payprobe.io/security)<br>[security.txt](https://payprobe.io/.well-known/security.txt)|–|The company identifies Tbilisi as its headquarters.|
-|[ProAuto](https://proauto.ge)|[Policy](https://proauto.ge/en/security)|–|The security policy identifies the Tbilisi address and publishes an email reporting route.|
-|[TBC Insurance](https://tbcinsurance.ge)|[Policy](https://tbcinsurance.ge/static/file/202412185307-responsible-disclosure-policy.pdf#page=1)|–|–|
-|[Verify.ge](https://verify.ge)|[Policy](https://verify.ge/en/security)|–|The security page accepts vulnerability reports.<br>[Verify.ge terms](https://verify.ge/en/terms)|
-|[Wox Studio](https://wox.ge)|[Policy](https://wox.ge/en/security)<br>[security.txt](https://wox.ge/.well-known/security.txt)|–|The policy identifies Wox Studio LLC and accepts reports. The contact file expires on 2027-08-01.|
-|[ZeroLink Studio](https://www.zerolink.ge)|[Policy](https://www.zerolink.ge/security)|–|The security page accepts vulnerability reports.<br>[ZeroLink Studio terms](https://www.zerolink.ge/terms)|
-|[Diallo](https://diallo.ge) <span title="Uncertain status">⚠️</span>|[Policy](https://diallo.ge/en/legal/security)|–|The security section accepts reports at envmotion@gmail.com and names Individual Entrepreneur Aleksandra Ilina in Georgia. Direct automated requests time out, while the page loads in a browser.<br>[Diallo legal terms](https://diallo.ge/en/legal/terms)|
+|[GeoCasting](https://geocasting.ge)|[Policy](https://geocasting.ge/en/legal/security)|-|The Georgian casting service publishes an email reporting contact and coordinated disclosure instructions.<br>[GeoCasting operator and terms](https://geocasting.ge/en/legal/terms)|
+|[PayProbe](https://www.payprobe.io)|[Policy](https://www.payprobe.io/security)<br>[security.txt](https://payprobe.io/.well-known/security.txt)|-|The company identifies Tbilisi as its headquarters.|
+|[ProAuto](https://proauto.ge)|[Policy](https://proauto.ge/en/security)|-|The security policy identifies the Tbilisi address and publishes an email reporting route.|
+|[TBC Insurance](https://tbcinsurance.ge)|[Policy](https://tbcinsurance.ge/static/file/202412185307-responsible-disclosure-policy.pdf#page=1)|-|-|
+|[Verify.ge](https://verify.ge)|[Policy](https://verify.ge/en/security)|-|The security page accepts vulnerability reports.<br>[Verify.ge terms](https://verify.ge/en/terms)|
+|[Wox Studio](https://wox.ge)|[Policy](https://wox.ge/en/security)<br>[security.txt](https://wox.ge/.well-known/security.txt)|-|The policy identifies Wox Studio LLC and accepts reports. The contact file expires on 2027-08-01.|
+|[ZeroLink Studio](https://www.zerolink.ge)|[Policy](https://www.zerolink.ge/security)|-|The security page accepts vulnerability reports.<br>[ZeroLink Studio terms](https://www.zerolink.ge/terms)|
+|[Diallo](https://diallo.ge) <span title="Uncertain status">⚠️</span>|[Policy](https://diallo.ge/en/legal/security)|-|The security section accepts reports at envmotion@gmail.com and names Individual Entrepreneur Aleksandra Ilina in Georgia. Direct automated requests time out, while the page loads in a browser.<br>[Diallo legal terms](https://diallo.ge/en/legal/terms)|
 
 ## Contact only
 

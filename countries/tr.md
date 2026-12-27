@@ -1,6 +1,8 @@
-# 🇹🇷 Türkiye
+# 🇹🇷 Bug bounty and vulnerability disclosure programs in Türkiye
 
-[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
+[← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
+
+Where to report a security vulnerability to organizations based in Türkiye: 1 bug bounty, 6 disclosure policies and 3 security contacts, each with a link to its source.
 
 **12 named entries** · 10 active · 2 uncertain · 0 paused
 
@@ -24,7 +26,7 @@ Participation requires an invitation from the organization or the platform.
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
-|[NeoCore](https://www.neo-core.com.tr) <span title="Uncertain status">⚠️</span>|–|<span title="Hall of Fame">🏆</span> ?|The indexed policy says the program became invitation-only on 2026-11-25. The direct check returned 404.<br>[Source](https://www.neo-core.com.tr/bounty/)|
+|[NeoCore](https://www.neo-core.com.tr) <span title="Uncertain status">⚠️</span>|-|<span title="Hall of Fame">🏆</span> ?|The indexed policy says the program became invitation-only on 2026-11-25. The direct check returned 404.<br>[Source](https://www.neo-core.com.tr/bounty/)|
 
 ## Disclosure policies
 
@@ -32,13 +34,13 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
-|[DiesWeb](https://diesweb.com.tr)|[Policy](https://diesweb.com.tr/sorumlu-aciklama-politikasi)|–|The Turkish policy publishes a reporting contact. The legal notice identifies the operator in Adana.|
-|[Mühlet](https://muhlet.com.tr)|[Policy](https://muhlet.com.tr/security/policy)|–|–|
-|[PONA Teknoloji](https://www.pona.com.tr)|[Policy](https://www.pona.com.tr/en/psirt/)|–|The product security team publishes coordinated disclosure instructions.|
+|[DiesWeb](https://diesweb.com.tr)|[Policy](https://diesweb.com.tr/sorumlu-aciklama-politikasi)|-|The Turkish policy publishes a reporting contact. The legal notice identifies the operator in Adana.|
+|[Mühlet](https://muhlet.com.tr)|[Policy](https://muhlet.com.tr/security/policy)|-|-|
+|[PONA Teknoloji](https://www.pona.com.tr)|[Policy](https://www.pona.com.tr/en/psirt/)|-|The product security team publishes coordinated disclosure instructions.|
 |[Puki](https://www.puki.com.tr)|[Policy](https://www.puki.com.tr/guvenlik)<br>[security.txt](https://www.puki.com.tr/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|Puki Yazılım Teknoloji A.Ş. in Bursa pays no bug bounty; valid reporters are named publicly with consent.|
 |[Şahinler Tercüme](https://sahinlertercume.com.tr)|[Policy](https://sahinlertercume.com.tr/guvenlik)|<span title="Hall of Fame">🏆</span>|The Istanbul business publishes a direct disclosure channel and offers optional public thanks.<br>[Şahinler Tercüme imprint](https://sahinlertercume.com.tr/de/impressum)|
 |[TegmenSoft](https://www.tegmensoft.com.tr)|[Policy](https://www.tegmensoft.com.tr/en/responsible-disclosure)<br>[security.txt](https://www.tegmensoft.com.tr/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The Istanbul company credits reporters by name after a fix; reports go to contact@tegmensoft.com.tr.|
-|[Ticked](https://ticked.com.tr) <span title="Uncertain status">⚠️</span>|[Policy](https://ticked.com.tr/guvenlik)|–|The domain redirected to another company's site, x99 Creative, and the policy returned HTTP 404 on 2026-12-25. The Ankara software provider published responsible disclosure instructions there before.<br>[Ticked company information](https://ticked.com.tr/sirket-bilgileri)|
+|[Ticked](https://ticked.com.tr) <span title="Uncertain status">⚠️</span>|[Policy](https://ticked.com.tr/guvenlik)|-|The domain redirected to another company's site, x99 Creative, and the policy returned HTTP 404 on 2026-12-25. The Ankara software provider published responsible disclosure instructions there before.<br>[Ticked company information](https://ticked.com.tr/sirket-bilgileri)|
 
 ## Contact only
 

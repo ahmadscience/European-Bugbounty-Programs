@@ -1,6 +1,8 @@
-# 🇮🇸 Iceland
+# 🇮🇸 Bug bounty and vulnerability disclosure programs in Iceland
 
-[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
+[← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
+
+Where to report a security vulnerability to organizations based in Iceland: 1 bug bounty, 8 disclosure policies and 4 security contacts, each with a link to its source.
 
 **13 named entries** · 13 active · 0 uncertain · 0 paused
 
@@ -24,14 +26,14 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
-|[Atlas Cloud](https://atlascloud.is)|[Policy](https://vdp.defendiceland.is/disclosure-policy/atlas)|–|The Atlas Trust Center links this disclosure policy, which accepts reports through the Defend Iceland platform. The privacy policy identifies Atlas Cloud ehf. in Reykjavík.<br>[Privacy policy with Reykjavik company details](https://atlascloud.is/en/privacy)|
-|[Defend Iceland](https://defendiceland.is)|[Policy](https://defendiceland.is/en/disclosure-policy/)<br>[security.txt](https://defendiceland.is/.well-known/security.txt)|–|Public disclosure channel operated by Defend Iceland.|
-|[Fenris Creations](https://fenris.com)|[Policy](https://vdp.fenris.com/)<br>[security.txt](https://www.eveonline.com/.well-known/security.txt)|–|The operator's site links its vulnerability disclosure policy, and its EVE Online contact file points to the same policy. The studio is headquartered in Reykjavík.<br>[Fenris Creations FAQ](https://fenris.com/faq)|
-|[Heilbrigðisstofnun Suðurlands](https://hsu.is)|[Policy](https://vdp.defendiceland.is/disclosure-policy/heilbrigdisstofnun-sudurlands)|–|The institution's page links a vulnerability disclosure policy on the Defend Iceland platform. The Healthcare Institution of South Iceland is based in Selfoss.<br>[About HSU on island.is](https://island.is/en/o/hsu/about-hsu)|
+|[Atlas Cloud](https://atlascloud.is)|[Policy](https://vdp.defendiceland.is/disclosure-policy/atlas)|-|The Atlas Trust Center links this disclosure policy, which accepts reports through the Defend Iceland platform. The privacy policy identifies Atlas Cloud ehf. in Reykjavík.<br>[Privacy policy with Reykjavik company details](https://atlascloud.is/en/privacy)|
+|[Defend Iceland](https://defendiceland.is)|[Policy](https://defendiceland.is/en/disclosure-policy/)<br>[security.txt](https://defendiceland.is/.well-known/security.txt)|-|Public disclosure channel operated by Defend Iceland.|
+|[Fenris Creations](https://fenris.com)|[Policy](https://vdp.fenris.com/)<br>[security.txt](https://www.eveonline.com/.well-known/security.txt)|-|The operator's site links its vulnerability disclosure policy, and its EVE Online contact file points to the same policy. The studio is headquartered in Reykjavík.<br>[Fenris Creations FAQ](https://fenris.com/faq)|
+|[Heilbrigðisstofnun Suðurlands](https://hsu.is)|[Policy](https://vdp.defendiceland.is/disclosure-policy/heilbrigdisstofnun-sudurlands)|-|The institution's page links a vulnerability disclosure policy on the Defend Iceland platform. The Healthcare Institution of South Iceland is based in Selfoss.<br>[About HSU on island.is](https://island.is/en/o/hsu/about-hsu)|
 |[indó sparisjóður](https://indo.is)|[Policy](https://indo.is/en/documents/responsible-disclosure)|<span title="Hall of Fame">🏆</span> <span title="Swag">👕</span>|The responsible disclosure policy gives pwned@indo.is and offers a place in the hall of fame plus merchandise by severity. The savings bank is based in Reykjavík.<br>[indó website with Reykjavík registration](https://indo.is/)|
-|[Innnes](https://innnes.is)|[Policy](https://vdp.hackpod.com/is/disclosure-policy/innnes)|–|The company's policy page links its vulnerability disclosure policy on the Hackpod VDP platform. The terms identify Innnes ehf. in Reykjavík.<br>[Innnes terms with Reykjavik registration](https://innnes.is/skilmalar)|
+|[Innnes](https://innnes.is)|[Policy](https://vdp.hackpod.com/is/disclosure-policy/innnes)|-|The company's policy page links its vulnerability disclosure policy on the Hackpod VDP platform. The terms identify Innnes ehf. in Reykjavík.<br>[Innnes terms with Reykjavik registration](https://innnes.is/skilmalar)|
 |[ISNIC](https://www.isnic.is)|[Policy](https://www.isnic.is/en/about/disclosure)|<span title="Hall of Fame">🏆</span>|The Icelandic domain registry offers optional public acknowledgement.|
-|[Prod](https://prod.is)|[Policy](https://prod.is/oryggi)<br>[security.txt](https://prod.is/.well-known/security.txt)|–|The security page invites vulnerability reports to hjalp@prod.is and gives a two-business-day acknowledgement. The company is based in Reykjavík.<br>[Prod company information](https://prod.is/)|
+|[Prod](https://prod.is)|[Policy](https://prod.is/oryggi)<br>[security.txt](https://prod.is/.well-known/security.txt)|-|The security page invites vulnerability reports to hjalp@prod.is and gives a two-business-day acknowledgement. The company is based in Reykjavík.<br>[Prod company information](https://prod.is/)|
 
 ## Contact only
 

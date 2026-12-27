@@ -1,6 +1,8 @@
-# 🇲🇪 Montenegro
+# 🇲🇪 Bug bounty and vulnerability disclosure programs in Montenegro
 
-[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
+[← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
+
+Where to report a security vulnerability to organizations based in Montenegro: 1 disclosure policy and 7 security contacts, each with a link to its source.
 
 **9 named entries** · 8 active · 1 uncertain · 0 paused
 
@@ -16,7 +18,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
-|[ABIIS](https://abiis.me)|[Policy](https://abiis.me/en/povjerenje-i-bezbjednost)<br>[security.txt](https://abiis.me/.well-known/security.txt)|–|The Cybersecurity Association of Montenegro accepts vulnerability reports concerning its own website.|
+|[ABIIS](https://abiis.me)|[Policy](https://abiis.me/en/povjerenje-i-bezbjednost)<br>[security.txt](https://abiis.me/.well-known/security.txt)|-|The Cybersecurity Association of Montenegro accepts vulnerability reports concerning its own website.|
 
 ## Contact only
 

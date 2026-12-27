@@ -1,6 +1,8 @@
-# 🇪🇺 European Union institutions
+# 🇪🇺 Bug bounty and vulnerability disclosure programs of European Union institutions
 
-[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
+[← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
+
+Where to report a security vulnerability to European Union institutions and agencies: 4 disclosure policies, each with a link to its source.
 
 **8 named entries** · 4 active · 1 uncertain · 0 paused · 3 closed
 
@@ -27,8 +29,8 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
 |[CERT-EU](https://cert.europa.eu)|[Policy](https://cert.europa.eu/coordinated-vulnerability-disclosure-policy)<br>[security.txt](https://cert.europa.eu/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|Cybersecurity service for all EU institutions, bodies and agencies; accepts reports about Union entities and coordinates disclosure with vendors.|
-|[European Central Bank](https://www.ecb.europa.eu)|[Policy](https://www.ecb.europa.eu/services/using-our-site/responsible-disclosure/html/index.en.html)<br>[security.txt](https://www.ecb.europa.eu/.well-known/security.txt)|–|Also covers the ESRB and ECB Banking Supervision websites. No reward programme is currently run.|
-|[European Commission](https://commission.europa.eu)|[Policy](https://commission.europa.eu/legal-notice/vulnerability-disclosure-policy_en)|–|Covers ec.europa.eu, commission.europa.eu, ASN 42848 and software published by the Commission. Reporters may be named when an issue is disclosed.|
+|[European Central Bank](https://www.ecb.europa.eu)|[Policy](https://www.ecb.europa.eu/services/using-our-site/responsible-disclosure/html/index.en.html)<br>[security.txt](https://www.ecb.europa.eu/.well-known/security.txt)|-|Also covers the ESRB and ECB Banking Supervision websites. No reward programme is currently run.|
+|[European Commission](https://commission.europa.eu)|[Policy](https://commission.europa.eu/legal-notice/vulnerability-disclosure-policy_en)|-|Covers ec.europa.eu, commission.europa.eu, ASN 42848 and software published by the Commission. Reporters may be named when an issue is disclosed.|
 |[European Union Agency for Cybersecurity](https://www.enisa.europa.eu)|[Policy](https://www.enisa.europa.eu/responsible-disclosure-policy)<br>[security.txt](https://www.enisa.europa.eu/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|ENISA. It also runs the EU Vulnerability Database and is a CVE root and CNA for the EU CSIRTs network.|
 
 ## Contact only
@@ -37,7 +39,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 
 |Organization|Reporting|Notes and source|
 |---|---|---|
-|[European External Action Service](https://www.eeas.europa.eu) <span title="Uncertain status">⚠️</span>|–|The security.txt expired in April 2026.<br>[Expired security.txt](https://www.eeas.europa.eu/.well-known/security.txt)|
+|[European External Action Service](https://www.eeas.europa.eu) <span title="Uncertain status">⚠️</span>|-|The security.txt expired in April 2026.<br>[Expired security.txt](https://www.eeas.europa.eu/.well-known/security.txt)|
 
 ## Hall of Fame
 

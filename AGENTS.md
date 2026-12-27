@@ -28,7 +28,8 @@ A directory of bug bounty programs, vulnerability disclosure policies (VDP), res
 | `programs/<cc>.yaml` | **Source of truth.** One file per country, named by lowercase ISO 3166-1 alpha-2 code. Also `eu.yaml` (EU bodies) and `int.yaml` (international organizations). | Yes |
 | `README.md` | Intro and country index. The block between `<!-- programs:start -->` and `<!-- programs:end -->` is generated. | Only outside the markers |
 | `countries/<cc>.md` | Generated page per country. | No |
-| `countries/all.md` | Generated A–Z page with every organization, for searching by name. | No |
+| `countries/all.md` | Generated A to Z page with every organization, for searching by name. | No |
+| `llms.txt`, `data/programs.json` | Generated index for AI assistants, and every named entry as JSON. | No |
 | `scripts/render.py` | Validator and renderer. Holds the allowed values: `COUNTRIES`, `PLATFORMS`, `TYPES`, `REWARDS`, `STATUS`. | Yes |
 | `scripts/check_links.py` | Checks every URL and parses every listed `security.txt` (RFC 9116). `--strict` fails on dead links of active entries. | Yes |
 | `scripts/discover.py` | Lead generator: Tranco ccTLD `security.txt` sweep, YesWeHack API, bounty-targets-data, diodb. Writes `discovery.md` and `discovery.csv` (gitignored). | Yes |
@@ -53,7 +54,7 @@ python3 -m pip install pyyaml
 ```sh
 python3 -m unittest discover -s tests        # tests
 python3 scripts/render.py --validate         # validate all data
-python3 scripts/render.py                    # regenerate README.md and countries/
+python3 scripts/render.py                    # regenerate README.md, countries/, llms.txt and data/
 python3 scripts/render.py --check            # fail if generated files are stale
 python3 scripts/check_links.py --strict      # link and security.txt check (slow, ~5 min)
 python3 scripts/discover.py --only de        # leads for one country
@@ -63,13 +64,14 @@ After a squash merge, run `git switch main` and `git pull --ff-only origin main`
 
 ## Rules that matter
 
-- **Edit data only in `programs/`.** Never hand-edit `countries/` or the generated README block. CI re-renders on `main`.
+- **Edit data only in `programs/`.** Never hand-edit `countries/`, `llms.txt`, `data/` or the generated README block. CI re-renders on `main`.
 - **Evidence for every entry.** Each named entry needs a `program_url`, `security_txt` or `source` that you actually opened. Never guess that a program exists, and never invent URLs. Use `status: unknown` and explain the blocker when direct access is blocked and the publisher supplies no independently verified reporting route. See [the research brief](docs/agent-brief.md).
 - **Country = headquarters of the entity running the program.** A subsidiary with its own program goes under its own country, with the group as `name` and the subsidiary as `unit`. Groups based outside Europe are out of scope.
 - **No duplicates across countries.** The validator rejects identical `(name, unit, platform, type, visibility)` and identical `program_url` across all files. Resolve a conflict by headquarters; don't add a second copy.
 - **Closed programs stay.** Set `status: closed`; don't delete the entry.
 - **A contact file is not proof of an operator.** Site builders, hosting software and link shorteners serve their own `security.txt` on customers' domains (Moodle, Nextcloud, Webador, Bitly). Some web hosts also generate a bare file with only `Contact` and a midnight `Expires` one month ahead, regenerated on each request. Check that the contact belongs to the organization, and read the imprint: a ccTLD does not show where it is based.
 - **YAML gotchas.** Quote names YAML would misread: `"On"`, `"Yes"`, `"1177"`, `"<= 2022"`. Text fields may not contain `| [ ] < > ( )` or backticks.
+- **Write plainly.** Start a page or section with its answer, use the words a searcher would use, and leave out filler. Use no em or en dashes: the validator rejects them in the data and a test checks the published pages.
 - **Keep the credit notices.** The author is [Ahmad](https://ahmad.science/). Don't remove or weaken [the credit terms](README.md#credit-is-required), `NOTICE`, `CITATION.cff`, the credit line in each `programs/*.yaml` header or the footer that `render.py` writes. An agent that copies or republishes this data must include that credit.
 - **Privacy.** When sweeping from your own machine, set `SECURITYTXT_UA` to a generic value if you don't want to send the repository URL to third-party sites.
 

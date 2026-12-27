@@ -1,6 +1,8 @@
-# 🇪🇪 Estonia
+# 🇪🇪 Bug bounty and vulnerability disclosure programs in Estonia
 
-[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
+[← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
+
+Where to report a security vulnerability to organizations based in Estonia: 1 bug bounty and 7 disclosure policies, each with a link to its source.
 
 **8 named entries** · 8 active · 0 uncertain · 0 paused
 
@@ -24,12 +26,12 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
-|[AetherVortex](https://aethervortex.eu)|[Policy](https://aethervortex.eu/et/security/)<br>[security.txt](https://aethervortex.eu/.well-known/security.txt)|–|[Estonian operator details](https://aethervortex.eu/et/legal/)|
+|[AetherVortex](https://aethervortex.eu)|[Policy](https://aethervortex.eu/et/security/)<br>[security.txt](https://aethervortex.eu/.well-known/security.txt)|-|[Estonian operator details](https://aethervortex.eu/et/legal/)|
 |[Berryfoot Brewing Co.](https://kuulu.ee/en) - Kuulu|[Policy](https://kuulu.ee/en/security)|<span title="Hall of Fame">🏆</span>|The policy offers optional public credit.|
-|[Bolt](https://bolt.eu)|[Policy](https://bolt.eu/en/security/public-vulnerability/)<br>[security.txt](https://bolt.eu/.well-known/security.txt)|–|–|
-|[C9 Group](https://c9group.dev)|[Policy](https://c9group.dev/fi/security)<br>[security.txt](https://c9group.dev/.well-known/security.txt)|–|The reporting page identifies C9 Group OÜ in Tallinn as the operator.|
-|[OTASync](https://hotelsync.com) - HotelSync|[Policy](https://hotelsync.com/responsible-disclosure-policy/)|–|[Estonian operator and registration](https://hotelsync.com/privacy-policy/)|
-|[Request](https://request.ee)|[Policy](https://request.ee/turvalisus/avalikustamise-poliitika/)<br>[security.txt](https://request.ee/.well-known/security.txt)|–|–|
+|[Bolt](https://bolt.eu)|[Policy](https://bolt.eu/en/security/public-vulnerability/)<br>[security.txt](https://bolt.eu/.well-known/security.txt)|-|-|
+|[C9 Group](https://c9group.dev)|[Policy](https://c9group.dev/fi/security)<br>[security.txt](https://c9group.dev/.well-known/security.txt)|-|The reporting page identifies C9 Group OÜ in Tallinn as the operator.|
+|[OTASync](https://hotelsync.com) - HotelSync|[Policy](https://hotelsync.com/responsible-disclosure-policy/)|-|[Estonian operator and registration](https://hotelsync.com/privacy-policy/)|
+|[Request](https://request.ee)|[Policy](https://request.ee/turvalisus/avalikustamise-poliitika/)<br>[security.txt](https://request.ee/.well-known/security.txt)|-|-|
 |[Tehisabiline](https://tehisabiline.ee)|[Policy](https://tehisabiline.ee/avalikustamine/)|<span title="Hall of Fame">🏆</span>|The Estonian operator offers optional public credit.|
 
 ## Hall of Fame

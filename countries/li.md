@@ -1,6 +1,8 @@
-# 🇱🇮 Liechtenstein
+# 🇱🇮 Bug bounty and vulnerability disclosure programs in Liechtenstein
 
-[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
+[← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
+
+Where to report a security vulnerability to organizations based in Liechtenstein: 3 bug bounties, 2 disclosure policies and 3 security contacts, each with a link to its source.
 
 **10 named entries** · 8 active · 2 uncertain · 0 paused
 
@@ -33,10 +35,10 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
-|[Liechtenstein National Administration](https://www.llv.li)|[Policy](https://www.llv.li/de/landesverwaltung/amt-fuer-informatik/wissenswertes/vulnerability-disclosure-policy-vdp-)<br>[security.txt](https://www.llv.li/.well-known/security.txt)|–|–|
-|[Liechtensteinische Landesbank](https://www.llb.li) - Vulnerability Disclosure Program|[Policy](https://app.gobugfree.com/public/engagements/llb/llb-vdp)|–|GObugfree hosts this public coordinated disclosure programme. It offers recognition on the platform and no monetary rewards.<br>[LLB imprint](https://llb.li/de/impressum)|
+|[Liechtenstein National Administration](https://www.llv.li)|[Policy](https://www.llv.li/de/landesverwaltung/amt-fuer-informatik/wissenswertes/vulnerability-disclosure-policy-vdp-)<br>[security.txt](https://www.llv.li/.well-known/security.txt)|-|-|
+|[Liechtensteinische Landesbank](https://www.llb.li) - Vulnerability Disclosure Program|[Policy](https://app.gobugfree.com/public/engagements/llb/llb-vdp)|-|GObugfree hosts this public coordinated disclosure programme. It offers recognition on the platform and no monetary rewards.<br>[LLB imprint](https://llb.li/de/impressum)|
 |[Floin](https://floin.com) <span title="Uncertain status">⚠️</span>|[Policy](https://floin.com/vulnerability-disclosure-policy)|<span title="Hall of Fame">🏆</span> ?|The policy accepts reports at security@floin.com and offers public credit. Plain automated requests return HTTP 403, and the site banner reports an October 2026 cyberattack with the platform offline.<br>[Floin imprint](https://floin.com/imprint)|
-|[Hilti](https://www.hilti.group) <span title="Uncertain status">⚠️</span>|[Policy](https://help.ontrack3.hilti.com/hc/en-us/articles/41729256645393-Product-Cybersecurity)|–|The product cybersecurity article publishes product-cybersecurity@hilti.com and links the policy PDF. Direct automated requests return HTTP 403, while the article and PDF load in a browser.<br>[Hilti headquarters contact page](https://www.hilti.group/content/hilti/CP/XX/en/non-transactional/light-and-contact-pages/headquarters.html)|
+|[Hilti](https://www.hilti.group) <span title="Uncertain status">⚠️</span>|[Policy](https://help.ontrack3.hilti.com/hc/en-us/articles/41729256645393-Product-Cybersecurity)|-|The product cybersecurity article publishes product-cybersecurity@hilti.com and links the policy PDF. Direct automated requests return HTTP 403, while the article and PDF load in a browser.<br>[Hilti headquarters contact page](https://www.hilti.group/content/hilti/CP/XX/en/non-transactional/light-and-contact-pages/headquarters.html)|
 
 ## Contact only
 

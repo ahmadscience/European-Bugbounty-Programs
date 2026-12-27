@@ -1,6 +1,8 @@
-# 🇲🇩 Moldova
+# 🇲🇩 Bug bounty and vulnerability disclosure programs in Moldova
 
-[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
+[← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
+
+Where to report a security vulnerability to organizations based in Moldova: 5 disclosure policies and 4 security contacts, each with a link to its source.
 
 **10 named entries** · 9 active · 1 uncertain · 0 paused
 
@@ -17,11 +19,11 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
 |[ASSI](https://assi.md)|[Policy](https://assi.md/en/legal/disclosure/)|<span title="Hall of Fame">🏆</span>|The Association of Students in Information Security at the Technical University of Moldova accepts reports at contact@assi.md and offers credit after a fix.<br>[ASSI contact page](https://assi.md/en/contact/)|
-|[Miso Tech](https://aiavocat.md) - AIavocat.md|[Policy](https://aiavocat.md/politica-de-securitate/)|–|The Moldovan service publishes instructions for confidential vulnerability reports.<br>[AIavocat.md operator information](https://aiavocat.md/despre-noi/)|
-|[Moldtelecom](https://www.moldtelecom.md)|[Policy](https://www.moldtelecom.md/ro/infractiune/)|–|The reporting page invites vulnerability and security incident reports and gives soc@moldtelecom.md. The register entry places SA Moldtelecom in Chișinău.<br>[Moldtelecom company register entry](https://app.gov.md/companies/moldtelecom/)|
-|[Scio](https://scio.md)|[Policy](https://scio.md/security)|–|–|
-|[Web Direct](https://webdirect.md)|[Policy](https://webdirect.md/en/responsible-disclosure)<br>[security.txt](https://webdirect.md/.well-known/security.txt)|–|The terms identify Web Direct SRL in Chișinău as the operator.|
-|[SEBO Credit](https://www.sebo.md) <span title="Uncertain status">⚠️</span>|[Policy](https://www.sebo.md/pagina/raporteaza-o-vulnerabilitate)|–|SEBO's indexed policy describes email submission. Automated requests returned HTTP 403.|
+|[Miso Tech](https://aiavocat.md) - AIavocat.md|[Policy](https://aiavocat.md/politica-de-securitate/)|-|The Moldovan service publishes instructions for confidential vulnerability reports.<br>[AIavocat.md operator information](https://aiavocat.md/despre-noi/)|
+|[Moldtelecom](https://www.moldtelecom.md)|[Policy](https://www.moldtelecom.md/ro/infractiune/)|-|The reporting page invites vulnerability and security incident reports and gives soc@moldtelecom.md. The register entry places SA Moldtelecom in Chișinău.<br>[Moldtelecom company register entry](https://app.gov.md/companies/moldtelecom/)|
+|[Scio](https://scio.md)|[Policy](https://scio.md/security)|-|-|
+|[Web Direct](https://webdirect.md)|[Policy](https://webdirect.md/en/responsible-disclosure)<br>[security.txt](https://webdirect.md/.well-known/security.txt)|-|The terms identify Web Direct SRL in Chișinău as the operator.|
+|[SEBO Credit](https://www.sebo.md) <span title="Uncertain status">⚠️</span>|[Policy](https://www.sebo.md/pagina/raporteaza-o-vulnerabilitate)|-|SEBO's indexed policy describes email submission. Automated requests returned HTTP 403.|
 
 ## Contact only
 

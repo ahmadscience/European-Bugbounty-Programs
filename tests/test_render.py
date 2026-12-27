@@ -1,3 +1,5 @@
+import json
+import subprocess
 import unittest
 from pathlib import Path
 
@@ -16,7 +18,7 @@ class DirectoryTests(unittest.TestCase):
                 dict(self.entry, name="Paused", status="paused", program_url="https://b.org"),
                 dict(self.entry, name="Former", status="closed", program_url="https://c.org")]
         page = render.render_country("de", rows)
-        self.assertIn("# 🇩🇪 Germany", page)
+        self.assertIn("# 🇩🇪 Bug bounty and vulnerability disclosure programs in Germany", page)
         self.assertIn("**4 named entries** · 1 active · 1 uncertain · 1 paused · 1 closed", page)
         self.assertIn("Active programs with cash rewards · **1**", page)
         self.assertIn("- [Example](https://example.org/report)", page)
@@ -57,7 +59,7 @@ class DirectoryTests(unittest.TestCase):
         index = render.country_index({"de": [self.entry]})
         for code, name in render.COUNTRIES.items():
             self.assertIn(name, index)
-        self.assertIn("[Germany](countries/de.md) | 1 | – | – | 1 |", index)
+        self.assertIn("[Germany](countries/de.md) | 1 | - | - | 1 |", index)
         self.assertNotIn("](countries/fr.md)", index)
 
     def test_anonymous_entries_never_render_as_named(self):
@@ -121,7 +123,7 @@ class DirectoryTests(unittest.TestCase):
             yaml.load("- status: unknown\n  status: active", Loader=render.ProgramLoader)
 
     def test_contact_only_has_no_implied_program(self):
-        self.assertEqual(render.platform_program({"type": "contact-only", "platform": "none"}), "–")
+        self.assertEqual(render.platform_program({"type": "contact-only", "platform": "none"}), "-")
 
     def test_credit_travels_with_data_and_pages(self):
         root = Path(render.__file__).resolve().parent.parent
@@ -129,6 +131,34 @@ class DirectoryTests(unittest.TestCase):
             self.assertIn("https://ahmad.science/", path.read_text(encoding="utf-8")[:400], path.name)
         for page in (render.render_all([]), render.render_country("no", [])):
             self.assertIn("https://ahmad.science/", page)
+
+    def test_country_summary_and_titles(self):
+        rows = [self.entry, dict(self.entry, type="vdp"), dict(self.entry, type="rdp"), dict(self.entry, status="closed")]
+        self.assertIn("organizations based in the Netherlands: 1 bug bounty and 2 disclosure policies, each",
+                      render.country_summary("nl", rows))
+        self.assertIn("No active", render.country_summary("nl", rows[3:]))
+        self.assertTrue(render.country_title("eu").endswith("programs of European Union institutions"))
+
+    def test_machine_readable_files(self):
+        rows = [self.entry, dict(platform="none", visibility="undisclosed", type="bug-bounty", rewards=[], _country="de")]
+        data = json.loads(render.render_json(rows))
+        self.assertEqual([p["name"] for p in data["programs"]], ["Example"])
+        self.assertEqual(data["programs"][0]["status"], "active")
+        self.assertEqual(data["author"]["url"], "https://ahmad.science/")
+        index = render.render_llms(rows)
+        self.assertTrue(index.startswith("# European Bugbounty Programs\n\n> "))
+        self.assertIn("/countries/de.md): 1 active", index)
+        self.assertIn("https://ahmad.science/", index)
+
+    def test_no_long_dashes(self):
+        """Checks the data and every published text file, including generated pages."""
+        with self.assertRaises(SystemExit):
+            render.validate([dict(self.entry, comment="One \u2014 two.")])
+        root = Path(render.__file__).resolve().parent.parent
+        names = subprocess.run(["git", "ls-files", "*.md", "*.yaml", "*.txt", "*.cff", "NOTICE"], cwd=root,
+                               capture_output=True, text=True, check=True).stdout.split("\n")
+        for name in filter(None, names):
+            self.assertNotRegex((root / name).read_text(encoding="utf-8"), "[\u2013\u2014]", name)
 
     def test_flags(self):
         self.assertEqual(render.flag("gb"), "🇬🇧")

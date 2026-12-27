@@ -1,6 +1,8 @@
-# 🇵🇱 Poland
+# 🇵🇱 Bug bounty and vulnerability disclosure programs in Poland
 
-[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
+[← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
+
+Where to report a security vulnerability to organizations based in Poland: 16 bug bounties, 4 disclosure policies and 11 security contacts, each with a link to its source.
 
 **34 named entries** · 31 active · 3 uncertain · 0 paused
 
@@ -40,11 +42,11 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
-|[CERT Polska](https://cert.pl)|[Policy](https://cert.pl/en/cvd/)<br>[security.txt](https://cert.pl/.well-known/security.txt)|–|National CVD coordinator. The policy also routes reports to CSIRT GOV and CSIRT MON where they are responsible.|
-|[InPost](https://inpost.pl)|[Policy](https://vdp.inpost.pl/p/Policy?lang=en-gb)<br>[security.txt](https://inpost.pl/.well-known/security.txt)|–|Self-hosted VDP portal. Reward terms could not be read, as the portal needs JavaScript.|
-|[Komputronik](https://www.komputronik.pl)|[Policy](https://www.komputronik.pl/bezpieczenstwo-produktow)|–|The Polish company publishes a dedicated form for reporting vulnerabilities.|
-|[Żabka Group](https://zabkagroup.com)|[Intigriti](https://app.intigriti.com/programs/zabkapolska/zabkagroup-vdp/detail)<br>[security.txt](https://zabka.pl/.well-known/security.txt)|–|–|
-|[Brainly](https://brainly.com) <span title="Uncertain status">⚠️</span>|[Policy](https://brainly.com/responsible-disclosure-program)<br>[security.txt](https://brainly.com/.well-known/security.txt)|–|The security.txt points to this policy, but the page blocks automated requests, so its terms are unverified.|
+|[CERT Polska](https://cert.pl)|[Policy](https://cert.pl/en/cvd/)<br>[security.txt](https://cert.pl/.well-known/security.txt)|-|National CVD coordinator. The policy also routes reports to CSIRT GOV and CSIRT MON where they are responsible.|
+|[InPost](https://inpost.pl)|[Policy](https://vdp.inpost.pl/p/Policy?lang=en-gb)<br>[security.txt](https://inpost.pl/.well-known/security.txt)|-|Self-hosted VDP portal. Reward terms could not be read, as the portal needs JavaScript.|
+|[Komputronik](https://www.komputronik.pl)|[Policy](https://www.komputronik.pl/bezpieczenstwo-produktow)|-|The Polish company publishes a dedicated form for reporting vulnerabilities.|
+|[Żabka Group](https://zabkagroup.com)|[Intigriti](https://app.intigriti.com/programs/zabkapolska/zabkagroup-vdp/detail)<br>[security.txt](https://zabka.pl/.well-known/security.txt)|-|-|
+|[Brainly](https://brainly.com) <span title="Uncertain status">⚠️</span>|[Policy](https://brainly.com/responsible-disclosure-program)<br>[security.txt](https://brainly.com/.well-known/security.txt)|-|The security.txt points to this policy, but the page blocks automated requests, so its terms are unverified.|
 
 ## Contact only
 
@@ -52,18 +54,18 @@ Only a reporting channel is documented, such as a `security.txt`.
 
 |Organization|Reporting|Notes and source|
 |---|---|---|
-|[CD Projekt](https://www.cdprojekt.com)|–|Reports go through a web form. The security.txt has no Expires field.<br>[security.txt](https://cdprojekt.com/.well-known/security.txt)|
-|[CD Projekt](https://www.cdprojekt.com) - [GOG](https://www.gog.com)|–|The security.txt has no Expires field.<br>[security.txt](https://gog.com/.well-known/security.txt)|
-|[Docplanner](https://www.docplanner.com) - [ZnanyLekarz](https://www.znanylekarz.pl)|–|The security.txt has no Expires field.<br>[security.txt](https://znanylekarz.pl/.well-known/security.txt)|
-|[Empik](https://www.empik.com)|–|The security.txt has no Expires field.<br>[security.txt](https://empik.com/.well-known/security.txt)|
-|[home.pl](https://home.pl)|[security.txt](https://home.pl/.well-known/security.txt)|–|
-|[IAI](https://www.idosell.com) - [IdoSell](https://www.idosell.com)|[security.txt](https://iai-sa.com/.well-known/security.txt)|–|
+|[CD Projekt](https://www.cdprojekt.com)|-|Reports go through a web form. The security.txt has no Expires field.<br>[security.txt](https://cdprojekt.com/.well-known/security.txt)|
+|[CD Projekt](https://www.cdprojekt.com) - [GOG](https://www.gog.com)|-|The security.txt has no Expires field.<br>[security.txt](https://gog.com/.well-known/security.txt)|
+|[Docplanner](https://www.docplanner.com) - [ZnanyLekarz](https://www.znanylekarz.pl)|-|The security.txt has no Expires field.<br>[security.txt](https://znanylekarz.pl/.well-known/security.txt)|
+|[Empik](https://www.empik.com)|-|The security.txt has no Expires field.<br>[security.txt](https://empik.com/.well-known/security.txt)|
+|[home.pl](https://home.pl)|[security.txt](https://home.pl/.well-known/security.txt)|-|
+|[IAI](https://www.idosell.com) - [IdoSell](https://www.idosell.com)|[security.txt](https://iai-sa.com/.well-known/security.txt)|-|
 |[mBank](https://www.mbank.pl)|[Contact](https://www.mbank.pl/bezpieczenstwo/cert/)|CERT mBank accepts reports of vulnerabilities. The security.txt has no Expires field.<br>[security.txt](https://mbank.pl/.well-known/security.txt)|
-|[Onet](https://www.onet.pl)|–|Contact is Ringier Axel Springer Polska. The security.txt has no Expires field.<br>[security.txt](https://www.onet.pl/.well-known/security.txt)|
+|[Onet](https://www.onet.pl)|-|Contact is Ringier Axel Springer Polska. The security.txt has no Expires field.<br>[security.txt](https://www.onet.pl/.well-known/security.txt)|
 |[PKO Bank Polski](https://www.pkobp.pl)|[Contact](https://www.pkobp.pl/en/cert)|CERT PKO BP publishes an incident reporting address.|
-|[Terg](https://www.mediaexpert.pl) - [Media Expert](https://www.mediaexpert.pl)|[security.txt](https://mediaexpert.pl/.well-known/security.txt)|–|
-|[Wirtualna Polska](https://www.wp.pl)|[security.txt](https://holding.wp.pl/.well-known/security.txt)|–|
-|[Ceneo](https://www.ceneo.pl) <span title="Uncertain status">⚠️</span>|–|The file uses a nonstandard expiry format and gives 31 January 2023 as its expiry date.<br>[Historical security.txt](https://www.ceneo.pl/.well-known/security.txt)|
+|[Terg](https://www.mediaexpert.pl) - [Media Expert](https://www.mediaexpert.pl)|[security.txt](https://mediaexpert.pl/.well-known/security.txt)|-|
+|[Wirtualna Polska](https://www.wp.pl)|[security.txt](https://holding.wp.pl/.well-known/security.txt)|-|
+|[Ceneo](https://www.ceneo.pl) <span title="Uncertain status">⚠️</span>|-|The file uses a nonstandard expiry format and gives 31 January 2023 as its expiry date.<br>[Historical security.txt](https://www.ceneo.pl/.well-known/security.txt)|
 
 Generated from [`programs/pl.yaml`](../programs/pl.yaml). Do not edit this page by hand.
 

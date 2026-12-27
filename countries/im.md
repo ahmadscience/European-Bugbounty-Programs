@@ -1,6 +1,8 @@
-# 🇮🇲 Isle of Man
+# 🇮🇲 Bug bounty and vulnerability disclosure programs in the Isle of Man
 
-[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
+[← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
+
+Where to report a security vulnerability to organizations based in the Isle of Man: 1 bug bounty, 4 disclosure policies and 3 security contacts, each with a link to its source.
 
 **8 named entries** · 8 active · 0 uncertain · 0 paused
 
@@ -24,10 +26,10 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
-|[Aspen Meridian](https://aspenmeridian.com) - [locked.im](https://locked.im)|[Policy](https://locked.im/security-policy)<br>[security.txt](https://locked.im/.well-known/security.txt)|–|The policy gives security@locked.im and states that no payment or public acknowledgment is promised. The terms identify Aspen Meridian Limited in Castletown.<br>[Isle of Man operator terms](https://locked.im/terms.html)|
-|[Cyberinfra](https://screenjournal.ai) - ScreenJournal|[Policy](https://screenjournal.ai/legal/vulnerability-disclosure)<br>[security.txt](https://screenjournal.ai/.well-known/security.txt)|–|[Isle of Man operator terms](https://screenjournal.ai/terms-of-use)|
-|[EnjoyGaming Ltd](https://enjoygaming.com)|[Policy](https://enjoygaming.com/.well-known/security-policy.txt)<br>[security.txt](https://enjoygaming.com/.well-known/security.txt)|–|The policy gives security@enjoygaming.com and states that no formal paid bug bounty is offered. The privacy policy identifies the Douglas company.<br>[Isle of Man company registration](https://enjoygaming.com/privacy-policy)|
-|[Red5 Systems](https://www.red5.im)|[Policy](https://www.red5.im/vulnerability-disclosure-policy)|–|–|
+|[Aspen Meridian](https://aspenmeridian.com) - [locked.im](https://locked.im)|[Policy](https://locked.im/security-policy)<br>[security.txt](https://locked.im/.well-known/security.txt)|-|The policy gives security@locked.im and states that no payment or public acknowledgment is promised. The terms identify Aspen Meridian Limited in Castletown.<br>[Isle of Man operator terms](https://locked.im/terms.html)|
+|[Cyberinfra](https://screenjournal.ai) - ScreenJournal|[Policy](https://screenjournal.ai/legal/vulnerability-disclosure)<br>[security.txt](https://screenjournal.ai/.well-known/security.txt)|-|[Isle of Man operator terms](https://screenjournal.ai/terms-of-use)|
+|[EnjoyGaming Ltd](https://enjoygaming.com)|[Policy](https://enjoygaming.com/.well-known/security-policy.txt)<br>[security.txt](https://enjoygaming.com/.well-known/security.txt)|-|The policy gives security@enjoygaming.com and states that no formal paid bug bounty is offered. The privacy policy identifies the Douglas company.<br>[Isle of Man company registration](https://enjoygaming.com/privacy-policy)|
+|[Red5 Systems](https://www.red5.im)|[Policy](https://www.red5.im/vulnerability-disclosure-policy)|-|-|
 
 ## Contact only
 
