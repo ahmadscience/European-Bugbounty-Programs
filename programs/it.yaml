@@ -158,3 +158,27 @@
   rewards: []
   security_txt: https://www.sabiana.it/.well-known/security.txt
   comment: Sabiana S.p.A. states that it pays no compensation for reports.
+
+- name: Comcast
+  url: https://corporate.comcast.com
+  unit: Sky Italy
+  unit_url: https://www.sky.it
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/sky-plc-mbb-og1
+  rewards: [money]
+  source: https://api.gleif.org/api/v1/lei-records/5493003OK4OVGR5LGJ29
+  source_name: LEI register record
+  comment: Named a VDP, but the roster lists rewards of up to 1,000 USD.
+
+- name: Presago
+  url: https://presago.com
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/presago
+  rewards: [money]
+  source: https://marketplace.atlassian.com/vendors/1218238
+  source_name: Atlassian Marketplace vendor address
+  comment: Atlassian Marketplace app vendor in Catania. Rewards of up to 1,500 USD on the roster.

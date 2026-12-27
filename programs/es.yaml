@@ -221,3 +221,17 @@
   source: https://clickedu.net/ca/politica-de-privacitat/
   source_name: Clickedu privacy policy
   comment: The statement takes reports at security@clickedu.net. Clickart in L'Hospitalet de Llobregat runs the school platform.
+
+- name: Salto Systems
+  url: https://saltosystems.com
+  unit: Salto Home Solutions
+  unit_url: https://saltosystems.com
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  status: paused
+  program_url: https://www.intigriti.com/programs/saltosystems/saltohomesolutions/detail
+  rewards: [money]
+  source: https://api.gleif.org/api/v1/lei-records/959800Z1W7FEU0H5C437
+  source_name: LEI register record
+  comment: Rewards from 5 to 2,000 EUR for the home lock products. The company is based in Oiartzun. Intigriti showed the program as suspended on 2026-12-27.

@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in the United Kingdom: 30 bug bounties, 61 disclosure policies and 34 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in the United Kingdom: 40 bug bounties, 61 disclosure policies and 34 security contacts, each with a link to its source.
 
-**129 named entries** · 125 active · 3 uncertain · 1 paused
+**141 named entries** · 135 active · 3 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (30) · [Private bug bounties](#private-bug-bounties) (2) · [Disclosure policies](#disclosure-policies) (63) · [Contact only](#contact-only) (34) · [Hall of Fame](#hall-of-fame) (22)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (39) · [Private bug bounties](#private-bug-bounties) (4) · [Disclosure policies](#disclosure-policies) (64) · [Contact only](#contact-only) (34) · [Hall of Fame](#hall-of-fame) (22)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -14,40 +14,49 @@ Read the organization's current terms before testing. Neither this list nor a `s
 
 ## Public bug bounties
 
-Active programs with cash rewards · **29**
+Active programs with cash rewards · **37**
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
 |[A.S. Watson Group](https://www.aswatson.com) - [Superdrug](https://www.superdrug.com)|[Intigriti](https://www.intigriti.com/programs/aswatson/superdrug/detail)|<span title="Money">💰</span>|-|
 |[A.S. Watson Group](https://www.aswatson.com) - [The Perfume Shop](https://www.theperfumeshop.com)|[Intigriti](https://www.intigriti.com/programs/aswatson/theperfumeshop/detail)|<span title="Money">💰</span>|-|
+|[AgilePulse](https://agilepulse.co)|[Bugcrowd](https://bugcrowd.com/engagements/agile-pulse)|<span title="Money">💰</span>|Atlassian Marketplace app vendor in Waterlooville. Rewards of up to 1,500 USD on the roster.<br>[Atlassian Marketplace vendor address](https://marketplace.atlassian.com/vendors/1225397)|
 |[Arm](https://www.arm.com)|[Intigriti](https://www.intigriti.com/programs/arm/arm/detail)<br>[security.txt](https://www.arm.com/.well-known/security.txt)|<span title="Money">💰</span>|-|
 |[Automation Consultants](https://www.appfox.io) - [AppFox](https://www.appfox.io)|[Bugcrowd](https://bugcrowd.com/engagements/automationconsultants)|<span title="Money">💰</span>|Atlassian Marketplace apps.|
 |[Blockchain.com](https://www.blockchain.com)|[Bugcrowd](https://bugcrowd.com/engagements/blockchain-dot-com)<br>[security.txt](https://www.blockchain.com/.well-known/security.txt)|<span title="Money">💰</span>|Global headquarters in London.|
+|[Broken Build](https://www.brokenbuild.net)|[Bugcrowd](https://bugcrowd.com/engagements/brokenbuild)|<span title="Money">💰</span>|Atlassian Marketplace app vendor in London. Rewards of up to 1,500 USD on the roster.<br>[Atlassian Marketplace vendor address](https://marketplace.atlassian.com/vendors/1210856)|
 |[Canva](https://www.canva.com) - [Flourish](https://flourish.studio)|[Bugcrowd](https://bugcrowd.com/engagements/flourish)|<span title="Money">💰</span>|Flourish is a London-based data visualisation company owned by Canva.|
+|[Capable Works](https://www.gocapable.com)|[Bugcrowd](https://bugcrowd.com/engagements/capableforconfluence-market)|<span title="Money">💰</span>|Atlassian Marketplace app vendor in Poole. Rewards of up to 1,500 USD on the roster.<br>[Atlassian Marketplace vendor address](https://marketplace.atlassian.com/vendors/1223389)|
 |[Childcare.co.uk](https://www.childcare.co.uk)|[Policy](https://www.childcare.co.uk/responsible-disclosure-policy)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Cash or voucher rewards at its discretion.|
 |[Cloudsmith](https://cloudsmith.com)|[Policy](https://docs.cloudsmith.com/resources/bug-bounty-program)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|The programme covers the web app, API and main website, and may pay a reward. The package hosting company is based in Belfast.<br>[Cloudsmith about page](https://cloudsmith.com/company/about)|
 |[Comcast](https://corporate.comcast.com) - [Sky UK and Ireland](https://www.sky.com)|[Bugcrowd](https://bugcrowd.com/engagements/sky-plc-mbb-og)|<span title="Money">💰</span>|Named a VDP, but Bugcrowd lists rewards of up to 1000.|
 |[Electroneum](https://electroneum.com)|[Bugcrowd](https://bugcrowd.com/engagements/smartchain-mbb-og)|<span title="Money">💰</span>|Covers the Electroneum Smart Chain. A second Bugcrowd engagement covers the end-of-life legacy blockchain.|
+|[Electroneum](https://electroneum.com) - [Legacy blockchain](https://electroneum.com)|[Bugcrowd](https://bugcrowd.com/engagements/legacy-blockchain-mbb-og)|<span title="Money">💰</span>|Covers the old Electroneum blockchain, which is marked end of life. Rewards of up to 12,000 USD on the roster.<br>[Electroneum Smart Chain program](https://bugcrowd.com/engagements/smartchain-mbb-og)|
 |[Entain](https://www.entaingroup.com)|[Bugcrowd](https://bugcrowd.com/engagements/entain-public-mbb-og)|<span title="Money">💰</span>|Covers brands such as Ladbrokes, Coral and partypoker. A separate Bugcrowd engagement covers casino game logic flaws.|
+|[Entain](https://www.entaingroup.com) - [Game logic flaws](https://www.entaingroup.com)|[Bugcrowd](https://bugcrowd.com/engagements/entain-glf-mbb-og)|<span title="Money">💰</span>|A separate program for flaws in casino game logic, with rewards of up to 6,500 USD on the roster.<br>[Entain main program](https://bugcrowd.com/engagements/entain-public-mbb-og)|
 |[Flutter Entertainment](https://www.flutter.com) - Flutter UK and Ireland|[HackerOne](https://hackerone.com/flutteruki)|<span title="Money">💰</span>|Covers UK and Ireland brands such as Betfair, Paddy Power and Sky Betting and Gaming.|
 |[Gearset](https://gearset.com)|[Bugcrowd](https://bugcrowd.com/engagements/gearset-mbb)|<span title="Money">💰</span>|-|
+|[Judge.me](https://judge.me)|[HackerOne](https://hackerone.com/judgeme)|<span title="Money">💰</span> <span title="Swag">👕</span>|The product review app for online shops is run by Judge.me Ltd in London.<br>[Judge.me terms](https://judge.me/terms)|
 |[Kape Technologies](https://www.kape.com) - [CyberGhost](https://www.cyberghostvpn.com)|[YesWeHack](https://yeswehack.com/programs/cyberghost-bug-bounty-program)<br>[security.txt](https://www.cyberghostvpn.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Kape states it is headquartered in London; YesWeHack lists the program country as the Isle of Man.|
 |[Kape Technologies](https://www.kape.com) - [ExpressVPN](https://www.expressvpn.com)|[YesWeHack](https://yeswehack.com/programs/expressvpn-bug-bounty-program)<br>[security.txt](https://www.expressvpn.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Kape states it is headquartered in London; YesWeHack lists the program country as the Isle of Man.|
 |[Kape Technologies](https://www.kape.com) - [Private Internet Access](https://www.privateinternetaccess.com)|[YesWeHack](https://yeswehack.com/programs/private-internet-access-bug-bounty-program)<br>[security.txt](https://www.privateinternetaccess.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Kape states it is headquartered in London; YesWeHack lists the program country as the Isle of Man.|
 |[Moneybox](https://www.moneyboxapp.com)|[YesWeHack](https://yeswehack.com/programs/moneybox-bug-bounty)<br>[security.txt](https://moneyboxapp.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|-|
+|[Monzo](https://monzo.com)|[Intigriti](https://app.intigriti.com/programs/monzobank/monzopublicbugbountyprogram/detail)<br>[security.txt](https://monzo.com/.well-known/security.txt)|<span title="Money">💰</span>|The bank's contact file also publishes its security email and encryption keys.<br>[Intigriti public programme announcement](https://www.intigriti.com/blog/customer-stories/monzo-launches-public-bug-bounty-program-to-strengthen-digital-security)|
 |[Paddle](https://www.paddle.com)|[YesWeHack](https://yeswehack.com/programs/paddle-com-public-bug-bounty-program)<br>[security.txt](https://www.paddle.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|-|
 |[PortSwigger](https://portswigger.net)|[HackerOne](https://hackerone.com/portswigger)|<span title="Money">💰</span>|-|
+|[RadBee](https://radbee.com)|[Bugcrowd](https://bugcrowd.com/engagements/radbee)|<span title="Money">💰</span>|Atlassian Marketplace app vendor in Cambridge. Rewards of up to 1,500 USD on the roster.<br>[Atlassian Marketplace vendor address](https://marketplace.atlassian.com/vendors/1216508)|
 |[Rapyd](https://www.rapyd.net)|[Bugcrowd](https://bugcrowd.com/engagements/rapyd)|<span title="Money">💰</span>|-|
+|[SecureFlag](https://www.secureflag.com/index.html)|[Bugcrowd](https://bugcrowd.com/engagements/secureflag-mbb-market)|<span title="Money">💰</span>|Atlassian Marketplace app vendor in London. Rewards of up to 1,500 USD on the roster.<br>[Atlassian Marketplace vendor address](https://marketplace.atlassian.com/vendors/1220664)|
 |[Sophos](https://www.sophos.com)|[Bugcrowd](https://bugcrowd.com/engagements/sophos)|<span title="Money">💰</span>|-|
 |[The Plugin People](https://www.thepluginpeople.com)|[Bugcrowd](https://bugcrowd.com/engagements/plugin-people)|<span title="Money">💰</span>|Atlassian Marketplace apps.|
 |[THG](https://www.thg.com)|[Bugcrowd](https://bugcrowd.com/engagements/hutgroup-public)|<span title="Money">💰</span>|Covers brands such as Lookfantastic, Cult Beauty and Myprotein.|
 |[Tiquo](https://www.tiquo.co)|[Policy](https://www.tiquo.co/fi/bug-bounty)|<span title="Money">💰</span>|The programme sets rewards case by case and pays within 30 days of rating a report. Tiquo Ltd runs the venue management software from London.<br>[Tiquo privacy policy](https://www.tiquo.co/fi/legals/privacy-policy)|
 |[Trip.com Group](https://www.trip.com) - [Skyscanner](https://www.skyscanner.net)|[Bugcrowd](https://bugcrowd.com/engagements/skyscanner)<br>[security.txt](https://www.skyscanner.net/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Skyscanner is an Edinburgh-based subsidiary of Trip.com Group.|
-|[TrueLayer](https://truelayer.com)|[Intigriti](https://www.intigriti.com/programs/truelayer/truelayer/detail)|<span title="Money">💰</span>|-|
 |[Wise](https://wise.com)|[Bugcrowd](https://bugcrowd.com/engagements/wise)<br>[security.txt](https://wise.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|-|
 |[Yoti](https://www.yoti.com)|[HackerOne](https://hackerone.com/yoti)|<span title="Money">💰</span>|-|
 |[ZOZO](https://corp.zozo.com) - [Lyst](https://www.lyst.com)|[HackerOne](https://hackerone.com/lyst)|<span title="Money">💰</span>|Lyst is a London-based subsidiary of the Japanese ZOZO group since 2025.|
-|[Monzo](https://monzo.com) <span title="Paused">⏸️</span>|[Intigriti](https://app.intigriti.com/programs/monzobank/monzopublicbugbountyprogram/detail)<br>[security.txt](https://monzo.com/.well-known/security.txt)|<span title="Money">💰</span>|Intigriti lists the public programme as suspended. The bank's file still publishes its security email and encryption keys.<br>[Intigriti public programme announcement](https://www.intigriti.com/blog/customer-stories/monzo-launches-public-bug-bounty-program-to-strengthen-digital-security)|
+|[Arm](https://www.arm.com) - [Trusted Firmware](https://www.arm.com) <span title="Paused">⏸️</span>|[Intigriti](https://www.intigriti.com/programs/arm/trustedfirmware/detail)|<span title="Money">💰</span>|Rewards from 1,000 to 20,000 EUR for the Trusted Firmware code. Intigriti showed the program as suspended on 2026-12-27.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/213800N7TCCA6F7ZTX84)|
+|[TrueLayer](https://truelayer.com) <span title="Paused">⏸️</span>|[Intigriti](https://www.intigriti.com/programs/truelayer/truelayer/detail)|<span title="Money">💰</span>|Intigriti showed the program as suspended on 2026-12-27.|
 
 ## Private bug bounties
 
@@ -55,7 +64,9 @@ Participation requires an invitation from the organization or the platform.
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
+|[Farfetch](https://www.farfetch.com)|[Intigriti](https://www.intigriti.com/programs/farfetch/farfetchbugbounty/detail)|<span title="Money">💰</span>|Rewards from 100 to 2,000 EUR. The fashion marketplace is run by Farfetch UK Limited in London. Researchers must apply to join.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/213800TERBZOQVEYA710)|
 |[Mollie](https://www.mollie.com) - [GoCardless](https://gocardless.com)|HackerOne<br>[security.txt](https://www.gocardless.com/.well-known/security.txt)|Unspecified|GoCardless invites reporters to its HackerOne bug bounty program. Reward terms are not public.<br>[GoCardless](https://gocardless.com/faq/merchants/security/)|
+|[Wireless Logic](https://wirelesslogic.com)|[Intigriti](https://www.intigriti.com/programs/wl/wirelesslogic/detail)|<span title="Money">💰</span>|Rewards from 50 to 3,000 EUR. The connectivity company is registered in Reading. Researchers must apply to join.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/2138005RQ7JMGWEFB808)|
 |[MONY Group](https://www.monygroup.com) <span title="Uncertain status">⚠️</span>|Bugcrowd|Unspecified|The security.txt pointed to private Bugcrowd engagements for MoneySuperMarket and MoneySavingExpert but expired in May 2026.<br>[security.txt](https://www.moneysupermarket.com/.well-known/security.txt)|
 
 ## Disclosure policies
@@ -126,6 +137,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[University of York](https://www.york.ac.uk)|[Policy](https://www.york.ac.uk/it-services/about/policies/vulnerability-disclosure/)<br>[security.txt](https://www.york.ac.uk/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
 |[Vodafone Group](https://www.vodafone.com)|[HackerOne](https://hackerone.com/vodafone)|-|-|
 |[Co-op](https://www.coop.co.uk) <span title="Uncertain status">⚠️</span>|[Policy](https://www.coop.co.uk/terms/vulnerability-disclosure)|-|The security.txt expired in September 2026 and the policy page blocks automated access.|
+|[Harrods](https://www.harrods.com) <span title="Paused">⏸️</span>|[Intigriti](https://www.intigriti.com/programs/harrods/harrodsvdp/detail)|-|No rewards. The department store is in London. Intigriti showed the program as suspended on 2026-12-27.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/5493008RA4OOIBGMKJ06)|
 |[Zoopla](https://www.zoopla.co.uk) <span title="Uncertain status">⚠️</span>|[Policy](https://www.zoopla.co.uk/vulnerability-disclosure/)|-|The security.txt expired in February 2026 and the policy page blocks automated access.|
 
 ## Contact only

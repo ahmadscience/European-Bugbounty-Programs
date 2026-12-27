@@ -229,3 +229,14 @@
   source: https://carinfo.ro/confidentialitate
   source_name: CarInfo privacy policy
   comment: The contact file gives contact@carinfo.ro and expires on 2027-12-01. The registered company near Sibiu runs the vehicle check service and its Moldovan site.
+
+- name: StonikByte
+  url: https://stonikbyte.com
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/stonikbyte
+  rewards: [money]
+  source: https://marketplace.atlassian.com/vendors/1210523
+  source_name: Atlassian Marketplace vendor address
+  comment: Atlassian Marketplace app vendor in Bucharest. Rewards of up to 1,500 USD on the roster.

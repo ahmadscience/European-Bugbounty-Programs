@@ -2,15 +2,23 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Hungary: 10 disclosure policies and 1 security contact, each with a link to its source.
+Where to report a security vulnerability to organizations based in Hungary: 1 bug bounty, 10 disclosure policies and 1 security contact, each with a link to its source.
 
-**11 named entries** · 11 active · 0 uncertain · 0 paused
+**12 named entries** · 12 active · 0 uncertain · 0 paused
 
-**Jump to:** [Disclosure policies](#disclosure-policies) (10) · [Contact only](#contact-only) (1) · [Hall of Fame](#hall-of-fame) (2)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (10) · [Contact only](#contact-only) (1) · [Hall of Fame](#hall-of-fame) (2)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
 Read the organization's current terms before testing. Neither this list nor a `security.txt` grants permission to test.
+
+## Public bug bounties
+
+Active programs with cash rewards · **1**
+
+|Organization|Reporting|Rewards|Notes and source|
+|---|---|---|---|
+|[META-INF](https://www.meta-inf.hu)|[Bugcrowd](https://bugcrowd.com/engagements/metainfkft)|<span title="Money">💰</span>|Atlassian Marketplace app vendor in Budapest. Rewards of up to 1,500 USD on the roster.<br>[Atlassian Marketplace vendor address](https://marketplace.atlassian.com/vendors/4907)|
 
 ## Disclosure policies
 

@@ -209,8 +209,10 @@
   platform: intigriti
   visibility: public
   type: bug-bounty
+  status: paused
   program_url: https://www.intigriti.com/programs/sqills/sqillscorporatewebsite/detail
   rewards: [money]
+  comment: Intigriti showed the program as suspended on 2026-12-27.
 
 - name: ASN Bank
   url: https://www.asnbank.nl
@@ -256,7 +258,7 @@
   security_txt: https://www.randstad.com/.well-known/security.txt
   source: https://www.randstad.com/.well-known/security.txt
   source_name: security.txt
-  comment: security.txt points to an Intigriti program that is not publicly listed.
+  comment: security.txt points to an Intigriti program, which Intigriti showed as suspended on 2026-12-27.
 
 - name: Achmea
   url: https://www.achmea.nl
@@ -1222,3 +1224,60 @@
   source: https://www.weboke.nl/en/about-us
   source_name: WebOké about page
   comment: The contact file gives security@weboke.nl and expires on 2027-11-12. WebaWere Internet Solutions BV runs the web host from Abcoude.
+
+- name: vidaXL
+  url: https://www.vidaxl.nl
+  platform: yeswehack
+  visibility: public
+  type: bug-bounty
+  program_url: https://yeswehack.com/programs/vidaxl-services-open-bug-bounty-program
+  rewards: [money]
+  source: https://www.vidaxl.nl
+  source_name: vidaXL site
+  comment: Rewards from 50 to 3,000 EUR. The online furniture shop is based in Venlo.
+
+- name: Adevinta
+  url: https://adevinta.com
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://hackerone.com/adevinta_vdp
+  rewards: []
+  source: https://adevinta.com/contact/
+  source_name: Adevinta contact page
+  comment: No rewards. Covers the group's classifieds sites, such as 2dehands.be and InfoJobs Italy.
+
+- name: Intertoys
+  url: https://www.intertoys.nl
+  platform: intigriti
+  visibility: private-known
+  type: bug-bounty
+  program_url: https://www.intigriti.com/programs/intertoys/intertoys/detail
+  rewards: [money]
+  source: https://www.intertoys.nl/contact
+  source_name: Intertoys contact page
+  comment: Rewards from 60 to 3,600 EUR. The toy shop chain is based in Amsterdam. Researchers must apply to join.
+
+- name: Uitgeverij Deviant
+  url: https://www.uitgeverij-deviant.nl
+  platform: intigriti
+  visibility: private-known
+  type: bug-bounty
+  status: paused
+  program_url: https://www.intigriti.com/programs/uitgeverijdeviant/uitgeverijdeviant/detail
+  rewards: [money]
+  source: https://www.uitgeverij-deviant.nl/contact
+  source_name: Uitgeverij Deviant contact page
+  comment: Rewards from 25 to 3,000 EUR. The schoolbook publisher is based in Amersfoort. Researchers must apply to join. Intigriti showed the program as suspended on 2026-12-27.
+
+- name: Allekabels
+  url: https://www.allekabels.nl
+  platform: intigriti
+  visibility: private-known
+  type: bug-bounty
+  status: paused
+  program_url: https://www.intigriti.com/programs/rpip/allekabels/detail
+  rewards: [money]
+  source: https://api.gleif.org/api/v1/lei-records/724500XPHMGQZXUYOB59
+  source_name: LEI register record
+  comment: Rewards from 50 to 2,250 EUR. The cable shop is based in Kerkrade. Researchers must apply to join. Intigriti showed the program as suspended on 2026-12-27.

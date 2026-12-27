@@ -197,8 +197,10 @@
   platform: intigriti
   visibility: public
   type: vdp
+  status: paused
   program_url: https://www.intigriti.com/programs/universityofbasel/universityofbaselvdp/detail
   rewards: []
+  comment: Intigriti showed the program as suspended on 2026-12-27.
 
 - name: University Hospital Zurich
   url: https://www.usz.ch
@@ -1292,3 +1294,14 @@
   source: https://anulum.li/impressum.html
   source_name: ANULUM imprint
   comment: The contact file gives protoscience@anulum.li and expires on 2027-04-12. The file sets the scope and offers public credit without payment. The research business is based in Marbach, St. Gallen.
+
+- name: VFS Global
+  url: https://www.vfsglobal.com
+  platform: yeswehack
+  visibility: public
+  type: bug-bounty
+  program_url: https://yeswehack.com/programs/vfs-global-bug-bounty-program
+  rewards: [money]
+  source: https://www.vfsglobal.com/en/general/about.html
+  source_name: VFS Global about page
+  comment: Rewards of up to 1,500 EUR. The visa application company has headquarters in Zürich and Dubai.

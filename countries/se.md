@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Sweden: 12 bug bounties, 20 disclosure policies and 35 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Sweden: 11 bug bounties, 20 disclosure policies and 36 security contacts, each with a link to its source.
 
-**74 named entries** · 67 active · 7 uncertain · 0 paused
+**78 named entries** · 67 active · 7 uncertain · 4 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (11) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (23) · [Contact only](#contact-only) (39) · [Hall of Fame](#hall-of-fame) (8)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (14) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (23) · [Contact only](#contact-only) (40) · [Hall of Fame](#hall-of-fame) (8)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -25,10 +25,13 @@ Active programs with cash rewards · **11**
 |[Boozt](https://www.boozt.com)|[HackerOne](https://hackerone.com/boozt)<br>[security.txt](https://www.boozt.com/.well-known/security.txt)|<span title="Money">💰</span>|-|
 |[Canon](https://global.canon) - [Axis Communications](https://www.axis.com)|[Bugcrowd](https://bugcrowd.com/engagements/axis-os-public)<br>[security.txt](https://www.axis.com/.well-known/security.txt)|<span title="Money">💰</span>|Covers AXIS OS-based products.|
 |[FindOut InfoVis](https://dependency-map.com)|[Bugcrowd](https://bugcrowd.com/engagements/FindOut-infovis)|<span title="Money">💰</span>|Atlassian Marketplace apps such as Dependency Map for Jira.|
-|[Klarna](https://www.klarna.com)|[HackerOne](https://hackerone.com/klarna)|<span title="Money">💰</span>|-|
+|[Refined](https://www.refined.com)|[Bugcrowd](https://bugcrowd.com/engagements/refined2)|<span title="Money">💰</span>|Atlassian Marketplace app vendor in Malmö. Rewards of up to 2,500 USD on the roster.<br>[Refined contact page](https://www.refined.com/contact)|
 |[Securitas](https://www.securitas.com)|[Policy](https://www.securitas.com/sv/om-oss/ansvarsfull-redovisning/)|<span title="Money">💰</span>|Responsible disclosure program whose terms provide for possible rewards.|
 |[Spotify](https://www.spotify.com)|[HackerOne](https://hackerone.com/spotify)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|[Spotify](https://www.spotify.com/us/bounty/)|
 |[Telenor](https://www.telenor.com) - [Telenor Sweden](https://www.telenor.se)|[YesWeHack](https://yeswehack.com/programs/telenor-sweden-public-bug-bounty-program)<br>[security.txt](https://www.telenor.se/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Scope includes Telenor, Bredbandsbolaget, Vimla and Ownit.|
+|[Klarna](https://www.klarna.com) <span title="Paused">⏸️</span>|[HackerOne](https://hackerone.com/klarna)|<span title="Money">💰</span>|Reports are paused until 2027-01-11.|
+|[Soundtrack](https://www.soundtrack.io) <span title="Paused">⏸️</span>|[Intigriti](https://www.intigriti.com/programs/syb/soundtrackyourbrand/detail)<br>[security.txt](https://www.soundtrack.io/.well-known/security.txt)|<span title="Money">💰</span>|Rewards from 50 to 3,500 EUR. The contact file of the Stockholm music service, which expires on 2027-06-24, gives this program and security@soundtrack.io. Intigriti showed the program as suspended on 2026-12-27.|
+|[Voi](https://www.voi.com) - [Voi scooters](https://www.voi.com) <span title="Paused">⏸️</span>|[Intigriti](https://www.intigriti.com/programs/voi/voiscooters/detail)|<span title="Money">💰</span>|Covers the scooters, with rewards of up to 3,500 EUR. Intigriti showed the program as suspended on 2026-12-27.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/636700A5Q19VEFLZYA13)|
 
 ## Private bug bounties
 
@@ -36,7 +39,7 @@ Participation requires an invitation from the organization or the platform.
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
-|[Fortnox](https://www.fortnox.se)|Intigriti<br>[security.txt](https://www.fortnox.se/.well-known/security.txt)|<span title="Money">💰</span>|Fortnox points researchers seeking rewards to its Intigriti program.<br>[Fortnox](https://www.fortnox.se/integritet-och-sakerhet/bug-bounty)|
+|[Fortnox](https://www.fortnox.se) <span title="Paused">⏸️</span>|[Intigriti](https://www.intigriti.com/programs/fortnox/fortnox/detail)<br>[security.txt](https://www.fortnox.se/.well-known/security.txt)|<span title="Money">💰</span>|Rewards from 25 to 2,000 EUR. The accounting software company is based in Växjö. Its contact file, which expires on 2027-12-27, sends reports to this program. Researchers must apply to join. Intigriti showed the program as suspended on 2026-12-27.<br>[Fortnox](https://www.fortnox.se/integritet-och-sakerhet/bug-bounty)|
 
 ## Disclosure policies
 
@@ -104,6 +107,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Swedish University of Agricultural Sciences](https://www.slu.se)|[security.txt](https://www.slu.se/.well-known/security.txt)|-|
 |[Systembolaget](https://www.systembolaget.se)|[security.txt](https://www.systembolaget.se/.well-known/security.txt)|-|
 |[Tele2](https://www.tele2.com)|[security.txt](https://www.tele2.se/.well-known/security.txt)|The group site's own security.txt expired in July 2026; the Swedish one is current.|
+|[Telia Company](https://www.teliacompany.com)|-|TeliaCERT, the group's certified security team, takes reports at cert@teliacompany.com for Telia's networks in the Nordic and Baltic countries.<br>[Trusted Introducer directory of security teams](https://trusted-introducer.org/trusted-introducer/directory/teams/teliacert/)|
 |[Trafikverket](https://www.trafikverket.se)|[security.txt](https://www.trafikverket.se/.well-known/security.txt)|Swedish Transport Administration.|
 |[Transportstyrelsen](https://www.transportstyrelsen.se)|[security.txt](https://transportstyrelsen.se/.well-known/security.txt)|Swedish Transport Agency.|
 |[TRATON](https://traton.com) - [Scania](https://www.scania.com)|[security.txt](https://www.scania.com/.well-known/security.txt)|Contact is the Scania PSIRT page.|

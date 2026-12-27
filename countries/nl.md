@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in the Netherlands: 23 bug bounties, 82 disclosure policies and 21 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in the Netherlands: 24 bug bounties, 83 disclosure policies and 21 security contacts, each with a link to its source.
 
-**131 named entries** · 126 active · 5 uncertain · 0 paused
+**136 named entries** · 128 active · 5 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (19) · [Private bug bounties](#private-bug-bounties) (4) · [Disclosure policies](#disclosure-policies) (87) · [Contact only](#contact-only) (21) · [Hall of Fame](#hall-of-fame) (30)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (20) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (88) · [Contact only](#contact-only) (21) · [Hall of Fame](#hall-of-fame) (30)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -35,8 +35,9 @@ Active programs with cash rewards · **18**
 |[Prosus](https://www.prosus.com)|[Bugcrowd](https://bugcrowd.com/engagements/prosus-og)|<span title="Money">💰</span>|-|
 |[Roadwise Group](https://elektronskavinjeta.si)|[Policy](https://elektronskavinjeta.si/en-GB/responsible-disclosure-policy)|<span title="Swag">👕</span> <span title="Hall of Fame">🏆</span>|The e-vignette seller offers a reward for previously unknown issues, starting at a 50 euro gift certificate, and public credit. Roadwise Group B.V. is based in Utrecht and the policy is on its Slovenian shop.<br>[Roadwise Group terms](https://elektronskavinjeta.si/en-GB/terms-and-conditions)|
 |[Social Deal](https://www.socialdeal.nl)|[Intigriti](https://www.intigriti.com/programs/socialdeal/socialdeal/detail)|<span title="Money">💰</span>|-|
-|[Sqills](https://www.sqills.com)|[Intigriti](https://www.intigriti.com/programs/sqills/sqillscorporatewebsite/detail)|<span title="Money">💰</span>|-|
 |[University of Amsterdam](https://www.uva.nl)|[Zerocopter](https://www.uva.nl/en/about-the-university/information-for-suppliers-and-external-contacts/security-working-safely-online/coordinated-vulnerability-disclosure)|<span title="Money">💰</span> <span title="Swag">👕</span>|Rewards range from a small token of appreciation to gift cards.|
+|[vidaXL](https://www.vidaxl.nl)|[YesWeHack](https://yeswehack.com/programs/vidaxl-services-open-bug-bounty-program)|<span title="Money">💰</span>|Rewards from 50 to 3,000 EUR. The online furniture shop is based in Venlo.<br>[vidaXL site](https://www.vidaxl.nl)|
+|[Sqills](https://www.sqills.com) <span title="Paused">⏸️</span>|[Intigriti](https://www.intigriti.com/programs/sqills/sqillscorporatewebsite/detail)|<span title="Money">💰</span>|Intigriti showed the program as suspended on 2026-12-27.|
 
 ## Private bug bounties
 
@@ -45,9 +46,12 @@ Participation requires an invitation from the organization or the platform.
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
 |[ASN Bank](https://www.asnbank.nl)|[HackerOne](https://www.asnbank.nl/online-en-mobiel-bankieren/veilig-bankieren/meld-kwetsbaarheden.html)<br>[security.txt](https://corporate.asnbank.nl/.well-known/security.txt)|<span title="Money">💰</span>|Formerly de Volksbank, also covers SNS and RegioBank. Rewards are paid only for reports made through HackerOne.|
+|[Intertoys](https://www.intertoys.nl)|[Intigriti](https://www.intigriti.com/programs/intertoys/intertoys/detail)|<span title="Money">💰</span>|Rewards from 60 to 3,600 EUR. The toy shop chain is based in Amsterdam. Researchers must apply to join.<br>[Intertoys contact page](https://www.intertoys.nl/contact)|
 |[Mollie](https://www.mollie.com)|[HackerOne](https://www.mollie.com/legal/responsible-disclosure)<br>[security.txt](https://www.mollie.com/.well-known/security.txt)|<span title="Money">💰</span>|-|
 |[team.blue](https://team.blue) - [Hypernode](https://www.hypernode.com)|[Intigriti](https://assets.hypernode.com/docs/rd/latest)<br>[security.txt](https://www.hypernode.com/.well-known/security.txt)|<span title="Money">💰</span>|Reports are accepted only through Intigriti; the program is not publicly listed.|
 |[team.blue](https://team.blue) - [Vimexx](https://www.vimexx.nl)|[Intigriti](https://www.vimexx.nl/security/bug-bounty)<br>[security.txt](https://www.vimexx.nl/.well-known/security.txt)|<span title="Money">💰</span>|-|
+|[Allekabels](https://www.allekabels.nl) <span title="Paused">⏸️</span>|[Intigriti](https://www.intigriti.com/programs/rpip/allekabels/detail)|<span title="Money">💰</span>|Rewards from 50 to 2,250 EUR. The cable shop is based in Kerkrade. Researchers must apply to join. Intigriti showed the program as suspended on 2026-12-27.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/724500XPHMGQZXUYOB59)|
+|[Uitgeverij Deviant](https://www.uitgeverij-deviant.nl) <span title="Paused">⏸️</span>|[Intigriti](https://www.intigriti.com/programs/uitgeverijdeviant/uitgeverijdeviant/detail)|<span title="Money">💰</span>|Rewards from 25 to 3,000 EUR. The schoolbook publisher is based in Amersfoort. Researchers must apply to join. Intigriti showed the program as suspended on 2026-12-27.<br>[Uitgeverij Deviant contact page](https://www.uitgeverij-deviant.nl/contact)|
 
 ## Disclosure policies
 
@@ -56,6 +60,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
 |[ABN AMRO](https://www.abnamro.nl)|[HackerOne](https://hackerone.com/abn_amro_vdp)<br>[security.txt](https://www.abnamro.nl/.well-known/security.txt)|-|-|
+|[Adevinta](https://adevinta.com)|[HackerOne](https://hackerone.com/adevinta_vdp)|-|No rewards. Covers the group's classifieds sites, such as 2dehands.be and InfoJobs Italy.<br>[Adevinta contact page](https://adevinta.com/contact/)|
 |[Adyen](https://www.adyen.com)|[Policy](https://www.adyen.com/policies-and-disclaimer/responsible-disclosure)<br>[security.txt](https://www.adyen.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
 |[Alliander](https://www.alliander.com)|[Policy](https://www.alliander.com/en/coordinated-vulnerability-disclosure/)<br>[security.txt](https://www.alliander.com/.well-known/security.txt)|<span title="Swag">👕</span>|Qualifying reports receive an Alliander security hoodie.|
 |[Amsterdam UMC](https://www.amsterdamumc.org)|[Policy](https://www.amsterdamumc.org/en/responsible-disclosure.htm)<br>[security.txt](https://www.amsterdamumc.org/.well-known/security.txt)|-|-|
@@ -114,7 +119,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[ProRail](https://www.prorail.nl)|[Policy](https://www.prorail.nl/responsible-disclosure)<br>[security.txt](https://www.prorail.nl/.well-known/security.txt)|-|-|
 |[Radboud University](https://www.ru.nl)|[Policy](https://www.ru.nl/over-ons/beleid-en-regelingen/privacy-en-informatieveiligheid/kwetsbaarheid-melden)<br>[security.txt](https://www.ru.nl/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
 |[Radboudumc](https://www.radboudumc.nl)|[Policy](https://www.radboudumc.nl/security/responsible-disclosure)<br>[security.txt](https://www.radboudumc.nl/.well-known/security.txt)|-|May give a reward whose form is decided case by case.|
-|[Randstad](https://www.randstad.com)|[Intigriti](https://www.randstad.com/report-a-security-problem/)<br>[security.txt](https://www.randstad.com/.well-known/security.txt)|-|security.txt points to an Intigriti program that is not publicly listed.|
+|[Randstad](https://www.randstad.com)|[Intigriti](https://www.randstad.com/report-a-security-problem/)<br>[security.txt](https://www.randstad.com/.well-known/security.txt)|-|security.txt points to an Intigriti program, which Intigriti showed as suspended on 2026-12-27.|
 |[RDW](https://www.rdw.nl)|[Policy](https://www.rdw.nl/en/about-us/cvd)<br>[security.txt](https://www.rdw.nl/.well-known/security.txt)|<span title="Swag">👕</span>|Vehicle authority. Rewards are never monetary.|
 |[Royal BAM Group](https://www.bam.com)|[Policy](https://www.bam.com/en/responsible-disclosure-policy)<br>[security.txt](https://www.bam.com/.well-known/security.txt)|-|-|
 |[Saxion](https://www.saxion.nl)|[Policy](https://www.saxion.nl/over-saxion/organisatie/coordinated-vulnerability-disclosure)<br>[security.txt](https://www.saxion.nl/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|

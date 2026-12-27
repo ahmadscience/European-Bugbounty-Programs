@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Austria: 2 bug bounties, 10 disclosure policies and 19 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Austria: 5 bug bounties, 10 disclosure policies and 19 security contacts, each with a link to its source.
 
-**31 named entries** · 31 active · 0 uncertain · 0 paused
+**34 named entries** · 34 active · 0 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (2) · [Disclosure policies](#disclosure-policies) (10) · [Contact only](#contact-only) (19) · [Hall of Fame](#hall-of-fame) (1)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (5) · [Disclosure policies](#disclosure-policies) (10) · [Contact only](#contact-only) (19) · [Hall of Fame](#hall-of-fame) (1)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -14,12 +14,15 @@ Read the organization's current terms before testing. Neither this list nor a `s
 
 ## Public bug bounties
 
-Active programs with cash rewards · **2**
+Active programs with cash rewards · **4**
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
 |[Bitpanda](https://www.bitpanda.com)|[Policy](https://www.bitpanda.com/en/legal/bug-bounty)|<span title="Money">💰</span>|The policy describes eligibility for payments in bitcoin.|
+|[Bitpanda](https://www.bitpanda.com)|[Bugcrowd](https://bugcrowd.com/engagements/bitpanda-og-bb)|<span title="Money">💰</span>|Rewards of up to 15,000 USD on the roster.<br>[Bitpanda bug bounty page](https://www.bitpanda.com/en/legal/bug-bounty)|
+|[celix Solutions](https://www.celix.at)|[Bugcrowd](https://bugcrowd.com/engagements/celix-solutions-market)|<span title="Money">💰</span>|Atlassian Marketplace app vendor in Wien. Rewards of up to 1,500 USD on the roster.<br>[Atlassian Marketplace vendor address](https://marketplace.atlassian.com/vendors/37642)|
 |[City of Vienna](https://www.wien.gv.at)|[Bugcrowd](https://bugcrowd.com/engagements/city-of-vienna-mbb-og)<br>[security.txt](https://www.wien.gv.at/.well-known/security.txt)|<span title="Money">💰</span>|The public managed bug bounty pays USD 200 to USD 3,500 by priority and covers wien.gv.at, the city health group and city apps.|
+|[Red Bull](https://www.redbull.com)|[Intigriti](https://www.intigriti.com/programs/redbull/redbull/detail)|<span title="Swag">👕</span>|Reports are rewarded with Red Bull products, not money. The company is based in Fuschl am See.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/5299000HTNHA5ACH9N32)|
 
 ## Disclosure policies
 

@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Cyprus: 5 bug bounties and 12 disclosure policies, each with a link to its source.
+Where to report a security vulnerability to organizations based in Cyprus: 7 bug bounties and 12 disclosure policies, each with a link to its source.
 
-**17 named entries** · 17 active · 0 uncertain · 0 paused
+**19 named entries** · 19 active · 0 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (5) · [Disclosure policies](#disclosure-policies) (12) · [Hall of Fame](#hall-of-fame) (4)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (12) · [Hall of Fame](#hall-of-fame) (4)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -14,7 +14,7 @@ Read the organization's current terms before testing. Neither this list nor a `s
 
 ## Public bug bounties
 
-Active programs with cash rewards · **5**
+Active programs with cash rewards · **7**
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
@@ -23,6 +23,8 @@ Active programs with cash rewards · **5**
 |[Euronodes](https://euronodes.com)|[Policy](https://kb.euronodes.com/bounties/security-bounty/)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|The policy identifies the Limassol operator.|
 |[Exness](https://www.exness.com)|[HackerOne](https://hackerone.com/exness)|<span title="Money">💰</span>|The public HackerOne programme pays cash rewards.<br>Launched Mar 2022 · [Exness governance page](https://www.exness.org/governance)|
 |[Site.pro](https://site.pro)|[Policy](https://site.pro/bounty/)|<span title="Money">💰</span>|The bounty page pays for verified reports. It identifies Site.pro Ltd in Limassol.|
+|[SKIN.CLUB](https://skin.club)|[Bugcrowd](https://bugcrowd.com/engagements/skinclub-public)|<span title="Money">💰</span>|Rewards of up to 3,000 USD on the roster. Moontain Limited in Nicosia runs the game item site.<br>[SKIN.CLUB company details](https://skin.club)|
+|[Stripchat](https://stripchat.com)|[HackerOne](https://hackerone.com/stripchat)|<span title="Money">💰</span>|Adult live streaming site. The operator is registered in Cyprus.<br>[Stripchat terms](https://stripchat.com/terms)|
 
 ## Disclosure policies
 

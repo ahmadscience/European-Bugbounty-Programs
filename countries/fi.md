@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Finland: 9 bug bounties, 56 disclosure policies and 77 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Finland: 10 bug bounties, 55 disclosure policies and 77 security contacts, each with a link to its source.
 
-**143 named entries** · 142 active · 1 uncertain · 0 paused
+**144 named entries** · 142 active · 2 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (10) · [Disclosure policies](#disclosure-policies) (56) · [Contact only](#contact-only) (77) · [Hall of Fame](#hall-of-fame) (8)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (10) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (56) · [Contact only](#contact-only) (77) · [Hall of Fame](#hall-of-fame) (7)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -28,6 +28,14 @@ Active programs with cash rewards · **8**
 |[WithSecure](https://www.withsecure.com)|[Policy](https://www.withsecure.com/en/about-us/vulnerability-reward-program/)|<span title="Money">💰</span>|-|
 |[Wolt](https://wolt.com)|[HackerOne](https://hackerone.com/wolt)<br>[security.txt](https://wolt.com/.well-known/security.txt)|<span title="Money">💰</span>|The contact file points to HackerOne and expires on 2027-07-31. The delivery company is based in Helsinki.<br>[Finnish business register](https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=2646674-9)|
 |[LähiTapiola](https://lahitapiola.fi) <span title="Uncertain status">⚠️</span>|HackerOne|<span title="Money">💰</span> ?|The insurer opened a public bug bounty on HackerOne in 2015. The HackerOne page now asks for a login, so its current state is unconfirmed. The contact file writes its mailbox as security at lahitapiola.fi and has no Expires field.<br>[LähiTapiola news on the programme](https://www.lahitapiola.fi/tietoa-lahitapiolasta/uutishuone/ajankohtaista/1310388874909/)|
+
+## Private bug bounties
+
+Participation requires an invitation from the organization or the platform.
+
+|Organization|Reporting|Rewards|Notes and source|
+|---|---|---|---|
+|[UpCloud](https://upcloud.com)|[Intigriti](https://www.intigriti.com/programs/upcloud/upcloud/detail)|<span title="Money">💰</span>|Rewards from 50 to 5,000 EUR. The cloud provider is based in Helsinki. Researchers must apply to join.|
 
 ## Disclosure policies
 
@@ -63,7 +71,6 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Mirka](https://mirka.com)|[Policy](https://www.mirka.com/en/vdp/)<br>[security.txt](https://www.mirka.com/.well-known/security.txt)|-|The contact file gives security@mirka.com and expires on 2027-12-31. The policy authorises research done in good faith. The abrasives maker is based in Jepua.<br>[Finnish business register](https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=0721789-4)|
 |[Moosedog](https://moosedog.fi)|[Policy](https://moosedog.fi/.well-known/disclosure-policy.txt)<br>[security.txt](https://moosedog.fi/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The contact file gives security@moosedog.fi and expires on 2028-06-30. The file also links to a hall of fame. The consultancy is based in Turku.<br>[Moosedog company details](https://moosedog.fi/)|
 |[Nokia](https://www.nokia.com)|[Policy](https://www.nokia.com/we-are-nokia/security/products/cvd/)<br>[security.txt](https://www.nokia.com/.well-known/security.txt)|-|-|
-|[Nordea](https://www.nordea.com)|[HackerOne](https://hackerone.com/nordea)|<span title="Hall of Fame">🏆</span>|The bank covers the whole Nordic region. Its parent, Nordea Bank Abp, is registered in Finland.<br>[Finnish business register](https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=2858394-9)|
 |[Normet](https://www.normet.com)|[Policy](https://www.normet.com/en/security/cvd)|-|The policy covers mining and tunnelling machines and says there is no bug bounty. The company is based in Iisalmi.<br>[Finnish business register](https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=1514200-1)|
 |[Optomed](https://www.optomed.com)|[Policy](https://www.optomed.com/vulnerability-disclosure-policy/)|-|The policy covers eye cameras and offers safe harbour. The company is based in Oulu.<br>[Optomed contact page](https://www.optomed.com/contact/)|
 |[OURA](https://ouraring.com)|[Intigriti](https://www.intigriti.com/programs/ourahealthoy/ouravulnerabilitydisclosureprogram/detail)|-|Oura Health Oy makes the Oura Ring and is based in Oulu.<br>[Oura terms and conditions](https://ouraring.com/terms-and-conditions)|
@@ -91,6 +98,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Wärtsilä](https://wartsila.com)|[Intigriti](https://www.intigriti.com/programs/wartsila/wartsila-vdp/detail)<br>[security.txt](https://www.wartsila.com/.well-known/security.txt)|-|The contact file gives psirt@wartsila.com and expires on 2027-12-10. Reports can also go to the company's own page at www.wartsila.com/contact/report-vulnerability, which promises no legal action for good faith research. Head office in Helsinki.<br>[Wärtsilä contact page](https://www.wartsila.com/contact)|
 |[Web Your Services](https://wys.fi)|[Policy](https://www.wys.fi/security)<br>[security.txt](https://www.wys.fi/.well-known/security.txt)|-|The contact file gives helpdesk@wys.fi and expires on 2027-12-18. The page covers the WYS Platform and its third party components. The company is based in Helsinki.<br>[Web Your Services site](https://www.wys.fi/)|
 |[Wiurila Manor](https://wiurilankartano.fi)|[Policy](https://wiurilankartano.fi/luottamus)<br>[security.txt](https://wiurilankartano.fi/.well-known/security.txt)|-|The contact file gives security@wiurilankartano.fi and expires on 2027-06-12. The page promises a reply within 72 hours. The manor in Salo runs a restaurant, museums and lodging.<br>[Wiurila Manor site](https://wiurilankartano.fi/)|
+|[Nordea](https://www.nordea.com) <span title="Uncertain status">⚠️</span>|[HackerOne](https://hackerone.com/nordea)|-|The bank covers the whole Nordic region. Its parent, Nordea Bank Abp, is registered in Finland. HackerOne only has a placeholder page that says it knows no reporting guidelines for the company, and no other reporting route was found.<br>[Finnish business register](https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=2858394-9)|
 
 ## Contact only
 
@@ -184,7 +192,6 @@ These programs may credit researchers publicly. Terms vary.
 - [all3D](https://www.all3d.fi/en/security-vulnerability-policy)
 - [Choicely](https://www.choicely.com/security/vulnerability-disclosure)
 - [Moosedog](https://moosedog.fi/.well-known/disclosure-policy.txt)
-- [Nordea](https://hackerone.com/nordea)
 - [Tietoturva ry](https://tietoturva.fi/en/tietoturva-ry-vulnerability-disclosure-policy)
 - [Valmet](https://www.valmet.com/company/innovation/advisories/)
 - [VR Group](https://bugcrowd.com/engagements/vr-group-mbb-og1)

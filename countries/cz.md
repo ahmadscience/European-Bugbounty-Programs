@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Czechia: 9 bug bounties, 6 disclosure policies and 16 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Czechia: 10 bug bounties, 6 disclosure policies and 16 security contacts, each with a link to its source.
 
-**32 named entries** · 31 active · 0 uncertain · 1 paused
+**33 named entries** · 32 active · 0 uncertain · 1 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (10) · [Disclosure policies](#disclosure-policies) (6) · [Contact only](#contact-only) (16) · [Hall of Fame](#hall-of-fame) (5)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (11) · [Disclosure policies](#disclosure-policies) (6) · [Contact only](#contact-only) (16) · [Hall of Fame](#hall-of-fame) (5)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -14,7 +14,7 @@ Read the organization's current terms before testing. Neither this list nor a `s
 
 ## Public bug bounties
 
-Active programs with cash rewards · **9**
+Active programs with cash rewards · **10**
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
@@ -27,6 +27,7 @@ Active programs with cash rewards · **9**
 |[SatoshiLabs](https://satoshilabs.com) - [Trezor](https://trezor.io)|[Policy](https://trezor.io/security)|<span title="Money">💰</span>|Rewards up to 100,000 USD for critical issues. The security.txt has no Expires field.<br>[security.txt](https://trezor.io/.well-known/security.txt)|
 |[Seznam.cz](https://www.seznam.cz)|[Policy](https://www.seznam.cz/.well-known/security-policy.html)<br>[security.txt](https://seznam.cz/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Rewards for high or critical issues. The hall of fame lists rewards paid in CZK.|
 |[Sykora IT](https://www.sykorait.com)|[Bugcrowd](https://bugcrowd.com/engagements/sykora-it-market)|<span title="Money">💰</span>|Atlassian Marketplace app vendor.|
+|[WebGroup Czech Republic](https://www.xvideos.com) - [XVIDEOS](https://www.xvideos.com)|[HackerOne](https://hackerone.com/xvideos)|<span title="Money">💰</span>|Adult video sites. The operator is registered in Prague.<br>[XVIDEOS terms](https://info.xvideos.net/legal/tos)|
 |[Volkswagen Group](https://www.volkswagen-group.com) - [Škoda Auto](https://www.skoda-auto.com) <span title="Paused">⏸️</span>|[Intigriti](https://app.intigriti.com/programs/skodaauto/skodaautoprivatebugbountyprogram/detail)|<span title="Money">💰</span>|Run by Škoda Auto for the MyŠkoda app. Intigriti lists it as suspended.|
 
 ## Disclosure policies

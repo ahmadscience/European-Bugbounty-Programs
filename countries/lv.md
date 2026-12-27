@@ -2,15 +2,23 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Latvia: 33 disclosure policies, each with a link to its source.
+Where to report a security vulnerability to organizations based in Latvia: 1 bug bounty and 33 disclosure policies, each with a link to its source.
 
-**33 named entries** · 33 active · 0 uncertain · 0 paused
+**34 named entries** · 34 active · 0 uncertain · 0 paused
 
-**Jump to:** [Disclosure policies](#disclosure-policies) (33)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (33)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
 Read the organization's current terms before testing. Neither this list nor a `security.txt` grants permission to test.
+
+## Public bug bounties
+
+Active programs with cash rewards · **1**
+
+|Organization|Reporting|Rewards|Notes and source|
+|---|---|---|---|
+|[eazyBI](https://eazybi.com)|[Bugcrowd](https://bugcrowd.com/engagements/eazybi)|<span title="Money">💰</span>|Atlassian Marketplace app vendor in Jurmala. Rewards of up to 3,000 USD on the roster.<br>[Atlassian Marketplace vendor address](https://marketplace.atlassian.com/vendors/866502)|
 
 ## Disclosure policies
 

@@ -268,3 +268,14 @@
   program_url: https://www.eleving.com/responsible-vulnerability-disclosure
   rewards: []
   comment: The Riga company offers no financial compensation but may promote a reporter's work.
+
+- name: eazyBI
+  url: https://eazybi.com
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/eazybi
+  rewards: [money]
+  source: https://marketplace.atlassian.com/vendors/866502
+  source_name: Atlassian Marketplace vendor address
+  comment: Atlassian Marketplace app vendor in Jurmala. Rewards of up to 3,000 USD on the roster.

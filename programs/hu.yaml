@@ -119,3 +119,14 @@
   program_url: https://nki.gov.hu/intezet/tartalom/incidens-bejelentes/
   rewards: []
   comment: The national cyber security institute invites incident and vulnerability reports through its published intake forms.
+
+- name: META-INF
+  url: https://www.meta-inf.hu
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/metainfkft
+  rewards: [money]
+  source: https://marketplace.atlassian.com/vendors/4907
+  source_name: Atlassian Marketplace vendor address
+  comment: Atlassian Marketplace app vendor in Budapest. Rewards of up to 1,500 USD on the roster.

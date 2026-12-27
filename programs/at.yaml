@@ -287,3 +287,36 @@
   source: https://ggez.gg/impressum
   source_name: GGEZ.GG imprint
   comment: The contact file gives security@ggez.gg and expires on 2027-03-31. A registered sole trader in Vienna runs the game statistics site.
+
+- name: Red Bull
+  url: https://www.redbull.com
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.intigriti.com/programs/redbull/redbull/detail
+  rewards: [swag]
+  source: https://api.gleif.org/api/v1/lei-records/5299000HTNHA5ACH9N32
+  source_name: LEI register record
+  comment: Reports are rewarded with Red Bull products, not money. The company is based in Fuschl am See.
+
+- name: Bitpanda
+  url: https://www.bitpanda.com
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/bitpanda-og-bb
+  rewards: [money]
+  source: https://www.bitpanda.com/en/legal/bug-bounty
+  source_name: Bitpanda bug bounty page
+  comment: Rewards of up to 15,000 USD on the roster.
+
+- name: celix Solutions
+  url: https://www.celix.at
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/celix-solutions-market
+  rewards: [money]
+  source: https://marketplace.atlassian.com/vendors/37642
+  source_name: Atlassian Marketplace vendor address
+  comment: Atlassian Marketplace app vendor in Wien. Rewards of up to 1,500 USD on the roster.

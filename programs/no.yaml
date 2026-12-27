@@ -48,11 +48,13 @@
   platform: intigriti
   visibility: private-known
   type: bug-bounty
-  rewards: []
+  status: paused
+  program_url: https://www.intigriti.com/programs/kahoot/kahoot/detail
+  rewards: [money]
   security_txt: https://kahoot.com/.well-known/security.txt
   source: https://trust.kahoot.com/higher-education-enterprise-customers/
   source_name: Kahoot! Trust Center
-  comment: Kahoot confirms the program. Access and reward terms are unpublished on this page.
+  comment: Kahoot confirms the program. Rewards of up to 5,000 EUR, and researchers must apply to join. Intigriti showed the program as suspended on 2026-12-27.
 
 - name: Kahoot
   url: https://kahoot.com
@@ -213,10 +215,12 @@
   platform: intigriti
   visibility: public
   type: bug-bounty
+  status: paused
   program_url: https://app.intigriti.com/researcher/programs/visma/visma
   rewards: [money]
   source: https://www.visma.com/trust-centre/responsible-disclosure
   source_name: Visma
+  comment: Intigriti showed the program as suspended on 2026-12-27.
 
 - name: Visma
   url: https://visma.no
@@ -276,12 +280,12 @@
 
 - name: Gjensidige
   url: https://www.gjensidige.no
-  platform: hackerone
+  platform: none
   visibility: public
-  type: vdp
-  program_url: https://hackerone.com/gjensidige
-  rewards: [hall-of-fame]
+  type: contact-only
+  rewards: []
   security_txt: https://www.gjensidige.no/.well-known/security.txt
+  comment: The contact file gives sikkerhet@gjensidige.no and expires on 2026-12-31.
 
 - name: Kongsberg Gruppen
   url: https://www.kongsberg.com
@@ -308,8 +312,10 @@
   platform: hackerone
   visibility: public
   type: vdp
+  status: unknown
   program_url: https://hackerone.com/norskhydroasa
-  rewards: [hall-of-fame]
+  rewards: []
+  comment: HackerOne only has a placeholder page that says it knows no reporting guidelines for the company, and no other reporting route was found.
 
 - name: NorgesGruppen
   url: https://www.norgesgruppen.no
@@ -398,8 +404,10 @@
   platform: hackerone
   visibility: public
   type: vdp
+  status: unknown
   program_url: https://hackerone.com/telenor_group
-  rewards: [hall-of-fame]
+  rewards: []
+  comment: HackerOne only has a placeholder page that says it knows no reporting guidelines for the company. Telenor Norge, listed separately, publishes a contact file.
 
 - name: Telenor
   url: https://www.telenor.no
@@ -540,9 +548,10 @@
   platform: hackerone
   visibility: public
   type: vdp
+  status: unknown
   program_url: https://hackerone.com/handelsbanken
   rewards: []
-  comment: Nordic group, covers Handelsbanken Norge.
+  comment: Nordic group, covers Handelsbanken Norge. HackerOne only has a placeholder page that says it knows no reporting guidelines for the company. The group's contact file is listed under Sweden.
 
 - name: Helse Sør-Øst
   url: https://helse-sorost.no
@@ -724,15 +733,6 @@
   program_url: https://hackerone.com/nettavisen_sport
   rewards: []
   comment: Program terms and scope are unconfirmed.
-
-- name: Telia
-  url: https://www.telia.no
-  platform: hackerone
-  visibility: public
-  type: vdp
-  program_url: https://hackerone.com/teliasoneraab
-  rewards: []
-  comment: Nordic group, no Norway-specific scope confirmed.
 
 - name: reMarkable
   url: https://remarkable.com
@@ -1018,3 +1018,14 @@
   source: https://skrift.md/
   source_name: Skrift site
   comment: The security page explains how to report and promises an answer when the flaw is fixed. The Norwegian company makes the medical notes service.
+
+- name: Posten Bring
+  url: https://www.postenbring.no
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://www.intigriti.com/programs/postenbringas/vdp/detail
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/213800TR2QUHTOHDPR41
+  source_name: LEI register record
+  comment: No rewards. Covers the mail and logistics group's bring.com and mybring.com services.

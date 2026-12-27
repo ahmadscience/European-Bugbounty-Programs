@@ -145,11 +145,13 @@
   platform: intigriti
   visibility: private-known
   type: bug-bounty
+  status: paused
+  program_url: https://www.intigriti.com/programs/fortnox/fortnox/detail
   rewards: [money]
   security_txt: https://www.fortnox.se/.well-known/security.txt
   source: https://www.fortnox.se/integritet-och-sakerhet/bug-bounty
   source_name: Fortnox
-  comment: Fortnox points researchers seeking rewards to its Intigriti program.
+  comment: Rewards from 25 to 2,000 EUR. The accounting software company is based in Växjö. Its contact file, which expires on 2027-12-27, sends reports to this program. Researchers must apply to join. Intigriti showed the program as suspended on 2026-12-27.
 
 - name: Glesys
   url: https://www.glesys.com
@@ -185,8 +187,10 @@
   platform: hackerone
   visibility: public
   type: bug-bounty
+  status: paused
   program_url: https://hackerone.com/klarna
   rewards: [money]
+  comment: Reports are paused until 2027-01-11.
 
 - name: Lovable
   url: https://lovable.dev
@@ -688,3 +692,51 @@
   source: https://eclean.gg/legal/impressum/
   source_name: eclean imprint
   comment: The contact file gives security@eclean.gg and expires on 2028-10-01. eclean Labs AB in Skellefteå makes a Windows cleaning app. Its policy offers safe harbour and optional credit.
+
+- name: Refined
+  url: https://www.refined.com
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/refined2
+  rewards: [money]
+  source: https://www.refined.com/contact
+  source_name: Refined contact page
+  comment: Atlassian Marketplace app vendor in Malmö. Rewards of up to 2,500 USD on the roster.
+
+- name: Voi
+  url: https://www.voi.com
+  unit: Voi scooters
+  unit_url: https://www.voi.com
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  status: paused
+  program_url: https://www.intigriti.com/programs/voi/voiscooters/detail
+  rewards: [money]
+  source: https://api.gleif.org/api/v1/lei-records/636700A5Q19VEFLZYA13
+  source_name: LEI register record
+  comment: Covers the scooters, with rewards of up to 3,500 EUR. Intigriti showed the program as suspended on 2026-12-27.
+
+- name: Soundtrack
+  url: https://www.soundtrack.io
+  platform: intigriti
+  visibility: public
+  type: bug-bounty
+  status: paused
+  program_url: https://www.intigriti.com/programs/syb/soundtrackyourbrand/detail
+  rewards: [money]
+  security_txt: https://www.soundtrack.io/.well-known/security.txt
+  source: https://www.soundtrack.io/.well-known/security.txt
+  source_name: Soundtrack contact file
+  comment: Rewards from 50 to 3,500 EUR. The contact file of the Stockholm music service, which expires on 2027-06-24, gives this program and security@soundtrack.io. Intigriti showed the program as suspended on 2026-12-27.
+
+- name: Telia Company
+  url: https://www.teliacompany.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  source: https://trusted-introducer.org/trusted-introducer/directory/teams/teliacert/
+  source_name: Trusted Introducer directory of security teams
+  comment: TeliaCERT, the group's certified security team, takes reports at cert@teliacompany.com for Telia's networks in the Nordic and Baltic countries.

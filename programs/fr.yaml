@@ -1047,3 +1047,27 @@
   source: https://www.urlr.me/en/legal-notices/
   source_name: URLR legal notice
   comment: The contact file gives security@urlr-mail.com and expires on 2027-11-26. The company runs the link shortener from Orléans.
+
+- name: DataDome
+  url: https://datadome.co
+  unit: Bot Bounty
+  unit_url: https://datadome.co
+  platform: yeswehack
+  visibility: public
+  type: bug-bounty
+  program_url: https://yeswehack.com/programs/datadome-bot-bounty
+  rewards: [money]
+  source: https://yeswehack.com/programs/datadome-bug-bounty
+  source_name: DataDome main program
+  comment: A separate challenge that pays from 200 to 1,000 EUR for getting past the bot protection.
+
+- name: Creativas
+  url: https://creativas.io
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugcrowd.com/engagements/creativas
+  rewards: [money]
+  source: https://marketplace.atlassian.com/vendors/1214340
+  source_name: Atlassian Marketplace vendor address
+  comment: Atlassian Marketplace app vendor in Paris. Rewards of up to 1,500 USD on the roster.

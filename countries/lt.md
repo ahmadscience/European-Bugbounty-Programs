@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Lithuania: 8 bug bounties, 8 disclosure policies and 3 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Lithuania: 10 bug bounties, 8 disclosure policies and 3 security contacts, each with a link to its source.
 
-**21 named entries** · 19 active · 2 uncertain · 0 paused
+**24 named entries** · 21 active · 2 uncertain · 1 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (8) · [Disclosure policies](#disclosure-policies) (10) · [Contact only](#contact-only) (3) · [Hall of Fame](#hall-of-fame) (5)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (11) · [Disclosure policies](#disclosure-policies) (10) · [Contact only](#contact-only) (3) · [Hall of Fame](#hall-of-fame) (5)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -14,18 +14,21 @@ Read the organization's current terms before testing. Neither this list nor a `s
 
 ## Public bug bounties
 
-Active programs with cash rewards · **8**
+Active programs with cash rewards · **10**
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
+|[Agilis LT](https://www.simple-reports.com)|[Bugcrowd](https://bugcrowd.com/engagements/agilislt)|<span title="Money">💰</span>|Atlassian Marketplace app vendor in Vilnius. Rewards of up to 1,500 USD on the roster.<br>[Atlassian Marketplace vendor address](https://marketplace.atlassian.com/vendors/1215481)|
 |[Bitė Group](https://www.bitegroup.net)|[Policy](https://www.bite.lt/atsakingas-atskleidimas)<br>[security.txt](https://www.bite.lt/security.txt)|<span title="Money">💰</span>|Covers Bitė Lietuva and Bite Latvia. Rewards are paid in euro or as Bitė shop vouchers. The policy page returned HTTP 403 to plain automated requests.<br>[Bitė Group about page](https://www.bitegroup.net/group/about)|
 |[CYBORA](https://cybora.tech)|[Policy](https://cybora.tech/resources/bug-bounty-program)<br>[security.txt](https://cybora.tech/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|The UAB CYBORA programme in Vilnius pays EUR 10 to EUR 1,000 by severity and offers optional public recognition.<br>[CYBORA contacts](https://cybora.tech/contacts)|
 |[Hostinger](https://www.hostinger.com)|[HackerOne](https://hackerone.com/hostinger)<br>[security.txt](https://www.hostinger.com/.well-known/security.txt)|<span title="Money">💰</span>|[Hostinger bug bounty terms](https://www.hostinger.com/legal/responsible-disclosure-policy)|
 |[Komerza](https://komerza.com)|[Policy](https://komerza.com/legal/security)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|The Vilnius company offers discretionary bounties and optional public credit. Its contact file expired on 2026-08-29.<br>[Komerza legal information](https://komerza.com/legal)|
 |[MB GRIMM.LT](https://grimm.lt) - [PDVS](https://pdvs.lt)|[Policy](https://pdvs.lt/pazeidziamumu-atskleidimas/)<br>[security.txt](https://pdvs.lt/.well-known/security.txt)|<span title="Money">💰</span>|Version 3 of the disclosure policy, effective 5 December 2026, offers cash rewards by severity up to EUR 2,000.<br>[Operator and registered address](https://pdvs.lt/privatumo-politika/)|
 |[NOD Baltic](https://nodbaltic.com)|[Policy](https://nodbaltic.com/bug-bounty-bug-bounty-programa/)|<span title="Money">💰</span>|The policy accepts reports at support@nodbaltic.com. Payout amounts are set at the Vilnius company's discretion.<br>[NOD Baltic privacy policy and operator](https://nodbaltic.com/privatumo-politika/)|
+|[Nord Security](https://nordsecurity.com)|[Bugcrowd](https://bugcrowd.com/engagements/nord-security-mbb)|<span title="Money">💰</span>|Covers NordVPN and other Nord products, with rewards of up to 50,000 USD on the roster. The headquarters is in Vilnius.<br>[Nord Security careers page](https://nordsecurity.com/careers/)|
 |[Paysera](https://www.paysera.com)|[Policy](https://www.paysera.com/v2/en/safety/bug-bounty-program)|<span title="Money">💰</span>|The Lithuanian payment institution publishes the programme and sets reward amounts by the harm a vulnerability could cause; reports go to security@paysera.com.|
 |[Vinted](https://www.vinted.com)|[Bugcrowd](https://bugcrowd.com/engagements/vinted-uab-mbb)|<span title="Money">💰</span>|-|
+|[Hostinger](https://www.hostinger.com) - [Sprint program](https://www.hostinger.com) <span title="Paused">⏸️</span>|[Intigriti](https://www.intigriti.com/programs/hostinger/hostingersprintprogrampov/detail)|<span title="Money">💰</span>|A second, time-limited program with rewards from 100 to 25,000 EUR. Intigriti showed the program as suspended on 2026-12-27.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/894500QM0U6LWXLTOR14)|
 
 ## Disclosure policies
 

@@ -6,11 +6,12 @@
   platform: intigriti
   visibility: public
   type: bug-bounty
+  status: paused
   program_url: https://app.intigriti.com/programs/allegro/allegrobugbounty/detail
   rewards: [money]
   source: https://allegro.pl/.well-known/security.txt
   source_name: security.txt
-  comment: Covers allegro.pl, allegro.cz and allegro.sk. The security.txt has no Expires field.
+  comment: Covers allegro.pl, allegro.cz and allegro.sk. The security.txt has no Expires field. Intigriti showed the program as suspended on 2026-12-27.
 
 - name: Almarise
   url: https://almarise.com

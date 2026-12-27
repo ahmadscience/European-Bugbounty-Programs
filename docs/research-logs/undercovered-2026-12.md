@@ -612,3 +612,41 @@ A slow repeat of 2,409 timeouts and server errors found five more files, none of
 **Leads left for later.** Silver Gold Bull has a bug bounty page for its Irish shop, but returns HTTP 403 and looks Canadian. DiscoverJ has a full policy and names no operator or country. Eaton's policy needs an ordinary browser. OrderEasy in Albania asks for security reports on its security page and names no company. Bank of Ireland and Workhuman still publish no reporting route that could be verified.
 
 **Recheck soon.** EcoVision, CourseCompass and Kredo Finance expire on 2026-12-31.
+
+## Platform roster pass · all countries · 2026-12-27
+
+This pass matched every public program on HackerOne, Bugcrowd, Intigriti and YesWeHack against `programs/`, in both directions. The owner asked whether the [bounty-targets-data](https://github.com/arkadiyt/bounty-targets-data) files were being used in full. They were not.
+
+| Source | Programs | Listed before | Unmatched |
+|---|---|---|---|
+| HackerOne file | 424 | 78 | 346 |
+| Bugcrowd file | 296 | 72 | 224 |
+| Intigriti file | 122 | 87 | 35 |
+| YesWeHack file | 47 | 32 | 15 |
+
+**Cause of the gap.** `scripts/discover.py` reported a program only if a domain in its scope had a European ending, such as `.de`. Companies that only use `.com` were dropped without a message, and [the German log](de.md) had left the roster check open. The script now reports every program whose page is not in `programs/`, and marks it `?` when the scope gives no hint of a country. `tests/test_discover.py` covers this.
+
+**Intigriti's own list is longer than the file.** Its [public program list](https://app.intigriti.com/api/core/public/programs) returned 202 programs against 122 in the mirrored file. It also includes suspended programs (status 4) and programs that researchers must apply to join (confidentiality level 2). The script now reads it too.
+
+**How headquarters were settled.** For Atlassian app makers on Bugcrowd, the vendor page on the Atlassian Marketplace gives a postal address. Other operators were checked against the LEI register, their own imprint, terms or contact page. HackerOne program pages need a browser, so open status came from the roster and a sample was opened in Chromium.
+
+**What was added.** 60 programs from the rosters and 17 from Intigriti's list. Telia Company moved to Sweden with TeliaCERT's contact address from the Trusted Introducer directory. Examples are Nextcloud, SoundCloud, Henkel, GetYourGuide, Fresenius, the German EUDI Wallet, InnoGames, Red Bull, Nord Security, vidaXL, VFS Global, Refined, META-INF and 30 app makers.
+
+**What was corrected**
+
+- Seventeen Intigriti programs that were listed as active are suspended, so they are now `paused`. Randstad's is suspended too, but its own policy page still works. Monzo has reopened. Klarna has paused reports until 2027-01-11.
+- Nordea, Norsk Hydro, Telenor and Handelsbanken in Norway pointed to HackerOne pages that say "There are no known guidelines for reporting potential security vulnerabilities to this organization". Those are placeholders, not programs. The entries are kept as `unknown`.
+- Gjensidige had the same placeholder and is now listed for its own contact file. Telia had it too.
+- SAP's invitation-only program page on Bugcrowd can be read again.
+
+**Rejected**
+
+- Head office outside Europe: Intercom, Semrush, 3CX (head office in Tampa), Veeam, Spacelift, eToro, Elementor, inDrive, Playtika, Deribit, 1win, EPAM, ClickHouse, Business Insider, Assa Abloy Americas, Flywire, Grafana, Uphold and Daytona.
+- ICI Paris XL, Kruidvat and Watsons run under AS Watson in Hong Kong. GRW Trading, which belongs with vidaXL's shops, is in the United Arab Emirates.
+- Omarchy, Monero, Tor and similar projects have no head office in one European country.
+- Dutch Beginners looks like a one-person business.
+- The WHO COVID-19 app program has an empty page and no response history.
+
+**Leads left for later.** Head office not settled: Nexo, Deriv, mateco, PornBox, Ideals and PeopleCert. OST Consulting has a Belgian domain but no address. Revive Adserver's site blocks automated reading. Pixabay, Pexels and remove.bg belong to Canva, and remove.bg closed its own site on 2026-12-01. 12Build's page gives no address. Randstad's Dutch and German units GULP, Yacht and BMC have suspended programs of their own.
+
+**Recheck soon.** Gjensidige's contact file expires on 2026-12-31. Klarna says it reopens on 2027-01-11.

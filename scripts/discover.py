@@ -8,8 +8,9 @@ Sources, all primary data:
      checked for a security.txt (RFC 9116).
   2. Bug bounty platforms: YesWeHack's public API, which states each program's
      country, and the HackerOne, Intigriti, Bugcrowd and YesWeHack scopes
-     mirrored by arkadiyt/bounty-targets-data. A program whose website or
-     in-scope domains use a European ccTLD becomes a lead for that country.
+     mirrored by arkadiyt/bounty-targets-data, plus Intigriti's own list. Every
+     program not in programs/ is reported. Its country comes from European
+     ccTLDs in scope, or is "?" when there are none.
   3. disclose.io's diodb program list: entries whose policy, security.txt or
      contact address is on a European ccTLD.
 
@@ -44,6 +45,7 @@ from render import COUNTRIES, load  # noqa: E402
 TRANCO = "https://tranco-list.eu/top-1m.csv.zip"
 DIODB = "https://raw.githubusercontent.com/disclose/diodb/master/program-list.json"
 BOUNTY_TARGETS = "https://raw.githubusercontent.com/arkadiyt/bounty-targets-data/main/data/{}_data.json"
+INTIGRITI_API = "https://app.intigriti.com/api/core/public/programs"
 YWH_API = "https://api.yeswehack.com/programs?resultsPerPage=100&page={}"
 
 # Country code -> ccTLDs. Most match the ISO code; these are the exceptions.
@@ -95,6 +97,17 @@ def is_known(host, known):
     return any(".".join(parts[i:]) in known for i in range(len(parts) - 1))
 
 
+def program_key(url):
+    """Platform and handle of a program page, so that variants of one URL compare equal."""
+    host = host_of(url)
+    platform = next((p for p in ("hackerone", "bugcrowd", "intigriti", "yeswehack") if host.endswith(p + ".com")), None)
+    if not platform:
+        return None
+    path = urllib.parse.unquote(urllib.parse.urlsplit(url).path).lower()
+    parts = [x for x in path.split("/") if x not in ("", "researcher", "programs", "engagements", "detail")]
+    return (platform, "/".join(parts)) if parts else None
+
+
 def tranco_domains(per_tld, codes):
     data = zipfile.ZipFile(io.BytesIO(get(TRANCO))).read("top-1m.csv").decode()
     picked = collections.defaultdict(list)
@@ -107,7 +120,11 @@ def tranco_domains(per_tld, codes):
 
 
 def platform_leads(codes):
-    """(country, platform, name, url, evidence) for platform programs with a European signal."""
+    """(country, platform, name, url, evidence) for every platform program.
+
+    The country is "?" when no scope host has a European ccTLD. Those rows still
+    need a person to look at the headquarters: a company on .com has no signal.
+    """
     leads = []
     try:
         page, ywh = 1, []
@@ -124,6 +141,13 @@ def platform_leads(codes):
                               "country field"))
     except OSError as e:
         print(f"YesWeHack API failed: {e}", file=sys.stderr)
+    try:  # includes suspended and apply-to-join programs, which the mirrored data leaves out
+        for p in json.loads(get(INTIGRITI_API)):
+            url = f"https://www.intigriti.com/programs/{p['companyHandle']}/{p['handle']}/detail"
+            leads.append(("?", "intigriti", p["name"].strip(), url,
+                          "suspended" if p.get("status") == 4 else "Intigriti API"))
+    except OSError as e:
+        print(f"Intigriti API failed: {e}", file=sys.stderr)
     for platform in ("hackerone", "intigriti", "bugcrowd", "yeswehack"):
         try:
             programs = json.loads(get(BOUNTY_TARGETS.format(platform)))
@@ -137,10 +161,9 @@ def platform_leads(codes):
                 if "." in target and " " not in target:
                     hosts.append(host_of(target))
             votes = collections.Counter(c for c in map(country_of, hosts) if c in codes)
-            if votes:
-                code, n = votes.most_common(1)[0]
-                url = p.get("url") or f"https://yeswehack.com/programs/{p.get('id')}"
-                leads.append((code, platform, p.get("name", "").strip(), url, f"{n} of {len(hosts)} scope hosts"))
+            url = p.get("url") or f"https://yeswehack.com/programs/{p.get('id')}"
+            code, n = votes.most_common(1)[0] if votes else ("?", 0)
+            leads.append((code, platform, p.get("name", "").strip(), url, f"{n} of {len(hosts)} scope hosts"))
     return leads
 
 
@@ -167,7 +190,9 @@ def main():
     args = ap.parse_args()
     codes = set(args.only.split(",")) if args.only else set(TLDS)
 
-    known = known_hosts(load())
+    programs = load()
+    known = known_hosts(programs)
+    listed = {program_key(p["program_url"]) for p in programs if p.get("program_url")}
     out = ["## Discovery sweep", ""]
     rows = []
     if not args.no_sweep:
@@ -203,8 +228,11 @@ def main():
             out.append(f"| {r['country']}{amb} | {r['rank']} | {r['domain']} | {r['security_txt']} | "
                        f"{r['policy'] or '-'} | {r['problems'] or '-'} |")
     if not args.no_platforms:
-        leads = [l for l in platform_leads(codes) if not is_known(host_of(l[3]), known)]
-        out += ["", "### Platform programs with a European signal", "",
+        leads = {program_key(l[3]): l for l in reversed(platform_leads(codes)) if program_key(l[3]) not in listed}.values()
+        if args.only:
+            leads = [l for l in leads if l[0] != "?"]
+        out += ["", "### Platform programs not in programs/", "",
+                "`?` means no European domain in scope. Check the headquarters by hand.", "",
                 "| Country | Platform | Program | Evidence |", "|---|---|---|---|"]
         out += [f"| {c} | {pf} | [{n}]({u}) | {e} |" for c, pf, n, u, e in sorted(leads)] or ["- none"]
     if not args.no_diodb:

@@ -2,9 +2,9 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Belgium: 36 bug bounties, 28 disclosure policies and 4 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Belgium: 28 bug bounties, 26 disclosure policies and 4 security contacts, each with a link to its source.
 
-**83 named entries** · 68 active · 8 uncertain · 7 paused
+**83 named entries** · 58 active · 8 uncertain · 17 paused
 
 **Jump to:** [Public bug bounties](#public-bug-bounties) (37) · [Private bug bounties](#private-bug-bounties) (5) · [Disclosure policies](#disclosure-policies) (36) · [Contact only](#contact-only) (5) · [Hall of Fame](#hall-of-fame) (3)
 
@@ -14,19 +14,16 @@ Read the organization's current terms before testing. Neither this list nor a `s
 
 ## Public bug bounties
 
-Active programs with cash rewards · **31**
+Active programs with cash rewards · **24**
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
 |[Aikido Security](https://www.aikido.dev)|[Intigriti](https://www.intigriti.com/programs/aikido/aikido/detail)<br>[security.txt](https://aikido.dev/.well-known/security.txt)|<span title="Money">💰</span>|-|
 |[Collibra](https://www.collibra.com)|[Policy](https://www.collibra.com/legal/documents/collibra-bug-bounty-program-rules)<br>[security.txt](https://www.collibra.com/.well-known/security.txt)|<span title="Money">💰</span>|Rewards of 10 to 500 USD per vulnerability.|
-|[Colruyt Group](https://www.colruytgroup.com)|[Intigriti](https://www.intigriti.com/programs/colruyt/colruytgroupidcheck/detail)|<span title="Money">💰</span>|-|
 |[Delen Private Bank](https://www.delen.bank)|[Intigriti](https://www.intigriti.com/programs/delenprivatebank/privatebankdelen/detail)|<span title="Money">💰</span>|-|
-|[DPG Media](https://www.dpgmediagroup.com)|[Intigriti](https://www.intigriti.com/programs/dpgm/dpgmedia/detail)<br>[security.txt](https://www.dpgmedia.be/.well-known/security.txt)|<span title="Money">💰</span>|Catch-all program for DPG Media sites without their own program.|
 |[DPG Media](https://www.dpgmediagroup.com) - [Algemeen Dagblad](https://www.ad.nl)|[Intigriti](https://www.intigriti.com/programs/dpgm/algemeendagblad/detail)|<span title="Money">💰</span>|-|
 |[DPG Media](https://www.dpgmediagroup.com) - [De Morgen](https://www.demorgen.be)|[Intigriti](https://www.intigriti.com/programs/dpgm/demorgen/detail)<br>[security.txt](https://demorgen.be/.well-known/security.txt)|<span title="Money">💰</span>|-|
 |[DPG Media](https://www.dpgmediagroup.com) - [de Volkskrant](https://www.volkskrant.nl)|[Intigriti](https://www.intigriti.com/programs/dpgm/devolkskrant/detail)|<span title="Money">💰</span>|-|
-|[DPG Media](https://www.dpgmediagroup.com) - [Het Laatste Nieuws](https://www.hln.be)|[Intigriti](https://www.intigriti.com/programs/dpgm/hetlaatstenieuws/detail)<br>[security.txt](https://hln.be/.well-known/security.txt)|<span title="Money">💰</span>|-|
 |[DPG Media](https://www.dpgmediagroup.com) - [Het Parool](https://www.parool.nl)|[Intigriti](https://www.intigriti.com/programs/dpgm/hetparool/detail)|<span title="Money">💰</span>|-|
 |[DPG Media](https://www.dpgmediagroup.com) - [Humo](https://www.humo.be)|[Intigriti](https://www.intigriti.com/programs/dpgm/humo/detail)<br>[security.txt](https://humo.be/.well-known/security.txt)|<span title="Money">💰</span>|-|
 |[DPG Media](https://www.dpgmediagroup.com) - [Libelle](https://www.libelle.nl)|[Intigriti](https://www.intigriti.com/programs/dpgm/libelle/detail)|<span title="Money">💰</span>|-|
@@ -41,19 +38,22 @@ Active programs with cash rewards · **31**
 |[KU Leuven](https://www.kuleuven.be) - Housing application|[Intigriti](https://www.intigriti.com/programs/kuleuven/huisvesting/detail)|<span title="Money">💰</span>|-|
 |[KU Leuven](https://www.kuleuven.be) - Online enrollment application|[Intigriti](https://www.intigriti.com/programs/kuleuven/onlineinschrijvingenbetalingstoepassing/detail)|<span title="Money">💰</span>|-|
 |[Mobile Vikings](https://mobilevikings.be)|[Intigriti](https://www.intigriti.com/programs/mv/mobilevikings/detail)<br>[security.txt](https://mobilevikings.be/.well-known/security.txt)|<span title="Money">💰</span>|-|
-|[Nexuzhealth](https://www.nexuzhealth.com)|[Intigriti](https://www.intigriti.com/programs/nexuzhealth/nexuzhealth/detail)|<span title="Money">💰</span>|-|
 |[Nexuzhealth](https://www.nexuzhealth.com) - Web PACS|[Intigriti](https://www.intigriti.com/programs/uz%20leuven/nexuzhealthwebpacs/detail)|<span title="Money">💰</span>|Run under the UZ Leuven account on Intigriti.|
 |[Port of Antwerp-Bruges](https://www.portofantwerpbruges.com)|[Intigriti](https://www.intigriti.com/programs/portofantwerp/portofantwerp/detail)<br>[security.txt](https://portofantwerpbruges.com/.well-known/security.txt)|<span title="Money">💰</span>|-|
 |[Telenet](https://www.telenet.be)|[Intigriti](https://www.intigriti.com/programs/telenet/telenetgroup/detail)|<span title="Money">💰</span>|Covers Telenet, BASE, Wyre and Tadaam. Policy PDF on telenet.be.|
-|[Tomorrowland](https://www.tomorrowland.com)|[Intigriti](https://www.intigriti.com/programs/tomorrowland/tomorrowland/detail)|<span title="Money">💰</span>|-|
 |[Torfs](https://www.torfs.be)|[Intigriti](https://www.intigriti.com/programs/torfs/torfs/detail)|<span title="Money">💰</span>|-|
-|[UZ Leuven](https://www.uzleuven.be)|[Intigriti](https://www.intigriti.com/programs/uz%20leuven/uzleuven/detail)|<span title="Money">💰</span>|Its security.txt expired in November 2026.|
 |[UZ Leuven](https://www.uzleuven.be) - [eHealth Hub VZN KUL](https://www.vznkul.be)|[Intigriti](https://www.intigriti.com/programs/uz%20leuven/ehealthhub%26meta-hubvznkul/detail)|<span title="Money">💰</span>|-|
-|[VRT](https://www.vrt.be)|[Intigriti](https://www.intigriti.com/programs/vrtnv/vrtnv/detail)|<span title="Money">💰</span>|-|
+|[Colruyt Group](https://www.colruytgroup.com) <span title="Paused">⏸️</span>|[Intigriti](https://www.intigriti.com/programs/colruyt/colruytgroupidcheck/detail)|<span title="Money">💰</span>|Intigriti showed the program as suspended on 2026-12-27.|
+|[DPG Media](https://www.dpgmediagroup.com) <span title="Paused">⏸️</span>|[Intigriti](https://www.intigriti.com/programs/dpgm/dpgmedia/detail)<br>[security.txt](https://www.dpgmedia.be/.well-known/security.txt)|<span title="Money">💰</span>|Catch-all program for DPG Media sites without their own program. Intigriti showed the program as suspended on 2026-12-27.|
+|[DPG Media](https://www.dpgmediagroup.com) - [Het Laatste Nieuws](https://www.hln.be) <span title="Paused">⏸️</span>|[Intigriti](https://www.intigriti.com/programs/dpgm/hetlaatstenieuws/detail)<br>[security.txt](https://hln.be/.well-known/security.txt)|<span title="Money">💰</span>|Intigriti showed the program as suspended on 2026-12-27.|
 |[Kinepolis](https://kinepolis.com) <span title="Paused">⏸️</span>|[Intigriti](https://www.intigriti.com/programs/kinepolis/website/detail)|<span title="Money">💰</span>|Intigriti lists the program as suspended.|
 |[Lansweeper](https://www.lansweeper.com) <span title="Paused">⏸️</span>|[Intigriti](https://www.intigriti.com/programs/lansweeper/lansweeper1/detail)|<span title="Money">💰</span>|Intigriti lists the program as suspended.|
 |[Lansweeper](https://www.lansweeper.com) - [Fing](https://www.fing.com) <span title="Paused">⏸️</span>|[Intigriti](https://www.intigriti.com/programs/lansweeper/fing/detail)|<span title="Money">💰</span>|Intigriti lists the program as suspended.|
+|[Nexuzhealth](https://www.nexuzhealth.com) <span title="Paused">⏸️</span>|[Intigriti](https://www.intigriti.com/programs/nexuzhealth/nexuzhealth/detail)|<span title="Money">💰</span>|Intigriti showed the program as suspended on 2026-12-27.|
+|[Tomorrowland](https://www.tomorrowland.com) <span title="Paused">⏸️</span>|[Intigriti](https://www.intigriti.com/programs/tomorrowland/tomorrowland/detail)|<span title="Money">💰</span>|Intigriti showed the program as suspended on 2026-12-27.|
+|[UZ Leuven](https://www.uzleuven.be) <span title="Paused">⏸️</span>|[Intigriti](https://www.intigriti.com/programs/uz%20leuven/uzleuven/detail)|<span title="Money">💰</span>|Its security.txt expired in November 2026. Intigriti showed the program as suspended on 2026-12-27.|
 |[Venly](https://www.venly.io) <span title="Paused">⏸️</span>|[Intigriti](https://www.intigriti.com/programs/arkane/arkanenetwork/detail)|<span title="Money">💰</span>|Formerly Arkane Network. Intigriti lists the program as suspended.|
+|[VRT](https://www.vrt.be) <span title="Paused">⏸️</span>|[Intigriti](https://www.intigriti.com/programs/vrtnv/vrtnv/detail)|<span title="Money">💰</span>|Intigriti showed the program as suspended on 2026-12-27.|
 |[Water-link](https://www.water-link.be) <span title="Paused">⏸️</span>|[Intigriti](https://www.intigriti.com/programs/waterlink/water-link/detail)|<span title="Money">💰</span>|Intigriti lists the program as suspended.|
 
 ## Private bug bounties
@@ -64,9 +64,9 @@ Participation requires an invitation from the organization or the platform.
 |---|---|---|---|
 |[Belfius](https://www.belfius.be)|[Intigriti](https://www.intigriti.com/programs/belfius/belfius/detail)|<span title="Money">💰</span>|Researchers must apply; Intigriti states that only vetted researchers with Belgian citizenship are accepted.|
 |[Colruyt Group](https://www.colruytgroup.com) - [Newpharma](https://www.newpharma.be)|[Intigriti](https://www.intigriti.com/programs/colruyt/newpharma/detail)|<span title="Money">💰</span>|Listed on Intigriti; researchers must apply to join.|
-|[Doccle](https://doccle.be)|[Intigriti](https://www.intigriti.com/programs/doccle/doccle/detail)|<span title="Money">💰</span>|Listed on Intigriti; researchers must apply to join. Its security.txt expired in December 2025.|
 |[SD Worx](https://www.sdworx.com)|[Intigriti](https://www.intigriti.com/programs/sdworx/myworkandme/detail)|<span title="Money">💰</span>|Covers My.sdworx.com. Listed on Intigriti; researchers must apply to join.|
 |[Combell](https://www.combell.com) - [Webnode](https://www.webnode.com) <span title="Paused">⏸️</span>|[Intigriti](https://www.intigriti.com/programs/combell/webnode/detail)|<span title="Money">💰</span>|Application-only program; Intigriti lists it as suspended.|
+|[Doccle](https://doccle.be) <span title="Paused">⏸️</span>|[Intigriti](https://www.intigriti.com/programs/doccle/doccle/detail)|<span title="Money">💰</span>|Listed on Intigriti; researchers must apply to join. Its security.txt expired in December 2025. Intigriti showed the program as suspended on 2026-12-27.|
 
 ## Disclosure policies
 
@@ -80,7 +80,6 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[bpost](https://www.bpost.be) - e-tracker|[Intigriti](https://www.intigriti.com/programs/bpost/e-tracker/detail)|-|-|
 |[Cegeka](https://www.cegeka.com)|[Policy](https://www.cegeka.com/.well-known/responsibledisclosurepolicy.txt)<br>[security.txt](https://www.cegeka.com/.well-known/security.txt)|-|-|
 |[Citymesh](https://citymesh.com)|[Intigriti](https://www.intigriti.com/programs/citymesh/responsiblevulnerabilitydisclosureprogram/detail)<br>[security.txt](https://citymesh.com/.well-known/security.txt)|-|-|
-|[Cyber Security Coalition](https://www.cybersecuritycoalition.be)|[Intigriti](https://www.intigriti.com/programs/cybersecuritycoalition/cybersecuritycoalition/detail)|-|Covers cybersecuritycoalition.be and safeonweb.be.|
 |[Daikin Europe](https://www.daikin.eu)|[Policy](https://www.daikin.eu/en_us/vulnerability-reporting-and-disclosure-policy.html)|-|[Serbian version of the group policy](https://www.daikin.rs/sr_rs/vulnerability-reporting-and-disclosure-policy.html)|
 |[DIJIWEB](https://www.dijiweb.be)|[Policy](https://www.dijiweb.be/nl/responsible-disclosure)|-|The Dutch-language policy gives reporting instructions, and the privacy notice identifies the company in Diksmuide.|
 |[DNS Belgium](https://www.dnsbelgium.be)|[Policy](https://www.dnsbelgium.be/responsible-disclosure-policy)<br>[security.txt](https://www.dnsbelgium.be/.well-known/security.txt)|-|-|
@@ -90,7 +89,6 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[KU Leuven](https://www.kuleuven.be)|[Intigriti](https://www.intigriti.com/programs/kuleuven/kuleuvenrdp/detail)|-|Policy page: admin.kuleuven.be/icts/english/responsible-disclosure. A bounty may be paid in exceptional cases.|
 |[Nexuzhealth](https://www.nexuzhealth.com)|[Intigriti](https://www.intigriti.com/programs/nexuzhealth/nexuzhealthvdp/detail)|-|-|
 |[Odoo](https://www.odoo.com)|[Policy](https://www.odoo.com/security-report)|<span title="Hall of Fame">🏆</span>|-|
-|[Partena Professional](https://www.partena-professional.be)|[Intigriti](https://www.intigriti.com/programs/partenaprofessional/partenaprofessionalvdp/detail)|-|-|
 |[Port of Antwerp-Bruges](https://www.portofantwerpbruges.com) - [NxtPort](https://www.nxtport.com)|[Intigriti](https://www.intigriti.com/programs/portofantwerp/nxtportvdp/detail)<br>[security.txt](https://portofantwerpbruges.com/.well-known/security.txt)|-|-|
 |[Pretera](https://www.pretera.com)|[Policy](https://www.pretera.com/vulnerability-disclosure/)|-|[Operator and registered address](https://www.pretera.com/terms-and-conditions/)|
 |[Recruit Holdings](https://recruit-holdings.com) - [RGF Staffing Belgium](https://www.startpeople.be)|[Intigriti](https://www.intigriti.com/programs/rgfstaffing/rgfbe-vdp/detail)|-|Belgian staffing subsidiary running its own VDP, covering Start People, Unique and other brands.|
@@ -105,6 +103,8 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[9altitudes](https://9altitudes.com) <span title="Paused">⏸️</span>|[Intigriti](https://www.intigriti.com/programs/ninealtitudes/VDP/detail)|-|Intigriti lists the program as suspended.|
 |[Centre for Cybersecurity Belgium](https://ccb.belgium.be) <span title="Uncertain status">⚠️</span>|[Policy](https://ccb.belgium.be/regulation/cvdp)|-|National reporting channel under the 2023 Belgian ethical hacking framework. The site blocked automated checks.|
 |[CM](https://www.cm.be) <span title="Uncertain status">⚠️</span>|[Policy](https://www.cm.be/en/secure-online/responsible-disclosure-program)|-|Christian health insurance fund. The page blocked automated checks.|
+|[Cyber Security Coalition](https://www.cybersecuritycoalition.be) <span title="Paused">⏸️</span>|[Intigriti](https://www.intigriti.com/programs/cybersecuritycoalition/cybersecuritycoalition/detail)|-|Covers cybersecuritycoalition.be and safeonweb.be. Intigriti showed the program as suspended on 2026-12-27.|
+|[Partena Professional](https://www.partena-professional.be) <span title="Paused">⏸️</span>|[Intigriti](https://www.intigriti.com/programs/partenaprofessional/partenaprofessionalvdp/detail)|-|Intigriti showed the program as suspended on 2026-12-27.|
 |[Proximus](https://www.proximus.be) <span title="Uncertain status">⚠️</span>|[Policy](https://www.proximus.com/compliance/reporting-vulnerabilities.html)|-|The page timed out on check; found via search on proximus.com.|
 |[Stad Gent](https://stad.gent) <span title="Uncertain status">⚠️</span>|[Policy](https://stad.gent/en/responsible-disclosure)|-|City of Ghent. The page blocked automated checks.|
 |[SWIFT](https://www.swift.com) <span title="Uncertain status">⚠️</span>|[Policy](https://www.swift.com/contact-us/security-issue-vulnerability)|-|Reports go to security.alert at swift.com per the page. The site blocked automated checks.|
