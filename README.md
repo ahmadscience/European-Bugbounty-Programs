@@ -31,7 +31,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**1786 named entries** in 55 countries · 1670 active · 300 bug bounties · 766 disclosure policies · 604 contact only · Last updated 2026-12-27
+**1932 named entries** in 55 countries · 1815 active · 309 bug bounties · 814 disclosure policies · 692 contact only · Last updated 2026-12-27
 
 ## Countries
 
@@ -41,7 +41,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |---|---|---|---|---|
 | 🇦🇱 [Albania](countries/al.md) | - | 5 | 5 | 10 |
 | 🇦🇩 [Andorra](countries/ad.md) | - | 2 | 8 | 10 |
-| 🇦🇲 [Armenia](countries/am.md) | - | 6 | 3 | 9 |
+| 🇦🇲 [Armenia](countries/am.md) | - | 8 | 10 | 18 |
 | 🇦🇹 [Austria](countries/at.md) | 2 | 10 | 19 | 31 |
 | 🇦🇿 [Azerbaijan](countries/az.md) | 2 | 3 | 21 | 26 |
 | 🇧🇾 [Belarus](countries/by.md) | - | 3 | 36 | 39 |
@@ -54,7 +54,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇩🇰 [Denmark](countries/dk.md) | 1 | 11 | 16 | 28 |
 | 🇪🇪 [Estonia](countries/ee.md) | 4 | 26 | 52 | 82 |
 | 🇫🇴 [Faroe Islands](countries/fo.md) | - | 1 | 9 | 10 |
-| 🇫🇮 [Finland](countries/fi.md) | 1 | 9 | - | 10 |
+| 🇫🇮 [Finland](countries/fi.md) | 9 | 56 | 77 | 142 |
 | 🇫🇷 [France](countries/fr.md) | 27 | 46 | 32 | 105 |
 | 🇬🇪 [Georgia](countries/ge.md) | - | 8 | 4 | 12 |
 | 🇩🇪 [Germany](countries/de.md) | 10 | 26 | 37 | 73 |
@@ -66,7 +66,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇮🇪 [Ireland](countries/ie.md) | 1 | 8 | 1 | 10 |
 | 🇮🇲 [Isle of Man](countries/im.md) | 1 | 4 | 3 | 8 |
 | 🇮🇹 [Italy](countries/it.md) | - | 14 | 3 | 17 |
-| 🇯🇪 [Jersey](countries/je.md) | - | 8 | 1 | 9 |
+| 🇯🇪 [Jersey](countries/je.md) | - | 8 | 5 | 13 |
 | 🇰🇿 [Kazakhstan](countries/kz.md) | 14 | 11 | 2 | 27 |
 | 🇽🇰 [Kosovo](countries/xk.md) | - | 2 | 11 | 13 |
 | 🇱🇻 [Latvia](countries/lv.md) | - | 33 | - | 33 |
@@ -79,7 +79,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇲🇪 [Montenegro](countries/me.md) | - | 1 | 7 | 8 |
 | 🇳🇱 [Netherlands](countries/nl.md) | 23 | 82 | 21 | 126 |
 | 🇲🇰 [North Macedonia](countries/mk.md) | - | 3 | 13 | 16 |
-| 🇳🇴 [Norway](countries/no.md) | 21 | 56 | 13 | 90 |
+| 🇳🇴 [Norway](countries/no.md) | 21 | 55 | 13 | 89 |
 | 🇵🇱 [Poland](countries/pl.md) | 16 | 4 | 12 | 32 |
 | 🇵🇹 [Portugal](countries/pt.md) | - | 7 | 10 | 17 |
 | 🇷🇴 [Romania](countries/ro.md) | 2 | 11 | 6 | 19 |
@@ -93,15 +93,15 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇨🇭 [Switzerland](countries/ch.md) | 32 | 76 | 18 | 126 |
 | 🇹🇷 [Türkiye](countries/tr.md) | 1 | 6 | 3 | 10 |
 | 🇺🇦 [Ukraine](countries/ua.md) | 5 | 2 | 1 | 8 |
-| 🇬🇧 [United Kingdom](countries/gb.md) | 28 | 61 | 34 | 123 |
+| 🇬🇧 [United Kingdom](countries/gb.md) | 29 | 61 | 34 | 124 |
 | 🇻🇦 Vatican City | - | - | - | - |
 | 🇪🇺 [European Union institutions](countries/eu.md) | - | 4 | - | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 3 | 13 |
-| **Total** | **300** | **766** | **604** | **1670** |
+| **Total** | **309** | **814** | **692** | **1815** |
 
 ## Public bug bounties with cash rewards
 
-264 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
+272 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -117,6 +117,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Active24](https://www.active24.cz)|🇨🇿 [Czechia](countries/cz.md)|[Policy](https://faq.active24.com/cz/933388-Hl%C3%A1%C5%A1en%C3%AD-bezpe%C4%8Dnostn%C3%ADch-zranitelnost%C3%AD)<br>[security.txt](https://active24.cz/.well-known/security.txt)|<span title="Money">💰</span>|Promises a financial reward for vulnerabilities rated serious.|
 |[Adevinta](https://adevinta.com) - [Marktplaats](https://www.marktplaats.nl)|🇳🇱 [Netherlands](countries/nl.md)|[Policy](https://www.marktplaats.nl/i/help/veilig-en-succesvol/responsible-disclosure-program.dot.html)<br>[security.txt](https://www.marktplaats.nl/.well-known/security.txt)|<span title="Money">💰</span>|-|
 |[Aikido Security](https://www.aikido.dev)|🇧🇪 [Belgium](countries/be.md)|[Intigriti](https://www.intigriti.com/programs/aikido/aikido/detail)<br>[security.txt](https://aikido.dev/.well-known/security.txt)|<span title="Money">💰</span>|-|
+|[Aiven](https://aiven.io)|🇫🇮 [Finland](countries/fi.md)|[Bugcrowd](https://bugcrowd.com/engagements/aiven-mbb-og)|<span title="Money">💰</span>|The programme lists rewards of up to 25,000 USD. The cloud data platform has its head office in Helsinki.<br>[Aiven contact page](https://aiven.io/contact)|
 |[Akimat of Astana city](https://www.gov.kz/memleket/entities/astana?lang=ru)|🇰🇿 [Kazakhstan](countries/kz.md)|[Tumar.One](https://tumar.one/programs/28)|<span title="Money">💰</span>|The Tumar.One programme pays about 900 KZT per point and covers systems of the Astana city administration.<br>Launched 2023|
 |[Akimat of the Ulytau District](https://www.gov.kz/memleket/entities/ulytau?lang=ru)|🇰🇿 [Kazakhstan](countries/kz.md)|[Tumar.One](https://tumar.one/programs/76)|<span title="Money">💰</span>|The Tumar.One programme pays about 900 KZT per point and lists a maximum payout of USD 180.<br>Launched 2025|
 |[Allegro](https://allegro.pl)|🇵🇱 [Poland](countries/pl.md)|[Intigriti](https://app.intigriti.com/programs/allegro/allegrobugbounty/detail)|<span title="Money">💰</span>|Covers allegro.pl, allegro.cz and allegro.sk. The security.txt has no Expires field.<br>[security.txt](https://allegro.pl/.well-known/security.txt)|
@@ -195,6 +196,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[DPG Media](https://www.dpgmediagroup.com) - [Tweakers](https://tweakers.net)|🇧🇪 [Belgium](countries/be.md)|[Intigriti](https://www.intigriti.com/programs/dpgm/tweakers/detail)|<span title="Money">💰</span>|-|
 |[DPG Media](https://www.dpgmediagroup.com) - [VTM GO](https://www.vtmgo.be)|🇧🇪 [Belgium](countries/be.md)|[Intigriti](https://www.intigriti.com/programs/dpgm/vtmgo/detail)<br>[security.txt](https://vtmgo.be/.well-known/security.txt)|<span title="Money">💰</span>|-|
 |[Dstny](https://www.dstny.com)|🇧🇪 [Belgium](countries/be.md)|[Intigriti](https://www.intigriti.com/programs/dstny/dstnybugbounty/detail)|<span title="Money">💰</span>|-|
+|[Dude](https://dude.fi)|🇫🇮 [Finland](countries/fi.md)|[Policy](https://handbook.dude.fi/security-policy)<br>[security.txt](https://dude.fi/.well-known/security.txt)|<span title="Money">💰</span>|The contact file gives security@dude.fi and expires on 2030-01-01. The policy covers the web agency's own systems and client sites. It usually pays 10 to 50 USD through PayPal. The agency is based in Jyväskylä.<br>[Dude contact page](https://www.dude.fi/yhteystiedot)|
 |[Dune Analytics](https://dune.com)|🇳🇴 [Norway](countries/no.md)|[Policy](https://docs.dune.com/web-app/bug-bounty)|<span title="Money">💰</span>|Norwegian-founded, now an international company.|
 |[Elastic](https://www.elastic.co)|🇳🇱 [Netherlands](countries/nl.md)|[HackerOne](https://hackerone.com/elastic)|<span title="Money">💰</span>|Elastic N.V. is incorporated in the Netherlands, with operational headquarters also in San Francisco.|
 |[Electroneum](https://electroneum.com)|🇬🇧 [United Kingdom](countries/gb.md)|[Bugcrowd](https://bugcrowd.com/engagements/smartchain-mbb-og)|<span title="Money">💰</span>|Covers the Electroneum Smart Chain. A second Bugcrowd engagement covers the end-of-life legacy blockchain.|
@@ -286,6 +288,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Paysera](https://www.paysera.com)|🇱🇹 [Lithuania](countries/lt.md)|[Policy](https://www.paysera.com/v2/en/safety/bug-bounty-program)|<span title="Money">💰</span>|The Lithuanian payment institution publishes the programme and sets reward amounts by the harm a vulnerability could cause; reports go to security@paysera.com.|
 |[Port of Antwerp-Bruges](https://www.portofantwerpbruges.com)|🇧🇪 [Belgium](countries/be.md)|[Intigriti](https://www.intigriti.com/programs/portofantwerp/portofantwerp/detail)<br>[security.txt](https://portofantwerpbruges.com/.well-known/security.txt)|<span title="Money">💰</span>|-|
 |[PortSwigger](https://portswigger.net)|🇬🇧 [United Kingdom](countries/gb.md)|[HackerOne](https://hackerone.com/portswigger)|<span title="Money">💰</span>|-|
+|[Posti](https://posti.fi)|🇫🇮 [Finland](countries/fi.md)|[Intigriti](https://www.intigriti.com/programs/posti/postibugbounty/detail)|<span title="Money">💰</span>|Rewards run from 100 to 2,000 EUR. The postal company is based in Helsinki.<br>[Finnish business register](https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=1531864-4)|
 |[PrivatBank](https://privatbank.ua)|🇺🇦 [Ukraine](countries/ua.md)|[Policy](https://privatbank.ua/informational-security)|<span title="Money">💰</span>|Reports go through bugbounty.privatbank.ua. Rewards of up to 1000 USD.<br>Launched 2012|
 |[Prosus](https://www.prosus.com)|🇳🇱 [Netherlands](countries/nl.md)|[Bugcrowd](https://bugcrowd.com/engagements/prosus-og)|<span title="Money">💰</span>|-|
 |[Proton](https://proton.me)|🇨🇭 [Switzerland](countries/ch.md)|[Policy](https://proton.me/security/bug-bounty)<br>[security.txt](https://proton.me/.well-known/security.txt)|<span title="Money">💰</span>|-|
@@ -297,6 +300,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Release Management](https://www.releasemanagement.app)|🇵🇱 [Poland](countries/pl.md)|[Bugcrowd](https://bugcrowd.com/engagements/releasemanagement)|<span title="Money">💰</span>|Atlassian Marketplace app vendor Y2 ENGR.|
 |[Requirement Yogi](https://www.requirementyogi.com)|🇫🇷 [France](countries/fr.md)|[Bugcrowd](https://bugcrowd.com/engagements/requirement-yogi)|<span title="Money">💰</span>|Atlassian Marketplace app vendor based in Sophia-Antipolis.|
 |[RIPE NCC](https://www.ripe.net)|🌐 [International organisations](countries/int.md)|[Intigriti](https://www.intigriti.com/programs/ripencc/ripencc/detail)<br>[security.txt](https://www.ripe.net/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Regional Internet Registry, legally an association under Dutch law in Amsterdam.|
+|[S-Pankki](https://www.s-pankki.fi)|🇫🇮 [Finland](countries/fi.md)|[HackerOne](https://hackerone.com/s-pankki)<br>[security.txt](https://www.s-pankki.fi/.well-known/security.txt)|<span title="Money">💰</span>|The contact file writes its mailbox as turvallisuus at s-pankki.fi, so automated tools cannot read it. The bank is based in Helsinki.<br>[Finnish business register](https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=2557308-3)|
 |[SaaSJet](https://saasjet.com)|🇵🇱 [Poland](countries/pl.md)|[Bugcrowd](https://bugcrowd.com/engagements/saasjet)|<span title="Money">💰</span>|Atlassian Marketplace app vendor.|
 |[Santé publique France](https://www.santepubliquefrance.fr)|🇫🇷 [France](countries/fr.md)|[YesWeHack](https://yeswehack.com/programs/sante-publique-france-bugbounty-public-program)|<span title="Money">💰</span>|-|
 |[SatoshiLabs](https://satoshilabs.com) - [Trezor](https://trezor.io)|🇨🇿 [Czechia](countries/cz.md)|[Policy](https://trezor.io/security)|<span title="Money">💰</span>|Rewards up to 100,000 USD for critical issues. The security.txt has no Expires field.<br>[security.txt](https://trezor.io/.well-known/security.txt)|
@@ -335,6 +339,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Threema](https://threema.com)|🇨🇭 [Switzerland](countries/ch.md)|[Policy](https://app.gobugfree.com/public/engagements/threema-org/threema)<br>[security.txt](https://threema.com/.well-known/security.txt)|<span title="Money">💰</span>|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[Thurgauer Kantonalbank](https://www.tkb.ch)|🇨🇭 [Switzerland](countries/ch.md)|[Policy](https://app.gobugfree.com/public/engagements/thurgauer-kantonalbank/thurgauer-kantonalbank)<br>[security.txt](https://www.tkb.ch/.well-known/security.txt)|<span title="Money">💰</span>|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[TIMEWEB](https://timeweb.com)|🇷🇺 [Russia](countries/ru.md)|[BI.ZONE Bug Bounty](https://bugbounty.bi.zone/companies/timeweb/main)|<span title="Money">💰</span>|The public programme pays up to RUB 500,000. The contacts place AO Timeweb in Saint Petersburg. A Standoff 365 listing also exists.<br>[TIMEWEB contacts](https://timeweb.com/ru/contacts)|
+|[Tiquo](https://www.tiquo.co)|🇬🇧 [United Kingdom](countries/gb.md)|[Policy](https://www.tiquo.co/fi/bug-bounty)|<span title="Money">💰</span>|The programme sets rewards case by case and pays within 30 days of rating a report. Tiquo Ltd runs the venue management software from London.<br>[Tiquo privacy policy](https://www.tiquo.co/fi/legals/privacy-policy)|
 |[Tomorrowland](https://www.tomorrowland.com)|🇧🇪 [Belgium](countries/be.md)|[Intigriti](https://www.intigriti.com/programs/tomorrowland/tomorrowland/detail)|<span title="Money">💰</span>|-|
 |[toom Baumarkt](https://toom.de)|🇩🇪 [Germany](countries/de.md)|[YesWeHack](https://yeswehack.com/programs/toom-baumarkt-gmbh-bug-bounty-program)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|The programme pays EUR 50 to EUR 3,000 by severity and covers toom.de and api.toom.de.|
 |[TopV](https://topv.gg)|🇫🇷 [France](countries/fr.md)|[security.txt](https://topv.gg/.well-known/security.txt)|<span title="Hall of Fame">🏆</span> <span title="Money">💰</span>|The contact file gives contact@topv.gg and expires on 2027-12-31. The security contact file carries the rules. It offers public credit, premium access and case-by-case payment for critical issues.<br>[TopV legal notice](https://topv.gg/mentions-legales)|
@@ -344,6 +349,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Tripadvisor](https://www.tripadvisor.com) - [TheFork](https://www.thefork.com)|🇫🇷 [France](countries/fr.md)|[Bugcrowd](https://bugcrowd.com/engagements/thefork-mbb-og)|<span title="Money">💰</span>|TheFork is based in Paris.|
 |[TrueLayer](https://truelayer.com)|🇬🇧 [United Kingdom](countries/gb.md)|[Intigriti](https://www.intigriti.com/programs/truelayer/truelayer/detail)|<span title="Money">💰</span>|-|
 |[TrustSig](https://trustsig.eu)|🇪🇪 [Estonia](countries/ee.md)|[Policy](https://trustsig.eu/vulnerabilities/)<br>[security.txt](https://trustsig.eu/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|The program pays EUR 500 for critical and EUR 250 for high severity findings, with public credit and safe harbour. The operator is registered in Tallinn.<br>[TrustSig privacy policy](https://trustsig.eu/privacy/)|
+|[Tuonetti](https://tuonetti.fi)|🇫🇮 [Finland](countries/fi.md)|[Policy](https://oma.tuonetti.fi/knowledgebase/112/Bug-Bounty--ohjelma.html?language=english)<br>[security.txt](https://tuonetti.fi/.well-known/security.txt)|<span title="Money">💰</span>|The contact file gives security@tuonetti.fi and expires on 2029-01-01. The policy offers bounty payments but gives no amounts, and asks for permission before intrusive testing. The web host is based in Hamina.<br>[Tuonetti company details](https://www.tuonetti.fi/)|
 |[TX Group](https://tx.group) - [20 Minuten](https://www.20min.ch)|🇨🇭 [Switzerland](countries/ch.md)|[Bugcrowd](https://bugcrowd.com/engagements/twentyminuten)|<span title="Money">💰</span>|-|
 |[TX Group](https://tx.group) - [Tamedia](https://www.tamedia.ch)|🇨🇭 [Switzerland](countries/ch.md)|[Bugcrowd](https://bugcrowd.com/engagements/tamedia)|<span title="Money">💰</span>|-|
 |[Unique AI](https://www.unique.ai)|🇨🇭 [Switzerland](countries/ch.md)|[Policy](https://app.gobugfree.com/public/engagements/unique-ag-org/unique-1)|<span title="Money">💰</span>|Hosted on GObugfree, a Swiss bug bounty platform.|
@@ -355,12 +361,14 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Vinted](https://www.vinted.com)|🇱🇹 [Lithuania](countries/lt.md)|[Bugcrowd](https://bugcrowd.com/engagements/vinted-uab-mbb)|<span title="Money">💰</span>|-|
 |[Visma](https://visma.no)|🇳🇴 [Norway](countries/no.md)|[Intigriti](https://app.intigriti.com/researcher/programs/visma/visma)|<span title="Money">💰</span>|[Visma](https://www.visma.com/trust-centre/responsible-disclosure)|
 |[VK](https://vk.company) - [VKontakte](https://vk.com)|🇷🇺 [Russia](countries/ru.md)|[Standoff 365](https://bugbounty.standoff365.com/en-US/programs/vkontakte_vk)|<span title="Money">💰</span>|-|
+|[VR Group](https://vr.fi)|🇫🇮 [Finland](countries/fi.md)|[Bugcrowd](https://bugcrowd.com/engagements/vr-group-mbb-og1)<br>[security.txt](https://vr.fi/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|The contact file gives security@vr.fi and expires on 2027-12-27. The programme lists rewards of up to 5,000 USD. The state railway company is based in Helsinki.<br>[VR Group company details](https://www.vr.fi/tietosuoja)|
 |[VRT](https://www.vrt.be)|🇧🇪 [Belgium](countries/be.md)|[Intigriti](https://www.intigriti.com/programs/vrtnv/vrtnv/detail)|<span title="Money">💰</span>|-|
 |[Wallbox](https://wallbox.com)|🇪🇸 [Spain](countries/es.md)|[Policy](https://wallbox.com/.well-known/security-policy.html)<br>[security.txt](https://wallbox.com/.well-known/security.txt)|<span title="Money">💰</span>|-|
 |[WebSupport](https://www.websupport.sk)|🇸🇰 [Slovakia](countries/sk.md)|[Policy](https://www.websupport.sk/support/kb/nahlasenie-zranitelnosti/)|<span title="Money">💰</span>|The Slovak bounty page pays cash rewards for valid reports.<br>[WebSupport contact page](https://www.websupport.sk/kontakt/)|
 |[Wildberries](https://www.wildberries.ru)|🇷🇺 [Russia](countries/ru.md)|[Standoff 365](https://bugbounty.standoff365.com/en-US/programs/wildberries)|<span title="Money">💰</span>|The public programme pays up to RUB 500,000. A separate NTE programme is also active. The agreement identifies OOO RVB in Podolsk.<br>[Wildberries operator agreement](https://digital.wildberries.ru/info/agreement)|
 |[Wise](https://wise.com)|🇬🇧 [United Kingdom](countries/gb.md)|[Bugcrowd](https://bugcrowd.com/engagements/wise)<br>[security.txt](https://wise.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|-|
 |[WithSecure](https://www.withsecure.com)|🇫🇮 [Finland](countries/fi.md)|[Policy](https://www.withsecure.com/en/about-us/vulnerability-reward-program/)|<span title="Money">💰</span>|-|
+|[Wolt](https://wolt.com)|🇫🇮 [Finland](countries/fi.md)|[HackerOne](https://hackerone.com/wolt)<br>[security.txt](https://wolt.com/.well-known/security.txt)|<span title="Money">💰</span>|The contact file points to HackerOne and expires on 2027-07-31. The delivery company is based in Helsinki.<br>[Finnish business register](https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=2646674-9)|
 |[Xopero Software](https://xopero.com)|🇵🇱 [Poland](countries/pl.md)|[Bugcrowd](https://bugcrowd.com/engagements/xopero-software-marketplace)|<span title="Money">💰</span>|Atlassian Marketplace apps.|
 |[Xplora Technologies](https://xplora.no)|🇳🇴 [Norway](countries/no.md)|[Policy](https://static.myxplora.com/vdp/)|<span title="Money">💰</span>|Xplora reviews each report and may award a bounty in euros.|
 |[Yandex](https://yandex.com)|🇷🇺 [Russia](countries/ru.md)|[Policy](https://yandex.com/bugbounty/)|<span title="Money">💰</span>|-|

@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in the United Kingdom: 28 bug bounties, 61 disclosure policies and 34 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in the United Kingdom: 29 bug bounties, 61 disclosure policies and 34 security contacts, each with a link to its source.
 
-**127 named entries** · 123 active · 3 uncertain · 1 paused
+**128 named entries** · 124 active · 3 uncertain · 1 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (28) · [Private bug bounties](#private-bug-bounties) (2) · [Disclosure policies](#disclosure-policies) (63) · [Contact only](#contact-only) (34) · [Hall of Fame](#hall-of-fame) (21)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (29) · [Private bug bounties](#private-bug-bounties) (2) · [Disclosure policies](#disclosure-policies) (63) · [Contact only](#contact-only) (34) · [Hall of Fame](#hall-of-fame) (21)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -14,7 +14,7 @@ Read the organization's current terms before testing. Neither this list nor a `s
 
 ## Public bug bounties
 
-Active programs with cash rewards · **27**
+Active programs with cash rewards · **28**
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
@@ -40,6 +40,7 @@ Active programs with cash rewards · **27**
 |[Sophos](https://www.sophos.com)|[Bugcrowd](https://bugcrowd.com/engagements/sophos)|<span title="Money">💰</span>|-|
 |[The Plugin People](https://www.thepluginpeople.com)|[Bugcrowd](https://bugcrowd.com/engagements/plugin-people)|<span title="Money">💰</span>|Atlassian Marketplace apps.|
 |[THG](https://www.thg.com)|[Bugcrowd](https://bugcrowd.com/engagements/hutgroup-public)|<span title="Money">💰</span>|Covers brands such as Lookfantastic, Cult Beauty and Myprotein.|
+|[Tiquo](https://www.tiquo.co)|[Policy](https://www.tiquo.co/fi/bug-bounty)|<span title="Money">💰</span>|The programme sets rewards case by case and pays within 30 days of rating a report. Tiquo Ltd runs the venue management software from London.<br>[Tiquo privacy policy](https://www.tiquo.co/fi/legals/privacy-policy)|
 |[Trip.com Group](https://www.trip.com) - [Skyscanner](https://www.skyscanner.net)|[Bugcrowd](https://bugcrowd.com/engagements/skyscanner)<br>[security.txt](https://www.skyscanner.net/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Skyscanner is an Edinburgh-based subsidiary of Trip.com Group.|
 |[TrueLayer](https://truelayer.com)|[Intigriti](https://www.intigriti.com/programs/truelayer/truelayer/detail)|<span title="Money">💰</span>|-|
 |[Wise](https://wise.com)|[Bugcrowd](https://bugcrowd.com/engagements/wise)<br>[security.txt](https://wise.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|-|

@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Jersey: 8 disclosure policies and 1 security contact, each with a link to its source.
+Where to report a security vulnerability to organizations based in Jersey: 8 disclosure policies and 5 security contacts, each with a link to its source.
 
-**9 named entries** · 9 active · 0 uncertain · 0 paused
+**13 named entries** · 13 active · 0 uncertain · 0 paused
 
-**Jump to:** [Disclosure policies](#disclosure-policies) (8) · [Contact only](#contact-only) (1) · [Hall of Fame](#hall-of-fame) (3)
+**Jump to:** [Disclosure policies](#disclosure-policies) (8) · [Contact only](#contact-only) (5) · [Hall of Fame](#hall-of-fame) (3)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -33,7 +33,11 @@ Only a reporting channel is documented, such as a `security.txt`.
 
 |Organization|Reporting|Notes and source|
 |---|---|---|
+|[Berrys](https://berrys.je)|[security.txt](https://berrys.je/.well-known/security.txt)|The contact file gives a contact page and expires on 2099-12-31. The chartered accountants are based in St Helier.<br>[Berrys site](https://berrys.je/contact/)|
+|[CoinShares](https://coinshares.com)|[security.txt](https://coinshares.com/.well-known/security.txt)|The contact file gives security@coinshares.com and expires on 2028-01-01. The digital asset manager is based in St Helier.<br>[CoinShares site](https://coinshares.com/)|
+|[Ikigai](https://www.ikigai.je)|[security.txt](https://www.ikigai.je/.well-known/security.txt)|The contact file gives hello@ikigai.je and expires on 2027-03-22. The marketing agency works from Jersey.<br>[Ikigai contact page](https://www.ikigai.je/contact)|
 |[iTrack Ventures](https://itrackaml.com) - iTrackAML|[Contact](https://itrackaml.com/acceptable-use)|The published policy directs users to report vulnerabilities. The service terms identify the Jersey company.|
+|[Komainu](https://komainu.com)|[security.txt](https://komainu.com/.well-known/security.txt)|The contact file gives vuln-disc@komainu.com and expires on 2027-05-12. The digital asset custodian is regulated by the Jersey Financial Services Commission.<br>[Komainu terms of use](https://komainu.com/terms-of-use/)|
 
 ## Hall of Fame
 

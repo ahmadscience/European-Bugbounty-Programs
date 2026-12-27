@@ -113,3 +113,105 @@
   source_name: Yerevan laboratory contacts
   rewards: []
   comment: The contact file publishes tech@promtest.am for the Yerevan laboratory network.
+
+- name: Eleving Group
+  url: https://www.mogo.am
+  unit: Mogo Armenia
+  unit_url: https://www.mogo.am
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.mogo.am/responsible-vulnerability-disclosure
+  rewards: []
+  security_txt: https://www.mogo.am/.well-known/security.txt
+  source: https://www.mogo.am/responsible-vulnerability-disclosure
+  source_name: Mogo Armenia policy
+  comment: The contact file gives security@eleving.com and expires on 2027-12-27. The policy sets scope and request limits and promises no legal action for good faith research. The group's Armenian lender Mogo runs the site.
+
+- name: Mibio
+  url: https://www.mibio.am
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.mibio.am/security
+  rewards: []
+  source: https://www.mibio.am/contact
+  source_name: Mibio contact page
+  comment: The security page explains how to report problems in the digital business card service. The company is based in Yerevan.
+
+- name: Universal Health Insurance Fund
+  url: https://uhif.am
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://uhif.am/.well-known/security.txt
+  source: https://uhif.am/
+  source_name: Universal Health Insurance Fund site
+  comment: The contact file gives info@uhif.am and expires on 2027-10-01. The state fund runs health insurance in Armenia.
+
+- name: Armenia Securities Exchange
+  url: https://amx.am
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://amx.am/.well-known/security.txt
+  source: https://amx.am/en
+  source_name: Armenia Securities Exchange site
+  comment: The contact file gives it@amx.am and expires on 2030-07-21. The stock exchange is in Yerevan.
+
+- name: ABAPharm
+  url: https://abapharm.am
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://abapharm.am/.well-known/security.txt
+  source: https://abapharm.am/
+  source_name: ABAPharm site
+  comment: The contact file gives a contact page and expires on 2027-12-01. The pharmacy chain is based in Yerevan.
+
+- name: Energovest
+  url: https://energovest.am
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://energovest.am/.well-known/security.txt
+  source: https://energovest.am/
+  source_name: Energovest site
+  comment: The contact file gives security@energovest.am and expires on 2027-07-14. The electrical engineering company is based in Yerevan.
+
+- name: Element
+  url: https://element.am
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://element.am/.well-known/security.txt
+  source: https://element.am/
+  source_name: Element site
+  comment: The contact file gives security@element.am and expires on 2027-12-31. The company is at 12/5 Sevan Street in Yerevan.
+
+- name: AimZone
+  url: https://aimzone.am
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://aimzone.am/.well-known/security.txt
+  source: https://aimzone.am/
+  source_name: AimZone site
+  comment: The contact file gives info@aimzone.am and expires on 2027-08-21. The gaming club is on Mashtots Avenue in Yerevan.
+
+- name: Webdesign.am
+  url: https://webdesign.am
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://webdesign.am/.well-known/security.txt
+  source: https://webdesign.am/
+  source_name: Webdesign.am site
+  comment: The contact file gives hello@webdesign.am and expires on 2027-11-27. The web studio is in Yerevan.

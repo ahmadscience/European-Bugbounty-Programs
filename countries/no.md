@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Norway: 21 bug bounties, 56 disclosure policies and 13 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Norway: 21 bug bounties, 55 disclosure policies and 13 security contacts, each with a link to its source.
 
-**103 named entries** · 90 active · 12 uncertain · 1 paused
+**102 named entries** · 89 active · 12 uncertain · 1 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (9) · [Private bug bounties](#private-bug-bounties) (13) · [Disclosure policies](#disclosure-policies) (63) · [Contact only](#contact-only) (18) · [Hall of Fame](#hall-of-fame) (23)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (9) · [Private bug bounties](#private-bug-bounties) (13) · [Disclosure policies](#disclosure-policies) (62) · [Contact only](#contact-only) (18) · [Hall of Fame](#hall-of-fame) (22)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -81,7 +81,6 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Kravklar](https://kravklar.no)|[Policy](https://kravklar.no/security)<br>[security.txt](https://kravklar.no/.well-known/security.txt)|-|See the vulnerability reporting section.|
 |[NBIM](https://www.nbim.no)|[Policy](https://www.nbim.no/en/responsible-disclosure-policy/)|<span title="Hall of Fame">🏆</span>|Manages the Government Pension Fund Global, known as the Oil Fund.|
 |[nimly](https://nimly.no)|[Policy](https://nimly.no/rapportering-av-sarbarheter/)|-|For vulnerabilities in nimly products and services.|
-|[Nordea](https://www.nordea.com)|[HackerOne](https://hackerone.com/nordea)|<span title="Hall of Fame">🏆</span>|Nordic group, also covers Norwegian operations.|
 |[Nordic Semiconductor](https://www.nordicsemi.com)|[Policy](https://www.nordicsemi.com/Products/Technologies/Security/Vulnerability-Disclosure)|-|-|
 |[Nordnet](https://www.nordnet.no)|[Policy](https://www.nordnet.se/security-disclosure)<br>[security.txt](https://www.nordnet.no/.well-known/security.txt)|-|Nordic platform, no Norway-specific page confirmed.|
 |[NorgesGruppen](https://www.norgesgruppen.no)|[Policy](https://www.norgesgruppen.no/cybersikkerhet/)|-|-|
@@ -157,7 +156,6 @@ These programs may credit researchers publicly. Terms vary.
 - [Kartverket](https://vdp.kartverket.no/responsible-disclosure-policy.txt)
 - [NBIM](https://www.nbim.no/en/responsible-disclosure-policy/)
 - [NBX](https://openbugbounty.org/bugbounty/nbxsec/)
-- [Nordea](https://hackerone.com/nordea)
 - [Norsk Helsenett / Helsenorge](https://www.nhn.no/.well-known/vulnerability-disclosure.html)
 - [Norsk Hydro](https://hackerone.com/norskhydroasa)
 - [NRK](https://info.nrk.no/responsible-disclosure-policy/)

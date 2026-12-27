@@ -97,3 +97,47 @@
   source: https://cybertecsecurity.com/terms-of-service
   source_name: Cyber Tec Security terms of service
   comment: The disclosure policy offers public credit.
+
+- name: CoinShares
+  url: https://coinshares.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://coinshares.com/.well-known/security.txt
+  source: https://coinshares.com/
+  source_name: CoinShares site
+  comment: The contact file gives security@coinshares.com and expires on 2028-01-01. The digital asset manager is based in St Helier.
+
+- name: Berrys
+  url: https://berrys.je
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://berrys.je/.well-known/security.txt
+  source: https://berrys.je/contact/
+  source_name: Berrys site
+  comment: The contact file gives a contact page and expires on 2099-12-31. The chartered accountants are based in St Helier.
+
+- name: Komainu
+  url: https://komainu.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://komainu.com/.well-known/security.txt
+  source: https://komainu.com/terms-of-use/
+  source_name: Komainu terms of use
+  comment: The contact file gives vuln-disc@komainu.com and expires on 2027-05-12. The digital asset custodian is regulated by the Jersey Financial Services Commission.
+
+- name: Ikigai
+  url: https://www.ikigai.je
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.ikigai.je/.well-known/security.txt
+  source: https://www.ikigai.je/contact
+  source_name: Ikigai contact page
+  comment: The contact file gives hello@ikigai.je and expires on 2027-03-22. The marketing agency works from Jersey.
