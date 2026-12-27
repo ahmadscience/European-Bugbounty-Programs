@@ -31,7 +31,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**2262 named entries** in 55 countries · 2106 active · 387 bug bounties · 961 disclosure policies · 758 contact only · Last updated 2026-12-27
+**2316 named entries** in 55 countries · 2160 active · 389 bug bounties · 974 disclosure policies · 797 contact only · Last updated 2026-12-27
 
 ## Countries
 
@@ -48,7 +48,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇧🇪 [Belgium](countries/be.md) | 29 | 28 | 4 | 61 |
 | 🇧🇦 [Bosnia and Herzegovina](countries/ba.md) | - | 3 | 17 | 20 |
 | 🇧🇬 [Bulgaria](countries/bg.md) | 5 | 11 | 1 | 17 |
-| 🇭🇷 [Croatia](countries/hr.md) | 1 | 9 | 3 | 13 |
+| 🇭🇷 [Croatia](countries/hr.md) | 1 | 11 | 22 | 34 |
 | 🇨🇾 [Cyprus](countries/cy.md) | 7 | 12 | - | 19 |
 | 🇨🇿 [Czechia](countries/cz.md) | 10 | 9 | 16 | 35 |
 | 🇩🇰 [Denmark](countries/dk.md) | 2 | 15 | 17 | 34 |
@@ -59,9 +59,9 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇬🇪 [Georgia](countries/ge.md) | - | 8 | 4 | 12 |
 | 🇩🇪 [Germany](countries/de.md) | 36 | 55 | 41 | 132 |
 | 🇬🇮 [Gibraltar](countries/gi.md) | - | 4 | 9 | 13 |
-| 🇬🇷 [Greece](countries/gr.md) | 1 | 8 | 5 | 14 |
+| 🇬🇷 [Greece](countries/gr.md) | 1 | 12 | 10 | 23 |
 | 🇬🇬 [Guernsey](countries/gg.md) | - | 5 | 2 | 7 |
-| 🇭🇺 [Hungary](countries/hu.md) | 1 | 10 | 1 | 12 |
+| 🇭🇺 [Hungary](countries/hu.md) | 2 | 17 | 15 | 34 |
 | 🇮🇸 [Iceland](countries/is.md) | 1 | 8 | 4 | 13 |
 | 🇮🇪 [Ireland](countries/ie.md) | 2 | 34 | 29 | 65 |
 | 🇮🇲 [Isle of Man](countries/im.md) | 1 | 4 | 3 | 8 |
@@ -89,19 +89,19 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇸🇰 [Slovakia](countries/sk.md) | 2 | 21 | - | 23 |
 | 🇸🇮 [Slovenia](countries/si.md) | - | 7 | 52 | 59 |
 | 🇪🇸 [Spain](countries/es.md) | 6 | 12 | 4 | 22 |
-| 🇸🇪 [Sweden](countries/se.md) | 12 | 25 | 36 | 73 |
+| 🇸🇪 [Sweden](countries/se.md) | 12 | 25 | 37 | 74 |
 | 🇨🇭 [Switzerland](countries/ch.md) | 35 | 80 | 19 | 134 |
 | 🇹🇷 [Türkiye](countries/tr.md) | 1 | 6 | 3 | 10 |
 | 🇺🇦 [Ukraine](countries/ua.md) | 5 | 2 | 1 | 8 |
-| 🇬🇧 [United Kingdom](countries/gb.md) | 47 | 75 | 36 | 158 |
+| 🇬🇧 [United Kingdom](countries/gb.md) | 48 | 75 | 36 | 159 |
 | 🇻🇦 Vatican City | - | - | - | - |
 | 🇪🇺 [European Union institutions](countries/eu.md) | - | 4 | - | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 3 | 13 |
-| **Total** | **387** | **961** | **758** | **2106** |
+| **Total** | **389** | **974** | **797** | **2160** |
 
 ## Public bug bounties with cash rewards
 
-337 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
+339 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -193,6 +193,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Common Codes](https://eudi-wallet.gov.de) - [German EUDI Wallet](https://eudi-wallet.gov.de)|🇩🇪 [Germany](countries/de.md)|[HackerOne](https://hackerone.com/common_codes)|<span title="Money">💰</span>|Bug bounty for the German EUDI Wallet: the d-you test apps, the EUDI hub and the identity data provider. Common Codes GmbH in Berlin runs it.<br>[EUDI Wallet imprint](https://eudi-wallet.gov.de/impressum)|
 |[Compass Security](https://www.compass-security.com)|🇨🇭 [Switzerland](countries/ch.md)|[Policy](https://bugbounty.compass-security.com/service-details.html?id=3)<br>[security.txt](https://compass-security.com/.well-known/security.txt)|<span title="Money">💰</span>|Rewards from 100 to 5,000 CHF. The security firm runs the program on its own platform and is based in Rapperswil.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/506700E5I60633H65O45)|
 |[Compass Security](https://www.compass-security.com) - [Hacking-Lab](https://www.hacking-lab.com)|🇨🇭 [Switzerland](countries/ch.md)|[Policy](https://bugbounty.compass-security.com/service-details.html?id=4)|<span title="Money">💰</span>|Rewards from 100 to 5,000 CHF for the training platform.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/506700E5I60633H65O45)|
+|[ConfigCat](https://configcat.com)|🇭🇺 [Hungary](countries/hu.md)|[Policy](https://configcat.com/bounty/)|<span title="Money">💰</span>|Rewards from 5 to 500 USD, depending on the effect on customers. The feature flag service is run by a Hungarian company. Its contact file expired in January 2026.<br>[ConfigCat legal page](https://configcat.com/legal/)|
 |[Craft Coders](https://craft-coders.app)|🇩🇪 [Germany](countries/de.md)|[Bugcrowd](https://bugcrowd.com/engagements/craftcoders)|<span title="Money">💰</span>|Atlassian Marketplace app vendor in Karlsruhe. Rewards of up to 1,500 USD on the roster.<br>[Atlassian Marketplace vendor address](https://marketplace.atlassian.com/vendors/1218596)|
 |[Creativas](https://creativas.io)|🇫🇷 [France](countries/fr.md)|[Bugcrowd](https://bugcrowd.com/engagements/creativas)|<span title="Money">💰</span>|Atlassian Marketplace app vendor in Paris. Rewards of up to 1,500 USD on the roster.<br>[Atlassian Marketplace vendor address](https://marketplace.atlassian.com/vendors/1214340)|
 |[CS.MONEY](https://cs.money)|🇨🇾 [Cyprus](countries/cy.md)|[HackerOne](https://hackerone.com/cs_money)<br>[security.txt](https://cs.money/.well-known/security.txt)|<span title="Money">💰</span>|The public HackerOne programme pays cash rewards. The contact file expires on 2027-03-01.<br>Launched Sep 2020 · [CS.MONEY terms of service](https://cs.money/tos)|
@@ -265,6 +266,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Hostpoint](https://www.hostpoint.ch)|🇨🇭 [Switzerland](countries/ch.md)|[Policy](https://www.hostpoint.ch/bugbounty/)<br>[security.txt](https://www.hostpoint.ch/.well-known/security.txt)|<span title="Money">💰</span>|-|
 |[Independer](https://www.independer.nl)|🇳🇱 [Netherlands](countries/nl.md)|[Policy](https://www.independer.nl/algemeen/info/responsible-disclosure.aspx)|<span title="Money">💰</span>|The standard reward is 50 EUR and serious problems can earn more. The comparison site is based in Hilversum.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/724500SJR85NFOZ4N287)|
 |[Inditex](https://www.inditex.com)|🇪🇸 [Spain](countries/es.md)|[HackerOne](https://hackerone.com/inditex)|<span title="Money">💰</span>|-|
+|[Infobip](https://www.infobip.com)|🇬🇧 [United Kingdom](countries/gb.md)|[Policy](https://www.infobip.com/security-trust-center/cvd-policy)<br>[security.txt](https://www.infobip.com/.well-known/security.txt)|<span title="Money">💰</span>|Rewards are at the company's discretion. Reports go to bugbounty@infobip.com. The messaging company grew out of Vodnjan in Croatia, and its parent is registered in London.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/549300E7OCR4VG0TY333)|
 |[Infomaniak](https://www.infomaniak.com)|🇨🇭 [Switzerland](countries/ch.md)|[YesWeHack](https://yeswehack.com/programs/infomaniak-bug-bounty-program)|<span title="Money">💰</span>|-|
 |[Information and Accounting Center](https://iuc.kz)|🇰🇿 [Kazakhstan](countries/kz.md)|[Tumar.One](https://tumar.one/programs/23)|<span title="Money">💰</span>|The Tumar.One programme pays about 900 KZT per point and lists a maximum payout of USD 400 for e-qazyna.kz, qoldau.kz and dfo.kz.<br>Launched 2022|
 |[InnoGames](https://www.innogames.com)|🇩🇪 [Germany](countries/de.md)|[Intigriti](https://www.intigriti.com/programs/innogames/innogames/detail)|<span title="Money">💰</span>|Rewards from 50 to 4,500 EUR. The games studio is based in Hamburg.<br>[InnoGames imprint](https://legal.innogames.com/portal/en/imprint)|

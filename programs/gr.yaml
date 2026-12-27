@@ -184,3 +184,107 @@
   rewards: []
   comment: The contact file publishes sysadm@eworx.gr. The privacy notice identifies EWORX S.A.
     in Chalandri.
+
+- name: MottaSec
+  url: https://mottasec.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://mottasec.com/security
+  rewards: []
+  security_txt: https://mottasec.com/.well-known/security.txt
+  source: https://mottasec.com/contact
+  source_name: MottaSec contact page
+  comment: Reports go to security@mottasec.com. The industrial security firm is based in Athens.
+
+- name: Visto
+  url: https://visto.gr
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://visto.gr/trust/security-pack/
+  rewards: []
+  security_txt: https://visto.gr/.well-known/security.txt
+  source: https://visto.gr/about/
+  source_name: Visto about page
+  comment: Reports go to security@visto.gr. The chatbot service is run by the Greek company Vistoweb.
+
+- name: Adminia
+  url: https://www.adminia.gr
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.adminia.gr/en/adminia-security/about
+  rewards: []
+  security_txt: https://www.adminia.gr/.well-known/security.txt
+  source: https://www.adminia.gr/
+  source_name: Adminia website
+  comment: Reports go to security@adminia.gr. The website security company is based in Thessaloniki.
+
+- name: RDC Informatics
+  url: https://www.rdc.gr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.rdc.gr/.well-known/security.txt
+  source: https://www.rdc.gr/
+  source_name: RDC Informatics website
+  comment: The contact file gives security@rdc.gr. The software company is based in Athens.
+
+- name: Rezervo
+  url: https://rezervo.gr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://rezervo.gr/.well-known/security.txt
+  source: https://rezervo.gr/terms.html
+  source_name: Rezervo terms
+  comment: The contact file gives security@rezervo.gr. The restaurant booking service is run by the Greek company NETWORKMARKETPLACE.
+
+- name: noris Greece
+  url: https://noris.gr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://noris.gr/.well-known/security.txt
+  source: https://noris.gr/
+  source_name: noris website
+  comment: The contact file gives soc@noris.gr. The IT service company is based in Thessaloniki.
+
+- name: Idea Fos
+  url: https://www.idea-fos.gr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.idea-fos.gr/.well-known/security.txt
+  source: https://www.idea-fos.gr/
+  source_name: Idea Fos website
+  comment: The contact file of the Greek lighting shop gives security@idea-fos.gr.
+
+- name: Ortem Hellas
+  url: https://www.ortemhellas.gr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.ortemhellas.gr/.well-known/security.txt
+  source: https://www.ortemhellas.gr/
+  source_name: Ortem Hellas website
+  comment: The contact file gives security@ortemhellas.gr. The company supplies service robots in Greece.
+
+- name: Ahold Delhaize
+  url: https://www.aholddelhaize.com
+  unit: AB Vassilopoulos
+  unit_url: https://www.ab.gr
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://enafood.ab.gr/security
+  rewards: [swag]
+  source: https://enafood.ab.gr/security
+  source_name: ENA policy page
+  comment: The policy for the ENA cash and carry shop offers a reward, from a T-shirt upwards.

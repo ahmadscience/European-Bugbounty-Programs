@@ -819,3 +819,14 @@
   program_url: https://www.volvocars.com/intl/l/legal/vulnerability-reporting/
   rewards: []
   comment: No rewards. IT reports go to responsible-disclosure@volvocars.com and car reports to psirt@volvocars.com. The site blocks automated reading, so the page was only seen through a web search.
+
+- name: Storeinn
+  url: https://www.storeinn.gr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.storeinn.gr/.well-known/security.txt
+  source: https://www.storeinn.gr/
+  source_name: Storeinn website
+  comment: The contact file gives security@storeinn.com and expires on 2027-01-01. The self storage company is run from Stockholm.

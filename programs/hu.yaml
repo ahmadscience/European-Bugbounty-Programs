@@ -130,3 +130,252 @@
   source: https://marketplace.atlassian.com/vendors/4907
   source_name: Atlassian Marketplace vendor address
   comment: Atlassian Marketplace app vendor in Budapest. Rewards of up to 1,500 USD on the roster.
+
+- name: ConfigCat
+  url: https://configcat.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://configcat.com/bounty/
+  rewards: [money]
+  source: https://configcat.com/legal/
+  source_name: ConfigCat legal page
+  comment: Rewards from 5 to 500 USD, depending on the effect on customers. The feature flag service is run by a Hungarian company. Its contact file expired in January 2026.
+
+- name: Kühne
+  url: https://kuhne.hu
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://kuhne.hu/kapcsolat/serulekenyseg.html
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/529900XM00Z21NO0NI33
+  source_name: LEI register record
+  comment: Reports go to security@kuhne.hu. The farm machinery maker is based in Mosonmagyaróvár.
+
+- name: Pannónia Nyugdíjpénztár
+  url: https://www.pannonianyp.hu
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.pannonianyp.hu/serulekenyseg-bejelentes/
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/529900Y8GKGVDQ9S1J28
+  source_name: LEI register record
+  comment: The pension fund has a page for reporting vulnerabilities. It is based in Budapest.
+
+- name: PolyOS
+  url: https://www.polyos.hu
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.polyos.hu/biztonsag
+  rewards: []
+  security_txt: https://www.polyos.hu/.well-known/security.txt
+  source: https://polymaind.hu/impresszum
+  source_name: polymAInd imprint
+  comment: Reports go to hello@polymaind.hu with SECURITY in the subject. The business software is made by polymAInd Kft. in Pomáz.
+
+- name: Swiss Post
+  url: https://www.post.ch
+  unit: Tresorit
+  unit_url: https://tresorit.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://tresorit.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/2330003NQ9D859481M09
+  source_name: LEI register record
+  comment: The contact file gives security@tresorit.com and expires on 2027-02-01. The encrypted storage company is based in Budapest.
+
+- name: Grabit
+  url: https://grabit.hu
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://grabit.hu/biztonsag
+  rewards: []
+  security_txt: https://grabit.hu/.well-known/security.txt
+  source: https://grabit.hu/aszf
+  source_name: Grabit terms
+  comment: Reports go to security@grabit.hu and get a reply within two working days. The booking software is run by a Hungarian sole trader.
+
+- name: Hydra Suite
+  url: https://hydrasuite.hu
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://hydrasuite.hu/security-policy
+  rewards: [hall-of-fame]
+  security_txt: https://hydrasuite.hu/.well-known/security.txt
+  source: https://hydrasuite.hu/hu/about/
+  source_name: Hydra Suite about page
+  comment: No paid bug bounty, but reporters can be named. Reports go to security@hydrasuite.hu. The hospitality software is run by a Hungarian sole trader.
+
+- name: "1One"
+  url: https://1one.hu
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://1one.hu/security/
+  rewards: []
+  security_txt: https://1one.hu/.well-known/security.txt
+  source: https://1one.hu/security/
+  source_name: 1One security page
+  comment: Reports go to info@1one.hu with Security report in the subject. The software company is Hungarian.
+
+- name: RomiX Webműhely
+  url: https://romix.hu
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://romix.hu/impresszum
+  rewards: []
+  security_txt: https://romix.hu/.well-known/security.txt
+  source: https://romix.hu/impresszum
+  source_name: RomiX imprint
+  comment: The imprint has a section on reporting security problems. The web company is based in Dunaföldvár.
+
+- name: AppForge
+  url: https://appforge.hu
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://appforge.hu/.well-known/security.txt
+  source: https://appforge.hu/impresszum
+  source_name: AppForge imprint
+  comment: The contact file gives security@appforge.hu. The software company is based in Bagod.
+
+- name: ARCANUM Informatics
+  url: https://arcinfo.hu
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://arcinfo.hu/.well-known/security.txt
+  source: https://arcinfo.hu
+  source_name: ARCANUM Informatics website
+  comment: The contact file gives security@arcinfo.hu. The company is Hungarian.
+
+- name: DroneFox
+  url: https://dronefox.hu
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://dronefox.hu/.well-known/security.txt
+  source: https://dronefox.hu/impresszum
+  source_name: DroneFox imprint
+  comment: The contact file gives security@dronefox.hu. The drone company is based in Budapest.
+
+- name: EPDB
+  url: https://www.epdb.hu
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.epdb.hu/.well-known/security.txt
+  source: https://www.epdb.hu/
+  source_name: EPDB website
+  comment: The contact file gives security@epdb.hu. The printing and document company is based in Budapest.
+
+- name: KV Homes
+  url: https://kvhomes.hu
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://kvhomes.hu/.well-known/security.txt
+  source: https://kvhomes.hu/adatkezelesi-tajekoztato
+  source_name: KV Homes privacy policy
+  comment: The contact file gives security@kvhomes.hu. The house builder is run by KV Kft. in Berente.
+
+- name: Levikeg
+  url: https://levikeg.hu
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://levikeg.hu/.well-known/security.txt
+  source: https://levikeg.hu/
+  source_name: Levikeg website
+  comment: The contact file of the Hungarian beer tap maker gives security@levikeg.hu.
+
+- name: Microsec
+  url: https://www.microsec.hu
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.microsec.hu/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/9676006NG05H4G44TP94
+  source_name: LEI register record
+  comment: The contact file gives security@microsec.hu. The electronic signature provider is based in Budapest.
+
+- name: Molar Chemicals
+  url: https://molar.hu
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://molar.hu/.well-known/security.txt
+  source: https://molar.hu/hu/aszf
+  source_name: Molar Chemicals terms
+  comment: The contact file gives vulnerability@molar.hu. The chemicals company is Hungarian. The file expires on 2027-03-01.
+
+- name: Pannon Interaktív
+  url: https://pannoninteraktiv.hu
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://pannoninteraktiv.hu/.well-known/security.txt
+  source: https://pannoninteraktiv.hu
+  source_name: Pannon Interaktív website
+  comment: The contact file gives security@pannoninteraktiv.hu. The IT company is based in Lesenceistvánd.
+
+- name: Alfréd Rényi Institute of Mathematics
+  url: https://www.renyi.hu
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.renyi.hu/.well-known/security.txt
+  source: https://www.renyi.hu/en/contact
+  source_name: Rényi Institute contact page
+  comment: The contact file gives security@renyi.hu and expires on 2027-01-02. The research institute is in Budapest.
+
+- name: Resistor
+  url: https://www.resistor.hu
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.resistor.hu/security.txt
+  source: https://www.resistor.hu/
+  source_name: Resistor website
+  comment: The contact file gives security@resistor.hu and expires on 2027-02-22. The electronics maker is Hungarian.
+
+- name: The Pitch
+  url: https://thepitch.hu
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://thepitch.hu/.well-known/security.txt
+  source: https://thepitch.hu/impresszum
+  source_name: The Pitch imprint
+  comment: The contact file gives security@thepitch.hu. The search marketing agency is based in Budapest.
+
+- name: Inter Ambulance
+  url: https://interambulance.hu
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://interambulance.hu/.well-known/security.txt
+  source: https://interambulance.hu/
+  source_name: Inter Ambulance website
+  comment: The contact file gives security@interambulance.hu and expires on 2026-12-31. The patient transport company is Hungarian.

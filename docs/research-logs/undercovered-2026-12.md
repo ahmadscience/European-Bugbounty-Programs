@@ -688,3 +688,33 @@ The owner pointed to three public program lists. This pass matched all of them a
 **Recheck soon.** KNB expires on 2026-12-28. World4You, Billie, Agicap, Groningen Seaports and Flatpay expire on 2026-12-31. Greenbone and AFAS expire on 2027-01-01.
 
 **Link check.** The local check of 6,174 URLs found 5,798 responding, 363 blocked and 13 dead. In the new entries only NXP's two pages answered 404 to the command-line check, and both open in a browser. The other dead links are older entries: Ticked, Verify.ge, S-Pankki's contact file, and GOVCERT.LU, whose certificate has expired. Worldline and the late source links were checked separately.
+
+## Host-inventory pass · Greece, Croatia and Hungary · 2026-12-27
+
+**Method.** Same as the earlier host-inventory passes. 235,635 domains were asked for a contact file.
+
+| Country domain | Domains asked | Contact files found | Refused (403) | TLS, connection or timeout failures |
+|---|---|---|---|---|
+| .gr | 143,069 | 812 | 12,769 | 12,683 |
+| .hu | 54,006 | 447 | 4,057 | 6,433 |
+| .hr | 38,560 | 421 | 1,173 | 2,878 |
+
+Most files belong to foreign groups or to web agencies that put their own address on customer sites. The rest were matched to the domain they sit on, and home pages were read for policy links. The operator was confirmed on the organization's own imprint, terms or contact page, or in the LEI register.
+
+**What was added.** 54 entries: Hungary 22, Croatia 21, Greece 9, and one each in the United Kingdom and Sweden. Two are paid: ConfigCat, with 5 to 500 USD, and Infobip, at its discretion. MottaSec, Visto, PolyOS, Kühne, Pannónia Nyugdíjpénztár and Tresorit publish a policy or a security mailbox. Twelve of the Croatian entries are public bodies in and around Zadar County that use the same style of contact file.
+
+**Rejected**
+
+- Agency and vendor files on customer sites: lineweb.gr, wmd.hr, wpj.cz and shoptet.cz. The mailbox belongs to the agency.
+- Foreign operators on local domains: evity.hr (Swedish text), flair.hr (Salesforce product), lizensa.gr (postal address in Warsaw), 123ink.gr, belenka, websupport.hu and the many brand sites. Colossyan is run by a United States company.
+- General or personal mailboxes only: HAK, Zadar County, AAI@EduHr, Brod-Posavina County, Ludbreg, OPEKA, Arena Centar and SecNews.
+- Test text or broken policy: britannicaschool.hu gives a sample address, and rubin.hu links to a PDF that does not open.
+- Expired: Masoutis, AIME, Rossmann Hungary, Gottwald and Evion Radio.
+
+**Leads left for later.** A security mailbox exists but the page does not name the operator: Vendora, 24ores, Krenos, Racket.gr, IWH, Qorect, CloudSchool, Buddy, ITSec, CryptoTools, Replyo, OMAG, Preds, vps4you.hu and Jófogás, whose site blocks automated reading. 3,053 organization websites outside the three country domains, taken from Wikidata, were not asked for a contact file.
+
+**Also checked.** Bug Bounty Switzerland's own program is SignalFisher, which is already listed. Coop's page on that platform is no longer available.
+
+**Recheck soon.** Inter Ambulance expires on 2026-12-31, Storeinn on 2027-01-01, the Rényi Institute on 2027-01-02 and Tresorit on 2027-02-01.
+
+**Link check.** The local check of 6,349 URLs found 5,966 responding, 368 blocked and 15 dead. No new entry has a dead link. RomiX reset the connection during the check but opened in a browser earlier the same day. The University of Trás-os-Montes e Alto Douro's site answered 404 and should be rechecked.

@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in the United Kingdom: 47 bug bounties, 75 disclosure policies and 36 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in the United Kingdom: 48 bug bounties, 75 disclosure policies and 36 security contacts, each with a link to its source.
 
-**166 named entries** · 158 active · 5 uncertain · 3 paused
+**167 named entries** · 159 active · 5 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (46) · [Private bug bounties](#private-bug-bounties) (4) · [Disclosure policies](#disclosure-policies) (80) · [Contact only](#contact-only) (36) · [Hall of Fame](#hall-of-fame) (25)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (47) · [Private bug bounties](#private-bug-bounties) (4) · [Disclosure policies](#disclosure-policies) (80) · [Contact only](#contact-only) (36) · [Hall of Fame](#hall-of-fame) (25)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -14,7 +14,7 @@ Read the organization's current terms before testing. Neither this list nor a `s
 
 ## Public bug bounties
 
-Active programs with cash rewards · **42**
+Active programs with cash rewards · **43**
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
@@ -39,6 +39,7 @@ Active programs with cash rewards · **42**
 |[Flutter Entertainment](https://www.flutter.com) - Flutter UK and Ireland|[HackerOne](https://hackerone.com/flutteruki)|<span title="Money">💰</span>|Covers UK and Ireland brands such as Betfair, Paddy Power and Sky Betting and Gaming.|
 |[Gearset](https://gearset.com)|[Bugcrowd](https://bugcrowd.com/engagements/gearset-mbb)|<span title="Money">💰</span>|-|
 |[Global](https://global.com)|[Policy](https://global.com/bug-bounty-policy/)|Unspecified|The policy promises rewards but gives no amounts. Reports go to bugbounty@global.com. The radio and outdoor advertising group is based in London.<br>[Global contact page](https://global.com/contact/)|
+|[Infobip](https://www.infobip.com)|[Policy](https://www.infobip.com/security-trust-center/cvd-policy)<br>[security.txt](https://www.infobip.com/.well-known/security.txt)|<span title="Money">💰</span>|Rewards are at the company's discretion. Reports go to bugbounty@infobip.com. The messaging company grew out of Vodnjan in Croatia, and its parent is registered in London.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/549300E7OCR4VG0TY333)|
 |[IRCCloud](https://www.irccloud.com)|[Policy](https://www.irccloud.com/whitehat)|<span title="Money">💰</span>|Rewards start at 50 USD. The chat service is run by a company registered in England.<br>[IRCCloud privacy policy](https://www.irccloud.com/privacy)|
 |[Judge.me](https://judge.me)|[HackerOne](https://hackerone.com/judgeme)|<span title="Money">💰</span> <span title="Swag">👕</span>|The product review app for online shops is run by Judge.me Ltd in London.<br>[Judge.me terms](https://judge.me/terms)|
 |[Kape Technologies](https://www.kape.com) - [CyberGhost](https://www.cyberghostvpn.com)|[YesWeHack](https://yeswehack.com/programs/cyberghost-bug-bounty-program)<br>[security.txt](https://www.cyberghostvpn.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Kape states it is headquartered in London; YesWeHack lists the program country as the Isle of Man.|
