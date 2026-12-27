@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Sweden: 12 bug bounties, 25 disclosure policies and 36 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Sweden: 12 bug bounties, 25 disclosure policies and 37 security contacts, each with a link to its source.
 
-**85 named entries** · 73 active · 8 uncertain · 4 paused
+**86 named entries** · 74 active · 8 uncertain · 4 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (15) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (29) · [Contact only](#contact-only) (40) · [Hall of Fame](#hall-of-fame) (10)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (15) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (29) · [Contact only](#contact-only) (41) · [Hall of Fame](#hall-of-fame) (10)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -109,6 +109,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Sandvik](https://www.home.sandvik)|[security.txt](https://www.home.sandvik/.well-known/security.txt)|-|
 |[Skatteverket](https://www.skatteverket.se)|[security.txt](https://www.skatteverket.se/.well-known/security.txt)|Swedish Tax Agency.|
 |[SKF](https://www.skf.com)|[security.txt](https://www.skf.com/.well-known/security.txt)|PSIRT contact.|
+|[Storeinn](https://www.storeinn.gr)|[security.txt](https://www.storeinn.gr/.well-known/security.txt)|The contact file gives security@storeinn.com and expires on 2027-01-01. The self storage company is run from Stockholm.<br>[Storeinn website](https://www.storeinn.gr/)|
 |[Svenska Spel](https://www.svenskaspel.se)|[security.txt](https://www.svenskaspel.se/.well-known/security.txt)|-|
 |[SVT](https://www.svt.se)|[security.txt](https://www.svt.se/.well-known/security.txt)|Public broadcaster. security.txt points to a general contact form and has no Expires field.|
 |[Swedish University of Agricultural Sciences](https://www.slu.se)|[security.txt](https://www.slu.se/.well-known/security.txt)|-|

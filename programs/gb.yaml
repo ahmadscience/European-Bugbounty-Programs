@@ -1630,3 +1630,15 @@
   program_url: https://www.gsma.com/solutions-and-impact/technologies/security/gsma-coordinated-vulnerability-disclosure-programme/
   rewards: []
   comment: The mobile industry body's program covers flaws that affect many operators or device makers. It gives security@gsma.com and pays no rewards. The site blocks automated reading, so the page was only seen through a web search.
+
+- name: Infobip
+  url: https://www.infobip.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.infobip.com/security-trust-center/cvd-policy
+  rewards: [money]
+  security_txt: https://www.infobip.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/549300E7OCR4VG0TY333
+  source_name: LEI register record
+  comment: Rewards are at the company's discretion. Reports go to bugbounty@infobip.com. The messaging company grew out of Vodnjan in Croatia, and its parent is registered in London.

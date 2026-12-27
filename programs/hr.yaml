@@ -138,3 +138,236 @@
   source: https://marketplace.atlassian.com/vendors/1219251
   source_name: Atlassian Marketplace vendor address
   comment: Atlassian Marketplace app vendor in Split. Rewards of up to 1,500 USD on the roster.
+
+- name: Apatura
+  url: https://apatura.hr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://apatura.hr/.well-known/security.txt
+  source: https://apatura.hr
+  source_name: Apatura website
+  comment: The contact file gives security@apatura.hr. The company is based in Rijeka.
+
+- name: Ajme portal
+  url: https://ajme.hr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ajme.hr/.well-known/security.txt
+  source: https://ajme.hr
+  source_name: Ajme portal website
+  comment: The contact file of the lifestyle site gives security@ajme.hr. It is run by the Croatian company Ajme portal j.d.o.o.
+
+- name: Arnika kozmetika
+  url: https://arnika-kozmetika.hr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://arnika-kozmetika.hr/.well-known/security.txt
+  source: https://arnika-kozmetika.hr/kontakt
+  source_name: Arnika contact page
+  comment: The contact file of the Zagreb beauty salon and web shop gives security@arnika-kozmetika.hr.
+
+- name: Bibinjac
+  url: https://bibinjac.hr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://bibinjac.hr/.well-known/security.txt
+  source: https://bibinjac.hr/o-nama/op%C4%87e-informacije
+  source_name: Bibinjac company page
+  comment: The contact file gives sigurnost@bibinjac.hr. The company runs municipal services in Bibinje.
+
+- name: Municipality of Bibinje
+  url: https://bibinje.hr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://bibinje.hr/.well-known/security.txt
+  source: https://bibinje.hr
+  source_name: Municipality of Bibinje website
+  comment: The contact file gives sigurnost@bibinje.hr.
+
+- name: Municipality of Vir
+  url: https://vir.hr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://vir.hr/.well-known/security.txt
+  source: https://vir.hr
+  source_name: Municipality of Vir website
+  comment: The contact file gives sigurnost@vir.hr.
+
+- name: Municipality of Zemunik Donji
+  url: https://zemunik.hr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://zemunik.hr/.well-known/security.txt
+  source: https://zemunik.hr
+  source_name: Municipality of Zemunik Donji website
+  comment: The contact file gives sigurnost@zemunik.hr.
+
+- name: Municipality of Kukljica
+  url: https://opcina-kukljica.hr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://opcina-kukljica.hr/.well-known/security.txt
+  source: https://opcina-kukljica.hr/kontakti
+  source_name: Municipality of Kukljica contact page
+  comment: The contact file gives sigurnost@opcina-kukljica.hr.
+
+- name: City of Obrovac
+  url: https://obrovac.hr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://obrovac.hr/.well-known/security.txt
+  source: https://obrovac.hr
+  source_name: City of Obrovac website
+  comment: The contact file gives sigurnost@obrovac.hr.
+
+- name: Chamber of Trades of Zadar County
+  url: https://www.obrtnicka-komora-zadar.hr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.obrtnicka-komora-zadar.hr/.well-known/security.txt
+  source: https://www.obrtnicka-komora-zadar.hr/
+  source_name: Chamber website
+  comment: The contact file gives sigurnost@obrtnicka-komora-zadar.hr. The chamber is based in Zadar.
+
+- name: Northern Velebit National Park
+  url: https://np-sjeverni-velebit.hr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://np-sjeverni-velebit.hr/.well-known/security.txt
+  source: https://np-sjeverni-velebit.hr/
+  source_name: National park website
+  comment: The contact file gives sigurnost@np-sjeverni-velebit.hr.
+
+- name: Institute of Emergency Medicine of Zadar County
+  url: https://zhmzz.hr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://zhmzz.hr/.well-known/security.txt
+  source: https://zhmzz.hr/
+  source_name: Institute website
+  comment: The contact file of the ambulance service gives sigurnost@zhmzz.hr.
+
+- name: Zadar County Road Administration
+  url: https://zuc-zadar.hr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://zuc-zadar.hr/.well-known/security.txt
+  source: https://zuc-zadar.hr/
+  source_name: Road administration website
+  comment: The contact file gives sigurnost@zuc-zadar.hr. The office is in Zadar.
+
+- name: Vir Tourist Board
+  url: https://visitvir.hr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://visitvir.hr/.well-known/security.txt
+  source: https://visitvir.hr/
+  source_name: Vir Tourist Board website
+  comment: The contact file gives sigurnost@visitvir.hr.
+
+- name: Jasenice Tourist Board
+  url: https://visitjasenice.hr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://visitjasenice.hr/.well-known/security.txt
+  source: https://visitjasenice.hr/hr/
+  source_name: Jasenice Tourist Board website
+  comment: The contact file gives sigurnost@visitjasenice.hr.
+
+- name: Revidicon
+  url: https://www.revidicon.hr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.revidicon.hr/.well-known/security.txt
+  source: https://www.revidicon.hr/o-nama/kontaktirajte-nas.html
+  source_name: Revidicon contact page
+  comment: The contact file gives itsecurity@revidicon.hr. The audit firm is based in Varaždin.
+
+- name: Slatinska banka
+  url: https://www.slatinska-banka.hr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.slatinska-banka.hr/.well-known/security.txt
+  source: https://www.slatinska-banka.hr/banka/kontakti/
+  source_name: Slatinska banka contact page
+  comment: The contact file gives itsecurity@slatinska-banka.hr. The bank is based in Slatina.
+
+- name: SMARTS
+  url: https://smarts.hr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://smarts.hr/.well-known/security.txt
+  source: https://smarts.hr/privacy
+  source_name: SMARTS privacy policy
+  comment: The contact file gives security-compliance@smarts.hr. The retail software company is based in Kostrena.
+
+- name: Superius
+  url: https://superius.hr
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.superius.co/legal/suradnici
+  rewards: []
+  security_txt: https://superius.hr/.well-known/security.txt
+  source: https://superius.hr
+  source_name: Superius company page
+  comment: The page asks for security reports at security@superius.co. The software company is Croatian.
+
+- name: Technobabble
+  url: https://technobabble.hr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://technobabble.hr/.well-known/security.txt
+  source: https://technobabble.hr/privacy/
+  source_name: Technobabble privacy policy
+  comment: The contact file gives security@technobabble.hr. The software company is Croatian.
+
+- name: FINSHOP
+  url: https://finshop.hr
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://finshop.hr/sigurnost
+  rewards: []
+  security_txt: https://finshop.hr/.well-known/security.txt
+  source: https://finshop.hr/
+  source_name: FINSHOP website
+  comment: The security page explains how to report a problem. The contact file gives sigurnost@finshop.hr. The web shop platform is made for Croatian sellers.
