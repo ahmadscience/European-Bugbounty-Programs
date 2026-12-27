@@ -1036,3 +1036,14 @@
   source: https://arkya.gg/en/security
   source_name: Arkya security page
   comment: The security page asks for vulnerability reports through the contact form with steps to reproduce. It has no scope or safe harbour. The legal notice names ARKYA NETWORKS SASU in Paris.
+
+- name: URLR
+  url: https://www.urlr.me
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.urlr.me/.well-known/security.txt
+  source: https://www.urlr.me/en/legal-notices/
+  source_name: URLR legal notice
+  comment: The contact file gives security@urlr-mail.com and expires on 2027-11-26. The company runs the link shortener from Orléans.

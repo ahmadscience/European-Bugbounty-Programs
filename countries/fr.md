@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in France: 27 bug bounties, 46 disclosure policies and 31 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in France: 27 bug bounties, 46 disclosure policies and 32 security contacts, each with a link to its source.
 
-**111 named entries** · 104 active · 7 uncertain · 0 paused
+**112 named entries** · 105 active · 7 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (25) · [Private bug bounties](#private-bug-bounties) (5) · [Disclosure policies](#disclosure-policies) (48) · [Contact only](#contact-only) (33) · [Hall of Fame](#hall-of-fame) (22)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (25) · [Private bug bounties](#private-bug-bounties) (5) · [Disclosure policies](#disclosure-policies) (48) · [Contact only](#contact-only) (34) · [Hall of Fame](#hall-of-fame) (22)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -146,6 +146,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[SFR](https://www.sfr.fr)|[security.txt](https://www.sfr.fr/.well-known/security.txt)|-|
 |[Sopra Steria](https://www.soprasteria.com)|[security.txt](https://www.soprasteria.com/.well-known/security.txt)|-|
 |[Thales](https://www.thalesgroup.com)|[security.txt](https://www.thalesgroup.com/.well-known/security.txt)|security.txt names the Thales CERT and links the group PSIRT page.|
+|[URLR](https://www.urlr.me)|[security.txt](https://www.urlr.me/.well-known/security.txt)|The contact file gives security@urlr-mail.com and expires on 2027-11-26. The company runs the link shortener from Orléans.<br>[URLR legal notice](https://www.urlr.me/en/legal-notices/)|
 |[Vestiaire Collective](https://www.vestiairecollective.com)|[security.txt](https://www.vestiairecollective.com/.well-known/security.txt)|-|
 |[VINCI](https://www.vinci.com) - [VINCI Autoroutes](https://www.vinci-autoroutes.com)|[security.txt](https://www.vinci-autoroutes.com/.well-known/security.txt)|-|
 |[LVMH](https://www.lvmh.com) <span title="Uncertain status">⚠️</span>|-|security.txt expired on 2025-12-31.<br>[Expired security.txt](https://www.lvmh.com/.well-known/security.txt)|

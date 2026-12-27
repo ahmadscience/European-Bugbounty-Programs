@@ -1211,3 +1211,14 @@
   source: https://www.musicianswithoutborders.org/contact/
   source_name: Musicians Without Borders contact page
   comment: The contact file gives security@musicianswithoutborders.org and expires on 2035-01-28. The foundation is based in Amsterdam and also serves the file for the Mitrovica Rock School.
+
+- name: WebOké
+  url: https://www.weboke.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.weboke.nl/.well-known/security.txt
+  source: https://www.weboke.nl/en/about-us
+  source_name: WebOké about page
+  comment: The contact file gives security@weboke.nl and expires on 2027-11-12. WebaWere Internet Solutions BV runs the web host from Abcoude.

@@ -109,3 +109,70 @@
   source: https://www.hilti.group/content/hilti/CP/XX/en/non-transactional/light-and-contact-pages/headquarters.html
   source_name: Hilti headquarters contact page
   comment: The product cybersecurity article publishes product-cybersecurity@hilti.com and links the policy PDF. Direct automated requests return HTTP 403, while the article and PDF load in a browser.
+
+- name: PrismaLife
+  url: https://www.prismalife.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.prismalife.com/.well-known/security.txt
+  source: https://www.prismalife.com/impressum/
+  source_name: PrismaLife imprint
+  comment: The contact file gives security@prismalife.com and expires on 2027-12-31. The life insurer is based in Ruggell.
+
+- name: Liechtenstein Life
+  url: https://liechtensteinlife.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://liechtensteinlife.com/.well-known/security.txt
+  source: https://liechtensteinlife.com/de-DE/markets/de/impressum
+  source_name: Liechtenstein Life imprint
+  comment: The contact file gives vulnerability@life.li and expires on 2027-12-01. Liechtenstein Life Assurance AG is based in Schaan.
+
+- name: 3A Fund Management
+  url: https://www.3afunds.li
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.3afunds.li/.well-known/security.txt
+  source: https://www.3afunds.li/en/imprint
+  source_name: 3A Fund Management imprint
+  comment: The contact file gives security@3afunds.li and expires on 2030-12-30. The fund manager is based in Triesen.
+
+- name: sl.one
+  url: https://slone.li
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://slone.li/.well-known/security.txt
+  source: https://slone.li/impressum
+  source_name: sl.one imprint
+  comment: The contact file gives support@slone.li and expires on 2028-08-31. The IT services company is based in Triesen.
+
+- name: SMART VALOR
+  url: https://smartvalor.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://smartvalor.com/en/news/bug-bounty
+  rewards: [money, hall-of-fame]
+  security_txt: https://smartvalor.com/.well-known/security.txt
+  source: https://smartvalor.com/en/docs/IMPRINT
+  source_name: SMART VALOR imprint
+  comment: The contact file gives security@smartvalor.com and expires on 2027-12-31. The policy pays up to 10,000 VALOR tokens for critical findings and lists researchers in a hall of fame. Smart Valor AG is based in Ruggell.
+
+- name: NEONSTUDIO
+  url: https://www.neonstudio.li
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.neonstudio.li/.well-known/security.txt
+  source: https://www.neonstudio.li/impressum
+  source_name: NEONSTUDIO imprint
+  comment: The contact file sends reports to the contact page and expires on 2027-10-20. I2B Management Ltd runs the web design agency from Mauren.

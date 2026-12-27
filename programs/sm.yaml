@@ -44,3 +44,14 @@
   source_name: San Marino Automazioni contact page
   status: unknown
   comment: The contact file has the same form and expiry date as 144 unrelated sites, which suggests the web host generates it. Otherwise only a general contact page was found.
+
+- name: Cashmatic
+  url: https://cashmatic.it
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://cashmatic.it/.well-known/security.txt
+  source: https://cashmatic.it/contatti-cashmatic-e-richiesta-informazioni/
+  source_name: Cashmatic contact page
+  comment: The contact file gives security@cashmatic.it and expires on 2027-11-30. The maker of automatic cash machines is based in Dogana.

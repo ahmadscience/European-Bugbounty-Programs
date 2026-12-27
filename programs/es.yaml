@@ -208,3 +208,16 @@
   source: https://cassette.gg/legal
   source_name: Cassette legal notice
   comment: The contact file gives info@delegas.com and expires on 2027-10-30. Delegas Labs S.L. in Madrid runs the browser game store.
+
+- name: Sanoma
+  unit: Clickedu
+  url: https://www.sanoma.com
+  unit_url: https://clickedu.net
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://clickedu.net/ca/declaracio-divulgacio-responsable/
+  rewards: []
+  source: https://clickedu.net/ca/politica-de-privacitat/
+  source_name: Clickedu privacy policy
+  comment: The statement takes reports at security@clickedu.net. Clickart in L'Hospitalet de Llobregat runs the school platform.

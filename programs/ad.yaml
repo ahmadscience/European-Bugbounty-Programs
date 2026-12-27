@@ -64,9 +64,10 @@
   type: contact-only
   security_txt: https://naturland.ad/.well-known/security.txt
   rewards: []
+  status: unknown
   source: https://web.naturland.ad/en/legal-notice
   source_name: Naturland legal notice
-  comment: The contact file publishes sistemes@seidor.ad and expires on 2027-10-22. The legal notice identifies CAMPRABASSA, S.A.
+  comment: The contact file expires on 2027-10-22 and gives sistemes@seidor.ad, an IT provider's mailbox that appears on several Andorran sites. No mailbox run by Naturland itself was verified.
 
 - name: Nexe Labs
   url: https://nexe.ad
@@ -101,3 +102,36 @@
   source: https://becser.ad
   source_name: Becser Assegurances website
   comment: The listed contact file expired on 2026-10-26 and published sistemes@seidor.ad. No current reporting route was verified.
+
+- name: Xarxa Informàtica Andorrana
+  url: https://xarxa.ad
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://xarxa.ad/.well-known/security.txt
+  source: https://xarxa.ad/avis-legal
+  source_name: Xarxa Informàtica Andorrana legal notice
+  comment: The contact file gives xia@xarxa.ad and expires on 2027-11-19. The association of IT professionals is based in Andorra la Vella.
+
+- name: Federació Andorrana d'Atletisme
+  url: https://www.faa.ad
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.faa.ad/.well-known/security.txt
+  source: https://www.faa.ad/
+  source_name: Federació Andorrana d'Atletisme website
+  comment: The contact file gives faa@faa.ad and expires on 2027-06-25. This is the national athletics federation of Andorra.
+
+- name: Sonimag
+  url: https://sonimag.ad
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://sonimag.ad/.well-known/security.txt
+  source: https://sonimag.ad/contacte/
+  source_name: Sonimag contact page
+  comment: The contact file gives soporte@sonimag.com and expires on 2027-11-20. The shop is in Andorra la Vella.

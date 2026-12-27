@@ -501,3 +501,36 @@ The blocked and unreachable domains stay unchecked. Each entry cites the page th
 **Recheck soon.** Files that expire within days and were not used: Scoro, Eesti Raudtee, Estonian Air Navigation Services, Tigo.mk and gig.md on 2026-12-31, and Tallinn University of Applied Sciences, Elektrilevi, Popularno.mk and Rotmar on 2027-01-01. The listed file of Request expires on 2026-12-31, SONK's on 2027-01-16 and ERR's on 2027-02-01.
 
 **Link check.** The 325 URLs in the new entries returned HTTP 200 except two: luminor.ee blocks automated access, and Cryptee's GitHub policy was blocked for the command-line check but opened in a browser. The local check of 4,589 URLs found 4,265 responding, 315 blocked and 9 dead, none of them in the new entries. Three belong to Ticked, already `unknown`. Three belong to Verify.ge in Georgia, whose whole site returned HTTP 404 and which moved to `unknown`. Three belong to GOVCERT.LU, whose TLS certificate has expired; it stays active, so recheck it.
+
+## Host-inventory pass · Malta, Andorra and Liechtenstein · 2026-12-27
+
+Same method, starting from the 11,193 hosts that CC-MAIN-2026-51 holds under .mt, .ad and .li. Two steps are new. Official websites on other domains came from Wikidata, for organizations located in or tied to the three countries. The home page of every reachable site was read for links to a disclosure policy or bounty, to find policies without a contact file.
+
+| Source | Sites asked | Contact file | HTTP 403 | Timeout, connection or TLS failure |
+|---|---|---|---|---|
+| .mt | 3,314 | 49 | 338 | 390 |
+| .ad | 1,102 | 27 | 49 | 181 |
+| .li | 5,407 | 128 | 188 | 637 |
+| Wikidata, other domains | 898 | 29 | 74 | 195 |
+
+The first run asked too many sites at once and 2,606 timed out. A slower second run brought that down to 90 and found 67 of the contact files, so always repeat the timeouts slowly. Of 10,078 home pages, 8,102 loaded; 20 matches led to no local policy that was not already known. Wikidata's query service rejects a browser user agent and states the label that automated clients should send. The HackerOne, Bugcrowd, Intigriti and YesWeHack lists held no program run from the three countries that was not already listed.
+
+- Malta: six entries. [Housing Authority Malta](https://housingauthority.gov.mt/wp-content/uploads/2025/04/MT_CVDPolicy-v1.0.pdf) publishes the government disclosure policy GMICT P 0122. The [Institute of Tourism Studies](https://its.edu.mt/security.txt), [Relax Gaming](https://www.relax-gaming.com/.well-known/security.txt), the Diocese of Gozo, the Malta Table Tennis Association and Dickens publish contact files. The [UK Gambling Commission register](https://www.gamblingcommission.gov.uk/public-register/business/detail/37462) gives Relax Gaming's head office in Sliema.
+- Malta Information Technology Agency moved from `unknown` to active. Its own site still returns HTTP 403, but the same policy text is readable at the Housing Authority, and eleven government sites, such as [hpdp.gov.mt](https://hpdp.gov.mt/.well-known/security.txt), serve a valid contact file for govmtCSIRT. CSIRTMalta stays `unknown`, because mdia.gov.mt also returns HTTP 403.
+- Andorra: three contact files, from [Xarxa Informàtica Andorrana](https://xarxa.ad/avis-legal), the athletics federation and Sonimag.
+- Liechtenstein: six entries. [SMART VALOR's bounty](https://smartvalor.com/en/news/bug-bounty) pays in its own VALOR token, up to 10,000 for a critical finding; the page dates from March 2022 and the current contact file links to it. PrismaLife, Liechtenstein Life, 3A Fund Management, sl.one and NEONSTUDIO publish contact files.
+- San Marino: [Cashmatic](https://cashmatic.it/contatti-cashmatic-e-richiesta-informazioni/), found through its .mt domain, is based in Dogana.
+- Filed under other countries: [verdigado](https://security.verdigado.com/policy.txt) in Germany, which sets rewards by severity; [Massive Mind](https://massivemind.ch/en/security), [Energy Web](https://energyweb.org/security/), [VSHN](https://kb.vshn.ch/kb/security_vulnerability_process.html), Concordia and ANULUM in Switzerland; [Sanoma](https://www.sanoma.com/en/responsible-disclosure-statement/) in Finland and its [Clickedu](https://clickedu.net/ca/declaracio-divulgacio-responsable/) in Spain; [Afoli](https://afo.li/en/about/) in Estonia; WebOké in the Netherlands; and URLR in France.
+
+**Rejected**
+
+- An IT provider's or agency's mailbox: sistemes@seidor.ad on the sites of the Andorran Financial Authority, Grup Becier and others; support@dachcom.ch on the Liechtenstein Financial Market Authority's site; info@hanut.io on two Maltese shops; support@pomino.ch on vaterland.li. For the same reason Naturland, listed earlier with the Seidor mailbox, moved to `unknown`.
+- No operator or location established: [anon.li](https://anon.li/docs/security), [Net:Zero](https://net0.li/security/), urltiger, AIsh.li, macher.li, Standard Labs, SUMO and ares.mt. The page of Verein Familienchronik sits behind a bot check, so its location was not read.
+- Operators outside Europe: Cosma (BigBoost AI Private Limited), Coral (Dubai), Registrar.li, Utopia, Kikoff and Skolarli.
+- Private individuals: t01.li, Collins, Mark Dagostino and felix.ad. Aphroconfuso gives only a personal mailbox.
+- Another party's file: Bitly, Nameshift, Webador, Line Media, Moodle, GlobaLeaks, Nextcloud, and a set of betting sites whose files all expire on 2027-01-13.
+- Expired, without Expires or not parseable: BDO, Teatru Manoel, Obelisk, WasteServ Malta, Gymnathlon and KCL Home Centre.
+
+**Leads left for later.** Malta's [Planning Authority](https://pa.org.mt/.well-known/security.txt) publishes a valid file, but its site blocks visitors by location. Gamanza in Baden, Hedaco International and Elpumps publish valid files and were not assessed further.
+
+**Recheck soon.** Belsimpel's and Gomibo's shared file expires on 2027-01-01 and was not used. The listed file of verdigado expires on 2027-01-25.
