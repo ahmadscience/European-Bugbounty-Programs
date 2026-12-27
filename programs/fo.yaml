@@ -104,3 +104,157 @@
   source: https://havsbrun.fo/en/about/about-us
   source_name: Havsbrun about page
   comment: The site publishes the shared Sansir contact file with security@sansir.fo and an expiry on 2027-10-01. Havsbrun is a Bakkafrost company.
+
+- name: Dátueftirlitið
+  url: https://www.dat.fo
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.dat.fo/.well-known/security.txt
+  source: https://www.dat.fo/um-datueftirlitid
+  source_name: Dátueftirlitið page
+  comment: The contact file gives security@sansir.fo and expires on 2027-10-01. The site uses the shared Sansir contact file. This is the Faroese data protection authority.
+
+- name: Heilsutrygd
+  url: https://www.heilsutrygd.fo
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.heilsutrygd.fo/.well-known/security.txt
+  source: https://www.heilsutrygd.fo/um-heilsutrygd
+  source_name: Heilsutrygd page
+  comment: The contact file gives security@sansir.fo and expires on 2027-10-01. The site uses the shared Sansir contact file. This is the Faroese public health insurer.
+
+- name: Heilsustýrið
+  url: https://www.heilsustyrid.fo
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.heilsustyrid.fo/.well-known/security.txt
+  source: https://www.heilsustyrid.fo/fo/um-okkum
+  source_name: Heilsustýrið page
+  comment: The contact file gives security@sansir.fo and expires on 2027-10-01. The site uses the shared Sansir contact file. This is the Faroese health authority.
+
+- name: Almannaverkið
+  url: https://www.av.fo
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.av.fo/.well-known/security.txt
+  source: https://www.av.fo/
+  source_name: Almannaverkið page
+  comment: The contact file gives security@sansir.fo and expires on 2027-10-01. The site uses the shared Sansir contact file. This is the Faroese social services agency.
+
+- name: Vinnustovnurin
+  url: https://www.vs.fo
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.vs.fo/.well-known/security.txt
+  source: https://www.vs.fo/fo/um-vinnustovnin
+  source_name: Vinnustovnurin page
+  comment: The contact file gives security@sansir.fo and expires on 2027-10-01. The site uses the shared Sansir contact file. The agency joins the Faroese regulators for telecoms, insurance, post and competition with the company register and the immigration office.
+
+- name: Vørn
+  url: https://www.vorn.fo
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.vorn.fo/.well-known/security.txt
+  source: https://www.vorn.fo/um-okkum/samband
+  source_name: Vørn page
+  comment: The contact file gives security@sansir.fo and expires on 2027-10-01. The site uses the shared Sansir contact file. This is the Faroese fisheries inspection and rescue service.
+
+- name: Veðurstova Føroya
+  url: https://www.vedur.fo
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.vedur.fo/.well-known/security.txt
+  source: https://www.vedur.fo/
+  source_name: Veðurstova Føroya page
+  comment: The contact file gives security@sansir.fo and expires on 2027-10-01. The site uses the shared Sansir contact file. This is the Faroese weather service.
+
+- name: Granskingarráðið
+  url: https://www.gransking.fo
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.gransking.fo/.well-known/security.txt
+  source: https://www.gransking.fo/fo/um-okkum
+  source_name: Granskingarráðið page
+  comment: The contact file gives security@sansir.fo and expires on 2027-10-01. The site uses the shared Sansir contact file. This is the Faroese research council.
+
+- name: Samleikin
+  url: https://www.samleikin.fo
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.samleikin.fo/.well-known/security.txt
+  source: https://www.samleikin.fo/fo/um-samleikan/um-samleikan
+  source_name: Samleikin page
+  comment: The contact file gives security@sansir.fo and expires on 2027-10-01. The site uses the shared Sansir contact file. This is the national digital identity service.
+
+- name: Strandferðslan
+  url: https://www.ssl.fo
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.ssl.fo/.well-known/security.txt
+  source: https://www.ssl.fo/
+  source_name: Strandferðslan page
+  comment: The contact file gives security@sansir.fo and expires on 2027-10-01. The site uses the shared Sansir contact file. This is the state ferry and bus company.
+
+- name: Tunnil
+  url: https://www.tunnil.fo
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.tunnil.fo/.well-known/security.txt
+  source: https://www.tunnil.fo/um-tunnil
+  source_name: Tunnil page
+  comment: The contact file gives security@sansir.fo and expires on 2027-10-01. The site uses the shared Sansir contact file. The company runs the undersea road tunnels.
+
+- name: Port of Tórshavn
+  url: https://www.torshavnarhavn.fo
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.torshavnarhavn.fo/.well-known/security.txt
+  source: https://www.torshavnarhavn.fo/
+  source_name: Port of Tórshavn page
+  comment: The contact file gives security@sansir.fo and expires on 2027-10-01. The site uses the shared Sansir contact file. The port serves the Faroese capital.
+
+- name: Framherji
+  url: https://www.framherji.fo
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.framherji.fo/.well-known/security.txt
+  source: https://www.framherji.fo/fo/um-okkum/virksemi
+  source_name: Framherji page
+  comment: The contact file gives security@sansir.fo and expires on 2027-10-01. The site uses the shared Sansir contact file. The fishing company is based in Fuglafjørður.
+
+- name: Reyði Krossur Føroya
+  url: https://www.redcross.fo
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.redcross.fo/.well-known/security.txt
+  source: https://www.redcross.fo/fo/um-reyda-kross/um-reyda-kross-foeroya
+  source_name: Reyði Krossur Føroya page
+  comment: The contact file gives security@sansir.fo and expires on 2027-10-01. The site uses the shared Sansir contact file. This is the Faroese Red Cross.

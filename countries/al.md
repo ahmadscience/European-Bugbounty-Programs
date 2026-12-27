@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Albania: 5 disclosure policies and 5 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Albania: 5 disclosure policies and 9 security contacts, each with a link to its source.
 
-**10 named entries** · 10 active · 0 uncertain · 0 paused
+**14 named entries** · 14 active · 0 uncertain · 0 paused
 
-**Jump to:** [Disclosure policies](#disclosure-policies) (5) · [Contact only](#contact-only) (5) · [Hall of Fame](#hall-of-fame) (2)
+**Jump to:** [Disclosure policies](#disclosure-policies) (5) · [Contact only](#contact-only) (9) · [Hall of Fame](#hall-of-fame) (2)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -33,7 +33,11 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Academy of Sciences of the Republic of Albania](https://akad.gov.al)|[security.txt](https://akad.gov.al/security.txt)|The published contact file lists itsupport@akad.gov.al and expires on 2030-05-20.<br>[Academy of Sciences contact page](https://akad.gov.al/contact/)|
 |[AEGNET](https://www.aegnet.al)|[Contact](https://www.aegnet.al/siguria.php)|Section 7 invites vulnerability reports for the operator's services.<br>[Albanian operator and registration number](https://www.aegnet.al/contact-us.php)|
 |[Autoriteti i Mbikeqyrjes Financiare](https://amf.gov.al) - [eSigurime](https://esigurime.amf.gov.al)|[security.txt](https://esigurime.amf.gov.al/.well-known/security.txt)|The contact file publishes amf@amf.gov.al and expires on 2027-11-30.<br>[AMF website](https://amf.gov.al/)|
+|[CERT.AL](https://cert.al)|[security.txt](https://cert.al/.well-known/security.txt)|The contact file gives info@cert.al and expires on 2027-10-28. This is a private security consultancy in Tirana and not the national response team.<br>[CERT.AL privacy notice](https://cert.al/privacy.html)|
+|[Eleving Group](https://www.kredo.al) - [Kredo Finance](https://www.kredo.al)|[security.txt](https://www.kredo.al/.well-known/security.txt)|The contact file gives security@kredo.al and expires on 2026-12-31. The policy page it links to blocks automated checks. Kredo Finance is a lender in Tirana.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/894500BZVSDPUEKGAB39)|
 |[Host.al](https://host.al)|[security.txt](https://host.al/.well-known/security.txt)|The contact file publishes support@host.al and expires on 2027-11-16.<br>[Host.al about page](https://host.al/en/about-us/)|
+|[Impact Studio](https://impactstudio.al)|[security.txt](https://impactstudio.al/.well-known/security.txt)|The contact file gives security@impactstudio.al and expires on 2027-09-01. The design and web agency is based in Tirana.<br>[Impact Studio site](https://impactstudio.al/)|
+|[Square Software](https://square.al)|[security.txt](https://square.al/.well-known/security.txt)|The contact file gives info@square.al and expires on 2027-08-01. The software company is based in Tirana.<br>[Square Software contact page](https://square.al/contact)|
 |[Vatra](https://www.vatra.net)|[security.txt](https://vatra-ks.net/.well-known/security.txt)|The contact file gives info@vatra.net and expires on 2027-10-19. Vatra is a branding agency with its head office in Tirana and serves this file on its Kosovo site.<br>[Vatra contact page](https://www.vatra-ks.net/contact/)|
 
 ## Hall of Fame
