@@ -22,7 +22,7 @@ try:
 except ImportError:
     import render as r
 
-BASE = "https://ahmadscience.github.io/European-Bugbounty-Programs/"
+BASE = r.SITE
 SITE = "European Bugbounty Programs"
 AUTHOR = "https://ahmad.science/"
 LICENSE = "https://creativecommons.org/licenses/by/4.0/"

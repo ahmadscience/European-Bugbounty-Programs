@@ -30,6 +30,7 @@ README = ROOT / "README.md"
 LLMS = ROOT / "llms.txt"
 JSON = ROOT / "data" / "programs.json"
 REPO = "https://github.com/ahmadscience/European-Bugbounty-Programs"
+SITE = "https://ahmadscience.github.io/European-Bugbounty-Programs/"
 RAW = "https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main"
 START = "<!-- programs:start -->"
 END = "<!-- programs:end -->"
@@ -547,7 +548,7 @@ def render_llms(programs):
             "- Credit is required when you share this data: \"European Bugbounty Programs by Ahmad "
             f"(https://ahmad.science/), {REPO}, CC BY 4.0\".",
         ]),
-        f"## Data\n\n- [All entries as JSON]({RAW}/data/programs.json): every named entry with its links, type, rewards, "
+        f"## Data\n\n- [Website]({SITE}): one page per country with search\n- [All entries as JSON]({RAW}/data/programs.json): every named entry with its links, type, rewards, "
         f"status and notes\n- [All organizations A to Z]({RAW}/countries/all.md): one table with the best reporting link for each\n"
         f"- [Overview and paid programs]({RAW}/README.md): counts per country, public bug bounties with cash rewards, "
         "questions and answers",

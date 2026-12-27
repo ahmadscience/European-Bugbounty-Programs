@@ -40,7 +40,7 @@ A directory of bug bounty programs, vulnerability disclosure policies (VDP), res
 | `docs/research-logs/<region>.md` | What each region's research covered, what it rejected and why, and what it could not verify. | Append |
 | `NOTICE`, `CITATION.cff` | Required credit to the author, for people and tools that reuse the data. | Only at the owner's request |
 | `QA.md` | Coverage status, known limitations, how to continue. Keep it current. | Yes |
-| `.github/workflows/` | `render.yml`: tests and validation on PRs; renders and commits on `main`. `links.yml`: weekly link check, non-blocking on PRs. `pages.yml`: builds the website on `main` and publishes it once GitHub Pages is on. `discover.yml`: monthly sweep, report as artifact. | Yes |
+| `.github/workflows/` | `render.yml`: tests and validation on PRs; renders and commits on `main`. `links.yml`: weekly link check, non-blocking on PRs. `pages.yml`: builds the website on `main` and publishes it on GitHub Pages. `discover.yml`: monthly sweep, report as artifact. | Yes |
 
 ## Commands
 
