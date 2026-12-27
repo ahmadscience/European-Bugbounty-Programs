@@ -31,15 +31,16 @@ A directory of bug bounty programs, vulnerability disclosure policies (VDP), res
 | `countries/all.md` | Generated A to Z page with every organization, for searching by name. | No |
 | `llms.txt`, `data/programs.json` | Generated index for AI assistants, and every named entry as JSON. | No |
 | `scripts/render.py` | Validator and renderer. Holds the allowed values: `COUNTRIES`, `PLATFORMS`, `TYPES`, `REWARDS`, `STATUS`. | Yes |
+| `scripts/build_site.py`, `site/` | Builds the website into `_site/` (gitignored) from the same data: a page per country, paid programs, A to Z, search and sitemap. It takes its questions and answers from the README. `site/` holds the styles, search script, icon and share image. | Yes |
 | `scripts/check_links.py` | Checks every URL and parses every listed `security.txt` (RFC 9116). `--strict` fails on dead links of active entries. | Yes |
 | `scripts/discover.py` | Lead generator: Tranco ccTLD `security.txt` sweep, YesWeHack API, bounty-targets-data, diodb. Writes `discovery.md` and `discovery.csv` (gitignored). | Yes |
 | `scripts/securitytxt.py` | Shared `security.txt` fetch and parse. User agent overridable with `SECURITYTXT_UA`. | Yes |
-| `tests/test_render.py` | Unit tests for the validator and renderer. | Yes |
+| `tests/` | Unit tests for the validator, the renderer and the website. | Yes |
 | `docs/agent-brief.md` | Evidence standard and research method that the first-pass research agents followed. Reuse it for new research. | Yes |
 | `docs/research-logs/<region>.md` | What each region's research covered, what it rejected and why, and what it could not verify. | Append |
 | `NOTICE`, `CITATION.cff` | Required credit to the author, for people and tools that reuse the data. | Only at the owner's request |
 | `QA.md` | Coverage status, known limitations, how to continue. Keep it current. | Yes |
-| `.github/workflows/` | `render.yml`: tests and validation on PRs; renders and commits on `main`. `links.yml`: weekly link check, non-blocking on PRs. `discover.yml`: monthly sweep, report as artifact. | Yes |
+| `.github/workflows/` | `render.yml`: tests and validation on PRs; renders and commits on `main`. `links.yml`: weekly link check, non-blocking on PRs. `pages.yml`: builds the website on `main` and publishes it once GitHub Pages is on. `discover.yml`: monthly sweep, report as artifact. | Yes |
 
 ## Commands
 
@@ -56,6 +57,7 @@ python3 -m unittest discover -s tests        # tests
 python3 scripts/render.py --validate         # validate all data
 python3 scripts/render.py                    # regenerate README.md, countries/, llms.txt and data/
 python3 scripts/render.py --check            # fail if generated files are stale
+python3 scripts/build_site.py                # build the website into _site/
 python3 scripts/check_links.py --strict      # link and security.txt check (slow, ~5 min)
 python3 scripts/discover.py --only de        # leads for one country
 ```

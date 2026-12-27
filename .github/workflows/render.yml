@@ -5,7 +5,7 @@ on:
     branches: [main]
     paths: [programs/**, scripts/render.py, README.md, countries/**, llms.txt, data/**, .github/workflows/render.yml]
   pull_request:
-    paths: [tests/**, programs/**, scripts/render.py, README.md, countries/**, llms.txt, data/**, .github/workflows/render.yml]
+    paths: [tests/**, site/**, scripts/build_site.py, .github/workflows/pages.yml, programs/**, scripts/render.py, README.md, countries/**, llms.txt, data/**, .github/workflows/render.yml]
 
 permissions:
   contents: read
