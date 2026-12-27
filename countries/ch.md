@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Switzerland: 32 bug bounties, 73 disclosure policies and 16 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Switzerland: 32 bug bounties, 76 disclosure policies and 18 security contacts, each with a link to its source.
 
-**129 named entries** · 121 active · 7 uncertain · 1 paused
+**134 named entries** · 126 active · 7 uncertain · 1 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (34) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (74) · [Contact only](#contact-only) (20) · [Hall of Fame](#hall-of-fame) (2)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (34) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (77) · [Contact only](#contact-only) (22) · [Hall of Fame](#hall-of-fame) (4)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -74,6 +74,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Aequivalent](https://www.aequivalent.ch)|[Policy](https://app.gobugfree.com/public/engagements/aequivalent/aequivalent-vdp-eqht2f0ueamoia)<br>[security.txt](https://www.aequivalent.ch/.well-known/security.txt)|-|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[Alohi](https://www.alohi.com)|[HackerOne](https://hackerone.com/alohi)|-|Maker of Fax.Plus and Sign.Plus.|
 |[Alters- und Pflegeheime Binningen](https://aph-binningen.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/d4996d43-20c3-4ad8-8702-14c62e507cb5)<br>[security.txt](https://www.aph-binningen.ch/.well-known/security.txt)|-|Launched Oct 2026|
+|[ANULUM](https://anulum.li)|[security.txt](https://anulum.li/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The contact file gives protoscience@anulum.li and expires on 2027-04-12. The file sets the scope and offers public credit without payment. The research business is based in Marbach, St. Gallen.<br>[ANULUM imprint](https://anulum.li/impressum.html)|
 |[Arbonia](https://www.arbonia.com)|[Intigriti](https://www.intigriti.com/programs/arbonia/arboniavdpprogram/detail)|-|-|
 |[Atupri](https://www.atupri.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/a7b2e7e1-a5f0-41e6-98fe-7a9d1dfa4014)|-|Launched Nov 2025|
 |[Baloise](https://www.baloise.com)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/568e2d99-380c-433b-86fd-8ee6063fc141)<br>[security.txt](https://www.baloise.com/.well-known/security.txt)|-|Listed as Helvetia Baloise VDP.<br>Launched Feb 2025|
@@ -90,6 +91,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Cyberunity](https://cyberunity.io)|[Policy](https://app.gobugfree.com/public/engagements/cyberunity-ag/cyberunity-vdp)<br>[security.txt](https://cyberunity.io/.well-known/security.txt)|-|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[EKT Energie Thurgau](https://www.ekt.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/7c6f9d41-44eb-4fdb-a046-dd742cfb661c)<br>[security.txt](https://www.ekt.ch/.well-known/security.txt)|-|Launched May 2024|
 |[Energie Wasser Bern](https://www.ewb.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/60614891-2c06-4dca-9aa5-b2309136b8ac)<br>[security.txt](https://www.ewb.ch/.well-known/security.txt)|-|Launched Feb 2026|
+|[Energy Web](https://energyweb.org)|[Policy](https://energyweb.org/security/)<br>[security.txt](https://energyweb.org/.well-known/security.txt)|-|The contact file gives security@energyweb.org and expires on 2027-10-08. The page asks for reproduction steps and promises to review every report. Energy Web AG is based in Zug.<br>[Energy Web privacy policy](https://energyweb.org/privacy/)|
 |[ETH Zurich](https://ethz.ch)|[Policy](https://www.ethz.ch/content/dam/ethz/associates/services/Service/IT-Services/files/documents/eth-disclosure-policy-en.pdf)<br>[security.txt](https://ethz.ch/.well-known/security.txt)|-|-|
 |[FHNW University of Applied Sciences and Arts Northwestern Switzerland](https://www.fhnw.ch)|[Policy](https://app.gobugfree.com/public/engagements/fhnw-org/fhnw-vdp)|-|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[fortControl](https://www.fortcontrol.ch)|[Policy](https://app.gobugfree.com/public/engagements/fortit-org/fortcontrol-vdp)|-|Hosted on GObugfree, a Swiss bug bounty platform.|
@@ -106,6 +108,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Kudelski Group](https://www.kudelski.com) - [Nagra](https://www.nagra.com)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/13237a73-75c3-49a9-ab0d-26655f0fcf31)<br>[security.txt](https://www.nagra.com/.well-known/security.txt)|-|Launched Oct 2025|
 |[Landqart](https://www.landqart.com)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/e0a9f8fe-ef96-45c9-99e7-f6d4453dfbff)|-|Launched Oct 2026|
 |[Lienhardt & Partner Privatbank](https://www.lienhardt.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/9aaae401-7099-4ba7-88a6-fc949eb567ad)|-|Launched Jun 2025|
+|[Massive Mind](https://massivemind.ch)|[Policy](https://massivemind.ch/en/security)<br>[security.txt](https://massivemind.ch/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The contact file gives security@massivemind.ch and expires on 2027-06-09. The policy has a safe harbour and covers client sites that link to it. The company is based in Gais.<br>[Massive Mind legal notice](https://massivemind.ch/en/imprint)|
 |[MediData](https://www.medidata.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/28963724-45a6-43e5-8906-4fc1075550aa)|-|Launched Feb 2026|
 |[Mobiliar](https://www.mobiliar.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/470451ae-a71a-4b88-b86e-7d66601b3536)<br>[security.txt](https://www.mobiliar.ch/.well-known/security.txt)|-|Launched Mar 2025|
 |[Mobiliar](https://www.mobiliar.ch) - XpertCenter|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/065351e2-2766-4169-aab9-dc4abaca3cb1)|-|Launched Apr 2026|
@@ -153,6 +156,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[BPER Banca](https://www.bper.it) - [BPS Suisse](https://www.bps-suisse.ch)|[security.txt](https://www.bps-suisse.ch/.well-known/security.txt)|The Lugano bank has its own reporting mailbox, which its Monaco site also publishes. The file expires on 2027-02-11.<br>[BPS Suisse company profile](https://www.bps-suisse.ch/chi-siamo.php)|
 |[Canton of Vaud](https://www.vd.ch)|[security.txt](https://www.vd.ch/.well-known/security.txt)|security.txt links to a VDP form that was unavailable when checked.|
 |[Cilooth](https://dc.gg) - [DC.GG](https://dc.gg)|[security.txt](https://dc.gg/.well-known/security.txt)|The contact file gives contact@dc.gg and expires on 2027-09-01. Cilooth in Geneva runs the Discord link service.<br>[DC.GG terms](https://dc.gg/terms)|
+|[Concordia](https://www.concordia.ch)|[security.txt](https://www.concordia.ch/.well-known/security.txt)|The contact file gives CSIRT@concordia.ch and expires on 2027-12-31. The health insurer in Lucerne serves the same file for its Liechtenstein branch and says it has no bug bounty.<br>[Concordia imprint](https://www.concordia.ch/de/agb/impressum.html)|
 |[CSS](https://www.css.ch)|[security.txt](https://www.css.ch/.well-known/security.txt)|-|
 |[cyon](https://www.cyon.ch)|[security.txt](https://www.cyon.ch/.well-known/security.txt)|-|
 |[GenTwo](https://gentwo.com)|[security.txt](https://gentwo.com/.well-known/security.txt)|The contact file gives security@gentwo.com and expires on 2027-12-31. GenTwo in Zurich runs a platform for investment products.<br>[GenTwo site](https://gentwo.com/)|
@@ -164,6 +168,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[SWITCH](https://www.switch.ch)|[security.txt](https://www.switch.ch/.well-known/security.txt)|SWITCH-CERT, also the .ch and .li registry.|
 |[University of Bern](https://www.unibe.ch)|-|[University of Bern vulnerability reporting](https://www.unibesecure.unibe.ch/reporting_incidents/index_eng.html)|
 |[University of Zurich](https://www.uzh.ch)|[security.txt](https://www.uzh.ch/.well-known/security.txt)|-|
+|[VSHN](https://www.vshn.ch)|[Contact](https://kb.vshn.ch/kb/security_vulnerability_process.html)|The page takes security reports at support@vshn.ch. VSHN AG runs cloud operations from Zurich.<br>[VSHN imprint](https://www.vshn.ch/en/imprint/)|
 |[Canton of Basel-Stadt](https://www.bs.ch) <span title="Uncertain status">⚠️</span>|-|security.txt expired on 2025-12-31.<br>[Expired security.txt](https://www.bs.ch/.well-known/security.txt)|
 |[Helsana](https://www.helsana.ch) <span title="Uncertain status">⚠️</span>|-|security.txt expired on 2025-12-31.<br>[Expired security.txt](https://www.helsana.ch/.well-known/security.txt)|
 |[SRG SSR](https://www.srgssr.ch) - [SRF](https://www.srf.ch) <span title="Uncertain status">⚠️</span>|-|security.txt expired on 2026-11-30.<br>[Expired security.txt](https://www.srf.ch/.well-known/security.txt)|
@@ -173,7 +178,9 @@ Only a reporting channel is documented, such as a `security.txt`.
 
 These programs may credit researchers publicly. Terms vary.
 
+- [ANULUM](https://anulum.li/.well-known/security.txt)
 - [Logitech](https://hackerone.com/logitech)
+- [Massive Mind](https://massivemind.ch/en/security)
 - [SonarSource](https://community.sonarsource.com/t/responsible-vulnerability-disclosure/9317)
 
 Generated from [`programs/ch.yaml`](../programs/ch.yaml). Do not edit this page by hand.

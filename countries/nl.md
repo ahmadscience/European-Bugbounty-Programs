@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in the Netherlands: 23 bug bounties, 82 disclosure policies and 20 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in the Netherlands: 23 bug bounties, 82 disclosure policies and 21 security contacts, each with a link to its source.
 
-**130 named entries** · 125 active · 5 uncertain · 0 paused
+**131 named entries** · 126 active · 5 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (19) · [Private bug bounties](#private-bug-bounties) (4) · [Disclosure policies](#disclosure-policies) (87) · [Contact only](#contact-only) (20) · [Hall of Fame](#hall-of-fame) (30)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (19) · [Private bug bounties](#private-bug-bounties) (4) · [Disclosure policies](#disclosure-policies) (87) · [Contact only](#contact-only) (21) · [Hall of Fame](#hall-of-fame) (30)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -169,6 +169,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Tilburg University](https://www.tilburguniversity.edu)|[security.txt](https://www.tilburguniversity.edu/.well-known/security.txt)|-|
 |[VodafoneZiggo](https://www.vodafoneziggo.nl)|[security.txt](https://www.vodafone.nl/.well-known/security.txt)|security.txt links to a reporting page that no longer shows a policy.|
 |[Wageningen University & Research](https://www.wur.nl)|[security.txt](https://www.wur.nl/.well-known/security.txt)|-|
+|[WebOké](https://www.weboke.nl)|[security.txt](https://www.weboke.nl/.well-known/security.txt)|The contact file gives security@weboke.nl and expires on 2027-11-12. WebaWere Internet Solutions BV runs the web host from Abcoude.<br>[WebOké about page](https://www.weboke.nl/en/about-us)|
 
 ## Hall of Fame
 

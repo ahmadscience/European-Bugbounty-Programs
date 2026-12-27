@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Spain: 5 bug bounties, 8 disclosure policies and 4 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Spain: 5 bug bounties, 9 disclosure policies and 4 security contacts, each with a link to its source.
 
-**21 named entries** · 17 active · 3 uncertain · 1 paused
+**22 named entries** · 18 active · 3 uncertain · 1 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (5) · [Private bug bounties](#private-bug-bounties) (3) · [Disclosure policies](#disclosure-policies) (9) · [Contact only](#contact-only) (4) · [Hall of Fame](#hall-of-fame) (1)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (5) · [Private bug bounties](#private-bug-bounties) (3) · [Disclosure policies](#disclosure-policies) (10) · [Contact only](#contact-only) (4) · [Hall of Fame](#hall-of-fame) (1)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -47,6 +47,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[INCIBE](https://www.incibe.es) - [INCIBE-CERT](https://www.incibe.es/en/incibe-cert)|[Policy](https://www.incibe.es/en/incibe-cert/about-us/vulnerability-disclosure-policy)|<span title="Hall of Fame">🏆</span>|National CSIRT and CVE CNA. Coordinates disclosure for third-party vulnerabilities.|
 |[Jobandtalent](https://www.jobandtalent.com)|[Policy](https://www.jobandtalent.com/legal/vulnerability-disclosure-policy)<br>[security.txt](https://www.jobandtalent.com/.well-known/security.txt)|-|-|
 |[Salto Systems](https://saltosystems.com)|[Intigriti](https://www.intigriti.com/programs/saltosystems/saltovulnerabilitydisclosure/detail)|-|Scope includes group brands such as Danalock and Cognitec.|
+|[Sanoma](https://www.sanoma.com) - [Clickedu](https://clickedu.net)|[Policy](https://clickedu.net/ca/declaracio-divulgacio-responsable/)|-|The statement takes reports at security@clickedu.net. Clickart in L'Hospitalet de Llobregat runs the school platform.<br>[Clickedu privacy policy](https://clickedu.net/ca/politica-de-privacitat/)|
 |[Telefónica](https://www.telefonica.com)|[Policy](https://vdp.digitalsec.telefonica.com)<br>[security.txt](https://www.telefonica.com/.well-known/security.txt)|-|Hosted on YesWeHack VDP infrastructure.|
 |[Iberdrola](https://www.iberdrola.com) <span title="Uncertain status">⚠️</span>|[Policy](https://www.iberdrola.com/contact/responsible-disclosure-vulnerabilities)|-|Group vulnerability mailbox covering its subsidiaries. The page blocked automated access, so it was checked via search results only.|
 

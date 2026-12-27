@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Estonia: 4 bug bounties, 25 disclosure policies and 52 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Estonia: 4 bug bounties, 26 disclosure policies and 52 security contacts, each with a link to its source.
 
-**81 named entries** · 81 active · 0 uncertain · 0 paused
+**82 named entries** · 82 active · 0 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (3) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (25) · [Contact only](#contact-only) (52) · [Hall of Fame](#hall-of-fame) (8)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (3) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (26) · [Contact only](#contact-only) (52) · [Hall of Fame](#hall-of-fame) (9)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -37,6 +37,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
 |[AetherVortex](https://aethervortex.eu)|[Policy](https://aethervortex.eu/et/security/)<br>[security.txt](https://aethervortex.eu/.well-known/security.txt)|-|[Estonian operator details](https://aethervortex.eu/et/legal/)|
+|[Afoli](https://afo.li)|[security.txt](https://afo.li/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The contact file gives a contact page and expires on 2027-06-25. The policy offers safe harbour and public credit. Afo.li OÜ is registered in Tallinn.<br>[Afoli about page](https://afo.li/en/about/)|
 |[Arveldaja](https://www.palgakalkulaator.ee) - [Palgakalkulaator](https://www.palgakalkulaator.ee)|[Policy](https://www.palgakalkulaator.ee/turvalisus)<br>[security.txt](https://www.palgakalkulaator.ee/.well-known/security.txt)|-|The security page promises no legal steps against good-faith reporters. The registered company in Tallinn runs the salary calculator.<br>[Palgakalkulaator terms](https://www.palgakalkulaator.ee/kasutustingimused)|
 |[Autojoy](https://autotools.ee) - [Autotools](https://autotools.ee)|[Policy](https://autotools.ee/en/security)<br>[security.txt](https://autotools.ee/.well-known/security.txt)|-|The page promises no legal action when its rules are followed and may give a discount code. The registered company in Tallinn publishes the same rules for its detailing studio.<br>[Autotools site](https://autotools.ee/en)|
 |[Berryfoot Brewing Co.](https://kuulu.ee/en) - Kuulu|[Policy](https://kuulu.ee/en/security)|<span title="Hall of Fame">🏆</span>|The policy offers optional public credit.|
@@ -125,6 +126,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 
 These programs may credit researchers publicly. Terms vary.
 
+- [Afoli](https://afo.li/.well-known/security.txt)
 - [Berryfoot Brewing Co. / Kuulu](https://kuulu.ee/en/security)
 - [Breeze](https://www.breeze.pm/vulnerability-disclosure)
 - [Cryptee](https://github.com/cryptee/web-client/blob/v3/security.md)

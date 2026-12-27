@@ -1235,3 +1235,60 @@
   source: https://gentwo.com/
   source_name: GenTwo site
   comment: The contact file gives security@gentwo.com and expires on 2027-12-31. GenTwo in Zurich runs a platform for investment products.
+
+- name: VSHN
+  url: https://www.vshn.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  program_url: https://kb.vshn.ch/kb/security_vulnerability_process.html
+  rewards: []
+  source: https://www.vshn.ch/en/imprint/
+  source_name: VSHN imprint
+  comment: The page takes security reports at support@vshn.ch. VSHN AG runs cloud operations from Zurich.
+
+- name: Concordia
+  url: https://www.concordia.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.concordia.ch/.well-known/security.txt
+  source: https://www.concordia.ch/de/agb/impressum.html
+  source_name: Concordia imprint
+  comment: The contact file gives CSIRT@concordia.ch and expires on 2027-12-31. The health insurer in Lucerne serves the same file for its Liechtenstein branch and says it has no bug bounty.
+
+- name: Massive Mind
+  url: https://massivemind.ch
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://massivemind.ch/en/security
+  rewards: [hall-of-fame]
+  security_txt: https://massivemind.ch/.well-known/security.txt
+  source: https://massivemind.ch/en/imprint
+  source_name: Massive Mind legal notice
+  comment: The contact file gives security@massivemind.ch and expires on 2027-06-09. The policy has a safe harbour and covers client sites that link to it. The company is based in Gais.
+
+- name: Energy Web
+  url: https://energyweb.org
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://energyweb.org/security/
+  rewards: []
+  security_txt: https://energyweb.org/.well-known/security.txt
+  source: https://energyweb.org/privacy/
+  source_name: Energy Web privacy policy
+  comment: The contact file gives security@energyweb.org and expires on 2027-10-08. The page asks for reproduction steps and promises to review every report. Energy Web AG is based in Zug.
+
+- name: ANULUM
+  url: https://anulum.li
+  platform: none
+  visibility: public
+  type: rdp
+  rewards: [hall-of-fame]
+  security_txt: https://anulum.li/.well-known/security.txt
+  source: https://anulum.li/impressum.html
+  source_name: ANULUM imprint
+  comment: The contact file gives protoscience@anulum.li and expires on 2027-04-12. The file sets the scope and offers public credit without payment. The research business is based in Marbach, St. Gallen.

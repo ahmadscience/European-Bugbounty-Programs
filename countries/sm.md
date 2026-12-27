@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in San Marino: 3 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in San Marino: 4 security contacts, each with a link to its source.
 
-**4 named entries** · 3 active · 1 uncertain · 0 paused
+**5 named entries** · 4 active · 1 uncertain · 0 paused
 
-**Jump to:** [Contact only](#contact-only) (4)
+**Jump to:** [Contact only](#contact-only) (5)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -18,6 +18,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 
 |Organization|Reporting|Notes and source|
 |---|---|---|
+|[Cashmatic](https://cashmatic.it)|[security.txt](https://cashmatic.it/.well-known/security.txt)|The contact file gives security@cashmatic.it and expires on 2027-11-30. The maker of automatic cash machines is based in Dogana.<br>[Cashmatic contact page](https://cashmatic.it/contatti-cashmatic-e-richiesta-informazioni/)|
 |[Infinit AI](https://infinitai.it)|[security.txt](https://infinitai.it/.well-known/security.txt)|The published security.txt lists a reporting contact and expires on 2027-07-03. Its Policy field points to the privacy notice.<br>[Infinit AI company information](https://infinitai.it/)|
 |[Methody](https://www.methody.io)|[security.txt](https://www.methody.io/.well-known/security.txt)|The published security.txt lists a reporting contact and expires on 2027-09-23. The terms identify Methody SRL in Domagnano as the operator.<br>[Methody terms and conditions](https://www.methody.io/termini)|
 |[Strategic](https://strategic.sm)|[security.txt](https://strategic.sm/.well-known/security.txt)|[Strategic company profile](https://strategic.sm/en/about/)|

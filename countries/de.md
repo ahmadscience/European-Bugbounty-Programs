@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Germany: 9 bug bounties, 26 disclosure policies and 37 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Germany: 10 bug bounties, 26 disclosure policies and 37 security contacts, each with a link to its source.
 
-**76 named entries** · 72 active · 4 uncertain · 0 paused
+**77 named entries** · 73 active · 4 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (7) · [Private bug bounties](#private-bug-bounties) (3) · [Disclosure policies](#disclosure-policies) (28) · [Contact only](#contact-only) (38) · [Hall of Fame](#hall-of-fame) (10)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (8) · [Private bug bounties](#private-bug-bounties) (3) · [Disclosure policies](#disclosure-policies) (28) · [Contact only](#contact-only) (38) · [Hall of Fame](#hall-of-fame) (11)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -14,7 +14,7 @@ Read the organization's current terms before testing. Neither this list nor a `s
 
 ## Public bug bounties
 
-Active programs with cash rewards · **7**
+Active programs with cash rewards · **8**
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
@@ -24,6 +24,7 @@ Active programs with cash rewards · **7**
 |[Deutsche Telekom](https://www.telekom.com)|[Policy](https://www.telekom.com/bug-bounty-program)<br>[security.txt](https://www.telekom.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|-|
 |[MediaMarktSaturn](https://mediamarktsaturn.com)|[YesWeHack](https://yeswehack.com/programs/mediamarktsaturn-bug-bounty-program)|<span title="Money">💰</span>|-|
 |[toom Baumarkt](https://toom.de)|[YesWeHack](https://yeswehack.com/programs/toom-baumarkt-gmbh-bug-bounty-program)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|The programme pays EUR 50 to EUR 3,000 by severity and covers toom.de and api.toom.de.|
+|[verdigado](https://verdigado.com)|[Policy](https://security.verdigado.com/policy.txt)<br>[security.txt](https://verdigado.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|The contact file gives security@verdigado.com and expires on 2027-01-25. The policy sets rewards by severity and also covers services run by Netzbegrünung. The cooperative hosts IT for the German Greens and is registered in Nuremberg.<br>[verdigado imprint](https://verdigado.com/impressum/)|
 |[zooplus](https://www.zooplus.com)|[HackerOne](https://hackerone.com/zooplus)|<span title="Money">💰</span>|The Munich retailer pays bounties from USD 500 to USD 5,000 by severity on HackerOne.|
 
 ## Private bug bounties
@@ -130,6 +131,7 @@ These programs may credit researchers publicly. Terms vary.
 - [NDR](https://www.ndr.de/vulnerability-disclosure-policy)
 - [Nema](https://nema.im/security)
 - [toom Baumarkt](https://yeswehack.com/programs/toom-baumarkt-gmbh-bug-bounty-program)
+- [verdigado](https://security.verdigado.com/policy.txt)
 
 Generated from [`programs/de.yaml`](../programs/de.yaml). Do not edit this page by hand.
 

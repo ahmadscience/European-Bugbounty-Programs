@@ -16,10 +16,12 @@
   platform: none
   visibility: public
   type: vdp
-  status: unknown
   program_url: https://mita.gov.mt/wp-content/uploads/2025/10/GMICT_P_0122_Vulnerability_Disclosure.pdf
+  security_txt: https://hpdp.gov.mt/.well-known/security.txt
+  source: https://housingauthority.gov.mt/wp-content/uploads/2025/04/MT_CVDPolicy-v1.0.pdf
+  source_name: Policy text at the Housing Authority
   rewards: []
-  comment: "Government systems policy with reporting through govmtCSIRT. The primary source was readable through web search, but the direct automated check was blocked."
+  comment: The policy covers government sites that serve a security.txt file. Reports go to govmtCSIRT@gov.mt, and the listed file on a government site expires on 2028-06-23. MITA's own site blocks automated checks.
 
 - name: VF Empire
   url: https://vfempire.com
@@ -110,3 +112,70 @@
   source_name: LeoVegas terms and operator
   rewards: []
   comment: The policy gives security.disclosure@leovegas.com and asks reporters not to request compensation. Direct automated requests return HTTP 403. The terms identify LeoVegas Gaming Plc in Sliema.
+
+- name: Housing Authority Malta
+  url: https://housingauthority.gov.mt
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://housingauthority.gov.mt/wp-content/uploads/2025/04/MT_CVDPolicy-v1.0.pdf
+  security_txt: https://housingauthority.gov.mt/.well-known/security.txt
+  rewards: []
+  source: https://housingauthority.gov.mt/legal-policies/
+  source_name: Housing Authority legal page
+  comment: The authority publishes the government disclosure policy with its own security mailbox. The contact file expires on 2028-06-23.
+
+- name: Institute of Tourism Studies
+  url: https://its.edu.mt
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://its.edu.mt/security.txt
+  source: https://www.its.edu.mt/contact-us
+  source_name: Institute of Tourism Studies contact page
+  comment: The contact file gives it@its.edu.mt and expires on 2027-05-24. The public institute is based in Luqa and points to the government disclosure policy GMICT P 0122.
+
+- name: Malta Table Tennis Association
+  url: https://mtta.mt
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://mtta.mt/.well-known/security.txt
+  source: https://mtta.mt/contact
+  source_name: Malta Table Tennis Association contact page
+  comment: The contact file gives info@mtta.mt and expires on 2027-10-25. The national governing body for the sport is based in Gżira.
+
+- name: Dickens
+  url: https://www.dickens.com.mt
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.dickens.com.mt/.well-known/security.txt
+  source: https://www.dickens.com.mt/legal/terms
+  source_name: Dickens terms
+  comment: The contact file gives it@dickens.com.mt and expires on 2027-10-08. The shop in Sliema sells drones, cameras and phones.
+
+- name: Diocese of Gozo
+  url: https://churchingozo.mt
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://churchingozo.mt/.well-known/security.txt
+  source: https://churchingozo.mt/privacy-policy
+  source_name: Diocese of Gozo privacy policy
+  comment: The contact file gives a contact page and expires on 2027-12-27. The Bishop's Curia is in Victoria, Gozo.
+
+- name: Relax Gaming
+  url: https://www.relax-gaming.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.relax-gaming.com/.well-known/security.txt
+  source: https://www.gamblingcommission.gov.uk/public-register/business/detail/37462
+  source_name: UK Gambling Commission register
+  comment: The contact file gives security@relax-gaming.com and expires on 2027-11-10. The casino game supplier has its head office in Sliema.

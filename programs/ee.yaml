@@ -951,3 +951,14 @@
   source: https://sipnordic.ee/
   source_name: Sipnordic site
   comment: The contact file gives info@sipnordic.ee and expires on 2027-11-26. The registered company is based in Keila.
+
+- name: Afoli
+  url: https://afo.li
+  platform: none
+  visibility: public
+  type: vdp
+  rewards: [hall-of-fame]
+  security_txt: https://afo.li/.well-known/security.txt
+  source: https://afo.li/en/about/
+  source_name: Afoli about page
+  comment: The contact file gives a contact page and expires on 2027-06-25. The policy offers safe harbour and public credit. Afo.li OÜ is registered in Tallinn.

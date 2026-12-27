@@ -83,3 +83,14 @@
   source_name: Qt vulnerability management
   rewards: []
   comment: The Finnish software company publishes coordinated reporting and handling instructions.
+
+- name: Sanoma
+  url: https://www.sanoma.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.sanoma.com/en/responsible-disclosure-statement/
+  rewards: []
+  source: https://www.sanoma.com/en/contacts/
+  source_name: Sanoma contacts
+  comment: The statement takes reports at cert@sanoma.com. The media and learning group is based in Helsinki. Its contact file expired on 2025-12-31.

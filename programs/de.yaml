@@ -722,3 +722,15 @@
   source: https://nema.im/legal/imprint
   source_name: Nema imprint
   comment: The contact file gives support@nema.im and expires on 2027-11-06. A registered sole proprietor in Cologne makes the AI products. The policy offers safe harbour and optional credit.
+
+- name: verdigado
+  url: https://verdigado.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://security.verdigado.com/policy.txt
+  rewards: [money, hall-of-fame]
+  security_txt: https://verdigado.com/.well-known/security.txt
+  source: https://verdigado.com/impressum/
+  source_name: verdigado imprint
+  comment: The contact file gives security@verdigado.com and expires on 2027-01-25. The policy sets rewards by severity and also covers services run by Netzbegrünung. The cooperative hosts IT for the German Greens and is registered in Nuremberg.
