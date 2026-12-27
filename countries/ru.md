@@ -1,6 +1,8 @@
-# 🇷🇺 Russia
+# 🇷🇺 Bug bounty and vulnerability disclosure programs in Russia
 
-[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
+[← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
+
+Where to report a security vulnerability to organizations based in Russia: 21 bug bounties and 3 disclosure policies, each with a link to its source.
 
 **24 named entries** · 24 active · 0 uncertain · 0 paused
 
@@ -33,9 +35,9 @@ Active programs with cash rewards · **21**
 |[Sberbank](https://sber.ru)|[BI.ZONE Bug Bounty](https://bugbounty.bi.zone/companies/sberbank-online/main)|<span title="Money">💰</span>|The public SberBank Online programme pays up to RUB 500,000. The group page lists nine public programmes for PAO Sberbank in Moscow.<br>[Sber group programme list](https://bugbounty.bi.zone/companies/sberbank/group)|
 |[SelSup](https://selsup.ru)|[Policy](https://selsup.ru/bug-bounty/)|<span title="Money">💰</span>|The published policy describes monetary rewards, and the company lists a Moscow registered address.|
 |[TIMEWEB](https://timeweb.com)|[BI.ZONE Bug Bounty](https://bugbounty.bi.zone/companies/timeweb/main)|<span title="Money">💰</span>|The public programme pays up to RUB 500,000. The contacts place AO Timeweb in Saint Petersburg. A Standoff 365 listing also exists.<br>[TIMEWEB contacts](https://timeweb.com/ru/contacts)|
-|[VK](https://vk.company) - [VKontakte](https://vk.com)|[Standoff 365](https://bugbounty.standoff365.com/en-US/programs/vkontakte_vk)|<span title="Money">💰</span>|–|
+|[VK](https://vk.company) - [VKontakte](https://vk.com)|[Standoff 365](https://bugbounty.standoff365.com/en-US/programs/vkontakte_vk)|<span title="Money">💰</span>|-|
 |[Wildberries](https://www.wildberries.ru)|[Standoff 365](https://bugbounty.standoff365.com/en-US/programs/wildberries)|<span title="Money">💰</span>|The public programme pays up to RUB 500,000. A separate NTE programme is also active. The agreement identifies OOO RVB in Podolsk.<br>[Wildberries operator agreement](https://digital.wildberries.ru/info/agreement)|
-|[Yandex](https://yandex.com)|[Policy](https://yandex.com/bugbounty/)|<span title="Money">💰</span>|–|
+|[Yandex](https://yandex.com)|[Policy](https://yandex.com/bugbounty/)|<span title="Money">💰</span>|-|
 |[YooMoney](https://yoomoney.ru)|[Standoff 365](https://bugbounty.standoff365.com/en-US/programs/yoomoney)|<span title="Money">💰</span>|The public programme pays up to RUB 400,000. The legal details page identifies OOO NKO YooMoney at Sadovnicheskaya 82 in Moscow.<br>[YooMoney legal details](https://yoomoney.ru/document/rekviziti-ooo-nko-yoomoney?lang=ru)|
 
 ## Disclosure policies
@@ -45,8 +47,8 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
 |[Domodedovo Airport](https://dme.ru)|[Policy](https://dme.ru/security/disclosure-policy/)<br>[security.txt](https://dme.ru/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The policy gives security@dme.ru and optional public recognition by agreement. The group page places OOO Domodedovo International Airport in Moscow Oblast.<br>[Domodedovo group information](https://business.dme.ru/company/group/daf)|
-|[RuDesktop](https://rudesktop.ru)|[Policy](https://rudesktop.ru/security/disclosure)<br>[security.txt](https://rudesktop.ru/.well-known/security.txt)|–|The policy gives security@rudesktop.ru, and the contacts place the company in Moscow.<br>[RuDesktop contacts](https://rudesktop.ru/contacts/)|
-|[TeamHero](https://teamhero.ru)|[Policy](https://teamhero.ru/vulnerability-disclosure-policy)<br>[security.txt](https://teamhero.ru/.well-known/security.txt)|–|The policy gives security@teamhero.ru and states that no paid bug bounty is run. The offer places OOO AI Labs in Moscow.<br>[TeamHero offer and operator](https://teamhero.ru/offer)|
+|[RuDesktop](https://rudesktop.ru)|[Policy](https://rudesktop.ru/security/disclosure)<br>[security.txt](https://rudesktop.ru/.well-known/security.txt)|-|The policy gives security@rudesktop.ru, and the contacts place the company in Moscow.<br>[RuDesktop contacts](https://rudesktop.ru/contacts/)|
+|[TeamHero](https://teamhero.ru)|[Policy](https://teamhero.ru/vulnerability-disclosure-policy)<br>[security.txt](https://teamhero.ru/.well-known/security.txt)|-|The policy gives security@teamhero.ru and states that no paid bug bounty is run. The offer places OOO AI Labs in Moscow.<br>[TeamHero offer and operator](https://teamhero.ru/offer)|
 
 ## Hall of Fame
 

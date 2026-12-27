@@ -1,6 +1,8 @@
-# 🇪🇸 Spain
+# 🇪🇸 Bug bounty and vulnerability disclosure programs in Spain
 
-[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
+[← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
+
+Where to report a security vulnerability to organizations based in Spain: 5 bug bounties, 8 disclosure policies and 4 security contacts, each with a link to its source.
 
 **21 named entries** · 17 active · 3 uncertain · 1 paused
 
@@ -17,9 +19,9 @@ Active programs with cash rewards · **4**
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
 |[Excentia](https://www.excentia.es)|[Bugcrowd](https://bugcrowd.com/engagements/excentia)|<span title="Money">💰</span>|Atlassian Marketplace bug bounty covering its Jira apps.|
-|[Inditex](https://www.inditex.com)|[HackerOne](https://hackerone.com/inditex)|<span title="Money">💰</span>|–|
+|[Inditex](https://www.inditex.com)|[HackerOne](https://hackerone.com/inditex)|<span title="Money">💰</span>|-|
 |[Marketplace Expert SL](https://marketplace.atlassian.com/vendors/1210926)|[Bugcrowd](https://bugcrowd.com/engagements/marketplaceexpert)|<span title="Money">💰</span>|Madrid-based Atlassian Marketplace vendor, also known as Kintosoft. Covers its Jira apps.|
-|[Wallbox](https://wallbox.com)|[Policy](https://wallbox.com/.well-known/security-policy.html)<br>[security.txt](https://wallbox.com/.well-known/security.txt)|<span title="Money">💰</span>|–|
+|[Wallbox](https://wallbox.com)|[Policy](https://wallbox.com/.well-known/security-policy.html)<br>[security.txt](https://wallbox.com/.well-known/security.txt)|<span title="Money">💰</span>|-|
 |[Cabify](https://cabify.com) <span title="Paused">⏸️</span>|[Policy](https://cabify.com/.well-known/bounty.txt)<br>[security.txt](https://cabify.com/.well-known/security.txt)|Unspecified|Paused from November 2026 until the end of Q1 2027 because of a flood of LLM-generated reports.|
 
 ## Private bug bounties
@@ -38,15 +40,15 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
-|[Banco de España](https://www.bde.es)|[Policy](https://www.bde.es/wbe/en/punto-informacion/contenidos/csirt/divulgacion-coordinada-de-vulnerabilidades-cvd.html)<br>[security.txt](https://www.bde.es/.well-known/security.txt)|–|–|
-|[BBVA](https://www.bbva.com)|[Policy](https://vdp.bbva.com)|–|Hosted on YesWeHack VDP infrastructure.|
-|[ERPiA](https://erpia.es)|[Policy](https://erpia.es/seguridad)|–|The invoice software publishes a security reporting address. The legal notice identifies its operator in Granada.|
-|[Freepik Company](https://www.freepik.com) - [Magnific](https://magnific.ai)|[Intigriti](https://www.intigriti.com/programs/freepik/freepikcompany/detail)|–|–|
+|[Banco de España](https://www.bde.es)|[Policy](https://www.bde.es/wbe/en/punto-informacion/contenidos/csirt/divulgacion-coordinada-de-vulnerabilidades-cvd.html)<br>[security.txt](https://www.bde.es/.well-known/security.txt)|-|-|
+|[BBVA](https://www.bbva.com)|[Policy](https://vdp.bbva.com)|-|Hosted on YesWeHack VDP infrastructure.|
+|[ERPiA](https://erpia.es)|[Policy](https://erpia.es/seguridad)|-|The invoice software publishes a security reporting address. The legal notice identifies its operator in Granada.|
+|[Freepik Company](https://www.freepik.com) - [Magnific](https://magnific.ai)|[Intigriti](https://www.intigriti.com/programs/freepik/freepikcompany/detail)|-|-|
 |[INCIBE](https://www.incibe.es) - [INCIBE-CERT](https://www.incibe.es/en/incibe-cert)|[Policy](https://www.incibe.es/en/incibe-cert/about-us/vulnerability-disclosure-policy)|<span title="Hall of Fame">🏆</span>|National CSIRT and CVE CNA. Coordinates disclosure for third-party vulnerabilities.|
-|[Jobandtalent](https://www.jobandtalent.com)|[Policy](https://www.jobandtalent.com/legal/vulnerability-disclosure-policy)<br>[security.txt](https://www.jobandtalent.com/.well-known/security.txt)|–|–|
-|[Salto Systems](https://saltosystems.com)|[Intigriti](https://www.intigriti.com/programs/saltosystems/saltovulnerabilitydisclosure/detail)|–|Scope includes group brands such as Danalock and Cognitec.|
-|[Telefónica](https://www.telefonica.com)|[Policy](https://vdp.digitalsec.telefonica.com)<br>[security.txt](https://www.telefonica.com/.well-known/security.txt)|–|Hosted on YesWeHack VDP infrastructure.|
-|[Iberdrola](https://www.iberdrola.com) <span title="Uncertain status">⚠️</span>|[Policy](https://www.iberdrola.com/contact/responsible-disclosure-vulnerabilities)|–|Group vulnerability mailbox covering its subsidiaries. The page blocked automated access, so it was checked via search results only.|
+|[Jobandtalent](https://www.jobandtalent.com)|[Policy](https://www.jobandtalent.com/legal/vulnerability-disclosure-policy)<br>[security.txt](https://www.jobandtalent.com/.well-known/security.txt)|-|-|
+|[Salto Systems](https://saltosystems.com)|[Intigriti](https://www.intigriti.com/programs/saltosystems/saltovulnerabilitydisclosure/detail)|-|Scope includes group brands such as Danalock and Cognitec.|
+|[Telefónica](https://www.telefonica.com)|[Policy](https://vdp.digitalsec.telefonica.com)<br>[security.txt](https://www.telefonica.com/.well-known/security.txt)|-|Hosted on YesWeHack VDP infrastructure.|
+|[Iberdrola](https://www.iberdrola.com) <span title="Uncertain status">⚠️</span>|[Policy](https://www.iberdrola.com/contact/responsible-disclosure-vulnerabilities)|-|Group vulnerability mailbox covering its subsidiaries. The page blocked automated access, so it was checked via search results only.|
 
 ## Contact only
 
@@ -56,8 +58,8 @@ Only a reporting channel is documented, such as a `security.txt`.
 |---|---|---|
 |[Amadeus](https://amadeus.com)|[security.txt](https://amadeus.com/.well-known/security.txt)|security.txt points to a VDP portal at vdp.amadeus.com, which blocked automated access on check.|
 |[Delegas Labs](https://cassette.gg) - [Cassette](https://cassette.gg)|[security.txt](https://cassette.gg/.well-known/security.txt)|The contact file gives info@delegas.com and expires on 2027-10-30. Delegas Labs S.L. in Madrid runs the browser game store.<br>[Cassette legal notice](https://cassette.gg/legal)|
-|[Delivery Hero](https://www.deliveryhero.com) - [Glovo](https://glovoapp.com)|–|Glovo's security.txt lists a security contact and refers to Delivery Hero's group disclosure policy. It has no Expires field.<br>[security.txt](https://glovoapp.com/.well-known/security.txt)|
-|[PcComponentes](https://www.pccomponentes.com)|[security.txt](https://www.pccomponentes.com/.well-known/security.txt)|–|
+|[Delivery Hero](https://www.deliveryhero.com) - [Glovo](https://glovoapp.com)|-|Glovo's security.txt lists a security contact and refers to Delivery Hero's group disclosure policy. It has no Expires field.<br>[security.txt](https://glovoapp.com/.well-known/security.txt)|
+|[PcComponentes](https://www.pccomponentes.com)|[security.txt](https://www.pccomponentes.com/.well-known/security.txt)|-|
 
 ## Hall of Fame
 

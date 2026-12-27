@@ -1,6 +1,8 @@
-# 🇺🇦 Ukraine
+# 🇺🇦 Bug bounty and vulnerability disclosure programs in Ukraine
 
-[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
+[← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
+
+Where to report a security vulnerability to organizations based in Ukraine: 5 bug bounties, 2 disclosure policies and 1 security contact, each with a link to its source.
 
 **15 named entries** · 8 active · 4 uncertain · 1 paused · 2 closed
 
@@ -39,9 +41,9 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
-|[MacPaw](https://macpaw.com)|[Policy](https://macpaw.com/legal/vulnerability-disclosure-policy)<br>[security.txt](https://macpaw.com/.well-known/security.txt)|–|–|
-|[Sterling](https://sterling.ua)|[Policy](https://sterling.ua/security/)<br>[security.txt](https://sterling.ua/.well-known/security.txt)|–|The Kyiv cybersecurity company maintains its own vulnerability disclosure page.|
-|[Rozetka](https://rozetka.com.ua) <span title="Uncertain status">⚠️</span>|[Policy](https://rozetka.com.ua/vulnerability-disclosure-policy.md)|–|Known only from a search snippet of its own domain; the site blocked automated fetches.|
+|[MacPaw](https://macpaw.com)|[Policy](https://macpaw.com/legal/vulnerability-disclosure-policy)<br>[security.txt](https://macpaw.com/.well-known/security.txt)|-|-|
+|[Sterling](https://sterling.ua)|[Policy](https://sterling.ua/security/)<br>[security.txt](https://sterling.ua/.well-known/security.txt)|-|The Kyiv cybersecurity company maintains its own vulnerability disclosure page.|
+|[Rozetka](https://rozetka.com.ua) <span title="Uncertain status">⚠️</span>|[Policy](https://rozetka.com.ua/vulnerability-disclosure-policy.md)|-|Known only from a search snippet of its own domain; the site blocked automated fetches.|
 
 ## Contact only
 

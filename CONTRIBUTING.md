@@ -4,7 +4,7 @@ Know of a European bug bounty, vulnerability disclosure (VDP) or responsible dis
 
 ## How to do it
 
-1. Edit the file for the country in [`programs/`](programs), for example [`programs/de.yaml`](programs/de.yaml) for Germany. Create the file if the country has none yet: its name is the country's lowercase [ISO 3166-1 alpha-2](https://www.iso.org/iso-3166-country-codes.html) code. **Do not** edit `README.md` or `countries/`; they are generated from the data once the change lands on `main`.
+1. Edit the file for the country in [`programs/`](programs), for example [`programs/de.yaml`](programs/de.yaml) for Germany. Create the file if the country has none yet: its name is the country's lowercase [ISO 3166-1 alpha-2](https://www.iso.org/iso-3166-country-codes.html) code. **Do not** edit `README.md`, `countries/`, `llms.txt` or `data/`; they are generated from the data once the change lands on `main`.
 2. Send a pull request. The fields are described [below](#fields).
 3. A check runs on the pull request and flags anything missing or invalid.
 
@@ -38,7 +38,7 @@ Use `status: paused` when the platform lists a pause. Is a program closed? Set `
 
 Give at least one public reference in `program_url`, `security_txt` or `source` for every named entry. Prefer the organization's own policy or its page on the platform. Check that the reference supports the stated brand, reward and launch date. Use `status: unknown` when the reporting channel is uncertain, for example a `security.txt` whose `Expires` date has passed. Leave out identifying details and links for unnamed entries.
 
-Write notes (`comment`) in English, as one or two short sentences. Text fields may not contain `| [ ] < > ( )` or backticks.
+Write notes (`comment`) in English, as one or two short sentences. Text fields may not contain `| [ ] < > ( )` or backticks, and no em or en dashes.
 
 ## Fields
 
@@ -68,7 +68,7 @@ python3 -m unittest discover -s tests
 python3 scripts/render.py
 ```
 
-Run `python3 scripts/render.py --check` to see whether `README.md` and `countries/` are in sync with `programs/` without writing anything.
+Run `python3 scripts/render.py --check` to see whether the generated files are in sync with `programs/` without writing anything.
 
 `python3 scripts/check_links.py` checks that every link in `programs/` works, and parses every listed `security.txt` against [RFC 9116](https://www.rfc-editor.org/rfc/rfc9116). It also runs automatically every week.
 

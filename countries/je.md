@@ -1,6 +1,8 @@
-# 🇯🇪 Jersey
+# 🇯🇪 Bug bounty and vulnerability disclosure programs in Jersey
 
-[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
+[← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
+
+Where to report a security vulnerability to organizations based in Jersey: 8 disclosure policies and 1 security contact, each with a link to its source.
 
 **9 named entries** · 9 active · 0 uncertain · 0 paused
 
@@ -16,14 +18,14 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
-|[BDO](https://www.bdoci.com/en-gb/bdo-jersey) - BDO Limited|[Policy](https://www.bdoci.com/en-gb/vulnerability-disclosure-policy)|–|The policy identifies BDO Limited in Jersey as the operator.|
+|[BDO](https://www.bdoci.com/en-gb/bdo-jersey) - BDO Limited|[Policy](https://www.bdoci.com/en-gb/vulnerability-disclosure-policy)|-|The policy identifies BDO Limited in Jersey as the operator.|
 |[C5 Alliance](https://www.c5alliance.com)|[Policy](https://www.c5alliance.com/vulnerability-disclosure-policy)|<span title="Hall of Fame">🏆</span>|The disclosure policy offers public credit. The terms identify C5 Alliance Group Limited in Jersey.<br>[C5 Alliance terms and conditions](https://www.c5alliance.com/terms-&-conditions)|
 |[Cyber Tec Security](https://cybertecsecurity.com)|[Policy](https://cybertecsecurity.com/vulnerability-disclosure-policy)|<span title="Hall of Fame">🏆</span>|The disclosure policy offers public credit.<br>[Cyber Tec Security terms of service](https://cybertecsecurity.com/terms-of-service)|
-|[Defence Logic](https://defencelogic.io)|[Policy](https://defencelogic.io/information-security/)|–|The information security page accepts vulnerability reports.<br>[Defence Logic privacy notice](https://defencelogic.io/privacy/)|
-|[Government of Jersey](https://www.gov.je)|[Policy](https://www.gov.je/Pages/DisclosurePolicy.aspx)|–|The policy page loads a vulnerability disclosure policy from a government open-data feed and links a report form. The contact file remains readable but has a malformed Expires value.|
+|[Defence Logic](https://defencelogic.io)|[Policy](https://defencelogic.io/information-security/)|-|The information security page accepts vulnerability reports.<br>[Defence Logic privacy notice](https://defencelogic.io/privacy/)|
+|[Government of Jersey](https://www.gov.je)|[Policy](https://www.gov.je/Pages/DisclosurePolicy.aspx)|-|The policy page loads a vulnerability disclosure policy from a government open-data feed and links a report form. The contact file remains readable but has a malformed Expires value.|
 |[Helix Technologies](https://vibesafe.net) - VibeSafe|[Policy](https://vibesafe.net/security)|<span title="Hall of Fame">🏆</span>|The security page offers public credit. The terms identify Helix Technologies Limited.<br>[VibeSafe terms](https://vibesafe.net/terms)|
-|[Jersey Cyber Security Centre](https://jcsc.je)|[Policy](https://forms.office.com/Pages/ResponsePage.aspx?id=Lp-rY-CPSUSrLG2YfceNakwtBEvVqvRHq-01jYWwazdUNVFVOFZRSjQ3VVVFWURIMUdOSUs2SFBMSy4u&embed=false)|–|The centre's reporting page links this live Microsoft Forms intake, and the government CERT page lists incidentreports@jcsc.je for vulnerability disclosure. Direct automated requests to the centre's site return HTTP 429.<br>[Government of Jersey Cyber Emergency Response Team page](https://www.gov.je/StayingSafe/BeSafeOnline/ProtectYourBusinessOnline/Pages/CyberEmergencyResponseTeam.aspx)|
-|[JT Group](https://www.jtglobal.com)|[Policy](https://www.jtglobal.com/global/responsible-disclosure/)|–|The responsible disclosure page accepts vulnerability reports.<br>[JT Group about page](https://www.jtglobal.com/about-us/)|
+|[Jersey Cyber Security Centre](https://jcsc.je)|[Policy](https://forms.office.com/Pages/ResponsePage.aspx?id=Lp-rY-CPSUSrLG2YfceNakwtBEvVqvRHq-01jYWwazdUNVFVOFZRSjQ3VVVFWURIMUdOSUs2SFBMSy4u&embed=false)|-|The centre's reporting page links this live Microsoft Forms intake, and the government CERT page lists incidentreports@jcsc.je for vulnerability disclosure. Direct automated requests to the centre's site return HTTP 429.<br>[Government of Jersey Cyber Emergency Response Team page](https://www.gov.je/StayingSafe/BeSafeOnline/ProtectYourBusinessOnline/Pages/CyberEmergencyResponseTeam.aspx)|
+|[JT Group](https://www.jtglobal.com)|[Policy](https://www.jtglobal.com/global/responsible-disclosure/)|-|The responsible disclosure page accepts vulnerability reports.<br>[JT Group about page](https://www.jtglobal.com/about-us/)|
 
 ## Contact only
 

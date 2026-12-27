@@ -1,6 +1,8 @@
-# 🇸🇮 Slovenia
+# 🇸🇮 Bug bounty and vulnerability disclosure programs in Slovenia
 
-[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
+[← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
+
+Where to report a security vulnerability to organizations based in Slovenia: 7 disclosure policies and 52 security contacts, each with a link to its source.
 
 **59 named entries** · 59 active · 0 uncertain · 0 paused
 
@@ -16,13 +18,13 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
-|[Arnes](https://www.arnes.si) - [Register.si](https://www.register.si)|[Policy](https://www.register.si/en/responsible-disclosure-policy/)<br>[security.txt](https://www.register.si/.well-known/security.txt)|–|The .si domain registry accepts reports by email with PGP, promises a reply within 10 working days and no legal action if the rules are followed. It offers no money or Hall of Fame.|
-|[Bankart](https://www.bankart.si)|[Policy](https://www.bankart.si/responsible-disclosure/)<br>[security.txt](https://www.bankart.si/.well-known/security.txt)|–|[Slovenian operator and address](https://www.bankart.si/en/contact-us/)|
-|[Iskra](https://www.iskra.eu)|[Policy](https://www.iskra.eu/Prijava-ranljivosti-footer/)<br>[security.txt](https://www.iskra.eu/.well-known/security.txt)|–|[Slovenian company registration](https://www.iskra.eu/en/Company-Information/)|
-|[KN MEDIA](https://kombigo.si) - [KombiGo](https://kombigo.si)|[Policy](https://kombigo.si/varnost)|–|The policy gives varnost@kombigo.si, asks for coordinated disclosure and promises confirmation within 5 working days. KN MEDIA d.o.o. in Slovenj Gradec runs the van rental marketplace.<br>[KombiGo contact page](https://kombigo.si/kontakt)|
+|[Arnes](https://www.arnes.si) - [Register.si](https://www.register.si)|[Policy](https://www.register.si/en/responsible-disclosure-policy/)<br>[security.txt](https://www.register.si/.well-known/security.txt)|-|The .si domain registry accepts reports by email with PGP, promises a reply within 10 working days and no legal action if the rules are followed. It offers no money or Hall of Fame.|
+|[Bankart](https://www.bankart.si)|[Policy](https://www.bankart.si/responsible-disclosure/)<br>[security.txt](https://www.bankart.si/.well-known/security.txt)|-|[Slovenian operator and address](https://www.bankart.si/en/contact-us/)|
+|[Iskra](https://www.iskra.eu)|[Policy](https://www.iskra.eu/Prijava-ranljivosti-footer/)<br>[security.txt](https://www.iskra.eu/.well-known/security.txt)|-|[Slovenian company registration](https://www.iskra.eu/en/Company-Information/)|
+|[KN MEDIA](https://kombigo.si) - [KombiGo](https://kombigo.si)|[Policy](https://kombigo.si/varnost)|-|The policy gives varnost@kombigo.si, asks for coordinated disclosure and promises confirmation within 5 working days. KN MEDIA d.o.o. in Slovenj Gradec runs the van rental marketplace.<br>[KombiGo contact page](https://kombigo.si/kontakt)|
 |[Positiva rešitve](https://www.positiva.si)|[Policy](https://www.positiva.si/varnost/)<br>[security.txt](https://www.positiva.si/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The Slovenian reporting policy names the operator in Ljubljana and offers public acknowledgement on request.|
-|[SI-CERT](https://www.cert.si)|[Policy](https://www.cert.si/koordinirano-razkrivanje-ranljivosti/)<br>[security.txt](https://www.cert.si/.well-known/security.txt)|–|–|
-|[VitalIT](https://vitalit.si)|[Policy](https://vitalit.si/en/vulnerability-disclosure)|–|–|
+|[SI-CERT](https://www.cert.si)|[Policy](https://www.cert.si/koordinirano-razkrivanje-ranljivosti/)<br>[security.txt](https://www.cert.si/.well-known/security.txt)|-|-|
+|[VitalIT](https://vitalit.si)|[Policy](https://vitalit.si/en/vulnerability-disclosure)|-|-|
 
 ## Contact only
 
@@ -76,7 +78,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Starmax](https://starmax.si)|[security.txt](https://starmax.si/.well-known/security.txt)|The contact file gives info@starmax.si and expires on 2027-11-29. The registered company runs a billiards club in Maribor.<br>[Starmax terms of business](https://starmax.si/pogoji-poslovanja/)|
 |[Studio 404](https://domainspace.si) - [DomainSpace](https://domainspace.si)|[security.txt](https://domainspace.si/.well-known/security.txt)|The contact file gives security@domainspace.si and expires on 2027-12-25. Studio 404 d.o.o. in Vrhnika runs the domain registration service.<br>[DomainSpace contact page](https://domainspace.si/contact)|
 |[Tax-Fin-Lex](https://tax-fin-lex.si)|[security.txt](https://tax-fin-lex.si/.well-known/security.txt)|The contact file gives info@tax-fin-lex.si and expires on 2027-03-23. Tax-Fin-Lex d.o.o. in Ljubljana runs the legal information portal.<br>[Tax-Fin-Lex terms of use](https://www.tax-fin-lex.si/Home/Vsebina?id=PogojUporabe)|
-|[TV Idea](https://tvidea.si)|[security.txt](https://tvidea.si/.well-known/security.txt)|The contact file gives info@tvidea.si and expires on 2027-10-04. TV Idea – Kanal 10 d.o.o. is a regional broadcaster in Murska Sobota.<br>[TV Idea contact page](https://www.tvidea.si/kontakt)|
+|[TV Idea](https://tvidea.si)|[security.txt](https://tvidea.si/.well-known/security.txt)|The contact file gives info@tvidea.si and expires on 2027-10-04. TV Idea - Kanal 10 d.o.o. is a regional broadcaster in Murska Sobota.<br>[TV Idea contact page](https://www.tvidea.si/kontakt)|
 |[UC Design](https://majacankar.si) - [Maja Cankar](https://majacankar.si)|[security.txt](https://majacankar.si/.well-known/security.txt)|The contact file gives info@majacankar.si and expires on 2027-12-23. A registered sole trader in Poljane nad Škofjo Loko runs the shop.<br>[Maja Cankar terms of business](https://majacankar.si/pogoji-poslovanja/)|
 |[VB-Informatika](https://vb-informatika.si)|[security.txt](https://vb-informatika.si/.well-known/security.txt)|The contact file gives info@vb-informatika.si and expires on 2027-11-03. VB-Informatika d.o.o. in Renče develops business software.<br>[VB-Informatika site](https://vb-informatika.si/)|
 |[Vektor](https://vektor.si)|[security.txt](https://vektor.si/.well-known/security.txt)|The contact file gives info@vektor.si and expires on 2027-08-31. Vektor is a web studio in Ljubljana run by a registered sole trader.<br>[Vektor legal notice](https://vektor.si/pravno/)|

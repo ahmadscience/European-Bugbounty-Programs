@@ -1,6 +1,8 @@
-# 🇬🇮 Gibraltar
+# 🇬🇮 Bug bounty and vulnerability disclosure programs in Gibraltar
 
-[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
+[← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
+
+Where to report a security vulnerability to organizations based in Gibraltar: 4 disclosure policies and 9 security contacts, each with a link to its source.
 
 **13 named entries** · 13 active · 0 uncertain · 0 paused
 
@@ -16,10 +18,10 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
-|[DarkProtect](https://darkprotect.com) - [CSFaaS](https://csfaas.com)|[Policy](https://trust.csfaas.com/#disclosure)<br>[security.txt](https://www.csfaas.com/.well-known/security.txt)|–|The trust centre's responsible disclosure section invites reports to support@csfaas.com. Darkprotect GIB Limited is registered in Gibraltar under company 125185.<br>[CSFaaS privacy policy with Gibraltar operator details](https://www.csfaas.com/privacy_policy)|
-|[FINBPM](https://finbpm.tech)|[Policy](https://finbpm.tech/security.html)|–|The published policy identifies FINBPM Limited in Gibraltar and gives its vulnerability reporting address.|
+|[DarkProtect](https://darkprotect.com) - [CSFaaS](https://csfaas.com)|[Policy](https://trust.csfaas.com/#disclosure)<br>[security.txt](https://www.csfaas.com/.well-known/security.txt)|-|The trust centre's responsible disclosure section invites reports to support@csfaas.com. Darkprotect GIB Limited is registered in Gibraltar under company 125185.<br>[CSFaaS privacy policy with Gibraltar operator details](https://www.csfaas.com/privacy_policy)|
+|[FINBPM](https://finbpm.tech)|[Policy](https://finbpm.tech/security.html)|-|The published policy identifies FINBPM Limited in Gibraltar and gives its vulnerability reporting address.|
 |[Gexiro Global Enterprises](https://gexiro.com) - [ChimeraScope](https://chimerascope.com)|[Policy](https://chimerascope.com/en/vulnerability-disclosure-policy)<br>[security.txt](https://chimerascope.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The policy accepts reports through a secure form and coordinates disclosure. It acknowledges researchers on its security advisories page and states that it does not run a paid bounty.<br>[Imprint with Gibraltar operator details](https://chimerascope.com/en/imprint)|
-|[Xapo Bank](https://www.xapobank.com)|[Policy](https://legal.xapobank.com/misc/responsible-disclosure-policy)<br>[security.txt](https://www.xapobank.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|–|
+|[Xapo Bank](https://www.xapobank.com)|[Policy](https://legal.xapobank.com/misc/responsible-disclosure-policy)<br>[security.txt](https://www.xapobank.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
 
 ## Contact only
 

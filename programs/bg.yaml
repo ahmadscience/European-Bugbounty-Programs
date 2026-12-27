@@ -161,7 +161,7 @@
   source_name: tbi bank contact page
   comment: The bank publishes its own bug bounty programme.
 
-- name: University of Economics – Varna
+- name: University of Economics - Varna
   url: https://ue-varna.bg
   platform: none
   visibility: public
@@ -170,5 +170,5 @@
   program_url: https://bugbounty.ue-varna.bg/?lang=en
   rewards: [swag]
   source: https://ue-varna.bg/
-  source_name: University of Economics – Varna website
+  source_name: University of Economics - Varna website
   comment: The programme offers prizes such as a t-shirt, bottle and ceramic cup and publishes a report form. Direct automated requests return HTTP 403.

@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
-"""Validate programs/*.yaml and render README.md and countries/*.md.
+"""Validate programs/*.yaml and render README.md, countries/*.md, llms.txt and data/programs.json.
 
 countries/all.md lists every organization from every country on one page.
+llms.txt is a short index for AI assistants (https://llmstxt.org), and
+data/programs.json holds every named entry for scripts and search tools.
 
 Each file in programs/ holds the entries for one country, named by its
 lowercase ISO 3166-1 alpha-2 code (programs/de.yaml), plus programs/eu.yaml
@@ -11,6 +13,7 @@ based in Europe.
 Usage: render.py [--validate | --check]
 """
 
+import json
 import re
 import subprocess
 import sys
@@ -24,6 +27,10 @@ DATA = ROOT / "programs"
 PAGES = ROOT / "countries"
 ALL = PAGES / "all.md"
 README = ROOT / "README.md"
+LLMS = ROOT / "llms.txt"
+JSON = ROOT / "data" / "programs.json"
+REPO = "https://github.com/ahmadscience/European-Bugbounty-Programs"
+RAW = "https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main"
 START = "<!-- programs:start -->"
 END = "<!-- programs:end -->"
 
@@ -169,6 +176,9 @@ def validate(programs):
             fail(w, f"bad 'launched' value '{p['launched']}' (use YYYY, YYYY-MM or '<= YYYY')")
         if not isinstance(p.get("status", "active"), str) or p.get("status", "active") not in STATUS:
             fail(w, f"unknown status '{p['status']}'")
+        for field in TEXT_FIELDS:
+            if re.search("[\u2013\u2014]", str(p.get(field, ""))):
+                fail(w, f"'{field}' contains a long dash (use a hyphen, comma or colon)")
         if "money" in p["rewards"] and p["type"] != "bug-bounty":
             fail(w, "'money' reward requires type 'bug-bounty'")
         if p["type"] == "contact-only" and p["platform"] != "none":
@@ -235,12 +245,12 @@ def platform_program(p):
         links.append(link(meta[0] if meta else label, url))
     if p.get("security_txt") and p["security_txt"] != url:
         links.append(link("security.txt", p["security_txt"]))
-    return "<br>".join(links) or "–"
+    return "<br>".join(links) or "-"
 
 
 def rewards(p):
     if not p["rewards"]:
-        return "Unspecified" if p["type"] == "bug-bounty" else "–"
+        return "Unspecified" if p["type"] == "bug-bounty" else "-"
     icons = " ".join(f'<span title="{title}">{emoji}</span>' for emoji, title in (REWARDS[r] for r in p["rewards"]))
     return icons + " ?" if p.get("status") == "unknown" else icons
 
@@ -261,7 +271,7 @@ def details(p):
         extra.append(f"Launched {month_year(str(p['launched']))}")
     if "source" in p and p["source"] not in (p.get("program_url"), p.get("security_txt")):
         extra.append(link(p.get("source_name", "Source"), p["source"]))
-    return "<br>".join(filter(None, (p.get("comment", ""), " · ".join(extra)))) or "–"
+    return "<br>".join(filter(None, (p.get("comment", ""), " · ".join(extra)))) or "-"
 
 
 def country_cell(p):
@@ -374,8 +384,10 @@ def render_all(programs):
     ]
     letters = sorted(groups)
     parts = [
-        "# All organizations A–Z",
+        "# European bug bounty programs and security contacts, A to Z",
         "[← Start page](../README.md) · [Countries](../README.md#countries)",
+        "Every organization in this directory with a published way to report a security vulnerability, "
+        "in one searchable list.",
         f"**{len(named)} entries.** Press Ctrl+F or ⌘F and type a name. The country page has notes, sources and "
         "all reward details.",
         " · ".join(f"[{c}]({anchor(c)})" for c in letters),
@@ -389,6 +401,36 @@ def render_all(programs):
                  "`security.txt` grants permission to test.")
     parts.append(CREDIT)
     return "\n\n".join(parts) + "\n"
+
+
+ARTICLE = {"fo", "im", "nl", "gb"}
+
+
+def country_title(code):
+    """Page heading that says what the page holds, so that it makes sense outside this repository."""
+    what = "Bug bounty and vulnerability disclosure programs"
+    if code in ("eu", "int"):
+        return f"{what} of {COUNTRIES[code][0].replace('I', 'i') + COUNTRIES[code][1:]}"
+    return f"{what} in {'the ' if code in ARTICLE else ''}{COUNTRIES[code]}"
+
+
+def plural(n, one, many):
+    return f"{n} {one if n == 1 else many}"
+
+
+def country_summary(code, named):
+    """One sentence that answers "who in this country accepts vulnerability reports?"."""
+    active = [p for p in named if is_active(p)]
+    if not active:
+        return "No active reporting channel is listed yet."
+    counts = [plural(n, one, many) for n, one, many in (
+        (sum(p["type"] == "bug-bounty" for p in active), "bug bounty", "bug bounties"),
+        (sum(p["type"] in ("rdp", "vdp") for p in active), "disclosure policy", "disclosure policies"),
+        (sum(p["type"] == "contact-only" for p in active), "security contact", "security contacts")) if n]
+    listed = " and ".join(filter(None, [", ".join(counts[:-1]), counts[-1]]))
+    where_based = {"eu": "European Union institutions and agencies", "int": "international organizations based in Europe"}
+    who = where_based.get(code) or f"organizations based in {'the ' if code in ARTICLE else ''}{COUNTRIES[code]}"
+    return f"Where to report a security vulnerability to {who}: {listed}, each with a link to its source."
 
 
 LEGEND = "💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed"
@@ -406,9 +448,10 @@ def render_country(code, programs):
     hof = sorted((p for p in named if "hall-of-fame" in p["rewards"] and is_active(p)), key=sort_key)
     jumps = [(title, sum(map(match, named))) for title, _, match in SECTIONS] + [("Hall of Fame", len(hof))]
     parts = [
-        f"# {flag(code)} {COUNTRIES[code]}",
-        "[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · "
+        f"# {flag(code)} {country_title(code)}",
+        "[← All countries](../README.md#countries) · [All organizations A to Z](all.md) · "
         "[Add or correct an entry](../CONTRIBUTING.md)",
+        country_summary(code, named),
         stats,
         "**Jump to:** " + " · ".join(f"[{title}]({anchor(title)}) ({n})" for title, n in jumps if n),
         LEGEND,
@@ -416,7 +459,7 @@ def render_country(code, programs):
         "grants permission to test.",
     ]
     if not named:
-        del parts[3]
+        del parts[4]
     for title, intro, match in SECTIONS:
         rows = [p for p in named if match(p)]
         if rows:
@@ -446,7 +489,7 @@ def country_index(by_country):
         row.append(sum(row))
         totals = [a + b for a, b in zip(totals, row)]
         name = f"[{COUNTRIES[code]}](countries/{code}.md)" if code in by_country else COUNTRIES[code]
-        lines.append(f"| {flag(code)} {name} | " + " | ".join(str(n) if n else "–" for n in row) + " |")
+        lines.append(f"| {flag(code)} {name} | " + " | ".join(str(n) if n else "-" for n in row) + " |")
     lines.append("| **Total** | " + " | ".join(f"**{n}**" for n in totals) + " |")
     return "\n".join(lines)
 
@@ -479,6 +522,64 @@ def render(programs):
     ])
 
 
+def render_llms(programs):
+    """Index for AI assistants, in the llms.txt format. Links go to raw files that need no page rendering."""
+    named = [p for p in programs if p["visibility"] != "undisclosed"]
+    active = [p for p in named if is_active(p)]
+    codes = {p["_country"] for p in named}
+    lines = []
+    for code in sorted(codes, key=lambda c: (c in ("eu", "int"), COUNTRIES[c])):
+        n = sum(p["_country"] == code for p in active)
+        lines.append(f"- [{COUNTRIES[code]}]({RAW}/countries/{code}.md): {n} active")
+    return "\n\n".join([
+        "# European Bugbounty Programs",
+        "> A directory of bug bounty programs, vulnerability disclosure policies (VDP) and security contacts of "
+        f"organizations based in Europe. {len(named)} entries, {len(active)} active, each with a link to its source.",
+        "Use it to answer where to report a security vulnerability to a European organization, which European "
+        "programs pay rewards, and what is known for one country.",
+        "\n".join([
+            "- An entry is filed under the country where the organization running the program is based.",
+            "- `bug-bounty` is a reward program. `vdp` and `rdp` are published rules for reporting. `contact-only` "
+            "means only a contact is known, such as a `security.txt` file.",
+            "- Say so when an entry's status is `unknown`, `paused` or `closed`, and link to the organization's own page.",
+            "- Neither this list nor a `security.txt` grants permission to test. The organization's current terms decide.",
+            "- An organization that is missing here may still have a program.",
+            "- Credit is required when you share this data: \"European Bugbounty Programs by Ahmad "
+            f"(https://ahmad.science/), {REPO}, CC BY 4.0\".",
+        ]),
+        f"## Data\n\n- [All entries as JSON]({RAW}/data/programs.json): every named entry with its links, type, rewards, "
+        f"status and notes\n- [All organizations A to Z]({RAW}/countries/all.md): one table with the best reporting link for each\n"
+        f"- [Overview and paid programs]({RAW}/README.md): counts per country, public bug bounties with cash rewards, "
+        "questions and answers",
+        "## Countries\n\n" + "\n".join(lines),
+        f"## Optional\n\n- [How entries are verified]({RAW}/docs/agent-brief.md)\n"
+        f"- [Coverage and known gaps]({RAW}/QA.md)\n- [Field reference]({RAW}/CONTRIBUTING.md)",
+    ]) + "\n"
+
+
+def render_json(programs):
+    """Every named entry as JSON, one entry per line so that diffs stay readable."""
+    fields = ("name", "unit", "url", "unit_url", "type", "platform", "visibility", "status", "rewards", "program_url",
+              "security_txt", "source", "source_name", "launched", "comment")
+    rows = []
+    for p in sorted((p for p in programs if p["visibility"] != "undisclosed"),
+                    key=lambda p: (p["_country"], fold(p["name"]), fold(p.get("unit", "")), p["type"], p["visibility"])):
+        row = {"country": COUNTRIES[p["_country"]], "country_code": p["_country"], "status": "active"}
+        row.update((k, str(p[k]) if k == "launched" else p[k]) for k in fields if k in p)
+        rows.append("    " + json.dumps(row, ensure_ascii=False))
+    head = {
+        "name": "European Bugbounty Programs",
+        "description": "Bug bounty programs, vulnerability disclosure policies and security contacts of organizations "
+                       "based in Europe.",
+        "author": {"name": "Ahmad", "url": "https://ahmad.science/"},
+        "repository": REPO,
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "credit": f"Required when shared: European Bugbounty Programs by Ahmad (https://ahmad.science/), {REPO}, CC BY 4.0",
+    }
+    top = "\n".join(f"  {json.dumps(k)}: {json.dumps(v, ensure_ascii=False)}," for k, v in head.items())
+    return "{\n" + top + '\n  "programs": [\n' + ",\n".join(rows) + "\n  ]\n}\n"
+
+
 def replace_between(text, start, end, body):
     if start not in text or end not in text:
         sys.exit(f"README.md is missing {start} / {end} markers")
@@ -494,6 +595,8 @@ def outputs(programs):
         by_country.setdefault(p["_country"], []).append(p)
     files = {PAGES / f"{code}.md": render_country(code, rows) for code, rows in by_country.items()}
     files[ALL] = render_all(programs)
+    files[LLMS] = render_llms(programs)
+    files[JSON] = render_json(programs)
     files[README] = replace_between(README.read_text(encoding="utf-8"), START, END, render(programs))
     return files
 
@@ -512,14 +615,15 @@ def main():
                if not path.exists() or UPDATED_RE.sub("", path.read_text(encoding="utf-8")) != UPDATED_RE.sub("", body)]
         if bad or stale:
             sys.exit("Out of date (run scripts/render.py): " + ", ".join(str(p.relative_to(ROOT)) for p in bad + stale))
-        print("README.md and countries/ are up to date")
+        print("README.md, countries/, llms.txt and data/ are up to date")
         return
     PAGES.mkdir(exist_ok=True)
+    JSON.parent.mkdir(exist_ok=True)
     for path in stale:
         path.unlink()
     for path, body in files.items():
         path.write_text(body, encoding="utf-8")
-    print(f"Rendered {len(programs)} entries into README.md and {len(files) - 2} country pages")
+    print(f"Rendered {len(programs)} entries into README.md and {len(files) - 4} country pages")
 
 
 if __name__ == "__main__":

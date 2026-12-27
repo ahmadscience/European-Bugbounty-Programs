@@ -1,6 +1,8 @@
-# 🇸🇲 San Marino
+# 🇸🇲 Bug bounty and vulnerability disclosure programs in San Marino
 
-[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
+[← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
+
+Where to report a security vulnerability to organizations based in San Marino: 3 security contacts, each with a link to its source.
 
 **4 named entries** · 3 active · 1 uncertain · 0 paused
 

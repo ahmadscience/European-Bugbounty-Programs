@@ -1,6 +1,8 @@
-# All organizations A–Z
+# European bug bounty programs and security contacts, A to Z
 
 [← Start page](../README.md) · [Countries](../README.md#countries)
+
+Every organization in this directory with a published way to report a security vulnerability, in one searchable list.
 
 **1655 entries.** Press Ctrl+F or ⌘F and type a name. The country page has notes, sources and all reward details.
 
@@ -1645,7 +1647,7 @@
 |**University of Basel**|🇨🇭 [Switzerland](ch.md)|Policy|[Intigriti](https://www.intigriti.com/programs/universityofbasel/universityofbaselvdp/detail)|
 |**University of Bern**|🇨🇭 [Switzerland](ch.md)|Contact|[University of Bern vulnerability reporting](https://www.unibesecure.unibe.ch/reporting_incidents/index_eng.html)|
 |**University of Bonn**|🇩🇪 [Germany](de.md)|Contact|[security.txt](https://www.uni-bonn.de/.well-known/security.txt)|
-|**University of Economics – Varna** ⚠️|🇧🇬 [Bulgaria](bg.md)|Bug bounty|[Policy](https://bugbounty.ue-varna.bg/?lang=en)|
+|**University of Economics - Varna** ⚠️|🇧🇬 [Bulgaria](bg.md)|Bug bounty|[Policy](https://bugbounty.ue-varna.bg/?lang=en)|
 |**University of Genoa**|🇮🇹 [Italy](it.md)|Contact|[security.txt](https://unige.it/.well-known/security.txt)|
 |**University of Groningen**|🇳🇱 [Netherlands](nl.md)|Policy|[Policy](https://www.rug.nl/about-ug/policy-and-strategy/privacy-and-security-at-the-ug/responsible-disclosure)|
 |**University of Innsbruck**|🇦🇹 [Austria](at.md)|Contact|[security.txt](https://uibk.ac.at/.well-known/security.txt)|

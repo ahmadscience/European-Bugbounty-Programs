@@ -1,6 +1,8 @@
-# 🇷🇴 Romania
+# 🇷🇴 Bug bounty and vulnerability disclosure programs in Romania
 
-[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
+[← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
+
+Where to report a security vulnerability to organizations based in Romania: 2 bug bounties, 11 disclosure policies and 5 security contacts, each with a link to its source.
 
 **19 named entries** · 18 active · 1 uncertain · 0 paused
 
@@ -28,15 +30,15 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[CAI Technology](https://caitech.eu) - [Auditope](https://auditope.com)|[Policy](https://auditope.com/legal/vdp)<br>[security.txt](https://auditope.com/.well-known/security.txt)|<span title="Swag">👕</span> <span title="Hall of Fame">🏆</span>|The Bucharest company offers a Hall of Fame, signed certificates and merchandise. No cash bounty is offered.<br>[Auditope privacy notice and operator](https://auditope.com/legal/privacy)|
 |[CAI Technology](https://caitech.eu) - [Sport365](https://sport365.app)|[Policy](https://sport365.app/en/vdp)|<span title="Swag">👕</span> <span title="Hall of Fame">🏆</span>|The English policy offers a Hall of Fame, signed certificates and merchandise for the Bucharest company. No cash bounty is offered.<br>[Sport365 legal notice and operator](https://sport365.app/legal-notice)|
 |[certSIGN](https://www.certsign.ro) - [cyberTENANT](https://cybertenant.ro)|[Policy](https://cybertenant.ro/en/security/)<br>[security.txt](https://cybertenant.ro/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The policy gives cybertenant@certsign.ro and offers credit in security notes. The contacts place certSIGN in Bucharest.<br>[certSIGN contacts](https://www.certsign.ro/ro/contact/)|
-|[DIGI Communications](https://www.digi-communications.ro)|[Intigriti](https://app.intigriti.com/programs/digi/digi-vdp/detail)|–|The group policy covers digi.ro, digi.pt, digi.it, digi-belgium.be and digimobil.es. High-quality reports may lead to a private paid programme.<br>[DIGI Romania responsible disclosure page](https://www.digi.ro/responsible-disclosure)|
+|[DIGI Communications](https://www.digi-communications.ro)|[Intigriti](https://app.intigriti.com/programs/digi/digi-vdp/detail)|-|The group policy covers digi.ro, digi.pt, digi.it, digi-belgium.be and digimobil.es. High-quality reports may lead to a private paid programme.<br>[DIGI Romania responsible disclosure page](https://www.digi.ro/responsible-disclosure)|
 |[FAINTECH SOLUTIONS](https://debuget.ro)|[Policy](https://debuget.ro/security)<br>[security.txt](https://debuget.ro/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The policy gives security@debuget.ro for the Bucharest company and offers public thanks on a list with consent.<br>[DeBuget terms and operator](https://debuget.ro/termeni)|
 |[Loteria Română](https://www.loto.ro)|[Policy](https://www.loto.ro/storage/2025/07/Politica-de-divulgare-vulnerabilitati.pdf)|<span title="Hall of Fame">🏆</span>|The policy gives security@loto.ro and offers optional public recognition. The PDF identifies Loteria Română S.A. in Bucharest.|
-|[Primăria Municipiului București](https://www.pmb.ro)|[Policy](https://www.pmb.ro/interes-public/menu-page/cvd)<br>[security.txt](https://www.pmb.ro/.well-known/security.txt)|–|The policy gives site.security@pmb.ro and states that no financial or material rewards are offered.|
-|[PROCONS](https://www.procons.ro)|[Policy](https://www.procons.ro/legal/vdp)<br>[security.txt](https://www.procons.ro/.well-known/security.txt)|–|–|
-|[ProDefence](https://www.prodefence.ro)|[Policy](https://www.prodefence.ro/en/responsible-disclosure/)<br>[security.txt](https://www.prodefence.ro/.well-known/security.txt)|–|–|
+|[Primăria Municipiului București](https://www.pmb.ro)|[Policy](https://www.pmb.ro/interes-public/menu-page/cvd)<br>[security.txt](https://www.pmb.ro/.well-known/security.txt)|-|The policy gives site.security@pmb.ro and states that no financial or material rewards are offered.|
+|[PROCONS](https://www.procons.ro)|[Policy](https://www.procons.ro/legal/vdp)<br>[security.txt](https://www.procons.ro/.well-known/security.txt)|-|-|
+|[ProDefence](https://www.prodefence.ro)|[Policy](https://www.prodefence.ro/en/responsible-disclosure/)<br>[security.txt](https://www.prodefence.ro/.well-known/security.txt)|-|-|
 |[VITAL S.A.](https://vitalmm.ro)|[Policy](https://vitalmm.ro/ro/informatii-publice/divulgare-vulnerabilitati)<br>[security.txt](https://vitalmm.ro/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The Baia Mare water utility accepts reports at securitate@vitalmm.ro and offers public thanks with consent. No monetary rewards are offered.|
 |[Zero Day Technologies](https://zer0day.ro)|[Policy](https://zer0day.ro/security)<br>[security.txt](https://zer0day.ro/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The Bucharest company gives security@zer0day.ro and offers public credit. No bug bounty is offered.<br>[Zero Day Technologies terms and operator](https://zer0day.ro/en/terms-and-conditions)|
-|[Banca Transilvania](https://www.bancatransilvania.ro) <span title="Uncertain status">⚠️</span>|[Policy](https://www.bancatransilvania.ro/responsible-disclosure-policy)|–|The official policy was readable through web search. Direct automated access returned 403.|
+|[Banca Transilvania](https://www.bancatransilvania.ro) <span title="Uncertain status">⚠️</span>|[Policy](https://www.bancatransilvania.ro/responsible-disclosure-policy)|-|The official policy was readable through web search. Direct automated access returned 403.|
 
 ## Contact only
 

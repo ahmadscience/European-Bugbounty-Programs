@@ -1,6 +1,8 @@
-# 🇧🇾 Belarus
+# 🇧🇾 Bug bounty and vulnerability disclosure programs in Belarus
 
-[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
+[← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
+
+Where to report a security vulnerability to organizations based in Belarus: 3 disclosure policies and 36 security contacts, each with a link to its source.
 
 **39 named entries** · 39 active · 0 uncertain · 0 paused
 
@@ -16,8 +18,8 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
-|[ArtCloud](https://artcloud.by) - [ZuBrIQ](https://zubriq.ai)|[Policy](https://zubriq.ai/security)|–|The security page invites vulnerability reports to info@artcloud.by and states that no bug bounty is offered. The public offer identifies ArtCloud LLC in Minsk.<br>[ArtCloud public offer with Minsk registration](https://zubriq.ai/oferta)|
-|[BelFarmManager](https://belfarmmanager.by)|[Policy](https://belfarmmanager.by/security)|–|The security page asks for vulnerability reports with steps to reproduce and sets testing limits. BelFarmManager LLC in Brest makes farm management software.<br>[BelFarmManager contact page](https://belfarmmanager.by/contacts)|
+|[ArtCloud](https://artcloud.by) - [ZuBrIQ](https://zubriq.ai)|[Policy](https://zubriq.ai/security)|-|The security page invites vulnerability reports to info@artcloud.by and states that no bug bounty is offered. The public offer identifies ArtCloud LLC in Minsk.<br>[ArtCloud public offer with Minsk registration](https://zubriq.ai/oferta)|
+|[BelFarmManager](https://belfarmmanager.by)|[Policy](https://belfarmmanager.by/security)|-|The security page asks for vulnerability reports with steps to reproduce and sets testing limits. BelFarmManager LLC in Brest makes farm management software.<br>[BelFarmManager contact page](https://belfarmmanager.by/contacts)|
 |[Defiant](https://defiant.by)|[Policy](https://defiant.by/security/policy)<br>[security.txt](https://defiant.by/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The contact file gives security@defiant.by and expires on 2027-05-04. Defiant LLC in Brest builds CRM systems. Its policy offers safe harbour and an acknowledgements page.<br>[Defiant site](https://defiant.by/ru)|
 
 ## Contact only
@@ -53,7 +55,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Pro Razvitie](https://proprofi.by) - [PROPROFI.BY](https://proprofi.by)|[security.txt](https://proprofi.by/.well-known/security.txt)|The contact file gives prorazvitie.online@gmail.com and expires on 2027-12-19. The registered company in Pinsk runs the online course marketplace.<br>[PROPROFI.BY site](https://proprofi.by/)|
 |[QuadroMoto](https://quadromoto.by)|[security.txt](https://quadromoto.by/.well-known/security.txt)|The contact file invites security reports to info@quadromoto.by. The contact page identifies the operator in Minsk.<br>[Operator contact details](https://quadromoto.by/contacts/)|
 |[RemTech Electronics](https://remteh.by)|[security.txt](https://remteh.by/.well-known/security.txt)|The contact file gives service@remteh.by and expires on 2027-07-19. The registered company in Minsk repairs phones and laptops.<br>[RemTech contact page](https://remteh.by/kontakty/serebryanka)|
-|[Semeistvo.by](https://semeistvo.by)|[Contact](https://semeistvo.by/.well-known/security.txt)|–|
+|[Semeistvo.by](https://semeistvo.by)|[Contact](https://semeistvo.by/.well-known/security.txt)|-|
 |[Smartbook](https://gaidukfin.by)|[security.txt](https://gaidukfin.by/.well-known/security.txt)|The contact file gives security@gaidukfin.by and expires on 2027-05-23. Smartbook LLC in Mogilev runs a financial literacy centre.<br>[Smartbook site](https://gaidukfin.by/)|
 |[SoftUnique Plus](https://smsp.by) - [SMSp.by](https://smsp.by)|[security.txt](https://smsp.by/.well-known/security.txt)|The contact file gives info@smsp.by and expires on 2030-01-01. The registered company in Minsk runs the bulk messaging service.<br>[SMSp.by site](https://smsp.by/)|
 |[Stellar Trading](https://encarrus.by) - [EncarRus](https://encarrus.by)|[security.txt](https://encarrus.by/security.txt)|The contact file gives info@encarrus.ru and expires on 2027-05-15. The registered company in Minsk imports cars from Korea.<br>[EncarRus company page](https://encarrus.by/about/)|

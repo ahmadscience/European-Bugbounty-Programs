@@ -1,6 +1,8 @@
-# 🇧🇦 Bosnia and Herzegovina
+# 🇧🇦 Bug bounty and vulnerability disclosure programs in Bosnia and Herzegovina
 
-[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
+[← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
+
+Where to report a security vulnerability to organizations based in Bosnia and Herzegovina: 3 disclosure policies and 17 security contacts, each with a link to its source.
 
 **20 named entries** · 20 active · 0 uncertain · 0 paused
 
@@ -16,9 +18,9 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
-|[Inovado](https://www.inovado.ba)|[Policy](https://www.inovado.ba/en/sigurnosna-politika)|–|Section 11 of the security policy invites vulnerability reports to odoo@inovado.ba. The imprint identifies Inovado d.o.o. in Gračanica.<br>[Imprint with Gračanica headquarters](https://www.inovado.ba/en/impressum)|
+|[Inovado](https://www.inovado.ba)|[Policy](https://www.inovado.ba/en/sigurnosna-politika)|-|Section 11 of the security policy invites vulnerability reports to odoo@inovado.ba. The imprint identifies Inovado d.o.o. in Gračanica.<br>[Imprint with Gračanica headquarters](https://www.inovado.ba/en/impressum)|
 |[IT Odjel Mostar](https://ito.dev)|[Policy](https://ito.dev/assets/downloads/ITO_Vulnerability_Disclosure_Policy_2026.pdf)|<span title="Hall of Fame">🏆</span>|The published disclosure policy gives security@ito.dev and offers public recognition with consent. It states that the programme is not a bug bounty.<br>[About ITO](https://renata.ba/en/about-ito/)|
-|[Syncode](https://www.syncode.ba)|[Policy](https://www.syncode.ba/security)<br>[security.txt](https://www.syncode.ba/.well-known/security.txt)|–|–|
+|[Syncode](https://www.syncode.ba)|[Policy](https://www.syncode.ba/security)<br>[security.txt](https://www.syncode.ba/.well-known/security.txt)|-|-|
 
 ## Contact only
 

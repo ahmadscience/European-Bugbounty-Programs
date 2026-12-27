@@ -1,6 +1,8 @@
-# 🇭🇷 Croatia
+# 🇭🇷 Bug bounty and vulnerability disclosure programs in Croatia
 
-[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
+[← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
+
+Where to report a security vulnerability to organizations based in Croatia: 9 disclosure policies and 3 security contacts, each with a link to its source.
 
 **12 named entries** · 12 active · 0 uncertain · 0 paused
 
@@ -16,15 +18,15 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
-|[AresISEC](https://aresisec.hr)|[Policy](https://aresisec.hr/en/responsible-disclosure/)<br>[security.txt](https://aresisec.hr/.well-known/security.txt)|–|–|
-|[Artronic](https://www.artronic.net)|[Policy](https://www.artronic.net/chask/web/SECURITY.html)<br>[security.txt](https://www.artronic.net/.well-known/security.txt)|–|The bilingual policy covers SkyTrack ChaSK WEB and asks for coordinated disclosure. Artronic d.o.o. is based in Zagreb.|
-|[BUBA Usluge](https://aegis.hr) - Aegis|[Policy](https://aegis.hr/security)<br>[security.txt](https://aegis.hr/.well-known/security.txt)|–|The policy page identifies BUBA Usluge d.o.o. in Križ as the operator and gives noc@bu.hr.|
+|[AresISEC](https://aresisec.hr)|[Policy](https://aresisec.hr/en/responsible-disclosure/)<br>[security.txt](https://aresisec.hr/.well-known/security.txt)|-|-|
+|[Artronic](https://www.artronic.net)|[Policy](https://www.artronic.net/chask/web/SECURITY.html)<br>[security.txt](https://www.artronic.net/.well-known/security.txt)|-|The bilingual policy covers SkyTrack ChaSK WEB and asks for coordinated disclosure. Artronic d.o.o. is based in Zagreb.|
+|[BUBA Usluge](https://aegis.hr) - Aegis|[Policy](https://aegis.hr/security)<br>[security.txt](https://aegis.hr/.well-known/security.txt)|-|The policy page identifies BUBA Usluge d.o.o. in Križ as the operator and gives noc@bu.hr.|
 |[Ctrl Alt Grow](https://ctrlaltgrow.hr)|[Policy](https://ctrlaltgrow.hr/security)<br>[security.txt](https://ctrlaltgrow.hr/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The Split company publishes a signed disclosure policy and an optional public Hall of Fame. No cash reward is offered.|
-|[Dalmos Systems](https://dalmossystems.com)|[Policy](https://dalmossystems.com/sigurnost/)<br>[security.txt](https://dalmossystems.com/.well-known/security.txt)|–|[Croatian registration and address](https://dalmossystems.com/impresum/)|
-|[NCSC-HR](https://ncsc.hr)|[Policy](https://ncsc.hr/hr/prijava-ranjivosti)|–|The national CSIRT coordinator accepts anonymous vulnerability reports by email.|
-|[Norvexis Technologies](https://www.aprovex.ai) - APROVEX|[Policy](https://www.aprovex.ai/responsible-disclosure/)<br>[security.txt](https://www.aprovex.ai/.well-known/security.txt)|–|The Rijeka company states that it runs no public bug bounty.|
-|[RESILIX](https://www.resilix.hr)|[Policy](https://www.resilix.hr/en/vulnerability-disclosure)<br>[security.txt](https://www.resilix.hr/.well-known/security.txt)|–|–|
-|[Zenith](https://zenith.hr)|[Policy](https://zenith.hr/en/responsible-disclosure/)|–|–|
+|[Dalmos Systems](https://dalmossystems.com)|[Policy](https://dalmossystems.com/sigurnost/)<br>[security.txt](https://dalmossystems.com/.well-known/security.txt)|-|[Croatian registration and address](https://dalmossystems.com/impresum/)|
+|[NCSC-HR](https://ncsc.hr)|[Policy](https://ncsc.hr/hr/prijava-ranjivosti)|-|The national CSIRT coordinator accepts anonymous vulnerability reports by email.|
+|[Norvexis Technologies](https://www.aprovex.ai) - APROVEX|[Policy](https://www.aprovex.ai/responsible-disclosure/)<br>[security.txt](https://www.aprovex.ai/.well-known/security.txt)|-|The Rijeka company states that it runs no public bug bounty.|
+|[RESILIX](https://www.resilix.hr)|[Policy](https://www.resilix.hr/en/vulnerability-disclosure)<br>[security.txt](https://www.resilix.hr/.well-known/security.txt)|-|-|
+|[Zenith](https://zenith.hr)|[Policy](https://zenith.hr/en/responsible-disclosure/)|-|-|
 
 ## Contact only
 

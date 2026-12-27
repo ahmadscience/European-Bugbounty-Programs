@@ -1,6 +1,8 @@
-# 🇬🇷 Greece
+# 🇬🇷 Bug bounty and vulnerability disclosure programs in Greece
 
-[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
+[← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
+
+Where to report a security vulnerability to organizations based in Greece: 1 bug bounty, 8 disclosure policies and 5 security contacts, each with a link to its source.
 
 **15 named entries** · 14 active · 1 uncertain · 0 paused
 
@@ -25,14 +27,14 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
 |[Aegean Airlines](https://en.aegeanair.com)|[HackerOne](https://hackerone.com/aegean_airlines_vdp)|<span title="Hall of Fame">🏆</span>|The public HackerOne vulnerability disclosure programme offers public thanks and no cash rewards.<br>Launched Oct 2026 · [Aegean Airlines imprint](https://en.aegeanair.com/imprint)|
-|[AegisCyber](https://aegiscyber.gr)|[Policy](https://aegiscyber.gr/en/security)<br>[security.txt](https://aegiscyber.gr/.well-known/security.txt)|–|The Heraklion and Athens company publishes a responsible disclosure channel at security@aegiscyber.gr.<br>[AegisCyber about page](https://aegiscyber.gr/en/about)|
-|[Design Chama](https://www.chama.gr)|[Policy](https://www.chama.gr/security)<br>[security.txt](https://www.chama.gr/.well-known/security.txt)|–|The policy publishes a dedicated reporting address. The legal notice identifies the operator in Keratea.|
+|[AegisCyber](https://aegiscyber.gr)|[Policy](https://aegiscyber.gr/en/security)<br>[security.txt](https://aegiscyber.gr/.well-known/security.txt)|-|The Heraklion and Athens company publishes a responsible disclosure channel at security@aegiscyber.gr.<br>[AegisCyber about page](https://aegiscyber.gr/en/about)|
+|[Design Chama](https://www.chama.gr)|[Policy](https://www.chama.gr/security)<br>[security.txt](https://www.chama.gr/.well-known/security.txt)|-|The policy publishes a dedicated reporting address. The legal notice identifies the operator in Keratea.|
 |[Elvictor Group](https://www.elvictorgroup.com) - [Elvictor Group Hellas](https://www.elvictor.com)|[Policy](https://www.elvictor.com/site/legal/security.html)|<span title="Hall of Fame">🏆</span>|The Greek subsidiary is the operational headquarters and accepts reports at security@elvictorgroup.com. Public credit requires consent.<br>[Elvictor legal notice](https://www.elvictor.com/site/legal/legal-notice.html)|
-|[f society](https://www.fsociety.gr)|[Policy](https://www.fsociety.gr/en/security/)<br>[security.txt](https://www.fsociety.gr/.well-known/security.txt)|–|–|
-|[Novus Digital](https://novusdigital.gr) - [Kiros](https://kiros.gr)|[Policy](https://kiros.gr/security/)|–|The policy invites reports to contact@kiros.gr. The terms identify NOVUS DIGITAL Single Member P.C. in Volos.<br>[Novus Digital registered seat](https://novusdigital.gr/en/terms/)|
-|[Rythmisis](https://rythmisis.gr)|[Policy](https://rythmisis.gr/%CF%80%CE%BF%CE%BB%CE%B9%CF%84%CE%B9%CE%BA%CE%B7/%CE%B1%CF%83%CF%86%CE%B1%CE%BB%CE%B5%CE%B9%CE%B1%CF%82-%CE%B9%CF%83%CF%84%CE%BF%CF%80%CE%BF%CF%85/)<br>[security.txt](https://rythmisis.gr/.well-known/security.txt)|–|The Athens non-profit publishes reporting instructions and the contact file gives security@privacytechnologies.co.<br>[Rythmisis contact and address](https://rythmisis.gr/%CE%B5%CF%80%CE%B9%CE%BA%CE%BF%CE%B9%CE%BD%CF%89%CE%BD%CE%B9%CE%B1/)|
-|[Viva.com](https://www.viva.com)|[Policy](https://www.viva.com/en-gr/responsible-vulnerability-disclosure)|–|–|
-|[GLP Law](https://glplaw.gr) <span title="Uncertain status">⚠️</span>|[Policy](https://glplaw.gr/vulnerability-disclosure-policy/)|–|The policy was readable through web search. The direct automated check returned a gateway error.|
+|[f society](https://www.fsociety.gr)|[Policy](https://www.fsociety.gr/en/security/)<br>[security.txt](https://www.fsociety.gr/.well-known/security.txt)|-|-|
+|[Novus Digital](https://novusdigital.gr) - [Kiros](https://kiros.gr)|[Policy](https://kiros.gr/security/)|-|The policy invites reports to contact@kiros.gr. The terms identify NOVUS DIGITAL Single Member P.C. in Volos.<br>[Novus Digital registered seat](https://novusdigital.gr/en/terms/)|
+|[Rythmisis](https://rythmisis.gr)|[Policy](https://rythmisis.gr/%CF%80%CE%BF%CE%BB%CE%B9%CF%84%CE%B9%CE%BA%CE%B7/%CE%B1%CF%83%CF%86%CE%B1%CE%BB%CE%B5%CE%B9%CE%B1%CF%82-%CE%B9%CF%83%CF%84%CE%BF%CF%80%CE%BF%CF%85/)<br>[security.txt](https://rythmisis.gr/.well-known/security.txt)|-|The Athens non-profit publishes reporting instructions and the contact file gives security@privacytechnologies.co.<br>[Rythmisis contact and address](https://rythmisis.gr/%CE%B5%CF%80%CE%B9%CE%BA%CE%BF%CE%B9%CE%BD%CF%89%CE%BD%CE%B9%CE%B1/)|
+|[Viva.com](https://www.viva.com)|[Policy](https://www.viva.com/en-gr/responsible-vulnerability-disclosure)|-|-|
+|[GLP Law](https://glplaw.gr) <span title="Uncertain status">⚠️</span>|[Policy](https://glplaw.gr/vulnerability-disclosure-policy/)|-|The policy was readable through web search. The direct automated check returned a gateway error.|
 
 ## Contact only
 

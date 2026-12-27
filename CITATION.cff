@@ -2,6 +2,14 @@ cff-version: 1.2.0
 message: Credit is required when you share this material. Name the author and link to https://ahmad.science/ and to the repository.
 title: European Bugbounty Programs
 type: dataset
+abstract: Bug bounty programs, vulnerability disclosure policies and security contacts of organizations based in Europe, listed by country with a source for every entry.
+keywords:
+  - bug bounty
+  - vulnerability disclosure policy
+  - coordinated vulnerability disclosure
+  - responsible disclosure
+  - security.txt
+  - Europe
 authors:
   - name: Ahmad
     website: https://ahmad.science/

@@ -1,6 +1,8 @@
-# 🇳🇴 Norway
+# 🇳🇴 Bug bounty and vulnerability disclosure programs in Norway
 
-[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
+[← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
+
+Where to report a security vulnerability to organizations based in Norway: 21 bug bounties, 55 disclosure policies and 13 security contacts, each with a link to its source.
 
 **102 named entries** · 89 active · 12 uncertain · 1 paused
 
@@ -54,68 +56,68 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
-|[Adnuntius](https://adnuntius.com)|[Policy](https://adnuntius.com/responsible-disclosure)|–|–|
-|[Anvist](https://anvist.no)|[Policy](https://anvist.no/sikkerhet)|–|May credit the reporter after a fix.|
-|[AutoStore](https://www.autostoresystem.com)|[Policy](https://www.autostoresystem.com/legal/vulnerability-disclosure-policy-responsible-research-guidelines)|–|No bounty. Public credit is discretionary.|
-|[Clevo](https://clevo.no)|[Policy](https://clevo.no/ansvarlig-varsling)|–|Public credit available on request.|
-|[Cognite](https://www.cognite.com)|[Policy](https://docs.cognite.com/cdf/trust/vulnerability-disclosure-policy)<br>[security.txt](https://www.cognite.com/.well-known/security.txt)|–|–|
-|[Equinor](https://www.equinor.com)|[Policy](https://www.equinor.com/about-us/csirt)|–|–|
-|[Euronext Securities Oslo](https://www.euronext.com)|[Policy](https://www.euronext.com/en/post-trade/euronext-securities/oslo/about-us/vulnerability-reporting)|–|Formerly Verdipapirsentralen, abbreviated VPS.|
-|[Finago](https://finago.no)|[Policy](https://finago.no/trust-center/sikkerhet)|–|See the vulnerability reporting section.|
-|[Gadder](https://gadder.no)|[Policy](https://gadder.no/sikkerhet)<br>[security.txt](https://gadder.no/.well-known/security.txt)|–|The Norwegian policy provides a reporting address, and the privacy notice identifies Gadder AS in Kristiansand.|
+|[Adnuntius](https://adnuntius.com)|[Policy](https://adnuntius.com/responsible-disclosure)|-|-|
+|[Anvist](https://anvist.no)|[Policy](https://anvist.no/sikkerhet)|-|May credit the reporter after a fix.|
+|[AutoStore](https://www.autostoresystem.com)|[Policy](https://www.autostoresystem.com/legal/vulnerability-disclosure-policy-responsible-research-guidelines)|-|No bounty. Public credit is discretionary.|
+|[Clevo](https://clevo.no)|[Policy](https://clevo.no/ansvarlig-varsling)|-|Public credit available on request.|
+|[Cognite](https://www.cognite.com)|[Policy](https://docs.cognite.com/cdf/trust/vulnerability-disclosure-policy)<br>[security.txt](https://www.cognite.com/.well-known/security.txt)|-|-|
+|[Equinor](https://www.equinor.com)|[Policy](https://www.equinor.com/about-us/csirt)|-|-|
+|[Euronext Securities Oslo](https://www.euronext.com)|[Policy](https://www.euronext.com/en/post-trade/euronext-securities/oslo/about-us/vulnerability-reporting)|-|Formerly Verdipapirsentralen, abbreviated VPS.|
+|[Finago](https://finago.no)|[Policy](https://finago.no/trust-center/sikkerhet)|-|See the vulnerability reporting section.|
+|[Gadder](https://gadder.no)|[Policy](https://gadder.no/sikkerhet)<br>[security.txt](https://gadder.no/.well-known/security.txt)|-|The Norwegian policy provides a reporting address, and the privacy notice identifies Gadder AS in Kristiansand.|
 |[Gi Effektivt](https://gieffektivt.no)|[Policy](https://gieffektivt.no/responsible-disclosure)|<span title="Hall of Fame">🏆</span>|Public credit, no cash reward.|
-|[Gjensidige](https://www.gjensidige.no)|[HackerOne](https://hackerone.com/gjensidige)<br>[security.txt](https://www.gjensidige.no/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|–|
-|[Handelsbanken](https://www.handelsbanken.no)|[HackerOne](https://hackerone.com/handelsbanken)|–|Nordic group, covers Handelsbanken Norge.|
-|[Helse Sør-Øst](https://helse-sorost.no)|[security.txt](https://helse-sorost.no/.well-known/security.txt)|–|Same policy as Sykehuspartner.<br>[Sykehuspartner HF](https://www.sykehuspartner.no/4a7d73/siteassets/documents/sikkerhet/sikkerhet---regionale-bruksvilkar/en-38-responsible-disclosure-policy.pdf)|
-|[Horde](https://horde.no)|[Policy](https://horde.no/responsible-disclosure/)<br>[security.txt](https://horde.no/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|–|
+|[Gjensidige](https://www.gjensidige.no)|[HackerOne](https://hackerone.com/gjensidige)<br>[security.txt](https://www.gjensidige.no/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
+|[Handelsbanken](https://www.handelsbanken.no)|[HackerOne](https://hackerone.com/handelsbanken)|-|Nordic group, covers Handelsbanken Norge.|
+|[Helse Sør-Øst](https://helse-sorost.no)|[security.txt](https://helse-sorost.no/.well-known/security.txt)|-|Same policy as Sykehuspartner.<br>[Sykehuspartner HF](https://www.sykehuspartner.no/4a7d73/siteassets/documents/sikkerhet/sikkerhet---regionale-bruksvilkar/en-38-responsible-disclosure-policy.pdf)|
+|[Horde](https://horde.no)|[Policy](https://horde.no/responsible-disclosure/)<br>[security.txt](https://horde.no/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
 |[ITX Norge](https://itxuc.com)|[Policy](https://itxuc.com/vulnerability-disclosure-policy/)|<span title="Hall of Fame">🏆</span>|Public credit, no cash reward.|
-|[Jotron](https://www.jotron.com)|[Policy](https://www.jotron.com/about-us/security-and-safety/responsible-disclosure-policy)<br>[security.txt](https://www.jotron.com/.well-known/security.txt)|–|–|
-|[JustisCERT](https://www.justiscert.no)|[Policy](https://www.justiscert.no/rapportering-av-sarbarheter)<br>[security.txt](https://www.justiscert.no/.well-known/security.txt)|–|CERT for the justice sector, incl. police and courts.|
-|[Kahoot](https://kahoot.com)|[Policy](https://kahoot.com/disclosure-policy.txt)<br>[security.txt](https://kahoot.com/.well-known/security.txt)|–|–|
+|[Jotron](https://www.jotron.com)|[Policy](https://www.jotron.com/about-us/security-and-safety/responsible-disclosure-policy)<br>[security.txt](https://www.jotron.com/.well-known/security.txt)|-|-|
+|[JustisCERT](https://www.justiscert.no)|[Policy](https://www.justiscert.no/rapportering-av-sarbarheter)<br>[security.txt](https://www.justiscert.no/.well-known/security.txt)|-|CERT for the justice sector, incl. police and courts.|
+|[Kahoot](https://kahoot.com)|[Policy](https://kahoot.com/disclosure-policy.txt)<br>[security.txt](https://kahoot.com/.well-known/security.txt)|-|-|
 |[Kartverket](https://www.kartverket.no)|[Policy](https://vdp.kartverket.no/responsible-disclosure-policy.txt)<br>[security.txt](https://www.kartverket.no/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|Covers all subdomains of kartverket.no and geonorge.no.|
-|[Klarbok](https://klarbok.no)|[Policy](https://klarbok.no/sikkerhet.html)|–|See section 10 on responsible disclosure.|
-|[KLP](https://www.klp.no)|[Policy](https://www.klp.no/om-klp/personvern/slik-sikrer-vi-din-informasjon)<br>[security.txt](https://www.klp.no/.well-known/security.txt)|–|Contact: sikkerhet@klp.no, PGP preferred.|
-|[Kravklar](https://kravklar.no)|[Policy](https://kravklar.no/security)<br>[security.txt](https://kravklar.no/.well-known/security.txt)|–|See the vulnerability reporting section.|
+|[Klarbok](https://klarbok.no)|[Policy](https://klarbok.no/sikkerhet.html)|-|See section 10 on responsible disclosure.|
+|[KLP](https://www.klp.no)|[Policy](https://www.klp.no/om-klp/personvern/slik-sikrer-vi-din-informasjon)<br>[security.txt](https://www.klp.no/.well-known/security.txt)|-|Contact: sikkerhet@klp.no, PGP preferred.|
+|[Kravklar](https://kravklar.no)|[Policy](https://kravklar.no/security)<br>[security.txt](https://kravklar.no/.well-known/security.txt)|-|See the vulnerability reporting section.|
 |[NBIM](https://www.nbim.no)|[Policy](https://www.nbim.no/en/responsible-disclosure-policy/)|<span title="Hall of Fame">🏆</span>|Manages the Government Pension Fund Global, known as the Oil Fund.|
-|[nimly](https://nimly.no)|[Policy](https://nimly.no/rapportering-av-sarbarheter/)|–|For vulnerabilities in nimly products and services.|
+|[nimly](https://nimly.no)|[Policy](https://nimly.no/rapportering-av-sarbarheter/)|-|For vulnerabilities in nimly products and services.|
 |[Nordea](https://www.nordea.com)|[HackerOne](https://hackerone.com/nordea)|<span title="Hall of Fame">🏆</span>|Nordic group, also covers Norwegian operations.|
-|[Nordic Semiconductor](https://www.nordicsemi.com)|[Policy](https://www.nordicsemi.com/Products/Technologies/Security/Vulnerability-Disclosure)|–|–|
-|[Nordnet](https://www.nordnet.no)|[Policy](https://www.nordnet.se/security-disclosure)<br>[security.txt](https://www.nordnet.no/.well-known/security.txt)|–|Nordic platform, no Norway-specific page confirmed.|
-|[NorgesGruppen](https://www.norgesgruppen.no)|[Policy](https://www.norgesgruppen.no/cybersikkerhet/)|–|–|
-|[Norsk Helsenett](https://www.nhn.no) - [Helsenorge](https://www.helsenorge.no)|[Policy](https://www.nhn.no/.well-known/vulnerability-disclosure.html)<br>[security.txt](https://www.nhn.no/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|–|
-|[Norsk Hydro](https://www.hydro.com)|[HackerOne](https://hackerone.com/norskhydroasa)|<span title="Hall of Fame">🏆</span>|–|
-|[NRK](https://nrk.no)|[Policy](https://info.nrk.no/responsible-disclosure-policy/)<br>[security.txt](https://nrk.no/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|–|
-|[Oslo kommune](https://www.oslo.kommune.no)|[Policy](https://www.oslo.kommune.no/security-policy/)<br>[security.txt](https://www.oslo.kommune.no/.well-known/security.txt)|–|–|
+|[Nordic Semiconductor](https://www.nordicsemi.com)|[Policy](https://www.nordicsemi.com/Products/Technologies/Security/Vulnerability-Disclosure)|-|-|
+|[Nordnet](https://www.nordnet.no)|[Policy](https://www.nordnet.se/security-disclosure)<br>[security.txt](https://www.nordnet.no/.well-known/security.txt)|-|Nordic platform, no Norway-specific page confirmed.|
+|[NorgesGruppen](https://www.norgesgruppen.no)|[Policy](https://www.norgesgruppen.no/cybersikkerhet/)|-|-|
+|[Norsk Helsenett](https://www.nhn.no) - [Helsenorge](https://www.helsenorge.no)|[Policy](https://www.nhn.no/.well-known/vulnerability-disclosure.html)<br>[security.txt](https://www.nhn.no/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
+|[Norsk Hydro](https://www.hydro.com)|[HackerOne](https://hackerone.com/norskhydroasa)|<span title="Hall of Fame">🏆</span>|-|
+|[NRK](https://nrk.no)|[Policy](https://info.nrk.no/responsible-disclosure-policy/)<br>[security.txt](https://nrk.no/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
+|[Oslo kommune](https://www.oslo.kommune.no)|[Policy](https://www.oslo.kommune.no/security-policy/)<br>[security.txt](https://www.oslo.kommune.no/.well-known/security.txt)|-|-|
 |[Paralov](https://paralov.com)|[Policy](https://paralov.com/security-policy)<br>[security.txt](https://paralov.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The contact file gives security@paralov.com and expires on 2027-01-01. Paralov AS runs Studs, the game maker. Its policy offers safe harbour and optional credit.<br>[Studs terms of service](https://studs.gg/terms-of-service)|
-|[Postkodelotteriet](https://www.postkodelotteriet.no)|[Intigriti](https://app.intigriti.com/programs/postcodelotterygroup/postcodelotterygroupvdp/detail)|–|Report through the group program. No cash reward.<br>[Postkodelotteriet](https://www.postkodelotteriet.no/ovrigt/responsible-disclosure.html)|
-|[PostNord](https://www.postnord.com)|[YesWeHack](https://vdp.postnord.com/)<br>[security.txt](https://www.postnord.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|–|
-|[Preppio](https://www.preppio.com)|[Policy](https://www.preppio.com/vulnerability-disclosure-program)|–|Rewards are discretionary.|
-|[reMarkable](https://remarkable.com)|[Policy](https://support.remarkable.com/s/article/Vulnerability-Disclosure-Policy)|<span title="Hall of Fame">🏆</span>|–|
-|[SAS](https://www.flysas.com)|[Policy](https://www.sasgroup.net/contact/vulnerability-disclosure-policy/)<br>[security.txt](https://www.flysas.com/.well-known/security.txt)|–|No bounty. SAS may offer recognition at its discretion.|
-|[Signicat](https://www.signicat.com)|[Intigriti](https://app.intigriti.com/programs/signicat/signicatresponsibledisclosure/detail)<br>[security.txt](https://www.signicat.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|–|
-|[Storebrand](https://www.storebrand.no)|[Intigriti](https://app.intigriti.com/programs/spp-storebrand/storebrand-rd/detail)<br>[security.txt](https://www.storebrand.no/.well-known/security.txt)|–|Launched Jan 2026|
-|[Sykehuspartner](https://www.sykehuspartner.no)|[Policy](https://www.sykehuspartner.no/4a7d73/siteassets/documents/sikkerhet/sikkerhet---regionale-bruksvilkar/en-38-responsible-disclosure-policy.pdf)<br>[security.txt](https://www.sykehuspartner.no/.well-known/security.txt)|–|Shared policy for Helse Sør-Øst. Letter of recognition, no cash reward.|
-|[Tally](https://www.tally.no)|[Policy](https://www.tally.no/sikkerhet)|–|See the responsible disclosure section.|
-|[Telenor](https://www.telenor.com)|[HackerOne](https://hackerone.com/telenor_group)|<span title="Hall of Fame">🏆</span>|–|
-|[Telia](https://www.telia.no)|[HackerOne](https://hackerone.com/teliasoneraab)|–|Nordic group, no Norway-specific scope confirmed.|
-|[TV 2](https://www.tv2.no)|[Policy](https://info.tv2.no/info/artikkel/responsible-disclosure-policy)<br>[security.txt](https://www.tv2.no/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|–|
-|[Universitetet i Oslo](https://www.uio.no)|[Policy](https://www.uio.no/english/services/it/security/cert/vulnerability-disclosure-policy.html)<br>[security.txt](https://www.uio.no/.well-known/security.txt)|–|Run by UiO-CERT.|
-|[Universitetet i Oslo](https://www.uio.no) - Nettskjema|[Policy](https://www.uio.no/tjenester/it/adm-app/nettskjema/mer-om/informasjonssikkerhet/responsible-disclosure.html)|–|Separate policy for Nettskjema. No bounty program.|
-|[Veisla Software](https://veislasoftware.no)|[Policy](https://veislasoftware.no/no/disclosure)|–|Covers Veisla. No paid bounty program.|
+|[Postkodelotteriet](https://www.postkodelotteriet.no)|[Intigriti](https://app.intigriti.com/programs/postcodelotterygroup/postcodelotterygroupvdp/detail)|-|Report through the group program. No cash reward.<br>[Postkodelotteriet](https://www.postkodelotteriet.no/ovrigt/responsible-disclosure.html)|
+|[PostNord](https://www.postnord.com)|[YesWeHack](https://vdp.postnord.com/)<br>[security.txt](https://www.postnord.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
+|[Preppio](https://www.preppio.com)|[Policy](https://www.preppio.com/vulnerability-disclosure-program)|-|Rewards are discretionary.|
+|[reMarkable](https://remarkable.com)|[Policy](https://support.remarkable.com/s/article/Vulnerability-Disclosure-Policy)|<span title="Hall of Fame">🏆</span>|-|
+|[SAS](https://www.flysas.com)|[Policy](https://www.sasgroup.net/contact/vulnerability-disclosure-policy/)<br>[security.txt](https://www.flysas.com/.well-known/security.txt)|-|No bounty. SAS may offer recognition at its discretion.|
+|[Signicat](https://www.signicat.com)|[Intigriti](https://app.intigriti.com/programs/signicat/signicatresponsibledisclosure/detail)<br>[security.txt](https://www.signicat.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
+|[Storebrand](https://www.storebrand.no)|[Intigriti](https://app.intigriti.com/programs/spp-storebrand/storebrand-rd/detail)<br>[security.txt](https://www.storebrand.no/.well-known/security.txt)|-|Launched Jan 2026|
+|[Sykehuspartner](https://www.sykehuspartner.no)|[Policy](https://www.sykehuspartner.no/4a7d73/siteassets/documents/sikkerhet/sikkerhet---regionale-bruksvilkar/en-38-responsible-disclosure-policy.pdf)<br>[security.txt](https://www.sykehuspartner.no/.well-known/security.txt)|-|Shared policy for Helse Sør-Øst. Letter of recognition, no cash reward.|
+|[Tally](https://www.tally.no)|[Policy](https://www.tally.no/sikkerhet)|-|See the responsible disclosure section.|
+|[Telenor](https://www.telenor.com)|[HackerOne](https://hackerone.com/telenor_group)|<span title="Hall of Fame">🏆</span>|-|
+|[Telia](https://www.telia.no)|[HackerOne](https://hackerone.com/teliasoneraab)|-|Nordic group, no Norway-specific scope confirmed.|
+|[TV 2](https://www.tv2.no)|[Policy](https://info.tv2.no/info/artikkel/responsible-disclosure-policy)<br>[security.txt](https://www.tv2.no/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
+|[Universitetet i Oslo](https://www.uio.no)|[Policy](https://www.uio.no/english/services/it/security/cert/vulnerability-disclosure-policy.html)<br>[security.txt](https://www.uio.no/.well-known/security.txt)|-|Run by UiO-CERT.|
+|[Universitetet i Oslo](https://www.uio.no) - Nettskjema|[Policy](https://www.uio.no/tjenester/it/adm-app/nettskjema/mer-om/informasjonssikkerhet/responsible-disclosure.html)|-|Separate policy for Nettskjema. No bounty program.|
+|[Veisla Software](https://veislasoftware.no)|[Policy](https://veislasoftware.no/no/disclosure)|-|Covers Veisla. No paid bounty program.|
 |[Vend](https://vend.com)|[Policy](https://vend.com/responsible-disclosure-policy.txt)|<span title="Hall of Fame">🏆</span>|Vend publishes a group disclosure policy and recognizes qualifying reports in its Security Hall of Fame.|
-|[Vestland fylkeskommune](https://www.vestlandfylke.no)|[Policy](https://www.vestlandfylke.no/security-policy)|–|–|
-|[Vipps](https://vipps.no)|[Policy](https://vipps.no/sikkerhet/responsible-disclosure-policy/)<br>[security.txt](https://vipps.no/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|–|
+|[Vestland fylkeskommune](https://www.vestlandfylke.no)|[Policy](https://www.vestlandfylke.no/security-policy)|-|-|
+|[Vipps](https://vipps.no)|[Policy](https://vipps.no/sikkerhet/responsible-disclosure-policy/)<br>[security.txt](https://vipps.no/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
 |[Visma](https://visma.no)|[Intigriti](https://app.intigriti.com/researcher/programs/visma/VismaResponsibleDisclosure)|<span title="Swag">👕</span> <span title="Hall of Fame">🏆</span>|[Visma](https://www.visma.com/trust-centre/responsible-disclosure)|
-|[Voss herad](https://voss.herad.no)|[Policy](https://voss.herad.no/security/policy)<br>[security.txt](https://voss.herad.no/.well-known/security.txt)|–|–|
-|[Vy](https://www.vy.no)|[Policy](https://www.vy.no/en/conditions-and-privacy/vulnerability-disclosure-policy)<br>[security.txt](https://www.vy.no/.well-known/security.txt)|–|Formerly NSB.|
+|[Voss herad](https://voss.herad.no)|[Policy](https://voss.herad.no/security/policy)<br>[security.txt](https://voss.herad.no/.well-known/security.txt)|-|-|
+|[Vy](https://www.vy.no)|[Policy](https://www.vy.no/en/conditions-and-privacy/vulnerability-disclosure-policy)<br>[security.txt](https://www.vy.no/.well-known/security.txt)|-|Formerly NSB.|
 |[Whereby](https://whereby.com)|[Policy](https://whereby.com/information/security/vdp/)|<span title="Hall of Fame">🏆</span>|Compensation is discretionary.|
-|[Bergen kommune](https://www.bergen.kommune.no) <span title="Uncertain status">⚠️</span>|–|–|security.txt expired 2024-10-24. Confirm contact details with the municipality.<br>[Expired security.txt](https://www.bergen.kommune.no/.well-known/security.txt)|
-|[Dagbladet](https://www.dagbladet.no) <span title="Uncertain status">⚠️</span>|[HackerOne](https://hackerone.com/dagbladet)|–|Generic HackerOne listing, scope and terms are unclear.|
+|[Bergen kommune](https://www.bergen.kommune.no) <span title="Uncertain status">⚠️</span>|-|-|security.txt expired 2024-10-24. Confirm contact details with the municipality.<br>[Expired security.txt](https://www.bergen.kommune.no/.well-known/security.txt)|
+|[Dagbladet](https://www.dagbladet.no) <span title="Uncertain status">⚠️</span>|[HackerOne](https://hackerone.com/dagbladet)|-|Generic HackerOne listing, scope and terms are unclear.|
 |[Digdir](https://www.digdir.no) <span title="Uncertain status">⚠️</span>|[Policy](https://www.digdir.no/digdir/responsible-disclosure-policy/6386)<br>[security.txt](https://www.digdir.no/.well-known/security.txt)|<span title="Hall of Fame">🏆</span> ?|The indexed policy confirms the reporting channel, but the site blocked the direct check.|
-|[Infront](https://www.infront.co/global/en.html) - Oslo Market Solutions <span title="Uncertain status">⚠️</span>|–|–|The OMS site redirects to Infront. The original policy and its indexed copy both failed TLS verification on recheck.<br>[Historical Norwegian directory entry](https://github.com/ahmadscience/norwegian-bug-bounty-disclosure-programs/blob/56a9d1a3823fdef108152d9ee694808939f71669/programs.yaml#L376)|
+|[Infront](https://www.infront.co/global/en.html) - Oslo Market Solutions <span title="Uncertain status">⚠️</span>|-|-|The OMS site redirects to Infront. The original policy and its indexed copy both failed TLS verification on recheck.<br>[Historical Norwegian directory entry](https://github.com/ahmadscience/norwegian-bug-bounty-disclosure-programs/blob/56a9d1a3823fdef108152d9ee694808939f71669/programs.yaml#L376)|
 |[Jobreg](https://jobreg.no) <span title="Uncertain status">⚠️</span>|[Policy](https://www.jobreg.no/security.php?lang=en)|<span title="Hall of Fame">🏆</span> ?|A published policy was found, but the page timed out on recheck.|
-|[Nettavisen](https://www.nettavisen.no) - Nettavisen Sport <span title="Uncertain status">⚠️</span>|[HackerOne](https://hackerone.com/nettavisen_sport)|–|Program terms and scope are unconfirmed.|
-|[Yara](https://www.yara.com) <span title="Uncertain status">⚠️</span>|–|<span title="Hall of Fame">🏆</span> ?|The listing documents the historical policy. Its former reporting site fails TLS verification, and a current channel could not be confirmed.<br>[Historical FireBounty listing](https://firebounty.com/9474-yaranl/)|
+|[Nettavisen](https://www.nettavisen.no) - Nettavisen Sport <span title="Uncertain status">⚠️</span>|[HackerOne](https://hackerone.com/nettavisen_sport)|-|Program terms and scope are unconfirmed.|
+|[Yara](https://www.yara.com) <span title="Uncertain status">⚠️</span>|-|<span title="Hall of Fame">🏆</span> ?|The listing documents the historical policy. Its former reporting site fails TLS verification, and a current channel could not be confirmed.<br>[Historical FireBounty listing](https://firebounty.com/9474-yaranl/)|
 
 ## Contact only
 
@@ -124,23 +126,23 @@ Only a reporting channel is documented, such as a `security.txt`.
 |Organization|Reporting|Notes and source|
 |---|---|---|
 |[BankID Norge](https://www.bankid.no)|[security.txt](https://bankid.no/.well-known/security.txt)|No dedicated policy page found, only security.txt.|
-|[Forsvaret](https://www.forsvaret.no)|[security.txt](https://www.forsvaret.no/.well-known/security.txt)|–|
+|[Forsvaret](https://www.forsvaret.no)|[security.txt](https://www.forsvaret.no/.well-known/security.txt)|-|
 |[Gelato](https://www.gelato.com)|[security.txt](https://www.gelato.com/.well-known/security.txt)|Report vulnerabilities to responsible.disclosure@gelato.com.<br>[Gelato Trust Centre](https://www.gelato.com/trust)|
 |[Kongsberg Gruppen](https://www.kongsberg.com)|[security.txt](https://www.kongsberg.com/.well-known/security.txt)|Contact provided as plain text.|
 |[NAV](https://www.nav.no)|[security.txt](https://nav.no/.well-known/security.txt)|Contact: soc@nav.no.|
-|[Norkart](https://www.norkart.no)|[security.txt](https://www.norkart.no/.well-known/security.txt)|–|
+|[Norkart](https://www.norkart.no)|[security.txt](https://www.norkart.no/.well-known/security.txt)|-|
 |[Sbanken](https://www.sbanken.no)|[security.txt](https://sbanken.no/.well-known/security.txt)|Part of DNB, contact irt@dnb.no.|
 |[Skatteetaten](https://www.skatteetaten.no)|[security.txt](https://www.skatteetaten.no/.well-known/security.txt)|Contact: csirt@skatteetaten.no.|
-|[Stange kommune](https://www.stange.kommune.no)|[security.txt](https://www.stange.kommune.no/.well-known/security.txt)|–|
-|[Statens vegvesen](https://www.vegvesen.no)|[security.txt](https://www.vegvesen.no/.well-known/security.txt)|–|
+|[Stange kommune](https://www.stange.kommune.no)|[security.txt](https://www.stange.kommune.no/.well-known/security.txt)|-|
+|[Statens vegvesen](https://www.vegvesen.no)|[security.txt](https://www.vegvesen.no/.well-known/security.txt)|-|
 |[Statkraft](https://www.statkraft.com)|[Contact](https://www.statkraft.com/about-statkraft/irt/)<br>[security.txt](https://www.statkraft.com/.well-known/security.txt)|IRT contact: csirt@statkraft.com, no dedicated policy page.|
-|[Telenor](https://www.telenor.no) - Telenor Norge|[security.txt](https://www.telenor.no/.well-known/security.txt)|–|
+|[Telenor](https://www.telenor.no) - Telenor Norge|[security.txt](https://www.telenor.no/.well-known/security.txt)|-|
 |[Valgdirektoratet](https://www.valg.no)|[security.txt](https://www.valg.no/.well-known/security.txt)|Contact: sikkerhet@valg.no.|
 |[Bane NOR](https://www.banenor.no) <span title="Uncertain status">⚠️</span>|[security.txt](https://www.banenor.no/.well-known/security.txt)|No contact details returned in December 2026.|
-|[Holtålen kommune](https://holtalen.kommune.no) <span title="Uncertain status">⚠️</span>|–|The contact file returned HTTP 404 in December 2026.<br>[Historical Norwegian directory entry](https://github.com/ahmadscience/norwegian-bug-bounty-disclosure-programs/blob/56a9d1a3823fdef108152d9ee694808939f71669/programs.yaml#L596)|
-|[Ringerike kommune](https://www.ringerike.kommune.no) <span title="Uncertain status">⚠️</span>|–|security.txt expired 2026-10-13. Confirm contact details with the municipality.<br>[Expired security.txt](https://www.ringerike.kommune.no/.well-known/security.txt)|
-|[Søndre Land kommune](https://www.sondre-land.kommune.no) <span title="Uncertain status">⚠️</span>|–|security.txt expired 2024-01-31. Confirm contact details with the municipality.<br>[Expired security.txt](https://www.sondre-land.kommune.no/.well-known/security.txt)|
-|[Trøndelag fylkeskommune](https://www.trondelagfylke.no) <span title="Uncertain status">⚠️</span>|–|The county's indexed contact page was readable, but the published address returned 404 on recheck.<br>[Historical Norwegian directory entry](https://github.com/ahmadscience/norwegian-bug-bounty-disclosure-programs/blob/56a9d1a3823fdef108152d9ee694808939f71669/programs.yaml#L874)|
+|[Holtålen kommune](https://holtalen.kommune.no) <span title="Uncertain status">⚠️</span>|-|The contact file returned HTTP 404 in December 2026.<br>[Historical Norwegian directory entry](https://github.com/ahmadscience/norwegian-bug-bounty-disclosure-programs/blob/56a9d1a3823fdef108152d9ee694808939f71669/programs.yaml#L596)|
+|[Ringerike kommune](https://www.ringerike.kommune.no) <span title="Uncertain status">⚠️</span>|-|security.txt expired 2026-10-13. Confirm contact details with the municipality.<br>[Expired security.txt](https://www.ringerike.kommune.no/.well-known/security.txt)|
+|[Søndre Land kommune](https://www.sondre-land.kommune.no) <span title="Uncertain status">⚠️</span>|-|security.txt expired 2024-01-31. Confirm contact details with the municipality.<br>[Expired security.txt](https://www.sondre-land.kommune.no/.well-known/security.txt)|
+|[Trøndelag fylkeskommune](https://www.trondelagfylke.no) <span title="Uncertain status">⚠️</span>|-|The county's indexed contact page was readable, but the published address returned 404 on recheck.<br>[Historical Norwegian directory entry](https://github.com/ahmadscience/norwegian-bug-bounty-disclosure-programs/blob/56a9d1a3823fdef108152d9ee694808939f71669/programs.yaml#L874)|
 
 ## Hall of Fame
 

@@ -1,6 +1,8 @@
-# 🇱🇹 Lithuania
+# 🇱🇹 Bug bounty and vulnerability disclosure programs in Lithuania
 
-[← All countries](../README.md#countries) · [All organizations A–Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
+[← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
+
+Where to report a security vulnerability to organizations based in Lithuania: 8 bug bounties, 8 disclosure policies and 3 security contacts, each with a link to its source.
 
 **21 named entries** · 19 active · 2 uncertain · 0 paused
 
@@ -23,7 +25,7 @@ Active programs with cash rewards · **8**
 |[MB GRIMM.LT](https://grimm.lt) - [PDVS](https://pdvs.lt)|[Policy](https://pdvs.lt/pazeidziamumu-atskleidimas/)<br>[security.txt](https://pdvs.lt/.well-known/security.txt)|<span title="Money">💰</span>|Version 3 of the disclosure policy, effective 5 December 2026, offers cash rewards by severity up to EUR 2,000.<br>[Operator and registered address](https://pdvs.lt/privatumo-politika/)|
 |[NOD Baltic](https://nodbaltic.com)|[Policy](https://nodbaltic.com/bug-bounty-bug-bounty-programa/)|<span title="Money">💰</span>|The policy accepts reports at support@nodbaltic.com. Payout amounts are set at the Vilnius company's discretion.<br>[NOD Baltic privacy policy and operator](https://nodbaltic.com/privatumo-politika/)|
 |[Paysera](https://www.paysera.com)|[Policy](https://www.paysera.com/v2/en/safety/bug-bounty-program)|<span title="Money">💰</span>|The Lithuanian payment institution publishes the programme and sets reward amounts by the harm a vulnerability could cause; reports go to security@paysera.com.|
-|[Vinted](https://www.vinted.com)|[Bugcrowd](https://bugcrowd.com/engagements/vinted-uab-mbb)|<span title="Money">💰</span>|–|
+|[Vinted](https://www.vinted.com)|[Bugcrowd](https://bugcrowd.com/engagements/vinted-uab-mbb)|<span title="Money">💰</span>|-|
 
 ## Disclosure policies
 
@@ -33,14 +35,14 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |---|---|---|---|
 |[Aldarna](https://www.aldarna.lt)|[Policy](https://www.aldarna.lt/en/security.html)<br>[security.txt](https://www.aldarna.lt/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The policy gives security reporting instructions and optional public credit. The page identifies Aldarna MB in Kaunas district.|
 |[CyberMind](https://cybermind.lt)|[Policy](https://cybermind.lt/security/disclosure-policy.html)<br>[security.txt](https://cybermind.lt/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The Kaunas company accepts reports at security@cybermind.lt and offers public recognition and a referral letter. No cash bounty is offered.<br>[CyberMind privacy policy and operator](https://cybermind.lt/privacy-policy.html)|
-|[Edukamentas](https://edukamentas.lt)|[Policy](https://edukamentas.lt/saugumas)|–|The policy gives labas@edukamentas.lt and covers the website and mobile apps. The terms identify MB Uncascade in Vilnius.<br>[Edukamentas terms and operator](https://edukamentas.lt/en/tos)|
-|[Litgrid](https://www.litgrid.eu)|[Policy](https://www.litgrid.eu/en/responsible-disclosure-of-vulnerabilities-in-information-systems)|–|The policy gives incidentai@litgrid.eu. The page footer identifies Litgrid AB in Vilnius.|
-|[Oxylabs](https://oxylabs.io)|[Policy](https://oxylabs.io/legal/vulnerability-disclosure-policy)|–|The policy pauses the full-scope programme and asks researchers to report only critical issues to security@oxylabs.io.<br>[Oxylabs general conditions and operator](https://oxylabs.io/legal/oxylabs-general-conditions)|
+|[Edukamentas](https://edukamentas.lt)|[Policy](https://edukamentas.lt/saugumas)|-|The policy gives labas@edukamentas.lt and covers the website and mobile apps. The terms identify MB Uncascade in Vilnius.<br>[Edukamentas terms and operator](https://edukamentas.lt/en/tos)|
+|[Litgrid](https://www.litgrid.eu)|[Policy](https://www.litgrid.eu/en/responsible-disclosure-of-vulnerabilities-in-information-systems)|-|The policy gives incidentai@litgrid.eu. The page footer identifies Litgrid AB in Vilnius.|
+|[Oxylabs](https://oxylabs.io)|[Policy](https://oxylabs.io/legal/vulnerability-disclosure-policy)|-|The policy pauses the full-scope programme and asks researchers to report only critical issues to security@oxylabs.io.<br>[Oxylabs general conditions and operator](https://oxylabs.io/legal/oxylabs-general-conditions)|
 |[RelyShield](https://relyshield.com)|[Policy](https://relyshield.com/vulnerability-disclosure/)<br>[security.txt](https://relyshield.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span> <span title="Swag">👕</span>|The Klaipėda company offers a public Hall of Fame and possible branded goods. No paid bug bounty is offered.<br>[Relyshield legal notice](https://relyshield.com/lt/impressum/)|
-|[SEB bankas](https://www.seb.lt)|[Policy](https://www.seb.lt/en/vulnerability-reporting)|–|AB SEB bankas in Vilnius accepts vulnerability reports at vulnerability.reporting@seb.lt. No financial reward is offered.<br>[SEB bankas contacts](https://www.seb.lt/en/contacts)|
-|[Teltonika Telematics](https://www.teltonika-gps.com)|[Policy](https://www.teltonika-gps.com/support/cybersecurity-center)|–|The cybersecurity centre gives telematics.security@teltonika.lt for product reports. The contacts page places UAB Teltonika Telematics in Vilnius.<br>[Teltonika Telematics contacts](https://www.teltonika-gps.com/about-us/contacts)|
-|[Klaipėda State Seaport Authority](https://portofklaipeda.lt) <span title="Uncertain status">⚠️</span>|[Policy](https://portofklaipeda.lt/pranesti-apie-spraga/)|–|The port's indexed first-party policy includes a reporting form. Direct automated requests returned HTTP 403.|
-|[National Cyber Security Centre Lithuania](https://www.nksc.lt) <span title="Uncertain status">⚠️</span>|[Policy](https://www.nksc.lt/pranesti-spraga.html)|–|The primary source was readable through web search, but the direct automated check was blocked.|
+|[SEB bankas](https://www.seb.lt)|[Policy](https://www.seb.lt/en/vulnerability-reporting)|-|AB SEB bankas in Vilnius accepts vulnerability reports at vulnerability.reporting@seb.lt. No financial reward is offered.<br>[SEB bankas contacts](https://www.seb.lt/en/contacts)|
+|[Teltonika Telematics](https://www.teltonika-gps.com)|[Policy](https://www.teltonika-gps.com/support/cybersecurity-center)|-|The cybersecurity centre gives telematics.security@teltonika.lt for product reports. The contacts page places UAB Teltonika Telematics in Vilnius.<br>[Teltonika Telematics contacts](https://www.teltonika-gps.com/about-us/contacts)|
+|[Klaipėda State Seaport Authority](https://portofklaipeda.lt) <span title="Uncertain status">⚠️</span>|[Policy](https://portofklaipeda.lt/pranesti-apie-spraga/)|-|The port's indexed first-party policy includes a reporting form. Direct automated requests returned HTTP 403.|
+|[National Cyber Security Centre Lithuania](https://www.nksc.lt) <span title="Uncertain status">⚠️</span>|[Policy](https://www.nksc.lt/pranesti-spraga.html)|-|The primary source was readable through web search, but the direct automated check was blocked.|
 
 ## Contact only
 
