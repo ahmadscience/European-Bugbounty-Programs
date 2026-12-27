@@ -1281,3 +1281,635 @@
   source: https://api.gleif.org/api/v1/lei-records/724500XPHMGQZXUYOB59
   source_name: LEI register record
   comment: Rewards from 50 to 2,250 EUR. The cable shop is based in Kerkrade. Researchers must apply to join. Intigriti showed the program as suspended on 2026-12-27.
+
+- name: AFAS Software
+  url: https://www.afas.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.afas.nl/portal-bedrijfspagina/responsible-disclosure
+  rewards: []
+  security_txt: https://afas.nl/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/724500KOEORHEOI1KW34
+  source_name: LEI register record
+  comment: The business software company is based in Leusden. Its contact file gives security@afas.nl and expires on 2027-01-01.
+
+- name: AVROTROS
+  url: https://www.avrotros.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.avrotros.nl/privacy/responsible-disclosure/
+  rewards: []
+  source: https://www.avrotros.nl/privacy/responsible-disclosure/
+  source_name: AVROTROS policy page
+  comment: The Dutch public broadcaster offers a reward that depends on severity. Reports go to security@avrotros.nl. Its contact file expired in January 2026.
+
+- name: Blender
+  url: https://www.blender.org
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://developer.blender.org/docs/handbook/bug_reports/vulnerability_reports/
+  rewards: []
+  security_txt: https://blender.org/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/894500AERMUVTYPA4758
+  source_name: LEI register record
+  comment: No bug bounty. The makers of the free 3D software take reports at security@blender.org. The Blender Institute is based in Amsterdam.
+
+- name: Centric
+  url: https://centric.eu
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://centric.eu/nl/over-centric/trust-center/responsible-disclosure-policy/
+  rewards: []
+  security_txt: https://centric.eu/.well-known/security.txt
+  source: https://centric.eu/nl/contact/
+  source_name: Centric contact page
+  comment: The Dutch IT company takes reports at security.disclosures@centric.eu.
+
+- name: ClubCollect
+  url: https://www.clubcollect.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.clubcollect.com/en/responsible-disclosure/
+  rewards: []
+  source: https://www.clubcollect.com/en/contact/
+  source_name: ClubCollect contact page
+  comment: Reports go to rd@clubcollect.com. The membership payment service is run by NLCollect B.V. in Assen.
+
+- name: D66
+  url: https://d66.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://d66.nl/responsible-disclosure/
+  rewards: [swag]
+  security_txt: https://d66.nl/.well-known/security.txt
+  source: https://d66.nl/contact/
+  source_name: D66 contact page
+  comment: Each new report earns a voucher of at least 25 EUR. The political party takes reports at security@d66.nl.
+
+- name: Ferm
+  url: https://ferm-zeehavens.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://ferm-zeehavens.nl/responsible-disclosure/
+  rewards: [hall-of-fame]
+  source: https://ferm-zeehavens.nl/contact/
+  source_name: Ferm contact page
+  comment: The foundation helps Dutch sea ports with cyber security.
+
+- name: Cyso
+  url: https://cyso.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://cyso.com/responsible-disclosure-policy
+  rewards: [swag]
+  source: https://api.gleif.org/api/v1/lei-records/724500TUH2GUUXZ23U78
+  source_name: LEI register record
+  comment: Rewards vary but are never cash. The hosting company, which also runs Fuga Cloud, is based in Alkmaar.
+
+- name: Gasunie
+  url: https://www.gasunie.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.gasunie.nl/en/responsible-disclosure
+  rewards: []
+  security_txt: https://www.gasunie.nl/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/724500MQFZSYSBC5H178
+  source_name: LEI register record
+  comment: The gas network operator offers a fitting reward or other thanks. It is based in Groningen.
+
+- name: Hadrian
+  url: https://hadrian.io
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://hadrian.io/vulnerability-disclosure-policy
+  rewards: []
+  security_txt: https://hadrian.io/.well-known/security.txt
+  source: https://hadrian.io/privacy-policy
+  source_name: Hadrian privacy policy
+  comment: Reports go to security@hadrian.io. The security company is based in Amsterdam.
+
+- name: Hoasted
+  url: https://www.hoasted.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.hoasted.com/over-ons/vulnerability-disclosure-policy/
+  rewards: []
+  security_txt: https://hoasted.com/.well-known/security.txt
+  source: https://www.hoasted.com/contact/ticket-aanmaken/
+  source_name: Hoasted contact page
+  comment: Reports go to security@hostingsecure.com. The web host is based in Amsterdam.
+
+- name: Holland Controls
+  url: https://holland-controls.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://holland-controls.com/responsible-disclosure/
+  rewards: []
+  source: https://holland-controls.com/
+  source_name: Holland Controls website
+  comment: The industrial automation company is based in Hengelo.
+
+- name: IKEA
+  url: https://www.ikea.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://bugs.ikea.com/
+  rewards: []
+  security_txt: https://www.ikea.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/213800YDSYSUPYREXK77
+  source_name: LEI register record
+  comment: IKEA may reward critical and high severity reports that have been fixed. The brand owner, Inter IKEA Systems, is based in Delft.
+
+- name: Independer
+  url: https://www.independer.nl
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.independer.nl/algemeen/info/responsible-disclosure.aspx
+  rewards: [money]
+  source: https://api.gleif.org/api/v1/lei-records/724500SJR85NFOZ4N287
+  source_name: LEI register record
+  comment: The standard reward is 50 EUR and serious problems can earn more. The comparison site is based in Hilversum.
+
+- name: Internet.nl
+  url: https://internet.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://internet.nl/disclosure/
+  rewards: [hall-of-fame, swag]
+  security_txt: https://internet.nl/.well-known/security.txt
+  source: https://internet.nl/disclosure/
+  source_name: Internet.nl policy page
+  comment: Each new report earns a T-shirt. The website testing tool is run from The Hague.
+
+- name: NautaDutilh
+  url: https://www.nautadutilh.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.nautadutilh.com/en/general-information/responsible-disclosure/
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/724500ZOI5BPCRCB1K65
+  source_name: LEI register record
+  comment: The law firm is based in Rotterdam. Its contact file, which sent reports to a Zerocopter form, expired on 2026-12-18.
+
+- name: Nedap
+  url: https://www.nedap.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.nedap.com/en/coordinated-vulnerability-disclosure-policy
+  rewards: []
+  security_txt: https://nedap.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/724500X4WAS3V33MVX37
+  source_name: LEI register record
+  comment: No formal bug bounty. Reports go to cvd@nedap.com. The technology company is based in Groenlo.
+
+- name: North Sea Port
+  url: https://www.northseaport.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.northseaport.com/nl/responsible-disclosure
+  rewards: []
+  security_txt: https://northseaport.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/724500Q2L2VEYFJCFA83
+  source_name: LEI register record
+  comment: Reports go to security@northseaport.com. The port covers Vlissingen, Terneuzen and Ghent. Its contact file expires on 2027-02-02.
+
+- name: NWB Bank
+  url: https://www.nwbbank.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.nwbbank.com/en/responsible-disclosure
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/JLP5FSPH9WPSHY3NIM24
+  source_name: LEI register record
+  comment: A reward or token of thanks is possible. Reports go to security@nwbbank.com. The public sector bank is based in The Hague.
+
+- name: NXP
+  url: https://www.nxp.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.nxp.com/support/support/product-security-vulnerability:PSIRT
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/724500M9BY5293JDF951
+  source_name: LEI register record
+  comment: Product reports go to psirt@nxp.com. The chip maker is based in Eindhoven.
+
+- name: ON2IT
+  url: https://on2it.net
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://on2it.net/responsible-disclosure/
+  rewards: []
+  security_txt: https://on2it.net/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/724500VBA0KHXR8QHS70
+  source_name: LEI register record
+  comment: Useful reports are rewarded. Reports go to responsibledisclosure@on2it.net. The security company is based in Zaltbommel.
+
+- name: Port of Rotterdam
+  url: https://www.portofrotterdam.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.portofrotterdam.com/en/responsible-disclosure
+  rewards: [hall-of-fame]
+  security_txt: https://portofrotterdam.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/724500JSY5LM1CGP1114
+  source_name: LEI register record
+  comment: The port authority is based in Rotterdam.
+
+- name: Recruitee
+  url: https://recruitee.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://recruitee.com/vulnerability-disclosure-program
+  rewards: []
+  source: https://recruitee.com/impressum
+  source_name: Recruitee imprint
+  comment: No rewards. Reports go to vulnerabilities@recruitee.com. The recruitment software company is based in Amsterdam.
+
+- name: Rotterdam University of Applied Sciences
+  url: https://www.rotterdamuas.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.rotterdamuas.com/footer/security/
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/7245002NUKN13E27G355
+  source_name: LEI register record
+  comment: A reward is possible. Reports go to cert@hr.nl.
+
+- name: Sendcloud
+  url: https://www.sendcloud.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.sendcloud.com/bug-bounty-program/
+  rewards: []
+  source: https://www.sendcloud.com/about-us/
+  source_name: Sendcloud about page
+  comment: Reports go to security@sendcloud.com. No amounts are published. The shipping software company is registered in the Netherlands.
+
+- name: Sketch
+  url: https://www.sketch.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.sketch.com/disclosure/
+  rewards: []
+  source: https://www.sketch.com/disclosure/
+  source_name: Sketch policy page
+  comment: No monetary rewards at the moment. The design tool is made by the Dutch company Sketch B.V.
+
+- name: Security Delta
+  url: https://securitydelta.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://securitydelta.nl/responsible-disclosure
+  rewards: []
+  source: https://securitydelta.nl/responsible-disclosure
+  source_name: Security Delta policy page
+  comment: No money, but reporters may be offered a stage for their work. The Dutch security cluster is based in The Hague.
+
+- name: Topicus
+  url: https://topicus.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://topicus.nl/disclosure
+  rewards: []
+  source: https://topicus.nl/contact
+  source_name: Topicus contact page
+  comment: New reports earn a reward that depends on severity. Reports go to security@topicus.nl. The software company is based in Deventer. Its contact file expired in 2025.
+
+- name: Van Lanschot Kempen
+  url: https://www.vanlanschotkempen.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.vanlanschotkempen.com/en-nl/security/responsible-disclosure-policy
+  rewards: []
+  security_txt: https://vanlanschotkempen.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/724500D8WOYCL1BUCB80
+  source_name: LEI register record
+  comment: The bank offers a reward that depends on the report. It is based in 's-Hertogenbosch.
+
+- name: VI Company
+  url: https://www.vicompany.nl
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.vicompany.nl/legal/responsible-disclosure
+  rewards: [money]
+  source: https://api.gleif.org/api/v1/lei-records/724500383SQU9G5BB651
+  source_name: LEI register record
+  comment: The minimum reward is 75 EUR. Reports go to security@vicompany.nl. The software company is based in Rotterdam.
+
+- name: VNG
+  url: https://vng.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://vng.nl/kwetsbaarheid-melden
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/7245007J6Q9JKJUIEQ41
+  source_name: LEI register record
+  comment: The association of Dutch municipalities is based in The Hague. Its contact file expired in June 2026.
+
+- name: Vopak
+  url: https://www.vopak.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.vopak.com/vopak-responsible-disclosure-policy
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/724500UL634GFV1KYF10
+  source_name: LEI register record
+  comment: No rewards. Reports go to ciso.office@vopak.com. The tank storage company is based in Rotterdam.
+
+- name: Waternet
+  url: https://www.waternet.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.waternet.nl/service-en-contact/help-ons-verbeteren/meld-een-beveiligingsprobleem/
+  rewards: []
+  source: https://www.waternet.nl/service-en-contact/help-ons-verbeteren/meld-een-beveiligingsprobleem/
+  source_name: Waternet reporting page
+  comment: Waternet is the water company of the Amsterdam area.
+
+- name: Webmethod
+  url: https://www.webmethod.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://github.com/webmethod/coordinated-vulnerability-disclosure
+  rewards: []
+  source: https://www.webmethod.nl/contact
+  source_name: Webmethod contact page
+  comment: Reports go to security-external@webmethod.nl. The web agency is based in Groningen.
+
+- name: WeFact
+  url: https://www.wefact.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.wefact.nl/security/
+  rewards: []
+  source: https://www.wefact.nl/contact/
+  source_name: WeFact contact page
+  comment: New reports earn a reward that depends on severity. The invoicing software company is based in Eersel. Its contact file expired in August 2026.
+
+- name: WeTransfer
+  url: https://wetransfer.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://wetransfer.com/explore/legal/disclosure
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/984500C5C04400400637
+  source_name: LEI register record
+  comment: A reward is possible but not promised. Reports go to security@wetransfer.com. The file sharing service is based in Amsterdam.
+
+- name: Zenya
+  url: https://zenya-software.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://zenya-software.com/coordinated-vulnerability-disclosure/
+  rewards: []
+  security_txt: https://zenya-software.com/.well-known/security.txt
+  source: https://zenya-software.com/coordinated-vulnerability-disclosure/
+  source_name: Zenya policy page
+  comment: A small reward is possible. The quality management software is made by Infoland in Eindhoven.
+
+- name: XPOS
+  url: https://www.xpos.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.xpos.nl/security.html
+  rewards: []
+  source: https://www.xpos.nl/
+  source_name: XPOS website
+  comment: No formal bug bounty, but payment is possible. The web company is registered in Amsterdam.
+
+- name: bol
+  url: https://www.bol.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://bol.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/724500PI68UVLK7E3S11
+  source_name: LEI register record
+  comment: The contact file gives rd@bol.com. The online shop is based in Utrecht.
+
+- name: Conclusion
+  url: https://www.conclusion.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://conclusion.nl/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/724500H79E2CYR4J1176
+  source_name: LEI register record
+  comment: The IT group is based in Utrecht. Its contact file gives security@conclusion.nl.
+
+- name: Decos
+  url: https://decos.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://info.decos.com/en/security
+  rewards: []
+  security_txt: https://decos.com/.well-known/security.txt
+  source: https://info.decos.com/en/security
+  source_name: Decos security page
+  comment: Reports go to security@decos.com. The page says which reports can earn a reward. It covers the Dutch companies of Decos Technology Group.
+
+- name: De Nederlandsche Bank
+  url: https://www.dnb.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.dnb.nl/en/privacy-and-security/report-vulnerability/
+  rewards: []
+  source: https://www.dnb.nl/en/privacy-and-security/report-vulnerability/
+  source_name: DNB reporting page
+  comment: The Dutch central bank may pay a reward that depends on severity. Reports go to cvd@dnb.nl.
+
+- name: KNB
+  url: https://www.knb.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.knb.nl/kwetsbaarheid-melden
+  rewards: []
+  security_txt: https://knb.nl/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/724500NCWBGY23ZDTX78
+  source_name: LEI register record
+  comment: The Dutch association of notaries takes reports at responsible-disclosure@knb.nl. It is based in The Hague.
+
+- name: Leaseweb
+  url: https://www.leaseweb.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.leaseweb.com/en/about-us/security-certifications/responsible-disclosure
+  rewards: [money, swag]
+  source: https://www.leaseweb.com/en/contact
+  source_name: Leaseweb contact page
+  comment: Rewards are money, products or free hosting. The hosting company is Dutch.
+
+- name: TOPdesk
+  url: https://www.topdesk.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.topdesk.com/en/coordinated-vulnerability-disclosure/
+  rewards: []
+  security_txt: https://topdesk.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/724500WZUT4Z3YK7BD45
+  source_name: LEI register record
+  comment: Reports go to security@topdesk.com. The service desk software company is based in Delft. Its contact file expires on 2027-01-30.
+
+- name: VanMoof
+  url: https://www.vanmoof.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://vanmoof.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/724500QSAA892GYJSK06
+  source_name: LEI register record
+  comment: The contact file of the Dutch bicycle maker gives security@vanmoof.com. The policy page it links to returns an error.
+
+- name: Voys
+  url: https://www.voys.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.voys.nl/security-responsible-disclosure/
+  rewards: []
+  security_txt: https://voys.nl/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/724500LVMPOLXM5EW088
+  source_name: LEI register record
+  comment: No bug bounty. Reports go to disclosures@voys.nl. The phone company is based in Groningen.
+
+- name: Eerste Kamer
+  url: https://www.eerstekamer.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://eerstekamer.nl/.well-known/security.txt
+  comment: The contact file of the upper house of the Dutch parliament sends reports to the national cyber security centre. It expires on 2027-01-31.
+
+- name: Groningen Seaports
+  url: https://www.groningen-seaports.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://groningen-seaports.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/724500SO0SHESA97LL53
+  source_name: LEI register record
+  comment: The port authority is based in Delfzijl. Its contact file gives security@groningen-seaports.com and expires on 2026-12-31.
+
+- name: Royal IHC
+  url: https://www.royalihc.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://royalihc.com/.well-known/security.txt
+  source: https://www.royalihc.com/contact
+  source_name: Royal IHC contact page
+  comment: The Dutch shipbuilder's contact file gives abuse@royalihc.com and links to a disclosure policy that blocks automated reading.
+
+- name: Robeco
+  url: https://www.robeco.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://robeco.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/IS8DZW1TZSQ8YPXVRC46
+  source_name: LEI register record
+  comment: The asset manager is based in Rotterdam. Its contact file gives securitymngt@robeco.nl.
+
+- name: Simbase
+  url: https://simbase.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://simbase.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/724500LIHDRWWCLGL204
+  source_name: LEI register record
+  comment: The contact file of the Dutch SIM card company links to a report form. It expires on 2027-03-13.
+
+- name: Vivid Money
+  url: https://vivid.money
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://vivid.money/en-eu/bug-bounty/
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/7245009PWS7YLG3JPF78
+  source_name: LEI register record
+  comment: Reports go to bugbounty@vivid.money. The page names Vivid Money B.V., the group's investment firm in Amsterdam.
+
+- name: Ahold Delhaize
+  url: https://www.aholddelhaize.com
+  unit: Albert Heijn
+  unit_url: https://www.ah.nl
+  platform: none
+  visibility: public
+  type: rdp
+  status: unknown
+  program_url: https://www.ah.nl/kwetsbaarheid-melden
+  rewards: [hall-of-fame]
+  comment: The supermarket chain's page is run by its parent and lists the people who helped. The site blocks automated reading, so the page was only seen through a web search.
+
+- name: PGGM
+  url: https://www.pggm.nl
+  platform: none
+  visibility: public
+  type: rdp
+  status: unknown
+  program_url: https://www.pggm.nl/en/responsible-disclosure
+  rewards: []
+  comment: The pension manager has a disclosure policy and its own security team, PGGM-CERT. The site blocks automated reading, so the page was only seen through a web search.
+
+- name: Port of Amsterdam
+  url: https://www.portofamsterdam.com
+  platform: none
+  visibility: public
+  type: rdp
+  status: unknown
+  program_url: https://www.portofamsterdam.com/en/coordinated-vulnerability-disclosure-statement
+  rewards: []
+  comment: The port authority has a disclosure statement with a form for reports. The site blocks automated reading, so the page was only seen through a web search.

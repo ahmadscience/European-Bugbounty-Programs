@@ -1071,3 +1071,117 @@
   source: https://marketplace.atlassian.com/vendors/1214340
   source_name: Atlassian Marketplace vendor address
   comment: Atlassian Marketplace app vendor in Paris. Rewards of up to 1,500 USD on the roster.
+
+- name: Agicap
+  url: https://agicap.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://agicap.com/en/bug-bounty/
+  rewards: []
+  security_txt: https://agicap.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/969500JHQH86IQAW1W66
+  source_name: LEI register record
+  comment: Reports go to bugbounty@agicap.com. The contact file expires on 2026-12-31. The cash management company is based in Lyon.
+
+- name: ETSI
+  url: https://www.etsi.org
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.etsi.org/standards/coordinated-vulnerability-disclosure/
+  rewards: [hall-of-fame]
+  source: https://api.gleif.org/api/v1/lei-records/969500M27V96MQOI0316
+  source_name: LEI register record
+  comment: Covers weaknesses in the telecom standards that ETSI publishes. The standards body is based near Nice.
+
+- name: Gladia
+  url: https://www.gladia.io
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.gladia.io/bug-bounty
+  rewards: [money]
+  source: https://www.gladia.io/legal-notice
+  source_name: Gladia legal notice
+  comment: Rewards from 50 to 2,000 USD. The speech recognition company is based in Roubaix.
+
+- name: iPaidThat
+  url: https://ipaidthat.io
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://help.ipaidthat.io/fr/articles/5170214-vulnerability-disclosure-program
+  rewards: [money]
+  source: https://app.ipaidthat.io/fr/mentions-legales/
+  source_name: iPaidThat legal notice
+  comment: The policy has a reward table and mentions a private program on Intigriti. Reports go to security@ipaidthat.io. The accounting software company is based in Paris.
+
+- name: Orange
+  url: https://www.orange.com
+  unit: Orange Cyberdefense
+  unit_url: https://www.orangecyberdefense.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.orangecyberdefense.com/de/vulnerability-disclosure-policy
+  rewards: []
+  source: https://www.orangecyberdefense.com/global/legal-notice
+  source_name: Orange Cyberdefense legal notice
+  comment: No rewards. Reports go to vulnerability@orangecyberdefense.com. The security company is based in Paris La Défense.
+
+- name: Schneider Electric
+  url: https://www.se.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.se.com/ww/en/work/support/cybersecurity/vulnerability-policy/
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/969500A1YF1XUYYXS284
+  source_name: LEI register record
+  comment: Product reports go to cpcert@se.com. The energy technology group is based near Paris.
+
+- name: Spendesk
+  url: https://www.spendesk.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  rewards: []
+  security_txt: https://spendesk.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/969500WJND35XBWNZ317
+  source_name: LEI register record
+  comment: The contact file describes a bug bounty for the app and API, bans automated scans and gives security@spendesk.com. No amounts are published. The company is based in Paris.
+
+- name: Lichess
+  url: https://lichess.org
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://github.com/lichess-org/lila/security/policy
+  rewards: []
+  security_txt: https://lichess.org/.well-known/security.txt
+  source: https://github.com/lichess-org/lila/security/policy
+  source_name: Lichess security policy
+  comment: No cash bounties. The free chess site is run by a French association.
+
+- name: alwaysdata
+  url: https://www.alwaysdata.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://alwaysdata.com/.well-known/security.txt
+  source: https://security.alwaysdata.com/
+  source_name: alwaysdata security page
+  comment: The contact file of the Paris web host sends reports to its own security site. The linked bug bounty page returns an error.
+
+- name: Worldline
+  url: https://worldline.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://worldline.com/en/home/responsible-disclosure-program.html
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/549300CJMQNCA0U4TS33
+  source_name: LEI register record
+  comment: No bug bounty and no rewards. The payment company is based in Puteaux, near Paris.

@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Spain: 5 bug bounties, 9 disclosure policies and 4 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Spain: 6 bug bounties, 12 disclosure policies and 4 security contacts, each with a link to its source.
 
-**23 named entries** · 18 active · 3 uncertain · 2 paused
+**27 named entries** · 22 active · 3 uncertain · 2 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (6) · [Private bug bounties](#private-bug-bounties) (3) · [Disclosure policies](#disclosure-policies) (10) · [Contact only](#contact-only) (4) · [Hall of Fame](#hall-of-fame) (1)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (7) · [Private bug bounties](#private-bug-bounties) (3) · [Disclosure policies](#disclosure-policies) (13) · [Contact only](#contact-only) (4) · [Hall of Fame](#hall-of-fame) (2)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -18,6 +18,7 @@ Active programs with cash rewards · **4**
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
+|[Athento](https://www.athento.com)|[Policy](https://www.athento.com/bug-bounty-program-en/)|Unspecified|The page lists what is not eligible for a reward but gives no amounts. The document software company is based in Málaga.|
 |[Excentia](https://www.excentia.es)|[Bugcrowd](https://bugcrowd.com/engagements/excentia)|<span title="Money">💰</span>|Atlassian Marketplace bug bounty covering its Jira apps.|
 |[Inditex](https://www.inditex.com)|[HackerOne](https://hackerone.com/inditex)|<span title="Money">💰</span>|-|
 |[Marketplace Expert SL](https://marketplace.atlassian.com/vendors/1210926)|[Bugcrowd](https://bugcrowd.com/engagements/marketplaceexpert)|<span title="Money">💰</span>|Madrid-based Atlassian Marketplace vendor, also known as Kintosoft. Covers its Jira apps.|
@@ -45,10 +46,13 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[BBVA](https://www.bbva.com)|[Policy](https://vdp.bbva.com)|-|Hosted on YesWeHack VDP infrastructure.|
 |[ERPiA](https://erpia.es)|[Policy](https://erpia.es/seguridad)|-|The invoice software publishes a security reporting address. The legal notice identifies its operator in Granada.|
 |[Freepik Company](https://www.freepik.com) - [Magnific](https://magnific.ai)|[Intigriti](https://www.intigriti.com/programs/freepik/freepikcompany/detail)|-|-|
+|[Hellomatik](https://hellomatik.com)|[Policy](https://hellomatik.com/en/legal/security)<br>[security.txt](https://hellomatik.com/.well-known/security.txt)|-|Reports go to administracion@hellomatik.com. Run by the Spanish company Hellomatik S.L.<br>[Hellomatik privacy policy](https://hellomatik.com/en/legal/privacy)|
 |[INCIBE](https://www.incibe.es) - [INCIBE-CERT](https://www.incibe.es/en/incibe-cert)|[Policy](https://www.incibe.es/en/incibe-cert/about-us/vulnerability-disclosure-policy)|<span title="Hall of Fame">🏆</span>|National CSIRT and CVE CNA. Coordinates disclosure for third-party vulnerabilities.|
 |[Jobandtalent](https://www.jobandtalent.com)|[Policy](https://www.jobandtalent.com/legal/vulnerability-disclosure-policy)<br>[security.txt](https://www.jobandtalent.com/.well-known/security.txt)|-|-|
+|[Mailsuite](https://mailsuite.com)|[Policy](https://mailsuite.com/en/responsible-vulnerability)|-|The policy says not to ask for payment. Reports go to security-report@mailsuite.com. The email tool, once called Mailtrack, is run by the Spanish company Mailsuite S.L.|
 |[Salto Systems](https://saltosystems.com)|[Intigriti](https://www.intigriti.com/programs/saltosystems/saltovulnerabilitydisclosure/detail)|-|Scope includes group brands such as Danalock and Cognitec.|
 |[Sanoma](https://www.sanoma.com) - [Clickedu](https://clickedu.net)|[Policy](https://clickedu.net/ca/declaracio-divulgacio-responsable/)|-|The statement takes reports at security@clickedu.net. Clickart in L'Hospitalet de Llobregat runs the school platform.<br>[Clickedu privacy policy](https://clickedu.net/ca/politica-de-privacitat/)|
+|[Stalwart Labs](https://stalw.art)|[Policy](https://stalw.art/legal/security/)<br>[security.txt](https://stalw.art/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|No paid bug bounty. Reports go to security@stalw.art. The mail server maker is the Spanish company Stalwart Labs S.L.<br>[Stalwart privacy policy](https://stalw.art/legal/privacy)|
 |[Telefónica](https://www.telefonica.com)|[Policy](https://vdp.digitalsec.telefonica.com)<br>[security.txt](https://www.telefonica.com/.well-known/security.txt)|-|Hosted on YesWeHack VDP infrastructure.|
 |[Iberdrola](https://www.iberdrola.com) <span title="Uncertain status">⚠️</span>|[Policy](https://www.iberdrola.com/contact/responsible-disclosure-vulnerabilities)|-|Group vulnerability mailbox covering its subsidiaries. The page blocked automated access, so it was checked via search results only.|
 
@@ -68,6 +72,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 These programs may credit researchers publicly. Terms vary.
 
 - [INCIBE / INCIBE-CERT](https://www.incibe.es/en/incibe-cert/about-us/vulnerability-disclosure-policy)
+- [Stalwart Labs](https://stalw.art/legal/security/)
 
 Generated from [`programs/es.yaml`](../programs/es.yaml). Do not edit this page by hand.
 

@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Slovakia: 2 bug bounties and 20 disclosure policies, each with a link to its source.
+Where to report a security vulnerability to organizations based in Slovakia: 2 bug bounties and 21 disclosure policies, each with a link to its source.
 
-**24 named entries** · 22 active · 2 uncertain · 0 paused
+**25 named entries** · 23 active · 2 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (2) · [Disclosure policies](#disclosure-policies) (22) · [Hall of Fame](#hall-of-fame) (5)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (2) · [Disclosure policies](#disclosure-policies) (23) · [Hall of Fame](#hall-of-fame) (5)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -27,6 +27,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
+|[Aliter Technologies](https://www.aliter.com)|[Policy](https://www.aliter.com/sk/politika-nahlasovania-bezpecnostnych-zranitelnosti)|-|Reports go to vulnerability@aliter.com. The defence technology company is based in Bratislava.<br>[Aliter contact page](https://www.aliter.com/sk/kontakty)|
 |[ANTIK Telecom](https://www.antik.sk)|[Policy](https://www.antik.sk/pages/hlasenie-zranitelnosti)|-|The Slovak policy publishes a vulnerability reporting channel.<br>[ANTIK Telecom about page](https://www.antik.sk/pages/o-antiku)|
 |[Československá obchodná banka](https://www.csob.sk) - [365.bank](https://365.bank)|[Policy](https://365.bank/security/policy.pdf)|<span title="Hall of Fame">🏆</span>|The bank publishes a vulnerability disclosure policy and offers public credit.<br>[365.bank contacts](https://365.bank/kontakt)|
 |[Codium](https://www.codium.sk)|[Policy](https://www.codium.sk/nahlasovanie-bezpecnostnych-zranitelnosti)|-|The Slovak page explains how to report security vulnerabilities.<br>[Codium contact page](https://www.codium.sk/kontakt/)|

@@ -740,3 +740,82 @@
   source: https://trusted-introducer.org/trusted-introducer/directory/teams/teliacert/
   source_name: Trusted Introducer directory of security teams
   comment: TeliaCERT, the group's certified security team, takes reports at cert@teliacompany.com for Telia's networks in the Nordic and Baltic countries.
+
+- name: "84codes"
+  url: https://www.84codes.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.84codes.com/security/
+  rewards: []
+  source: https://www.84codes.com/about
+  source_name: 84codes about page
+  comment: Reports go to security@84codes.com. The company, which runs CloudAMQP, is based in Stockholm.
+
+- name: Accodeing to you
+  url: https://accodeing.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://accodeing.com/security/policy
+  rewards: [money]
+  security_txt: https://accodeing.com/.well-known/security.txt
+  source: https://accodeing.com/
+  source_name: Accodeing website
+  comment: The minimum reward is 20 EUR. Reports go to security@accodeing.com. The software company is based in Stockholm.
+
+- name: Custellence
+  url: https://www.custellence.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.custellence.com/responsible-disclosure-policy/
+  rewards: [hall-of-fame]
+  source: https://www.custellence.com/contact-us/
+  source_name: Custellence contact page
+  comment: Reports go to security@custellence.com. The customer journey software is made in Stockholm.
+
+- name: Fluxer
+  url: https://fluxer.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://fluxer.com/security
+  rewards: []
+  source: https://fluxer.com/security
+  source_name: Fluxer security page
+  comment: No bug bounty. Reports go to security@fluxer.com. The chat app is run by Fluxer Platform AB in Haninge.
+
+- name: Polestar
+  url: https://www.polestar.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.polestar.com/global/vulnerability-disclosure/
+  rewards: [hall-of-fame]
+  security_txt: https://polestar.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900B82PQQIJYYGY91
+  source_name: LEI register record
+  comment: Reports go to vdp@polestar.com, or psirt@polestar.com for cars. The car maker is based in Gothenburg.
+
+- name: Syncthing
+  url: https://syncthing.net
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://syncthing.net/security/
+  rewards: []
+  security_txt: https://syncthing.net/.well-known/security.txt
+  source: https://syncthing.net/foundation/
+  source_name: Syncthing Foundation page
+  comment: Reports go to security@syncthing.net. The file sync software is backed by a Swedish foundation.
+
+- name: Volvo Cars
+  url: https://www.volvocars.com
+  platform: none
+  visibility: public
+  type: vdp
+  status: unknown
+  program_url: https://www.volvocars.com/intl/l/legal/vulnerability-reporting/
+  rewards: []
+  comment: No rewards. IT reports go to responsible-disclosure@volvocars.com and car reports to psirt@volvocars.com. The site blocks automated reading, so the page was only seen through a web search.

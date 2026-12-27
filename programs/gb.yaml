@@ -1345,3 +1345,288 @@
   source: https://api.gleif.org/api/v1/lei-records/213800N7TCCA6F7ZTX84
   source_name: LEI register record
   comment: Rewards from 1,000 to 20,000 EUR for the Trusted Firmware code. Intigriti showed the program as suspended on 2026-12-27.
+
+- name: Ably
+  url: https://ably.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://ably.com/disclosure
+  rewards: [money]
+  security_txt: https://ably.com/.well-known/security.txt
+  source: https://ably.com/terms
+  source_name: Ably terms
+  comment: Rewards from 500 to 3,000 USD. The realtime messaging company is based in London.
+
+- name: ClamXAV
+  url: https://www.clamxav.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://clamxav.com/.well-known/vulnerability_disclosure_policy.txt
+  rewards: []
+  security_txt: https://clamxav.com/.well-known/security.txt
+  source: https://www.clamxav.com/privacy-policy/
+  source_name: ClamXAV privacy policy
+  comment: No monetary rewards. Reports go to security@clamxav.com. The Mac antivirus is made by Canimaan Software in Edinburgh.
+
+- name: Claromentis
+  url: https://www.claromentis.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.claromentis.com/responsible-disclosure-policy
+  rewards: [hall-of-fame]
+  source: https://www.claromentis.com/contact/
+  source_name: Claromentis contact page
+  comment: No money. Reports go to security@claromentis.com. The intranet software company is based in Brighton.
+
+- name: Contensis
+  url: https://www.contensis.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.contensis.com/security
+  rewards: []
+  source: https://www.contensis.com/security
+  source_name: Contensis security page
+  comment: No monetary rewards. Reports go to security@contensis.com. The content management system is made by the British company Zengenti Ltd.
+
+- name: Element
+  url: https://element.io
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://element.io/en/security/security-disclosure-policy
+  rewards: [hall-of-fame]
+  source: https://element.io/en/legal/privacy
+  source_name: Element privacy policy
+  comment: No bug bounty. Reports go to security@element.io. The messaging company is based in the United Kingdom. Its contact file expired in 2025.
+
+- name: Flo Health
+  url: https://flo.health
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://flo.health/responsible-vulnerability-disclosure-program
+  rewards: [money]
+  security_txt: https://flo.health/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/894500FQ02UEOUJCS475
+  source_name: LEI register record
+  comment: Rewards are only paid through HackerOne. The contact file gives security@flo.health and expires on 2027-03-18. The app company's British arm is based in London.
+
+- name: Global
+  url: https://global.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://global.com/bug-bounty-policy/
+  rewards: []
+  source: https://global.com/contact/
+  source_name: Global contact page
+  comment: The policy promises rewards but gives no amounts. Reports go to bugbounty@global.com. The radio and outdoor advertising group is based in London.
+
+- name: Centrica
+  url: https://www.centrica.com
+  unit: Hive
+  unit_url: https://www.hivehome.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.hivehome.com/security
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/21380023Y6ICVWEKP561
+  source_name: LEI register record
+  comment: Covers the Hive smart home products. The company is based in Windsor.
+
+- name: incident.io
+  url: https://incident.io
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://incident.io/legal/vulnerability-disclosure
+  rewards: []
+  security_txt: https://incident.io/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/64887X0VMLA3868JE393
+  source_name: LEI register record
+  comment: No monetary rewards. Reports go to security@incident.io. The company is based in London.
+
+- name: IRCCloud
+  url: https://www.irccloud.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.irccloud.com/whitehat
+  rewards: [money]
+  source: https://www.irccloud.com/privacy
+  source_name: IRCCloud privacy policy
+  comment: Rewards start at 50 USD. The chat service is run by a company registered in England.
+
+- name: Marvel
+  url: https://marvelapp.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://marvelapp.com/security/
+  rewards: [money]
+  source: https://marvelapp.com/privacy
+  source_name: Marvel privacy policy
+  comment: Cash rewards depend on severity. Reports go to security@marvelapp.com. The design tool is made in London.
+
+- name: Matrix.org Foundation
+  url: https://matrix.org
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://matrix.org/security-disclosure-policy/
+  rewards: [hall-of-fame]
+  source: https://matrix.org/foundation/about/
+  source_name: Matrix.org Foundation about page
+  comment: No bug bounty. Reports go to security@matrix.org. The foundation is registered in the United Kingdom. Its contact file expired in 2024.
+
+- name: Mention Me
+  url: https://mention-me.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://mention-me.com/vulnerability-disclosure
+  rewards: []
+  security_txt: https://mention-me.com/.well-known/security.txt
+  source: https://mention-me.com/vulnerability-disclosure
+  source_name: Mention Me policy page
+  comment: No monetary rewards. Reports go to security@mention-me.com. The referral marketing company is registered in the United Kingdom.
+
+- name: MotorSport Vision
+  url: https://www.msv.com
+  platform: none
+  visibility: public
+  type: contact-only
+  program_url: https://www.msv.com/privacy-policy
+  rewards: []
+  source: https://www.msv.com/contact
+  source_name: MotorSport Vision contact page
+  comment: The privacy policy gives vulnerability@msv.com for security problems. The race circuit owner is based at Brands Hatch.
+
+- name: Parity
+  url: https://www.parity.io
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.parity.io/bug-bounty
+  rewards: []
+  source: https://www.parity.io/terms
+  source_name: Parity terms
+  comment: Covers the blockchain software. The page promises rewards; check it for the current amounts. The company is registered in London.
+
+- name: Pitchero
+  url: https://www.pitchero.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.pitchero.com/security-policy
+  rewards: []
+  security_txt: https://pitchero.com/.well-known/security.txt
+  source: https://www.pitchero.com/security-policy
+  source_name: Pitchero security policy
+  comment: No formal bug bounty, but serious reports sometimes earn a payment. Reports go to security@pitchero.com. Run by the English company Pitch Hero Ltd.
+
+- name: Purple
+  url: https://www.purple.ai
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.purple.ai/en-gb/responsible-disclosure
+  rewards: []
+  security_txt: https://purple.ai/.well-known/security.txt
+  source: https://www.purple.ai/en-gb/legal
+  source_name: Purple legal page
+  comment: No paid bug bounty. Reports go to security@purple.ai. The guest wifi company is registered in Chadderton.
+
+- name: Redgate
+  url: https://www.red-gate.com
+  platform: none
+  visibility: public
+  type: contact-only
+  program_url: https://www.red-gate.com/trust/privacy-notice/
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/213800XRXWC8783DCA24
+  source_name: LEI register record
+  comment: The privacy notice has a section on reporting security issues that gives security@red-gate.com. The database tools company is based in Cambridge.
+
+- name: SenseOn
+  url: https://www.senseon.io
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.senseon.io/responsible-disclosure-policy
+  rewards: []
+  security_txt: https://senseon.io/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/984500AVC9CC67438367
+  source_name: LEI register record
+  comment: No formal bug bounty, but strong reports may be rewarded. The security company is based in London.
+
+- name: Shell
+  url: https://www.shell.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.shell.com/who-we-are/our-values/shell-global-helpline/responsible-disclosure-policy.html
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/21380068P1DRHMJ8KU70
+  source_name: LEI register record
+  comment: No rewards. Reports go to cert@shell.com. The energy group is based in London.
+
+- name: TryHackMe
+  url: https://tryhackme.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://help.tryhackme.com/en/articles/6495946-the-bug-bounty-program
+  rewards: [money]
+  source: https://tryhackme.com/legal/privacy-policy
+  source_name: TryHackMe privacy policy
+  comment: Critical reports earn 500 to more than 1,000 USD. The training platform is run by a company registered in England.
+
+- name: Canonical
+  url: https://canonical.com
+  unit: Ubuntu
+  unit_url: https://ubuntu.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://ubuntu.com/security/disclosure-policy
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/2549007OF5P02ZF2RB81
+  source_name: LEI register record
+  comment: No payments. Reports about Ubuntu go to security@ubuntu.com. The company is based in London.
+
+- name: UNLOQ
+  url: https://unloq.io
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://unloq.io/security
+  rewards: []
+  source: https://unloq.io/security
+  source_name: UNLOQ security page
+  comment: The login service is run by a company registered in England and Wales.
+
+- name: Jisc
+  url: https://www.jisc.ac.uk
+  platform: none
+  visibility: public
+  type: vdp
+  status: unknown
+  program_url: https://www.jisc.ac.uk/contact/vulnerability-disclosure-policy
+  rewards: []
+  comment: The policy of the UK education network gives vulnerability@jisc.ac.uk. The site blocks automated reading, so the page was only seen through a web search.
+
+- name: GSMA
+  url: https://www.gsma.com
+  platform: none
+  visibility: public
+  type: vdp
+  status: unknown
+  program_url: https://www.gsma.com/solutions-and-impact/technologies/security/gsma-coordinated-vulnerability-disclosure-programme/
+  rewards: []
+  comment: The mobile industry body's program covers flaws that affect many operators or device makers. It gives security@gsma.com and pays no rewards. The site blocks automated reading, so the page was only seen through a web search.

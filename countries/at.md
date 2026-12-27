@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Austria: 5 bug bounties, 10 disclosure policies and 19 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Austria: 5 bug bounties, 15 disclosure policies and 19 security contacts, each with a link to its source.
 
-**34 named entries** · 34 active · 0 uncertain · 0 paused
+**39 named entries** · 39 active · 0 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (5) · [Disclosure policies](#disclosure-policies) (10) · [Contact only](#contact-only) (19) · [Hall of Fame](#hall-of-fame) (1)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (5) · [Disclosure policies](#disclosure-policies) (15) · [Contact only](#contact-only) (19) · [Hall of Fame](#hall-of-fame) (1)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -31,15 +31,20 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
 |[A1 Telekom Austria Group](https://a1.com)|[Policy](https://www.a1.net/ueber-a1/responsible-disclosure)|-|A1 Serbia and A1 North Macedonia publish local disclosure instructions that route reports to the same group inbox.<br>[A1 Serbia disclosure instructions](https://a1.rs/o-a1/o_nama/odgovorno-obelodanjivanje)|
+|[Borealis](https://www.borealisgroup.com)|[Policy](https://www.borealisgroup.com/legal/responsible-disclosure)<br>[security.txt](https://borealisgroup.com/.well-known/security.txt)|-|The plastics maker is based in Vienna and takes reports at infosecurity@borealisgroup.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/549300TAT2TADBW0WR70)|
 |[Bundesministerium für Inneres](https://www.bmi.gv.at)|[Policy](https://www.bmi.gv.at/security-policy/)<br>[security.txt](https://www.bmi.gv.at/.well-known/security.txt)|-|The ministry's CVD policy covers its systems and states that it runs no commercial bug bounty and pays no compensation.|
 |[CERT.at](https://www.cert.at)|[Policy](https://www.cert.at/en/services/report-vulnerability/)<br>[security.txt](https://www.cert.at/.well-known/security.txt)|-|Austria's national vulnerability coordination channel.|
 |[Erste Bank und Sparkasse](https://www.sparkasse.at/erstebank/privatkunden)|[Policy](https://www.sparkasse.at/sicherheitscenter/melden-von-sicherheitsluecken-und-schwachstellen)|-|The Austrian banking network publishes a dedicated vulnerability reporting address.|
+|[Fluxiom](https://www.fluxiom.com)|[Policy](https://www.fluxiom.com/security)|-|Reports go to security@fluxiom.com. The file management service is run by Wollzelle GmbH, an Austrian company.<br>[Fluxiom imprint](https://www.fluxiom.com/imprint)|
 |[Frequentis](https://www.frequentis.com)|[Policy](https://www.frequentis.com/security)<br>[security.txt](https://www.frequentis.com/.well-known/security.txt)|-|The security page states that Frequentis offers no rewards and runs no bug bounty; reports go through its contact form.|
 |[Objective Development](https://obdev.at)|[Policy](https://obdev.at/cve/vulnerability-disclosure-policy.html)<br>[security.txt](https://obdev.at/.well-known/security.txt)|-|The Vienna maker of Little Snitch publishes a vulnerability disclosure policy for its products.|
 |[Oesterreichische Nationalbank](https://www.oenb.at)|[Policy](https://www.oenb.at/serviceportal/responsible-disclosure)<br>[security.txt](https://www.oenb.at/.well-known/security.txt)|-|The bank's signed contact file links its current disclosure policy.|
 |[ORF](https://orf.at)|[Policy](https://der.orf.at/vdp100.html)<br>[security.txt](https://orf.at/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The policy states that ORF cannot pay a bounty because of its funding structure, but thanks reporters in a Hall of Fame and offers a token of appreciation.|
+|[Proxmox](https://www.proxmox.com)|[Policy](https://pve.proxmox.com/wiki/Security_Reporting)<br>[security.txt](https://proxmox.com/.well-known/security.txt)|-|No bounties. Reports go to security@proxmox.com. The maker of the virtualization software is based in Vienna.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/984500A5EF393ADD6C85)|
 |[Schrack Technik](https://www.schrack.com)|[Policy](https://www.schrack.com/schrack-technik/product-safety-risk-reporting)|-|[Serbian version of the group policy](https://www.schrack.rs/footer-navigation/prijava-rizika-po-sajber-bezbednost-proizvoda)|
+|[Studo](https://studo.com)|[Policy](https://studo.com/security)<br>[security.txt](https://studo.com/.well-known/security.txt)|-|Reports go to security@studo.com. The page also mentions a bug bounty program but gives no reward terms. The student app is run from Graz.<br>[Studo imprint](https://studo.com/de/imprint)|
 |[willhaben](https://www.willhaben.at)|[YesWeHack](https://vdp.willhaben.at)<br>[security.txt](https://www.willhaben.at/.well-known/security.txt)|-|The policy page is a JavaScript form on a VDP portal hosted by YesWeHack; the contact file lists it as the policy.|
+|[World4You](https://www.world4you.com)|[Policy](https://www.world4you.com/unternehmen/it-sicherheit)<br>[security.txt](https://www.world4you.com/.well-known/security.txt)|-|The web host is based in Linz. Its contact file gives security@world4you.com and expires on 2026-12-31.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900AKSYAL7T9CHM52)|
 
 ## Contact only
 

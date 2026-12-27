@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Norway: 19 bug bounties, 51 disclosure policies and 14 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Norway: 19 bug bounties, 54 disclosure policies and 15 security contacts, each with a link to its source.
 
-**102 named entries** · 84 active · 15 uncertain · 3 paused
+**106 named entries** · 88 active · 15 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (9) · [Private bug bounties](#private-bug-bounties) (13) · [Disclosure policies](#disclosure-policies) (61) · [Contact only](#contact-only) (19) · [Hall of Fame](#hall-of-fame) (19)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (9) · [Private bug bounties](#private-bug-bounties) (13) · [Disclosure policies](#disclosure-policies) (64) · [Contact only](#contact-only) (20) · [Hall of Fame](#hall-of-fame) (20)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -69,6 +69,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Gi Effektivt](https://gieffektivt.no)|[Policy](https://gieffektivt.no/responsible-disclosure)|<span title="Hall of Fame">🏆</span>|Public credit, no cash reward.|
 |[Helse Sør-Øst](https://helse-sorost.no)|[security.txt](https://helse-sorost.no/.well-known/security.txt)|-|Same policy as Sykehuspartner.<br>[Sykehuspartner HF](https://www.sykehuspartner.no/4a7d73/siteassets/documents/sikkerhet/sikkerhet---regionale-bruksvilkar/en-38-responsible-disclosure-policy.pdf)|
 |[Horde](https://horde.no)|[Policy](https://horde.no/responsible-disclosure/)<br>[security.txt](https://horde.no/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
+|[itslearning](https://itslearning.com)|[Policy](https://itslearning.com/privacy-commitment)<br>[security.txt](https://itslearning.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The school platform is based in Bergen.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/5493002ONR2ZOD2IRI53)|
 |[ITX Norge](https://itxuc.com)|[Policy](https://itxuc.com/vulnerability-disclosure-policy/)|<span title="Hall of Fame">🏆</span>|Public credit, no cash reward.|
 |[Jotron](https://www.jotron.com)|[Policy](https://www.jotron.com/about-us/security-and-safety/responsible-disclosure-policy)<br>[security.txt](https://www.jotron.com/.well-known/security.txt)|-|-|
 |[JustisCERT](https://www.justiscert.no)|[Policy](https://www.justiscert.no/rapportering-av-sarbarheter)<br>[security.txt](https://www.justiscert.no/.well-known/security.txt)|-|CERT for the justice sector, incl. police and courts.|
@@ -78,6 +79,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[KLP](https://www.klp.no)|[Policy](https://www.klp.no/om-klp/personvern/slik-sikrer-vi-din-informasjon)<br>[security.txt](https://www.klp.no/.well-known/security.txt)|-|Contact: sikkerhet@klp.no, PGP preferred.|
 |[Kravklar](https://kravklar.no)|[Policy](https://kravklar.no/security)<br>[security.txt](https://kravklar.no/.well-known/security.txt)|-|See the vulnerability reporting section.|
 |[NBIM](https://www.nbim.no)|[Policy](https://www.nbim.no/en/responsible-disclosure-policy/)|<span title="Hall of Fame">🏆</span>|Manages the Government Pension Fund Global, known as the Oil Fund.|
+|[Neat](https://neat.no)|[Policy](https://support.neat.no/article/security-vulnerability-reporting-policy-at-neat/)<br>[security.txt](https://neat.no/.well-known/security.txt)|-|No monetary rewards. The Norwegian maker of video meeting devices takes reports at security@neat.no.<br>[Neat contact page](https://neat.no/contact)|
 |[nimly](https://nimly.no)|[Policy](https://nimly.no/rapportering-av-sarbarheter/)|-|For vulnerabilities in nimly products and services.|
 |[Nordic Semiconductor](https://www.nordicsemi.com)|[Policy](https://www.nordicsemi.com/Products/Technologies/Security/Vulnerability-Disclosure)|-|-|
 |[Nordnet](https://www.nordnet.no)|[Policy](https://www.nordnet.se/security-disclosure)<br>[security.txt](https://www.nordnet.no/.well-known/security.txt)|-|Nordic platform, no Norway-specific page confirmed.|
@@ -86,6 +88,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[NRK](https://nrk.no)|[Policy](https://info.nrk.no/responsible-disclosure-policy/)<br>[security.txt](https://nrk.no/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
 |[Oslo kommune](https://www.oslo.kommune.no)|[Policy](https://www.oslo.kommune.no/security-policy/)<br>[security.txt](https://www.oslo.kommune.no/.well-known/security.txt)|-|-|
 |[Paralov](https://paralov.com)|[Policy](https://paralov.com/security-policy)<br>[security.txt](https://paralov.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The contact file gives security@paralov.com and expires on 2027-01-01. Paralov AS runs Studs, the game maker. Its policy offers safe harbour and optional credit.<br>[Studs terms of service](https://studs.gg/terms-of-service)|
+|[Pexip](https://www.pexip.com)|[Policy](https://www.pexip.com/trust-center/vulnerability-disclosure)<br>[security.txt](https://pexip.com/.well-known/security.txt)|-|Reports go to securityreports@pexip.com. The video meeting company is based in Oslo.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/549300Y1KLIPPT7PLJ47)|
 |[Posten Bring](https://www.postenbring.no)|[Intigriti](https://www.intigriti.com/programs/postenbringas/vdp/detail)|-|No rewards. Covers the mail and logistics group's bring.com and mybring.com services.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/213800TR2QUHTOHDPR41)|
 |[Postkodelotteriet](https://www.postkodelotteriet.no)|[Intigriti](https://app.intigriti.com/programs/postcodelotterygroup/postcodelotterygroupvdp/detail)|-|Report through the group program. No cash reward.<br>[Postkodelotteriet](https://www.postkodelotteriet.no/ovrigt/responsible-disclosure.html)|
 |[PostNord](https://www.postnord.com)|[YesWeHack](https://vdp.postnord.com/)<br>[security.txt](https://www.postnord.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
@@ -132,6 +135,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[NAV](https://www.nav.no)|[security.txt](https://nav.no/.well-known/security.txt)|Contact: soc@nav.no.|
 |[Norkart](https://www.norkart.no)|[security.txt](https://www.norkart.no/.well-known/security.txt)|-|
 |[Sbanken](https://www.sbanken.no)|[security.txt](https://sbanken.no/.well-known/security.txt)|Part of DNB, contact irt@dnb.no.|
+|[Secure Practice](https://securepractice.co)|[Contact](https://securepractice.co/support)<br>[security.txt](https://securepractice.co/.well-known/security.txt)|The support page gives security@securepractice.co for possible vulnerabilities. The security training company is registered in Norway.|
 |[Skatteetaten](https://www.skatteetaten.no)|[security.txt](https://www.skatteetaten.no/.well-known/security.txt)|Contact: csirt@skatteetaten.no.|
 |[Stange kommune](https://www.stange.kommune.no)|[security.txt](https://www.stange.kommune.no/.well-known/security.txt)|-|
 |[Statens vegvesen](https://www.vegvesen.no)|[security.txt](https://www.vegvesen.no/.well-known/security.txt)|-|
@@ -151,6 +155,7 @@ These programs may credit researchers publicly. Terms vary.
 - [BankID Norge](https://bankid.no/.well-known/security.txt)
 - [Gi Effektivt](https://gieffektivt.no/responsible-disclosure)
 - [Horde](https://horde.no/responsible-disclosure/)
+- [itslearning](https://itslearning.com/privacy-commitment)
 - [ITX Norge](https://itxuc.com/vulnerability-disclosure-policy/)
 - [Kartverket](https://vdp.kartverket.no/responsible-disclosure-policy.txt)
 - [NBIM](https://www.nbim.no/en/responsible-disclosure-policy/)

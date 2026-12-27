@@ -1612,3 +1612,14 @@
   source: https://www.intigriti.com/programs/upcloud/upcloud/detail
   source_name: UpCloud program preview
   comment: Rewards from 50 to 5,000 EUR. The cloud provider is based in Helsinki. Researchers must apply to join.
+
+- name: Salestrail
+  url: https://www.salestrail.io
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.salestrail.io/vulnerability
+  rewards: []
+  source: https://www.salestrail.io/contact
+  source_name: Salestrail contact page
+  comment: The call tracking app is run from Helsinki.

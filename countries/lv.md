@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Latvia: 1 bug bounty and 33 disclosure policies, each with a link to its source.
+Where to report a security vulnerability to organizations based in Latvia: 1 bug bounty and 34 disclosure policies, each with a link to its source.
 
-**34 named entries** · 34 active · 0 uncertain · 0 paused
+**35 named entries** · 35 active · 0 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (33)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (34)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -43,6 +43,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Latvijas Banka](https://www.bank.lv)|[Policy](https://www.bank.lv/en/vulnerability-disclosure-policy)|-|Reports go directly to Latvijas Banka or through CERT.LV's coordinated disclosure platform.|
 |[Latvijas Pasts](https://www.pasts.lv)|[Policy](https://cvd.cert.lv/programs/view/26)|-|-|
 |[Liepāja State City Municipality](https://www.epakalpojumi.liepaja.lv/)|[Policy](https://cvd.cert.lv/programs/view/18)|-|-|
+|[MikroTik](https://mikrotik.com)|[Policy](https://mikrotik.com/supportsec)<br>[security.txt](https://mikrotik.com/.well-known/security.txt)|-|Reports go to security@mikrotik.com. The router maker is based in Riga.<br>[MikroTik about page](https://mikrotik.com/aboutus)|
 |[Ministry of Finance](https://www.fm.gov.lv)|[Policy](https://cvd.cert.lv/programs/view/86)|-|-|
 |[Mintos](https://www.mintos.com)|[Policy](https://cvd.cert.lv/programs/view/80)|-|-|
 |[Motify](https://motify.lv)|[Policy](https://cvd.cert.lv/programs/view/46)|-|-|

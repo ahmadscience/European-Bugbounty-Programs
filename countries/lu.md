@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Luxembourg: 1 bug bounty, 10 disclosure policies and 3 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Luxembourg: 2 bug bounties, 10 disclosure policies and 3 security contacts, each with a link to its source.
 
-**14 named entries** · 14 active · 0 uncertain · 0 paused
+**15 named entries** · 15 active · 0 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (10) · [Contact only](#contact-only) (3) · [Hall of Fame](#hall-of-fame) (3)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (2) · [Disclosure policies](#disclosure-policies) (10) · [Contact only](#contact-only) (3) · [Hall of Fame](#hall-of-fame) (3)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -19,6 +19,7 @@ Active programs with cash rewards · **1**
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
 |[Gcore](https://gcore.com)|[Policy](https://gcore.com/bug-bounty-program/)|<span title="Money">💰</span>|The self-hosted bug bounty pays cash rewards for valid reports.<br>[Gcore about page](https://gcore.com/about)|
+|[Passbolt](https://www.passbolt.com)|[Policy](https://www.passbolt.com/docs/contribute/security/vulnerability/)<br>[security.txt](https://passbolt.com/.well-known/security.txt)|Unspecified|The page describes the bug bounty scope and points to security@passbolt.com. The password manager company is based in Luxembourg.<br>[Passbolt about page](https://www.passbolt.com/about)|
 
 ## Disclosure policies
 

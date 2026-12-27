@@ -650,3 +650,41 @@ This pass matched every public program on HackerOne, Bugcrowd, Intigriti and Yes
 **Leads left for later.** Head office not settled: Nexo, Deriv, mateco, PornBox, Ideals and PeopleCert. OST Consulting has a Belgian domain but no address. Revive Adserver's site blocks automated reading. Pixabay, Pexels and remove.bg belong to Canva, and remove.bg closed its own site on 2026-12-01. 12Build's page gives no address. Randstad's Dutch and German units GULP, Yacht and BMC have suspended programs of their own.
 
 **Recheck soon.** Gjensidige's contact file expires on 2026-12-31. Klarna says it reopens on 2027-01-11.
+
+## Community list pass · all countries · 2026-12-27
+
+The owner pointed to three public program lists. This pass matched all of them against `programs/`.
+
+| List | Programs | Matched an entry | What was new |
+|---|---|---|---|
+| [lissy93/bug-bounties](https://github.com/lissy93/bug-bounties), platform and independent files | 3,201 | 523 | Main source of leads |
+| [sean-lawless/disclose](https://github.com/sean-lawless/disclose), an old copy of the disclose.io list | 867 | 84 | 94 names in no other list, mostly closed HackerOne pages |
+| [projectdiscovery/public-bugbounty-programs](https://github.com/projectdiscovery/public-bugbounty-programs) | 805 | 123 | 17 names in no other list |
+
+2,156 of the 2,433 programs in the current disclose.io list, which `scripts/discover.py` already reads, are also in the lissy93 list. The script only reports entries from it with a European country domain, so European companies on `.com` had been missed there too.
+
+**Method.** The three lists were merged and the four platforms from the roster pass removed. 325 names that could have a European head office were opened in Chromium at the organization's own page. Contact files were read for all their domains. Head office came from the LEI register, or from the organization's own imprint, terms or contact page. The lists themselves were used only as leads: many of their links are dead or point to a changed company.
+
+**What was added.** 180 entries. The largest groups are in the Netherlands, Germany and the United Kingdom. Examples are BASF, Schneider Electric, N26, JetBrains, Port of Rotterdam, De Nederlandsche Bank, NXP, IKEA, Shell, Polestar, Blender, KDE, Ubuntu, MikroTik, GMX and WEB.DE.
+
+**Location check.** All 73 LEI records used as a source were read again and their country matches the file each entry is in. That check also moved TYPO3 from Germany to Switzerland, where its association is registered.
+
+**Listed as `unknown`.** Eight sites refuse automated reading and were only seen through a web search: Albert Heijn, PGGM, Port of Amsterdam, Volvo Cars, Jisc, GSMA, Barco, MONETA Money Bank. They need a check in an ordinary browser.
+
+**Rejected**
+
+- Group outside Europe: DRACOON, ownCloud and Zivver (Kiteworks), Currencycloud (Visa), Radiometer (Danaher), Ravelin (Worldpay), domainFactory, Avast, AVG and Avira (Gen Digital), CodinGame (CoderPad), Dentsu, Fountain, Prezi, Tidio, Screenly, Skylight and OllyGarden.
+- Page gone, company closed or renamed: Viadeo, Pushfor, StarLeaf, Clocktimizer, Predica, Finleap Connect, PCextreme, Nixu, Intuo, Crashtest Security, Twizo, Signhost, Aproplan, British Gas Evolve, Magix and Monetha.
+- No reporting route on the page: administrator.de, korukids, Splio, TVprofil, Gexsi, Caspar Health and Cosyfeet, whose contact file links to Magento.
+- Private individuals and hobby sites, such as jamieweb.net and internetwache.org. The Effective Altruism Foundation is in liquidation.
+
+**Leads left for later**
+
+- Blocked or erroring here: Bynder, Catawiki, Channable, Air Miles, Make, Bigbank, Outpost24, Billogram, Partnerize, Contentful, Schuberg Philis, Z-CERT, National Lottery, Mt Pelerin, Garantibank and ilionx. Z-CERT and Make have reporting pages according to web search.
+- Page works but head office not shown: Geckoboard, Surevine, Stremio, Web3 Foundation, The Things Network, vobeSoft, Pactum, Buddy, Superside, TradingView, SpectroCoin, Jumia, Lisk, Instant Gaming, MariaDB, Printful and Arduino.
+- Policy moved and not found again: CCV, Dualog, Hex-Rays, CENTR, 3GPP, Easyname, PushPushGo, Fondy, Fontys, Ticketcounter, Zerocopter, Limawi and Mercedes-Benz's old page. Zabbix, Tuta and Pathé have pages that need a closer read.
+- 94 HackenProof programs and the Immunefi programs in these lists are crypto projects that mostly name no operator.
+
+**Recheck soon.** KNB expires on 2026-12-28. World4You, Billie, Agicap, Groningen Seaports and Flatpay expire on 2026-12-31. Greenbone and AFAS expire on 2027-01-01.
+
+**Link check.** The local check of 6,174 URLs found 5,798 responding, 363 blocked and 13 dead. In the new entries only NXP's two pages answered 404 to the command-line check, and both open in a browser. The other dead links are older entries: Ticked, Verify.ge, S-Pankki's contact file, and GOVCERT.LU, whose certificate has expired. Worldline and the late source links were checked separately.

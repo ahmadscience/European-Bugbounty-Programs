@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Poland: 15 bug bounties, 4 disclosure policies and 12 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Poland: 16 bug bounties, 6 disclosure policies and 12 security contacts, each with a link to its source.
 
-**35 named entries** · 31 active · 3 uncertain · 1 paused
+**38 named entries** · 34 active · 3 uncertain · 1 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (17) · [Disclosure policies](#disclosure-policies) (5) · [Contact only](#contact-only) (13)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (18) · [Disclosure policies](#disclosure-policies) (7) · [Contact only](#contact-only) (13)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -14,7 +14,7 @@ Read the organization's current terms before testing. Neither this list nor a `s
 
 ## Public bug bounties
 
-Active programs with cash rewards · **15**
+Active programs with cash rewards · **16**
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
@@ -29,6 +29,7 @@ Active programs with cash rewards · **15**
 |[Magic Apps](https://magicapps.io)|[Bugcrowd](https://bugcrowd.com/engagements/magic-apps)|<span title="Money">💰</span>|Atlassian Marketplace app vendor.|
 |[Ministerstwo Cyfryzacji](https://www.gov.pl/web/cyfryzacja) - mSzyfr|[Policy](https://hack.cert.pl/programs/mszyfr/mszyfr/editions/2/)|<span title="Money">💰</span>|Government messenger built with NASK. Run in monthly editions on CERT Polska's hack.cert.pl platform.<br>Launched Nov 2026|
 |[NASK](https://nask.pl)|[Policy](https://hack.cert.pl/programs/nask-pib/nask/editions/2/)<br>[security.txt](https://nask.pl/.well-known/security.txt)|<span title="Money">💰</span>|Run in monthly editions on CERT Polska's hack.cert.pl platform. Rewards up to 20,000 PLN.<br>Launched Nov 2026|
+|[Nozbe](https://nozbe.com)|[Policy](https://nozbe.com/bug-bounty/)|<span title="Money">💰</span>|Critical reports earn 800 USD or more and high severity 300 USD or more. The task app is made by a Polish company.<br>[Nozbe terms](https://nozbe.com/terms)|
 |[Release Management](https://www.releasemanagement.app)|[Bugcrowd](https://bugcrowd.com/engagements/releasemanagement)|<span title="Money">💰</span>|Atlassian Marketplace app vendor Y2 ENGR.|
 |[SaaSJet](https://saasjet.com)|[Bugcrowd](https://bugcrowd.com/engagements/saasjet)|<span title="Money">💰</span>|Atlassian Marketplace app vendor.|
 |[SolDevelo](https://www.soldevelo.com)|[Bugcrowd](https://bugcrowd.com/engagements/soldevelo)|<span title="Money">💰</span>|Atlassian Marketplace app vendor.|
@@ -45,6 +46,8 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[CERT Polska](https://cert.pl)|[Policy](https://cert.pl/en/cvd/)<br>[security.txt](https://cert.pl/.well-known/security.txt)|-|National CVD coordinator. The policy also routes reports to CSIRT GOV and CSIRT MON where they are responsible.|
 |[InPost](https://inpost.pl)|[Policy](https://vdp.inpost.pl/p/Policy?lang=en-gb)<br>[security.txt](https://inpost.pl/.well-known/security.txt)|-|Self-hosted VDP portal. Reward terms could not be read, as the portal needs JavaScript.|
 |[Komputronik](https://www.komputronik.pl)|[Policy](https://www.komputronik.pl/bezpieczenstwo-produktow)|-|The Polish company publishes a dedicated form for reporting vulnerabilities.|
+|[Netguru](https://www.netguru.com)|[Policy](https://www.netguru.com/report-a-vulnerability)<br>[security.txt](https://netguru.com/.well-known/security.txt)|<span title="Swag">👕</span>|Rewards are swag only. Reports go to security@netguru.com. The software company is based in Poznań.<br>[Netguru contact page](https://www.netguru.com/estimate-project)|
+|[Woodpecker](https://woodpecker.co)|[Policy](https://woodpecker.co/vulnerability-disclosure-program/)|-|Rewards are not promised. Reports go to bugbounty@woodpecker.co. The email software company is based in Wrocław.<br>[Woodpecker terms](https://woodpecker.co/cold-email-camp/terms/)|
 |[Żabka Group](https://zabkagroup.com)|[Intigriti](https://app.intigriti.com/programs/zabkapolska/zabkagroup-vdp/detail)<br>[security.txt](https://zabka.pl/.well-known/security.txt)|-|-|
 |[Brainly](https://brainly.com) <span title="Uncertain status">⚠️</span>|[Policy](https://brainly.com/responsible-disclosure-program)<br>[security.txt](https://brainly.com/.well-known/security.txt)|-|The security.txt points to this policy, but the page blocks automated requests, so its terms are unverified.|
 

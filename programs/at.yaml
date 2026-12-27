@@ -320,3 +320,62 @@
   source: https://marketplace.atlassian.com/vendors/37642
   source_name: Atlassian Marketplace vendor address
   comment: Atlassian Marketplace app vendor in Wien. Rewards of up to 1,500 USD on the roster.
+
+- name: Borealis
+  url: https://www.borealisgroup.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.borealisgroup.com/legal/responsible-disclosure
+  rewards: []
+  security_txt: https://borealisgroup.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/549300TAT2TADBW0WR70
+  source_name: LEI register record
+  comment: The plastics maker is based in Vienna and takes reports at infosecurity@borealisgroup.com.
+
+- name: Fluxiom
+  url: https://www.fluxiom.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.fluxiom.com/security
+  rewards: []
+  source: https://www.fluxiom.com/imprint
+  source_name: Fluxiom imprint
+  comment: Reports go to security@fluxiom.com. The file management service is run by Wollzelle GmbH, an Austrian company.
+
+- name: Proxmox
+  url: https://www.proxmox.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://pve.proxmox.com/wiki/Security_Reporting
+  rewards: []
+  security_txt: https://proxmox.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/984500A5EF393ADD6C85
+  source_name: LEI register record
+  comment: No bounties. Reports go to security@proxmox.com. The maker of the virtualization software is based in Vienna.
+
+- name: Studo
+  url: https://studo.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://studo.com/security
+  rewards: []
+  security_txt: https://studo.com/.well-known/security.txt
+  source: https://studo.com/de/imprint
+  source_name: Studo imprint
+  comment: Reports go to security@studo.com. The page also mentions a bug bounty program but gives no reward terms. The student app is run from Graz.
+
+- name: World4You
+  url: https://www.world4you.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.world4you.com/unternehmen/it-sicherheit
+  rewards: []
+  security_txt: https://www.world4you.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900AKSYAL7T9CHM52
+  source_name: LEI register record
+  comment: The web host is based in Linz. Its contact file gives security@world4you.com and expires on 2026-12-31.

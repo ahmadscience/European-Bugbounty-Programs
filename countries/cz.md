@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Czechia: 10 bug bounties, 6 disclosure policies and 16 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Czechia: 10 bug bounties, 9 disclosure policies and 16 security contacts, each with a link to its source.
 
-**33 named entries** · 32 active · 0 uncertain · 1 paused
+**37 named entries** · 35 active · 1 uncertain · 1 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (11) · [Disclosure policies](#disclosure-policies) (6) · [Contact only](#contact-only) (16) · [Hall of Fame](#hall-of-fame) (5)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (12) · [Disclosure policies](#disclosure-policies) (9) · [Contact only](#contact-only) (16) · [Hall of Fame](#hall-of-fame) (5)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -28,6 +28,7 @@ Active programs with cash rewards · **10**
 |[Seznam.cz](https://www.seznam.cz)|[Policy](https://www.seznam.cz/.well-known/security-policy.html)<br>[security.txt](https://seznam.cz/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Rewards for high or critical issues. The hall of fame lists rewards paid in CZK.|
 |[Sykora IT](https://www.sykorait.com)|[Bugcrowd](https://bugcrowd.com/engagements/sykora-it-market)|<span title="Money">💰</span>|Atlassian Marketplace app vendor.|
 |[WebGroup Czech Republic](https://www.xvideos.com) - [XVIDEOS](https://www.xvideos.com)|[HackerOne](https://hackerone.com/xvideos)|<span title="Money">💰</span>|Adult video sites. The operator is registered in Prague.<br>[XVIDEOS terms](https://info.xvideos.net/legal/tos)|
+|[MONETA Money Bank](https://www.moneta.cz) <span title="Uncertain status">⚠️</span>|[Policy](https://www.moneta.cz/bug-bounty)|Unspecified|The page asks for reports to bugbounty@moneta.cz and covers the website, internet banking and the Smart Banka app. The bank's site blocks automated reading, so the page was only seen through a web search.|
 |[Volkswagen Group](https://www.volkswagen-group.com) - [Škoda Auto](https://www.skoda-auto.com) <span title="Paused">⏸️</span>|[Intigriti](https://app.intigriti.com/programs/skodaauto/skodaautoprivatebugbountyprogram/detail)|<span title="Money">💰</span>|Run by Škoda Auto for the MyŠkoda app. Intigriti lists it as suspended.|
 
 ## Disclosure policies
@@ -38,10 +39,13 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |---|---|---|---|
 |[CESNET](https://www.cesnet.cz)|[Policy](https://csirt.cesnet.cz/en/vulnerability_report)|-|National research and education network. The security.txt has no Expires field.<br>[security.txt](https://cesnet.cz/.well-known/security.txt)|
 |[CypherOn](https://cypheron.cz)|[Policy](https://cypheron.cz/hlaseni-zranitelnosti)<br>[security.txt](https://cypheron.cz/.well-known/security.txt)|-|The Czech policy specifies coordinated reporting and the company lists its Prague office.|
+|[JetBrains](https://www.jetbrains.com)|[Policy](https://www.jetbrains.com/legal/docs/terms/coordinated-disclosure/)<br>[security.txt](https://jetbrains.com/.well-known/security.txt)|-|There is no formal bug bounty, but the company says it often rewards reports based on severity. It is based in Prague.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/315700YRC3KOX362XM20)|
+|[Kontent.ai](https://kontent.ai)|[Policy](https://kontent.ai/vulnerability-disclosure-policy/)<br>[security.txt](https://kontent.ai/.well-known/security.txt)|-|Reports go to security@kontent.ai. The content management company is based in Brno.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/31570020O5TECISRL094)|
 |[Masaryk University](https://www.muni.cz)|[Policy](https://security.muni.cz/en/responsible_disclosure)<br>[security.txt](https://www.muni.cz/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
 |[Notino](https://www.notino.cz)|[Policy](https://www.notino.com/vulnerability-disclosure/)|<span title="Hall of Fame">🏆</span>|[Notino acknowledgements](https://www.notino.com/acknowledgements/)|
 |[NÚKIB](https://nukib.gov.cz)|[Policy](https://nukib.gov.cz/cs/kontakty/cvd-politika/)|<span title="Hall of Fame">🏆</span>|Covers nukib.gov.cz. The government CERT at NÚKIB is also the national CVD coordinator.|
 |[Raiffeisen Bank International](https://www.rbinternational.com) - [Raiffeisenbank](https://www.rb.cz)|[Policy](https://www.rb.cz/cvd-policy)<br>[security.txt](https://rb.cz/.well-known/security.txt)|-|No financial rewards. High and critical findings get personal recognition.|
+|[Weblate](https://weblate.org)|[Policy](https://docs.weblate.org/en/latest/contributing/issues.html#security)<br>[security.txt](https://weblate.org/.well-known/security.txt)|-|Reports go to security@weblate.org or GitHub. The translation service is run by Weblate s.r.o. in Cvikov.<br>[Weblate about page](https://weblate.org/en/about/)|
 
 ## Contact only
 

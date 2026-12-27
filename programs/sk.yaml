@@ -254,3 +254,14 @@
   source: https://www.indprop.gov.sk/en/contact
   source_name: Industrial Property Office contact page
   comment: The office publishes a cyber security page with reporting information.
+
+- name: Aliter Technologies
+  url: https://www.aliter.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.aliter.com/sk/politika-nahlasovania-bezpecnostnych-zranitelnosti
+  rewards: []
+  source: https://www.aliter.com/sk/kontakty
+  source_name: Aliter contact page
+  comment: Reports go to vulnerability@aliter.com. The defence technology company is based in Bratislava.

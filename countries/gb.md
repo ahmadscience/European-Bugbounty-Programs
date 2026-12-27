@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in the United Kingdom: 40 bug bounties, 61 disclosure policies and 34 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in the United Kingdom: 47 bug bounties, 75 disclosure policies and 36 security contacts, each with a link to its source.
 
-**141 named entries** · 135 active · 3 uncertain · 3 paused
+**166 named entries** · 158 active · 5 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (39) · [Private bug bounties](#private-bug-bounties) (4) · [Disclosure policies](#disclosure-policies) (64) · [Contact only](#contact-only) (34) · [Hall of Fame](#hall-of-fame) (22)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (46) · [Private bug bounties](#private-bug-bounties) (4) · [Disclosure policies](#disclosure-policies) (80) · [Contact only](#contact-only) (36) · [Hall of Fame](#hall-of-fame) (25)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -14,12 +14,13 @@ Read the organization's current terms before testing. Neither this list nor a `s
 
 ## Public bug bounties
 
-Active programs with cash rewards · **37**
+Active programs with cash rewards · **42**
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
 |[A.S. Watson Group](https://www.aswatson.com) - [Superdrug](https://www.superdrug.com)|[Intigriti](https://www.intigriti.com/programs/aswatson/superdrug/detail)|<span title="Money">💰</span>|-|
 |[A.S. Watson Group](https://www.aswatson.com) - [The Perfume Shop](https://www.theperfumeshop.com)|[Intigriti](https://www.intigriti.com/programs/aswatson/theperfumeshop/detail)|<span title="Money">💰</span>|-|
+|[Ably](https://ably.com)|[Policy](https://ably.com/disclosure)<br>[security.txt](https://ably.com/.well-known/security.txt)|<span title="Money">💰</span>|Rewards from 500 to 3,000 USD. The realtime messaging company is based in London.<br>[Ably terms](https://ably.com/terms)|
 |[AgilePulse](https://agilepulse.co)|[Bugcrowd](https://bugcrowd.com/engagements/agile-pulse)|<span title="Money">💰</span>|Atlassian Marketplace app vendor in Waterlooville. Rewards of up to 1,500 USD on the roster.<br>[Atlassian Marketplace vendor address](https://marketplace.atlassian.com/vendors/1225397)|
 |[Arm](https://www.arm.com)|[Intigriti](https://www.intigriti.com/programs/arm/arm/detail)<br>[security.txt](https://www.arm.com/.well-known/security.txt)|<span title="Money">💰</span>|-|
 |[Automation Consultants](https://www.appfox.io) - [AppFox](https://www.appfox.io)|[Bugcrowd](https://bugcrowd.com/engagements/automationconsultants)|<span title="Money">💰</span>|Atlassian Marketplace apps.|
@@ -34,15 +35,20 @@ Active programs with cash rewards · **37**
 |[Electroneum](https://electroneum.com) - [Legacy blockchain](https://electroneum.com)|[Bugcrowd](https://bugcrowd.com/engagements/legacy-blockchain-mbb-og)|<span title="Money">💰</span>|Covers the old Electroneum blockchain, which is marked end of life. Rewards of up to 12,000 USD on the roster.<br>[Electroneum Smart Chain program](https://bugcrowd.com/engagements/smartchain-mbb-og)|
 |[Entain](https://www.entaingroup.com)|[Bugcrowd](https://bugcrowd.com/engagements/entain-public-mbb-og)|<span title="Money">💰</span>|Covers brands such as Ladbrokes, Coral and partypoker. A separate Bugcrowd engagement covers casino game logic flaws.|
 |[Entain](https://www.entaingroup.com) - [Game logic flaws](https://www.entaingroup.com)|[Bugcrowd](https://bugcrowd.com/engagements/entain-glf-mbb-og)|<span title="Money">💰</span>|A separate program for flaws in casino game logic, with rewards of up to 6,500 USD on the roster.<br>[Entain main program](https://bugcrowd.com/engagements/entain-public-mbb-og)|
+|[Flo Health](https://flo.health)|[Policy](https://flo.health/responsible-vulnerability-disclosure-program)<br>[security.txt](https://flo.health/.well-known/security.txt)|<span title="Money">💰</span>|Rewards are only paid through HackerOne. The contact file gives security@flo.health and expires on 2027-03-18. The app company's British arm is based in London.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/894500FQ02UEOUJCS475)|
 |[Flutter Entertainment](https://www.flutter.com) - Flutter UK and Ireland|[HackerOne](https://hackerone.com/flutteruki)|<span title="Money">💰</span>|Covers UK and Ireland brands such as Betfair, Paddy Power and Sky Betting and Gaming.|
 |[Gearset](https://gearset.com)|[Bugcrowd](https://bugcrowd.com/engagements/gearset-mbb)|<span title="Money">💰</span>|-|
+|[Global](https://global.com)|[Policy](https://global.com/bug-bounty-policy/)|Unspecified|The policy promises rewards but gives no amounts. Reports go to bugbounty@global.com. The radio and outdoor advertising group is based in London.<br>[Global contact page](https://global.com/contact/)|
+|[IRCCloud](https://www.irccloud.com)|[Policy](https://www.irccloud.com/whitehat)|<span title="Money">💰</span>|Rewards start at 50 USD. The chat service is run by a company registered in England.<br>[IRCCloud privacy policy](https://www.irccloud.com/privacy)|
 |[Judge.me](https://judge.me)|[HackerOne](https://hackerone.com/judgeme)|<span title="Money">💰</span> <span title="Swag">👕</span>|The product review app for online shops is run by Judge.me Ltd in London.<br>[Judge.me terms](https://judge.me/terms)|
 |[Kape Technologies](https://www.kape.com) - [CyberGhost](https://www.cyberghostvpn.com)|[YesWeHack](https://yeswehack.com/programs/cyberghost-bug-bounty-program)<br>[security.txt](https://www.cyberghostvpn.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Kape states it is headquartered in London; YesWeHack lists the program country as the Isle of Man.|
 |[Kape Technologies](https://www.kape.com) - [ExpressVPN](https://www.expressvpn.com)|[YesWeHack](https://yeswehack.com/programs/expressvpn-bug-bounty-program)<br>[security.txt](https://www.expressvpn.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Kape states it is headquartered in London; YesWeHack lists the program country as the Isle of Man.|
 |[Kape Technologies](https://www.kape.com) - [Private Internet Access](https://www.privateinternetaccess.com)|[YesWeHack](https://yeswehack.com/programs/private-internet-access-bug-bounty-program)<br>[security.txt](https://www.privateinternetaccess.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Kape states it is headquartered in London; YesWeHack lists the program country as the Isle of Man.|
+|[Marvel](https://marvelapp.com)|[Policy](https://marvelapp.com/security/)|<span title="Money">💰</span>|Cash rewards depend on severity. Reports go to security@marvelapp.com. The design tool is made in London.<br>[Marvel privacy policy](https://marvelapp.com/privacy)|
 |[Moneybox](https://www.moneyboxapp.com)|[YesWeHack](https://yeswehack.com/programs/moneybox-bug-bounty)<br>[security.txt](https://moneyboxapp.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|-|
 |[Monzo](https://monzo.com)|[Intigriti](https://app.intigriti.com/programs/monzobank/monzopublicbugbountyprogram/detail)<br>[security.txt](https://monzo.com/.well-known/security.txt)|<span title="Money">💰</span>|The bank's contact file also publishes its security email and encryption keys.<br>[Intigriti public programme announcement](https://www.intigriti.com/blog/customer-stories/monzo-launches-public-bug-bounty-program-to-strengthen-digital-security)|
 |[Paddle](https://www.paddle.com)|[YesWeHack](https://yeswehack.com/programs/paddle-com-public-bug-bounty-program)<br>[security.txt](https://www.paddle.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|-|
+|[Parity](https://www.parity.io)|[Policy](https://www.parity.io/bug-bounty)|Unspecified|Covers the blockchain software. The page promises rewards; check it for the current amounts. The company is registered in London.<br>[Parity terms](https://www.parity.io/terms)|
 |[PortSwigger](https://portswigger.net)|[HackerOne](https://hackerone.com/portswigger)|<span title="Money">💰</span>|-|
 |[RadBee](https://radbee.com)|[Bugcrowd](https://bugcrowd.com/engagements/radbee)|<span title="Money">💰</span>|Atlassian Marketplace app vendor in Cambridge. Rewards of up to 1,500 USD on the roster.<br>[Atlassian Marketplace vendor address](https://marketplace.atlassian.com/vendors/1216508)|
 |[Rapyd](https://www.rapyd.net)|[Bugcrowd](https://bugcrowd.com/engagements/rapyd)|<span title="Money">💰</span>|-|
@@ -52,6 +58,7 @@ Active programs with cash rewards · **37**
 |[THG](https://www.thg.com)|[Bugcrowd](https://bugcrowd.com/engagements/hutgroup-public)|<span title="Money">💰</span>|Covers brands such as Lookfantastic, Cult Beauty and Myprotein.|
 |[Tiquo](https://www.tiquo.co)|[Policy](https://www.tiquo.co/fi/bug-bounty)|<span title="Money">💰</span>|The programme sets rewards case by case and pays within 30 days of rating a report. Tiquo Ltd runs the venue management software from London.<br>[Tiquo privacy policy](https://www.tiquo.co/fi/legals/privacy-policy)|
 |[Trip.com Group](https://www.trip.com) - [Skyscanner](https://www.skyscanner.net)|[Bugcrowd](https://bugcrowd.com/engagements/skyscanner)<br>[security.txt](https://www.skyscanner.net/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Skyscanner is an Edinburgh-based subsidiary of Trip.com Group.|
+|[TryHackMe](https://tryhackme.com)|[Policy](https://help.tryhackme.com/en/articles/6495946-the-bug-bounty-program)|<span title="Money">💰</span>|Critical reports earn 500 to more than 1,000 USD. The training platform is run by a company registered in England.<br>[TryHackMe privacy policy](https://tryhackme.com/legal/privacy-policy)|
 |[Wise](https://wise.com)|[Bugcrowd](https://bugcrowd.com/engagements/wise)<br>[security.txt](https://wise.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|-|
 |[Yoti](https://www.yoti.com)|[HackerOne](https://hackerone.com/yoti)|<span title="Money">💰</span>|-|
 |[ZOZO](https://corp.zozo.com) - [Lyst](https://www.lyst.com)|[HackerOne](https://hackerone.com/lyst)|<span title="Money">💰</span>|Lyst is a London-based subsidiary of the Japanese ZOZO group since 2025.|
@@ -83,22 +90,31 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[BT Group](https://www.bt.com)|[Policy](https://www.bt.com/about/contact-bt/responsible-disclosure)<br>[security.txt](https://www.openreach.co.uk/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|Covers EE, Plusnet and Openreach. The bt.com security.txt expired in 2025; the Openreach one is current.|
 |[Cabinet Office](https://www.gov.uk/government/organisations/cabinet-office) - [GOV.UK](https://www.gov.uk)|[HackerOne](https://www.gov.uk/help/report-vulnerability)<br>[security.txt](https://www.gov.uk/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|Shared government VDP; covers domains whose security.txt points to it, e.g. DWP, Companies House and HM Land Registry.|
 |[Callsign](https://www.callsign.com)|[HackerOne](https://hackerone.com/callsign)<br>[security.txt](https://www.callsign.com/.well-known/security.txt)|-|-|
+|[Canonical](https://canonical.com) - [Ubuntu](https://ubuntu.com)|[Policy](https://ubuntu.com/security/disclosure-policy)|-|No payments. Reports about Ubuntu go to security@ubuntu.com. The company is based in London.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/2549007OF5P02ZF2RB81)|
 |[Centrica](https://www.centrica.com) - [British Gas](https://www.britishgas.co.uk)|[Policy](https://www.britishgas.co.uk/legal-compliance/responsible-disclosure.html)|-|-|
+|[Centrica](https://www.centrica.com) - [Hive](https://www.hivehome.com)|[Policy](https://www.hivehome.com/security)|-|Covers the Hive smart home products. The company is based in Windsor.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/21380023Y6ICVWEKP561)|
 |[City of York Council](https://www.york.gov.uk)|[Policy](https://www.york.gov.uk/security)<br>[security.txt](https://www.york.gov.uk/.well-known/security.txt)|-|-|
+|[ClamXAV](https://www.clamxav.com)|[Policy](https://clamxav.com/.well-known/vulnerability_disclosure_policy.txt)<br>[security.txt](https://clamxav.com/.well-known/security.txt)|-|No monetary rewards. Reports go to security@clamxav.com. The Mac antivirus is made by Canimaan Software in Edinburgh.<br>[ClamXAV privacy policy](https://www.clamxav.com/privacy-policy/)|
 |[Clarivate](https://clarivate.com)|[HackerOne](https://hackerone.com/clarivate)|-|Clarivate plc is incorporated in Jersey and headquartered in London.|
+|[Claromentis](https://www.claromentis.com)|[Policy](https://www.claromentis.com/responsible-disclosure-policy)|<span title="Hall of Fame">🏆</span>|No money. Reports go to security@claromentis.com. The intranet software company is based in Brighton.<br>[Claromentis contact page](https://www.claromentis.com/contact/)|
 |[Consumer Council for Water](https://www.ccw.org.uk)|[HackerOne](https://www.ccw.org.uk/vulnerability-reporting/)|-|The official reporting policy directs submissions to the organisation's HackerOne form.|
+|[Contensis](https://www.contensis.com)|[Policy](https://www.contensis.com/security)|-|No monetary rewards. Reports go to security@contensis.com. The content management system is made by the British company Zengenti Ltd.|
 |[Coventry Building Society](https://www.coventrybuildingsociety.co.uk) - [The Co-operative Bank](https://www.co-operativebank.co.uk)|[Policy](https://www.co-operativebank.co.uk/help-and-support/fraud-and-security/responsible-security-disclosure/)|-|Also covers the smile brand.|
 |[Darktrace](https://www.darktrace.com)|[Policy](https://www.darktrace.com/legal/vulnerability-disclosure-policy)|-|-|
 |[Department of Finance Northern Ireland](https://www.finance-ni.gov.uk)|[HackerOne](https://www.finance-ni.gov.uk/articles/vulnerability-disclosure)<br>[security.txt](https://www.nidirect.gov.uk/.well-known/security.txt)|-|Covers nidirect.|
 |[Driver and Vehicle Standards Agency](https://www.gov.uk/government/organisations/driver-and-vehicle-standards-agency)|[HackerOne](https://www.gov.uk/guidance/report-a-vulnerability-on-a-dvsa-system)|-|The security.txt on dvsa.gov.uk expired in 2024; the policy page is current.|
+|[Element](https://element.io)|[Policy](https://element.io/en/security/security-disclosure-policy)|<span title="Hall of Fame">🏆</span>|No bug bounty. Reports go to security@element.io. The messaging company is based in the United Kingdom. Its contact file expired in 2025.<br>[Element privacy policy](https://element.io/en/legal/privacy)|
 |[Evri](https://www.evri.com)|[Policy](https://www.evri.com/responsible-disclosure-policy)|<span title="Hall of Fame">🏆</span>|No paid bounty; a token of appreciation may be offered at its discretion.|
 |[Gymshark](https://www.gymshark.com)|[HackerOne](https://hackerone.com/gymshark)|-|-|
 |[Hack The Box](https://www.hackthebox.com)|[HackerOne](https://hackerone.com/hack_the_box)<br>[security.txt](https://www.hackthebox.com/.well-known/security.txt)|-|-|
+|[incident.io](https://incident.io)|[Policy](https://incident.io/legal/vulnerability-disclosure)<br>[security.txt](https://incident.io/.well-known/security.txt)|-|No monetary rewards. Reports go to security@incident.io. The company is based in London.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/64887X0VMLA3868JE393)|
 |[John Lewis Partnership](https://www.johnlewispartnership.co.uk)|[Policy](https://hackerone.com/john_lewis)|-|Policy listed in the HackerOne directory; reports go by email.|
 |[Kape Technologies](https://www.kape.com)|[Policy](https://www.kape.com/vulnerability-disclosure-program/)<br>[security.txt](https://www.kape.com/.well-known/security.txt)|-|-|
 |[KORDU](https://changelog.gg) - [Changelog.gg](https://changelog.gg)|[Policy](https://changelog.gg/security)<br>[security.txt](https://changelog.gg/.well-known/security.txt)|-|The contact file gives security@kordu.gg and expires on 2027-06-24. KORDU LTD in London publishes a disclosure policy with safe harbour. It promises neither payment nor credit.<br>[Changelog.gg terms of service](https://changelog.gg/terms-of-service)|
 |[Kroo](https://kroo.com)|[Policy](https://kroo.com/responsible-disclosure)<br>[security.txt](https://kroo.com/.well-known/security.txt)|-|-|
 |[Liverpool Victoria](https://www.lv.com)|[HackerOne](https://hackerone.com/liverpool_victoria)|-|-|
+|[Matrix.org Foundation](https://matrix.org)|[Policy](https://matrix.org/security-disclosure-policy/)|<span title="Hall of Fame">🏆</span>|No bug bounty. Reports go to security@matrix.org. The foundation is registered in the United Kingdom. Its contact file expired in 2024.<br>[Matrix.org Foundation about page](https://matrix.org/foundation/about/)|
+|[Mention Me](https://mention-me.com)|[Policy](https://mention-me.com/vulnerability-disclosure)<br>[security.txt](https://mention-me.com/.well-known/security.txt)|-|No monetary rewards. Reports go to security@mention-me.com. The referral marketing company is registered in the United Kingdom.|
 |[Met Office](https://www.metoffice.gov.uk)|[HackerOne](https://www.metoffice.gov.uk/policies/vulnerability-disclosure-policy)<br>[security.txt](https://www.metoffice.gov.uk/.well-known/security.txt)|-|-|
 |[Mimecast](https://www.mimecast.com)|[Bugcrowd](https://www.mimecast.com/legal/responsible-disclosure/)<br>[security.txt](https://www.mimecast.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|Reports go through a Bugcrowd submission form.|
 |[Ministry of Defence](https://www.gov.uk/government/organisations/ministry-of-defence)|[HackerOne](https://www.gov.uk/guidance/report-a-vulnerability-on-an-mod-system)|-|-|
@@ -122,10 +138,14 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[OVO](https://www.ovoenergy.com)|[Policy](https://www.ovoenergy.com/security)<br>[security.txt](https://www.ovoenergy.com/.well-known/security.txt)|-|-|
 |[Paddle](https://www.paddle.com)|[Policy](https://www.paddle.com/vulnerability-disclosure-policy)<br>[security.txt](https://www.paddle.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
 |[Payhawk](https://payhawk.com)|[Policy](https://payhawk.com/security/disclosure)<br>[security.txt](https://payhawk.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|Payhawk Limited in London offers no paid bounty, but lists qualifying reporters on its acknowledgments page.|
+|[Pitchero](https://www.pitchero.com)|[Policy](https://www.pitchero.com/security-policy)<br>[security.txt](https://pitchero.com/.well-known/security.txt)|-|No formal bug bounty, but serious reports sometimes earn a payment. Reports go to security@pitchero.com. Run by the English company Pitch Hero Ltd.|
+|[Purple](https://www.purple.ai)|[Policy](https://www.purple.ai/en-gb/responsible-disclosure)<br>[security.txt](https://purple.ai/.well-known/security.txt)|-|No paid bug bounty. Reports go to security@purple.ai. The guest wifi company is registered in Chadderton.<br>[Purple legal page](https://www.purple.ai/en-gb/legal)|
 |[QinetiQ](https://www.qinetiq.com)|[HackerOne](https://hackerone.com/qinetiq)|-|-|
 |[Renewly](https://renewly.gg)|[Policy](https://renewly.gg/security/disclosure)<br>[security.txt](https://renewly.gg/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The contact file gives security@renewly.gg and expires on 2027-04-27. Renewly Limited in London publishes a disclosure policy with safe harbour and credit but no payment.<br>[Renewly terms](https://renewly.gg/terms)|
 |[Revolut](https://www.revolut.com)|[Intigriti](https://www.intigriti.com/programs/revolut/revolutvdp/detail)<br>[security.txt](https://www.revolut.com/.well-known/security.txt)|-|-|
 |[Scottish Government](https://www.gov.scot)|[HackerOne](https://www.gov.scot/publications/vulnerability-disclosure-policy/)<br>[security.txt](https://www.gov.scot/.well-known/security.txt)|-|-|
+|[SenseOn](https://www.senseon.io)|[Policy](https://www.senseon.io/responsible-disclosure-policy)<br>[security.txt](https://senseon.io/.well-known/security.txt)|-|No formal bug bounty, but strong reports may be rewarded. The security company is based in London.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/984500AVC9CC67438367)|
+|[Shell](https://www.shell.com)|[Policy](https://www.shell.com/who-we-are/our-values/shell-global-helpline/responsible-disclosure-policy.html)|-|No rewards. Reports go to cert@shell.com. The energy group is based in London.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/21380068P1DRHMJ8KU70)|
 |[Starling Bank](https://www.starlingbank.com)|[Policy](https://www.starlingbank.com/security/disclosure/)|-|-|
 |[Starling Bank](https://www.starlingbank.com)|[HackerOne](https://hackerone.com/starling_bank)|-|-|
 |[Tesco](https://www.tesco.com)|[HackerOne](https://hackerone.com/tesco)<br>[security.txt](https://www.tesco.com/.well-known/security.txt)|-|-|
@@ -135,9 +155,12 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Travelers](https://www.travelers.com) - [Simply Business](https://www.simplybusiness.co.uk)|[Policy](https://www.simplybusiness.co.uk/disclosure-policy/)|-|The security.txt expired in 2025; the policy page is current.|
 |[TrueLayer](https://truelayer.com)|[Intigriti](https://www.intigriti.com/programs/truelayer/truelayervdp/detail)|-|-|
 |[University of York](https://www.york.ac.uk)|[Policy](https://www.york.ac.uk/it-services/about/policies/vulnerability-disclosure/)<br>[security.txt](https://www.york.ac.uk/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
+|[UNLOQ](https://unloq.io)|[Policy](https://unloq.io/security)|-|The login service is run by a company registered in England and Wales.|
 |[Vodafone Group](https://www.vodafone.com)|[HackerOne](https://hackerone.com/vodafone)|-|-|
 |[Co-op](https://www.coop.co.uk) <span title="Uncertain status">⚠️</span>|[Policy](https://www.coop.co.uk/terms/vulnerability-disclosure)|-|The security.txt expired in September 2026 and the policy page blocks automated access.|
+|[GSMA](https://www.gsma.com) <span title="Uncertain status">⚠️</span>|[Policy](https://www.gsma.com/solutions-and-impact/technologies/security/gsma-coordinated-vulnerability-disclosure-programme/)|-|The mobile industry body's program covers flaws that affect many operators or device makers. It gives security@gsma.com and pays no rewards. The site blocks automated reading, so the page was only seen through a web search.|
 |[Harrods](https://www.harrods.com) <span title="Paused">⏸️</span>|[Intigriti](https://www.intigriti.com/programs/harrods/harrodsvdp/detail)|-|No rewards. The department store is in London. Intigriti showed the program as suspended on 2026-12-27.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/5493008RA4OOIBGMKJ06)|
+|[Jisc](https://www.jisc.ac.uk) <span title="Uncertain status">⚠️</span>|[Policy](https://www.jisc.ac.uk/contact/vulnerability-disclosure-policy)|-|The policy of the UK education network gives vulnerability@jisc.ac.uk. The site blocks automated reading, so the page was only seen through a web search.|
 |[Zoopla](https://www.zoopla.co.uk) <span title="Uncertain status">⚠️</span>|[Policy](https://www.zoopla.co.uk/vulnerability-disclosure/)|-|The security.txt expired in February 2026 and the policy page blocks automated access.|
 
 ## Contact only
@@ -165,10 +188,12 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Lancaster University](https://www.lancaster.ac.uk)|[security.txt](https://www.lancaster.ac.uk/.well-known/security.txt)|-|
 |[Lloyd's of London](https://www.lloyds.com)|[security.txt](https://www.lloyds.com/.well-known/security.txt)|-|
 |[Manchester Airports Group](https://www.magairports.com)|[security.txt](https://www.manchesterairport.co.uk/.well-known/security.txt)|Also published on stansted.co.uk.|
+|[MotorSport Vision](https://www.msv.com)|[Contact](https://www.msv.com/privacy-policy)|The privacy policy gives vulnerability@msv.com for security problems. The race circuit owner is based at Brands Hatch.<br>[MotorSport Vision contact page](https://www.msv.com/contact)|
 |[NHS England](https://www.england.nhs.uk)|[security.txt](https://www.nhs.uk/.well-known/security.txt)|The nhs.uk security.txt points to a HackerOne submission form.|
 |[Nikkei](https://www.nikkei.co.jp) - [Financial Times](https://www.ft.com)|[security.txt](https://www.ft.com/.well-known/security.txt)|The security.txt also links a vulnerability report page that blocks automated access.|
 |[Quantexa](https://www.quantexa.com)|[security.txt](https://www.quantexa.com/.well-known/security.txt)|-|
 |[Raspberry Pi](https://www.raspberrypi.com)|[security.txt](https://www.raspberrypi.com/.well-known/security.txt)|The security.txt also links a security page with acknowledgements.|
+|[Redgate](https://www.red-gate.com)|[Contact](https://www.red-gate.com/trust/privacy-notice/)|The privacy notice has a section on reporting security issues that gives security@red-gate.com. The database tools company is based in Cambridge.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/213800XRXWC8783DCA24)|
 |[Sage](https://www.sage.com)|[security.txt](https://www.sage.com/.well-known/security.txt)|-|
 |[Schroders](https://www.schroders.com)|[security.txt](https://www.schroders.com/.well-known/security.txt)|-|
 |[SecureFlag](https://www.secureflag.com)|[security.txt](https://www.secureflag.com/.well-known/security.txt)|-|
@@ -189,11 +214,14 @@ These programs may credit researchers publicly. Terms vary.
 - [BT Group](https://www.bt.com/about/contact-bt/responsible-disclosure)
 - [Cabinet Office / GOV.UK](https://www.gov.uk/help/report-vulnerability)
 - [Childcare.co.uk](https://www.childcare.co.uk/responsible-disclosure-policy)
+- [Claromentis](https://www.claromentis.com/responsible-disclosure-policy)
 - [Cloudsmith](https://docs.cloudsmith.com/resources/bug-bounty-program)
+- [Element](https://element.io/en/security/security-disclosure-policy)
 - [Evri](https://www.evri.com/responsible-disclosure-policy)
 - [Kape Technologies / CyberGhost](https://yeswehack.com/programs/cyberghost-bug-bounty-program)
 - [Kape Technologies / ExpressVPN](https://yeswehack.com/programs/expressvpn-bug-bounty-program)
 - [Kape Technologies / Private Internet Access](https://yeswehack.com/programs/private-internet-access-bug-bounty-program)
+- [Matrix.org Foundation](https://matrix.org/security-disclosure-policy/)
 - [Mimecast](https://www.mimecast.com/legal/responsible-disclosure/)
 - [Ministry of Justice](https://mojdigital.blog.gov.uk/vulnerability-disclosure-policy/)
 - [Moneybox](https://yeswehack.com/programs/moneybox-bug-bounty)

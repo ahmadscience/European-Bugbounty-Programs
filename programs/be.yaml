@@ -801,3 +801,48 @@
   source: https://maki.gg/contact
   source_name: Maki contact page
   comment: The contact file gives a contact page and expires on 2099-12-31. Quare CommV in Gentbrugge runs the Discord bot.
+
+- name: Oh Dear
+  url: https://ohdear.app
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://ohdear.app/security
+  rewards: []
+  security_txt: https://ohdear.app/.well-known/security.txt
+  source: https://ohdear.app/terms
+  source_name: Oh Dear terms
+  comment: Reports go to security@ohdear.app. The website monitoring service is run by Immutable VOF in Berlaar. Its contact file expires on 2027-01-18.
+
+- name: Salesflare
+  url: https://salesflare.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://salesflare.com/vdp
+  rewards: [money]
+  source: https://salesflare.com/terms
+  source_name: Salesflare terms
+  comment: Bounties are usually between 20 and 80 USD. The CRM company is based in Antwerp.
+
+- name: iBanFirst
+  url: https://ibanfirst.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://ibanfirst.com/security-policy.html
+  rewards: []
+  security_txt: https://ibanfirst.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/549300CGF6CED54T4Y96
+  source_name: LEI register record
+  comment: No bounties. The payment company is based in Brussels.
+
+- name: Barco
+  url: https://www.barco.com
+  platform: none
+  visibility: public
+  type: rdp
+  status: unknown
+  program_url: https://www.barco.com/en/about/trust-center/responsible-disclosure
+  rewards: []
+  comment: Barco's policy names a product security team and says it does not usually pay. The site blocks automated reading, so the page was only seen through a web search.

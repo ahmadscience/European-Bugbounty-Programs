@@ -279,3 +279,15 @@
   source: https://marketplace.atlassian.com/vendors/866502
   source_name: Atlassian Marketplace vendor address
   comment: Atlassian Marketplace app vendor in Jurmala. Rewards of up to 3,000 USD on the roster.
+
+- name: MikroTik
+  url: https://mikrotik.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://mikrotik.com/supportsec
+  rewards: []
+  security_txt: https://mikrotik.com/.well-known/security.txt
+  source: https://mikrotik.com/aboutus
+  source_name: MikroTik about page
+  comment: Reports go to security@mikrotik.com. The router maker is based in Riga.

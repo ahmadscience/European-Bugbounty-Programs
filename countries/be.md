@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Belgium: 28 bug bounties, 26 disclosure policies and 4 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Belgium: 29 bug bounties, 28 disclosure policies and 4 security contacts, each with a link to its source.
 
-**83 named entries** · 58 active · 8 uncertain · 17 paused
+**87 named entries** · 61 active · 9 uncertain · 17 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (37) · [Private bug bounties](#private-bug-bounties) (5) · [Disclosure policies](#disclosure-policies) (36) · [Contact only](#contact-only) (5) · [Hall of Fame](#hall-of-fame) (3)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (38) · [Private bug bounties](#private-bug-bounties) (5) · [Disclosure policies](#disclosure-policies) (39) · [Contact only](#contact-only) (5) · [Hall of Fame](#hall-of-fame) (3)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -14,7 +14,7 @@ Read the organization's current terms before testing. Neither this list nor a `s
 
 ## Public bug bounties
 
-Active programs with cash rewards · **24**
+Active programs with cash rewards · **25**
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
@@ -40,6 +40,7 @@ Active programs with cash rewards · **24**
 |[Mobile Vikings](https://mobilevikings.be)|[Intigriti](https://www.intigriti.com/programs/mv/mobilevikings/detail)<br>[security.txt](https://mobilevikings.be/.well-known/security.txt)|<span title="Money">💰</span>|-|
 |[Nexuzhealth](https://www.nexuzhealth.com) - Web PACS|[Intigriti](https://www.intigriti.com/programs/uz%20leuven/nexuzhealthwebpacs/detail)|<span title="Money">💰</span>|Run under the UZ Leuven account on Intigriti.|
 |[Port of Antwerp-Bruges](https://www.portofantwerpbruges.com)|[Intigriti](https://www.intigriti.com/programs/portofantwerp/portofantwerp/detail)<br>[security.txt](https://portofantwerpbruges.com/.well-known/security.txt)|<span title="Money">💰</span>|-|
+|[Salesflare](https://salesflare.com)|[Policy](https://salesflare.com/vdp)|<span title="Money">💰</span>|Bounties are usually between 20 and 80 USD. The CRM company is based in Antwerp.<br>[Salesflare terms](https://salesflare.com/terms)|
 |[Telenet](https://www.telenet.be)|[Intigriti](https://www.intigriti.com/programs/telenet/telenetgroup/detail)|<span title="Money">💰</span>|Covers Telenet, BASE, Wyre and Tadaam. Policy PDF on telenet.be.|
 |[Torfs](https://www.torfs.be)|[Intigriti](https://www.intigriti.com/programs/torfs/torfs/detail)|<span title="Money">💰</span>|-|
 |[UZ Leuven](https://www.uzleuven.be) - [eHealth Hub VZN KUL](https://www.vznkul.be)|[Intigriti](https://www.intigriti.com/programs/uz%20leuven/ehealthhub%26meta-hubvznkul/detail)|<span title="Money">💰</span>|-|
@@ -86,9 +87,11 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[EURid](https://eurid.eu)|[Policy](https://eurid.eu/en/eurid-responsible-disclosure-policy/)|-|Direct disclosure channel separate from EURid's Intigriti bounty.|
 |[Guardsquare](https://www.guardsquare.com)|[Policy](https://www.guardsquare.com/disclosure-policy)<br>[security.txt](https://www.guardsquare.com/.well-known/security.txt)|-|-|
 |[House of HR](https://houseofhr.com)|[Intigriti](https://www.intigriti.com/programs/houseofhr/houseofhrvulnerabilitydisclosureprogram/detail)|-|-|
+|[iBanFirst](https://ibanfirst.com)|[Policy](https://ibanfirst.com/security-policy.html)<br>[security.txt](https://ibanfirst.com/.well-known/security.txt)|-|No bounties. The payment company is based in Brussels.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/549300CGF6CED54T4Y96)|
 |[KU Leuven](https://www.kuleuven.be)|[Intigriti](https://www.intigriti.com/programs/kuleuven/kuleuvenrdp/detail)|-|Policy page: admin.kuleuven.be/icts/english/responsible-disclosure. A bounty may be paid in exceptional cases.|
 |[Nexuzhealth](https://www.nexuzhealth.com)|[Intigriti](https://www.intigriti.com/programs/nexuzhealth/nexuzhealthvdp/detail)|-|-|
 |[Odoo](https://www.odoo.com)|[Policy](https://www.odoo.com/security-report)|<span title="Hall of Fame">🏆</span>|-|
+|[Oh Dear](https://ohdear.app)|[Policy](https://ohdear.app/security)<br>[security.txt](https://ohdear.app/.well-known/security.txt)|-|Reports go to security@ohdear.app. The website monitoring service is run by Immutable VOF in Berlaar. Its contact file expires on 2027-01-18.<br>[Oh Dear terms](https://ohdear.app/terms)|
 |[Port of Antwerp-Bruges](https://www.portofantwerpbruges.com) - [NxtPort](https://www.nxtport.com)|[Intigriti](https://www.intigriti.com/programs/portofantwerp/nxtportvdp/detail)<br>[security.txt](https://portofantwerpbruges.com/.well-known/security.txt)|-|-|
 |[Pretera](https://www.pretera.com)|[Policy](https://www.pretera.com/vulnerability-disclosure/)|-|[Operator and registered address](https://www.pretera.com/terms-and-conditions/)|
 |[Recruit Holdings](https://recruit-holdings.com) - [RGF Staffing Belgium](https://www.startpeople.be)|[Intigriti](https://www.intigriti.com/programs/rgfstaffing/rgfbe-vdp/detail)|-|Belgian staffing subsidiary running its own VDP, covering Start People, Unique and other brands.|
@@ -101,6 +104,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[VRT](https://www.vrt.be)|[Policy](https://www.vrtinternational.com/responsible-disclosure)|<span title="Hall of Fame">🏆</span>|-|
 |[Water-link](https://www.water-link.be)|[Intigriti](https://www.intigriti.com/programs/waterlink/water-linkvdp/detail)|-|-|
 |[9altitudes](https://9altitudes.com) <span title="Paused">⏸️</span>|[Intigriti](https://www.intigriti.com/programs/ninealtitudes/VDP/detail)|-|Intigriti lists the program as suspended.|
+|[Barco](https://www.barco.com) <span title="Uncertain status">⚠️</span>|[Policy](https://www.barco.com/en/about/trust-center/responsible-disclosure)|-|Barco's policy names a product security team and says it does not usually pay. The site blocks automated reading, so the page was only seen through a web search.|
 |[Centre for Cybersecurity Belgium](https://ccb.belgium.be) <span title="Uncertain status">⚠️</span>|[Policy](https://ccb.belgium.be/regulation/cvdp)|-|National reporting channel under the 2023 Belgian ethical hacking framework. The site blocked automated checks.|
 |[CM](https://www.cm.be) <span title="Uncertain status">⚠️</span>|[Policy](https://www.cm.be/en/secure-online/responsible-disclosure-program)|-|Christian health insurance fund. The page blocked automated checks.|
 |[Cyber Security Coalition](https://www.cybersecuritycoalition.be) <span title="Paused">⏸️</span>|[Intigriti](https://www.intigriti.com/programs/cybersecuritycoalition/cybersecuritycoalition/detail)|-|Covers cybersecuritycoalition.be and safeonweb.be. Intigriti showed the program as suspended on 2026-12-27.|
