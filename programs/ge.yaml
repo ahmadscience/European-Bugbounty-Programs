@@ -82,7 +82,8 @@
   rewards: []
   source: https://verify.ge/en/terms
   source_name: Verify.ge terms
-  comment: The security page accepts vulnerability reports.
+  status: unknown
+  comment: The security page accepted vulnerability reports. The whole site, including that page, returned HTTP 404 on 2026-12-27.
 
 - name: Wox Studio
   url: https://wox.ge

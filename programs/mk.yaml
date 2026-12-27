@@ -101,3 +101,106 @@
   source: https://rezerv.mk/en/terms
   source_name: Rezerv terms
   comment: The security page asks readers to report issues to contact@processin.mk. It identifies PROCES IN DOOEL in Skopje.
+
+- name: Pension and Disability Insurance Fund
+  url: https://www.piom.com.mk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.piom.com.mk/.well-known/security.txt
+  source: https://www.piom.com.mk/za-fondot/politika-na-privatnost/
+  source_name: Fund privacy policy
+  comment: The contact file gives info@piom.com.mk and expires on 2027-11-27. The state fund is based in Skopje, and the file says the address takes security flaws of the website.
+
+- name: Credissimo
+  url: https://credissimo.mk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://credissimo.mk/.well-known/security.txt
+  source: https://credissimo.mk/mk/about
+  source_name: Credissimo about page
+  comment: The contact file gives security@credissimo.mk and expires on 2027-07-14. The registered lender is based in Skopje.
+
+- name: Bestfood TI
+  url: https://ti.com.mk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ti.com.mk/.well-known/security.txt
+  source: https://ti.com.mk/privacy.html
+  source_name: Bestfood TI privacy page
+  comment: The contact file gives info@ti.com.mk and expires on 2027-12-01. The registered company is based in Radoviš.
+
+- name: Global Media Group
+  url: https://gmg.mk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://gmg.mk/.well-known/security.txt
+  source: https://gmg.mk/mk
+  source_name: Global Media Group site
+  comment: The contact file gives info@gmg.mk and expires on 2027-12-14. The registered company in Skopje organizes trade fairs.
+
+- name: MyTrip
+  url: https://www.mytrip.mk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.mytrip.mk/.well-known/security.txt
+  source: https://www.mytrip.mk/privacy-policy
+  source_name: MyTrip privacy policy
+  comment: The contact file gives info@mytrip.mk and expires on 2027-05-31. The registered travel agency is based in Bitola.
+
+- name: Zero Science Lab
+  url: https://www.zeroscience.mk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.zeroscience.mk/.well-known/security.txt
+  source: https://www.zeroscience.mk/
+  source_name: Zero Science Lab site
+  comment: The contact file gives lab@zeroscience.mk and expires on 2027-12-24. The security research lab was founded in Kumanovo. Its disclosure policy covers only its own advisories.
+
+- name: Civil Aviation Agency
+  url: https://drone.gov.mk
+  unit: UAS
+  unit_url: https://drone.gov.mk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://drone.gov.mk/.well-known/security.txt
+  source: https://drone.gov.mk/
+  source_name: UAS portal
+  comment: The contact file gives admin@drone.gov.mk and expires on 2027-03-09. The North Macedonian agency runs the drone registration portal. The policy page named in the file returned HTTP 404.
+
+- name: SIGMA-SB Business Solutions
+  url: https://earhiva.mk
+  unit: eArhiva
+  unit_url: https://earhiva.mk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://earhiva.mk/.well-known/security.txt
+  source: https://earhiva.mk/privacy-policy/
+  source_name: eArhiva privacy policy
+  comment: The contact file gives support@earhiva.mk and expires on 2027-08-08. The registered company in Skopje runs the document archive service.
+
+- name: MakeDox
+  url: https://makedox.mk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://makedox.mk/.well-known/security.txt
+  source: https://makedox.mk/mk/about
+  source_name: MakeDox about page
+  comment: The contact file gives info@makedox.mk and expires on 2027-08-01. The documentary film festival is based in Skopje.

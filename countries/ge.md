@@ -2,9 +2,9 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Georgia: 9 disclosure policies and 4 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Georgia: 8 disclosure policies and 4 security contacts, each with a link to its source.
 
-**14 named entries** · 13 active · 1 uncertain · 0 paused
+**14 named entries** · 12 active · 2 uncertain · 0 paused
 
 **Jump to:** [Disclosure policies](#disclosure-policies) (10) · [Contact only](#contact-only) (4) · [Hall of Fame](#hall-of-fame) (1)
 
@@ -24,10 +24,10 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[PayProbe](https://www.payprobe.io)|[Policy](https://www.payprobe.io/security)<br>[security.txt](https://payprobe.io/.well-known/security.txt)|-|The company identifies Tbilisi as its headquarters.|
 |[ProAuto](https://proauto.ge)|[Policy](https://proauto.ge/en/security)|-|The security policy identifies the Tbilisi address and publishes an email reporting route.|
 |[TBC Insurance](https://tbcinsurance.ge)|[Policy](https://tbcinsurance.ge/static/file/202412185307-responsible-disclosure-policy.pdf#page=1)|-|-|
-|[Verify.ge](https://verify.ge)|[Policy](https://verify.ge/en/security)|-|The security page accepts vulnerability reports.<br>[Verify.ge terms](https://verify.ge/en/terms)|
 |[Wox Studio](https://wox.ge)|[Policy](https://wox.ge/en/security)<br>[security.txt](https://wox.ge/.well-known/security.txt)|-|The policy identifies Wox Studio LLC and accepts reports. The contact file expires on 2027-08-01.|
 |[ZeroLink Studio](https://www.zerolink.ge)|[Policy](https://www.zerolink.ge/security)|-|The security page accepts vulnerability reports.<br>[ZeroLink Studio terms](https://www.zerolink.ge/terms)|
 |[Diallo](https://diallo.ge) <span title="Uncertain status">⚠️</span>|[Policy](https://diallo.ge/en/legal/security)|-|The security section accepts reports at envmotion@gmail.com and names Individual Entrepreneur Aleksandra Ilina in Georgia. Direct automated requests time out, while the page loads in a browser.<br>[Diallo legal terms](https://diallo.ge/en/legal/terms)|
+|[Verify.ge](https://verify.ge) <span title="Uncertain status">⚠️</span>|[Policy](https://verify.ge/en/security)|-|The security page accepted vulnerability reports. The whole site, including that page, returned HTTP 404 on 2026-12-27.<br>[Verify.ge terms](https://verify.ge/en/terms)|
 
 ## Contact only
 

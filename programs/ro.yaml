@@ -216,3 +216,16 @@
   source_name: Romgaz contacts and operator
   rewards: []
   comment: The contact file publishes cert@romgaz.ro. The contacts identify SNGN Romgaz SA in Mediaș.
+
+- name: SND Team
+  url: https://carinfo.ro
+  unit: CarInfo
+  unit_url: https://carinfo.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://carinfo.ro/.well-known/security.txt
+  source: https://carinfo.ro/confidentialitate
+  source_name: CarInfo privacy policy
+  comment: The contact file gives contact@carinfo.ro and expires on 2027-12-01. The registered company near Sibiu runs the vehicle check service and its Moldovan site.

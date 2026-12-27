@@ -1013,3 +1013,17 @@
   source: https://studs.gg/terms-of-service
   source_name: Studs terms of service
   comment: The contact file gives security@paralov.com and expires on 2027-01-01. Paralov AS runs Studs, the game maker. Its policy offers safe harbour and optional credit.
+
+- name: Eirskrift
+  url: https://skrift.md
+  unit: Skrift
+  unit_url: https://skrift.md
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://skrift.md/security
+  rewards: []
+  security_txt: https://skrift.md/.well-known/security.txt
+  source: https://skrift.md/
+  source_name: Skrift site
+  comment: The security page explains how to report and promises an answer when the flaw is fixed. The Norwegian company makes the medical notes service.

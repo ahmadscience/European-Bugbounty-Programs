@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Norway: 21 bug bounties, 55 disclosure policies and 13 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Norway: 21 bug bounties, 56 disclosure policies and 13 security contacts, each with a link to its source.
 
-**102 named entries** · 89 active · 12 uncertain · 1 paused
+**103 named entries** · 90 active · 12 uncertain · 1 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (9) · [Private bug bounties](#private-bug-bounties) (13) · [Disclosure policies](#disclosure-policies) (62) · [Contact only](#contact-only) (18) · [Hall of Fame](#hall-of-fame) (23)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (9) · [Private bug bounties](#private-bug-bounties) (13) · [Disclosure policies](#disclosure-policies) (63) · [Contact only](#contact-only) (18) · [Hall of Fame](#hall-of-fame) (23)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -61,6 +61,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[AutoStore](https://www.autostoresystem.com)|[Policy](https://www.autostoresystem.com/legal/vulnerability-disclosure-policy-responsible-research-guidelines)|-|No bounty. Public credit is discretionary.|
 |[Clevo](https://clevo.no)|[Policy](https://clevo.no/ansvarlig-varsling)|-|Public credit available on request.|
 |[Cognite](https://www.cognite.com)|[Policy](https://docs.cognite.com/cdf/trust/vulnerability-disclosure-policy)<br>[security.txt](https://www.cognite.com/.well-known/security.txt)|-|-|
+|[Eirskrift](https://skrift.md) - [Skrift](https://skrift.md)|[Policy](https://skrift.md/security)<br>[security.txt](https://skrift.md/.well-known/security.txt)|-|The security page explains how to report and promises an answer when the flaw is fixed. The Norwegian company makes the medical notes service.<br>[Skrift site](https://skrift.md/)|
 |[Equinor](https://www.equinor.com)|[Policy](https://www.equinor.com/about-us/csirt)|-|-|
 |[Euronext Securities Oslo](https://www.euronext.com)|[Policy](https://www.euronext.com/en/post-trade/euronext-securities/oslo/about-us/vulnerability-reporting)|-|Formerly Verdipapirsentralen, abbreviated VPS.|
 |[Finago](https://finago.no)|[Policy](https://finago.no/trust-center/sikkerhet)|-|See the vulnerability reporting section.|
