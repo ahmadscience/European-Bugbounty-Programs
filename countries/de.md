@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Germany: 36 bug bounties, 55 disclosure policies and 41 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Germany: 36 bug bounties, 56 disclosure policies and 42 security contacts, each with a link to its source.
 
-**138 named entries** · 132 active · 3 uncertain · 3 paused
+**140 named entries** · 134 active · 3 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (33) · [Private bug bounties](#private-bug-bounties) (6) · [Disclosure policies](#disclosure-policies) (57) · [Contact only](#contact-only) (42) · [Hall of Fame](#hall-of-fame) (17)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (33) · [Private bug bounties](#private-bug-bounties) (6) · [Disclosure policies](#disclosure-policies) (58) · [Contact only](#contact-only) (43) · [Hall of Fame](#hall-of-fame) (17)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -106,6 +106,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Infineon Technologies](https://www.infineon.com)|[Policy](https://www.infineon.com/quality/security/psirt)<br>[security.txt](https://www.infineon.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|Public recognition is opt-in for validated reports about internet-facing IT systems.<br>[Infineon Security Wall of Fame](https://www.infineon.com/about/company/cybersecurity/wall-of-fame)|
 |[IONOS](https://www.ionos.com)|[Policy](https://www.ionos.com/it-security)|-|Reports go to security@ionos.com. The web host is based in Montabaur. Its contact file expired in February 2026.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/54930038KPLOYRDHV375)|
 |[KDE](https://kde.org)|[Policy](https://kde.org/info/security/)<br>[security.txt](https://kde.org/.well-known/security.txt)|-|No bug bounty. Reports go to security@kde.org. The association behind the free desktop software is registered in Germany.<br>[KDE e.V. contact page](https://ev.kde.org/contact/)|
+|[Keenetic](https://keenetic.com)|[Policy](https://keenetic.com/en/security)<br>[security.txt](https://keenetic.com/.well-known/security.txt)|-|The router maker in Offenbach takes vulnerability reports by form and at security@keenetic.com, with safe harbor. Its bug bounty is paused while it moves to a private Bugcrowd program.<br>[Keenetic legal information](https://keenetic.com/en/legal)|
 |[Kirby](https://getkirby.com)|[Policy](https://getkirby.com/security)<br>[security.txt](https://getkirby.com/.well-known/security.txt)|-|Reports go to security@getkirby.com. The content management system is made by Content Folder GmbH & Co. KG.<br>[Kirby contact page](https://getkirby.com/contact)|
 |[Mercedes-Benz](https://www.mercedes-benz.com)|[Policy](https://www.mercedes-benz.com/en/whitehat/)<br>[security.txt](https://mercedes-benz.com/.well-known/security.txt)|-|The vulnerability reporting programme covers Mercedes-Benz products and services; no reward is listed.|
 |[n8n](https://n8n.io)|[Policy](https://n8n.io/report-a-vulnerability/)<br>[security.txt](https://n8n.io/.well-known/security.txt)|-|The workflow automation company is registered in Berlin.<br>[n8n imprint](https://n8n.io/imprint/)|
@@ -154,6 +155,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Goethe University Frankfurt](https://www.uni-frankfurt.de)|[security.txt](https://uni-frankfurt.de/.well-known/security.txt)|-|
 |[Golem](https://www.golem.de)|[security.txt](https://www.golem.de/.well-known/security.txt)|The contact file gives security@golem.de.|
 |[Hetzner](https://www.hetzner.com)|[security.txt](https://www.hetzner.com/.well-known/security.txt)|The contact file gives security@hetzner.com.|
+|[HProxy](https://hproxy.com)|[Contact](https://hproxy.com/contact)<br>[security.txt](https://hproxy.com/.well-known/security.txt)|The contact page asks for vulnerability reports at security@hproxy.com. The German company Obsidian UG runs the proxy service.<br>[HProxy about page](https://hproxy.com/about)|
 |[Humboldt-Universität zu Berlin](https://www.hu-berlin.de)|[security.txt](https://www.hu-berlin.de/.well-known/security.txt)|The contact file gives vulnerability@hu-berlin.de; the policy page blocks automated checks.|
 |[Johannes Gutenberg University Mainz](https://www.uni-mainz.de)|[security.txt](https://www.uni-mainz.de/.well-known/security.txt)|-|
 |[Karlsruhe Institute of Technology](https://www.kit.edu)|[security.txt](https://www.kit.edu/.well-known/security.txt)|-|

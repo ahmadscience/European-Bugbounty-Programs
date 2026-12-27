@@ -1442,3 +1442,27 @@
   source: https://www.audi.com/en/legal/cyber-security-audi-vulnerability-reporting-policy.html
   source_name: Audi reporting policy
   comment: Audi takes reports about its cars, websites and apps at vulnerability@audi.de, in German or English.
+
+- name: HProxy
+  url: https://hproxy.com
+  platform: none
+  visibility: public
+  type: contact-only
+  program_url: https://hproxy.com/contact
+  rewards: []
+  security_txt: https://hproxy.com/.well-known/security.txt
+  source: https://hproxy.com/about
+  source_name: HProxy about page
+  comment: The contact page asks for vulnerability reports at security@hproxy.com. The German company Obsidian UG runs the proxy service.
+
+- name: Keenetic
+  url: https://keenetic.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://keenetic.com/en/security
+  rewards: []
+  security_txt: https://keenetic.com/.well-known/security.txt
+  source: https://keenetic.com/en/legal
+  source_name: Keenetic legal information
+  comment: The router maker in Offenbach takes vulnerability reports by form and at security@keenetic.com, with safe harbor. Its bug bounty is paused while it moves to a private Bugcrowd program.

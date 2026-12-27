@@ -205,3 +205,139 @@
   source: https://marketplace.atlassian.com/vendors/1223296
   source_name: Atlassian Marketplace vendor address
   comment: Atlassian Marketplace app vendor in Sofia. Rewards of up to 1,500 USD on the roster.
+
+- name: Away.bg
+  url: https://away.bg
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://away.bg/.well-known/security.txt
+  source: https://away.bg/privacy
+  source_name: Away.bg privacy policy
+  comment: The contact file of the Burgas tour operator gives security@away.bg.
+
+- name: Blueberry Software
+  url: https://blueberry.bg
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://blueberry.bg/security/vulnerability-disclosure-policy/
+  rewards: [hall-of-fame]
+  security_txt: https://blueberry.bg/.well-known/security.txt
+  source: https://blueberry.bg
+  source_name: Blueberry website
+  comment: The coordinated disclosure policy covers the Volts gateway, cloud services and mobile apps. The Sofia company confirms reports within 2 business days and publishes advisories.
+
+- name: Connectix
+  url: https://connectix.bg
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://connectix.bg/en/security
+  rewards: []
+  source: https://connectix.bg/en/terms
+  source_name: Connectix terms
+  comment: The security page has a responsible disclosure section that takes reports at office@connectix.bg. The messaging and parcel tracking company is based in Varna.
+
+- name: Credissimo
+  url: https://credissimo.bg
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://credissimo.bg/.well-known/security.txt
+  source: https://credissimo.bg/contacts
+  source_name: Credissimo contact page
+  comment: The contact file of the Sofia lender gives security@credissimo.bg.
+
+- name: eFellows
+  url: https://efellows.bg
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://efellows.bg/trust
+  rewards: []
+  security_txt: https://efellows.bg/.well-known/security.txt
+  source: https://efellows.bg
+  source_name: eFellows website
+  comment: The trust center asks researchers to report vulnerabilities to security@efellows.bg. The Sofia company sells managed IT and security services.
+
+- name: EuroVDC
+  url: https://www.eurovdc.eu
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.eurovdc.eu/.well-known/security.txt
+  source: https://www.eurovdc.eu/en
+  source_name: EuroVDC website
+  comment: The contact file of the Sofia hosting company gives security@eurovdc.eu.
+
+- name: Helpdesk Bulgaria
+  url: https://helpdesk.bg
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://helpdesk.bg/.well-known/security.txt
+  source: https://helpdesk.bg/kontakti
+  source_name: Helpdesk Bulgaria contact page
+  comment: The contact file of the IT support company gives security@helpdesk.bg.
+
+- name: Industrial Software
+  url: https://indsoft.bg
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://indsoft.bg/documents/vulnerability-disclosure.pdf
+  rewards: []
+  security_txt: https://indsoft.bg/.well-known/security.txt
+  source: https://indsoft.bg/documents/vulnerability-disclosure.pdf
+  source_name: Industrial Software disclosure policy
+  comment: The policy covers the Sofia company's industrial controllers and software, offers safe harbor and credits reporters who agree. It aims to answer within 5 working days.
+
+- name: Maxo
+  url: https://maxo.bg
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://maxo.bg/.well-known/security.txt
+  source: https://maxo.bg/contacts
+  source_name: Maxo contact page
+  comment: The contact file gives security@maxo.bg. The same Sofia lender also runs Umo and Plati Posle, whose files give their own security addresses.
+
+- name: NodePoint
+  url: https://nodepoint.bg
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://nodepoint.bg/.well-known/security.txt
+  source: https://nodepoint.bg/politika-za-poveritelnost/
+  source_name: NodePoint privacy policy
+  comment: The contact file of the Burgas computer repair and IT company gives security@nodepoint.bg.
+
+- name: RevioReputation
+  url: https://revioreputation.com
+  platform: none
+  visibility: public
+  type: contact-only
+  program_url: https://revioreputation.com/security
+  rewards: []
+  security_txt: https://revioreputation.com/.well-known/security.txt
+  source: https://revioreputation.com/security
+  source_name: RevioReputation security page
+  comment: The security page and the contact file give security@revioreputation.com. The review management service was founded in Varna.
+
+- name: The Blue Bear
+  url: https://thebluebear.bg
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://thebluebear.bg/.well-known/security.txt
+  source: https://thebluebear.bg/uslovia
+  source_name: The Blue Bear terms
+  comment: The contact file of the household products shop gives security@thebluebear.bg. The Bulgarian company behind it is registered as May Green.

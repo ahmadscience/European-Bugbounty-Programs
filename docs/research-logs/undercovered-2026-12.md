@@ -718,3 +718,45 @@ Most files belong to foreign groups or to web agencies that put their own addres
 **Recheck soon.** Inter Ambulance expires on 2026-12-31, Storeinn on 2027-01-01, the Rényi Institute on 2027-01-02 and Tresorit on 2027-02-01.
 
 **Link check.** The local check of 6,349 URLs found 5,966 responding, 368 blocked and 15 dead. No new entry has a dead link. RomiX reset the connection during the check but opened in a browser earlier the same day. The University of Trás-os-Montes e Alto Douro's site answered 404 and should be rechecked.
+
+## Host-inventory pass · Türkiye, Serbia, Bulgaria and Cyprus · 2026-12-27
+
+**Method.** Same as the earlier host-inventory passes. 194,325 domains were asked for a contact file. The 22,978 that timed out or gave a server error were asked a second time at a slower pace, and the table shows the result after that.
+
+| Country domain | Domains asked | Contact files found | Refused (403) | TLS, connection or timeout failures |
+|---|---|---|---|---|
+| .tr | 118,570 | 1,131 | 4,309 | 11,188 |
+| .rs | 42,645 | 543 | 1,076 | 5,893 |
+| .bg | 27,941 | 454 | 1,455 | 1,336 |
+| .cy | 5,098 | 57 | 262 | 555 |
+| .срб | 71 | 2 | 1 | 23 |
+
+About 4,400 pages at common policy addresses were read on the same domains. 5,693 official websites from Wikidata on local domains were read for policy links, and 11,408 on other domains were asked for a contact file. That second group includes the websites left over from the Greece, Croatia and Hungary pass. The search for the organization's own mailbox now also covers Turkish, Serbian and Bulgarian words, such as guvenlik.
+
+**What was added.** 75 entries: Türkiye 45, Bulgaria 12, Cyprus 5, Serbia 3, Germany 2, the United Kingdom 2, and one each in Croatia, Greece, Hungary, the Netherlands, Poland and Switzerland.
+
+- Paid: Tothemoon in Cyprus, with 50 to 50,000 USD on HackenProof. Bitexen in Türkiye is on HackenProof too, but paused.
+- Published disclosure policies: ePati, First Point, CarbonEmit, cdn.com.tr, Codeo, Evlek and hangel in Türkiye, Away.bg, Blueberry Software, eFellows and Industrial Software in Bulgaria, Keepnet Labs in London and Keenetic in Germany.
+- Keenetic's own bounty is paused while it moves to a private Bugcrowd program, so it is listed as a disclosure policy.
+- Credissimo has separate contact files in Bulgaria and North Macedonia. The North Macedonian entry is now a unit of the group.
+
+**Rejected**
+
+- Head office outside Europe: SOCRadar, Brandefense, CAKE.com, Invicti, Telerik, Jotform, GetBlock, Deep Pixel, FlyDeal and Seam Agency.
+- Foreign operators on local domains: the many brand sites, çelikhalat24 (a German shop) and Vinetka24 (Utrecht). The contact files of ACO, adesso, Beiersdorf, BDO, Coface, IMCD, Jungheinrich, Renishaw, SMA and Tchibo belong to the parent company.
+- Agency mailboxes on customer sites, among them Bom Ajans and Sahne Medya.
+- Personal mailboxes and private individuals: Baro.com.tr, Heine docs and Vyarno.
+- Expired: Boyner, Akçansa, UnikeyTerra, BeautyPro, sn.rs and Sirma.
+- No reporting text on the page: Firlat, 361 Derece and Bidora, which has one sentence in its privacy policy.
+
+**Leads left for later**
+
+- The operator is not named or not located: G·SPACE, gdenapecanje.rs, bookmaker-ratings.rs, Viva Bend, foursoftware, takesushi, ucuzwebtasarim, ahost, staff.bg, Seda Elektronik, Estetik Rehberi, Türk Mühendis, SesLab and Vean Tattoo.
+- Site blocked, down or not loading here: BtcTurk's reporting page, eSky, Kumru Group, Haviksan, billet.com.tr, underweb.rs and aide.tr.
+- Head office not settled: Nexo, Playrix, Tickmill and myPOS.
+- Policy page worth another look: Atabaş Global, Kasy.bg, Nullbyte.bg, DSET, Kantex and Empo.
+- The incident teams of Hepsiburada, İşbank, Turkish Airlines, Türk Telekom, Turkcell, Yapı Kredi and SRB-CERT are members of FIRST, but no public route for vulnerability reports was found.
+
+**Recheck soon.** Keenetic expires on 2026-12-30. İyikoyuncu, Çolakoğulları and PEB expire on 2026-12-31, and HyperLife on 2027-01-01.
+
+**Link check.** The local check of 6,567 URLs found 6,188 responding, 363 blocked and 16 dead. One dead link was new, Bitexen's contact page, and it was replaced. All 237 new URLs, including the ones added after the full check, then answered. Older links to recheck: Johnson Controls' contact file (404), Verify.ge, S-Pankki's contact file, Ticked, and GOVCERT.LU, whose certificate has expired. NXP's two pages and Kühne's reporting page answer 404 to the command-line check but open in a browser.

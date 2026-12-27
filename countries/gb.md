@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in the United Kingdom: 48 bug bounties, 75 disclosure policies and 36 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in the United Kingdom: 48 bug bounties, 76 disclosure policies and 37 security contacts, each with a link to its source.
 
-**167 named entries** · 159 active · 5 uncertain · 3 paused
+**169 named entries** · 161 active · 5 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (47) · [Private bug bounties](#private-bug-bounties) (4) · [Disclosure policies](#disclosure-policies) (80) · [Contact only](#contact-only) (36) · [Hall of Fame](#hall-of-fame) (25)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (47) · [Private bug bounties](#private-bug-bounties) (4) · [Disclosure policies](#disclosure-policies) (81) · [Contact only](#contact-only) (37) · [Hall of Fame](#hall-of-fame) (25)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -111,6 +111,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[incident.io](https://incident.io)|[Policy](https://incident.io/legal/vulnerability-disclosure)<br>[security.txt](https://incident.io/.well-known/security.txt)|-|No monetary rewards. Reports go to security@incident.io. The company is based in London.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/64887X0VMLA3868JE393)|
 |[John Lewis Partnership](https://www.johnlewispartnership.co.uk)|[Policy](https://hackerone.com/john_lewis)|-|Policy listed in the HackerOne directory; reports go by email.|
 |[Kape Technologies](https://www.kape.com)|[Policy](https://www.kape.com/vulnerability-disclosure-program/)<br>[security.txt](https://www.kape.com/.well-known/security.txt)|-|-|
+|[Keepnet Labs](https://keepnetlabs.com)|[Policy](https://doc.keepnetlabs.com/legal-hub/for-everyone/security-policy)<br>[security.txt](https://keepnetlabs.com/.well-known/security.txt)|-|The London security training company takes good-faith reports at security@keepnetlabs.com. Testing needs its written authorization, and there is no bug bounty.<br>[Keepnet contact page](https://keepnetlabs.com/contact-us)|
 |[KORDU](https://changelog.gg) - [Changelog.gg](https://changelog.gg)|[Policy](https://changelog.gg/security)<br>[security.txt](https://changelog.gg/.well-known/security.txt)|-|The contact file gives security@kordu.gg and expires on 2027-06-24. KORDU LTD in London publishes a disclosure policy with safe harbour. It promises neither payment nor credit.<br>[Changelog.gg terms of service](https://changelog.gg/terms-of-service)|
 |[Kroo](https://kroo.com)|[Policy](https://kroo.com/responsible-disclosure)<br>[security.txt](https://kroo.com/.well-known/security.txt)|-|-|
 |[Liverpool Victoria](https://www.lv.com)|[HackerOne](https://hackerone.com/liverpool_victoria)|-|-|
@@ -201,6 +202,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Softcat](https://www.softcat.com)|[security.txt](https://www.softcat.com/.well-known/security.txt)|-|
 |[TalkTalk](https://www.talktalk.co.uk)|[security.txt](https://www.talktalk.co.uk/.well-known/security.txt)|-|
 |[Trading 212](https://www.trading212.com)|[security.txt](https://www.trading212.com/.well-known/security.txt)|-|
+|[Treatwell](https://www.treatwell.co.uk)|[security.txt](https://www.treatwell.co.uk/.well-known/security.txt)|The contact file of the salon booking site gives security@treatwell.com. Treatwell Limited in London runs it.<br>[Treatwell terms](https://www.treatwell.co.uk/info/terms-of-use/)|
 |[UK Parliament](https://www.parliament.uk)|[security.txt](https://www.parliament.uk/.well-known/security.txt)|The security.txt points to a HackerOne submission form.|
 |[University of Warwick](https://warwick.ac.uk)|[security.txt](https://www.warwick.ac.uk/.well-known/security.txt)|-|
 |[Which?](https://www.which.co.uk)|[security.txt](https://www.which.co.uk/.well-known/security.txt)|-|

@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Serbia: 8 disclosure policies and 3 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Serbia: 9 disclosure policies and 5 security contacts, each with a link to its source.
 
-**11 named entries** · 11 active · 0 uncertain · 0 paused
+**14 named entries** · 14 active · 0 uncertain · 0 paused
 
-**Jump to:** [Disclosure policies](#disclosure-policies) (8) · [Contact only](#contact-only) (3) · [Hall of Fame](#hall-of-fame) (2)
+**Jump to:** [Disclosure policies](#disclosure-policies) (9) · [Contact only](#contact-only) (5) · [Hall of Fame](#hall-of-fame) (2)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -26,6 +26,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[MeteorIT](https://meteorit.rs)|[Policy](https://meteorit.rs/security)|-|The security page gives ai@meteorit.rs and asks for reasonable remediation time. The imprint identifies MeteorIT d.o.o. in Belgrade.<br>[MeteorIT imprint](https://meteorit.rs/imprint)|
 |[Privredna.rs](https://www.privredna.rs)|[Policy](https://www.privredna.rs/pravni/bezbednost)|<span title="Hall of Fame">🏆</span>|The policy gives office@privredna.rs and offers public credit with consent. The contacts identify PRAVNA DOO in Pančevo.<br>[Privredna.rs contacts and operator](https://www.privredna.rs/kontakt)|
 |[Serbian National Internet Domain Registry](https://www.rnids.rs)|[Policy](https://www.rnids.rs/en/security-policy)|-|-|
+|[SmartScan](https://www.smartscan.rs)|[Policy](https://www.smartscan.rs/bezbednost)|-|The security page has a section for reporting security problems to info@smartscan.rs. The guest check-in app comes from PR Data AI Solutions in Niš.<br>[SmartScan privacy policy](https://www.smartscan.rs/politika-privatnosti)|
 
 ## Contact only
 
@@ -35,6 +36,8 @@ Only a reporting channel is documented, such as a `security.txt`.
 |---|---|---|
 |[ALTA banka](https://altabanka.rs)|[Contact](https://altabanka.rs/.well-known/security.txt)|The signed contact file publishes infosec@altabanka.rs. The business conditions identify ALTA banka a.d. in Belgrade.<br>[ALTA banka general business conditions](https://altabanka.rs/static/uploads/2026/03/General-business-conditions-for-the-payment-services-provision.pdf)|
 |[BSC IT Solutions](https://bscsolutions.rs)|[Contact](https://bscsolutions.rs/information-security-policy)|The information security policy asks for vulnerability reports at office@bscsolutions.rs. The contacts identify BSC IT SOLUTIONS DOO in Zrenjanin.<br>[BSC IT Solutions contacts and operator](https://bscsolutions.rs/contact/)|
+|[PEB](https://peb.rs)|[security.txt](https://peb.rs/.well-known/security.txt)|The contact file of the Belgrade software studio gives security@peb.rs.<br>[PEB privacy policy](https://peb.rs/privacy)|
+|[Serbito](https://serbito.rs)|[security.txt](https://serbito.rs/.well-known/security.txt)|The contact file of the classified ads site gives security@serbito.rs. A small team in Belgrade makes it.<br>[Serbito about page](https://serbito.rs/en/items/about/)|
 |[SubvencijeRadar](https://www.subvencijeradar.rs)|[Contact](https://www.subvencijeradar.rs/kontakt.html)|The contact page invites vulnerability reports for the service. The privacy notice identifies it as a project registered in Serbia.<br>[Serbian operator information](https://www.subvencijeradar.rs/privatnost.html)|
 
 ## Hall of Fame

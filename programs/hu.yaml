@@ -379,3 +379,15 @@
   source: https://interambulance.hu/
   source_name: Inter Ambulance website
   comment: The contact file gives security@interambulance.hu and expires on 2026-12-31. The patient transport company is Hungarian.
+
+- name: CutOptim
+  url: https://cutoptim.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://cutoptim.com/security
+  rewards: []
+  security_txt: https://cutoptim.com/.well-known/security.txt
+  source: https://cutoptim.com/imprint
+  source_name: CutOptim imprint
+  comment: The security page takes vulnerability reports at security@cutoptim.com. The cutting plan software is run by a registered sole trader in Diósd.

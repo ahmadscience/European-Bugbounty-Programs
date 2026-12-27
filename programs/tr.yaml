@@ -115,3 +115,520 @@
   rewards: [hall-of-fame]
   security_txt: https://www.tegmensoft.com.tr/.well-known/security.txt
   comment: The Istanbul company credits reporters by name after a fix; reports go to contact@tegmensoft.com.tr.
+
+- name: Bitexen
+  url: https://www.bitexen.com
+  platform: hackenproof
+  visibility: public
+  type: bug-bounty
+  status: paused
+  program_url: https://hackenproof.com/programs/bitexen-web-and-app
+  rewards: [money]
+  security_txt: https://www.bitexen.com/.well-known/security.txt
+  source: https://hackenproof.com/programs/bitexen-web-and-app
+  source_name: Bitexen program page
+  comment: HackenProof shows the Turkish crypto exchange's program as paused after 900 US dollars in rewards. The contact file still gives bugbounty@bitexen.com.
+
+- name: Dream Games
+  url: https://www.dreamgames.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://dreamgames.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/789000VJ3H0ZONNYJC07
+  source_name: LEI register record
+  comment: The contact file of the Istanbul mobile game maker gives cybersecurity@dreamgames.com.
+
+- name: ePati
+  url: https://www.epati.com.tr
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.epati.com.tr/tr/destek/urun-guvenligi-ve-cvd-politikasi/
+  rewards: []
+  security_txt: https://www.epati.com.tr/.well-known/security.txt
+  source: https://www.epati.com.tr/tr/kurumsal/iletisim/
+  source_name: ePati contact page
+  comment: The coordinated disclosure policy covers the Antikor firewall and other products. The Mersin company takes reports at psirt@epati.com.tr and publishes advisories.
+
+- name: First Point
+  url: https://firstpoint.com.tr
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://firstpoint.com.tr/security-policy.txt
+  rewards: []
+  security_txt: https://firstpoint.com.tr/.well-known/security.txt
+  source: https://firstpoint.com.tr
+  source_name: First Point website
+  comment: The policy welcomes vulnerability reports at security@firstpoint.com.tr and says there is no bug bounty. The company is based in Ankara.
+
+- name: Calltürk
+  url: https://callturk.com.tr
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://callturk.com.tr/security
+  rewards: []
+  security_txt: https://callturk.com.tr/.well-known/security.txt
+  source: https://callturk.com.tr/security
+  source_name: Calltürk security page
+  comment: The telephone operator takes vulnerability reports at security@callturk.com.tr and answers within 5 business days.
+
+- name: Cloudcell
+  url: https://cloudcell.com.tr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://cloudcell.com.tr/.well-known/security.txt
+  source: https://cloudcell.com.tr
+  source_name: Cloudcell website
+  comment: The contact file of the Istanbul telephone and internet operator gives security@cloudcell.com.tr.
+
+- name: Minos Makina
+  url: https://www.minos.com.tr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.minos.com.tr/.well-known/security.txt
+  source: https://www.minos.com.tr
+  source_name: Minos Makina website
+  comment: The contact file of the automation company in Kemalpaşa, İzmir gives security@minos.com.tr.
+
+- name: Güncel Yazılım
+  url: https://guncelyazilim.com.tr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://guncelyazilim.com.tr/.well-known/security.txt
+  source: https://guncelyazilim.com.tr/iletisim
+  source_name: Güncel Yazılım contact page
+  comment: The contact file of the Bursa software company gives security@guncelyazilim.com.tr.
+
+- name: "İyikoyuncu Group"
+  url: https://www.iyikoyuncu.com.tr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.iyikoyuncu.com.tr/.well-known/security.txt
+  source: https://www.iyikoyuncu.com.tr
+  source_name: İyikoyuncu website
+  comment: The contact file of the irrigation equipment maker gives security@iyikoyuncu.com.tr.
+
+- name: Kama Otomotiv
+  url: https://www.kamaotomotiv.com.tr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.kamaotomotiv.com.tr/.well-known/security.txt
+  source: https://www.kamaotomotiv.com.tr/iletisim
+  source_name: Kama Otomotiv contact page
+  comment: The contact file of the Istanbul car parts company gives bughunters@kamaotomotiv.com.tr. No reward is published.
+
+- name: Payopi
+  url: https://payopi.tr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://payopi.tr/.well-known/security.txt
+  source: https://payopi.tr/tr/iletisim
+  source_name: Payopi contact page
+  comment: The contact file of the payment company in Urla, İzmir gives security@payopi.tr.
+
+- name: Pinet
+  url: https://www.pinet.com.tr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.pinet.com.tr/.well-known/security.txt
+  source: https://www.pinet.com.tr/en
+  source_name: Pinet website
+  comment: The contact file of the Ankara software and cybersecurity company gives security@pinet.com.tr.
+
+- name: Municipality of Yakakent
+  url: https://yakakent.bel.tr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://yakakent.bel.tr/.well-known/security.txt
+  source: https://yakakent.bel.tr/iletisim
+  source_name: Municipality of Yakakent contact page
+  comment: The contact file gives security@yakakent.bel.tr.
+
+- name: "Çolakoğulları Nakliyat"
+  url: https://colakogullarinakliyat.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://colakogullarinakliyat.com/.well-known/security.txt
+  source: https://colakogullarinakliyat.com/iletisim/
+  source_name: Çolakoğulları contact page
+  comment: The contact file of the moving company gives security@colakogullarinakliyat.com.
+
+- name: email.tr
+  url: https://email.tr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://email.tr/.well-known/security.txt
+  source: https://email.tr/iletisim
+  source_name: email.tr contact page
+  comment: The contact file of the encrypted mail service gives security@email.tr. Dilimon Teknoloji in Akhisar, Manisa runs it.
+
+- name: idealdata
+  url: https://idealdata.com.tr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://idealdata.com.tr/.well-known/security.txt
+  source: https://idealdata.com.tr/iletisim/
+  source_name: idealdata contact page
+  comment: The contact file of the Istanbul market data company gives guvenlik@idealdata.com.tr.
+
+- name: Markala
+  url: https://markala.com.tr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://markala.com.tr/.well-known/security.txt
+  source: https://markala.com.tr/iletisim
+  source_name: Markala contact page
+  comment: The contact file of the online print shop gives guvenlik@markala.com.tr. 324 Ajans in Mersin runs it.
+
+- name: CarbonEmit
+  url: https://carbonemit.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://carbonemit.com/security
+  rewards: [hall-of-fame]
+  security_txt: https://carbonemit.com/.well-known/security.txt
+  source: https://carbonemit.com
+  source_name: CarbonEmit website
+  comment: The carbon accounting service answers reports within 1 business day, aims to fix within 90 days and credits researchers who agree. Marsala Yazılım in Urla, İzmir develops it.
+
+- name: Terra Real Estate
+  url: https://terrarealestate.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://terrarealestate.com/.well-known/security.txt
+  source: https://terrarealestate.com/contact
+  source_name: Terra Real Estate contact page
+  comment: The contact file of the Turkish property agency gives security@terrarealestate.com.
+
+- name: Krombera
+  url: https://www.krombera.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.krombera.com/.well-known/security.txt
+  source: https://www.krombera.com/contact/
+  source_name: Krombera contact page
+  comment: The contact file of the Istanbul creative agency gives security@krombera.com.
+
+- name: Evlek
+  url: https://evlek.app
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://evlek.app/legal/security
+  rewards: []
+  security_txt: https://evlek.app/.well-known/security.txt
+  source: https://evlek.app/legal/terms
+  source_name: Evlek terms
+  comment: The property listing service for Northern Cyprus takes reports at security@evlek.app under a disclosure policy. Its terms give a registered address in Antalya.
+
+- name: nLink
+  url: https://nlink.tr
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://nlink.tr/tr/app/security
+  rewards: []
+  security_txt: https://nlink.tr/.well-known/security.txt
+  source: https://nlink.tr/tr/app/about
+  source_name: nLink about page
+  comment: The security page asks people to report vulnerabilities at abuse@nlink.tr. The link shortener is run from Antalya.
+
+- name: ONO Teknoloji
+  url: https://ono.com.tr
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://ono.com.tr/guvenlik/
+  rewards: []
+  security_txt: https://ono.com.tr/.well-known/security.txt
+  source: https://ono.com.tr/iletisim/
+  source_name: ONO contact page
+  comment: The security page takes vulnerability reports about its products at info@ono.com.tr. The company is based in Gebze, Kocaeli.
+
+- name: Softeconomics
+  url: https://lopus.com.tr
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://lopus.com.tr/bilgi-guvenligi-politikasi/
+  rewards: []
+  source: https://lopus.com.tr/iletisim/
+  source_name: Lopus contact page
+  comment: The security policy for the Lopus business software takes vulnerability reports at lopus@softeconomics.com and treats them as confidential.
+
+- name: vMob
+  url: https://vmob.tr
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://vmob.tr/tr/security
+  rewards: []
+  source: https://vmob.tr/tr/privacy
+  source_name: vMob privacy page
+  comment: The security page of the electric car app has a report button that writes to security@vmob.tr. The Turkish company Vamos Dijital develops it.
+
+- name: udf.org.tr
+  url: https://udf.org.tr
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://udf.org.tr/guvenlik/
+  rewards: []
+  source: https://udf.org.tr/guvenlik/
+  source_name: udf.org.tr security page
+  comment: The document tool asks for vulnerability reports before publication and does not allow scanning of the live system. Stela Event in Etimesgut, Ankara runs it.
+
+- name: Doğan Soft
+  url: https://www.dogansoft.tr
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.dogansoft.tr/en/bilgi-guvenligi
+  rewards: []
+  source: https://www.dogansoft.tr/en
+  source_name: Doğan Soft website
+  comment: The information security policy has a section on good-faith vulnerability reports for its site and products. The mapping software company has offices in Ankara and İskenderun.
+
+- name: Davadaş
+  url: https://davadas.com.tr
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://davadas.com.tr/kurumsal/guvenlik
+  rewards: []
+  source: https://davadas.com.tr/kurumsal/kunye
+  source_name: Davadaş company details
+  comment: The security page of the legal practice software takes vulnerability reports at bilgi@davadas.com.tr. Vadi360 runs it from Ankara.
+
+- name: Khora
+  url: https://khora.tr
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://khora.tr/guvenlik
+  rewards: []
+  source: https://khora.tr/iletisim
+  source_name: Khora contact page
+  comment: The security page of the architecture and design studio in Urla, İzmir takes vulnerability reports at info@khora.tr.
+
+- name: hangel
+  url: https://hangel.org
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://hangel.org/security
+  rewards: []
+  security_txt: https://hangel.org/.well-known/security.txt
+  source: https://hangel.org/kullanici-sozlesmesi
+  source_name: hangel user agreement
+  comment: The Turkish donation platform sets scope and rules for vulnerability reports and will not file complaints against people who follow them. It pays no rewards.
+
+- name: Bitenta
+  url: https://bitenta.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://bitenta.com/guvenlik
+  rewards: []
+  security_txt: https://bitenta.com/.well-known/security.txt
+  source: https://bitenta.com/hakkimizda
+  source_name: Bitenta about page
+  comment: The Istanbul video support platform takes vulnerability reports through its contact form and answers within 5 business days. It has no bug bounty.
+
+- name: GG Tech
+  url: https://ggtech.co
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://ggtech.co/security-testing
+  rewards: []
+  security_txt: https://ggtech.co/.well-known/security.txt
+  source: https://ggtech.co
+  source_name: GG Tech website
+  comment: The security testing page has a vulnerability disclosure section for the systems the Istanbul company runs itself. Reports go to info@ggtech.co.
+
+- name: Marka Studio
+  url: https://markastudio.com.tr
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://markastudio.com.tr/tr/guvenlik/
+  rewards: []
+  security_txt: https://markastudio.com.tr/.well-known/security.txt
+  source: https://markastudio.com.tr/tr/
+  source_name: Marka Studio website
+  comment: The responsible disclosure policy of the İzmit advertising agency takes reports at marka@markastudio.com.tr. It has no bug bounty.
+
+- name: Avtürk
+  url: https://www.avturk.com.tr
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.avturk.com.tr/yasal/gizlilik-politikasi.htm
+  rewards: []
+  security_txt: https://www.avturk.com.tr/.well-known/security.txt
+  source: https://www.avturk.com.tr/yasal/gizlilik-politikasi.htm
+  source_name: Avtürk privacy policy
+  comment: The privacy policy has a vulnerability reporting section for the site and products of the Istanbul cybersecurity reseller. Reports go to support@avturk.com.tr.
+
+- name: Kuysoft
+  url: https://www.kuysoft.com.tr
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.kuysoft.com.tr/guvenlik-ve-kvkk
+  rewards: []
+  security_txt: https://www.kuysoft.com.tr/.well-known/security.txt
+  source: https://www.kuysoft.com.tr/guvenlik-ve-kvkk
+  source_name: Kuysoft security page
+  comment: The software company asks for vulnerability reports by email and says it takes good-faith reports seriously.
+
+- name: Proper Zaman
+  url: https://properpdks.com.tr
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://properpdks.com.tr/guvenlik
+  rewards: []
+  security_txt: https://properpdks.com.tr/.well-known/security.txt
+  source: https://properpdks.com.tr/guvenlik
+  source_name: Proper PDKS security page
+  comment: The security page of the time tracking product takes vulnerability reports at info@properzaman.com and asks people not to access other users' data.
+
+- name: CDN İnternet Hizmetleri
+  url: https://cdn.com.tr
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://cdn.com.tr/en/security/disclosure
+  rewards: []
+  security_txt: https://cdn.com.tr/.well-known/security.txt
+  source: https://cdn.com.tr/en/contact
+  source_name: cdn.com.tr contact page
+  comment: The disclosure policy covers the panel, API and edge servers of the Istanbul content delivery network. Reports go to security@cdn.com.tr, and there is no paid bug bounty.
+
+- name: Codeo
+  url: https://codeo.com.tr
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://codeo.com.tr/legal/security-policy
+  rewards: []
+  security_txt: https://codeo.com.tr/.well-known/security.txt
+  source: https://codeo.com.tr/legal/security-policy
+  source_name: Codeo security policy
+  comment: The policy covers the company's apps for YouTrack and takes reports at support@codeo.com.tr. Codeo is based in Menderes, İzmir.
+
+- name: HRD
+  url: https://www.hrd.org.tr
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.hrd.org.tr/guvenlik
+  rewards: []
+  security_txt: https://www.hrd.org.tr/.well-known/security.txt
+  source: https://www.hrd.org.tr/iletisim
+  source_name: HRD contact page
+  comment: The Istanbul association publishes a responsible reporting page for its website. Reports go to hrd@hrd.org.tr.
+
+- name: Spitfire
+  url: https://spitfire.tr
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://spitfire.tr/guvenlik
+  rewards: []
+  security_txt: https://spitfire.tr/.well-known/security.txt
+  source: https://spitfire.tr/iletisim
+  source_name: Spitfire contact page
+  comment: The security page of the load testing tool takes vulnerability reports at iletisim@spitfire.tr. Albiferro in Etimesgut, Ankara makes it.
+
+- name: TREDAŞ
+  url: https://www.tredas.com.tr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.tredas.com.tr/.well-known/security.txt
+  source: https://www.tredas.com.tr
+  source_name: TREDAŞ website
+  comment: The contact file of the electricity distributor for Thrace gives bilgiguvenligi@tredas.com.tr.
+
+- name: Fiberix
+  url: https://fiberix.com.tr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://fiberix.com.tr/.well-known/security.txt
+  source: https://fiberix.com.tr
+  source_name: Fiberix website
+  comment: The contact file of the Turkish internet provider gives guvenlik@fiberix.com.tr.
+
+- name: Han Bilgisayar
+  url: https://www.han.com.tr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.han.com.tr/.well-known/security.txt
+  source: https://www.han.com.tr/iletisim
+  source_name: Han Bilgisayar contact page
+  comment: The contact file of the computer and software shop in Nevşehir gives security@hanbilgisayar.com.tr.
+
+- name: Arenis Teknoloji
+  url: https://www.arenis.com.tr
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.arenis.com.tr/kurumsal/guven-merkezi
+  rewards: []
+  security_txt: https://www.arenis.com.tr/.well-known/security.txt
+  source: https://www.arenis.com.tr/iletisim
+  source_name: Arenis contact page
+  comment: The trust center of the software company in Alanya takes vulnerability reports through the contact form, under the subject for security reports.
+
+- name: Aydınlar Madencilik
+  url: https://www.aydinlarmadencilik.com.tr
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.aydinlarmadencilik.com.tr/bilgi-guvenligi/
+  rewards: []
+  security_txt: https://www.aydinlarmadencilik.com.tr/.well-known/security.txt
+  source: https://www.aydinlarmadencilik.com.tr/iletisim/
+  source_name: Aydınlar Madencilik contact page
+  comment: The security page of the İzmir mining company takes vulnerability reports for its website and applications. It asks people not to disclose a flaw before contact.

@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Hungary: 2 bug bounties, 17 disclosure policies and 15 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Hungary: 2 bug bounties, 18 disclosure policies and 15 security contacts, each with a link to its source.
 
-**34 named entries** · 34 active · 0 uncertain · 0 paused
+**35 named entries** · 35 active · 0 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (2) · [Disclosure policies](#disclosure-policies) (17) · [Contact only](#contact-only) (15) · [Hall of Fame](#hall-of-fame) (3)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (2) · [Disclosure policies](#disclosure-policies) (18) · [Contact only](#contact-only) (15) · [Hall of Fame](#hall-of-fame) (3)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -30,6 +30,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[1One](https://1one.hu)|[Policy](https://1one.hu/security/)<br>[security.txt](https://1one.hu/.well-known/security.txt)|-|Reports go to info@1one.hu with Security report in the subject. The software company is Hungarian.|
 |[Airmatic Kft.](https://airmatic.hu)|[Policy](https://airmatic.hu/security-vulnerability-reporting/)|-|The Kecskemét company publishes a dedicated vulnerability reporting form and response targets.<br>[Airmatic home page](https://airmatic.hu/)|
 |[Avenir Facility Management Kft.](https://www.afm.hu)|[Policy](https://www.afm.hu/en/responsible-disclosure)<br>[security.txt](https://www.afm.hu/.well-known/security.txt)|-|The Budapest company accepts reports at security@afm.hu and states that it runs no public bug bounty.<br>[Avenir imprint](https://www.afm.hu/en/impresszum)|
+|[CutOptim](https://cutoptim.com)|[Policy](https://cutoptim.com/security)<br>[security.txt](https://cutoptim.com/.well-known/security.txt)|-|The security page takes vulnerability reports at security@cutoptim.com. The cutting plan software is run by a registered sole trader in Diósd.<br>[CutOptim imprint](https://cutoptim.com/imprint)|
 |[Grabit](https://grabit.hu)|[Policy](https://grabit.hu/biztonsag)<br>[security.txt](https://grabit.hu/.well-known/security.txt)|-|Reports go to security@grabit.hu and get a reply within two working days. The booking software is run by a Hungarian sole trader.<br>[Grabit terms](https://grabit.hu/aszf)|
 |[Hackrate](https://www.hckrt.com)|[Policy](https://www.hckrt.com/vdp)<br>[security.txt](https://hckrt.com/.well-known/security.txt)|-|Disclosure policy for Hackrate itself.|
 |[Hydra Suite](https://hydrasuite.hu)|[Policy](https://hydrasuite.hu/security-policy)<br>[security.txt](https://hydrasuite.hu/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|No paid bug bounty, but reporters can be named. Reports go to security@hydrasuite.hu. The hospitality software is run by a Hungarian sole trader.<br>[Hydra Suite about page](https://hydrasuite.hu/hu/about/)|
