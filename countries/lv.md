@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Latvia: 1 bug bounty and 34 disclosure policies, each with a link to its source.
+Where to report a security vulnerability to organizations based in Latvia: 1 bug bounty, 34 disclosure policies and 1 security contact, each with a link to its source.
 
-**35 named entries** · 35 active · 0 uncertain · 0 paused
+**36 named entries** · 36 active · 0 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (34)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (34) · [Contact only](#contact-only) (1)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -60,6 +60,14 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[University of Latvia](https://www.lu.lv)|[Policy](https://cvd.cert.lv/programs/view/117)|-|-|
 |[University of Latvia Institute of Mathematics and Computer Science](https://www.lumii.lv)|[Policy](https://cvd.cert.lv/programs/view/113)|-|-|
 |[Vidzemes slimnīca](https://www.vidzemesslimnica.lv)|[Policy](https://cvd.cert.lv/programs/view/56)|-|-|
+
+## Contact only
+
+Only a reporting channel is documented, such as a `security.txt`.
+
+|Organization|Reporting|Notes and source|
+|---|---|---|
+|[Andele Mandele](https://www.andelemandele.lv)|[security.txt](https://andelemandele.lv/.well-known/security.txt)|The contact file of the Latvian second-hand marketplace gives security@andelemandele.lv.<br>[Andele Mandele contact page](https://www.andelemandele.lv/info/4/kontakti/)|
 
 Generated from [`programs/lv.yaml`](../programs/lv.yaml). Do not edit this page by hand.
 

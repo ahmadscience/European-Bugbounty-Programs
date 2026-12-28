@@ -143,3 +143,14 @@
   program_url: https://www.who.int/about/cybersecurity/vulnerability-hall-of-fame
   rewards: [hall-of-fame]
   comment: Reports go to a dedicated WHO mailbox; verified reporters are listed on the ethical hacker list.
+
+- name: International Iberian Nanotechnology Laboratory
+  url: https://inl.int
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://inl.int/.well-known/security.txt
+  source: https://inl.int/contacts/
+  source_name: INL contact page
+  comment: The contact file of the intergovernmental research laboratory in Braga gives csirt@inl.int and expires on 2026-12-31.

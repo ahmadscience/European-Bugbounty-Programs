@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Denmark: 2 bug bounties, 15 disclosure policies and 17 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Denmark: 2 bug bounties, 15 disclosure policies and 19 security contacts, each with a link to its source.
 
-**39 named entries** · 34 active · 5 uncertain · 0 paused
+**41 named entries** · 36 active · 5 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (2) · [Disclosure policies](#disclosure-policies) (17) · [Contact only](#contact-only) (20) · [Hall of Fame](#hall-of-fame) (2)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (2) · [Disclosure policies](#disclosure-policies) (17) · [Contact only](#contact-only) (22) · [Hall of Fame](#hall-of-fame) (2)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -55,11 +55,13 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[ATP](https://www.atp.dk)|[security.txt](https://www.atp.dk/.well-known/security.txt)|-|
 |[Bang & Olufsen](https://www.bang-olufsen.com)|[security.txt](https://www.bang-olufsen.com/.well-known/security.txt)|security.txt has no Expires field.|
 |[Bankdata](https://www.bankdata.dk)|[security.txt](https://www.bankdata.dk/.well-known/security.txt)|-|
+|[Danish Agro](https://danishagro.com)|[security.txt](https://danishagro.com/.well-known/security.txt)|The contact file of the farm supply group in Karise gives security@danishagro.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/5299004SF5LN10PLR080)|
 |[DR](https://www.dr.dk)|[security.txt](https://www.dr.dk/.well-known/security.txt)|Danish public broadcaster.|
 |[DSB](https://www.dsb.dk)|[security.txt](https://www.dsb.dk/.well-known/security.txt)|The policy page linked from security.txt returned 404 in December 2026.|
 |[Flatpay](https://flatpay.com)|[security.txt](https://flatpay.com/.well-known/security.txt)|The Danish card terminal company's contact file gives security@flatpay.com and expires on 2026-12-31.<br>[Flatpay privacy policy](https://flatpay.com/privacy-policy)|
 |[JYSK](https://www.jysk.com)|[security.txt](https://www.jysk.com/.well-known/security.txt)|-|
 |[Københavns Kommune](https://www.kk.dk)|[security.txt](https://www.kk.dk/.well-known/security.txt)|City of Copenhagen.|
+|[MASCOT](https://mascot.dk)|[security.txt](https://mascot.dk/.well-known/security.txt)|The contact file of the workwear maker in Silkeborg gives security@mascot.dk.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900A9P08YHGD01P46)|
 |[Norlys](https://norlys.dk)|[security.txt](https://norlys.dk/.well-known/security.txt)|-|
 |[Nykredit](https://www.nykredit.dk)|[security.txt](https://www.nykredit.dk/.well-known/security.txt)|-|
 |[one.com](https://www.one.com)|[security.txt](https://www.one.com/.well-known/security.txt)|-|

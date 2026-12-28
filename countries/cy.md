@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Cyprus: 8 bug bounties, 13 disclosure policies and 3 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Cyprus: 8 bug bounties, 13 disclosure policies and 4 security contacts, each with a link to its source.
 
-**24 named entries** · 24 active · 0 uncertain · 0 paused
+**25 named entries** · 25 active · 0 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (8) · [Disclosure policies](#disclosure-policies) (13) · [Contact only](#contact-only) (3) · [Hall of Fame](#hall-of-fame) (4)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (8) · [Disclosure policies](#disclosure-policies) (13) · [Contact only](#contact-only) (4) · [Hall of Fame](#hall-of-fame) (4)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -56,6 +56,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[HyperLife Technologies](https://hyperlife.com.cy)|[security.txt](https://hyperlife.com.cy/.well-known/security.txt)|The contact file of the Nicosia IT company gives security@hyperlife.com.cy and aims to confirm a report within one business day.<br>[HyperLife about page](https://hyperlife.com.cy/about)|
 |[Island Electronics](https://islandelectronics.cy)|[security.txt](https://islandelectronics.cy/.well-known/security.txt)|The contact file gives security@islandelectronics.cy. Tech Doodads Ltd in Limassol runs the electronics maker.<br>[Island Electronics website](https://islandelectronics.cy)|
 |[Mantle](https://mantle.eu)|[Contact](https://mantle.eu/en/security)<br>[security.txt](https://mantle.cy/.well-known/security.txt)|The security page and the contact file give security@mantle.eu. Mantle Technologies Limited in Limassol makes the business software.<br>[Mantle privacy policy](https://mantle.eu/en/fine-print/privacy-policy)|
+|[MEGOGO](https://megogo.net)|[security.txt](https://megogo.net/.well-known/security.txt)|The contact file of the streaming service gives secops@megogo.net. The terms name a company registered in Cyprus as the administrator.<br>[MEGOGO terms](https://megogo.net/ua/rules)|
 
 ## Hall of Fame
 

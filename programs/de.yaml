@@ -1152,15 +1152,16 @@
   comment: No formal bug bounty. Reports go to security@deepset.ai. The maker of Haystack is based in Berlin.
 
 - name: G DATA
-  url: https://www.gdata-software.com
+  url: https://www.gdata.de
   platform: none
   visibility: public
   type: vdp
-  program_url: https://www.gdata-software.com/vulnerability-disclosure
-  rewards: []
+  program_url: https://www.gdata.de/en/privacy/vulnerability-disclosure
+  rewards: [swag]
+  security_txt: https://www.gdata.de/.well-known/security.txt
   source: https://api.gleif.org/api/v1/lei-records/5299001CAA46X68HYO37
   source_name: LEI register record
-  comment: The antivirus maker is based in Bochum. Its contact file expired in 2022.
+  comment: The Bochum antivirus maker pays no money but mails gifts for confirmed reports. The policy covers its software and its websites. Reports go to psirt@gdata.de.
 
 - name: Ona
   url: https://ona.com
@@ -1466,3 +1467,677 @@
   source: https://keenetic.com/en/legal
   source_name: Keenetic legal information
   comment: The router maker in Offenbach takes vulnerability reports by form and at security@keenetic.com, with safe harbor. Its bug bounty is paused while it moves to a private Bugcrowd program.
+
+- name: Biotronik
+  url: https://www.biotronik.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.biotronik.com/en-us/e/product-security/coordinated-disclosure-process.html
+  rewards: []
+  security_txt: https://www.biotronik.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900PREO4NJVJ96L48
+  source_name: LEI register record
+  comment: The coordinated disclosure process covers the medical devices of the Berlin company. Product reports go to productsecurity@biotronik.com and website reports to csirt@biotronik.com.
+
+- name: Plancraft
+  url: https://plancraft.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://plancraft.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/9845008DD86F39BFAE87
+  source_name: LEI register record
+  comment: The contact file of the Hamburg trades software company gives security@plancraft.com.
+
+- name: Goethe-Institut
+  url: https://www.goethe.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.goethe.de/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/984500D3CB449HB54090
+  source_name: LEI register record
+  comment: The contact file of the German cultural institute in Munich gives IT-Sicherheit@goethe.de.
+
+- name: MENNEKES
+  url: https://www.mennekes.org
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.mennekes.org/company/security/disclosure-of-vulnerabilities
+  rewards: []
+  security_txt: https://www.mennekes.org/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900TD6ATYNBROLZ98
+  source_name: LEI register record
+  comment: The coordinated disclosure policy covers charging products and plugs. Product reports go to psirt@mennekes.org and infrastructure reports to csirt@mennekes.org. MENNEKES is based in Kirchhundem.
+
+- name: Heidelberg Materials
+  url: https://www.heidelbergmaterials.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.heidelbergmaterials.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/LZ2C6E0W5W7LQMX5ZI37
+  source_name: LEI register record
+  comment: The contact file of the cement group in Heidelberg gives security.info@heidelbergmaterials.com.
+
+- name: Trusted Shops
+  url: https://www.trustedshops.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.trustedshops.de/.well-known/responsible-disclosure.txt
+  rewards: []
+  security_txt: https://www.trustedshops.de/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900CUPFPKZTCCJ973
+  source_name: LEI register record
+  comment: The responsible disclosure policy of the Cologne company takes reports at security@trustedshops.com.
+
+- name: trivago
+  url: https://www.trivago.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://trivago.vulnerability-disclosure.com
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/391200MJ56OU7D3JM080
+  source_name: LEI register record
+  comment: The hotel search company in Düsseldorf runs a disclosure portal, linked from its cyber security page at trivago.com/cyber-security.
+
+- name: Coesia
+  url: https://www.coesia.com
+  unit: Atlantic Zeiser
+  unit_url: https://www.atlanticzeiser.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.atlanticzeiser.com/en/vulnerability-disclosure
+  rewards: []
+  source: https://www.atlanticzeiser.com/en/contacts
+  source_name: Atlantic Zeiser contact page
+  comment: The industrial printing company in Emmingen-Liptingen takes reports on actively exploited flaws and serious incidents in its machines at psirt@atlanticzeiser.com.
+
+- name: Erwin Hymer Group
+  url: https://www.erwinhymergroup.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.erwinhymergroup.com/product-security
+  rewards: []
+  source: https://www.erwinhymergroup.com/de/impressum
+  source_name: Erwin Hymer Group imprint
+  comment: The product security page takes reports on motorhomes, apps and services at product-security@erwinhymergroup.com. The company is based in Bad Waldsee and belongs to Thor Industries.
+
+- name: BTC Business Technology Consulting
+  url: https://www.btc-ag.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://btc-ag.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900PB0075HMGJVL88
+  source_name: LEI register record
+  comment: The contact file of the IT consultancy in Oldenburg gives security@btc-ag.com.
+
+- name: Amazone
+  url: https://amazone.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://amazone.de/.well-known/security.txt
+  source: https://amazone.de/de-de/impressum/impressum-86256
+  source_name: Amazone imprint
+  comment: The contact file of the farm machinery maker in Hasbergen gives psirt@amazone.de and csirt@amazone.de.
+
+- name: Dürr Group
+  url: https://www.durr-group.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.durr-group.com/en/cybersecurity
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/5299003APZ54EDTSRO20
+  source_name: LEI register record
+  comment: A web form takes reports on the products of the machinery group, including HOMAG, Schenck and iTAC.
+
+- name: Lidl
+  url: https://www.lidl.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.lidl.com/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900EW0ZH7KAZ11H71
+  source_name: LEI register record
+  comment: The contact file of the supermarket chain in Neckarsulm gives bugbounty@lidl.com. No public program page was found.
+
+- name: Thomann
+  url: https://www.thomann.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.thomann.de/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/5299009PV5VMAEHDIZ51
+  source_name: LEI register record
+  comment: The contact file of the music shop in Burgebrach gives security@thomann.io.
+
+- name: ACO Group
+  url: https://www.aco.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.aco.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900FY9PYE1J9LMG85
+  source_name: LEI register record
+  comment: The contact file of the drainage and building products group in Büdelsdorf gives security@aco.com.
+
+- name: adesso
+  url: https://www.adesso.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.adesso-group.de/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900KOICE97ZSA1O52
+  source_name: LEI register record
+  comment: The contact file of the IT services group in Dortmund gives security@adesso.de.
+
+- name: Boehringer Ingelheim
+  url: https://www.boehringer-ingelheim.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.boehringer-ingelheim.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900UYZPE4QQMRRE87
+  source_name: LEI register record
+  comment: The contact file of the pharmaceutical company in Ingelheim gives security@boehringer-ingelheim.com.
+
+- name: CEWE
+  url: https://www.cewe.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.cewe.de/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900IDFHN9MQ3WUD64
+  source_name: LEI register record
+  comment: The contact file of the photo printing company in Oldenburg gives security-reporting@cewe.de.
+
+- name: Creditreform
+  url: https://www.creditreform.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.creditreform.de/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900J3JGVIUID3R902
+  source_name: LEI register record
+  comment: The contact file of the credit agency in Neuss gives creditreform-security@creditreform.de.
+
+- name: DEHN
+  url: https://www.dehn.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.dehn.de/de-DE/security-contact
+  rewards: []
+  security_txt: https://www.dehn.de/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/98450061S5C76FG49370
+  source_name: LEI register record
+  comment: The security page takes reports on products at psirt@dehn.de and on IT systems at csirt@dehn.de. Anonymous reports are accepted.
+
+- name: diconium
+  url: https://diconium.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://diconium.com/en/more/vulnerability-disclosure-rules
+  rewards: []
+  security_txt: https://diconium.com/hubfs/.well-known/security.txt
+  source: https://diconium.com/en/more/imprint
+  source_name: diconium imprint
+  comment: The disclosure rules cover the IT systems and digital services of the Stuttgart consultancy. Reports go to security@diconium.com.
+
+- name: DIHK
+  url: https://www.dihk.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.dihk.de/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/391200XWZOWZRB5EP364
+  source_name: LEI register record
+  comment: The contact file of the national chamber of commerce and industry in Berlin gives security@dihk.de.
+
+- name: dm-drogerie markt
+  url: https://www.dm.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.dm.de/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/391200BJDTMV65NJ7G34
+  source_name: LEI register record
+  comment: The contact file of the drugstore chain in Karlsruhe gives disclosure@dm.de and expires on 2027-01-01.
+
+- name: E.ON
+  url: https://eon.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://eon.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/Q9MAIUP40P25UFBFG033
+  source_name: LEI register record
+  comment: The contact file of the energy group in Essen gives security@eon.com.
+
+- name: Eurogate
+  url: https://eurogate.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://eurogate.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900CQF342LC25F702
+  source_name: LEI register record
+  comment: The contact file of the container terminal operator in Bremen gives security@eurogate.com.
+
+- name: fischer Group
+  url: https://fischer.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://fischer.de/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/5299005ANVE3LTHO2U55
+  source_name: LEI register record
+  comment: The contact file of the fixings maker in Waldachtal gives it-security@fischer.de.
+
+- name: Förch
+  url: https://foerch.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://foerch.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900B8K9L5F1OKC848
+  source_name: LEI register record
+  comment: The contact file of the tools and workshop supplier in Neuenstadt am Kocher gives security-disclosure@foerch.com.
+
+- name: Friedhelm Loh Group
+  url: https://www.friedhelm-loh-group.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.rittal.com/com-en/Company/Contact/psirt/processes
+  rewards: []
+  security_txt: https://friedhelm-loh-group.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900TQOU9AU52RH966
+  source_name: LEI register record
+  comment: The product security team of Rittal, part of the group in Haiger, describes how it handles reports. Reports go to psirt@rittal.com.
+
+- name: Heidenhain
+  url: https://www.heidenhain.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.heidenhain.com/about-us/contact/cyber-security
+  rewards: []
+  security_txt: https://www.heidenhain.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900GD8K7WQ9VIFI60
+  source_name: LEI register record
+  comment: The policy of the measuring technology maker in Traunreut covers its products. Reports go to product-security@heidenhain.com.
+
+- name: HERMA
+  url: https://www.herma.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.herma.de/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900HG76XDYJXH3H66
+  source_name: LEI register record
+  comment: The contact file of the label maker in Filderstadt gives it-cybersecurity@herma.de and csirt@herma.de and expires on 2026-12-31.
+
+- name: Hermle
+  url: https://www.hermle.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.hermle.de/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900QGZPED9V80VN44
+  source_name: LEI register record
+  comment: The contact file of the machine tool maker in Gosheim gives psirt@hermle.de and security@hermle.de.
+
+- name: Holidu
+  url: https://holidu.com
+  platform: none
+  visibility: private-known
+  type: bug-bounty
+  rewards: []
+  security_txt: https://holidu.com/.well-known/security.txt
+  source: https://www.holidu.com/imprint
+  source_name: Holidu imprint
+  comment: The contact file of the Munich holiday home site describes an invite-only bounty program on HackerOne. Reports go to security@holidu.com. The file expires on 2026-12-31.
+
+- name: Horst Brandstätter Group
+  url: https://www.horst-brandstaetter-group.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.horst-brandstaetter-group.com/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/5299004JF60HJFIXUV29
+  source_name: LEI register record
+  comment: The contact file of the maker of Playmobil toys in Zirndorf gives securityalert@horst-brandstaetter-group.com.
+
+- name: inpro electric
+  url: https://www.inpro-electric.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.inpro-electric.de/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/391200WZVUFN1JZU9D31
+  source_name: LEI register record
+  comment: The contact file of the automation company in Wolfsburg gives isb@inpro-electric.de.
+
+- name: Jungheinrich
+  url: https://www.jungheinrich.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.jungheinrich.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900PHZORTU6FSXE73
+  source_name: LEI register record
+  comment: The contact file of the forklift maker in Hamburg gives security@jungheinrich.com and JH-PSIRT@jungheinrich.com.
+
+- name: kaiserkraft
+  url: https://www.kaiserkraft.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.export.kaiserkraft.com/.well-known/security.txt
+  source: https://www.kaiserkraft.de/legal/imprint/w/imprint/
+  source_name: kaiserkraft imprint
+  comment: The contact file of the business equipment supplier in Stuttgart gives it-sec@kaiserkraft-europa.de.
+
+- name: KION Group
+  url: https://www.kiongroup.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.kiongroup.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/5299005KY91C4C6U9H17
+  source_name: LEI register record
+  comment: The contact file of the forklift maker in Frankfurt gives security@kiongroup.com and PSIRT@kiongroup.com and expires on 2026-12-31.
+
+- name: Knowunity
+  url: https://knowunity.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://knowunity.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/5299005AF3WDY0XLPT37
+  source_name: LEI register record
+  comment: The contact file of the learning app in Berlin gives security@knowunity.com.
+
+- name: m3connect
+  url: https://m3connect.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://m3connect.de/.well-known/security.txt
+  source: https://www.m3connect.de/imprint/
+  source_name: m3connect imprint
+  comment: The contact file of the network provider in Aachen gives security@m3connect.de.
+
+- name: MEIKO
+  url: https://www.meiko.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://meiko.com/cyber-security
+  rewards: []
+  security_txt: https://www.meiko.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900BPLYIPA6WWCP28
+  source_name: LEI register record
+  comment: The policy covers the products of the dishwashing technology maker in Offenburg.
+
+- name: Micro-Epsilon
+  url: https://www.micro-epsilon.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.micro-epsilon.de/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900X1VBB3AKCGGM10
+  source_name: LEI register record
+  comment: The contact file of the sensor maker in Ortenburg gives security@micro-epsilon.de.
+
+- name: Murrelektronik
+  url: https://murrelektronik.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.murrelektronik.com/home/en/services-support/support/vulnerability-disclosure-policy
+  rewards: []
+  security_txt: https://my.murrelektronik.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900J3OOQZY4CQNQ96
+  source_name: LEI register record
+  comment: The page describes how the product security team of the automation technology maker handles reports. Reports go to psirt@murrelektronik.de.
+
+- name: Pixum
+  url: https://www.pixum.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.pixum.com/.well-known/security.txt
+  source: https://www.pixum.de/about/impressum
+  source_name: Pixum imprint
+  comment: The contact file of the photo printing service in Cologne gives it-security@pixum.com.
+
+- name: rackSPEED
+  url: https://rackspeed.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://rackspeed.de/.well-known/security.txt
+  source: https://rackspeed.de/impressum/
+  source_name: rackSPEED imprint
+  comment: The contact file of the web host gives security@rackspeed.de and expires on 2026-12-31.
+
+- name: RegioHelden
+  url: https://regiohelden.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://regiohelden.de/.well-known/security.txt
+  source: https://regiohelden.de/impressum/
+  source_name: RegioHelden imprint
+  comment: The contact file of the online marketing company in Stuttgart gives security@regiohelden.de and expires on 2026-12-31.
+
+- name: SIMON PROtec
+  url: https://simon-protec.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://simon-protec.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/391200UQVNCYV3S70A84
+  source_name: LEI register record
+  comment: The contact file of the building technology maker in Passau gives security@simon-protec.com.
+
+- name: SMA Solar Technology
+  url: https://www.sma.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.sma.de/en/cybersecurity/responsible-disclosure
+  rewards: []
+  security_txt: https://www.sma.de/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900Q6JQHI8X451Q21
+  source_name: LEI register record
+  comment: The coordinated disclosure process covers the products of the solar inverter maker in Niestetal.
+
+- name: Storck
+  url: https://www.storck.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.storck.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900YNBT62HCUPRG10
+  source_name: LEI register record
+  comment: The contact file of the confectionery maker in Halle gives it-security@de.storck.com and expires on 2026-12-31.
+
+- name: Tchibo
+  url: https://www.tchibo.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.tchibo.de/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900XMANN03JXXOA57
+  source_name: LEI register record
+  comment: The contact file of the coffee and retail company in Hamburg gives security@tchibo.de.
+
+- name: TROX
+  url: https://www.trox.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.trox.de/willkommen-im-trox-trust-center/vulnerability-disclosure-policy-3c635137ea3c60ab
+  rewards: []
+  security_txt: https://www.trox.de/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900QQ6S6H2FYA5B93
+  source_name: LEI register record
+  comment: The policy of the ventilation maker sends product reports to product-security@troxgroup.com and IT reports to it-security@troxgroup.com.
+
+- name: TUI
+  url: https://www.tui.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://vdp.tui.com/p/Policy
+  rewards: []
+  security_txt: https://www.tui.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900SL2WSPV293B552
+  source_name: LEI register record
+  comment: A web form takes reports on the systems of the travel group, also anonymously.
+
+- name: University of Cologne
+  url: https://uni-koeln.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://uni-koeln.de/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/967600SM3NI6MOZ33N89
+  source_name: LEI register record
+  comment: The contact file of the university in Cologne gives it-sicherheit@uni-koeln.de.
+
+- name: WEBSALE
+  url: https://websale.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://websale.de/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/391200EKPNQ0UV032502
+  source_name: LEI register record
+  comment: The contact file of the online store platform in Nuremberg gives security@websale.de.
+
+- name: Rosenberger
+  url: https://www.rosenberger.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://rosenberger.business/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900B700EAVB9A7552
+  source_name: LEI register record
+  comment: The contact file of the connector maker in Fridolfing gives security@rosenberger.business.
+
+- name: SECaaS.IT
+  url: https://secaas.it
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://secaas.it/en/security/
+  rewards: []
+  source: https://secaas.it/en/security/
+  source_name: SECaaS.IT website
+  comment: The security page of the Frankfurt compliance software company takes reports at hello@secaas.it.
+
+- name: rebuy
+  url: https://www.rebuy.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://rebuy.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/391200WQ3NHDBEVOG927
+  source_name: LEI register record
+  comment: The contact file of the Berlin second-hand electronics shop gives security@rebuy.com.
+
+- name: Ottobock
+  url: https://www.ottobock.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ottobock.com/.well-known/security.txt
+  source: https://www.ottobock.com/de-de/impressum
+  source_name: Ottobock imprint
+  comment: The contact file of the prosthetics maker in Duderstadt gives cert@ottobock.com.
+
+- name: CAD Schroer
+  url: https://www.cad-schroer.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://cad-schroer.com/.well-known/security.txt
+  source: https://www.cad-schroer.com/company/contact/
+  source_name: CAD Schroer contact page
+  comment: The contact file of the engineering software company in Moers gives security@cad-schroer.de.
+
+- name: Parship
+  url: https://www.parship.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.parship.de/.well-known/security.txt
+  source: https://www.parship.de/impressum
+  source_name: Parship imprint
+  comment: The contact file of the Hamburg dating site gives security@parshipgroup.com and has no expiry date.
+
+- name: Neckar IT
+  url: https://www.neckar.it
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.neckar.it/.well-known/security.txt
+  source: https://neckar.it/impressum
+  source_name: Neckar IT imprint
+  comment: The contact file of the software company in Mössingen gives security@neckar.it.

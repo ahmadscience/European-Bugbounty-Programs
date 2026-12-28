@@ -1077,3 +1077,48 @@
   source: https://securepractice.co/support
   source_name: Secure Practice support page
   comment: The support page gives security@securepractice.co for possible vulnerabilities. The security training company is registered in Norway.
+
+- name: FundingPartner
+  url: https://fundingpartner.no
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://fundingpartner.no/security
+  rewards: []
+  security_txt: https://fundingpartner.no/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/636700LJDAHIUYXN0R38
+  source_name: LEI register record
+  comment: The Oslo loan platform follows the OWASP disclosure guide. Reports go to security@fundingpartner.no.
+
+- name: Møller Mobility Group
+  url: https://moller.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://moller.no/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/5299007KP4QRX6IGNE95
+  source_name: LEI register record
+  comment: The contact file of the car dealer group in Oslo gives itsecurity@moller.no.
+
+- name: Morrow Bank
+  url: https://morrowbank.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://morrowbank.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/5967007LIEEXZXF0PK63
+  source_name: LEI register record
+  comment: The contact file of the consumer bank in Lysaker gives security@morrowbank.com.
+
+- name: Kommunion
+  url: https://kommunion.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://kommunion.no/.well-known/security.txt
+  source: https://kommunion.no/
+  source_name: Kommunion website
+  comment: The contact file of the software company in Askim gives security@kommunion.no.

@@ -379,3 +379,61 @@
   source: https://api.gleif.org/api/v1/lei-records/529900AKSYAL7T9CHM52
   source_name: LEI register record
   comment: The web host is based in Linz. Its contact file gives security@world4you.com and expires on 2026-12-31.
+
+- name: "ÖBB"
+  url: https://www.oebb.at
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.oebb.at/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900Q4SDRO8QNBBJ33
+  source_name: LEI register record
+  comment: The contact file of the Austrian Federal Railways in Vienna gives security@oebb.at.
+
+- name: SWARCO
+  url: https://www.swarco.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.swarco.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900BTWJ6SISLJ5854
+  source_name: LEI register record
+  comment: The contact file of the traffic technology group in Wattens gives Security-Meldungen@swarco.de and has no expiry date.
+
+- name: Coesia
+  url: https://www.coesia.com
+  unit: Amaco
+  unit_url: https://www.amaco-solutions.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.amaco-solutions.com/en/vulnerability-disclosure
+  rewards: []
+  source: https://www.amaco-solutions.com/en/contacts
+  source_name: Amaco contact page
+  comment: The medical printing company in Lustenau takes reports on actively exploited flaws and serious incidents in its machines at psirt@amaco-solutions.com.
+
+- name: Europapier
+  url: https://europapier.at
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://europapier.at/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900H8060UQ48NXW62
+  source_name: LEI register record
+  comment: The contact file of the paper wholesaler in Vienna gives security@europapier.at.
+
+- name: Porsche Informatik
+  url: https://porscheinformatik.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://security-report.porscheinformatik.com/security-reporting-policy/
+  rewards: []
+  security_txt: https://security-report.porscheinformatik.com/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900I6GX6MT28MJA80
+  source_name: LEI register record
+  comment: The policy covers the software and digital services of the car trade IT company in Salzburg. The contact file expires on 2026-12-31.

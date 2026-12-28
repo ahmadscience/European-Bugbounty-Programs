@@ -179,3 +179,14 @@
   source: https://www.gamblingcommission.gov.uk/public-register/business/detail/37462
   source_name: UK Gambling Commission register
   comment: The contact file gives security@relax-gaming.com and expires on 2027-11-10. The casino game supplier has its head office in Sliema.
+
+- name: Intellias
+  url: https://intellias.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://intellias.com/.well-known/security.txt
+  source: https://intellias.com/impressum/
+  source_name: Intellias imprint
+  comment: The contact file gives soc@intellias.com and expires on 2027-01-31. The imprint names a company in Sliema, Malta, for the software group with Ukrainian roots.

@@ -281,3 +281,28 @@
   source: https://stalw.art/legal/privacy
   source_name: Stalwart privacy policy
   comment: No paid bug bounty. Reports go to security@stalw.art. The mail server maker is the Spanish company Stalwart Labs S.L.
+
+- name: Check-in Scan
+  url: https://www.checkinscan.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.checkinscan.com/security/
+  rewards: []
+  security_txt: https://www.checkinscan.com/.well-known/security.txt
+  source: https://www.checkinscan.com/aviso-legal/
+  source_name: Check-in Scan legal notice
+  comment: The disclosure policy covers the guest check-in service and takes reports at security@checkinscan.com. The company is based in Mijas.
+
+- name: Coesia
+  url: https://www.coesia.com
+  unit: Volpak
+  unit_url: https://www.volpak.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.volpak.com/en/vulnerability-disclosure
+  rewards: []
+  source: https://www.volpak.com/en/privacy-policy
+  source_name: Volpak privacy policy
+  comment: The pouch packaging machine maker near Barcelona takes reports on actively exploited flaws and serious incidents in its machines at customercare@volpak.com.

@@ -830,3 +830,120 @@
   source: https://www.storeinn.gr/
   source_name: Storeinn website
   comment: The contact file gives security@storeinn.com and expires on 2027-01-01. The self storage company is run from Stockholm.
+
+- name: Coesia
+  url: https://www.coesia.com
+  unit: FlexLink
+  unit_url: https://www.flexlink.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.flexlink.com/en/vulnerability-disclosure
+  rewards: []
+  source: https://www.flexlink.com/en/about-us/legal/legal-info
+  source_name: FlexLink legal information
+  comment: The conveyor system maker in Gothenburg takes reports on actively exploited flaws and serious incidents in its machines at PSIRT@flexlink.com.
+
+- name: Coesia
+  url: https://www.coesia.com
+  unit: Norden Machinery
+  unit_url: https://www.nordenmachinery.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.nordenmachinery.com/en/vulnerability-disclosure
+  rewards: []
+  source: https://www.nordenmachinery.com/en/contacts
+  source_name: Norden Machinery contact page
+  comment: The tube filling machine maker in Kalmar takes reports on actively exploited flaws and serious incidents in its machines at cyber.incidents@nordenmachinery.se.
+
+- name: Dustin
+  url: https://dustin.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://dustin.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/549300C3IRYAOWOT0783
+  source_name: LEI register record
+  comment: The contact file of the IT reseller in Nacka Strand gives security@dustin.com.
+
+- name: Ebeco
+  url: https://www.ebeco.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.ebeco.com/sv/sakerhet/sarbarhetspolicy
+  rewards: []
+  security_txt: https://www.ebeco.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/549300D7XGC8FBTY1B61
+  source_name: LEI register record
+  comment: The policy, in Swedish, covers the connected products, app and services of the underfloor heating maker. Reports go to security@ebeco.com.
+
+- name: Forex
+  url: https://www.forex.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.forex.se/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/894500BGXZUABOZAT148
+  source_name: LEI register record
+  comment: The contact file of the currency exchange in Stockholm gives it.security@forex.se and expires on 2026-12-31.
+
+- name: NIBE
+  url: https://www.nibegroup.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://vdp.nibegroup.com
+  rewards: []
+  security_txt: https://www.nibegroup.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/549300ZQH0FIF1P0MX67
+  source_name: LEI register record
+  comment: A web form takes confidential reports on the products and services of every NIBE Group company.
+
+- name: PostNord Strålfors
+  url: https://www.stralfors.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.stralfors.com/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/549300EZLNCCCLB4JC60
+  source_name: LEI register record
+  comment: The contact file of the business communication company in Malmö gives itsecurity@Stralfors.com.
+
+- name: Skyltmax
+  url: https://skyltmax.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://skyltmax.se/.well-known/security.txt
+  source: https://skyltmax.se/kontakt
+  source_name: Skyltmax contact page
+  comment: The contact file of the sign shop in Landvetter gives security@skyltmax.se.
+
+- name: Viskan
+  url: https://www.viskan.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.viskan.com/en-eu/responsible-disclosure/
+  rewards: []
+  security_txt: https://www.viskan.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/549300OCMSWD0LFW9N66
+  source_name: LEI register record
+  comment: The e-commerce system maker in Borås gives safe harbour and a first reply within 48 hours. Reports go to security@viskan.com.
+
+- name: Sitevision
+  url: https://sitevision.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://sitevision.net/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900DFOEU1FU7XZ998
+  source_name: LEI register record
+  comment: The contact file of the publishing system in Örebro gives soc@sitevision.se.

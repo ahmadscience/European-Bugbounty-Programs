@@ -2,15 +2,23 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in San Marino: 4 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in San Marino: 1 bug bounty and 4 security contacts, each with a link to its source.
 
-**5 named entries** · 4 active · 1 uncertain · 0 paused
+**6 named entries** · 5 active · 1 uncertain · 0 paused
 
-**Jump to:** [Contact only](#contact-only) (5)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (1) · [Contact only](#contact-only) (5)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
 Read the organization's current terms before testing. Neither this list nor a `security.txt` grants permission to test.
+
+## Public bug bounties
+
+Active programs with cash rewards · **1**
+
+|Organization|Reporting|Rewards|Notes and source|
+|---|---|---|---|
+|[Mintlayer](https://www.mintlayer.org)|[Policy](https://www.mintlayer.org/bug-bounty-program)<br>[security.txt](https://www.mintlayer.org/.well-known/security.txt)|<span title="Money">💰</span>|Rewards reach the equivalent of 5,000 US dollars, paid in ML coins after an identity check. RBB S.r.l. in San Marino runs the project.<br>[Mintlayer privacy notice](https://www.mintlayer.org/tc/privacy)|
 
 ## Contact only
 

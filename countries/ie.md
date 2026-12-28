@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Ireland: 2 bug bounties, 34 disclosure policies and 29 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Ireland: 2 bug bounties, 36 disclosure policies and 29 security contacts, each with a link to its source.
 
-**66 named entries** · 65 active · 1 uncertain · 0 paused
+**68 named entries** · 67 active · 1 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (2) · [Disclosure policies](#disclosure-policies) (35) · [Contact only](#contact-only) (29) · [Hall of Fame](#hall-of-fame) (3)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (2) · [Disclosure policies](#disclosure-policies) (37) · [Contact only](#contact-only) (29) · [Hall of Fame](#hall-of-fame) (3)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -34,6 +34,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[AXA](https://www.layahealthcare.ie) - [Laya Healthcare](https://www.layahealthcare.ie)|[Policy](https://www.layahealthcare.ie/privacypolicy/)<br>[security.txt](https://www.layahealthcare.ie/.well-known/security.txt)|-|The contact file gives security@layahealthcare.ie and has no Expires field. The responsible disclosure section is part of the privacy policy. Laya is a Cork health insurer owned by AXA.<br>[Irish companies register](https://opendata.cro.ie/api/3/action/datastore_search?resource_id=3fef41bc-b8f4-4b10-8434-ce51c29b1bba&limit=1&filters=%7B%22company_num%22%3A242048%7D)|
 |[AxxonSoft](https://www.axxonsoft.com)|[Policy](https://www.axxonsoft.com/legal/axxonsoft-vulnerability-disclosure-policy)|-|Reports about its video surveillance software go to security@axxonsoft.com. AxxonSoft Limited is registered in Ireland and is a CVE Numbering Authority there.<br>[Irish companies register](https://opendata.cro.ie/api/3/action/datastore_search?resource_id=3fef41bc-b8f4-4b10-8434-ce51c29b1bba&limit=1&filters=%7B%22company_num%22%3A703205%7D)|
 |[Centrica](https://www.centrica.com) - [Bord Gáis Energy](https://www.bordgaisenergy.ie)|[Policy](https://www.bordgaisenergy.ie/responsible-disclosure)|-|The Irish energy supplier publishes its own reporting form.|
+|[Cimpress](https://cimpress.com)|[Policy](https://cimpress.com/privacy-security/)<br>[security.txt](https://cimpress.com/.well-known/security.txt)|-|The page asks security researchers to email findings on any Cimpress service to bugbounty@cimpress.com and names no rewards. The printing group behind Vistaprint and Pixartprinting is based in Dundalk.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/549300X1IFD75XISOR81)|
 |[Combilift](https://combilift.com)|[Policy](https://combilift.com/vulnerability-disclosure-policy/)|-|The Monaghan manufacturer publishes a coordinated vulnerability disclosure policy that covers its products and digital systems.|
 |[CORE Technology](https://coretechnology.ie)|[Policy](https://coretechnology.ie/vulnerability-disclosure-policy/)|-|The Mitchelstown company states that it pays no monetary rewards for reports.|
 |[Cortona3D](https://cortona3d.com)|[Policy](https://cortona3d.com/en/support)|-|The page takes reports about its technical documentation software. Parallel Graphics Limited runs it from Malahide, County Dublin.<br>[Cortona3D contact page](https://cortona3d.com/en/contacts)|
@@ -56,6 +57,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[OnePageCRM](https://www.onepagecrm.com)|[Policy](https://www.onepagecrm.com/vulnerability-disclosure/)|-|The CRM company is based in Galway.<br>[OnePageCRM privacy policy](https://www.onepagecrm.com/privacy/)|
 |[Phorest](https://www.phorest.com)|[Policy](https://www.phorest.com/security/)|-|The page gives security@phorest.com for reports. The salon software company is based in Dublin.<br>[Irish companies register](https://opendata.cro.ie/api/3/action/datastore_search?resource_id=3fef41bc-b8f4-4b10-8434-ce51c29b1bba&limit=1&filters=%7B%22company_num%22%3A369210%7D)|
 |[PlanningLeads](https://planningleads.ie)|[Policy](https://planningleads.ie/security)<br>[security.txt](https://planningleads.ie/.well-known/security.txt)|-|The contact file gives security@planningleads.ie and expires on 2027-06-30. The page explains how to report a vulnerability in its Irish planning data service.<br>[PlanningLeads privacy notice](https://planningleads.ie/privacy)|
+|[Sitefully](https://sitefully.ie)|[Policy](https://sitefully.ie/security)|-|The security page of the Dublin web design company asks for vulnerability reports at info@sitefully.ie.<br>[Sitefully privacy page](https://sitefully.ie/privacy)|
 |[STERIS](https://www.steris.com)|[Policy](https://www.steris.com/about/product-cybersecurity/coordinated-vulnerability-disclosure-process-at-steris)|-|The process covers its medical devices and software. STERIS plc has its registered office in Dublin and most of its operations in the United States.<br>[Irish companies register](https://opendata.cro.ie/api/3/action/datastore_search?resource_id=3fef41bc-b8f4-4b10-8434-ce51c29b1bba&limit=1&filters=%7B%22company_num%22%3A595593%7D)|
 |[Tines](https://www.tines.com)|[HackerOne](https://www.tines.com/security/)<br>[security.txt](https://www.tines.com/.well-known/security.txt)|-|The official policy links to the HackerOne submission form.|
 |[Trane Technologies](https://www.tranetechnologies.com)|[Policy](https://www.tranetechnologies.com/en/index/company/corporate-governance/policies-practices-disclosures/product-security.html)|-|The page takes reports about its heating and cooling products. Trane Technologies plc has its registered head office near Dublin and most of its operations in the United States.<br>[US securities filings record](https://data.sec.gov/submissions/CIK0001466258.json)|

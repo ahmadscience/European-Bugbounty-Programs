@@ -264,3 +264,14 @@
   source: https://veritas.cy/fine-print/privacy-policy
   source_name: Veritas privacy policy
   comment: The security page asks for vulnerability reports at security@veritas.cy and gives fix times by severity. The operator is G.D. Positive Veritas Limited in Limassol.
+
+- name: MEGOGO
+  url: https://megogo.net
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://megogo.net/.well-known/security.txt
+  source: https://megogo.net/ua/rules
+  source_name: MEGOGO terms
+  comment: The contact file of the streaming service gives secops@megogo.net. The terms name a company registered in Cyprus as the administrator.

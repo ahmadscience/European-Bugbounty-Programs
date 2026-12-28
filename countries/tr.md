@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Türkiye: 1 bug bounty, 32 disclosure policies and 21 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Türkiye: 1 bug bounty, 32 disclosure policies and 22 security contacts, each with a link to its source.
 
-**57 named entries** · 54 active · 2 uncertain · 1 paused
+**58 named entries** · 55 active · 2 uncertain · 1 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (2) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (33) · [Contact only](#contact-only) (21) · [Hall of Fame](#hall-of-fame) (4)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (2) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (33) · [Contact only](#contact-only) (22) · [Hall of Fame](#hall-of-fame) (4)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -81,6 +81,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Çolakoğulları Nakliyat](https://colakogullarinakliyat.com)|[security.txt](https://colakogullarinakliyat.com/.well-known/security.txt)|The contact file of the moving company gives security@colakogullarinakliyat.com.<br>[Çolakoğulları contact page](https://colakogullarinakliyat.com/iletisim/)|
 |[Dream Games](https://www.dreamgames.com)|[security.txt](https://dreamgames.com/.well-known/security.txt)|The contact file of the Istanbul mobile game maker gives cybersecurity@dreamgames.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/789000VJ3H0ZONNYJC07)|
 |[email.tr](https://email.tr)|[security.txt](https://email.tr/.well-known/security.txt)|The contact file of the encrypted mail service gives security@email.tr. Dilimon Teknoloji in Akhisar, Manisa runs it.<br>[email.tr contact page](https://email.tr/iletisim)|
+|[Eryılmaz Bilgisayar](https://eryilmaz.com)|[security.txt](https://eryilmaz.com/.well-known/security.txt)|The contact file of the Istanbul IT company gives security@eryilmaz.com.<br>[Eryılmaz contact page](https://eryilmaz.com/en/contact)|
 |[Fiberix](https://fiberix.com.tr)|[security.txt](https://fiberix.com.tr/.well-known/security.txt)|The contact file of the Turkish internet provider gives guvenlik@fiberix.com.tr.<br>[Fiberix website](https://fiberix.com.tr)|
 |[Güncel Yazılım](https://guncelyazilim.com.tr)|[security.txt](https://guncelyazilim.com.tr/.well-known/security.txt)|The contact file of the Bursa software company gives security@guncelyazilim.com.tr.<br>[Güncel Yazılım contact page](https://guncelyazilim.com.tr/iletisim)|
 |[Han Bilgisayar](https://www.han.com.tr)|[security.txt](https://www.han.com.tr/.well-known/security.txt)|The contact file of the computer and software shop in Nevşehir gives security@hanbilgisayar.com.tr.<br>[Han Bilgisayar contact page](https://www.han.com.tr/iletisim)|

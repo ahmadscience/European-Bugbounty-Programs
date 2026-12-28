@@ -265,3 +265,47 @@
   source: https://www.aliter.com/sk/kontakty
   source_name: Aliter contact page
   comment: Reports go to vulnerability@aliter.com. The defence technology company is based in Bratislava.
+
+- name: LiveAgent
+  url: https://www.liveagent.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.liveagent.com/bug-bounty-program/
+  rewards: [money]
+  source: https://www.liveagent.com/bug-bounty-program/
+  source_name: LiveAgent program page
+  comment: The usual reward is 100 US dollars per verified vulnerability, paid to the first reporter. Quality Unit in Bratislava makes the help desk software.
+
+- name: Kimbino
+  url: https://www.kimbino.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://docs.google.com/document/u/2/d/e/2PACX-1vR19oFT72ptNcn71te26zD-VNmolhbrkHJpFxk29yZ4dc7tWoTh1cGSWt9_gcfJwEY-iZOsRq1VkQ7r/pub
+  rewards: []
+  source: https://www.kimbino.com/contact/
+  source_name: Kimbino contact page
+  comment: The coordinated disclosure policy covers the leaflet app, website and browser extension. Reports go to security@kimbino.com. Kimbino Green is based in Žilina.
+
+- name: Be Lenka
+  url: https://belenka.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://belenka.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/097900CAKA0000277977
+  source_name: LEI register record
+  comment: The contact file of the barefoot shoe maker in Žilina gives dev+security@belenka.com.
+
+- name: Post Affiliate Pro
+  url: https://www.postaffiliatepro.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.postaffiliatepro.com/faq/bug-bounty-program-and-vulnerability-reporting/
+  rewards: []
+  source: https://www.postaffiliatepro.com/faq/bug-bounty-program-and-vulnerability-reporting/
+  source_name: Post Affiliate Pro program guide
+  comment: The guide says that researchers are rewarded but gives no amounts. Quality Unit in Bratislava makes the software, as well as LiveAgent.

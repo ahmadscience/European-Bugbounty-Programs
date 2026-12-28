@@ -846,3 +846,25 @@
   program_url: https://www.barco.com/en/about/trust-center/responsible-disclosure
   rewards: []
   comment: Barco's policy names a product security team and says it does not usually pay. The site blocks automated reading, so the page was only seen through a web search.
+
+- name: Billit
+  url: https://www.billit.eu
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.billit.eu/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/875500V1E3XS0E7O7J64
+  source_name: LEI register record
+  comment: The contact file of the invoicing software company in Ghent gives security@billit.eu.
+
+- name: CrazyGames
+  url: https://www.crazygames.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.crazygames.com/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/648800GQ9R0FJUMCZR72
+  source_name: LEI register record
+  comment: The contact file of the browser game site in Leuven gives security@crazygames.com.

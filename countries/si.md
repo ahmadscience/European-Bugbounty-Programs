@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Slovenia: 7 disclosure policies and 52 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Slovenia: 8 disclosure policies and 53 security contacts, each with a link to its source.
 
-**59 named entries** · 59 active · 0 uncertain · 0 paused
+**61 named entries** · 61 active · 0 uncertain · 0 paused
 
-**Jump to:** [Disclosure policies](#disclosure-policies) (7) · [Contact only](#contact-only) (52) · [Hall of Fame](#hall-of-fame) (1)
+**Jump to:** [Disclosure policies](#disclosure-policies) (8) · [Contact only](#contact-only) (53) · [Hall of Fame](#hall-of-fame) (1)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -20,6 +20,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |---|---|---|---|
 |[Arnes](https://www.arnes.si) - [Register.si](https://www.register.si)|[Policy](https://www.register.si/en/responsible-disclosure-policy/)<br>[security.txt](https://www.register.si/.well-known/security.txt)|-|The .si domain registry accepts reports by email with PGP, promises a reply within 10 working days and no legal action if the rules are followed. It offers no money or Hall of Fame.|
 |[Bankart](https://www.bankart.si)|[Policy](https://www.bankart.si/responsible-disclosure/)<br>[security.txt](https://www.bankart.si/.well-known/security.txt)|-|[Slovenian operator and address](https://www.bankart.si/en/contact-us/)|
+|[ComputoLab](https://computolab.it)|[Policy](https://computolab.it/sicurezza)|-|The construction estimating app from Koper takes no legal action over good-faith reports. Reports go to security@computolab.it.<br>[ComputoLab privacy notice](https://computolab.it/privacy)|
 |[Iskra](https://www.iskra.eu)|[Policy](https://www.iskra.eu/Prijava-ranljivosti-footer/)<br>[security.txt](https://www.iskra.eu/.well-known/security.txt)|-|[Slovenian company registration](https://www.iskra.eu/en/Company-Information/)|
 |[KN MEDIA](https://kombigo.si) - [KombiGo](https://kombigo.si)|[Policy](https://kombigo.si/varnost)|-|The policy gives varnost@kombigo.si, asks for coordinated disclosure and promises confirmation within 5 working days. KN MEDIA d.o.o. in Slovenj Gradec runs the van rental marketplace.<br>[KombiGo contact page](https://kombigo.si/kontakt)|
 |[Positiva rešitve](https://www.positiva.si)|[Policy](https://www.positiva.si/varnost/)<br>[security.txt](https://www.positiva.si/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The Slovenian reporting policy names the operator in Ljubljana and offers public acknowledgement on request.|
@@ -32,6 +33,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 
 |Organization|Reporting|Notes and source|
 |---|---|---|
+|[ACROS Security](https://acrossecurity.com)|[security.txt](https://acrossecurity.com/.well-known/security.txt)|The contact file of the Maribor company behind 0patch gives security@acrossecurity.com and has no expiry date.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/485100LR47JAOBAQIE59)|
 |[Adria Media Ljubljana](https://www.adriamedia.si)|[security.txt](https://www.adriamedia.si/.well-known/security.txt)|The contact file gives security@adriadigital.si and expires on 2027-06-24. The publisher also serves it on its magazine sites, such as Metropolitan and Sensa.<br>[Adria Media company page](https://www.adriamedia.si/o-nas/)|
 |[Agencija Pakt](https://pakt.si)|[security.txt](https://pakt.si/.well-known/security.txt)|The contact file gives info@pakt.si and expires on 2027-11-05. Agencija Pakt d.o.o. is a marketing agency in Komenda.<br>[Agencija Pakt site](https://www.pakt.si/)|
 |[Alternativa](https://mediastream.si) - [mediastream](https://mediastream.si)|[security.txt](https://mediastream.si/.well-known/security.txt)|The contact file gives staff@mediastream.si and expires on 2027-10-23. Alternativa d.o.o. in Ljubljana runs the live streaming service.<br>[mediastream contact page](https://mediastream.si/kontakt/)|

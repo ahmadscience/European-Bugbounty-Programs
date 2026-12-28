@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Norway: 19 bug bounties, 54 disclosure policies and 15 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Norway: 19 bug bounties, 55 disclosure policies and 18 security contacts, each with a link to its source.
 
-**106 named entries** · 88 active · 15 uncertain · 3 paused
+**110 named entries** · 92 active · 15 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (9) · [Private bug bounties](#private-bug-bounties) (13) · [Disclosure policies](#disclosure-policies) (64) · [Contact only](#contact-only) (20) · [Hall of Fame](#hall-of-fame) (20)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (9) · [Private bug bounties](#private-bug-bounties) (13) · [Disclosure policies](#disclosure-policies) (65) · [Contact only](#contact-only) (23) · [Hall of Fame](#hall-of-fame) (20)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -65,6 +65,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Equinor](https://www.equinor.com)|[Policy](https://www.equinor.com/about-us/csirt)|-|-|
 |[Euronext Securities Oslo](https://www.euronext.com)|[Policy](https://www.euronext.com/en/post-trade/euronext-securities/oslo/about-us/vulnerability-reporting)|-|Formerly Verdipapirsentralen, abbreviated VPS.|
 |[Finago](https://finago.no)|[Policy](https://finago.no/trust-center/sikkerhet)|-|See the vulnerability reporting section.|
+|[FundingPartner](https://fundingpartner.no)|[Policy](https://fundingpartner.no/security)<br>[security.txt](https://fundingpartner.no/.well-known/security.txt)|-|The Oslo loan platform follows the OWASP disclosure guide. Reports go to security@fundingpartner.no.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/636700LJDAHIUYXN0R38)|
 |[Gadder](https://gadder.no)|[Policy](https://gadder.no/sikkerhet)<br>[security.txt](https://gadder.no/.well-known/security.txt)|-|The Norwegian policy provides a reporting address, and the privacy notice identifies Gadder AS in Kristiansand.|
 |[Gi Effektivt](https://gieffektivt.no)|[Policy](https://gieffektivt.no/responsible-disclosure)|<span title="Hall of Fame">🏆</span>|Public credit, no cash reward.|
 |[Helse Sør-Øst](https://helse-sorost.no)|[security.txt](https://helse-sorost.no/.well-known/security.txt)|-|Same policy as Sykehuspartner.<br>[Sykehuspartner HF](https://www.sykehuspartner.no/4a7d73/siteassets/documents/sikkerhet/sikkerhet---regionale-bruksvilkar/en-38-responsible-disclosure-policy.pdf)|
@@ -131,7 +132,10 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Forsvaret](https://www.forsvaret.no)|[security.txt](https://www.forsvaret.no/.well-known/security.txt)|-|
 |[Gelato](https://www.gelato.com)|[security.txt](https://www.gelato.com/.well-known/security.txt)|Report vulnerabilities to responsible.disclosure@gelato.com.<br>[Gelato Trust Centre](https://www.gelato.com/trust)|
 |[Gjensidige](https://www.gjensidige.no)|[security.txt](https://www.gjensidige.no/.well-known/security.txt)|The contact file gives sikkerhet@gjensidige.no and expires on 2026-12-31.|
+|[Kommunion](https://kommunion.no)|[security.txt](https://kommunion.no/.well-known/security.txt)|The contact file of the software company in Askim gives security@kommunion.no.<br>[Kommunion website](https://kommunion.no/)|
 |[Kongsberg Gruppen](https://www.kongsberg.com)|[security.txt](https://www.kongsberg.com/.well-known/security.txt)|Contact provided as plain text.|
+|[Møller Mobility Group](https://moller.no)|[security.txt](https://moller.no/.well-known/security.txt)|The contact file of the car dealer group in Oslo gives itsecurity@moller.no.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/5299007KP4QRX6IGNE95)|
+|[Morrow Bank](https://morrowbank.com)|[security.txt](https://morrowbank.com/.well-known/security.txt)|The contact file of the consumer bank in Lysaker gives security@morrowbank.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/5967007LIEEXZXF0PK63)|
 |[NAV](https://www.nav.no)|[security.txt](https://nav.no/.well-known/security.txt)|Contact: soc@nav.no.|
 |[Norkart](https://www.norkart.no)|[security.txt](https://www.norkart.no/.well-known/security.txt)|-|
 |[Sbanken](https://www.sbanken.no)|[security.txt](https://sbanken.no/.well-known/security.txt)|Part of DNB, contact irt@dnb.no.|

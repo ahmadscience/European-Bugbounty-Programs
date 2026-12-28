@@ -727,3 +727,26 @@
   source: https://www.onepagecrm.com/privacy/
   source_name: OnePageCRM privacy policy
   comment: The CRM company is based in Galway.
+
+- name: Cimpress
+  url: https://cimpress.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://cimpress.com/privacy-security/
+  rewards: []
+  security_txt: https://cimpress.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/549300X1IFD75XISOR81
+  source_name: LEI register record
+  comment: The page asks security researchers to email findings on any Cimpress service to bugbounty@cimpress.com and names no rewards. The printing group behind Vistaprint and Pixartprinting is based in Dundalk.
+
+- name: Sitefully
+  url: https://sitefully.ie
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://sitefully.ie/security
+  rewards: []
+  source: https://sitefully.ie/privacy
+  source_name: Sitefully privacy page
+  comment: The security page of the Dublin web design company asks for vulnerability reports at info@sitefully.ie.

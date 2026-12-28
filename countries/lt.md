@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Lithuania: 11 bug bounties, 8 disclosure policies and 3 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Lithuania: 11 bug bounties, 8 disclosure policies and 4 security contacts, each with a link to its source.
 
-**25 named entries** · 22 active · 2 uncertain · 1 paused
+**26 named entries** · 23 active · 2 uncertain · 1 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (12) · [Disclosure policies](#disclosure-policies) (10) · [Contact only](#contact-only) (3) · [Hall of Fame](#hall-of-fame) (5)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (12) · [Disclosure policies](#disclosure-policies) (10) · [Contact only](#contact-only) (4) · [Hall of Fame](#hall-of-fame) (5)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -54,6 +54,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 
 |Organization|Reporting|Notes and source|
 |---|---|---|
+|[Franmax](https://www.franmax.eu)|[security.txt](https://www.franmax.eu/security.txt)|The contact file of the retail IT company in Vilnius gives soc@franmax.eu.<br>[Franmax contact page](https://www.franmax.eu/kontaktai/)|
 |[Ignitis](https://ignitis.lt)|[Contact](https://ignitis.lt/security.txt)|The contact file at the non-standard path publishes soc@ignitis.lt. The group contacts identify AB Ignitis grupė in Vilnius.<br>[Ignitis group contacts](https://ignitisgrupe.lt/kontaktai)|
 |[IThink](https://ithink.lt)|[Contact](https://ithink.lt/en/trust/)<br>[security.txt](https://ithink.lt/.well-known/security.txt)|The trust page and contact file give info@ithink.lt for the Vilnius company.|
 |[MAXIMA LT](https://www.maxima.lt)|[Contact](https://www.maxima.lt/.well-known/security.txt)|The contact file publishes soc@franmax.eu. The company page identifies Maxima LT UAB in Vilnius.<br>[MAXIMA LT contacts and company details](https://www.maxima.lt/en/contacts-and-details)|
