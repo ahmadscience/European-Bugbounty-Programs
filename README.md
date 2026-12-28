@@ -31,7 +31,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**3221 named entries** in 55 countries · 3060 active · 399 bug bounties · 1347 disclosure policies · 1314 contact only · Last updated 2026-12-28
+**3226 named entries** in 55 countries · 3064 active · 399 bug bounties · 1351 disclosure policies · 1314 contact only · Last updated 2026-12-28
 
 ## Countries
 
@@ -52,7 +52,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇨🇾 [Cyprus](countries/cy.md) | 8 | 13 | 4 | 25 |
 | 🇨🇿 [Czechia](countries/cz.md) | 10 | 41 | 111 | 162 |
 | 🇩🇰 [Denmark](countries/dk.md) | 2 | 21 | 20 | 43 |
-| 🇪🇪 [Estonia](countries/ee.md) | 8 | 28 | 52 | 88 |
+| 🇪🇪 [Estonia](countries/ee.md) | 8 | 27 | 52 | 87 |
 | 🇫🇴 [Faroe Islands](countries/fo.md) | - | 1 | 23 | 24 |
 | 🇫🇮 [Finland](countries/fi.md) | 10 | 58 | 78 | 146 |
 | 🇫🇷 [France](countries/fr.md) | 33 | 63 | 48 | 144 |
@@ -69,9 +69,9 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇯🇪 [Jersey](countries/je.md) | - | 8 | 5 | 13 |
 | 🇰🇿 [Kazakhstan](countries/kz.md) | 14 | 11 | 2 | 27 |
 | 🇽🇰 [Kosovo](countries/xk.md) | - | 2 | 11 | 13 |
-| 🇱🇻 [Latvia](countries/lv.md) | 2 | 34 | 1 | 37 |
+| 🇱🇻 [Latvia](countries/lv.md) | 2 | 37 | 1 | 40 |
 | 🇱🇮 [Liechtenstein](countries/li.md) | 4 | 2 | 8 | 14 |
-| 🇱🇹 [Lithuania](countries/lt.md) | 11 | 10 | 4 | 25 |
+| 🇱🇹 [Lithuania](countries/lt.md) | 11 | 12 | 4 | 27 |
 | 🇱🇺 [Luxembourg](countries/lu.md) | 2 | 10 | 3 | 15 |
 | 🇲🇹 [Malta](countries/mt.md) | 1 | 8 | 6 | 15 |
 | 🇲🇩 [Moldova](countries/md.md) | - | 9 | 19 | 28 |
@@ -97,7 +97,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇻🇦 Vatican City | - | - | - | - |
 | 🇪🇺 [European Union institutions](countries/eu.md) | - | 4 | - | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 4 | 14 |
-| **Total** | **399** | **1347** | **1314** | **3060** |
+| **Total** | **399** | **1351** | **1314** | **3064** |
 
 ## Public bug bounties with cash rewards
 
