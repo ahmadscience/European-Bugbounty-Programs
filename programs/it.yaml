@@ -761,7 +761,7 @@
   type: vdp
   program_url: https://www.unlock-security.it/en/vulnerability-disclosure-policy/
   rewards: []
-  security_txt: https://unlock-security.it/.well-known/security.txt
+  security_txt: https://www.unlock-security.it/.well-known/security.txt
   source: https://www.unlock-security.it/en/contact-us/
   source_name: Unlock Security contact page
   comment: The Rome security company offers safe harbour for good-faith research. Reports go to security@unlock-security.it.
