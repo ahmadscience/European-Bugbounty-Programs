@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in the Netherlands: 29 bug bounties, 138 disclosure policies and 44 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in the Netherlands: 29 bug bounties, 138 disclosure policies and 45 security contacts, each with a link to its source.
 
-**223 named entries** · 211 active · 9 uncertain · 3 paused
+**224 named entries** · 212 active · 9 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (25) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (147) · [Contact only](#contact-only) (44) · [Hall of Fame](#hall-of-fame) (34)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (25) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (147) · [Contact only](#contact-only) (45) · [Hall of Fame](#hall-of-fame) (34)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -14,7 +14,7 @@ Read the organization's current terms before testing. Neither this list nor a `s
 
 ## Public bug bounties
 
-Active programs with cash rewards · **21**
+Active programs with cash rewards · **22**
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
@@ -35,7 +35,7 @@ Active programs with cash rewards · **21**
 |[NCSC-NL](https://www.ncsc.nl)|[Policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd)<br>[security.txt](https://www.ncsc.nl/.well-known/security.txt)|<span title="Money">💰</span> <span title="Swag">👕</span> <span title="Hall of Fame">🏆</span>|Central CVD desk for central government; many ministries and agencies, e.g. DigiD, Logius, Defensie and Rijkswaterstaat, refer here. Rewards range from a T-shirt to a gift voucher.|
 |[NHG](https://www.nhg.org)|[Policy](https://www.nhg.org/coordinatedvulnerabilitydisclosure/)<br>[security.txt](https://www.thuisarts.nl/.well-known/security.txt)|<span title="Money">💰</span>|Dutch College of General Practitioners, also runs Thuisarts.nl. Minimum reward is a 50 euro voucher.|
 |[Prosus](https://www.prosus.com)|[Bugcrowd](https://bugcrowd.com/engagements/prosus-og)|<span title="Money">💰</span>|-|
-|[Roadwise Group](https://elektronskavinjeta.si)|[Policy](https://elektronskavinjeta.si/en-GB/responsible-disclosure-policy)|<span title="Swag">👕</span> <span title="Hall of Fame">🏆</span>|The e-vignette seller offers a reward for previously unknown issues, starting at a 50 euro gift certificate, and public credit. Roadwise Group B.V. is based in Utrecht and the policy is on its Slovenian shop.<br>[Roadwise Group terms](https://elektronskavinjeta.si/en-GB/terms-and-conditions)|
+|[Roadwise Group](https://elektronskavinjeta.si)|[Policy](https://elektronskavinjeta.si/en-GB/responsible-disclosure-policy)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|The e-vignette seller offers a reward for previously unknown issues, starting at a 50 euro gift certificate, and public credit. Roadwise Group B.V. is based in Utrecht and the policy is on its Slovenian and Polish shops.<br>[Roadwise Group terms](https://elektronskavinjeta.si/en-GB/terms-and-conditions)|
 |[Sendcloud](https://www.sendcloud.com)|[Policy](https://www.sendcloud.com/bug-bounty-program/)|Unspecified|Reports go to security@sendcloud.com. No amounts are published. The shipping software company is registered in the Netherlands.<br>[Sendcloud about page](https://www.sendcloud.com/about-us/)|
 |[Social Deal](https://www.socialdeal.nl)|[Intigriti](https://www.intigriti.com/programs/socialdeal/socialdeal/detail)|<span title="Money">💰</span>|-|
 |[University of Amsterdam](https://www.uva.nl)|[Zerocopter](https://www.uva.nl/en/about-the-university/information-for-suppliers-and-external-contacts/security-working-safely-online/coordinated-vulnerability-disclosure)|<span title="Money">💰</span> <span title="Swag">👕</span>|Rewards range from a small token of appreciation to gift cards.|
@@ -247,6 +247,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Robeco](https://www.robeco.com)|[security.txt](https://robeco.com/.well-known/security.txt)|The asset manager is based in Rotterdam. Its contact file gives securitymngt@robeco.nl.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/IS8DZW1TZSQ8YPXVRC46)|
 |[Rotom](https://www.rotom.eu)|[security.txt](https://rotom.cz/.well-known/security.txt)|The contact file of the pallet company gives security@rotom.eu. The file expired on 2024-08-02.<br>[GLEIF LEI record](https://api.gleif.org/api/v1/lei-records/724500I07CGJZCA6PN65)|
 |[Royal IHC](https://www.royalihc.com)|[security.txt](https://royalihc.com/.well-known/security.txt)|The Dutch shipbuilder's contact file gives abuse@royalihc.com and links to a disclosure policy that blocks automated reading.<br>[Royal IHC contact page](https://www.royalihc.com/contact)|
+|[Royal NNZ Group](https://www.nnz.com)|[security.txt](https://www.nnz.pl/.well-known/security.txt)|The contact file of the packaging group in Groningen gives security@nnz.nl. The file expired on 2024-06-01.<br>[GLEIF record](https://api.gleif.org/api/v1/lei-records/724500U8QXS169WHSI41)|
 |[Simbase](https://simbase.com)|[security.txt](https://simbase.com/.well-known/security.txt)|The contact file of the Dutch SIM card company links to a report form. It expires on 2027-03-13.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/724500LIHDRWWCLGL204)|
 |[Simulator Corporate](https://liquidfc.gg) - [Liquid FC](https://liquidfc.gg)|[security.txt](https://liquidfc.gg/.well-known/security.txt)|The contact file gives info@teamliquid.com and expires on 2027-04-15. The mailbox belongs to Team Liquid. Simulator Corporate B.V. in Alkmaar runs the academy site.<br>[Liquid FC privacy policy](https://liquidfc.gg/privacy-policy)|
 |[Stedin](https://www.stedin.net)|[security.txt](https://www.stedin.net/.well-known/security.txt)|-|

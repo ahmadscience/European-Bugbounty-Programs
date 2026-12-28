@@ -31,7 +31,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**3125 named entries** in 55 countries · 2964 active · 399 bug bounties · 1316 disclosure policies · 1249 contact only · Last updated 2026-12-28
+**3221 named entries** in 55 countries · 3060 active · 399 bug bounties · 1347 disclosure policies · 1314 contact only · Last updated 2026-12-28
 
 ## Countries
 
@@ -42,7 +42,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇦🇱 [Albania](countries/al.md) | - | 6 | 9 | 15 |
 | 🇦🇩 [Andorra](countries/ad.md) | - | 2 | 8 | 10 |
 | 🇦🇲 [Armenia](countries/am.md) | - | 8 | 10 | 18 |
-| 🇦🇹 [Austria](countries/at.md) | 5 | 19 | 24 | 48 |
+| 🇦🇹 [Austria](countries/at.md) | 5 | 19 | 25 | 49 |
 | 🇦🇿 [Azerbaijan](countries/az.md) | 2 | 3 | 21 | 26 |
 | 🇧🇾 [Belarus](countries/by.md) | - | 3 | 36 | 39 |
 | 🇧🇪 [Belgium](countries/be.md) | 29 | 29 | 7 | 65 |
@@ -57,7 +57,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇫🇮 [Finland](countries/fi.md) | 10 | 58 | 78 | 146 |
 | 🇫🇷 [France](countries/fr.md) | 33 | 63 | 48 | 144 |
 | 🇬🇪 [Georgia](countries/ge.md) | - | 8 | 4 | 12 |
-| 🇩🇪 [Germany](countries/de.md) | 38 | 102 | 99 | 239 |
+| 🇩🇪 [Germany](countries/de.md) | 38 | 108 | 107 | 253 |
 | 🇬🇮 [Gibraltar](countries/gi.md) | - | 4 | 9 | 13 |
 | 🇬🇷 [Greece](countries/gr.md) | 1 | 12 | 11 | 24 |
 | 🇬🇬 [Guernsey](countries/gg.md) | - | 5 | 2 | 7 |
@@ -77,10 +77,10 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇲🇩 [Moldova](countries/md.md) | - | 9 | 19 | 28 |
 | 🇲🇨 [Monaco](countries/mc.md) | - | - | 2 | 2 |
 | 🇲🇪 [Montenegro](countries/me.md) | - | 1 | 7 | 8 |
-| 🇳🇱 [Netherlands](countries/nl.md) | 29 | 138 | 44 | 211 |
+| 🇳🇱 [Netherlands](countries/nl.md) | 29 | 138 | 45 | 212 |
 | 🇲🇰 [North Macedonia](countries/mk.md) | - | 3 | 13 | 16 |
 | 🇳🇴 [Norway](countries/no.md) | 19 | 57 | 19 | 95 |
-| 🇵🇱 [Poland](countries/pl.md) | 16 | 10 | 21 | 47 |
+| 🇵🇱 [Poland](countries/pl.md) | 16 | 33 | 76 | 125 |
 | 🇵🇹 [Portugal](countries/pt.md) | 1 | 16 | 35 | 52 |
 | 🇷🇴 [Romania](countries/ro.md) | 3 | 46 | 61 | 110 |
 | 🇷🇺 [Russia](countries/ru.md) | 21 | 3 | - | 24 |
@@ -88,20 +88,20 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇷🇸 [Serbia](countries/rs.md) | - | 9 | 5 | 14 |
 | 🇸🇰 [Slovakia](countries/sk.md) | 4 | 31 | 28 | 63 |
 | 🇸🇮 [Slovenia](countries/si.md) | - | 8 | 53 | 61 |
-| 🇪🇸 [Spain](countries/es.md) | 6 | 38 | 18 | 62 |
+| 🇪🇸 [Spain](countries/es.md) | 6 | 39 | 18 | 63 |
 | 🇸🇪 [Sweden](countries/se.md) | 12 | 33 | 42 | 87 |
-| 🇨🇭 [Switzerland](countries/ch.md) | 35 | 86 | 26 | 147 |
+| 🇨🇭 [Switzerland](countries/ch.md) | 35 | 87 | 26 | 148 |
 | 🇹🇷 [Türkiye](countries/tr.md) | 1 | 34 | 22 | 57 |
 | 🇺🇦 [Ukraine](countries/ua.md) | 5 | 9 | 33 | 47 |
 | 🇬🇧 [United Kingdom](countries/gb.md) | 50 | 91 | 43 | 184 |
 | 🇻🇦 Vatican City | - | - | - | - |
 | 🇪🇺 [European Union institutions](countries/eu.md) | - | 4 | - | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 4 | 14 |
-| **Total** | **399** | **1316** | **1249** | **2964** |
+| **Total** | **399** | **1347** | **1314** | **3060** |
 
 ## Public bug bounties with cash rewards
 
-345 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
+346 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -361,6 +361,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Requirement Yogi](https://www.requirementyogi.com)|🇫🇷 [France](countries/fr.md)|[Bugcrowd](https://bugcrowd.com/engagements/requirement-yogi)|<span title="Money">💰</span>|Atlassian Marketplace app vendor based in Sophia-Antipolis.|
 |[resolution](https://www.resolution.de)|🇩🇪 [Germany](countries/de.md)|[Bugcrowd](https://bugcrowd.com/engagements/resolutionde)|<span title="Money">💰</span>|Atlassian Marketplace app vendor in Zweibrücken. Rewards of up to 1,500 USD on the roster.<br>[Atlassian Marketplace vendor address](https://marketplace.atlassian.com/vendors/1210947)|
 |[RIPE NCC](https://www.ripe.net)|🌐 [International organisations](countries/int.md)|[Intigriti](https://www.intigriti.com/programs/ripencc/ripencc/detail)<br>[security.txt](https://www.ripe.net/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Regional Internet Registry, legally an association under Dutch law in Amsterdam.|
+|[Roadwise Group](https://elektronskavinjeta.si)|🇳🇱 [Netherlands](countries/nl.md)|[Policy](https://elektronskavinjeta.si/en-GB/responsible-disclosure-policy)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|The e-vignette seller offers a reward for previously unknown issues, starting at a 50 euro gift certificate, and public credit. Roadwise Group B.V. is based in Utrecht and the policy is on its Slovenian and Polish shops.<br>[Roadwise Group terms](https://elektronskavinjeta.si/en-GB/terms-and-conditions)|
 |[S-Pankki](https://www.s-pankki.fi)|🇫🇮 [Finland](countries/fi.md)|[HackerOne](https://hackerone.com/s-pankki)<br>[security.txt](https://www.s-pankki.fi/.well-known/security.txt)|<span title="Money">💰</span>|The contact file writes its mailbox as turvallisuus at s-pankki.fi, so automated tools cannot read it. The bank is based in Helsinki.<br>[Finnish business register](https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=2557308-3)|
 |[SaaSJet](https://saasjet.com)|🇵🇱 [Poland](countries/pl.md)|[Bugcrowd](https://bugcrowd.com/engagements/saasjet)|<span title="Money">💰</span>|Atlassian Marketplace app vendor.|
 |[Salesflare](https://salesflare.com)|🇧🇪 [Belgium](countries/be.md)|[Policy](https://salesflare.com/vdp)|<span title="Money">💰</span>|Bounties are usually between 20 and 80 USD. The CRM company is based in Antwerp.<br>[Salesflare terms](https://salesflare.com/terms)|

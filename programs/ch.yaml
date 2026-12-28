@@ -1565,3 +1565,14 @@
   source: https://www.glencore.com/service/report-vulnerability
   source_name: Glencore report page
   comment: The mining and trading group in Baar runs a disclosure program with a report form.
+
+- name: Wetrok
+  url: https://www.wetrok.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://wetrok.pl/pl_en/vulnerability-disclosure-policy
+  rewards: []
+  source: https://www.wetrok.com/de_ch/impressum
+  source_name: Wetrok page footer
+  comment: The cleaning machine maker in Kloten takes reports through a form or at productsecurity@wetrok.com.

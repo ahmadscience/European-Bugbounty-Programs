@@ -860,3 +860,42 @@ Most contact files belong to site builders, hosts and shop platforms and were se
 - Already expired: Písek Hospital, Rotom, RedSión, AI-Squads, easyname, FaceUp, Logic4, Triple and Ontinet.
 
 **Link check.** On 2026-12-28 a full check of 8,826 URLs, run before the last Spanish batch was added, returned 8,227 ok, 585 blocked and 14 dead. Nine of the dead ones are older entries: GOVCERT.LU (expired certificate), Verify.ge and the Canton of Jura. The other five, SNYFT and Unlock Security, fail only on some runs and open normally from elsewhere. The URLs added after that were opened separately and none returned 404.
+
+## Host-inventory pass · Poland · 2026-12-28
+
+**Method.** Same as the pass over [Spain, Czechia and Slovakia](#host-inventory-pass--spain-czechia-and-slovakia--2026-12-28). Poland has about 531,000 domains in the December Common Crawl index and the top-site lists. The pass asked 250,000 of them for a contact file: top sites, pages whose address looks like a policy and public bodies first, then the most captured others. About 281,000 have not been asked. Operators were matched to the Polish court register, the legal entity register or the site's own legal page.
+
+| Country domain | Domains asked | Contact files found | Refused (403) | TLS, connection or timeout failures |
+|---|---|---|---|---|
+| .pl | 250,000 | 5,123 | 8,758 | 18,717 |
+
+17,765 Polish pages with a policy-like address were read, and 374 parent or contact domains named in the files were asked for their own file.
+
+**The state bug bounty was already listed.** NASK and CERT Polska opened a paid program for public bodies on hack.cert.pl in 2026. Press reports name gov.pl, NASK, CERT Polska, the Władysławowo commune and the mSzyfr messenger as the first participants. Look there for new public bodies every month.
+
+**The Cyber Resilience Act shows up again.** Polish makers now publish product security pages: AAT, Brager, Grenton, Lumel, Merrid, PESA, Kombud and Proline.
+
+**What was added.** 96 entries: Poland 78, Germany 14, and one each for Switzerland, the Netherlands, Austria and Spain.
+
+**Rejected**
+
+- Head office outside Europe: Intel, Autodesk and the ABCP car parts shops. Roger follows the policy of its parent ASSA ABLOY.
+- About fifteen IPTV sales sites that share one template, plus a game boosting site. None names an operator.
+- Sole traders and private individuals, who are not listed by name.
+- Agency or vendor mailboxes on customer sites: STAS Poland, Metalbit and MasterEdukacja.
+- A general or personal mailbox only: Pietrowe, KKN, Końskowola, Skribly, Flydeal, eparagony.pl and UOKiK, which sends incidents to CSIRT GOV.
+- Hosting files with one contact and a one-month expiry, made anew on each request.
+- Local sites of groups already listed: Vilgain, Dasonele, Daikin Europe, Drahtseile24, inFakt of Visma and Paysera.
+
+**Leads left for later**
+
+- Site or operator page blocked here: Jakdojade, Bricoman Poland, Compit, Lux Perfumy and Prymus AGD.
+- Operator not named or not located: Bookero, Niebezpiecznik, CLOAKED, Cyberowi, InfoMeteo, Kultura w Zasięgu, UMGI, Best of Five, Sockio, DPK System, e-Sobotka, iBizz and Find Service History.
+- Netia publishes an incident response profile with a form, but it does not mention flaws in its own systems.
+- BDO Poland uses the mailbox of BDO's global office. The Staromiejski Dom Kultury file has a broken contact address.
+
+**Recheck soon**
+
+- Rossmann ends on 2026-12-31 and Merrid Controls on 2027-01-01. The PESA file expired on 2026-07-02, but its policy page is current.
+
+**Link check.** On 2026-12-28 a full check of 8,990 URLs, run on the first Polish batch, returned 8,474 ok, 508 blocked and 8 dead. All eight are older entries: SNYFT, which fails only on GitHub's checker, Verify.ge, which is marked unknown, and the Canton of Jura. The Polish URLs added after that were opened separately and none returned 404.
