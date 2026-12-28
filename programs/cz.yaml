@@ -501,3 +501,15 @@
   source: https://www.dmpagency.cz/cs/kontakty
   source_name: dmpagency contact page
   comment: The contact file of the Prague marketing agency gives security@dmpagency.cz and has no expiry date.
+
+- name: Railsformers
+  url: https://www.railsformers.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://security.rails.cz/vulnerability-disclosure.html
+  rewards: []
+  security_txt: https://www.railsformers.com/.well-known/security.txt
+  source: https://www.railsformers.com/
+  source_name: Railsformers website
+  comment: The policy of the Ostrava software company also covers Reservatic, Hedurio and Sucto. Reports go to security@railsformers.com.

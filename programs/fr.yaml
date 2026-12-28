@@ -1344,3 +1344,47 @@
   source: https://zenpark.com/
   source_name: Zenpark website
   comment: The contact file of the French parking service gives security@zenpark.com.
+
+- name: La Redoute
+  url: https://www.laredoute.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.laredoute.fr/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/969500N8478XR49SLX54
+  source_name: LEI register record
+  comment: The contact file of the Roubaix fashion and home shop links to a report form on Yogosha. The file expired on 2025-12-31 and its policy page blocks automated reading.
+
+- name: Leroy Merlin
+  url: https://www.leroymerlin.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.leroymerlin.it/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/549300MIFJ37MRBXG431
+  source_name: LEI register record
+  comment: The contact file on the Italian site gives the French company's address, csirt@leroymerlin.fr. The home improvement chain is based in Ronchin.
+
+- name: Selectra
+  url: https://selectra.info
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://selectra.info/.well-known/security.txt
+  source: https://selectra.info/
+  source_name: Selectra website
+  comment: The contact file of the Paris energy price comparison service gives security@selectra.info and has no expiry date.
+
+- name: Tranquil IT
+  url: https://www.tranquil.it
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.tranquil.it/.well-known/security.txt
+  source: https://www.tranquil.it/
+  source_name: Tranquil IT website
+  comment: The contact file of the software company behind WAPT gives security@tranquil.it. The company is in Saint-Sébastien-sur-Loire.

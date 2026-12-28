@@ -868,3 +868,14 @@
   source: https://api.gleif.org/api/v1/lei-records/648800GQ9R0FJUMCZR72
   source_name: LEI register record
   comment: The contact file of the browser game site in Leuven gives security@crazygames.com.
+
+- name: Easyfairs
+  url: https://www.easyfairs.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.easyfairs.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/699400A4JGZ5QAH02X75
+  source_name: LEI register record
+  comment: The contact file of the trade fair organizer near Brussels gives security@easyfairs.com and has no expiry date.

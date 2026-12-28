@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Czechia: 10 bug bounties, 11 disclosure policies and 25 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Czechia: 10 bug bounties, 12 disclosure policies and 25 security contacts, each with a link to its source.
 
-**48 named entries** · 46 active · 1 uncertain · 1 paused
+**49 named entries** · 47 active · 1 uncertain · 1 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (12) · [Disclosure policies](#disclosure-policies) (11) · [Contact only](#contact-only) (25) · [Hall of Fame](#hall-of-fame) (5)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (12) · [Disclosure policies](#disclosure-policies) (12) · [Contact only](#contact-only) (25) · [Hall of Fame](#hall-of-fame) (5)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -46,6 +46,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Notino](https://www.notino.cz)|[Policy](https://www.notino.com/vulnerability-disclosure/)|<span title="Hall of Fame">🏆</span>|[Notino acknowledgements](https://www.notino.com/acknowledgements/)|
 |[NÚKIB](https://nukib.gov.cz)|[Policy](https://nukib.gov.cz/cs/kontakty/cvd-politika/)|<span title="Hall of Fame">🏆</span>|Covers nukib.gov.cz. The government CERT at NÚKIB is also the national CVD coordinator.|
 |[Raiffeisen Bank International](https://www.rbinternational.com) - [Raiffeisenbank](https://www.rb.cz)|[Policy](https://www.rb.cz/cvd-policy)<br>[security.txt](https://rb.cz/.well-known/security.txt)|-|No financial rewards. High and critical findings get personal recognition.|
+|[Railsformers](https://www.railsformers.com)|[Policy](https://security.rails.cz/vulnerability-disclosure.html)<br>[security.txt](https://www.railsformers.com/.well-known/security.txt)|-|The policy of the Ostrava software company also covers Reservatic, Hedurio and Sucto. Reports go to security@railsformers.com.<br>[Railsformers website](https://www.railsformers.com/)|
 |[Weblate](https://weblate.org)|[Policy](https://docs.weblate.org/en/latest/contributing/issues.html#security)<br>[security.txt](https://weblate.org/.well-known/security.txt)|-|Reports go to security@weblate.org or GitHub. The translation service is run by Weblate s.r.o. in Cvikov.<br>[Weblate about page](https://weblate.org/en/about/)|
 |[WPJ](https://www.wpj.cz)|[Policy](https://www.wpj.cz/security-policy/)<br>[security.txt](https://www.wpj.cz/.well-known/security.txt)|-|The policy covers the WPJshop platform and the shops on it. Rewards are rare and at the company's discretion. Reports go to security@wpj.cz.<br>[WPJ contact page](https://www.wpj.cz/kontakt/)|
 

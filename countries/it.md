@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Italy: 3 bug bounties, 72 disclosure policies and 25 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Italy: 3 bug bounties, 72 disclosure policies and 30 security contacts, each with a link to its source.
 
-**101 named entries** · 100 active · 0 uncertain · 1 paused
+**106 named entries** · 105 active · 0 uncertain · 1 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (4) · [Disclosure policies](#disclosure-policies) (72) · [Contact only](#contact-only) (25) · [Hall of Fame](#hall-of-fame) (9)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (4) · [Disclosure policies](#disclosure-policies) (72) · [Contact only](#contact-only) (30) · [Hall of Fame](#hall-of-fame) (9)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -116,21 +116,26 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[DealerMAX](https://dealermax.app)|[security.txt](https://dealermax.app/.well-known/security.txt)|The contact file of the car dealer software gives security@dealermax.app. Azure in Buccinasco runs it.<br>[DealerMAX terms](https://dealermax.app/terms)|
 |[Denovo](https://denovo.srl)|[security.txt](https://denovo.srl/.well-known/security.txt)|The contact file of the AI and electronics company in Terni province gives security@denovo.srl.<br>[Denovo contact page](https://denovo.srl/contattaci/)|
 |[Dimensione](https://www.dimensione.com)|[security.txt](https://www.dimensione.com/.well-known/security.txt)|The contact file of the Italian internet provider gives security.report@dimensione.com.<br>[Dimensione contact page](https://www.dimensione.com/portale/contattaci.php)|
+|[Dottor Marc](https://www.dottormarc.it)|[security.txt](https://www.dottormarc.it/.well-known/security.txt)|The contact file of the Verona data recovery and security company gives security@dottormarc.it.<br>[Dottor Marc contact page](https://www.dottormarc.it/contatti/)|
 |[ELECTE](https://electe.net)|[security.txt](https://electe.net/.well-known/security.txt)|The contact file of the Milan data analytics company gives security@electe.net.<br>[ELECTE privacy policy](https://electe.net/privacy)|
 |[ENAV](https://www.enav.it)|[security.txt](https://enav.it/.well-known/security.txt)|The contact file of the Italian air traffic control company in Rome gives cert@enav.it and has no expiry date.<br>[ENAV website](https://www.enav.it/)|
+|[G Tech Group](https://gtechgroup.it)|[security.txt](https://gtechgroup.it/.well-known/security.txt)|The contact file of the hosting and IT company in Giustino gives security@gtechgroup.it and expires on 2027-01-01.<br>[G Tech Group contact page](https://gtechgroup.it/contatti/)|
 |[ICCOM](https://www.iccom.it)|[security.txt](https://www.iccom.it/.well-known/security.txt)|The contact file of the Turin internet provider gives security@iccom.it.<br>[ICCOM website](https://www.iccom.it/)|
 |[Itasolution](https://www.itasolution.it)|[security.txt](https://itasolution.it/.well-known/security.txt)|The contact file of the Palermo IT company gives security@itasolution.it.<br>[Itasolution website](https://www.itasolution.it/it/)|
 |[Marangoni](https://www.marangoni.com)|[security.txt](https://www.marangoni.com/.well-known/security.txt)|The contact file of the tyre retreading group gives ict-security@marangoni.com. Marangoni S.p.A. is an Italian company.<br>[Marangoni website](https://www.marangoni.com/)|
+|[Multiversity](https://www.multiversity.it)|[security.txt](https://multiversity.it/.well-known/security.txt)|The contact file of the Rome group of online universities, among them Pegaso, gives security@multiversity.it and has no expiry date.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/8945002RM8LY280ZUC12)|
 |[NetAddiction](https://www.netaddiction.it)|[security.txt](https://netaddiction.it/.well-known/security.txt)|The contact file of the games publisher in Terni gives security@netaddiction.it.<br>[NetAddiction website](https://www.netaddiction.it/)|
 |[Omniproject](https://omniproject.it)|[security.txt](https://omniproject.it/.well-known/security.txt)|The contact file of the Rome software company gives security@omniproject.it and links to its contact form.<br>[Omniproject website](https://omniproject.it/)|
 |[One AM](https://www.oneam.it)|[security.txt](https://www.oneam.it/.well-known/security.txt)|The contact file of the software company with offices in Lecco and Brescia gives security@oneam.it and expires on 2026-12-31.<br>[One AM website](https://www.oneam.it/)|
 |[Pedrali](https://www.pedrali.com)|[security.txt](https://pedrali.com/.well-known/security.txt)|The contact file of the furniture maker in Mornico al Serio gives security@pedrali.it.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/8156006086CBB72C5681)|
 |[PhotoSì](https://www.photosi.com)|[security.txt](https://www.photosi.com/.well-known/security.txt)|The contact file of the photo printing company in Riccione gives security@photosi.com.<br>[PhotoSì website](https://www.photosi.com/en/)|
+|[Profumeria Marino](https://www.profumeriamarino.it)|[security.txt](https://www.profumeriamarino.it/.well-known/security.txt)|The contact file of the Crotone perfume shop gives security@profumeriamarino.it.<br>[Profumeria Marino website](https://www.profumeriamarino.it/)|
 |[Raiffeisen Information Service](https://www.ris.bz.it)|[security.txt](https://ris.bz.it/.well-known/security.txt)|The IT provider of the South Tyrol Raiffeisen banks gives security@raiffeisen.it. The file expired on 2025-12-31.<br>[Raiffeisen Information Service page](https://www.ris.bz.it/security-policy.html)|
 |[Satispay](https://www.satispay.com)|[security.txt](https://www.satispay.com/.well-known/security.txt)|The contact file of the Milan payment company gives security@satispay.com.<br>[Satispay careers page](https://www.satispay.com/it-it/lavorare-in-satispay/)|
 |[Seeweb](https://www.seeweb.it)|[security.txt](https://www.seeweb.it/.well-known/security.txt)|The contact file of the cloud provider in Frosinone gives soc@seeweb.it.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/8156006FAE497E75B181)|
 |[Shielder](https://www.shielder.com)|[security.txt](https://www.shielder.com/.well-known/security.txt)|The contact file of the security testing company in Pinerolo gives security@shielder.com.<br>[Shielder contact page](https://www.shielder.com/contacts/)|
 |[TeamSystem](https://www.teamsystem.com)|[security.txt](https://www.teamsystem.com/.well-known/security.txt)|The contact file gives cyber@teamsystem.com.|
+|[Traderlink](https://www.traderlink.it)|[security.txt](https://www.traderlink.it/.well-known/security.txt)|The contact file of the stock market data site in Rimini gives security@traderlink.it and has no expiry date.<br>[Traderlink website](https://www.traderlink.it/)|
 |[University of Genoa](https://unige.it)|[security.txt](https://unige.it/.well-known/security.txt)|The contact file gives incidenti.ict@unige.it.|
 |[Wevion](https://wevion.ai)|[security.txt](https://wevion.ai/.well-known/security.txt)|The contact file and the security page give security@wevion.ai. Bhblasted SRL SB in Italy runs the service.<br>[Wevion security page](https://wevion.ai/en/security/)|
 

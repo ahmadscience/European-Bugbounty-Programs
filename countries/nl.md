@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in the Netherlands: 29 bug bounties, 133 disclosure policies and 36 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in the Netherlands: 29 bug bounties, 133 disclosure policies and 38 security contacts, each with a link to its source.
 
-**210 named entries** · 198 active · 9 uncertain · 3 paused
+**212 named entries** · 200 active · 9 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (25) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (142) · [Contact only](#contact-only) (36) · [Hall of Fame](#hall-of-fame) (34)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (25) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (142) · [Contact only](#contact-only) (38) · [Hall of Fame](#hall-of-fame) (34)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -216,11 +216,13 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Air Miles](https://www.airmiles.nl)|[security.txt](https://www.airmiles.nl/.well-known/security.txt)|The policy page named in security.txt did not render without JavaScript.|
 |[ASML](https://www.asml.com)|[security.txt](https://www.asml.com/.well-known/security.txt)|-|
 |[bol](https://www.bol.com)|[security.txt](https://bol.com/.well-known/security.txt)|The contact file gives rd@bol.com. The online shop is based in Utrecht.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/724500PI68UVLK7E3S11)|
+|[Canon](https://www.canon-europe.com) - [Canon Europe](https://www.canon-europe.com)|[security.txt](https://www.canon.it/.well-known/security.txt)|The contact file on the group's local sites gives appsec@canon-europe.com, and product-security@canon-europe.com for products. The policy page blocks automated reading. The European head office is in Amstelveen.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/724500XYGKFSSGNW4611)|
 |[Conclusion](https://www.conclusion.nl)|[security.txt](https://conclusion.nl/.well-known/security.txt)|The IT group is based in Utrecht. Its contact file gives security@conclusion.nl.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/724500H79E2CYR4J1176)|
 |[Coolblue](https://www.coolblue.nl)|[security.txt](https://www.coolblue.nl/.well-known/security.txt)|-|
 |[Corendon](https://www.corendon.nl)|[security.txt](https://www.corendon.nl/.well-known/security.txt)|The contact file of the Badhoevedorp travel company gives vulnerability@corendon.nl.<br>[Corendon contact page](https://www.corendon.nl/contact)|
 |[DSW Zorgverzekeraar](https://www.dsw.nl)|[security.txt](https://www.dsw.nl/.well-known/security.txt)|-|
 |[Eerste Kamer](https://www.eerstekamer.nl)|[security.txt](https://eerstekamer.nl/.well-known/security.txt)|The contact file of the upper house of the Dutch parliament sends reports to the national cyber security centre. It expires on 2027-01-31.|
+|[enflow](https://enflow.nl)|[security.txt](https://enflow.nl/.well-known/security.txt)|The contact file of the web agency in Alphen aan den Rijn gives security@enflow.nl.<br>[enflow contact page](https://enflow.nl/contact)|
 |[FixPart](https://fixpart.nl)|[security.txt](https://fixpart.nl/.well-known/security.txt)|The contact file of the spare parts shop in Nijmegen gives security@fixpart.com.<br>[FixPart terms](https://fixpart.nl/algemene-voorwaarden)|
 |[Gemeente Almere](https://www.almere.nl)|[security.txt](https://www.almere.nl/.well-known/security.txt)|-|
 |[Gemeente Eindhoven](https://www.eindhoven.nl)|[security.txt](https://www.eindhoven.nl/.well-known/security.txt)|-|

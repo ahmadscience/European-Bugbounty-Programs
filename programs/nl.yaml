@@ -2121,3 +2121,27 @@
   source: https://fixpart.nl/algemene-voorwaarden
   source_name: FixPart terms
   comment: The contact file of the spare parts shop in Nijmegen gives security@fixpart.com.
+
+- name: Canon
+  url: https://www.canon-europe.com
+  unit: Canon Europe
+  unit_url: https://www.canon-europe.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.canon.it/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/724500XYGKFSSGNW4611
+  source_name: LEI register record
+  comment: The contact file on the group's local sites gives appsec@canon-europe.com, and product-security@canon-europe.com for products. The policy page blocks automated reading. The European head office is in Amstelveen.
+
+- name: enflow
+  url: https://enflow.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://enflow.nl/.well-known/security.txt
+  source: https://enflow.nl/contact
+  source_name: enflow contact page
+  comment: The contact file of the web agency in Alphen aan den Rijn gives security@enflow.nl.

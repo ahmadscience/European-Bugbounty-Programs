@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Germany: 37 bug bounties, 73 disclosure policies and 84 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Germany: 37 bug bounties, 74 disclosure policies and 87 security contacts, each with a link to its source.
 
-**200 named entries** · 194 active · 3 uncertain · 3 paused
+**204 named entries** · 198 active · 3 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (33) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (75) · [Contact only](#contact-only) (85) · [Hall of Fame](#hall-of-fame) (17)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (33) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (76) · [Contact only](#contact-only) (88) · [Hall of Fame](#hall-of-fame) (17)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -117,6 +117,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[KDE](https://kde.org)|[Policy](https://kde.org/info/security/)<br>[security.txt](https://kde.org/.well-known/security.txt)|-|No bug bounty. Reports go to security@kde.org. The association behind the free desktop software is registered in Germany.<br>[KDE e.V. contact page](https://ev.kde.org/contact/)|
 |[Keenetic](https://keenetic.com)|[Policy](https://keenetic.com/en/security)<br>[security.txt](https://keenetic.com/.well-known/security.txt)|-|The router maker in Offenbach takes vulnerability reports by form and at security@keenetic.com, with safe harbor. Its bug bounty is paused while it moves to a private Bugcrowd program.<br>[Keenetic legal information](https://keenetic.com/en/legal)|
 |[Kirby](https://getkirby.com)|[Policy](https://getkirby.com/security)<br>[security.txt](https://getkirby.com/.well-known/security.txt)|-|Reports go to security@getkirby.com. The content management system is made by Content Folder GmbH & Co. KG.<br>[Kirby contact page](https://getkirby.com/contact)|
+|[komoot](https://www.komoot.com)|[Policy](https://www.komoot.com/security/bug-bounty)<br>[security.txt](https://www.komoot.com/.well-known/security.txt)|-|The outdoor route app in Schönefeld calls its page a reward program. Reports go to the address on the page. The contact file expired in 2022.<br>[komoot imprint](https://www.komoot.com/imprint)|
 |[MEIKO](https://www.meiko.com)|[Policy](https://meiko.com/cyber-security)<br>[security.txt](https://www.meiko.com/.well-known/security.txt)|-|The policy covers the products of the dishwashing technology maker in Offenburg.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900BPLYIPA6WWCP28)|
 |[MENNEKES](https://www.mennekes.org)|[Policy](https://www.mennekes.org/company/security/disclosure-of-vulnerabilities)<br>[security.txt](https://www.mennekes.org/.well-known/security.txt)|-|The coordinated disclosure policy covers charging products and plugs. Product reports go to psirt@mennekes.org and infrastructure reports to csirt@mennekes.org. MENNEKES is based in Kirchhundem.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900TD6ATYNBROLZ98)|
 |[Mercedes-Benz](https://www.mercedes-benz.com)|[Policy](https://www.mercedes-benz.com/en/whitehat/)<br>[security.txt](https://mercedes-benz.com/.well-known/security.txt)|-|The vulnerability reporting programme covers Mercedes-Benz products and services; no reward is listed.|
@@ -157,7 +158,9 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[About You](https://aboutyou.com)|[security.txt](https://aboutyou.com/.well-known/security.txt)|The contact file gives security@aboutyou.com.|
 |[ACO Group](https://www.aco.com)|[security.txt](https://www.aco.com/.well-known/security.txt)|The contact file of the drainage and building products group in Büdelsdorf gives security@aco.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900FY9PYE1J9LMG85)|
 |[adesso](https://www.adesso.de)|[security.txt](https://www.adesso-group.de/.well-known/security.txt)|The contact file of the IT services group in Dortmund gives security@adesso.de.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900KOICE97ZSA1O52)|
+|[adidas](https://www.adidas-group.com)|[security.txt](https://www.adidas-group.com/.well-known/security.txt)|The contact file of the sportswear maker in Herzogenaurach gives mbx_adidas_it_secu@adidas-group.com and names a disclosure page. That page blocks automated reading.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/549300JSX0Z4CW0V5023)|
 |[Allianz](https://www.allianz.com)|[security.txt](https://www.allianz.com/security.txt)|The contact file gives security@allianz.com; the disclosure policy page blocks automated checks.|
+|[Allianz](https://www.allianzdirect.de) - [Allianz Direct](https://www.allianzdirect.de)|[security.txt](https://www.allianzdirect.de/.well-known/security.txt)|The contact file of the online insurer in Munich gives informationsecurity@allianzdirect.de. The file expired on 2025-12-31.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/5299008FXA9QQZ79GM59)|
 |[Amazone](https://amazone.de)|[security.txt](https://amazone.de/.well-known/security.txt)|The contact file of the farm machinery maker in Hasbergen gives psirt@amazone.de and csirt@amazone.de.<br>[Amazone imprint](https://amazone.de/de-de/impressum/impressum-86256)|
 |[Axel Springer](https://www.axelspringer.com)|[security.txt](https://www.axelspringer.com/.well-known/security.txt)|The contact file gives security-incident@axelspringer.de.|
 |[Beckhoff](https://www.beckhoff.com)|[security.txt](https://beckhoff.com/.well-known/security.txt)|The automation company is based in Verl. Its contact file gives security@beckhoff.com and expires on 2027-02-02. The policy page blocks automated reading.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/391200Q447PVKNMP5R36)|
@@ -180,6 +183,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[fischer Group](https://fischer.de)|[security.txt](https://fischer.de/.well-known/security.txt)|The contact file of the fixings maker in Waldachtal gives it-security@fischer.de.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/5299005ANVE3LTHO2U55)|
 |[flatexDEGIRO](https://www.flatexdegiro.com)|[security.txt](https://www.flatexdegiro.com/.well-known/security.txt)|The online broker is based in Frankfurt. Its contact file gives vulnerability@flatexdegiro.com. The policy page blocks automated reading.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900IRBZTADXJB6757)|
 |[Förch](https://foerch.com)|[security.txt](https://foerch.com/.well-known/security.txt)|The contact file of the tools and workshop supplier in Neuenstadt am Kocher gives security-disclosure@foerch.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900B8K9L5F1OKC848)|
+|[Forgejo](https://forgejo.org)|[security.txt](https://forgejo.org/.well-known/security.txt)|The contact file of the open source code hosting software gives security@forgejo.org. The Codeberg association in Berlin backs the project.<br>[Forgejo website](https://forgejo.org/)|
 |[freenet](https://freenet.ag)|[security.txt](https://freenet.ag/.well-known/security.txt)|The contact file gives security@freenet.ag.|
 |[Friedrich Schiller University Jena](https://www.uni-jena.de)|[security.txt](https://www.uni-jena.de/.well-known/security.txt)|-|
 |[Friedrich-Alexander-Universität Erlangen-Nürnberg](https://www.fau.de)|[security.txt](https://www.fau.de/.well-known/security.txt)|-|

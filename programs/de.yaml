@@ -2141,3 +2141,50 @@
   source: https://neckar.it/impressum
   source_name: Neckar IT imprint
   comment: The contact file of the software company in Mössingen gives security@neckar.it.
+
+- name: adidas
+  url: https://www.adidas-group.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.adidas-group.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/549300JSX0Z4CW0V5023
+  source_name: LEI register record
+  comment: The contact file of the sportswear maker in Herzogenaurach gives mbx_adidas_it_secu@adidas-group.com and names a disclosure page. That page blocks automated reading.
+
+- name: komoot
+  url: https://www.komoot.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.komoot.com/security/bug-bounty
+  rewards: []
+  security_txt: https://www.komoot.com/.well-known/security.txt
+  source: https://www.komoot.com/imprint
+  source_name: komoot imprint
+  comment: The outdoor route app in Schönefeld calls its page a reward program. Reports go to the address on the page. The contact file expired in 2022.
+
+- name: Allianz
+  url: https://www.allianzdirect.de
+  unit: Allianz Direct
+  unit_url: https://www.allianzdirect.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.allianzdirect.de/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/5299008FXA9QQZ79GM59
+  source_name: LEI register record
+  comment: The contact file of the online insurer in Munich gives informationsecurity@allianzdirect.de. The file expired on 2025-12-31.
+
+- name: Forgejo
+  url: https://forgejo.org
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://forgejo.org/.well-known/security.txt
+  source: https://forgejo.org/
+  source_name: Forgejo website
+  comment: The contact file of the open source code hosting software gives security@forgejo.org. The Codeberg association in Berlin backs the project.

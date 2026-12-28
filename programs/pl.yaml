@@ -401,7 +401,7 @@
   platform: none
   visibility: public
   type: vdp
-  program_url: https://flowtly.it/segnalazione-vulnerabilita
+  program_url: https://flowtly.eu/vulnerability-disclosure
   rewards: []
   source: https://flowtly.it/segnalazione-vulnerabilita
   source_name: Flowtly website

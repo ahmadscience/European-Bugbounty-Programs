@@ -1133,3 +1133,58 @@
   source: https://www.oneam.it/
   source_name: One AM website
   comment: The contact file of the software company with offices in Lecco and Brescia gives security@oneam.it and expires on 2026-12-31.
+
+- name: Multiversity
+  url: https://www.multiversity.it
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://multiversity.it/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/8945002RM8LY280ZUC12
+  source_name: LEI register record
+  comment: The contact file of the Rome group of online universities, among them Pegaso, gives security@multiversity.it and has no expiry date.
+
+- name: Traderlink
+  url: https://www.traderlink.it
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.traderlink.it/.well-known/security.txt
+  source: https://www.traderlink.it/
+  source_name: Traderlink website
+  comment: The contact file of the stock market data site in Rimini gives security@traderlink.it and has no expiry date.
+
+- name: G Tech Group
+  url: https://gtechgroup.it
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://gtechgroup.it/.well-known/security.txt
+  source: https://gtechgroup.it/contatti/
+  source_name: G Tech Group contact page
+  comment: The contact file of the hosting and IT company in Giustino gives security@gtechgroup.it and expires on 2027-01-01.
+
+- name: Dottor Marc
+  url: https://www.dottormarc.it
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.dottormarc.it/.well-known/security.txt
+  source: https://www.dottormarc.it/contatti/
+  source_name: Dottor Marc contact page
+  comment: The contact file of the Verona data recovery and security company gives security@dottormarc.it.
+
+- name: Profumeria Marino
+  url: https://www.profumeriamarino.it
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.profumeriamarino.it/.well-known/security.txt
+  source: https://www.profumeriamarino.it/
+  source_name: Profumeria Marino website
+  comment: The contact file of the Crotone perfume shop gives security@profumeriamarino.it.
