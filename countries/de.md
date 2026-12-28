@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Germany: 38 bug bounties, 108 disclosure policies and 107 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Germany: 38 bug bounties, 109 disclosure policies and 107 security contacts, each with a link to its source.
 
-**259 named entries** · 253 active · 3 uncertain · 3 paused
+**260 named entries** · 254 active · 3 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (34) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (110) · [Contact only](#contact-only) (108) · [Hall of Fame](#hall-of-fame) (21)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (34) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (111) · [Contact only](#contact-only) (108) · [Hall of Fame](#hall-of-fame) (21)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -93,6 +93,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Checkmk](https://checkmk.com)|[Policy](https://checkmk.com/vulnerability-disclosure-policy)<br>[security.txt](https://checkmk.com/.well-known/security.txt)|-|No bounties until further notice, and replies are slow because of the number of reports. The monitoring software company is based in Munich.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/9845006CB958B4AF3961)|
 |[Coesia](https://www.coesia.com) - [Atlantic Zeiser](https://www.atlanticzeiser.com)|[Policy](https://www.atlanticzeiser.com/en/vulnerability-disclosure)|-|The industrial printing company in Emmingen-Liptingen takes reports on actively exploited flaws and serious incidents in its machines at psirt@atlanticzeiser.com.<br>[Atlantic Zeiser contact page](https://www.atlanticzeiser.com/en/contacts)|
 |[Commerzbank](https://www.commerzbank.com)|[Policy](https://www.commerzbank.com/security-policy.html)<br>[security.txt](https://commerzbank.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The coordinated disclosure policy lists reporters in a Hall of Fame.|
+|[concilio et labore](https://financialcrime.lu)|[Policy](https://financialcrime.lu/security/)<br>[security.txt](https://financialcrime.lu/.well-known/security.txt)|-|The compliance firm in Kordel runs FinancialCrime.lu and ifm.lu. It takes reports in English or German at e-mail@cetl.lu.<br>[Legal notice and operator](https://financialcrime.lu/legal-notices/)|
 |[concilio et labore](https://cetl.lu) - [ifm.lu](https://ifm.lu)|[Policy](https://ifm.lu/security/)|-|The operator's legal notice identifies its headquarters in Kordel, Germany.|
 |[Daimler Truck](https://www.daimlertruck.com)|[HackerOne](https://hackerone.com/daimler_truck)<br>[security.txt](https://www.daimlertruck.com/.well-known/security.txt)|-|HackerOne lists a response programme without bounties; the scope includes vehicles and IT systems.|
 |[Danaher](https://www.danaher.com) - [Leica Microsystems](https://www.leica-microsystems.com)|[Policy](https://www.leica-microsystems.com/company/product-security)|-|The microscope maker takes product reports at productsecurity@leica-microsystems.com.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/LMS)|

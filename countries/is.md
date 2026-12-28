@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Iceland: 1 bug bounty, 8 disclosure policies and 4 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Iceland: 1 bug bounty, 9 disclosure policies and 4 security contacts, each with a link to its source.
 
-**13 named entries** · 13 active · 0 uncertain · 0 paused
+**14 named entries** · 14 active · 0 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (8) · [Contact only](#contact-only) (4) · [Hall of Fame](#hall-of-fame) (3)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (9) · [Contact only](#contact-only) (4) · [Hall of Fame](#hall-of-fame) (3)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -33,6 +33,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[indó sparisjóður](https://indo.is)|[Policy](https://indo.is/en/documents/responsible-disclosure)|<span title="Hall of Fame">🏆</span> <span title="Swag">👕</span>|The responsible disclosure policy gives pwned@indo.is and offers a place in the hall of fame plus merchandise by severity. The savings bank is based in Reykjavík.<br>[indó website with Reykjavík registration](https://indo.is/)|
 |[Innnes](https://innnes.is)|[Policy](https://vdp.hackpod.com/is/disclosure-policy/innnes)|-|The company's policy page links its vulnerability disclosure policy on the Hackpod VDP platform. The terms identify Innnes ehf. in Reykjavík.<br>[Innnes terms with Reykjavik registration](https://innnes.is/skilmalar)|
 |[ISNIC](https://www.isnic.is)|[Policy](https://www.isnic.is/en/about/disclosure)|<span title="Hall of Fame">🏆</span>|The Icelandic domain registry offers optional public acknowledgement.|
+|[Keppniskerfi](https://www.keppniskerfi.is)|[Policy](https://www.keppniskerfi.is/security)|-|The sports competition system of Baron ehf. in Reykjavík asks finders of security flaws to get in touch.<br>[Keppniskerfi website and operator](https://www.keppniskerfi.is/)|
 |[Prod](https://prod.is)|[Policy](https://prod.is/oryggi)<br>[security.txt](https://prod.is/.well-known/security.txt)|-|The security page invites vulnerability reports to hjalp@prod.is and gives a two-business-day acknowledgement. The company is based in Reykjavík.<br>[Prod company information](https://prod.is/)|
 
 ## Contact only

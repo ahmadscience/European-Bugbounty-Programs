@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Georgia: 8 disclosure policies and 4 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Georgia: 9 disclosure policies and 4 security contacts, each with a link to its source.
 
-**14 named entries** · 12 active · 2 uncertain · 0 paused
+**15 named entries** · 13 active · 2 uncertain · 0 paused
 
-**Jump to:** [Disclosure policies](#disclosure-policies) (10) · [Contact only](#contact-only) (4) · [Hall of Fame](#hall-of-fame) (1)
+**Jump to:** [Disclosure policies](#disclosure-policies) (11) · [Contact only](#contact-only) (4) · [Hall of Fame](#hall-of-fame) (1)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -19,6 +19,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
 |[Bitsec](https://bitsec.ge)|[Policy](https://bitsec.ge/responsible-disclosure)|-|The responsible disclosure page accepts vulnerability reports.<br>[Bitsec contact page](https://bitsec.ge/contact)|
+|[Cenaly](https://meni.ge) - [Meni.ge](https://meni.ge)|[Policy](https://meni.ge/en/security)|-|The restaurant platform gives a dedicated address for reports, security@cenaly.com. The company is in Batumi.<br>[Meni.ge contacts and operator](https://meni.ge/en/contact)|
 |[Craftwebstudio](https://craftwebstudio.ge)|[Policy](https://craftwebstudio.ge/en/security-policy)<br>[security.txt](https://craftwebstudio.ge/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The policy offers public credit. The contact file publishes info@craftwebstudio.ge and expires on 2027-05-01.<br>[Craftwebstudio privacy policy](https://craftwebstudio.ge/en/privacy)|
 |[GeoCasting](https://geocasting.ge)|[Policy](https://geocasting.ge/en/legal/security)|-|The Georgian casting service publishes an email reporting contact and coordinated disclosure instructions.<br>[GeoCasting operator and terms](https://geocasting.ge/en/legal/terms)|
 |[PayProbe](https://www.payprobe.io)|[Policy](https://www.payprobe.io/security)<br>[security.txt](https://payprobe.io/.well-known/security.txt)|-|The company identifies Tbilisi as its headquarters.|

@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Kazakhstan: 14 bug bounties, 11 disclosure policies and 2 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Kazakhstan: 14 bug bounties, 18 disclosure policies and 2 security contacts, each with a link to its source.
 
-**27 named entries** · 27 active · 0 uncertain · 0 paused
+**34 named entries** · 34 active · 0 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (14) · [Disclosure policies](#disclosure-policies) (11) · [Contact only](#contact-only) (2) · [Hall of Fame](#hall-of-fame) (3)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (14) · [Disclosure policies](#disclosure-policies) (18) · [Contact only](#contact-only) (2) · [Hall of Fame](#hall-of-fame) (3)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -42,14 +42,21 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Apex Bridge Technology](https://bugspotter.io) - BugSpotter|[Policy](https://bugspotter.io/ru/security)|-|The security page sets out how to report vulnerabilities. The terms place Apex Bridge Technology LLP in the Republic of Kazakhstan.<br>[BugSpotter terms of service](https://bugspotter.io/en/terms)|
 |[Arzan Cloud Qazaqstan](https://arzan.cloud) - [Arzan Hub](https://hub.arzan.cloud)|[Policy](https://hub.arzan.cloud/ru/security)|<span title="Hall of Fame">🏆</span>|The disclosure policy offers public credit. The terms place Arzan Cloud Qazaqstan LLP in the Turkistan region.<br>[Arzan Hub terms of service](https://hub.arzan.cloud/terms)|
 |[Freedom Bank Kazakhstan](https://bankffin.kz)|[Policy](https://bankffin.kz/kk/vulnerability-reporting-policy)|-|[Bank operator and licensing details](https://bankffin.kz/ru/about)|
+|[Freedom Holding Corp](https://freedomholdingcorp.com) - [Freedom Travel](https://freedom-travel.kz)|[Policy](https://freedom-travel.kz/en/security)<br>[security.txt](https://freedom-travel.kz/.well-known/security.txt)|-|The ticket service, formerly Aviata, usually replies within 24 hours. Reports go to security@aviata.me.<br>[Freedom Travel contacts](https://freedom-travel.kz/en/contacts)|
+|[G1 Software Kazakhstan](https://airouter.kz) - [AI Router](https://airouter.kz)|[Policy](https://airouter.kz/kk/security)|-|Reports go through the contact form.<br>[AI Router terms and operator](https://airouter.kz/terms)|
+|[Gamechanger](https://gamechanger.kz)|[Policy](https://gamechanger.kz/kz/vulnerability-disclosure/)|-|The Karaganda company takes reports at Developers@Gamechanger.kz. Client systems are not covered.<br>[Gamechanger website](https://gamechanger.kz/)|
 |[Government of Kazakhstan](https://www.gov.kz)|[Policy](https://old.adilet.zan.kz/rus/docs/V2400034211)|-|Official rules for receiving and coordinating reports from security researchers, hosted on the Adilet legacy portal.|
 |[KaR-Tel](https://beeline.kz) - [IZI](https://izi.me)|[Policy](https://content.izi.me/binaries/content/assets/docs/responsible-disclosure-policy.pdf)<br>[security.txt](https://izi.me/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The policy offers public appreciation for valid reports. The contact file expires on 2026-12-31.<br>[Beeline Kazakhstan about page](https://beeline.kz/ru/about)|
 |[Nexoro](https://finovation.kz) - Finovation|[Policy](https://finovation.kz/pdf/vdp.pdf)|-|The vulnerability disclosure policy covers Finovation services. The AFSA register lists the operator in Astana.<br>[AFSA public register listing](https://register.k8s.myafsa.com/details/260340900307)|
+|[Satcredit](https://satcredit.kz)|[Policy](https://satcredit.kz/help/security)|-|The microfinance company in Almaty has a section for reporting flaws and security incidents.<br>[Satcredit website and operator](https://satcredit.kz/)|
+|[Shertaev Tech](https://shertaev-tech.kz)|[Policy](https://shertaev-tech.kz/kk/legal/security)<br>[security.txt](https://shertaev-tech.kz/.well-known/security.txt)|-|The Almaty company replies within 5 working days. The page also covers client sites that it hosts.<br>[Shertaev Tech website](https://shertaev-tech.kz/)|
 |[SteppeGate](https://dalaway.kz) - Dalaway|[Policy](https://dalaway.kz/en/legal/security)|<span title="Hall of Fame">🏆</span>|The disclosure policy offers public credit.<br>[Dalaway legal page](https://dalaway.kz/en/legal)|
+|[TehProf](https://tehprof.kz)|[Policy](https://support.tehprof.kz/security.html)|-|The Karaganda software maker takes vulnerability reports at security@tehprof.kz.<br>[TehProf website and operator](https://tehprof.kz/)|
 |[TSARKA](https://cert.kz) - CERT.kz|[Tumar.One](https://tumar.one/programs/3)|-|The Tumar.One programme covers the CERT.kz security information portal.|
 |[TSARKA](https://cybersec.kz) - Cybersec|[Tumar.One](https://tumar.one/programs/2)|-|The Tumar.One programme covers cybersec.kz and identifies the operator as CAICA.<br>Launched 2020|
 |[Tumar.One](https://tumar.one)|[Tumar.One](https://tumar.one/programs/9)|-|The Tumar.One programme publishes a vulnerability disclosure policy for its own platform and bugbounty.kz.<br>Launched 2020|
 |[WebTotem](https://webtotem.com)|[Tumar.One](https://tumar.one/programs/1)|-|The Tumar.One programme publishes a vulnerability disclosure policy for webtotem.com and does not list cash rewards.<br>Launched 2020|
+|[Workforce Solutions](https://aidayapp.kz) - [Aiday](https://aidayapp.kz)|[Policy](https://aidayapp.kz/security)|-|The HR app from Almaty takes reports at legal@aidayapp.kz.<br>[Aiday privacy policy and operator](https://aidayapp.kz/privacy)|
 
 ## Contact only
 

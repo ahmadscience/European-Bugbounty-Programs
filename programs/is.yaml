@@ -141,3 +141,14 @@
   rewards: [money]
   launched: 2022-12
   comment: Atlassian Marketplace bug bounty covering its Jira apps. The company's security policy says all its apps have been enrolled since 2022.
+
+- name: Keppniskerfi
+  url: https://www.keppniskerfi.is
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.keppniskerfi.is/security
+  rewards: []
+  source: https://www.keppniskerfi.is/
+  source_name: Keppniskerfi website and operator
+  comment: The sports competition system of Baron ehf. in Reykjavík asks finders of security flaws to get in touch.

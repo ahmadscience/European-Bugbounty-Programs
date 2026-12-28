@@ -294,3 +294,88 @@
   source: https://kaf.kz/en/contacts/central-staff
   source_name: KazAgroFinance central office contacts
   comment: The contact file publishes security@kazinsys.kz and expires on 2027-12-31. The contacts page places the company in Astana.
+
+- name: Freedom Holding Corp
+  url: https://freedomholdingcorp.com
+  unit: Freedom Travel
+  unit_url: https://freedom-travel.kz
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://freedom-travel.kz/en/security
+  rewards: []
+  security_txt: https://freedom-travel.kz/.well-known/security.txt
+  source: https://freedom-travel.kz/en/contacts
+  source_name: Freedom Travel contacts
+  comment: The ticket service, formerly Aviata, usually replies within 24 hours. Reports go to security@aviata.me.
+
+- name: Gamechanger
+  url: https://gamechanger.kz
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://gamechanger.kz/kz/vulnerability-disclosure/
+  rewards: []
+  source: https://gamechanger.kz/
+  source_name: Gamechanger website
+  comment: The Karaganda company takes reports at Developers@Gamechanger.kz. Client systems are not covered.
+
+- name: Shertaev Tech
+  url: https://shertaev-tech.kz
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://shertaev-tech.kz/kk/legal/security
+  rewards: []
+  security_txt: https://shertaev-tech.kz/.well-known/security.txt
+  source: https://shertaev-tech.kz/
+  source_name: Shertaev Tech website
+  comment: The Almaty company replies within 5 working days. The page also covers client sites that it hosts.
+
+- name: TehProf
+  url: https://tehprof.kz
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://support.tehprof.kz/security.html
+  rewards: []
+  source: https://tehprof.kz/
+  source_name: TehProf website and operator
+  comment: The Karaganda software maker takes vulnerability reports at security@tehprof.kz.
+
+- name: Satcredit
+  url: https://satcredit.kz
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://satcredit.kz/help/security
+  rewards: []
+  source: https://satcredit.kz/
+  source_name: Satcredit website and operator
+  comment: The microfinance company in Almaty has a section for reporting flaws and security incidents.
+
+- name: G1 Software Kazakhstan
+  url: https://airouter.kz
+  unit: AI Router
+  unit_url: https://airouter.kz
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://airouter.kz/kk/security
+  rewards: []
+  source: https://airouter.kz/terms
+  source_name: AI Router terms and operator
+  comment: Reports go through the contact form.
+
+- name: Workforce Solutions
+  url: https://aidayapp.kz
+  unit: Aiday
+  unit_url: https://aidayapp.kz
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://aidayapp.kz/security
+  rewards: []
+  source: https://aidayapp.kz/privacy
+  source_name: Aiday privacy policy and operator
+  comment: The HR app from Almaty takes reports at legal@aidayapp.kz.
