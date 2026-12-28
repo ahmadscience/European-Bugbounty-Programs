@@ -240,3 +240,1015 @@
   source: https://marketplace.atlassian.com/vendors/1210523
   source_name: Atlassian Marketplace vendor address
   comment: Atlassian Marketplace app vendor in Bucharest. Rewards of up to 1,500 USD on the roster.
+
+- name: Pentest-Tools.com
+  url: https://pentest-tools.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://pentest-tools.com/bb
+  rewards: [hall-of-fame]
+  source: https://pentest-tools.com/legal/terms-of-service
+  source_name: Pentest-Tools.com terms
+  comment: The Bucharest company calls it a bug bounty program, but it pays no money for now. Accepted reports earn a place in its hall of fame.
+
+- name: Accesa
+  url: https://accesa.eu
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.accesa.eu/vulnerability-disclosure-policy
+  rewards: []
+  security_txt: https://accesa.eu/.well-known/security.txt
+  source: https://accesa.eu/privacy-policy
+  source_name: Accesa privacy policy
+  comment: The policy covers www.accesa.eu and takes reports at security@accesa.eu. The software company is based in Cluj-Napoca.
+
+- name: Outcome1
+  url: https://outcome1.ai
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://outcome1.ai/compliance/vulnerability-disclosure
+  rewards: []
+  security_txt: https://outcome1.ai/.well-known/security.txt
+  source: https://outcome1.ai/
+  source_name: Outcome1 website
+  comment: The policy offers safe harbor and credit with permission. Reports go to security@outcome1.ai. Outcome1 SRL is based in Constanța.
+
+- name: Tezaur
+  url: https://www.tezaur.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.tezaur.com/politica-de-divulgare
+  rewards: []
+  security_txt: https://www.tezaur.com/.well-known/security.txt
+  source: https://www.tezaur.com/termeni-si-conditii
+  source_name: Tezaur terms
+  comment: The Romanian-language policy covers the site and app of the Bucharest pawn and jewellery company. Reports go to it@tezaur.com, and helpers can be credited.
+
+- name: Creativ Digital
+  url: https://creativdigital.ro
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://creativdigital.ro/security
+  rewards: []
+  source: https://creativdigital.ro/termeni-conditii
+  source_name: Creativ Digital terms
+  comment: The Bucharest agency offers safe harbor for good-faith research, without a paid bounty. Reports go to security@creativdigital.ro.
+
+- name: Brandtube
+  url: https://brandtube.ro
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://brandtube.ro/security
+  rewards: []
+  source: https://brandtube.ro/privacy
+  source_name: Brandtube privacy policy
+  comment: The security page of the Bucharest company has a section on reporting vulnerabilities by email and protects good-faith reporters.
+
+- name: eGalis
+  url: https://egalis.ro
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://egalis.ro/securitate
+  rewards: []
+  source: https://egalis.ro/termeni
+  source_name: eGalis terms
+  comment: The security page confirms reports within 48 hours at office@addovision.ro. Addo Vision Solutions in Bucharest runs the legislation tracker.
+
+- name: MKWork Manager
+  url: https://mkwork.ro
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://mkwork.ro/securitate
+  rewards: []
+  source: https://mkwork.ro/termeni
+  source_name: MKWork terms
+  comment: The security page asks for vulnerability reports at contact@mkwork.ro before publication. Themaniaks Engineering Workshop in Romania runs it.
+
+- name: Opensolr
+  url: https://opensolr.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://opensolr.com/.well-known/security.txt
+  source: https://opensolr.com/
+  source_name: Opensolr website
+  comment: The contact file of the search hosting service gives security@opensolr.com. Opensolr SRL is a Romanian company.
+
+- name: Semnal
+  url: https://semnal.eu
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://semnal.eu/.well-known/security.txt
+  source: https://semnal.eu/ro/contact/
+  source_name: Semnal contact page
+  comment: The contact file of the Bucharest news publisher gives securitate@semnal.eu.
+
+- name: SENS
+  url: https://cusens.eu
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://cusens.eu/.well-known/security.txt
+  source: https://cusens.eu/politica-confidentialitate
+  source_name: SENS privacy policy
+  comment: The contact file of the Romanian political party gives security@cusens.eu.
+
+- name: Logarithmic
+  url: https://www.logarithmic.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.logarithmic.com/.well-known/security.txt
+  source: https://www.logarithmic.com/privacy-policy
+  source_name: Logarithmic privacy policy
+  comment: The contact file of the Romanian software company gives security@logarithmic.com.
+
+- name: "01node"
+  url: https://01.ro
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://01.ro/security
+  rewards: []
+  security_txt: https://01.ro/.well-known/security.txt
+  source: https://01.ro/terms
+  source_name: 01node terms
+  comment: The security page of the Bucharest validator company covers its infrastructure, public endpoints and website. Reports go to secops@01.ro. A paid bounty is planned, not open.
+
+- name: CondoFlow
+  url: https://condoflow.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://condoflow.ro/.well-known/security.txt
+  source: https://condoflow.ro/termeni-si-conditii
+  source_name: CondoFlow terms
+  comment: The contact file of the Romanian building management platform gives security@condoflow.ro.
+
+- name: DLEP Iași
+  url: https://dlep-iasi.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://dlep-iasi.ro/.well-known/security.txt
+  source: https://dlep-iasi.ro/contact
+  source_name: DLEP Iași contact page
+  comment: The contact file of the civil records office in Iași gives security@dlep-iasi.ro.
+
+- name: Graphic Open Systems
+  url: https://www.gos.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://gos.ro/.well-known/security.txt
+  source: https://www.gos.ro/contact/
+  source_name: Graphic Open Systems contact page
+  comment: The contact file of the printing supplier in Brașov gives security@gos.ro and expires on 2027-01-01.
+
+- name: iceCode
+  url: https://icecode.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://icecode.ro/.well-known/security.txt
+  source: https://icecode.ro/contact/
+  source_name: iceCode contact page
+  comment: The contact file of the software company gives security@icecode.ro. The policy page it names returned an error. Witch Code PM runs the site.
+
+- name: Jet Ski Adrenalin
+  url: https://jetskiadrenalin.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://jetskiadrenalin.ro/.well-known/security.txt
+  source: https://jetskiadrenalin.ro/termeni-conditii/
+  source_name: Jet Ski Adrenalin terms
+  comment: The contact file of the jet ski shop in Constanța gives security@jetskiadrenalin.ro and expires on 2026-12-31.
+
+- name: Memo
+  url: https://me-mo.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://me-mo.ro/.well-known/security.txt
+  source: https://me-mo.ro/about
+  source_name: Memo company page
+  comment: The contact file of the event photo service gives security@me-mo.ro. Pantazi Software in Romania runs it.
+
+- name: Neoteck Services
+  url: https://www.neoteck.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://neoteck.ro/.well-known/security.txt
+  source: https://www.neoteck.ro/contact-neoteck-services/
+  source_name: Neoteck contact page
+  comment: The contact file of the Romanian company gives websecurity@neoteck.ro and expires on 2027-01-01.
+
+- name: Print House Advertising
+  url: https://placute-inregistrare.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://placute-inregistrare.ro/.well-known/security.txt
+  source: https://placute-inregistrare.ro/termeni
+  source_name: Print House terms
+  comment: The contact file of the Sibiu number plate shop gives security@print-house.ro.
+
+- name: Rinko
+  url: https://rinko.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://rinko.ro/.well-known/security.txt
+  source: https://rinko.ro/contact
+  source_name: Rinko contact page
+  comment: The contact file of the booking software for salons gives security@rinko.ro. IT Corner Hub Plus in Pitești runs it.
+
+- name: SecureNET Systems
+  url: https://snsys.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://snsys.ro/.well-known/security.txt
+  source: https://snsys.ro/contact
+  source_name: SecureNET Systems contact page
+  comment: The contact file of the IT company in Ilfov county gives security@snsys.ro.
+
+- name: Teodoru Law
+  url: https://teodoru.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://teodoru.ro/.well-known/security.txt
+  source: https://teodoru.ro/en/contact/
+  source_name: Teodoru Law contact page
+  comment: The contact file of the Bucharest law firm gives security@teodoru.ro.
+
+- name: Tonica Group
+  url: https://www.tonicagroup.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://tonica.ro/.well-known/security.txt
+  source: https://www.tonicagroup.ro/contact/
+  source_name: Tonica Group contact page
+  comment: The contact file on tonica.ro gives security@tonicagroup.ro. The agency is based in Bucharest.
+
+- name: TradeVille
+  url: https://www.tradeville.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://tradeville.ro/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/259400JFR7QD2X5HXD67
+  source_name: LEI register record
+  comment: The contact file of the Bucharest stockbroker gives security@tradeville.ro.
+
+- name: Transalpina Resorts
+  url: https://www.transalpinaresorts.ro
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.transalpinaresorts.ro/.well-known/security-policy.txt
+  rewards: []
+  security_txt: https://www.transalpinaresorts.ro/.well-known/security.txt
+  source: https://www.transalpinaresorts.ro/
+  source_name: Transalpina Resorts website
+  comment: A short responsible disclosure policy takes reports at contact@transalpinaresorts.ro. Spagescom SRL runs the site.
+
+- name: Vadrexim
+  url: https://www.vadrexim.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.vadrexim.ro/.well-known/security.txt
+  source: https://www.vadrexim.ro/contact-anvelope-bucuresti-jante.html
+  source_name: Vadrexim contact page
+  comment: The contact file of the Bucharest tyre shop gives security@vadrexim.ro.
+
+- name: Web 3 Bit
+  url: https://web3bit.ro
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://web3bit.ro/security
+  rewards: []
+  security_txt: https://web3bit.ro/.well-known/security.txt
+  source: https://web3bit.ro/contact
+  source_name: Web 3 Bit contact page
+  comment: The Romanian web agency lists its scope and takes reports at security@web3bit.ro.
+
+- name: WebCentury
+  url: https://www.webcentury.ro
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.webcentury.ro/securitate
+  rewards: []
+  security_txt: https://www.webcentury.ro/.well-known/security.txt
+  source: https://www.webcentury.ro/contact
+  source_name: WebCentury contact page
+  comment: The security page of the Cluj-Napoca agency has a section on reporting a vulnerability. Reports go to hello@webcentury.ro.
+
+- name: XWeb
+  url: https://www.xweb.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://xweb.ro/.well-known/security.txt
+  source: https://www.xweb.ro/termeni-si-conditii/
+  source_name: XWeb terms
+  comment: The contact file of the Bucharest web agency gives securitate@xweb.ro.
+
+- name: CYBER3.AI
+  url: https://cyber3.ai
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://cyber3.ai/security/en/
+  rewards: []
+  security_txt: https://cyber3.ai/.well-known/security.txt
+  source: https://cyber3.ai/contact
+  source_name: CYBER3.AI contact page
+  comment: The security page has a responsible disclosure section and the contact file names the contact form. ROL Portal Services in Alexandria, Romania, runs the service.
+
+- name: Lifemed Art
+  url: https://www.alergologiecraiova.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://alergologiecraiova.ro/.well-known/security.txt
+  source: https://www.alergologiecraiova.ro/contact/
+  source_name: Lifemed Art contact page
+  comment: The contact file of the allergy clinic in Craiova gives security@alergologiecraiova.ro and expires on 2027-01-01.
+
+- name: ABSL Romania
+  url: https://www.absl.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://absl.ro/.well-known/security.txt
+  source: https://www.absl.ro/contact/
+  source_name: ABSL contact page
+  comment: The contact file of the business services association gives security@absl.ro.
+
+- name: AudioTribe
+  url: https://audiotribe.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://audiotribe.ro/.well-known/security.txt
+  source: https://audiotribe.ro/termeni-si-conditii
+  source_name: AudioTribe terms
+  comment: The contact file of the Bucharest audiobook service gives security@audiotribe.ro.
+
+- name: AutoKino
+  url: https://www.autokino.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://autokino.ro/.well-known/security.txt
+  source: https://www.autokino.ro/contact/
+  source_name: AutoKino contact page
+  comment: The contact file of the Romanian car service company gives security@autokino.ro.
+
+- name: Blugento
+  url: https://www.blugento.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://blugento.ro/.well-known/security.txt
+  source: https://www.blugento.ro/contact
+  source_name: Blugento contact page
+  comment: The contact file of the online store platform in Cluj-Napoca gives security@blugento.ro.
+
+- name: Brașov College of Physicians
+  url: https://brasov-colmed.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://brasov-colmed.ro/.well-known/security.txt
+  source: https://brasov-colmed.ro/termeni.php
+  source_name: College terms
+  comment: The contact file of the county medical college gives security@brasov-colmed.ro.
+
+- name: Castela
+  url: https://castela.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://castela.ro/.well-known/security.txt
+  source: https://castela.ro/contact
+  source_name: Castela contact page
+  comment: The contact file of the Romanian property site gives security@castela.ro.
+
+- name: Coarnele Caprei
+  url: https://coarnelecaprei.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://coarnelecaprei.ro/.well-known/security.txt
+  source: https://coarnelecaprei.ro/
+  source_name: Coarnele Caprei website
+  comment: The contact file of the commune in Iași county gives security@coarnelecaprei.ro.
+
+- name: Coding Shadows
+  url: https://codingshadows.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://codingshadows.ro/.well-known/security.txt
+  source: https://codingshadows.ro/terms
+  source_name: Coding Shadows terms
+  comment: The contact file of the Bucharest software studio gives security@codingshadows.com.
+
+- name: DanubeData
+  url: https://danubedata.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://danubedata.ro/.well-known/security.txt
+  source: https://danubedata.ro/terms
+  source_name: DanubeData terms
+  comment: The contact file of the Romanian cloud provider gives security@danubedata.ro.
+
+- name: Diamed Obesity
+  url: https://diamedobesity.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://diamedobesity.ro/security.txt
+  source: https://diamedobesity.ro/contact/
+  source_name: Diamed Obesity contact page
+  comment: The contact file of the clinic in Galați gives cyber@diamedobesity.ro.
+
+- name: DJST Cluj
+  url: https://www.djstcluj.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://djstcluj.ro/.well-known/security.txt
+  source: https://www.djstcluj.ro/contact.php
+  source_name: DJST Cluj contact page
+  comment: The contact file of the county sports and youth office gives security@djstcluj.ro and has no expiry date.
+
+- name: EmailFirma
+  url: https://emailfirma.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://emailfirma.ro/.well-known/security.txt
+  source: https://emailfirma.ro/contact
+  source_name: EmailFirma contact page
+  comment: The contact file of the business email provider in Panciu gives security@emailfirma.ro.
+
+- name: Fălticeni Municipal Hospital
+  url: https://spital-falticeni.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://spital-falticeni.ro/security.txt
+  source: https://spital-falticeni.ro/
+  source_name: Fălticeni hospital website
+  comment: The contact file of the public hospital gives security@spital-falticeni.ro.
+
+- name: Garsoniera.ro
+  url: https://garsoniera.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://garsoniera.ro/.well-known/security.txt
+  source: https://garsoniera.ro/contact
+  source_name: Garsoniera.ro contact page
+  comment: The contact file of the Romanian apartment site gives security@garsoniera.ro.
+
+- name: Glob Star
+  url: https://www.globstar.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://globstar.ro/.well-known/security.txt
+  source: https://www.globstar.ro/articole/contact.html
+  source_name: Glob Star contact page
+  comment: The contact file of the Romanian online shop gives security@globstar.ro.
+
+- name: HartaFarmacii
+  url: https://hartafarmacii.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://hartafarmacii.ro/.well-known/security.txt
+  source: https://hartafarmacii.ro/contact
+  source_name: HartaFarmacii contact page
+  comment: The contact file of the Bucharest pharmacy finder gives security@hartafarmacii.ro.
+
+- name: IziWeb
+  url: https://iziweb.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://iziweb.ro/.well-known/security.txt
+  source: https://iziweb.ro/
+  source_name: IziWeb website
+  comment: The contact file of the Bucharest software agency gives security@iziweb.ro.
+
+- name: MeAI
+  url: https://meai.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://meai.ro/.well-known/security.txt
+  source: https://meai.ro/
+  source_name: MeAI website
+  comment: The contact file of the Romanian clothing maker Aurocom gives security@meai.ro.
+
+- name: Oteleni School
+  url: https://scoalaoteleni.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://scoalaoteleni.ro/.well-known/security.txt
+  source: https://scoalaoteleni.ro/
+  source_name: Oteleni School website
+  comment: The contact file of the public school gives security@scoalaoteleni.ro.
+
+- name: Rentio
+  url: https://rentio.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://rentio.ro/.well-known/security.txt
+  source: https://rentio.ro/
+  source_name: Rentio website
+  comment: The contact file of the Romanian rental software gives security@rentio.ro.
+
+- name: Sandline
+  url: https://sandline.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://sandline.ro/.well-known/security.txt
+  source: https://sandline.ro/en/contact
+  source_name: Sandline contact page
+  comment: The contact file of the Romanian cybersecurity firm gives security@sandline.ro.
+
+- name: Slatina County Emergency Hospital
+  url: https://spjslatina.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://spjslatina.ro/.well-known/security.txt
+  source: https://spjslatina.ro/
+  source_name: Slatina hospital website
+  comment: The contact file of the public hospital gives security@spjslatina.ro.
+
+- name: SoundStudio
+  url: https://soundstudio.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://soundstudio.ro/.well-known/security.txt
+  source: https://soundstudio.ro/
+  source_name: SoundStudio website
+  comment: The contact file of the music shop in Sfântu Gheorghe gives security@soundstudio.ro.
+
+- name: AITY
+  url: https://aity.ro
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://aity.ro/documente/securitate/
+  rewards: []
+  security_txt: https://aity.ro/.well-known/security.txt
+  source: https://aity.ro/contact
+  source_name: AITY contact page
+  comment: The Bucharest cloud provider takes reports at security@aity.ro and names reporters only with their consent. It pays no rewards.
+
+- name: Apelonemed
+  url: https://apelonemed.ro
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://apelonemed.ro/politica-securitate/
+  rewards: []
+  security_txt: https://apelonemed.ro/.well-known/security.txt
+  source: https://apelonemed.ro/contact/
+  source_name: Apelonemed contact page
+  comment: The security policy of the medical provider in Brașov asks for reports at security@apelonemed.ro. The contact file expires on 2026-12-31.
+
+- name: Calarasi100
+  url: https://calarasi100.ro
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://calarasi100.ro/securitate
+  rewards: []
+  security_txt: https://calarasi100.ro/.well-known/security.txt
+  source: https://calarasi100.ro/
+  source_name: Calarasi100 website
+  comment: The Romanian news site has a page on reporting security problems. Reports go to legal@calarasi100.ro.
+
+- name: Cleanable
+  url: https://cleanable.ro
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://cleanable.ro/politica-de-divulgare-coordonata-a-vulnerabilitatilor-cvd/
+  rewards: []
+  security_txt: https://cleanable.ro/.well-known/security.txt
+  source: https://cleanable.ro/contact/
+  source_name: Cleanable contact page
+  comment: The coordinated disclosure policy covers the Romanian online shop. Reports go to contact@cleanable.ro.
+
+- name: DGASPC Brașov
+  url: https://dgaspcbv.ro
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://dgaspcbv.ro/politica-divulgare-vulnerabilitati/
+  rewards: []
+  security_txt: https://dgaspcbv.ro/.well-known/security.txt
+  source: https://dgaspcbv.ro/
+  source_name: DGASPC Brașov website
+  comment: The county child protection and social care office publishes a disclosure policy. Reports go to office@dgaspcbv.ro.
+
+- name: Hoinar Festival
+  url: https://festivalulhoinar.ro
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://festivalulhoinar.ro/security-policy/
+  rewards: [hall-of-fame]
+  security_txt: https://festivalulhoinar.ro/.well-known/security.txt
+  source: https://festivalulhoinar.ro/
+  source_name: Hoinar Festival website
+  comment: The Bucharest festival offers no rewards but thanks reporters on its site. Reports go to security@festivalulhoinar.ro.
+
+- name: Imobox
+  url: https://imobox.ro
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://imobox.ro/security-policy
+  rewards: [hall-of-fame]
+  security_txt: https://imobox.ro/.well-known/security.txt
+  source: https://imobox.ro/
+  source_name: Imobox website
+  comment: The Romanian property site publishes a disclosure policy and credits reporters on a page. Its contact file expired on 2026-10-15.
+
+- name: JLG Consulting
+  url: https://www.jlg.ro
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.jlg.ro/trust#vulns
+  rewards: []
+  security_txt: https://jlg.ro/.well-known/security.txt
+  source: https://www.jlg.ro/trust
+  source_name: JLG Consulting trust page
+  comment: The Bucharest software company takes reports on its site and its software at contact@jlg.ro.
+
+- name: Nicolaus Olahus High School
+  url: https://nicolausolahus.ro
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://nicolausolahus.ro/documente/vulnerability-disclosure-policy.pdf
+  rewards: []
+  security_txt: https://nicolausolahus.ro/.well-known/security.txt
+  source: https://nicolausolahus.ro/
+  source_name: School website
+  comment: The technical high school in Orăștie publishes a coordinated disclosure policy as a PDF.
+
+- name: Originals
+  url: https://www.originals.ro
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.originals.ro/security-i-123.html
+  rewards: []
+  security_txt: https://www.originals.ro/.well-known/security.txt
+  source: https://www.originals.ro/
+  source_name: Originals website
+  comment: The clothing shop in Iași county asks for responsible reports and time to fix problems before publication.
+
+- name: PrimeDent
+  url: https://primedent.ro
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://primedent.ro/security/
+  rewards: []
+  security_txt: https://primedent.ro/.well-known/security.txt
+  source: https://primedent.ro/
+  source_name: PrimeDent website
+  comment: The dental clinic with branches in Bucharest and Iași takes security reports at contact@primedent.ro.
+
+- name: Smart Axis
+  url: https://smartaxis.ro
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://smartaxis.ro/termeni-si-conditii/#vulnerabilitati
+  rewards: []
+  security_txt: https://smartaxis.ro/.well-known/security.txt
+  source: https://smartaxis.ro/termeni-si-conditii/
+  source_name: Smart Axis terms
+  comment: The terms of the Romanian IT company have a section on reporting vulnerabilities. Reports go to office@smartaxis.ro.
+
+- name: SUP Râșnov
+  url: https://utilitati-rasnov.ro
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://utilitati-rasnov.ro/raportare-vulnerabilitati/
+  rewards: []
+  security_txt: https://utilitati-rasnov.ro/.well-known/security.txt
+  source: https://utilitati-rasnov.ro/
+  source_name: SUP Râșnov website
+  comment: The public utility service of Râșnov publishes a policy on reporting vulnerabilities. Reports go to secretariat@utilitati-rasnov.ro.
+
+- name: Warren
+  url: https://warrenbrowse.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://warren.ro/.well-known/security-policy.txt
+  rewards: []
+  security_txt: https://warren.ro/.well-known/security.txt
+  source: https://warren.ro/
+  source_name: Warren website
+  comment: The policy covers the VPN apps, software kits, servers and websites. Reports go to security@warrenbrowse.com. warrenBrowse SRL is a Romanian company.
+
+- name: ZKWebs
+  url: https://zkwebs.ro
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://zkwebs.ro/securitate/vulnerability-disclosure/
+  rewards: [hall-of-fame]
+  security_txt: https://zkwebs.ro/.well-known/security.txt
+  source: https://zkwebs.ro/
+  source_name: ZKWebs website
+  comment: The Romanian web host thanks reporters on a page and pays no money at present. Reports go to contact@zkwebs.ro.
+
+- name: SIGNAL IDUNA
+  url: https://www.signal-iduna.ro
+  unit: SIGNAL IDUNA Asigurare Reasigurare
+  unit_url: https://www.signal-iduna.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.signal-iduna.ro/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900617IZ922N1YT16
+  source_name: LEI register record
+  comment: The contact file of the Romanian insurer gives security@signal-iduna.ro.
+
+- name: CNPP
+  url: https://www.cnpp.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://cnpp.ro/.well-known/security.txt
+  source: https://cnpp.ro/
+  source_name: CNPP website
+  comment: The contact file of the national public pension house gives security@cnpp.ro.
+
+- name: Fântânele
+  url: https://comunafantaneleiasi.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://comunafantaneleiasi.ro/.well-known/security.txt
+  source: https://comunafantaneleiasi.ro/
+  source_name: Fântânele website
+  comment: The contact file of the commune in Iași county gives security@comunafantaneleiasi.ro.
+
+- name: Focuri
+  url: https://comunafocuri.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://comunafocuri.ro/.well-known/security.txt
+  source: https://comunafocuri.ro/
+  source_name: Focuri website
+  comment: The contact file of the commune in Iași county gives security@comunafocuri.ro.
+
+- name: Docentris
+  url: https://docentris.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://docentris.ro/.well-known/security.txt
+  source: https://docentris.ro/contact/
+  source_name: Docentris contact page
+  comment: The contact file of the Bucharest document services company gives SecuritateIT@docentris.ro.
+
+- name: DUBLEAZĂ
+  url: https://dubleaza.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://dubleaza.ro/.well-known/security.txt
+  source: https://dubleaza.ro/
+  source_name: DUBLEAZĂ website
+  comment: The contact file of the Romanian coaching service gives securitate@dubleaza.ro. Muskox International runs it.
+
+- name: EDIconnect
+  url: https://www.ediconnect.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ediconnect.ro/.well-known/security.txt
+  source: https://ediconnect.ro/
+  source_name: EDIconnect website
+  comment: The contact file of the Romanian data exchange platform gives security@ediconnect.ro.
+
+- name: ISCIR
+  url: https://iscir.ro
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://iscir.ro/raportarea-vulnerabilitatilor-de-securitate
+  rewards: []
+  security_txt: https://iscir.ro/.well-known/security.txt
+  source: https://iscir.ro/
+  source_name: ISCIR website
+  comment: The state inspectorate for boilers and pressure equipment takes reports at securitate.cibernetica@iscir.ro.
+
+- name: Menuté
+  url: https://menute.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://menute.ro/.well-known/security.txt
+  source: https://menute.ro/en/contact
+  source_name: Menuté contact page
+  comment: The contact file of the restaurant menu service gives security@menute.ro. Better Quality Assurance in Romania runs it.
+
+- name: PedalExpress
+  url: https://pedalexpress.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://pedalexpress.ro/.well-known/security.txt
+  source: https://pedalexpress.ro/
+  source_name: PedalExpress website
+  comment: The contact file of the bicycle courier in Miercurea Ciuc gives security@pedalexpress.ro.
+
+- name: Frații Popeea School
+  url: https://www.scoalafratiipopeea.ro
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.scoalafratiipopeea.ro/politica-securitate
+  rewards: []
+  security_txt: https://scoalafratiipopeea.ro/.well-known/security.txt
+  source: https://scoalafratiipopeea.ro/
+  source_name: School website
+  comment: The public school publishes a disclosure policy. Reports go to security@scoalafratiipopeea.ro. The contact file expires on 2026-12-31.
+
+- name: ServParts
+  url: https://www.servparts.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://servparts.ro/.well-known/security.txt
+  source: https://www.servparts.ro/contact
+  source_name: ServParts contact page
+  comment: The contact file of the repair shop in Cugir gives security@servparts.ro.
+
+- name: Zento
+  url: https://www.zentoshop.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://zentoshop.ro/.well-known/security.txt
+  source: https://www.zentoshop.ro/contact
+  source_name: Zento contact page
+  comment: The contact file of the Magento store service gives security@zentoshop.ro. Blugento in Cluj-Napoca runs it.
+
+- name: Diaspora.ro
+  url: https://diaspora.ro
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://diaspora.ro/securitate/
+  rewards: [hall-of-fame]
+  security_txt: https://diaspora.ro/.well-known/security.txt
+  source: https://diaspora.ro/
+  source_name: Diaspora.ro website
+  comment: The community site for Romanians abroad thanks reporters by name and pays no money. Reports go to contact@diaspora.ro.
+
+- name: Laropharm
+  url: https://www.laropharm.ro
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.laropharm.ro/.well-known/Politica-CVD.pdf
+  rewards: []
+  security_txt: https://www.laropharm.ro/.well-known/security.txt
+  source: https://www.laropharm.ro/contact
+  source_name: Laropharm contact page
+  comment: The Romanian medicine maker publishes a coordinated disclosure policy as a PDF. Reports go to cvd@laropharm.ro.
+
+- name: AgentVocal AI
+  url: https://agentvocalai.ro
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://agentvocalai.ro/securitate/
+  rewards: []
+  security_txt: https://agentvocalai.ro/.well-known/security.txt
+  source: https://agentvocalai.ro/contact/
+  source_name: AgentVocal AI contact page
+  comment: The security page of the voice assistant service takes reports at contact@agentvocalai.ro. White Hat Technology in Bucharest runs it.
+
+- name: NextStream
+  url: https://nextstream.ro
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://nextstream.ro/.well-known/security.txt
+  source: https://nextstream.ro/contact
+  source_name: NextStream contact page
+  comment: The contact file of the background music service gives security@nextstream.ro. Moving Records in Romania runs it.
+
+- name: Eleving Group
+  url: https://www.mogo.ro
+  unit: Mogo Romania
+  unit_url: https://www.mogo.ro
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.mogo.ro/responsible-vulnerability-disclosure
+  rewards: []
+  security_txt: https://www.mogo.ro/.well-known/security.txt
+  source: https://www.mogo.ro/responsible-vulnerability-disclosure
+  source_name: Mogo Romania policy
+  comment: The Romanian lender publishes the disclosure policy of its Latvian group. Reports go to security@eleving.com.

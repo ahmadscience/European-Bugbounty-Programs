@@ -31,7 +31,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**2391 named entries** in 55 countries · 2234 active · 390 bug bounties · 1009 disclosure policies · 835 contact only · Last updated 2026-12-27
+**2832 named entries** in 55 countries · 2673 active · 397 bug bounties · 1182 disclosure policies · 1094 contact only · Last updated 2026-12-28
 
 ## Countries
 
@@ -39,69 +39,69 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 
 | Country | Bug bounties | Disclosure policies | Contact only | Total |
 |---|---|---|---|---|
-| 🇦🇱 [Albania](countries/al.md) | - | 5 | 9 | 14 |
+| 🇦🇱 [Albania](countries/al.md) | - | 6 | 9 | 15 |
 | 🇦🇩 [Andorra](countries/ad.md) | - | 2 | 8 | 10 |
 | 🇦🇲 [Armenia](countries/am.md) | - | 8 | 10 | 18 |
-| 🇦🇹 [Austria](countries/at.md) | 5 | 15 | 19 | 39 |
+| 🇦🇹 [Austria](countries/at.md) | 5 | 17 | 22 | 44 |
 | 🇦🇿 [Azerbaijan](countries/az.md) | 2 | 3 | 21 | 26 |
 | 🇧🇾 [Belarus](countries/by.md) | - | 3 | 36 | 39 |
-| 🇧🇪 [Belgium](countries/be.md) | 29 | 28 | 4 | 61 |
+| 🇧🇪 [Belgium](countries/be.md) | 29 | 28 | 7 | 64 |
 | 🇧🇦 [Bosnia and Herzegovina](countries/ba.md) | - | 3 | 17 | 20 |
 | 🇧🇬 [Bulgaria](countries/bg.md) | 5 | 15 | 9 | 29 |
 | 🇭🇷 [Croatia](countries/hr.md) | 1 | 11 | 23 | 35 |
-| 🇨🇾 [Cyprus](countries/cy.md) | 8 | 13 | 3 | 24 |
-| 🇨🇿 [Czechia](countries/cz.md) | 10 | 9 | 16 | 35 |
-| 🇩🇰 [Denmark](countries/dk.md) | 2 | 15 | 17 | 34 |
+| 🇨🇾 [Cyprus](countries/cy.md) | 8 | 13 | 4 | 25 |
+| 🇨🇿 [Czechia](countries/cz.md) | 10 | 12 | 25 | 47 |
+| 🇩🇰 [Denmark](countries/dk.md) | 2 | 15 | 19 | 36 |
 | 🇪🇪 [Estonia](countries/ee.md) | 8 | 28 | 52 | 88 |
 | 🇫🇴 [Faroe Islands](countries/fo.md) | - | 1 | 23 | 24 |
-| 🇫🇮 [Finland](countries/fi.md) | 10 | 56 | 77 | 143 |
-| 🇫🇷 [France](countries/fr.md) | 33 | 51 | 33 | 117 |
+| 🇫🇮 [Finland](countries/fi.md) | 10 | 57 | 78 | 145 |
+| 🇫🇷 [France](countries/fr.md) | 33 | 55 | 47 | 135 |
 | 🇬🇪 [Georgia](countries/ge.md) | - | 8 | 4 | 12 |
-| 🇩🇪 [Germany](countries/de.md) | 36 | 56 | 42 | 134 |
+| 🇩🇪 [Germany](countries/de.md) | 37 | 74 | 87 | 198 |
 | 🇬🇮 [Gibraltar](countries/gi.md) | - | 4 | 9 | 13 |
 | 🇬🇷 [Greece](countries/gr.md) | 1 | 12 | 11 | 24 |
 | 🇬🇬 [Guernsey](countries/gg.md) | - | 5 | 2 | 7 |
 | 🇭🇺 [Hungary](countries/hu.md) | 2 | 18 | 15 | 35 |
 | 🇮🇸 [Iceland](countries/is.md) | 1 | 8 | 4 | 13 |
-| 🇮🇪 [Ireland](countries/ie.md) | 2 | 34 | 29 | 65 |
+| 🇮🇪 [Ireland](countries/ie.md) | 2 | 36 | 29 | 67 |
 | 🇮🇲 [Isle of Man](countries/im.md) | 1 | 4 | 3 | 8 |
-| 🇮🇹 [Italy](countries/it.md) | 3 | 17 | 3 | 23 |
+| 🇮🇹 [Italy](countries/it.md) | 3 | 73 | 33 | 109 |
 | 🇯🇪 [Jersey](countries/je.md) | - | 8 | 5 | 13 |
 | 🇰🇿 [Kazakhstan](countries/kz.md) | 14 | 11 | 2 | 27 |
 | 🇽🇰 [Kosovo](countries/xk.md) | - | 2 | 11 | 13 |
-| 🇱🇻 [Latvia](countries/lv.md) | 1 | 34 | - | 35 |
+| 🇱🇻 [Latvia](countries/lv.md) | 1 | 34 | 1 | 36 |
 | 🇱🇮 [Liechtenstein](countries/li.md) | 4 | 2 | 8 | 14 |
-| 🇱🇹 [Lithuania](countries/lt.md) | 11 | 8 | 3 | 22 |
+| 🇱🇹 [Lithuania](countries/lt.md) | 11 | 8 | 4 | 23 |
 | 🇱🇺 [Luxembourg](countries/lu.md) | 2 | 10 | 3 | 15 |
-| 🇲🇹 [Malta](countries/mt.md) | 1 | 8 | 5 | 14 |
+| 🇲🇹 [Malta](countries/mt.md) | 1 | 8 | 6 | 15 |
 | 🇲🇩 [Moldova](countries/md.md) | - | 9 | 19 | 28 |
 | 🇲🇨 [Monaco](countries/mc.md) | - | - | 2 | 2 |
 | 🇲🇪 [Montenegro](countries/me.md) | - | 1 | 7 | 8 |
-| 🇳🇱 [Netherlands](countries/nl.md) | 29 | 123 | 30 | 182 |
+| 🇳🇱 [Netherlands](countries/nl.md) | 29 | 133 | 38 | 200 |
 | 🇲🇰 [North Macedonia](countries/mk.md) | - | 3 | 13 | 16 |
-| 🇳🇴 [Norway](countries/no.md) | 19 | 54 | 15 | 88 |
-| 🇵🇱 [Poland](countries/pl.md) | 16 | 6 | 13 | 35 |
-| 🇵🇹 [Portugal](countries/pt.md) | - | 7 | 10 | 17 |
-| 🇷🇴 [Romania](countries/ro.md) | 3 | 11 | 6 | 20 |
+| 🇳🇴 [Norway](countries/no.md) | 19 | 55 | 18 | 92 |
+| 🇵🇱 [Poland](countries/pl.md) | 16 | 9 | 17 | 42 |
+| 🇵🇹 [Portugal](countries/pt.md) | 1 | 16 | 34 | 51 |
+| 🇷🇴 [Romania](countries/ro.md) | 3 | 45 | 61 | 109 |
 | 🇷🇺 [Russia](countries/ru.md) | 21 | 3 | - | 24 |
-| 🇸🇲 [San Marino](countries/sm.md) | - | - | 4 | 4 |
+| 🇸🇲 [San Marino](countries/sm.md) | 1 | - | 5 | 6 |
 | 🇷🇸 [Serbia](countries/rs.md) | - | 9 | 5 | 14 |
-| 🇸🇰 [Slovakia](countries/sk.md) | 2 | 21 | - | 23 |
-| 🇸🇮 [Slovenia](countries/si.md) | - | 7 | 52 | 59 |
-| 🇪🇸 [Spain](countries/es.md) | 6 | 12 | 4 | 22 |
-| 🇸🇪 [Sweden](countries/se.md) | 12 | 25 | 37 | 74 |
-| 🇨🇭 [Switzerland](countries/ch.md) | 35 | 80 | 20 | 135 |
-| 🇹🇷 [Türkiye](countries/tr.md) | 1 | 32 | 21 | 54 |
-| 🇺🇦 [Ukraine](countries/ua.md) | 5 | 2 | 1 | 8 |
-| 🇬🇧 [United Kingdom](countries/gb.md) | 48 | 76 | 37 | 161 |
+| 🇸🇰 [Slovakia](countries/sk.md) | 4 | 22 | 1 | 27 |
+| 🇸🇮 [Slovenia](countries/si.md) | - | 8 | 53 | 61 |
+| 🇪🇸 [Spain](countries/es.md) | 6 | 14 | 4 | 24 |
+| 🇸🇪 [Sweden](countries/se.md) | 12 | 30 | 42 | 84 |
+| 🇨🇭 [Switzerland](countries/ch.md) | 35 | 83 | 26 | 144 |
+| 🇹🇷 [Türkiye](countries/tr.md) | 1 | 32 | 22 | 55 |
+| 🇺🇦 [Ukraine](countries/ua.md) | 5 | 9 | 33 | 47 |
+| 🇬🇧 [United Kingdom](countries/gb.md) | 50 | 86 | 43 | 179 |
 | 🇻🇦 Vatican City | - | - | - | - |
 | 🇪🇺 [European Union institutions](countries/eu.md) | - | 4 | - | 4 |
-| 🌐 [International organisations](countries/int.md) | 1 | 9 | 3 | 13 |
-| **Total** | **390** | **1009** | **835** | **2234** |
+| 🌐 [International organisations](countries/int.md) | 1 | 9 | 4 | 14 |
+| **Total** | **397** | **1182** | **1094** | **2673** |
 
 ## Public bug bounties with cash rewards
 
-340 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
+343 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -278,6 +278,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[JD Services](https://jd-services.eu)|🇪🇪 [Estonia](countries/ee.md)|[Policy](https://jd-services.eu/vdp/)|<span title="Money">💰</span>|Payment is at the company's discretion. The Spanish-language web host is run by JD Services B2B OÜ in Tallinn.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/984500C074709EDDEF51)|
 |[Jet Infosystems](https://jet.su)|🇷🇺 [Russia](countries/ru.md)|[Standoff 365](https://bugbounty.standoff365.com/en-US/programs/jetinfosystems)|<span title="Money">💰</span>|The public programme pays up to RUB 500,000. The about page identifies AO Infosystems Jet in Moscow.<br>[Jet Infosystems about page](https://jet.su/about)|
 |[Judge.me](https://judge.me)|🇬🇧 [United Kingdom](countries/gb.md)|[HackerOne](https://hackerone.com/judgeme)|<span title="Money">💰</span> <span title="Swag">👕</span>|The product review app for online shops is run by Judge.me Ltd in London.<br>[Judge.me terms](https://judge.me/terms)|
+|[Jumpseller](https://jumpseller.com)|🇵🇹 [Portugal](countries/pt.md)|[Policy](https://jumpseller.pt/security/bug-bounty-program/)|<span title="Money">💰</span>|Rewards run from 60 to 2,500 US dollars for medium to critical flaws, with safe harbor. The online store platform is a Portuguese company.<br>[Jumpseller terms](https://jumpseller.com/terms/)|
 |[Just Eat Takeaway.com](https://www.justeattakeaway.com)|🇳🇱 [Netherlands](countries/nl.md)|[Bugcrowd](https://bugcrowd.com/engagements/justeattakeaway)|<span title="Money">💰</span>|-|
 |[K15t](https://www.k15t.com)|🇩🇪 [Germany](countries/de.md)|[Bugcrowd](https://bugcrowd.com/engagements/k15t)|<span title="Money">💰</span>|Atlassian Marketplace app vendor in Stuttgart. Rewards of up to 1,500 USD on the roster.<br>[Atlassian Marketplace vendor address](https://marketplace.atlassian.com/vendors/7016)|
 |[Kantega](https://www.kantega.no) - Kantega SSO|🇳🇴 [Norway](countries/no.md)|[Bugcrowd](https://bugcrowd.com/engagements/kantega)<br>[security.txt](https://www.kantega.no/.well-known/security.txt)|<span title="Money">💰</span>|Covers the SSO product, not necessarily all of kantega.no.<br>Launched Sep 2020|
@@ -295,6 +296,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Leaseweb](https://www.leaseweb.com)|🇳🇱 [Netherlands](countries/nl.md)|[Policy](https://www.leaseweb.com/en/about-us/security-certifications/responsible-disclosure)|<span title="Money">💰</span> <span title="Swag">👕</span>|Rewards are money, products or free hosting. The hosting company is Dutch.<br>[Leaseweb contact page](https://www.leaseweb.com/en/contact)|
 |[Ledger](https://www.ledger.com)|🇫🇷 [France](countries/fr.md)|[Policy](https://donjon.ledger.com/bounty/)|<span title="Money">💰</span>|Run by the Ledger Donjon security team; covers devices, Ledger Wallet apps and web services.|
 |[Liechtenstein National Administration](https://www.llv.li) - Public Bug Bounty|🇱🇮 [Liechtenstein](countries/li.md)|[Policy](https://app.gobugfree.com/public/engagements/llv/llv-pub)|<span title="Money">💰</span>|GObugfree hosts this paid public programme alongside the administration's separate disclosure policy.|
+|[LiveAgent](https://www.liveagent.com)|🇸🇰 [Slovakia](countries/sk.md)|[Policy](https://www.liveagent.com/bug-bounty-program/)|<span title="Money">💰</span>|The usual reward is 100 US dollars per verified vulnerability, paid to the first reporter. Quality Unit in Bratislava makes the help desk software.|
 |[Livesport](https://www.livesport.eu)|🇨🇿 [Czechia](countries/cz.md)|[Policy](https://bugbounty.livesport.eu/)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Self-hosted program covering Flashscore and other brands. Pays up to 2,000 US dollars for critical findings and keeps a Hall of Fame.<br>[Livesport company details](https://www.livesport.eu/en/)|
 |[Logitech](https://www.logitech.com)|🇨🇭 [Switzerland](countries/ch.md)|[HackerOne](https://hackerone.com/logitech)<br>[security.txt](https://www.logitech.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|-|
 |[Louis Vuitton](https://www.louisvuitton.com)|🇫🇷 [France](countries/fr.md)|[YesWeHack](https://yeswehack.com/programs/louis-vuitton-malletier-public-bug-bounty-program)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Louis Vuitton Malletier, part of LVMH.|
@@ -312,6 +314,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Ministry of Digital Development of Russia](https://digital.gov.ru)|🇷🇺 [Russia](countries/ru.md)|[BI.ZONE Bug Bounty](https://bugbounty.bi.zone/companies/fgis-epgu/main)|<span title="Money">💰</span>|The Gosuslugi programme pays up to RUB 1,000,000 and covers 12 government systems on BI.ZONE and Standoff 365.<br>[Ministry bug bounty page](https://digital.gov.ru/activity/kiberbezopasnost/bagbaunti-minczifry)|
 |[Ministry of Internal Affairs of Kazakhstan](https://mvd.gov.kz)|🇰🇿 [Kazakhstan](countries/kz.md)|[Tumar.One](https://tumar.one/programs/27)|<span title="Money">💰</span>|The Tumar.One programme pays about 900 KZT per point and lists a maximum payout of USD 200.<br>Launched 2023|
 |[Ministry of Science and Education](https://edu.gov.az)|🇦🇿 [Azerbaijan](countries/az.md)|[Qarabug](https://qarabug.az/en/programs)|<span title="Money">💰</span>|The announcement names edu.az web resources as scope and states cash rewards up to 2,133.70 AZN for critical findings.<br>Launched Nov 2026 · [Qarabug announcement of the ministry programme](https://tr.linkedin.com/posts/qarabug_az%C9%99rbaycan%C4%B1n-kibert%C9%99hl%C3%BCk%C9%99sizlik-t%C9%99dqiqat%C3%A7%C4%B1lar%C4%B1-activity-7528080349520826368-ENuP)|
+|[Mintlayer](https://www.mintlayer.org)|🇸🇲 [San Marino](countries/sm.md)|[Policy](https://www.mintlayer.org/bug-bounty-program)<br>[security.txt](https://www.mintlayer.org/.well-known/security.txt)|<span title="Money">💰</span>|Rewards reach the equivalent of 5,000 US dollars, paid in ML coins after an identity check. RBB S.r.l. in San Marino runs the project.<br>[Mintlayer privacy notice](https://www.mintlayer.org/tc/privacy)|
 |[Mobile Vikings](https://mobilevikings.be)|🇧🇪 [Belgium](countries/be.md)|[Intigriti](https://www.intigriti.com/programs/mv/mobilevikings/detail)<br>[security.txt](https://mobilevikings.be/.well-known/security.txt)|<span title="Money">💰</span>|-|
 |[Moneybird](https://www.moneybird.com)|🇳🇱 [Netherlands](countries/nl.md)|[HackerOne](https://hackerone.com/moneybird)|<span title="Money">💰</span>|[Moneybird](https://www.moneybird.nl/security/)|
 |[Moneybox](https://www.moneyboxapp.com)|🇬🇧 [United Kingdom](countries/gb.md)|[YesWeHack](https://yeswehack.com/programs/moneybox-bug-bounty)<br>[security.txt](https://moneyboxapp.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|-|

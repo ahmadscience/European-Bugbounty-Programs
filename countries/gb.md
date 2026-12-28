@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in the United Kingdom: 48 bug bounties, 76 disclosure policies and 37 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in the United Kingdom: 50 bug bounties, 86 disclosure policies and 43 security contacts, each with a link to its source.
 
-**169 named entries** · 161 active · 5 uncertain · 3 paused
+**187 named entries** · 179 active · 5 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (47) · [Private bug bounties](#private-bug-bounties) (4) · [Disclosure policies](#disclosure-policies) (81) · [Contact only](#contact-only) (37) · [Hall of Fame](#hall-of-fame) (25)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (47) · [Private bug bounties](#private-bug-bounties) (6) · [Disclosure policies](#disclosure-policies) (91) · [Contact only](#contact-only) (43) · [Hall of Fame](#hall-of-fame) (25)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -73,7 +73,9 @@ Participation requires an invitation from the organization or the platform.
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
 |[Farfetch](https://www.farfetch.com)|[Intigriti](https://www.intigriti.com/programs/farfetch/farfetchbugbounty/detail)|<span title="Money">💰</span>|Rewards from 100 to 2,000 EUR. The fashion marketplace is run by Farfetch UK Limited in London. Researchers must apply to join.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/213800TERBZOQVEYA710)|
+|[loveholidays](https://www.loveholidays.com)|[Policy](https://www.loveholidays.com/security)<br>[security.txt](https://www.loveholidays.com/.well-known/security.txt)|<span title="Money">💰</span>|A private bounty program runs on HackerOne. Researchers can ask to join through the security page.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/213800FRWKD7G8PCMG58)|
 |[Mollie](https://www.mollie.com) - [GoCardless](https://gocardless.com)|HackerOne<br>[security.txt](https://www.gocardless.com/.well-known/security.txt)|Unspecified|GoCardless invites reporters to its HackerOne bug bounty program. Reward terms are not public.<br>[GoCardless](https://gocardless.com/faq/merchants/security/)|
+|[SumUp](https://www.sumup.com)|[Policy](https://www.sumup.com/en-gb/bug-bounty-program/)<br>[security.txt](https://www.sumup.com/.well-known/security.txt)|<span title="Money">💰</span>|A private bounty program runs on HackerOne. A message to bugbounty@sumup.com returns a link to join it. Only reports sent through HackerOne can earn a reward.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/64881L9L9PQ2HJ9C1660)|
 |[Wireless Logic](https://wirelesslogic.com)|[Intigriti](https://www.intigriti.com/programs/wl/wirelesslogic/detail)|<span title="Money">💰</span>|Rewards from 50 to 3,000 EUR. The connectivity company is registered in Reading. Researchers must apply to join.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/2138005RQ7JMGWEFB808)|
 |[MONY Group](https://www.monygroup.com) <span title="Uncertain status">⚠️</span>|Bugcrowd|Unspecified|The security.txt pointed to private Bugcrowd engagements for MoneySuperMarket and MoneySavingExpert but expired in May 2026.<br>[security.txt](https://www.moneysupermarket.com/.well-known/security.txt)|
 
@@ -98,6 +100,10 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[ClamXAV](https://www.clamxav.com)|[Policy](https://clamxav.com/.well-known/vulnerability_disclosure_policy.txt)<br>[security.txt](https://clamxav.com/.well-known/security.txt)|-|No monetary rewards. Reports go to security@clamxav.com. The Mac antivirus is made by Canimaan Software in Edinburgh.<br>[ClamXAV privacy policy](https://www.clamxav.com/privacy-policy/)|
 |[Clarivate](https://clarivate.com)|[HackerOne](https://hackerone.com/clarivate)|-|Clarivate plc is incorporated in Jersey and headquartered in London.|
 |[Claromentis](https://www.claromentis.com)|[Policy](https://www.claromentis.com/responsible-disclosure-policy)|<span title="Hall of Fame">🏆</span>|No money. Reports go to security@claromentis.com. The intranet software company is based in Brighton.<br>[Claromentis contact page](https://www.claromentis.com/contact/)|
+|[Codwen](https://codai.ro)|[Policy](https://codai.ro/security)<br>[security.txt](https://codai.ro/.well-known/security.txt)|-|The AI coding service confirms reports within three business days. Reports go to security@codai.ro. Dezux in London runs it.<br>[Codwen terms](https://codai.ro/terms)|
+|[Coesia](https://www.coesia.com) - [Cerulean](https://www.cerulean.com)|[Policy](https://www.cerulean.com/en/vulnerability-disclosure)|-|The test equipment maker in Milton Keynes takes reports on actively exploited flaws and serious incidents in its machines at psirt@cerulean.com.<br>[Cerulean contact page](https://www.cerulean.com/en/contacts)|
+|[Coesia](https://www.coesia.com) - [Molins](https://www.molins.com)|[Policy](https://www.molins.com/en/vulnerability-disclosure)|-|The tobacco machinery maker in Princes Risborough takes reports on actively exploited flaws and serious incidents in its machines at psirt@molins.com.<br>[Molins contact page](https://www.molins.com/en/contacts)|
+|[Coggle](https://coggle.it)|[Policy](https://coggle.it/security)|-|The security page of the mind map service takes reports at security@coggle.it. CoggleIt in Oxford runs it.<br>[Coggle terms](https://coggle.it/terms)|
 |[Consumer Council for Water](https://www.ccw.org.uk)|[HackerOne](https://www.ccw.org.uk/vulnerability-reporting/)|-|The official reporting policy directs submissions to the organisation's HackerOne form.|
 |[Contensis](https://www.contensis.com)|[Policy](https://www.contensis.com/security)|-|No monetary rewards. Reports go to security@contensis.com. The content management system is made by the British company Zengenti Ltd.|
 |[Coventry Building Society](https://www.coventrybuildingsociety.co.uk) - [The Co-operative Bank](https://www.co-operativebank.co.uk)|[Policy](https://www.co-operativebank.co.uk/help-and-support/fraud-and-security/responsible-security-disclosure/)|-|Also covers the smile brand.|
@@ -108,6 +114,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Evri](https://www.evri.com)|[Policy](https://www.evri.com/responsible-disclosure-policy)|<span title="Hall of Fame">🏆</span>|No paid bounty; a token of appreciation may be offered at its discretion.|
 |[Gymshark](https://www.gymshark.com)|[HackerOne](https://hackerone.com/gymshark)|-|-|
 |[Hack The Box](https://www.hackthebox.com)|[HackerOne](https://hackerone.com/hack_the_box)<br>[security.txt](https://www.hackthebox.com/.well-known/security.txt)|-|-|
+|[Hitachi Rail](https://www.hitachirail.com)|[Policy](https://www.hitachirail.com/media/re0d1h54/coordinated_vulnerability_disclosure_policy.pdf)<br>[security.txt](https://hitachirail.com/.well-known/security.txt)|-|The coordinated disclosure policy of the London-based rail company takes reports at cert@hitachirail.com. Its parent is Hitachi in Japan.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/213800LPXQQUVDXSN309)|
 |[incident.io](https://incident.io)|[Policy](https://incident.io/legal/vulnerability-disclosure)<br>[security.txt](https://incident.io/.well-known/security.txt)|-|No monetary rewards. Reports go to security@incident.io. The company is based in London.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/64887X0VMLA3868JE393)|
 |[John Lewis Partnership](https://www.johnlewispartnership.co.uk)|[Policy](https://hackerone.com/john_lewis)|-|Policy listed in the HackerOne directory; reports go by email.|
 |[Kape Technologies](https://www.kape.com)|[Policy](https://www.kape.com/vulnerability-disclosure-program/)<br>[security.txt](https://www.kape.com/.well-known/security.txt)|-|-|
@@ -140,10 +147,13 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[OVO](https://www.ovoenergy.com)|[Policy](https://www.ovoenergy.com/security)<br>[security.txt](https://www.ovoenergy.com/.well-known/security.txt)|-|-|
 |[Paddle](https://www.paddle.com)|[Policy](https://www.paddle.com/vulnerability-disclosure-policy)<br>[security.txt](https://www.paddle.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
 |[Payhawk](https://payhawk.com)|[Policy](https://payhawk.com/security/disclosure)<br>[security.txt](https://payhawk.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|Payhawk Limited in London offers no paid bounty, but lists qualifying reporters on its acknowledgments page.|
+|[PIB Group](https://www.pibgroup.co.uk)|[Policy](https://www.pibgroup.co.uk/responsible-disclosure)<br>[security.txt](https://www.pib-insurance.com/.well-known/security.txt)|-|The insurance broker takes reports at security@pib-insurance.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/9845006F9I7B3RXDE367)|
 |[Pitchero](https://www.pitchero.com)|[Policy](https://www.pitchero.com/security-policy)<br>[security.txt](https://pitchero.com/.well-known/security.txt)|-|No formal bug bounty, but serious reports sometimes earn a payment. Reports go to security@pitchero.com. Run by the English company Pitch Hero Ltd.|
+|[Pixl8](https://pixl8.com)|[Policy](https://pixl8.com/vulnerability-disclosure-policy.html)<br>[security.txt](https://pixl8.com/.well-known/security.txt)|-|The policy covers the domains that the London membership software company manages.<br>[Pixl8 contact page](https://pixl8.com/contact.html)|
 |[Purple](https://www.purple.ai)|[Policy](https://www.purple.ai/en-gb/responsible-disclosure)<br>[security.txt](https://purple.ai/.well-known/security.txt)|-|No paid bug bounty. Reports go to security@purple.ai. The guest wifi company is registered in Chadderton.<br>[Purple legal page](https://www.purple.ai/en-gb/legal)|
 |[QinetiQ](https://www.qinetiq.com)|[HackerOne](https://hackerone.com/qinetiq)|-|-|
 |[Renewly](https://renewly.gg)|[Policy](https://renewly.gg/security/disclosure)<br>[security.txt](https://renewly.gg/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The contact file gives security@renewly.gg and expires on 2027-04-27. Renewly Limited in London publishes a disclosure policy with safe harbour and credit but no payment.<br>[Renewly terms](https://renewly.gg/terms)|
+|[Renishaw](https://renishaw.com)|[Policy](https://www.renishaw.com/legal/en/information-security-statement--47292)<br>[security.txt](https://renishaw.com/.well-known/security.txt)|-|The measurement technology maker publishes a group disclosure policy as a PDF. Reports go to vulnerabilities@renishaw.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/21380048ADXM6Z67CT18)|
 |[Revolut](https://www.revolut.com)|[Intigriti](https://www.intigriti.com/programs/revolut/revolutvdp/detail)<br>[security.txt](https://www.revolut.com/.well-known/security.txt)|-|-|
 |[Scottish Government](https://www.gov.scot)|[HackerOne](https://www.gov.scot/publications/vulnerability-disclosure-policy/)<br>[security.txt](https://www.gov.scot/.well-known/security.txt)|-|-|
 |[SenseOn](https://www.senseon.io)|[Policy](https://www.senseon.io/responsible-disclosure-policy)<br>[security.txt](https://senseon.io/.well-known/security.txt)|-|No formal bug bounty, but strong reports may be rewarded. The security company is based in London.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/984500AVC9CC67438367)|
@@ -153,12 +163,14 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Tesco](https://www.tesco.com)|[HackerOne](https://hackerone.com/tesco)<br>[security.txt](https://www.tesco.com/.well-known/security.txt)|-|-|
 |[The National Archives](https://www.nationalarchives.gov.uk)|[HackerOne](https://www.nationalarchives.gov.uk/.well-known/disclosure-policy.txt)|-|-|
 |[THG](https://www.thg.com)|[Policy](https://www.thg.com/security-issues/)|-|Self-hosted form alongside the Bugcrowd program.|
+|[tickts](https://tickts.co.uk)|[Policy](https://tickts.ie/security)|-|The London ticketing company asks people to report security weaknesses at support@tickts.co.uk and works with them on the fix.<br>[tickts terms](https://tickts.ie/terms)|
 |[Tide](https://www.tide.co)|[Policy](https://www.tide.co/responsible-disclosure/)|-|-|
 |[Travelers](https://www.travelers.com) - [Simply Business](https://www.simplybusiness.co.uk)|[Policy](https://www.simplybusiness.co.uk/disclosure-policy/)|-|The security.txt expired in 2025; the policy page is current.|
 |[TrueLayer](https://truelayer.com)|[Intigriti](https://www.intigriti.com/programs/truelayer/truelayervdp/detail)|-|-|
 |[University of York](https://www.york.ac.uk)|[Policy](https://www.york.ac.uk/it-services/about/policies/vulnerability-disclosure/)<br>[security.txt](https://www.york.ac.uk/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
 |[UNLOQ](https://unloq.io)|[Policy](https://unloq.io/security)|-|The login service is run by a company registered in England and Wales.|
 |[Vodafone Group](https://www.vodafone.com)|[HackerOne](https://hackerone.com/vodafone)|-|-|
+|[ZebraByte](https://www.zebrabyte.ro)|[Policy](https://www.zebrabyte.ro/security/report)<br>[security.txt](https://www.zebrabyte.ro/.well-known/security.txt)|-|A web form takes vulnerability reports for the web host. ZebraByte Limited is based in London and serves Romania.<br>[ZebraByte website](https://www.zebrabyte.ro/)|
 |[Co-op](https://www.coop.co.uk) <span title="Uncertain status">⚠️</span>|[Policy](https://www.coop.co.uk/terms/vulnerability-disclosure)|-|The security.txt expired in September 2026 and the policy page blocks automated access.|
 |[GSMA](https://www.gsma.com) <span title="Uncertain status">⚠️</span>|[Policy](https://www.gsma.com/solutions-and-impact/technologies/security/gsma-coordinated-vulnerability-disclosure-programme/)|-|The mobile industry body's program covers flaws that affect many operators or device makers. It gives security@gsma.com and pays no rewards. The site blocks automated reading, so the page was only seen through a web search.|
 |[Harrods](https://www.harrods.com) <span title="Paused">⏸️</span>|[Intigriti](https://www.intigriti.com/programs/harrods/harrodsvdp/detail)|-|No rewards. The department store is in London. Intigriti showed the program as suspended on 2026-12-27.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/5493008RA4OOIBGMKJ06)|
@@ -184,13 +196,18 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[DPDgroup](https://www.dpd.com) - [DPD UK](https://www.dpd.co.uk)|[security.txt](https://www.dpd.co.uk/.well-known/security.txt)|The security.txt points to a HackerOne program that is not public.|
 |[Dunelm](https://www.dunelm.com)|[security.txt](https://www.dunelm.com/.well-known/security.txt)|-|
 |[Form3](https://www.form3.tech)|[security.txt](https://www.form3.tech/.well-known/security.txt)|-|
+|[Gear4music](https://gear4music.com)|[security.txt](https://gear4music.com/.well-known/security.txt)|The contact file of the music shop in York gives security@gear4music.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/213800IF6J93YE4PJA03)|
 |[GSK](https://www.gsk.com)|[security.txt](https://www.gsk.com/.well-known/security.txt)|The security.txt contact is the GSK Speak Up reporting portal.|
 |[Hargreaves Lansdown](https://www.hl.co.uk)|[security.txt](https://www.hl.co.uk/.well-known/security.txt)|The security.txt points to a hosted vulnerability disclosure portal.|
+|[InstaVolt](https://instavolt.com)|[security.txt](https://instavolt.com/.well-known/security.txt)|The contact file of the car charging network in Basingstoke gives security@instavolt.com and expires on 2027-01-01.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/2594005108LP4UC3Z379)|
 |[Keen Property 1](https://planningportal.im) - [Planning Portal IoM](https://planningportal.im)|[security.txt](https://planningportal.im/.well-known/security.txt)|The contact file gives contact@planningportal.im and expires on 2027-12-01. Keen Property 1 Ltd in London runs the independent planning data site for the Isle of Man.<br>[Planning Portal IoM about page](https://planningportal.im/about)|
 |[Lancaster University](https://www.lancaster.ac.uk)|[security.txt](https://www.lancaster.ac.uk/.well-known/security.txt)|-|
+|[Linde](https://www.linde.com)|[security.txt](https://www.linde.com/.well-known/security.txt)|The contact file of the industrial gas group in Woking gives cybersecurity.contact@linde.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/5299003QR1WT0EF88V51)|
 |[Lloyd's of London](https://www.lloyds.com)|[security.txt](https://www.lloyds.com/.well-known/security.txt)|-|
 |[Manchester Airports Group](https://www.magairports.com)|[security.txt](https://www.manchesterairport.co.uk/.well-known/security.txt)|Also published on stansted.co.uk.|
+|[Moneyfarm](https://www.moneyfarm.com)|[security.txt](https://www.moneyfarm.com/.well-known/security.txt)|The contact file of the London investment service gives security@moneyfarm.com. It also serves customers in Italy.<br>[Moneyfarm website](https://www.moneyfarm.com/uk/)|
 |[MotorSport Vision](https://www.msv.com)|[Contact](https://www.msv.com/privacy-policy)|The privacy policy gives vulnerability@msv.com for security problems. The race circuit owner is based at Brands Hatch.<br>[MotorSport Vision contact page](https://www.msv.com/contact)|
+|[My Baggage](https://mybaggage.com)|[security.txt](https://mybaggage.com/.well-known/security.txt)|The contact file of the luggage shipping company in Belfast gives security@mybaggage.com.<br>[My Baggage terms](https://www.mybaggage.com/terms)|
 |[NHS England](https://www.england.nhs.uk)|[security.txt](https://www.nhs.uk/.well-known/security.txt)|The nhs.uk security.txt points to a HackerOne submission form.|
 |[Nikkei](https://www.nikkei.co.jp) - [Financial Times](https://www.ft.com)|[security.txt](https://www.ft.com/.well-known/security.txt)|The security.txt also links a vulnerability report page that blocks automated access.|
 |[Quantexa](https://www.quantexa.com)|[security.txt](https://www.quantexa.com/.well-known/security.txt)|-|
@@ -201,6 +218,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[SecureFlag](https://www.secureflag.com)|[security.txt](https://www.secureflag.com/.well-known/security.txt)|-|
 |[Softcat](https://www.softcat.com)|[security.txt](https://www.softcat.com/.well-known/security.txt)|-|
 |[TalkTalk](https://www.talktalk.co.uk)|[security.txt](https://www.talktalk.co.uk/.well-known/security.txt)|-|
+|[Terravision](https://www.terravision.eu)|[security.txt](https://www.terravision.eu/.well-known/security.txt)|The signed contact file of the airport bus company gives security@terravision.eu and has no expiry date. Terravision London Finance runs the site.<br>[Terravision imprint](https://www.terravision.eu/italiano/imprint-terravision-group.html)|
 |[Trading 212](https://www.trading212.com)|[security.txt](https://www.trading212.com/.well-known/security.txt)|-|
 |[Treatwell](https://www.treatwell.co.uk)|[security.txt](https://www.treatwell.co.uk/.well-known/security.txt)|The contact file of the salon booking site gives security@treatwell.com. Treatwell Limited in London runs it.<br>[Treatwell terms](https://www.treatwell.co.uk/info/terms-of-use/)|
 |[UK Parliament](https://www.parliament.uk)|[security.txt](https://www.parliament.uk/.well-known/security.txt)|The security.txt points to a HackerOne submission form.|

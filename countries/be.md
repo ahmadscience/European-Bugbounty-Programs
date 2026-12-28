@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Belgium: 29 bug bounties, 28 disclosure policies and 4 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Belgium: 29 bug bounties, 28 disclosure policies and 7 security contacts, each with a link to its source.
 
-**87 named entries** · 61 active · 9 uncertain · 17 paused
+**90 named entries** · 64 active · 9 uncertain · 17 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (38) · [Private bug bounties](#private-bug-bounties) (5) · [Disclosure policies](#disclosure-policies) (39) · [Contact only](#contact-only) (5) · [Hall of Fame](#hall-of-fame) (3)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (38) · [Private bug bounties](#private-bug-bounties) (5) · [Disclosure policies](#disclosure-policies) (39) · [Contact only](#contact-only) (8) · [Hall of Fame](#hall-of-fame) (3)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -121,6 +121,9 @@ Only a reporting channel is documented, such as a `security.txt`.
 
 |Organization|Reporting|Notes and source|
 |---|---|---|
+|[Billit](https://www.billit.eu)|[security.txt](https://www.billit.eu/security.txt)|The contact file of the invoicing software company in Ghent gives security@billit.eu.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/875500V1E3XS0E7O7J64)|
+|[CrazyGames](https://www.crazygames.com)|[security.txt](https://www.crazygames.com/security.txt)|The contact file of the browser game site in Leuven gives security@crazygames.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/648800GQ9R0FJUMCZR72)|
+|[Easyfairs](https://www.easyfairs.com)|[security.txt](https://www.easyfairs.com/.well-known/security.txt)|The contact file of the trade fair organizer near Brussels gives security@easyfairs.com and has no expiry date.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/699400A4JGZ5QAH02X75)|
 |[Isabel Group](https://www.isabel.eu)|[security.txt](https://www.isabel.eu/.well-known/security.txt)|The security.txt has no Expires field.|
 |[itsme](https://www.itsme-id.com)|[security.txt](https://www.itsme-id.com/.well-known/security.txt)|Belgian Mobile ID. The security.txt has no Expires field.|
 |[Lufthansa Group](https://www.lufthansagroup.com) - [Brussels Airlines](https://www.brusselsairlines.com)|[security.txt](https://www.brusselsairlines.com/.well-known/security.txt)|The security.txt refers to the Lufthansa Group cybersecurity policy.|

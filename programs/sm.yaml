@@ -55,3 +55,28 @@
   source: https://cashmatic.it/contatti-cashmatic-e-richiesta-informazioni/
   source_name: Cashmatic contact page
   comment: The contact file gives security@cashmatic.it and expires on 2027-11-30. The maker of automatic cash machines is based in Dogana.
+
+- name: Mintlayer
+  url: https://www.mintlayer.org
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.mintlayer.org/bug-bounty-program
+  rewards: [money]
+  security_txt: https://www.mintlayer.org/.well-known/security.txt
+  source: https://www.mintlayer.org/tc/privacy
+  source_name: Mintlayer privacy notice
+  comment: Rewards reach the equivalent of 5,000 US dollars, paid in ML coins after an identity check. RBB S.r.l. in San Marino runs the project.
+
+- name: Globax Nutrition
+  url: https://vitastrong.it
+  unit: Vitastrong
+  unit_url: https://vitastrong.it
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://vitastrong.it/.well-known/security.txt
+  source: https://vitastrong.it/it/
+  source_name: Vitastrong website
+  comment: The contact file of the sports nutrition shop gives security@vitastrong.it. The company is registered in Serravalle.

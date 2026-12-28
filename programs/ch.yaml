@@ -1411,3 +1411,107 @@
   source: https://api.gleif.org/api/v1/lei-records/5299006COKGB66PUHW42
   source_name: LEI register record
   comment: The contact file of the Lausanne energy group gives vulnerabilities@alpiq.com.
+
+- name: Tetra Pak
+  url: https://www.tetrapak.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.tetrapak.com/.well-known/security.txt
+  source: https://www.tetrapak.com/about-tetra-pak/legal-information
+  source_name: Tetra Pak legal information
+  comment: The signed contact file gives psirt@tetrapak.com for product security. Tetra Pak International SA is based in Pully.
+
+- name: Coesia
+  url: https://www.coesia.com
+  unit: Hapa
+  unit_url: https://www.hapa.ch
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.hapa.ch/en/vulnerability-disclosure
+  rewards: []
+  source: https://www.hapa.ch/en/contacts
+  source_name: Hapa contact page
+  comment: The pharma printing company in Volketswil takes reports on actively exploited flaws and serious incidents in its machines at psirt@hapa.ch.
+
+- name: Coesia
+  url: https://www.coesia.com
+  unit: Rotzinger Transver
+  unit_url: https://www.rotzingertransver.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.rotzingertransver.com/en/vulnerability-disclosure
+  rewards: []
+  source: https://www.rotzingertransver.com/en/privacy-policy
+  source_name: Rotzinger Transver privacy policy
+  comment: The conveyor system maker in Kaiseraugst takes reports on actively exploited flaws and serious incidents in its machines at vulnerability.support@rotzingertransver.com.
+
+- name: BAUHAUS
+  url: https://www.bauhaus.info
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.bauhaus.info/.well-known/security.txt
+  source: https://partner.bauhaus/de/impressum
+  source_name: BAUHAUS imprint
+  comment: The contact file of the hardware store chain gives security.txt@bahag.com. BAUHAUS AG is based in Belp and runs its German business from Mannheim.
+
+- name: Cloudrexx
+  url: https://www.cloudrexx.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://cloudrexx.com/security.txt
+  source: https://www.cloudrexx.com/impressum
+  source_name: Cloudrexx imprint
+  comment: The contact file of the website software company in Thun gives security@cloudrexx.com and has no expiry date.
+
+- name: Galliker
+  url: https://galliker.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://galliker.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/8945006DVBYGATMTTH53
+  source_name: LEI register record
+  comment: The contact file of the logistics company in Altishofen gives security@galliker.com and expires on 2026-12-31.
+
+- name: Zehnder Group
+  url: https://www.zehndergroup.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.zehndergroup.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/8945000LUWFSSFRPU761
+  source_name: LEI register record
+  comment: The contact file of the indoor climate company in Gränichen gives security@zehndergroup.com.
+
+- name: RealAdvisor
+  url: https://realadvisor.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://realadvisor.ch/.well-known/security.txt
+  source: https://realadvisor.ch/en/contact
+  source_name: RealAdvisor contact page
+  comment: The contact file of the property portal in Plan-les-Ouates gives security@realadvisor.com.
+
+- name: Vision Group
+  url: https://visiongroup.io
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://visiongroup.io/responsible-disclosure/
+  rewards: []
+  security_txt: https://visiongroup.io/.well-known/security.txt
+  source: https://visiongroup.io/responsible-disclosure/
+  source_name: Vision Group policy
+  comment: The policy of the Dietlikon holding covers its subsidiaries too. It usually offers no reward. Reports go to security@visiongroup.io.

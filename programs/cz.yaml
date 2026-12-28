@@ -378,3 +378,138 @@
   program_url: https://www.moneta.cz/bug-bounty
   rewards: []
   comment: The page asks for reports to bugbounty@moneta.cz and covers the website, internet banking and the Smart Banka app. The bank's site blocks automated reading, so the page was only seen through a web search.
+
+- name: Vilgain
+  url: https://vilgain.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://vilgain.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/315700ZN2ILKPTQ4ZD89
+  source_name: LEI register record
+  comment: The contact file of the fitness food shop in Brno gives security@vilgain.com and has no expiry date.
+
+- name: Comet System
+  url: https://www.cometsystem.cz
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.cometsystem.com/support/security-policy-and-security-advisories
+  rewards: []
+  security_txt: https://www.cometsystem.com/.well-known/security.txt
+  source: https://www.cometsystem.cz/kontakt
+  source_name: Comet System contact page
+  comment: The sensor maker publishes a security policy and advisories. Reports go to cybersecurity@cometsystem.cz.
+
+- name: Confirmo
+  url: https://confirmo.net
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://confirmo.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/98450076A9CC15A5F738
+  source_name: LEI register record
+  comment: The contact file of the crypto payment company in Prague gives security@confirmo.net.
+
+- name: Footshop
+  url: https://www.footshop.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.footshop.cz/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/315700ITKGQZF1ZTHF12
+  source_name: LEI register record
+  comment: The contact file of the sneaker shop in Prague gives security@footshop.cz.
+
+- name: NetDirect
+  url: https://www.netdirect.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.netdirect.cz/.well-known/security.txt
+  source: https://www.netdirect.cz/kontakt
+  source_name: NetDirect contact page
+  comment: The contact file of the e-commerce software company gives security@netdirect.cz.
+
+- name: FG Forrest
+  url: https://www.fg.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.fg.cz/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/315700NG12IGOTRE7E16
+  source_name: LEI register record
+  comment: The contact file of the software company in Prague gives security@fg.cz.
+
+- name: WPJ
+  url: https://www.wpj.cz
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.wpj.cz/security-policy/
+  rewards: []
+  security_txt: https://www.wpj.cz/.well-known/security.txt
+  source: https://www.wpj.cz/kontakt/
+  source_name: WPJ contact page
+  comment: The policy covers the WPJshop platform and the shops on it. Rewards are rare and at the company's discretion. Reports go to security@wpj.cz.
+
+- name: solidpixels
+  url: https://www.solidpixels.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.solidpixels.com/.well-known/security.txt
+  source: https://www.solidpixels.com/cs/kontakt
+  source_name: solidpixels contact page
+  comment: The contact file of the website builder in Prague gives security@solidpixels.com.
+
+- name: OLC Systems
+  url: https://olc.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://olc.cz/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/315700CK4YAAPS03VF19
+  source_name: LEI register record
+  comment: The contact file of the IT company in Olomouc gives incident@olc.cz.
+
+- name: Eshop-rychle
+  url: https://www.eshop-rychle.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://eshop-rychle.cz/.well-known/security.txt
+  source: https://www.eshop-rychle.cz/kontakt
+  source_name: Eshop-rychle contact page
+  comment: The contact file of the shop software service gives security@eshop-rychle.cz and has no expiry date. Golemos in České Budějovice runs it.
+
+- name: dmpagency
+  url: https://www.dmpagency.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://dmpagency.cz/.well-known/security.txt
+  source: https://www.dmpagency.cz/cs/kontakty
+  source_name: dmpagency contact page
+  comment: The contact file of the Prague marketing agency gives security@dmpagency.cz and has no expiry date.
+
+- name: Railsformers
+  url: https://www.railsformers.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://security.rails.cz/vulnerability-disclosure.html
+  rewards: []
+  security_txt: https://www.railsformers.com/.well-known/security.txt
+  source: https://www.railsformers.com/
+  source_name: Railsformers website
+  comment: The policy of the Ostrava software company also covers Reservatic, Hedurio and Sucto. Reports go to security@railsformers.com.

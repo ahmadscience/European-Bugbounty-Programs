@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Albania: 5 disclosure policies and 9 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Albania: 6 disclosure policies and 9 security contacts, each with a link to its source.
 
-**14 named entries** · 14 active · 0 uncertain · 0 paused
+**15 named entries** · 15 active · 0 uncertain · 0 paused
 
-**Jump to:** [Disclosure policies](#disclosure-policies) (5) · [Contact only](#contact-only) (9) · [Hall of Fame](#hall-of-fame) (2)
+**Jump to:** [Disclosure policies](#disclosure-policies) (6) · [Contact only](#contact-only) (9) · [Hall of Fame](#hall-of-fame) (2)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -19,6 +19,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
 |[AlbTech Solutions Group](https://albtechsolutions.com) - [AlbTech Agents](https://albtechagents.com)|[Policy](https://agents.albtechsolutions.com/security)<br>[security.txt](https://agents.albtechsolutions.com/.well-known/security.txt)|-|The security page and contact file publish ledian@albtechsolutions.com, and the file expires on 2027-10-07. The privacy policy places the operator in Tirana.<br>[AlbTech Agents privacy policy](https://albtechagents.com/privacy)|
+|[Fature.al](https://fature.al)|[Policy](https://fature.al/en/security)|-|The security page of the invoicing service answers every report sent to its published address. Ei3 Software Solution in Tirana runs it.<br>[Ei3 website](https://ei3.al/)|
 |[National Cyber Security Authority Albania](https://aksk.gov.al)|[Policy](https://aksk.gov.al/raporto-cenueshmeri/)|-|The authority publishes a national coordinated vulnerability disclosure policy and a public vulnerability reporting form.<br>[National coordinated vulnerability disclosure policy](https://aksk.gov.al/wp-content/uploads/2026/01/Evidence_19_no.-317-dated-03.11.2025_English.pdf#page=6)|
 |[Open QCore](https://www.openqcore.com)|[Policy](https://www.openqcore.com/sq/company/security)<br>[security.txt](https://www.openqcore.com/.well-known/security.txt)|-|[Albanian operator and registration](https://www.openqcore.com/company/legal/terms)|
 |[Red Team Albania](https://www.rtacorp.co)|[Policy](https://www.rtacorp.co/disclosure)<br>[security.txt](https://www.rtacorp.co/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|Its privacy policy identifies the Tirana-based operator.|

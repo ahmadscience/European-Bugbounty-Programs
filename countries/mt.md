@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Malta: 1 bug bounty, 8 disclosure policies and 5 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Malta: 1 bug bounty, 8 disclosure policies and 6 security contacts, each with a link to its source.
 
-**16 named entries** · 14 active · 2 uncertain · 0 paused
+**17 named entries** · 15 active · 2 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (10) · [Contact only](#contact-only) (5) · [Hall of Fame](#hall-of-fame) (4)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (10) · [Contact only](#contact-only) (6) · [Hall of Fame](#hall-of-fame) (4)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -46,6 +46,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Dickens](https://www.dickens.com.mt)|[security.txt](https://www.dickens.com.mt/.well-known/security.txt)|The contact file gives it@dickens.com.mt and expires on 2027-10-08. The shop in Sliema sells drones, cameras and phones.<br>[Dickens terms](https://www.dickens.com.mt/legal/terms)|
 |[Diocese of Gozo](https://churchingozo.mt)|[security.txt](https://churchingozo.mt/.well-known/security.txt)|The contact file gives a contact page and expires on 2027-12-27. The Bishop's Curia is in Victoria, Gozo.<br>[Diocese of Gozo privacy policy](https://churchingozo.mt/privacy-policy)|
 |[Institute of Tourism Studies](https://its.edu.mt)|[security.txt](https://its.edu.mt/security.txt)|The contact file gives it@its.edu.mt and expires on 2027-05-24. The public institute is based in Luqa and points to the government disclosure policy GMICT P 0122.<br>[Institute of Tourism Studies contact page](https://www.its.edu.mt/contact-us)|
+|[Intellias](https://intellias.com)|[security.txt](https://intellias.com/.well-known/security.txt)|The contact file gives soc@intellias.com and expires on 2027-01-31. The imprint names a company in Sliema, Malta, for the software group with Ukrainian roots.<br>[Intellias imprint](https://intellias.com/impressum/)|
 |[Malta Table Tennis Association](https://mtta.mt)|[security.txt](https://mtta.mt/.well-known/security.txt)|The contact file gives info@mtta.mt and expires on 2027-10-25. The national governing body for the sport is based in Gżira.<br>[Malta Table Tennis Association contact page](https://mtta.mt/contact)|
 |[Relax Gaming](https://www.relax-gaming.com)|[security.txt](https://www.relax-gaming.com/.well-known/security.txt)|The contact file gives security@relax-gaming.com and expires on 2027-11-10. The casino game supplier has its head office in Sliema.<br>[UK Gambling Commission register](https://www.gamblingcommission.gov.uk/public-register/business/detail/37462)|
 

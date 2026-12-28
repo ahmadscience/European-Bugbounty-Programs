@@ -291,3 +291,14 @@
   source: https://mikrotik.com/aboutus
   source_name: MikroTik about page
   comment: Reports go to security@mikrotik.com. The router maker is based in Riga.
+
+- name: Andele Mandele
+  url: https://www.andelemandele.lv
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://andelemandele.lv/.well-known/security.txt
+  source: https://www.andelemandele.lv/info/4/kontakti/
+  source_name: Andele Mandele contact page
+  comment: The contact file of the Latvian second-hand marketplace gives security@andelemandele.lv.

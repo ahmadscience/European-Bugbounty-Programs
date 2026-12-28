@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Switzerland: 35 bug bounties, 80 disclosure policies and 20 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Switzerland: 35 bug bounties, 83 disclosure policies and 26 security contacts, each with a link to its source.
 
-**144 named entries** · 135 active · 7 uncertain · 2 paused
+**153 named entries** · 144 active · 7 uncertain · 2 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (37) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (82) · [Contact only](#contact-only) (24) · [Hall of Fame](#hall-of-fame) (4)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (37) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (85) · [Contact only](#contact-only) (30) · [Hall of Fame](#hall-of-fame) (4)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -91,6 +91,8 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Canton of Jura](https://www.jura.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/e9d09507-886e-4a6d-8808-883033d824e9)<br>[security.txt](https://www.jura.ch/.well-known/security.txt)|-|Launched Aug 2024|
 |[Canton of Zurich](https://www.zh.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/43f98579-7afc-400e-a5fa-f64c15e2bb90)<br>[security.txt](https://www.zh.ch/.well-known/security.txt)|-|Launched Mar 2025|
 |[City of Zurich](https://www.stadt-zuerich.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/9c2f5e93-58e7-4b9a-aa16-59f3c8150565)|-|Launched Mar 2026|
+|[Coesia](https://www.coesia.com) - [Hapa](https://www.hapa.ch)|[Policy](https://www.hapa.ch/en/vulnerability-disclosure)|-|The pharma printing company in Volketswil takes reports on actively exploited flaws and serious incidents in its machines at psirt@hapa.ch.<br>[Hapa contact page](https://www.hapa.ch/en/contacts)|
+|[Coesia](https://www.coesia.com) - [Rotzinger Transver](https://www.rotzingertransver.com)|[Policy](https://www.rotzingertransver.com/en/vulnerability-disclosure)|-|The conveyor system maker in Kaiseraugst takes reports on actively exploited flaws and serious incidents in its machines at vulnerability.support@rotzingertransver.com.<br>[Rotzinger Transver privacy policy](https://www.rotzingertransver.com/en/privacy-policy)|
 |[Cyberunity](https://cyberunity.io)|[Policy](https://app.gobugfree.com/public/engagements/cyberunity-ag/cyberunity-vdp)<br>[security.txt](https://cyberunity.io/.well-known/security.txt)|-|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[EKT Energie Thurgau](https://www.ekt.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/7c6f9d41-44eb-4fdb-a046-dd742cfb661c)<br>[security.txt](https://www.ekt.ch/.well-known/security.txt)|-|Launched May 2024|
 |[Energie Wasser Bern](https://www.ewb.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/60614891-2c06-4dca-9aa5-b2309136b8ac)<br>[security.txt](https://www.ewb.ch/.well-known/security.txt)|-|Launched Feb 2026|
@@ -146,6 +148,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[University Hospital Zurich](https://www.usz.ch)|[Intigriti](https://www.intigriti.com/programs/universitatsspitalzurich/usz-vdp/detail)|-|-|
 |[univote](https://univote.ch)|[Policy](https://app.gobugfree.com/public/engagements/univote/univote-vdp)|-|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[Valiant Bank](https://www.valiant.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/26ed354b-a1b8-4180-9668-71c58f419812)<br>[security.txt](https://www.valiant.ch/.well-known/security.txt)|-|Launched Jul 2024|
+|[Vision Group](https://visiongroup.io)|[Policy](https://visiongroup.io/responsible-disclosure/)<br>[security.txt](https://visiongroup.io/.well-known/security.txt)|-|The policy of the Dietlikon holding covers its subsidiaries too. It usually offers no reward. Reports go to security@visiongroup.io.|
 |[WISeKey](https://www.wisekey.com)|[Policy](https://www.wisekey.com/vulnerabilities/)|-|Reports go to vulnerabilities@wisekey.com. The security company is based in Zug.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900Y5PNKBOZG3YE28)|
 |[ylah](https://ylah.ch)|[Policy](https://app.gobugfree.com/public/engagements/ylah/ylah-vdp)<br>[security.txt](https://static.ylah.ch/.well-known/security.txt)|-|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[Zitadel](https://zitadel.com)|[Policy](https://zitadel.com/vulnerability)<br>[security.txt](https://zitadel.com/.well-known/security.txt)|-|The identity software company is based in St. Gallen.<br>[Zitadel terms of service](https://zitadel.com/legal/terms-of-service)|
@@ -161,24 +164,30 @@ Only a reporting channel is documented, such as a `security.txt`.
 |---|---|---|
 |[Alpiq](https://www.alpiq.com)|[security.txt](https://www.alpiq.com/.well-known/security.txt)|The contact file of the Lausanne energy group gives vulnerabilities@alpiq.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/5299006COKGB66PUHW42)|
 |[Axpo](https://www.axpo.com)|[security.txt](https://www.axpo.com/.well-known/security.txt)|-|
+|[BAUHAUS](https://www.bauhaus.info)|[security.txt](https://www.bauhaus.info/.well-known/security.txt)|The contact file of the hardware store chain gives security.txt@bahag.com. BAUHAUS AG is based in Belp and runs its German business from Mannheim.<br>[BAUHAUS imprint](https://partner.bauhaus/de/impressum)|
 |[BKW](https://www.bkw.ch)|[security.txt](https://www.bkw.ch/.well-known/security.txt)|-|
 |[BPER Banca](https://www.bper.it) - [BPS Suisse](https://www.bps-suisse.ch)|[security.txt](https://www.bps-suisse.ch/.well-known/security.txt)|The Lugano bank has its own reporting mailbox, which its Monaco site also publishes. The file expires on 2027-02-11.<br>[BPS Suisse company profile](https://www.bps-suisse.ch/chi-siamo.php)|
 |[Canton of Vaud](https://www.vd.ch)|[security.txt](https://www.vd.ch/.well-known/security.txt)|security.txt links to a VDP form that was unavailable when checked.|
 |[Cilooth](https://dc.gg) - [DC.GG](https://dc.gg)|[security.txt](https://dc.gg/.well-known/security.txt)|The contact file gives contact@dc.gg and expires on 2027-09-01. Cilooth in Geneva runs the Discord link service.<br>[DC.GG terms](https://dc.gg/terms)|
+|[Cloudrexx](https://www.cloudrexx.com)|[security.txt](https://cloudrexx.com/security.txt)|The contact file of the website software company in Thun gives security@cloudrexx.com and has no expiry date.<br>[Cloudrexx imprint](https://www.cloudrexx.com/impressum)|
 |[Concordia](https://www.concordia.ch)|[security.txt](https://www.concordia.ch/.well-known/security.txt)|The contact file gives CSIRT@concordia.ch and expires on 2027-12-31. The health insurer in Lucerne serves the same file for its Liechtenstein branch and says it has no bug bounty.<br>[Concordia imprint](https://www.concordia.ch/de/agb/impressum.html)|
 |[CSS](https://www.css.ch)|[security.txt](https://www.css.ch/.well-known/security.txt)|-|
 |[cyon](https://www.cyon.ch)|[security.txt](https://www.cyon.ch/.well-known/security.txt)|-|
+|[Galliker](https://galliker.com)|[security.txt](https://galliker.com/.well-known/security.txt)|The contact file of the logistics company in Altishofen gives security@galliker.com and expires on 2026-12-31.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/8945006DVBYGATMTTH53)|
 |[GenTwo](https://gentwo.com)|[security.txt](https://gentwo.com/.well-known/security.txt)|The contact file gives security@gentwo.com and expires on 2027-12-31. GenTwo in Zurich runs a platform for investment products.<br>[GenTwo site](https://gentwo.com/)|
 |[green.ch](https://www.green.ch)|[security.txt](https://www.green.ch/.well-known/security.txt)|-|
 |[Julius Baer](https://www.juliusbaer.com)|[security.txt](https://www.juliusbaer.com/.well-known/security.txt)|-|
 |[Migros](https://www.migros.ch)|[security.txt](https://www.migros.ch/.well-known/security.txt)|-|
 |[Oviva](https://oviva.com)|[security.txt](https://oviva.com/.well-known/security.txt)|The digital health company is Swiss. Its contact file gives security@oviva.com and links to a security page that blocks automated reading.<br>[Oviva about page](https://oviva.com/global/en/about-us/)|
 |[PostFinance](https://www.postfinance.ch)|[security.txt](https://www.postfinance.ch/.well-known/security.txt)|-|
+|[RealAdvisor](https://realadvisor.ch)|[security.txt](https://realadvisor.ch/.well-known/security.txt)|The contact file of the property portal in Plan-les-Ouates gives security@realadvisor.com.<br>[RealAdvisor contact page](https://realadvisor.ch/en/contact)|
 |[SwissSign](https://www.swisssign.com)|[security.txt](https://www.swisssign.com/.well-known/security.txt)|-|
 |[SWITCH](https://www.switch.ch)|[security.txt](https://www.switch.ch/.well-known/security.txt)|SWITCH-CERT, also the .ch and .li registry.|
+|[Tetra Pak](https://www.tetrapak.com)|[security.txt](https://www.tetrapak.com/.well-known/security.txt)|The signed contact file gives psirt@tetrapak.com for product security. Tetra Pak International SA is based in Pully.<br>[Tetra Pak legal information](https://www.tetrapak.com/about-tetra-pak/legal-information)|
 |[University of Bern](https://www.unibe.ch)|-|[University of Bern vulnerability reporting](https://www.unibesecure.unibe.ch/reporting_incidents/index_eng.html)|
 |[University of Zurich](https://www.uzh.ch)|[security.txt](https://www.uzh.ch/.well-known/security.txt)|-|
 |[VSHN](https://www.vshn.ch)|[Contact](https://kb.vshn.ch/kb/security_vulnerability_process.html)|The page takes security reports at support@vshn.ch. VSHN AG runs cloud operations from Zurich.<br>[VSHN imprint](https://www.vshn.ch/en/imprint/)|
+|[Zehnder Group](https://www.zehndergroup.com)|[security.txt](https://www.zehndergroup.com/.well-known/security.txt)|The contact file of the indoor climate company in Gränichen gives security@zehndergroup.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/8945000LUWFSSFRPU761)|
 |[Canton of Basel-Stadt](https://www.bs.ch) <span title="Uncertain status">⚠️</span>|-|security.txt expired on 2025-12-31.<br>[Expired security.txt](https://www.bs.ch/.well-known/security.txt)|
 |[Helsana](https://www.helsana.ch) <span title="Uncertain status">⚠️</span>|-|security.txt expired on 2025-12-31.<br>[Expired security.txt](https://www.helsana.ch/.well-known/security.txt)|
 |[SRG SSR](https://www.srgssr.ch) - [SRF](https://www.srf.ch) <span title="Uncertain status">⚠️</span>|-|security.txt expired on 2026-11-30.<br>[Expired security.txt](https://www.srf.ch/.well-known/security.txt)|

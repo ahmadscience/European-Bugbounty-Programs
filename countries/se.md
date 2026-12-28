@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Sweden: 12 bug bounties, 25 disclosure policies and 37 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Sweden: 12 bug bounties, 30 disclosure policies and 42 security contacts, each with a link to its source.
 
-**86 named entries** · 74 active · 8 uncertain · 4 paused
+**96 named entries** · 84 active · 8 uncertain · 4 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (15) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (29) · [Contact only](#contact-only) (41) · [Hall of Fame](#hall-of-fame) (10)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (15) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (34) · [Contact only](#contact-only) (46) · [Hall of Fame](#hall-of-fame) (10)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -51,8 +51,11 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[84codes](https://www.84codes.com)|[Policy](https://www.84codes.com/security/)|-|Reports go to security@84codes.com. The company, which runs CloudAMQP, is based in Stockholm.<br>[84codes about page](https://www.84codes.com/about)|
 |[BankID](https://www.bankid.com)|[Policy](https://www.bankid.com/en/disclosure)<br>[security.txt](https://www.bankid.com/.well-known/security.txt)|-|Swedish BankID. The policy page is rendered client-side.|
 |[Canon](https://global.canon) - [Axis Communications](https://www.axis.com)|[Policy](https://help.axis.com/en-us/axis-vulnerability-management-policy)<br>[security.txt](https://www.axis.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
+|[Coesia](https://www.coesia.com) - [FlexLink](https://www.flexlink.com)|[Policy](https://www.flexlink.com/en/vulnerability-disclosure)|-|The conveyor system maker in Gothenburg takes reports on actively exploited flaws and serious incidents in its machines at PSIRT@flexlink.com.<br>[FlexLink legal information](https://www.flexlink.com/en/about-us/legal/legal-info)|
+|[Coesia](https://www.coesia.com) - [Norden Machinery](https://www.nordenmachinery.com)|[Policy](https://www.nordenmachinery.com/en/vulnerability-disclosure)|-|The tube filling machine maker in Kalmar takes reports on actively exploited flaws and serious incidents in its machines at cyber.incidents@nordenmachinery.se.<br>[Norden Machinery contact page](https://www.nordenmachinery.com/en/contacts)|
 |[curl](https://curl.se)|[HackerOne](https://hackerone.com/curl)<br>[security.txt](https://curl.se/.well-known/security.txt)|-|Open-source project led from Sweden. The project states it offers no bug bounty.<br>[curl](https://curl.se/dev/vuln-disclosure.html)|
 |[Custellence](https://www.custellence.com)|[Policy](https://www.custellence.com/responsible-disclosure-policy/)|<span title="Hall of Fame">🏆</span>|Reports go to security@custellence.com. The customer journey software is made in Stockholm.<br>[Custellence contact page](https://www.custellence.com/contact-us/)|
+|[Ebeco](https://www.ebeco.com)|[Policy](https://www.ebeco.com/sv/sakerhet/sarbarhetspolicy)<br>[security.txt](https://www.ebeco.com/.well-known/security.txt)|-|The policy, in Swedish, covers the connected products, app and services of the underfloor heating maker. Reports go to security@ebeco.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/549300D7XGC8FBTY1B61)|
 |[eclean Labs](https://eclean.gg)|[Policy](https://eclean.gg/legal/security/)<br>[security.txt](https://eclean.gg/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The contact file gives security@eclean.gg and expires on 2028-10-01. eclean Labs AB in Skellefteå makes a Windows cleaning app. Its policy offers safe harbour and optional credit.<br>[eclean imprint](https://eclean.gg/legal/impressum/)|
 |[Einride](https://www.einride.tech)|[Policy](https://www.einride.tech/security/vulnerability-disclosure-policy)|-|-|
 |[Essity](https://www.essity.com)|[HackerOne](https://hackerone.com/essity)|-|-|
@@ -63,6 +66,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Lovable](https://lovable.dev)|[HackerOne](https://hackerone.com/lovable-vdp)<br>[security.txt](https://lovable.dev/.well-known/security.txt)|-|-|
 |[Lysa](https://www.lysa.se)|[Policy](https://www.lysa.se/.well-known/security.txt)|-|The disclosure policy is written inside security.txt. No bug bounty.|
 |[Mullvad VPN](https://mullvad.net)|[Policy](https://mullvad.net/en/help/how-report-bug-or-vulnerability/)<br>[security.txt](https://mullvad.net/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|No bug bounty. Reporters are named on request when the fix is published.|
+|[NIBE](https://www.nibegroup.com)|[Policy](https://vdp.nibegroup.com)<br>[security.txt](https://www.nibegroup.com/.well-known/security.txt)|-|A web form takes confidential reports on the products and services of every NIBE Group company.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/549300ZQH0FIF1P0MX67)|
 |[Polestar](https://www.polestar.com)|[Policy](https://www.polestar.com/global/vulnerability-disclosure/)<br>[security.txt](https://polestar.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|Reports go to vdp@polestar.com, or psirt@polestar.com for cars. The car maker is based in Gothenburg.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900B82PQQIJYYGY91)|
 |[SBAB](https://www.sbab.se)|[Policy](https://www.sbab.se/1/sidfotsmeny_2/sakerhet/responsible_disclosure.html)<br>[security.txt](https://sbab.se/.well-known/security.txt)|-|-|
 |[Skandia](https://www.skandia.se)|[Policy](https://www.skandia.se/responsible-disclosure/)<br>[security.txt](https://www.skandia.se/.well-known/security.txt)|-|-|
@@ -71,6 +75,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Syncthing](https://syncthing.net)|[Policy](https://syncthing.net/security/)<br>[security.txt](https://syncthing.net/.well-known/security.txt)|-|Reports go to security@syncthing.net. The file sync software is backed by a Swedish foundation.<br>[Syncthing Foundation page](https://syncthing.net/foundation/)|
 |[Telenor](https://www.telenor.com) - [Telenor Sweden](https://www.telenor.se)|[YesWeHack](https://vdp.telenor.se/)<br>[security.txt](https://www.telenor.se/.well-known/security.txt)|-|-|
 |[TV4](https://www.tv4.se)|[Policy](https://responsible-disclosure.tv4.se/01-policy.html)<br>[security.txt](https://www.tv4.se/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|No money or swag.|
+|[Viskan](https://www.viskan.com)|[Policy](https://www.viskan.com/en-eu/responsible-disclosure/)<br>[security.txt](https://www.viskan.com/.well-known/security.txt)|-|The e-commerce system maker in Borås gives safe harbour and a first reply within 48 hours. Reports go to security@viskan.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/549300OCMSWD0LFW9N66)|
 |[Voi](https://www.voi.com)|[Intigriti](https://www.intigriti.com/programs/voi/voivulnerabilitydisclosureprogram/detail)|-|-|
 |[Yubico](https://www.yubico.com)|[Policy](https://www.yubico.com/support/issue-rating-system/)<br>[security.txt](https://www.yubico.com/.well-known/security.txt)|-|-|
 |[Ericsson](https://www.ericsson.com) - Enterprise IT <span title="Uncertain status">⚠️</span>|[Policy](https://www.ericsson.com/en/about-us/security/enterprise-it-vulnerability-disclosure-program)|-|Enterprise IT program. Found via search on ericsson.com; the page blocked automated access in December 2026.|
@@ -91,7 +96,9 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[CERT-SE](https://www.cert.se)|[security.txt](https://www.cert.se/.well-known/security.txt)|Swedish national CSIRT.|
 |[Detectify](https://detectify.com)|[security.txt](https://detectify.com/.well-known/security.txt)|security.txt has no Expires field.|
 |[Domstolsverket](https://www.domstol.se)|[security.txt](https://www.domstol.se/.well-known/security.txt)|Swedish National Courts Administration.|
+|[Dustin](https://dustin.com)|[security.txt](https://dustin.com/.well-known/security.txt)|The contact file of the IT reseller in Nacka Strand gives security@dustin.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/549300C3IRYAOWOT0783)|
 |[Finansinspektionen](https://www.fi.se)|[security.txt](https://fi.se/.well-known/security.txt)|-|
+|[Forex](https://www.forex.se)|[security.txt](https://www.forex.se/.well-known/security.txt)|The contact file of the currency exchange in Stockholm gives it.security@forex.se and expires on 2026-12-31.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/894500BGXZUABOZAT148)|
 |[Försvarsmakten](https://www.forsvarsmakten.se)|[security.txt](https://www.forsvarsmakten.se/.well-known/security.txt)|Swedish Armed Forces.|
 |[Göteborgs Stad](https://goteborg.se)|[security.txt](https://goteborg.se/.well-known/security.txt)|-|
 |[Handelsbanken](https://www.handelsbanken.se)|[security.txt](https://www.handelsbanken.se/.well-known/security.txt)|-|
@@ -106,9 +113,12 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Nordnet](https://www.nordnet.se)|[security.txt](https://www.nordnet.se/.well-known/security.txt)|-|
 |[Pensionsmyndigheten](https://www.pensionsmyndigheten.se)|[security.txt](https://www.pensionsmyndigheten.se/.well-known/security.txt)|-|
 |[Polisen](https://polisen.se)|[security.txt](https://polisen.se/.well-known/security.txt)|Swedish Police Authority.|
+|[PostNord Strålfors](https://www.stralfors.com)|[security.txt](https://www.stralfors.com/security.txt)|The contact file of the business communication company in Malmö gives itsecurity@Stralfors.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/549300EZLNCCCLB4JC60)|
 |[Sandvik](https://www.home.sandvik)|[security.txt](https://www.home.sandvik/.well-known/security.txt)|-|
+|[Sitevision](https://sitevision.se)|[security.txt](https://sitevision.net/.well-known/security.txt)|The contact file of the publishing system in Örebro gives soc@sitevision.se.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900DFOEU1FU7XZ998)|
 |[Skatteverket](https://www.skatteverket.se)|[security.txt](https://www.skatteverket.se/.well-known/security.txt)|Swedish Tax Agency.|
 |[SKF](https://www.skf.com)|[security.txt](https://www.skf.com/.well-known/security.txt)|PSIRT contact.|
+|[Skyltmax](https://skyltmax.se)|[security.txt](https://skyltmax.se/.well-known/security.txt)|The contact file of the sign shop in Landvetter gives security@skyltmax.se.<br>[Skyltmax contact page](https://skyltmax.se/kontakt)|
 |[Storeinn](https://www.storeinn.gr)|[security.txt](https://www.storeinn.gr/.well-known/security.txt)|The contact file gives security@storeinn.com and expires on 2027-01-01. The self storage company is run from Stockholm.<br>[Storeinn website](https://www.storeinn.gr/)|
 |[Svenska Spel](https://www.svenskaspel.se)|[security.txt](https://www.svenskaspel.se/.well-known/security.txt)|-|
 |[SVT](https://www.svt.se)|[security.txt](https://www.svt.se/.well-known/security.txt)|Public broadcaster. security.txt points to a general contact form and has no Expires field.|

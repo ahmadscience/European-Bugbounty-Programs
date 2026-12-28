@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to international organizations based in Europe: 1 bug bounty, 9 disclosure policies and 3 security contacts, each with a link to its source.
+Where to report a security vulnerability to international organizations based in Europe: 1 bug bounty, 9 disclosure policies and 4 security contacts, each with a link to its source.
 
-**15 named entries** · 13 active · 2 uncertain · 0 paused
+**16 named entries** · 14 active · 2 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (9) · [Contact only](#contact-only) (5) · [Hall of Fame](#hall-of-fame) (4)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (9) · [Contact only](#contact-only) (6) · [Hall of Fame](#hall-of-fame) (4)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -44,6 +44,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |---|---|---|
 |[European Southern Observatory](https://www.eso.org)|[security.txt](https://eso.org/.well-known/security.txt)|-|
 |[International Federation of Red Cross and Red Crescent Societies](https://www.ifrc.org)|[security.txt](https://www.ifrc.org/.well-known/security.txt)|-|
+|[International Iberian Nanotechnology Laboratory](https://inl.int)|[security.txt](https://inl.int/.well-known/security.txt)|The contact file of the intergovernmental research laboratory in Braga gives csirt@inl.int and expires on 2026-12-31.<br>[INL contact page](https://inl.int/contacts/)|
 |[Nordic Investment Bank](https://www.nib.int)|[security.txt](https://www.nib.int/.well-known/security.txt)|-|
 |[Permanent Court of Arbitration](https://pca-cpa.org) <span title="Uncertain status">⚠️</span>|-|The security.txt expired in May 2026. It states there is no bug bounty.<br>[Expired security.txt](https://pca-cpa.org/.well-known/security.txt)|
 |[UNOPS](https://www.unops.org) <span title="Uncertain status">⚠️</span>|-|UN Office for Project Services, Copenhagen. Its security.txt only points to a general contact form and lacks an Expires field.<br>[security.txt](https://unops.org/.well-known/security.txt)|

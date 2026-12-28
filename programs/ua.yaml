@@ -158,3 +158,438 @@
   security_txt: https://sterling.ua/.well-known/security.txt
   rewards: []
   comment: The Kyiv cybersecurity company maintains its own vulnerability disclosure page.
+
+- name: Work.ua
+  url: https://www.work.ua
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.work.ua/bounty.txt
+  rewards: []
+  security_txt: https://www.work.ua/.well-known/security.txt
+  source: https://www.work.ua/about-us/
+  source_name: Work.ua company page
+  comment: The job site takes reports at security@work.ua and answers within 3 business days. It pays no bounty and instead donates to Ukrainian defenders for each confirmed report.
+
+- name: Kherson State University
+  url: https://kspu.edu
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://kspu.edu/security
+  rewards: []
+  source: https://kspu.edu/Contacts
+  source_name: Kherson State University contacts
+  comment: The university takes reports in Ukrainian or English at webmaster@ksu.ks.ua and explains what to send and what to expect.
+
+- name: Alerts.in.ua
+  url: https://alerts.in.ua
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://alerts.in.ua/.well-known/security.txt
+  source: https://alerts.in.ua/
+  source_name: Alerts.in.ua website
+  comment: The contact file of the Ukrainian air raid alert map gives bugs@alerts.in.ua.
+
+- name: Ayashi
+  url: https://www.ayashi.com.ua
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ayashi.com.ua/.well-known/security.txt
+  source: https://www.ayashi.com.ua/
+  source_name: Ayashi website
+  comment: The contact file of the Ukrainian anime shop gives security@ayashi.com.ua.
+
+- name: Cappi
+  url: https://cappi.ua
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://cappi.ua/.well-known/security.txt
+  source: https://cappi.ua/contacts
+  source_name: Cappi contact page
+  comment: The contact file of the Odesa food delivery service gives security@cappi.ua. Its policy link shows no policy.
+
+- name: Casada Ukraine
+  url: https://casada.ua
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://casada.ua/security.txt
+  source: https://casada.ua/
+  source_name: Casada Ukraine website
+  comment: The contact file of the Kyiv massage equipment shop gives security@casada.ua.
+
+- name: Eridon
+  url: https://eridon.ua
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://eridon.ua/.well-known/security.txt
+  source: https://eridon.ua/
+  source_name: Eridon website
+  comment: The contact file of the Ukrainian farm supplier gives security@eridon.ua.
+
+- name: Deposit Guarantee Fund
+  url: https://www.fg.gov.ua
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://fg.gov.ua/security.txt
+  source: https://www.fg.gov.ua/
+  source_name: Deposit Guarantee Fund website
+  comment: The contact file of the state fund that insures bank deposits gives security@fg.gov.ua. The file expired on 2025-12-30.
+
+- name: Heart Institute
+  url: https://heart.kyiv.ua
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://heart.kyiv.ua/.well-known/security.txt
+  source: https://heart.kyiv.ua/
+  source_name: Heart Institute website
+  comment: The contact file of the Kyiv heart hospital gives security@heart.kyiv.ua and has no expiry date.
+
+- name: KREDENS
+  url: https://kredens.com.ua
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://kredens.com.ua/.well-known/security.txt
+  source: https://kredens.com.ua/
+  source_name: KREDENS shop
+  comment: The contact file of the Ukrainian coffee shop gives security@kredens.com.ua.
+
+- name: Lviv Insulator Company
+  url: https://lic.ua
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://lic.ua/.well-known/security.txt
+  source: https://lic.ua/
+  source_name: Lviv Insulator Company website
+  comment: The contact file of the glass insulator maker in Lviv gives security@lic.ua.
+
+- name: MacZone
+  url: https://maczone.com.ua
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://maczone.com.ua/.well-known/security.txt
+  source: https://maczone.com.ua/contacts
+  source_name: MacZone contact page
+  comment: The contact file of the Ukrainian computer shop gives security@maczone.com.ua.
+
+- name: Medoc
+  url: https://medoc.ua
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://medoc.ua/.well-known/security.txt
+  source: https://medoc.ua/
+  source_name: Medoc website
+  comment: The contact file of the Ukrainian accounting and e-document software gives security@medoc.ua.
+
+- name: Pethouse
+  url: https://pethouse.ua
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://pethouse.ua/ua/security-policy/
+  rewards: []
+  security_txt: https://pethouse.ua/.well-known/security.txt
+  source: https://pethouse.ua/
+  source_name: Pethouse website
+  comment: The Kyiv pet shop publishes a disclosure policy in Ukrainian. Reports go to security@pethouse.ua.
+
+- name: PODUSHKA
+  url: https://podushka.com.ua
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://podushka.com.ua/.well-known/security.txt
+  source: https://podushka.com.ua/
+  source_name: PODUSHKA website
+  comment: The contact file of the Ukrainian home textile shop gives security@podushka.com.ua. The file expired on 2026-12-01.
+
+- name: RE Solutions
+  url: https://re-solutions.com.ua
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://re-solutions.com.ua/.well-known/security.txt
+  source: https://re-solutions.com.ua/
+  source_name: RE Solutions website
+  comment: The contact file of the Kyiv company gives security@re-solutions.com.ua and has no expiry date.
+
+- name: Umanhaz
+  url: https://umangaz.com.ua
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://umangaz.com.ua/security.txt
+  source: https://umangaz.com.ua/
+  source_name: Umanhaz website
+  comment: The contact file of the gas network operator in Uman gives security@umangaz.com.ua and has no expiry date.
+
+- name: Ukrainian Mineral Fertilizers
+  url: https://umf.com.ua
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://umf.com.ua/.well-known/security.txt
+  source: https://umf.com.ua/
+  source_name: Ukrainian Mineral Fertilizers website
+  comment: The contact file of the fertilizer company gives security@umf.com.ua and has no expiry date.
+
+- name: Vchasno
+  url: https://vchasno.ua
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://vchasno.ua/.well-known/security.txt
+  source: https://vchasno.ua/
+  source_name: Vchasno website
+  comment: The contact file of the Ukrainian e-document service gives security@vchasno.ua and expires on 2026-12-31.
+
+- name: VESCO
+  url: https://vesco.net.ua
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://vesco.net.ua/.well-known/security.txt
+  source: https://vesco.net.ua/
+  source_name: VESCO website
+  comment: The contact file of the Ukrainian clay producer gives security@vesco.net.ua and has no expiry date.
+
+- name: WESTELECOM
+  url: https://westelecom.ua
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://westelecom.ua/.well-known/security.txt
+  source: https://westelecom.ua/
+  source_name: WESTELECOM website
+  comment: The contact file of the Odesa internet provider gives security@westelecom.ua.
+
+- name: ARMA
+  url: https://arma.gov.ua
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://arma.gov.ua/.well-known/security.txt
+  source: https://arma.gov.ua/
+  source_name: ARMA website
+  comment: The contact file of the national agency that traces and manages seized assets gives security@arma.gov.ua and has no expiry date.
+
+- name: ARSENAL Insurance
+  url: https://arsenal-ic.ua
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://arsenal-ic.ua/.well-known/security.txt
+  source: https://arsenal-ic.ua/
+  source_name: ARSENAL Insurance website
+  comment: The contact file of the Kyiv insurer gives security@arsenal-ic.ua and expires on 2026-12-31.
+
+- name: Biotus
+  url: https://biotus.ua
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://biotus.ua/security-policy
+  rewards: []
+  security_txt: https://biotus.ua/security.txt
+  source: https://biotus.ua/
+  source_name: Biotus website
+  comment: The Ukrainian vitamin shop publishes a disclosure policy with safe harbour. Reports go to security@biotus.ua.
+
+- name: Carpet Haus
+  url: https://carpet-haus.com.ua
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://carpet-haus.com.ua/.well-known/security.txt
+  source: https://carpet-haus.com.ua/
+  source_name: Carpet Haus website
+  comment: The contact file of the Ukrainian carpet shop gives security@carpet-haus.com.ua and has no expiry date.
+
+- name: Cityhost
+  url: https://cityhost.ua
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://cityhost.ua/.well-known/security.txt
+  source: https://cityhost.ua/contacts/
+  source_name: Cityhost contact page
+  comment: The contact file of the Ukrainian web host gives security@cityhost.net.ua.
+
+- name: DeltaHost
+  url: https://deltahost.ua
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://deltahost.ua/.well-known/security.txt
+  source: https://deltahost.ua/ua/contacts.html
+  source_name: DeltaHost contact page
+  comment: The contact file of the Ukrainian server rental company gives security@deltahost.com.ua.
+
+- name: KR. Laboratories
+  url: https://kr-labs.com.ua
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://kr-labs.com.ua/.well-known/security.txt
+  source: https://kr-labs.com.ua/
+  source_name: KR. Laboratories website
+  comment: The contact file of the Ukrainian security testing company gives security@kr-labs.com.ua and expires on 2027-01-10.
+
+- name: Ministry of Foreign Affairs
+  url: https://mfa.gov.ua
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://mfa.gov.ua/.well-known/security.txt
+  source: https://mfa.gov.ua/.well-known/security.txt
+  source_name: Ministry contact file
+  comment: The contact file gives it-security@mfa.gov.ua and expires on 2026-12-31. The rest of the site blocks automated reading.
+
+- name: Regional Clinical Specialized Hospital
+  url: https://oksl.com.ua
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://oksl.com.ua/bug-bounty
+  rewards: []
+  security_txt: https://oksl.com.ua/.well-known/security.txt
+  source: https://oksl.com.ua/
+  source_name: Hospital website
+  comment: The hospital in Romny calls its page a bug bounty but does not promise money for reports. The reporting address is on the page.
+
+- name: Reclamaster
+  url: https://reclamaster.com.ua
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://reclamaster.com.ua/.well-known/security.txt
+  source: https://reclamaster.com.ua/
+  source_name: Reclamaster website
+  comment: The contact file of the Kyiv sign maker gives security@reclamaster.com.ua and expires on 2027-01-01.
+
+- name: Rivne Regional Energy Supply Company
+  url: https://ez.rv.ua
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ez.rv.ua/.well-known/security.txt
+  source: https://ez.rv.ua/
+  source_name: Company website
+  comment: The contact file of the electricity supplier gives security@ez.rv.ua. The file expired on 2026-01-01.
+
+- name: Druzhkivka Ore Mining
+  url: https://rudo.net.ua
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://rudo.net.ua/.well-known/security.txt
+  source: https://rudo.net.ua/
+  source_name: Druzhkivka Ore Mining website
+  comment: The contact file of the Ukrainian clay mining company gives security@rudo.net.ua and has no expiry date.
+
+- name: Top Rope
+  url: https://toprope.com.ua
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://toprope.com.ua/security-policy.html
+  rewards: []
+  security_txt: https://toprope.com.ua/.well-known/security.txt
+  source: https://toprope.com.ua/contacts
+  source_name: Top Rope contact page
+  comment: The outdoor shop in Poltava offers safe harbour, pays no money and thanks reporters in public if they agree. Reports go to office@toprope.com.ua.
+
+- name: UGLA
+  url: https://ugla.ua
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://ugla.ua/en/trust/disclosure
+  rewards: []
+  security_txt: https://ugla.ua/.well-known/security.txt
+  source: https://ugla.ua/en
+  source_name: UGLA website
+  comment: The Ukrainian business software maker treats good-faith research as authorised. Reports go to dpo@ugla.ua.
+
+- name: Yaware
+  url: https://yaware.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://yaware.com.ua/.well-known/security.txt
+  source: https://yaware.com.ua/ua/contacts/
+  source_name: Yaware contact page
+  comment: The contact file of the time tracking software company in Ternopil gives security@yaware.com.
+
+- name: Central Election Commission
+  url: https://www.cvk.gov.ua
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://cvk.gov.ua/.well-known/security.txt
+  source: https://www.cvk.gov.ua/
+  source_name: Central Election Commission website
+  comment: The contact file gives bugbounty@cvk.gov.ua and expires on 2026-12-31. No public program page was found.
+
+- name: Zapal
+  url: https://www.zapal.tech
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://zapal.tech/.well-known/security.txt
+  source: https://www.zapal.tech/
+  source_name: Zapal website
+  comment: The contact file of the Kyiv non-profit web studio gives security@zapal.tech.
+
+- name: Arnox
+  url: https://arnox.com.ua
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://arnox.com.ua/.well-known/security.txt
+  source: https://arnox.com.ua/
+  source_name: Arnox website
+  comment: The contact file of the Kyiv company gives security@arnox.com.ua and has no expiry date.

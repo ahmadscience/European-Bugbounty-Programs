@@ -162,3 +162,14 @@
   source: https://api.gleif.org/api/v1/lei-records/894500BZVSDPUEKGAB39
   source_name: LEI register record
   comment: The contact file gives security@kredo.al and expires on 2026-12-31. The policy page it links to blocks automated checks. Kredo Finance is a lender in Tirana.
+
+- name: Fature.al
+  url: https://fature.al
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://fature.al/en/security
+  rewards: []
+  source: https://ei3.al/
+  source_name: Ei3 website
+  comment: The security page of the invoicing service answers every report sent to its published address. Ei3 Software Solution in Tirana runs it.

@@ -668,3 +668,25 @@
   source: https://www.adriamedia.si/o-nas/
   source_name: Adria Media company page
   comment: The contact file gives security@adriadigital.si and expires on 2027-06-24. The publisher also serves it on its magazine sites, such as Metropolitan and Sensa.
+
+- name: ACROS Security
+  url: https://acrossecurity.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://acrossecurity.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/485100LR47JAOBAQIE59
+  source_name: LEI register record
+  comment: The contact file of the Maribor company behind 0patch gives security@acrossecurity.com and has no expiry date.
+
+- name: ComputoLab
+  url: https://computolab.it
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://computolab.it/sicurezza
+  rewards: []
+  source: https://computolab.it/privacy
+  source_name: ComputoLab privacy notice
+  comment: The construction estimating app from Koper takes no legal action over good-faith reports. Reports go to security@computolab.it.

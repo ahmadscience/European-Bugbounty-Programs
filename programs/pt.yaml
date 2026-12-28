@@ -157,3 +157,383 @@
   program_url: https://atouch.com.pt/politica-de-divulgacao-coordenada-de-vulnerabilidades-2/
   rewards: [hall-of-fame]
   comment: The policy states that it is not a reward programme and offers no financial compensation; it may publicly recognise reporters with their authorization.
+
+- name: Nearsoft
+  url: https://nearsoft.pt
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://nearsoft.pt/responsible-disclosure
+  rewards: []
+  security_txt: https://nearsoft.pt/.well-known/security.txt
+  source: https://nearsoft.pt/privacy-policy
+  source_name: Nearsoft privacy policy
+  comment: The responsible disclosure policy sets the scope and takes reports at security@nearsoft.pt. The banking software company is based in Funchal, Madeira.
+
+- name: Bar Ogilvy
+  url: https://barogilvy.pt
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://barogilvy.pt/responsible-disclosures-policy
+  rewards: []
+  source: https://barogilvy.pt/contact
+  source_name: Bar Ogilvy contact page
+  comment: The Lisbon advertising agency aims to confirm reports within 5 working days and triage them within 10. It pays no rewards.
+
+- name: Jumpseller
+  url: https://jumpseller.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://jumpseller.pt/security/bug-bounty-program/
+  rewards: [money]
+  source: https://jumpseller.com/terms/
+  source_name: Jumpseller terms
+  comment: Rewards run from 60 to 2,500 US dollars for medium to critical flaws, with safe harbor. The online store platform is a Portuguese company.
+
+- name: Smiling Atmosphere
+  url: https://smilingatmosphere.pt
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://smilingatmosphere.pt/arthome-crm/security/
+  rewards: []
+  source: https://smilingatmosphere.pt
+  source_name: Smiling Atmosphere website
+  comment: The security page of ArtHome CRM asks for vulnerability reports at admin@smilingatmosphere.pt. The software company is based in Azeitão, Setúbal.
+
+- name: Taxovate
+  url: https://taxovate.pt
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://taxovate.pt/.well-known/security.txt
+  source: https://taxovate.pt/about
+  source_name: Taxovate about page
+  comment: The contact file of the tax and accounting service gives security@taxovate.pt. It has an office in Lisbon.
+
+- name: DSPRO
+  url: https://www.dss-pro.pt
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.dss-pro.pt/security
+  rewards: []
+  security_txt: https://www.dss-pro.pt/.well-known/security.txt
+  source: https://www.dss-pro.pt/terms
+  source_name: DSPRO terms
+  comment: The security page of the web and software agency has a section on vulnerability disclosure and gives security@dss-pro.pt. Glaciergadget runs it in Portugal.
+
+- name: IDnet
+  url: https://idnet.pt
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://idnet.pt/.well-known/security.txt
+  source: https://idnet.pt/termos-condicoes/
+  source_name: IDnet terms
+  comment: The contact file of the web hosting and IT company in Rio Tinto gives security@idnet.pt.
+
+- name: Livraria Espaço
+  url: https://lpespaco.pt
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://lpespaco.pt/.well-known/security.txt
+  source: https://lpespaco.pt/legal/privacy
+  source_name: Livraria Espaço privacy policy
+  comment: The contact file of the bookshop in Algés gives security@lpespaco.pt.
+
+- name: Maletazul
+  url: https://maletazul.pt
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://maletazul.pt/divulgacao-responsavel/
+  rewards: []
+  security_txt: https://maletazul.pt/.well-known/security.txt
+  source: https://maletazul.pt/politica-privacidade/
+  source_name: Maletazul privacy policy
+  comment: The responsible disclosure page sets rules for good-faith reports at security@maletazul.pt. The cybersecurity company is based in Torres Vedras.
+
+- name: Oryksa
+  url: https://oryksa.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://oryksa.pt/.well-known/security.txt
+  source: https://oryksa.com/en
+  source_name: Oryksa website
+  comment: The contact file of the Lisbon customer messaging service gives security@oryksa.com. W8 Atlantic runs it.
+
+- name: Portal Virtual
+  url: https://portalvirtual.pt
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://portalvirtual.pt/.well-known/security.txt
+  source: https://portalvirtual.pt/termos
+  source_name: Portal Virtual terms
+  comment: The contact file of the web hosting service in Portimão gives security@portalvirtual.pt.
+
+- name: WANtek
+  url: https://wantek.pt
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://wantek.pt/.well-known/security.txt
+  source: https://wantek.pt/en
+  source_name: WANtek website
+  comment: The contact file of the network company in Horta, Azores gives security@wantek.pt.
+
+- name: Wedeli
+  url: https://wede.pt
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://docs.wede.pt/concepts/security
+  rewards: []
+  source: https://wede.pt
+  source_name: wede website
+  comment: The security page of the wede platform asks for vulnerability reports at security@wede.pt. Wedeli is based in Évora.
+
+- name: Besteats
+  url: https://besteats.pt
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://besteats.pt/.well-known/security.txt
+  source: https://besteats.pt/legal/terms-of-service
+  source_name: Besteats terms
+  comment: The contact file of the Portuguese dish rating site gives security@besteats.pt.
+
+- name: Cyberprotech
+  url: https://cyberprotech.pt
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://cyberprotech.pt/.well-known/security.txt
+  source: https://cyberprotech.pt/legal/
+  source_name: Cyberprotech legal notice
+  comment: The contact file of the cybersecurity company in Loulé gives security@cyberprotech.pt.
+
+- name: Doctusware
+  url: https://doctusware.pt
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://doctusware.pt/.well-known/security.txt
+  source: https://doctusware.pt/termosecondicoes.html
+  source_name: Doctusware terms
+  comment: The contact file of the health software gives security@doctusware.pt. Certain Cipher in Vila Nova de Gaia runs it.
+
+- name: Instituto Hidrográfico
+  url: https://www.hidrografico.pt
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.hidrografico.pt/.well-known/security-policy.txt
+  rewards: []
+  security_txt: https://www.hidrografico.pt/.well-known/security.txt
+  source: https://www.hidrografico.pt
+  source_name: Instituto Hidrográfico website
+  comment: The Portuguese Navy's hydrographic institute in Lisbon publishes a signed policy on responsible disclosure. Reports go to security@hidrografico.pt.
+
+- name: IP Telecom
+  url: https://www.iptelecom.pt
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.iptelecom.pt/.well-known/security.txt
+  source: https://www.iptelecom.pt/politica-de-privacidade-ipt
+  source_name: IP Telecom privacy policy
+  comment: The contact file of the telecom arm of Infraestruturas de Portugal in Lisbon gives csirt@iptelecom.pt.
+
+- name: Lavva
+  url: https://lavva.pt
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://lavva.pt/.well-known/security.txt
+  source: https://lavva.pt/terms-of-use
+  source_name: Lavva terms
+  comment: The contact file of the Portuguese digital agency gives security@lavva.pt.
+
+- name: Inspectos
+  url: https://www.inspectos.pt
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.inspectos.pt/.well-known/security.txt
+  source: https://www.inspectos.pt/contacto
+  source_name: Inspectos contact page
+  comment: The contact file of the building inspection service in Porto Salvo gives security@inspectos.pt.
+
+- name: Mirox
+  url: https://www.mirox.pt
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.mirox.pt/legal/security
+  rewards: []
+  security_txt: https://www.mirox.pt/.well-known/security.txt
+  source: https://www.mirox.pt
+  source_name: Mirox website
+  comment: The security page covers the website and dashboard of the advertising tool and takes reports at security@mirox.pt. The company is based in Castelo Branco.
+
+- name: UMAN
+  url: https://uman.pt
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://uman.pt/.well-known/security.txt
+  source: https://uman.pt/politica-de-privacidade/
+  source_name: UMAN privacy policy
+  comment: The contact file of the payroll and training company in São Mamede de Infesta gives security@uman.pt.
+
+- name: Emarp
+  url: https://www.emarp.pt
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.emarp.pt/.well-known/security.txt
+  source: https://www.emarp.pt/
+  source_name: Emarp website
+  comment: The contact file of the municipal water and waste company in Portimão gives security@emarp.pt.
+
+- name: Take The Wind
+  url: https://takethewind.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://takethewind.com/vulnerability-disclosure/
+  rewards: []
+  security_txt: https://takethewind.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/967600GPTGXJL9RMK540
+  source_name: LEI register record
+  comment: The medical simulation company in Coimbra accepts good-faith reports at security@takethewind.com and offers no reward or public credit.
+
+- name: HeraPrime
+  url: https://www.heraprime.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.heraprime.com/.well-known/security.txt
+  source: https://www.heraprime.com/termos
+  source_name: HeraPrime terms
+  comment: The terms send vulnerability reports to the contact file, which gives security@heraprime.com. The software consultancy is based in Lisbon.
+
+- name: guito
+  url: https://guito.app
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://guito.app/.well-known/security.txt
+  source: https://guito.app/en/terms
+  source_name: guito terms
+  comment: The contact file of the personal finance app gives security@guito.app. Guito Labs is a Portuguese company.
+
+- name: WineStone
+  url: https://winestone.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://winestone.com/.well-known/security.txt
+  source: https://winestone.com/contacts
+  source_name: WineStone contacts
+  comment: The contact file of the wine group in Carnaxide gives security@it.winestone.com.
+
+- name: Congruent
+  url: https://congruent.pt
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://congruent.pt/security.txt
+  source: https://congruent.pt/contactos
+  source_name: Congruent contact page
+  comment: The contact file of the Portuguese company gives security@congruent.pt. The policy page it names returned an error.
+
+- name: Emptytroubles
+  url: https://empty.pt
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://empty.pt/.well-known/security.txt
+  source: https://empty.pt/pt/contact
+  source_name: Emptytroubles contact page
+  comment: The contact file of the IT company in Albergaria-a-Velha gives security@empty.pt.
+
+- name: iBET
+  url: https://www.ibet.pt
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ibet.pt/.well-known/security.txt
+  source: https://www.ibet.pt/contacts/
+  source_name: iBET contact page
+  comment: The contact file of the biotechnology institute in Oeiras gives security.report@ibet.pt.
+
+- name: Imaginando
+  url: https://www.imaginando.pt
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://imaginando.pt/.well-known/security.txt
+  source: https://www.imaginando.pt/contact-us
+  source_name: Imaginando contact page
+  comment: The contact file of the music software company in Braga gives security@imaginando.pt.
+
+- name: LIP
+  url: https://www.lip.pt
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://lip.pt/.well-known/security.txt
+  source: https://www.lip.pt/files/LIP/institutional/LIP-Privacy_Statement.pdf
+  source_name: LIP privacy statement
+  comment: The contact file of the Portuguese particle physics laboratory gives security@lip.pt.
+
+- name: Polismar
+  url: https://www.polismar.pt
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://polismar.pt/.well-known/security.txt
+  source: https://www.polismar.pt/?lang=pt
+  source_name: Polismar website
+  comment: The contact file of the plastics company gives security@polismar.pt and expired on 2026-11-13.
+
+- name: Sooma
+  url: https://sooma.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://sooma.com/.well-known/security.txt
+  source: https://sooma.com/en/legal-notice/
+  source_name: Sooma legal notice
+  comment: The contact file of the web services company in Matosinhos gives security@sooma.com.

@@ -395,3 +395,82 @@
   source: https://api.gleif.org/api/v1/lei-records/259400AVUPSABLEXNT19
   source_name: LEI register record
   comment: The contact file of the Warsaw broker gives security@xtb.com.
+
+- name: Flowtly
+  url: https://flowtly.eu
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://flowtly.eu/vulnerability-disclosure
+  rewards: []
+  source: https://flowtly.it/segnalazione-vulnerabilita
+  source_name: Flowtly website
+  comment: The finance software company in Warsaw sets rules for testing. Reports go to security@flowtly.eu.
+
+- name: eSky
+  url: https://esky.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://esky.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/25940017BU46N7DLKW83
+  source_name: LEI register record
+  comment: The contact file of the online travel agency in Katowice gives security@esky.com.
+
+- name: Globema
+  url: https://globema.pl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.globema.pl/polityka-ujawniania-podatnosci/
+  rewards: []
+  security_txt: https://globema.pl/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/2594005OMOEK11QHFV12
+  source_name: LEI register record
+  comment: The Warsaw software company publishes a coordinated disclosure policy in Polish. Reports go to soc@globema.pl.
+
+- name: IdoSell
+  url: https://www.idosell.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.iai-sa.com/.well-known/security.txt
+  source: https://www.idosell.com/pl/kontakt-idosell/
+  source_name: IdoSell contact page
+  comment: The contact file of the online store platform in Szczecin gives security@iaisa.com.
+
+- name: castomo
+  url: https://castomo.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://castomo.com/security/
+  rewards: []
+  security_txt: https://castomo.com/.well-known/security.txt
+  source: https://castomo.it/security/
+  source_name: castomo website
+  comment: The Wrocław software company takes reports at hello@castomo.com and pays no bounties.
+
+- name: Mirjan24
+  url: https://www.mirjan24.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://mirjan24.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/259400WCQROV8ME5KJ57
+  source_name: LEI register record
+  comment: The contact file of the furniture shop in Baranów gives security@mirjan24.com and expires on 2026-12-31.
+
+- name: Sonel
+  url: https://www.sonel.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://sonel.pl/.well-known/security.txt
+  source: https://www.sonel.pl/en/contact/
+  source_name: Sonel contact page
+  comment: The contact file of the electrical test equipment maker in Świdnica gives security@sonel.pl.

@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Finland: 10 bug bounties, 56 disclosure policies and 77 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Finland: 10 bug bounties, 57 disclosure policies and 78 security contacts, each with a link to its source.
 
-**145 named entries** · 143 active · 2 uncertain · 0 paused
+**147 named entries** · 145 active · 2 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (10) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (57) · [Contact only](#contact-only) (77) · [Hall of Fame](#hall-of-fame) (7)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (10) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (58) · [Contact only](#contact-only) (78) · [Hall of Fame](#hall-of-fame) (7)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -53,6 +53,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Bronto Skylift](https://brontoskylift.com)|[Policy](https://brontoskylift.com/vulnerability-disclosure-policy/)|-|The policy promises a reply in three business days and no legal action. The rescue lift maker is based in Tampere.<br>[Finnish business register](https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=1016431-6)|
 |[Choicely](https://choicely.com)|[Policy](https://www.choicely.com/security/vulnerability-disclosure)<br>[security.txt](https://www.choicely.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The contact file gives security@choicely.com and expires on 2027-04-13. The policy covers the app builder and offers public credit. The company is based in Helsinki.<br>[Finnish business register](https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=2562070-8)|
 |[DFIRe](https://dfire.fi)|[Policy](https://dfire.fi/security_policy.txt)<br>[security.txt](https://dfire.fi/.well-known/security.txt)|-|The contact file gives antti@dfire.fi and expires on 2027-08-01. The policy covers the incident response case software. The company is based in Espoo.<br>[DFIRe terms](https://dfire.fi/terms)|
+|[Duodecim](https://www.duodecim.fi)|[Policy](https://www.duodecim.fi/ilmoita-tietoturvahaavoittuvuudesta/)|-|The Helsinki medical society and publisher takes reports at tietoturva@duodecim.fi and usually confirms receipt in one to three working days.<br>[Duodecim contact page](https://www.duodecim.fi/yhteystiedot/)|
 |[Elisa](https://elisa.fi)|[Policy](https://elisa.fi/en/vulnerabilities/)|-|Elisa publishes separate instructions for its HackerOne bounty program.|
 |[Eminus Industries](https://eminus.fi)|[Policy](https://eminus.fi/vulnerability-disclosure-policy/)<br>[security.txt](https://eminus.fi/.well-known/security.txt)|-|The contact file gives compliance@eminus.fi and expires on 2027-11-30. The policy promises a reply in five business days and accepts anonymous reports. The software company is based in Espoo.<br>[Eminus Industries company details](https://eminus.fi/tietosuojaseloste/)|
 |[Exertus](https://exertus.fi)|[Policy](https://exertus.fi/vulnerability-disclosure/)<br>[security.txt](https://exertus.fi/.well-known/security.txt)|-|The Finnish automation company publishes a product security intake and a valid contact file.|
@@ -150,6 +151,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Ministry for Foreign Affairs of Finland](https://um.fi)|[security.txt](https://um.fi/.well-known/security.txt)|The contact file gives tietoturva.um@gov.fi and has no Expires field. This is the ministry's own mailbox.<br>[Ministry for Foreign Affairs of Finland site](https://um.fi/etusivu)|
 |[Mint Security](https://mintsecurity.fi)|[security.txt](https://www.mintsecurity.fi/security.txt)|The contact file gives security@mintsecurity.fi and expires on 2026-12-30. The security consultancy is based in Espoo.<br>[Finnish business register](https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=2731258-1)|
 |[Municipality of Sulkava](https://sulkava.fi)|[security.txt](https://sulkava.fi/.well-known/security.txt)|The contact file gives tietoturva@sulkava.fi and expires on 2027-11-01. The municipality is in South Savo.<br>[Municipality of Sulkava site](https://sulkava.fi/)|
+|[National Library of Finland](https://natlib.fi)|[security.txt](https://natlib.fi/.well-known/security.txt)|The contact file of the national library in Helsinki gives security@natlib.fi.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/74370049C1FCHS7P1267)|
 |[Neova](https://neova-group.com)|[security.txt](https://neova-group.com/.well-known/security.txt)|The contact file gives security@neova-group.com and expires on 2027-10-26. The peat and growing media company is based in Jyväskylä.<br>[Neova company details](https://www.neova-group.com/contact/)|
 |[NexPath](https://nexpath.fi)|[security.txt](https://nexpath.fi/.well-known/security.txt)|The contact file gives security@nexpath.eu and expires on 2027-09-01. The FAQ also explains how to report a security issue. The career guidance company is based in Helsinki.<br>[NexPath company details](https://nexpath.fi/)|
 |[Nitor](https://nitor.com)|[security.txt](https://nitor.com/.well-known/security.txt)|The contact file gives security@nitor.com and expires on 2027-10-02. The software consultancy is based in Helsinki.<br>[Nitor company details](https://nitor.com/fi)|

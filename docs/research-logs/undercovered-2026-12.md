@@ -760,3 +760,64 @@ About 4,400 pages at common policy addresses were read on the same domains. 5,69
 **Recheck soon.** Keenetic expires on 2026-12-30. İyikoyuncu, Çolakoğulları and PEB expire on 2026-12-31, and HyperLife on 2027-01-01.
 
 **Link check.** The local check of 6,567 URLs found 6,188 responding, 363 blocked and 16 dead. One dead link was new, Bitexen's contact page, and it was replaced. All 237 new URLs, including the ones added after the full check, then answered. Older links to recheck: Johnson Controls' contact file (404), Verify.ge, S-Pankki's contact file, Ticked, and GOVCERT.LU, whose certificate has expired. NXP's two pages and Kühne's reporting page answer 404 to the command-line check but open in a browser.
+
+## Host-inventory pass · Ukraine, Romania, Portugal and Italy · 2026-12-28
+
+**Method.** Same as the earlier host-inventory passes. 448,744 domains were asked for a contact file, and the ones that timed out or gave a server error were asked a second time at a slower pace. For Ukraine, Romania and Portugal every domain in the December Common Crawl index and the top-site lists was asked.
+
+**Italy is only partly covered.** It has 725,947 domains. The pass aimed at the 34,709 that matter most: 20,532 in top-site lists, 7,634 with a page address that looks like a policy, and 6,543 public, school and municipal domains. Of those, 22,034 answered, 4,429 names no longer exist, 4,329 sit at large hosting providers that were not reached, and 3,917 gave no answer. It also asked 47,678 of the most captured other domains, and 31,462 answered. Many small Italian sites sit on Aruba, and the network gateway limits how often one session may connect to one hosting provider. The pass stopped asking there once the gateway refused. About 650,000 other Italian domains have not been asked.
+
+| Country domain | Domains asked | Contact files found | Refused (403) | TLS, connection or timeout failures |
+|---|---|---|---|---|
+| .ua | 124,751 | 476 | 7,285 | 10,755 |
+| .ro | 161,356 | 5,466 | 6,033 | 7,538 |
+| .pt | 86,489 | 918 | 4,526 | 6,655 |
+| .it | 76,148 | 932 | 3,526 | 23,751 |
+
+Pages at common policy addresses were read on the same domains.
+
+**Two reader faults, both fixed.** The page reader sometimes stopped after the first part of a page, and the link filter skipped addresses ending in "disclosure" or holding "/product". Policy pages and home pages from the earlier host-inventory passes were read again with the fixed version. That second reading found one missed program, Duodecim in Finland.
+
+**Parent groups were being missed.** Local sites often publish the contact file of a parent group. Earlier passes rejected those as foreign operators without checking whether the parent was listed. This time every contact or policy domain in all contact files collected so far was compared with the directory. 2,139 were not listed, and each was asked for its own contact file. That added more than 100 European groups, among them Lidl, Thomann, dm-drogerie markt, KION, HERMA, Coface, IMCD and Dürr. Head offices come from the legal entity register or the imprint.
+
+**The Cyber Resilience Act shows up in the results.** Since 11 September 2026 makers of digital products must report exploited vulnerabilities, and small Italian manufacturers now publish disclosure pages. Coesia alone has 18 listed subsidiaries. MCZ, FAAC, IMA, Mecc Alte, Riello UPS, Zorzan, Frigotel, Nexo Labs and Metal Work are others. Product security pages are worth a search of their own in Germany and Spain.
+
+**What was added.** 441 entries: Romania 89, Italy 87, Germany 64, Ukraine 39, Portugal 34, the Netherlands 19, the United Kingdom 18, France 18, Czechia 12, Sweden 10, Switzerland 9, Poland 7, Austria 5, Slovakia 4, Norway 4, Belgium 3, Denmark 2, Finland 2, Ireland 2, San Marino 2, Slovenia 2, Spain 2, and one each for the international organizations page, Albania, Cyprus, Malta, Latvia, Lithuania and Türkiye.
+
+- Paid: SumUp, loveholidays and Holidu run private bounties on HackerOne. CoreTech in Milan pays 50 to 2,000 EUR but its program is paused. Jumpseller, Mintlayer, LiveAgent and Post Affiliate Pro have public bounty pages.
+- State and public bodies: Ukraine's Central Election Commission, which publishes a bugbounty mailbox, its Ministry of Foreign Affairs, ARMA and the Deposit Guarantee Fund, Romania's CNPP and ISCIR, and ENAV in Italy.
+- Published disclosure policies or reporting pages: PeaceLink, noze, Nexo Labs, Zorzan, Webmaster360 and Fantini Sud in Italy, Biotus, Pethouse, Top Rope and UGLA in Ukraine, Evaneos in France, and Dürr in Germany.
+- G DATA was already listed with an expired file. Its current policy is now linked, and it mails gifts for confirmed reports.
+- Found through Italian sites late in the pass: adidas, La Redoute, Leroy Merlin, Canon Europe, komoot, Open Fiber and Multiversity. Canon Europe is listed in the Netherlands as a unit of its Japanese parent, because it runs its own contact route there.
+
+
+**Rejected**
+
+- Head office outside Europe: SendPulse (its bounty is run by a US company), Radiometer, Sysmex Europe, Play Digital Signage, R.A Jones of Coesia, Just Flow It, SHUA Fitness and the ABCP car parts shops.
+- Vendor or agency mailboxes on customer sites: Prevencia, the Bistrița-Năsăud agriculture office and the Verind form, which is Dürr's.
+- Platform files served on customer domains: Jumpseller, Moodle and Cabanova.
+- A policy link that no longer opens, with only a general mailbox: AFTECH, Pidval, Transart and Geoagiu.
+- Not an organization's own route: montidaunimeridionali.it (now a casino page), UMD Group, Suppligator and knit.ro, which holds demo data.
+- Small sites whose agency, ITKIN.studio, wrote the same file for each: ArtAqua, Klyova, Coffee Exclusive and IT Specialist.
+- A general mailbox or a page about privacy only: Savee, Corrigo, Lizensa, Class Editori and Agrico.
+- Sole traders, who are not listed by name: Fortier.IT and the Holtwick apps.
+- AURA pays app credits to its own users for bug reports, and its operator is not named.
+
+**Leads left for later**
+
+- Page blocked or empty here: METRO AG, Weidmüller, Bensaude, Mont Blanc Romania, p2d.ro, Doctorul Zilei, Sistematica, ModulaCare, Bitlo, Şişecam, Port Invest and dentalmap.ro.
+- Operator not named or not located: Calvi & Partners, MedTransfer, Team Duemila, Cartesiani, KabyNode, moment.ro, Recotech, Sfântul Constantin Hospital, Pizza Hut Romania, Booking Experts, Burzcast, Holland & Barrett, English-Online, vean-tattoo, merit.legal, volte.ro and insightlearn.cloud.
+- Italian contact file seen, but the parent's own site blocks reading or its operator page is unread: Digitec Galaxus, ManoMano, idealo, Instapro, Wamiz, Yoopies, DNXcorp and RealAdvisor.
+- Also open: DATEC pro in Hamburg, behind The White Knight Labs, has a vulnerability reporting page. Whistleblowing.it, italiamilitare.it, Sorelle Ronco and Osservatori.net need a second look.
+- Head office not settled: Yalantis, tombola and JOOLA.
+- Site blocked or down here: Greenweez, kg.ua, SoccerPlayer and Sport Paradise.
+- Volunteer groups whose operator is not named: IT Army of Ukraine and DrukArmy.
+
+**Recheck soon**
+
+- 2026-12-30 and 2026-12-31: Keenetic, Vchasno, Ca' Foscari, ISGroup, GLS, INL, Jet Ski Adrenalin, Trusted Shops, Apelonemed, Porsche Informatik, HERMA, Holidu, KION, rackSPEED, RegioHelden, Storck, Galliker, Coface, IMCD, Forex and Frații Popeea School, Mirjan24, One AM, ARSENAL Insurance, Ukraine's Ministry of Foreign Affairs and its Central Election Commission.
+- 2027-01-01 to 2027-01-04: Graphic Open Systems, Neoteck, Lifemed Art, dm, InstaVolt, Reclamaster, Neverhack and Lameco. KR. Laboratories follows on 2027-01-10.
+- 2027-01-31: Instituto Hidrográfico and Intellias.
+- Already expired: Imobox, PODUSHKA, Credipass, Raiffeisen Information Service, Rivne Regional Energy Supply Company and the Ukrainian Deposit Guarantee Fund.
+
+**Link check.** On 2026-12-28 a full check of 7,765 URLs, run before the last batches were added, returned 7,387 ok, 363 blocked and 15 dead. The dead ones were GOVCERT.LU (expired certificate), Ticked, Verify.ge, NXP, the S-Pankki file, PODUSHKA and Andele Mandele, and the last two are fixed. The URLs added after that were checked separately: none returned 404, and about 35 block automated reading.

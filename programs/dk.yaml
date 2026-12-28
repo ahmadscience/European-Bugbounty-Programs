@@ -366,3 +366,25 @@
   source: https://flatpay.com/privacy-policy
   source_name: Flatpay privacy policy
   comment: The Danish card terminal company's contact file gives security@flatpay.com and expires on 2026-12-31.
+
+- name: Danish Agro
+  url: https://danishagro.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://danishagro.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/5299004SF5LN10PLR080
+  source_name: LEI register record
+  comment: The contact file of the farm supply group in Karise gives security@danishagro.com.
+
+- name: MASCOT
+  url: https://mascot.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://mascot.dk/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900A9P08YHGD01P46
+  source_name: LEI register record
+  comment: The contact file of the workwear maker in Silkeborg gives security@mascot.dk.

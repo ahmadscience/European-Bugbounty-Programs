@@ -1665,3 +1665,213 @@
   source: https://keepnetlabs.com/contact-us
   source_name: Keepnet contact page
   comment: The London security training company takes good-faith reports at security@keepnetlabs.com. Testing needs its written authorization, and there is no bug bounty.
+
+- name: Moneyfarm
+  url: https://www.moneyfarm.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.moneyfarm.com/.well-known/security.txt
+  source: https://www.moneyfarm.com/uk/
+  source_name: Moneyfarm website
+  comment: The contact file of the London investment service gives security@moneyfarm.com. It also serves customers in Italy.
+
+- name: tickts
+  url: https://tickts.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://tickts.ie/security
+  rewards: []
+  source: https://tickts.ie/terms
+  source_name: tickts terms
+  comment: The London ticketing company asks people to report security weaknesses at support@tickts.co.uk and works with them on the fix.
+
+- name: Hitachi Rail
+  url: https://www.hitachirail.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.hitachirail.com/media/re0d1h54/coordinated_vulnerability_disclosure_policy.pdf
+  rewards: []
+  security_txt: https://hitachirail.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/213800LPXQQUVDXSN309
+  source_name: LEI register record
+  comment: The coordinated disclosure policy of the London-based rail company takes reports at cert@hitachirail.com. Its parent is Hitachi in Japan.
+
+- name: Terravision
+  url: https://www.terravision.eu
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.terravision.eu/.well-known/security.txt
+  source: https://www.terravision.eu/italiano/imprint-terravision-group.html
+  source_name: Terravision imprint
+  comment: The signed contact file of the airport bus company gives security@terravision.eu and has no expiry date. Terravision London Finance runs the site.
+
+- name: Coesia
+  url: https://www.coesia.com
+  unit: Molins
+  unit_url: https://www.molins.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.molins.com/en/vulnerability-disclosure
+  rewards: []
+  source: https://www.molins.com/en/contacts
+  source_name: Molins contact page
+  comment: The tobacco machinery maker in Princes Risborough takes reports on actively exploited flaws and serious incidents in its machines at psirt@molins.com.
+
+- name: Coesia
+  url: https://www.coesia.com
+  unit: Cerulean
+  unit_url: https://www.cerulean.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.cerulean.com/en/vulnerability-disclosure
+  rewards: []
+  source: https://www.cerulean.com/en/contacts
+  source_name: Cerulean contact page
+  comment: The test equipment maker in Milton Keynes takes reports on actively exploited flaws and serious incidents in its machines at psirt@cerulean.com.
+
+- name: ZebraByte
+  url: https://www.zebrabyte.ro
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.zebrabyte.ro/security/report
+  rewards: []
+  security_txt: https://www.zebrabyte.ro/.well-known/security.txt
+  source: https://www.zebrabyte.ro/
+  source_name: ZebraByte website
+  comment: A web form takes vulnerability reports for the web host. ZebraByte Limited is based in London and serves Romania.
+
+- name: Linde
+  url: https://www.linde.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.linde.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/5299003QR1WT0EF88V51
+  source_name: LEI register record
+  comment: The contact file of the industrial gas group in Woking gives cybersecurity.contact@linde.com.
+
+- name: Gear4music
+  url: https://gear4music.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://gear4music.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/213800IF6J93YE4PJA03
+  source_name: LEI register record
+  comment: The contact file of the music shop in York gives security@gear4music.com.
+
+- name: InstaVolt
+  url: https://instavolt.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://instavolt.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/2594005108LP4UC3Z379
+  source_name: LEI register record
+  comment: The contact file of the car charging network in Basingstoke gives security@instavolt.com and expires on 2027-01-01.
+
+- name: loveholidays
+  url: https://www.loveholidays.com
+  platform: none
+  visibility: private-known
+  type: bug-bounty
+  program_url: https://www.loveholidays.com/security
+  rewards: [money]
+  security_txt: https://www.loveholidays.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/213800FRWKD7G8PCMG58
+  source_name: LEI register record
+  comment: A private bounty program runs on HackerOne. Researchers can ask to join through the security page.
+
+- name: My Baggage
+  url: https://mybaggage.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://mybaggage.com/.well-known/security.txt
+  source: https://www.mybaggage.com/terms
+  source_name: My Baggage terms
+  comment: The contact file of the luggage shipping company in Belfast gives security@mybaggage.com.
+
+- name: PIB Group
+  url: https://www.pibgroup.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.pibgroup.co.uk/responsible-disclosure
+  rewards: []
+  security_txt: https://www.pib-insurance.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/9845006F9I7B3RXDE367
+  source_name: LEI register record
+  comment: The insurance broker takes reports at security@pib-insurance.com.
+
+- name: Pixl8
+  url: https://pixl8.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://pixl8.com/vulnerability-disclosure-policy.html
+  rewards: []
+  security_txt: https://pixl8.com/.well-known/security.txt
+  source: https://pixl8.com/contact.html
+  source_name: Pixl8 contact page
+  comment: The policy covers the domains that the London membership software company manages.
+
+- name: Renishaw
+  url: https://renishaw.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.renishaw.com/legal/en/information-security-statement--47292
+  rewards: []
+  security_txt: https://renishaw.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/21380048ADXM6Z67CT18
+  source_name: LEI register record
+  comment: The measurement technology maker publishes a group disclosure policy as a PDF. Reports go to vulnerabilities@renishaw.com.
+
+- name: Coggle
+  url: https://coggle.it
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://coggle.it/security
+  rewards: []
+  source: https://coggle.it/terms
+  source_name: Coggle terms
+  comment: The security page of the mind map service takes reports at security@coggle.it. CoggleIt in Oxford runs it.
+
+- name: Codwen
+  url: https://codai.ro
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://codai.ro/security
+  rewards: []
+  security_txt: https://codai.ro/.well-known/security.txt
+  source: https://codai.ro/terms
+  source_name: Codwen terms
+  comment: The AI coding service confirms reports within three business days. Reports go to security@codai.ro. Dezux in London runs it.
+
+- name: SumUp
+  url: https://www.sumup.com
+  platform: none
+  visibility: private-known
+  type: bug-bounty
+  program_url: https://www.sumup.com/en-gb/bug-bounty-program/
+  rewards: [money]
+  security_txt: https://www.sumup.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/64881L9L9PQ2HJ9C1660
+  source_name: LEI register record
+  comment: A private bounty program runs on HackerOne. A message to bugbounty@sumup.com returns a link to join it. Only reports sent through HackerOne can earn a reward.

@@ -1623,3 +1623,25 @@
   source: https://www.salestrail.io/contact
   source_name: Salestrail contact page
   comment: The call tracking app is run from Helsinki.
+
+- name: Duodecim
+  url: https://www.duodecim.fi
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.duodecim.fi/ilmoita-tietoturvahaavoittuvuudesta/
+  rewards: []
+  source: https://www.duodecim.fi/yhteystiedot/
+  source_name: Duodecim contact page
+  comment: The Helsinki medical society and publisher takes reports at tietoturva@duodecim.fi and usually confirms receipt in one to three working days.
+
+- name: National Library of Finland
+  url: https://natlib.fi
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://natlib.fi/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/74370049C1FCHS7P1267
+  source_name: LEI register record
+  comment: The contact file of the national library in Helsinki gives security@natlib.fi.

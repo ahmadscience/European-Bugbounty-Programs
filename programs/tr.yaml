@@ -632,3 +632,14 @@
   source: https://www.aydinlarmadencilik.com.tr/iletisim/
   source_name: Aydınlar Madencilik contact page
   comment: The security page of the İzmir mining company takes vulnerability reports for its website and applications. It asks people not to disclose a flaw before contact.
+
+- name: Eryılmaz Bilgisayar
+  url: https://eryilmaz.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://eryilmaz.com/.well-known/security.txt
+  source: https://eryilmaz.com/en/contact
+  source_name: Eryılmaz contact page
+  comment: The contact file of the Istanbul IT company gives security@eryilmaz.com.

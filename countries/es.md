@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Spain: 6 bug bounties, 12 disclosure policies and 4 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Spain: 6 bug bounties, 14 disclosure policies and 4 security contacts, each with a link to its source.
 
-**27 named entries** · 22 active · 3 uncertain · 2 paused
+**29 named entries** · 24 active · 3 uncertain · 2 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (7) · [Private bug bounties](#private-bug-bounties) (3) · [Disclosure policies](#disclosure-policies) (13) · [Contact only](#contact-only) (4) · [Hall of Fame](#hall-of-fame) (2)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (7) · [Private bug bounties](#private-bug-bounties) (3) · [Disclosure policies](#disclosure-policies) (15) · [Contact only](#contact-only) (4) · [Hall of Fame](#hall-of-fame) (2)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -44,6 +44,8 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |---|---|---|---|
 |[Banco de España](https://www.bde.es)|[Policy](https://www.bde.es/wbe/en/punto-informacion/contenidos/csirt/divulgacion-coordinada-de-vulnerabilidades-cvd.html)<br>[security.txt](https://www.bde.es/.well-known/security.txt)|-|-|
 |[BBVA](https://www.bbva.com)|[Policy](https://vdp.bbva.com)|-|Hosted on YesWeHack VDP infrastructure.|
+|[Check-in Scan](https://www.checkinscan.com)|[Policy](https://www.checkinscan.com/security/)<br>[security.txt](https://www.checkinscan.com/.well-known/security.txt)|-|The disclosure policy covers the guest check-in service and takes reports at security@checkinscan.com. The company is based in Mijas.<br>[Check-in Scan legal notice](https://www.checkinscan.com/aviso-legal/)|
+|[Coesia](https://www.coesia.com) - [Volpak](https://www.volpak.com)|[Policy](https://www.volpak.com/en/vulnerability-disclosure)|-|The pouch packaging machine maker near Barcelona takes reports on actively exploited flaws and serious incidents in its machines at customercare@volpak.com.<br>[Volpak privacy policy](https://www.volpak.com/en/privacy-policy)|
 |[ERPiA](https://erpia.es)|[Policy](https://erpia.es/seguridad)|-|The invoice software publishes a security reporting address. The legal notice identifies its operator in Granada.|
 |[Freepik Company](https://www.freepik.com) - [Magnific](https://magnific.ai)|[Intigriti](https://www.intigriti.com/programs/freepik/freepikcompany/detail)|-|-|
 |[Hellomatik](https://hellomatik.com)|[Policy](https://hellomatik.com/en/legal/security)<br>[security.txt](https://hellomatik.com/.well-known/security.txt)|-|Reports go to administracion@hellomatik.com. Run by the Spanish company Hellomatik S.L.<br>[Hellomatik privacy policy](https://hellomatik.com/en/legal/privacy)|

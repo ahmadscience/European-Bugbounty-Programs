@@ -1185,3 +1185,206 @@
   source: https://api.gleif.org/api/v1/lei-records/549300CJMQNCA0U4TS33
   source_name: LEI register record
   comment: No bug bounty and no rewards. The payment company is based in Puteaux, near Paris.
+
+- name: Coesia
+  url: https://www.coesia.com
+  unit: Citus Kalix
+  unit_url: https://www.citus-kalix.fr
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.citus-kalix.fr/en/vulnerability-disclosure
+  rewards: []
+  source: https://www.citus-kalix.fr/en/contacts
+  source_name: Citus Kalix contact page
+  comment: The cosmetics packaging machine maker in Évry-Courcouronnes takes reports on actively exploited flaws and serious incidents in its machines at rpa.support@citus-kalix.fr.
+
+- name: Neverhack
+  url: https://neverhack.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://neverhack.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/9695007G0F9DPOCJL426
+  source_name: LEI register record
+  comment: The contact file of the French cybersecurity company gives security@neverhack.com and expires on 2027-01-01.
+
+- name: Coface
+  url: https://coface.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://coface.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/96950025N07LTJYFSN57
+  source_name: LEI register record
+  comment: The contact file of the credit insurer in Bois-Colombes gives security-txt@coface.com and expires on 2026-12-31.
+
+- name: Spartoo
+  url: https://spartoo.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://app.yogosha.com/cvd/spartoo/uedVNZEL1nDEaFOlTWY7g
+  rewards: []
+  security_txt: https://spartoo.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/969500CHE47COB873G22
+  source_name: LEI register record
+  comment: The online shoe shop in Grenoble takes reports through Yogosha, which needs an account, or at security@spartoo.com.
+
+- name: Bel Group
+  url: https://groupe-bel.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://groupe-bel.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/5493005GNGE7UFJCIL03
+  source_name: LEI register record
+  comment: The contact file of the cheese maker in Suresnes gives security@groupe-bel.com.
+
+- name: Be API
+  url: https://beapi.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://beapi.fr/security.txt
+  source: https://beapi.fr/mentions-legales/
+  source_name: Be API legal notice
+  comment: The contact file of the web agency in Paris gives security@beapi.fr.
+
+- name: Bureau Veritas
+  url: https://bureauveritas.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://group.bureauveritas.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/969500TPU5T3HA5D1F11
+  source_name: LEI register record
+  comment: The contact file of the testing and certification group in Courbevoie gives security@bureauveritas.com.
+
+- name: Numberly
+  url: https://numberly.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://numberly.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/9695009UQ3QIRQZAWU89
+  source_name: LEI register record
+  comment: The contact file of the marketing company in Paris gives security@numberly.com.
+
+- name: Stago
+  url: https://www.stago.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://vdp.stago.com/p/vulnerability-disclosure-policy
+  rewards: []
+  security_txt: https://www.stago.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/9695009KTWSSYPY4O665
+  source_name: LEI register record
+  comment: A web form takes reports on the products, services and websites of the diagnostics maker.
+
+- name: VINCI Energies
+  url: https://www.vinci-energies.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.vinci-energies.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/213800CIE2A3PL24C432
+  source_name: LEI register record
+  comment: The contact file of the energy and technology services group in Nanterre gives csirt@vinci-energies.com.
+
+- name: Groupe Cyllene
+  url: https://groupe-cyllene.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://groupe-cyllene.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/9695001FXZ7WL4QZFG81
+  source_name: LEI register record
+  comment: The contact file of the hosting company in Nanterre gives website-security@groupe-cyllene.com.
+
+- name: Webqam
+  url: https://webqam.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://webqam.fr/.well-known/security.txt
+  source: https://www.webqam.fr/mentions-legales
+  source_name: Webqam legal notice
+  comment: The contact file of the web agency in Saint-Étienne gives securitytxt@webqam.fr.
+
+- name: Evaneos
+  url: https://www.evaneos.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://vdp.evaneos.com/
+  rewards: []
+  security_txt: https://evaneos.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/9695002FTFYHBOVBYD65
+  source_name: LEI register record
+  comment: The policy of the Paris travel company pays no bounties. Reports go to security@evaneos.com.
+
+- name: Zenpark
+  url: https://zenpark.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://zenpark.com/.well-known/security.txt
+  source: https://zenpark.com/
+  source_name: Zenpark website
+  comment: The contact file of the French parking service gives security@zenpark.com.
+
+- name: La Redoute
+  url: https://www.laredoute.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.laredoute.fr/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/969500N8478XR49SLX54
+  source_name: LEI register record
+  comment: The contact file of the Roubaix fashion and home shop links to a report form on Yogosha. The file expired on 2025-12-31 and its policy page blocks automated reading.
+
+- name: Leroy Merlin
+  url: https://www.leroymerlin.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.leroymerlin.it/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/549300MIFJ37MRBXG431
+  source_name: LEI register record
+  comment: The contact file on the Italian site gives the French company's address, csirt@leroymerlin.fr. The home improvement chain is based in Ronchin.
+
+- name: Selectra
+  url: https://selectra.info
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://selectra.info/.well-known/security.txt
+  source: https://selectra.info/
+  source_name: Selectra website
+  comment: The contact file of the Paris energy price comparison service gives security@selectra.info and has no expiry date.
+
+- name: Tranquil IT
+  url: https://www.tranquil.it
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.tranquil.it/.well-known/security.txt
+  source: https://www.tranquil.it/
+  source_name: Tranquil IT website
+  comment: The contact file of the software company behind WAPT gives security@tranquil.it. The company is in Saint-Sébastien-sur-Loire.

@@ -277,3 +277,14 @@
   source: https://api.gleif.org/api/v1/lei-records/25490026IWC1A9RM4U51
   source_name: LEI register record
   comment: Rewards from 100 to 1,000 EUR. The marketing software company is based in Vilnius.
+
+- name: Franmax
+  url: https://www.franmax.eu
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.franmax.eu/security.txt
+  source: https://www.franmax.eu/kontaktai/
+  source_name: Franmax contact page
+  comment: The contact file of the retail IT company in Vilnius gives soc@franmax.eu.

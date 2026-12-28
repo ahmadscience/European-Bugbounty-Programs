@@ -1924,3 +1924,224 @@
   source: https://www.corendon.nl/contact
   source_name: Corendon contact page
   comment: The contact file of the Badhoevedorp travel company gives vulnerability@corendon.nl.
+
+- name: GLS
+  url: https://gls-group.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://gls-group.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/254900PK4043U0Q50W93
+  source_name: LEI register record
+  comment: The contact file of the parcel group in Amsterdam gives security@gls-group.com and expires on 2026-12-31.
+
+- name: Lameco
+  url: https://www.lameco.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.lameco.nl/responsible-disclosure
+  rewards: [hall-of-fame]
+  security_txt: https://www.lameco.nl/.well-known/security.txt
+  source: https://www.lameco.nl/contact
+  source_name: Lameco contact page
+  comment: The Eindhoven software company replies within six business days and names reporters. Reports go to security@lameco.nl. The contact file expires on 2027-01-04.
+
+- name: IMCD
+  url: https://www.imcdgroup.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.imcdgroup.com/security-policy
+  rewards: []
+  security_txt: https://www.imcdgroup.com/vforcesite/apex/Web2p_WellKnownSecurity
+  source: https://api.gleif.org/api/v1/lei-records/724500NSJPNFJPDAUP02
+  source_name: LEI register record
+  comment: The Rotterdam chemicals distributor pays no rewards. Reports go to cybersecurity@imcdgroup.com. The contact file expires on 2026-12-31.
+
+- name: Polars
+  url: https://polars.io
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://polars.io/legal/responsible-disclosure/
+  rewards: []
+  security_txt: https://polars.io/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/724500WL58POMLVMVS52
+  source_name: LEI register record
+  comment: The policy covers the data software of the Amsterdam company. Reports go to security@polars.tech.
+
+- name: Rijk Zwaan
+  url: https://www.rijkzwaan.com
+  platform: none
+  visibility: public
+  type: vdp
+  status: unknown
+  program_url: https://www.rijkzwaan.com/coordinated-vulnerability-disclosure
+  rewards: []
+  security_txt: https://www.rijkzwaan.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/724500404HHT9M9ZSM81
+  source_name: LEI register record
+  comment: The page is titled coordinated vulnerability disclosure, but it blocks automated reading. The contact file gives security@rijkzwaan.com.
+
+- name: VDL Groep
+  url: https://www.vdl.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.vdlgroep.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/724500I05YHL1O7NOV32
+  source_name: LEI register record
+  comment: The contact file of the industrial group in Eindhoven gives securityreport@vdl.nl.
+
+- name: YoungCapital
+  url: https://www.youngcapital.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.youngcapital.nl/over-yc/security
+  rewards: []
+  security_txt: https://www.youngcapital.nl/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/7245000UY3EI2KI9NB57
+  source_name: LEI register record
+  comment: The recruitment company in Hoofddorp publishes a responsible disclosure policy. Reports go to security@youngcapital.nl.
+
+- name: NedBase
+  url: https://www.nedbase.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.nedbase.nl/responsible-disclosure/
+  rewards: []
+  security_txt: https://www.nedbase.nl/.well-known/security.txt
+  source: https://www.nedbase.nl/contact/
+  source_name: NedBase contact page
+  comment: The web agency in Middelburg publishes its policy in Dutch and English. Reports go to security@nedbase.nl.
+
+- name: SuperSaaS
+  url: https://supersaas.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.supersaas.com/info/disclosure_policy
+  rewards: []
+  security_txt: https://supersaas.com/.well-known/security.txt
+  source: https://www.supersaas.com/info/terms
+  source_name: SuperSaaS terms
+  comment: The booking software company accepts reports at security@supersaas.com and pays no rewards.
+
+- name: Van Ons
+  url: https://van-ons.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://van-ons.nl/.well-known/security.txt
+  source: https://van-ons.nl/contact/
+  source_name: Van Ons contact page
+  comment: The contact file of the web agency in Amsterdam gives security@van-ons.nl.
+
+- name: Victron Energy
+  url: https://www.victronenergy.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.victronenergy.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/724500VIGT4J7ESAXS27
+  source_name: LEI register record
+  comment: The contact file of the power equipment maker in Almere gives security-reports@victronenergy.com.
+
+- name: Mediq
+  url: https://mediq.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://mediq.nl/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/724500JGRXOQ13P2PA88
+  source_name: LEI register record
+  comment: The contact file of the medical supplies company in De Meern gives security@mediq.com.
+
+- name: Brandaris
+  url: https://www.brandaris.it
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.brandaris.it/en/report-a-vulnerability/
+  rewards: []
+  source: https://www.brandaris.it/en/contact/
+  source_name: Brandaris contact page
+  comment: The Alkmaar security company publishes a coordinated disclosure policy. Reports go to support@brandaris.it.
+
+- name: Bolte.IT
+  url: https://bolte.it
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://bolte.it/responsible-disclosure/
+  rewards: []
+  source: https://bolte.it/responsible-disclosure/
+  source_name: Bolte.IT website
+  comment: The Hapert IT company publishes a disclosure policy in Dutch. Reports go to privacy@bolte.it.
+
+- name: Freshheads
+  url: https://www.freshheads.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.freshheads.com/cvd-beleid
+  rewards: []
+  security_txt: https://freshheads.com/.well-known/security.txt
+  source: https://www.freshheads.com/contact
+  source_name: Freshheads contact page
+  comment: The Tilburg software agency confirms reports within one working day. It has no fixed reward but may give a shirt, a voucher, money or public thanks. Reports go to security@freshheads.com.
+
+- name: Plate
+  url: https://www.platecms.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.platecms.com/responsible-disclosure
+  rewards: []
+  security_txt: https://platecms.com/.well-known/security.txt
+  source: https://www.platecms.com/contact
+  source_name: Plate contact page
+  comment: The content management software company in Veenendaal sets rules for research. Reports go to development@platecms.com.
+
+- name: FixPart
+  url: https://fixpart.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://fixpart.nl/.well-known/security.txt
+  source: https://fixpart.nl/algemene-voorwaarden
+  source_name: FixPart terms
+  comment: The contact file of the spare parts shop in Nijmegen gives security@fixpart.com.
+
+- name: Canon
+  url: https://global.canon
+  unit: Canon Europe
+  unit_url: https://www.canon-europe.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.canon.it/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/724500XYGKFSSGNW4611
+  source_name: LEI register record
+  comment: The contact file on the group's local sites gives appsec@canon-europe.com, and product-security@canon-europe.com for products. The policy page blocks automated reading. The European head office is in Amstelveen.
+
+- name: enflow
+  url: https://enflow.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://enflow.nl/.well-known/security.txt
+  source: https://enflow.nl/contact
+  source_name: enflow contact page
+  comment: The contact file of the web agency in Alphen aan den Rijn gives security@enflow.nl.

@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Poland: 16 bug bounties, 6 disclosure policies and 13 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Poland: 16 bug bounties, 9 disclosure policies and 17 security contacts, each with a link to its source.
 
-**39 named entries** · 35 active · 3 uncertain · 1 paused
+**46 named entries** · 42 active · 3 uncertain · 1 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (18) · [Disclosure policies](#disclosure-policies) (7) · [Contact only](#contact-only) (14)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (18) · [Disclosure policies](#disclosure-policies) (10) · [Contact only](#contact-only) (18)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -43,7 +43,10 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
+|[castomo](https://castomo.com)|[Policy](https://castomo.com/security/)<br>[security.txt](https://castomo.com/.well-known/security.txt)|-|The Wrocław software company takes reports at hello@castomo.com and pays no bounties.<br>[castomo website](https://castomo.it/security/)|
 |[CERT Polska](https://cert.pl)|[Policy](https://cert.pl/en/cvd/)<br>[security.txt](https://cert.pl/.well-known/security.txt)|-|National CVD coordinator. The policy also routes reports to CSIRT GOV and CSIRT MON where they are responsible.|
+|[Flowtly](https://flowtly.eu)|[Policy](https://flowtly.eu/vulnerability-disclosure)|-|The finance software company in Warsaw sets rules for testing. Reports go to security@flowtly.eu.<br>[Flowtly website](https://flowtly.it/segnalazione-vulnerabilita)|
+|[Globema](https://globema.pl)|[Policy](https://www.globema.pl/polityka-ujawniania-podatnosci/)<br>[security.txt](https://globema.pl/.well-known/security.txt)|-|The Warsaw software company publishes a coordinated disclosure policy in Polish. Reports go to soc@globema.pl.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/2594005OMOEK11QHFV12)|
 |[InPost](https://inpost.pl)|[Policy](https://vdp.inpost.pl/p/Policy?lang=en-gb)<br>[security.txt](https://inpost.pl/.well-known/security.txt)|-|Self-hosted VDP portal. Reward terms could not be read, as the portal needs JavaScript.|
 |[Komputronik](https://www.komputronik.pl)|[Policy](https://www.komputronik.pl/bezpieczenstwo-produktow)|-|The Polish company publishes a dedicated form for reporting vulnerabilities.|
 |[Netguru](https://www.netguru.com)|[Policy](https://www.netguru.com/report-a-vulnerability)<br>[security.txt](https://netguru.com/.well-known/security.txt)|<span title="Swag">👕</span>|Rewards are swag only. Reports go to security@netguru.com. The software company is based in Poznań.<br>[Netguru contact page](https://www.netguru.com/estimate-project)|
@@ -61,12 +64,16 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[CD Projekt](https://www.cdprojekt.com) - [GOG](https://www.gog.com)|-|The security.txt has no Expires field.<br>[security.txt](https://gog.com/.well-known/security.txt)|
 |[Docplanner](https://www.docplanner.com) - [ZnanyLekarz](https://www.znanylekarz.pl)|-|The security.txt has no Expires field.<br>[security.txt](https://znanylekarz.pl/.well-known/security.txt)|
 |[Empik](https://www.empik.com)|-|The security.txt has no Expires field.<br>[security.txt](https://empik.com/.well-known/security.txt)|
+|[eSky](https://esky.com)|[security.txt](https://esky.com/.well-known/security.txt)|The contact file of the online travel agency in Katowice gives security@esky.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/25940017BU46N7DLKW83)|
 |[home.pl](https://home.pl)|[security.txt](https://home.pl/.well-known/security.txt)|-|
 |[IAI](https://www.idosell.com) - [IdoSell](https://www.idosell.com)|[security.txt](https://iai-sa.com/.well-known/security.txt)|-|
+|[IdoSell](https://www.idosell.com)|[security.txt](https://www.iai-sa.com/.well-known/security.txt)|The contact file of the online store platform in Szczecin gives security@iaisa.com.<br>[IdoSell contact page](https://www.idosell.com/pl/kontakt-idosell/)|
 |[mBank](https://www.mbank.pl)|[Contact](https://www.mbank.pl/bezpieczenstwo/cert/)|CERT mBank accepts reports of vulnerabilities. The security.txt has no Expires field.<br>[security.txt](https://mbank.pl/.well-known/security.txt)|
 |[Medup Technology](https://kello.md) - [Kello](https://kello.md)|[security.txt](https://kello.md/.well-known/security.txt)|The contact file gives support@kello.md and expires on 2027-10-06. The registered company in Starachowice makes the medical software.<br>[Kello contact page](https://kello.md/kontakt)|
+|[Mirjan24](https://www.mirjan24.com)|[security.txt](https://mirjan24.com/.well-known/security.txt)|The contact file of the furniture shop in Baranów gives security@mirjan24.com and expires on 2026-12-31.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/259400WCQROV8ME5KJ57)|
 |[Onet](https://www.onet.pl)|-|Contact is Ringier Axel Springer Polska. The security.txt has no Expires field.<br>[security.txt](https://www.onet.pl/.well-known/security.txt)|
 |[PKO Bank Polski](https://www.pkobp.pl)|[Contact](https://www.pkobp.pl/en/cert)|CERT PKO BP publishes an incident reporting address.|
+|[Sonel](https://www.sonel.pl)|[security.txt](https://sonel.pl/.well-known/security.txt)|The contact file of the electrical test equipment maker in Świdnica gives security@sonel.pl.<br>[Sonel contact page](https://www.sonel.pl/en/contact/)|
 |[Terg](https://www.mediaexpert.pl) - [Media Expert](https://www.mediaexpert.pl)|[security.txt](https://mediaexpert.pl/.well-known/security.txt)|-|
 |[Wirtualna Polska](https://www.wp.pl)|[security.txt](https://holding.wp.pl/.well-known/security.txt)|-|
 |[XTB](https://www.xtb.com)|[security.txt](https://www.xtb.com/.well-known/security.txt)|The contact file of the Warsaw broker gives security@xtb.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/259400AVUPSABLEXNT19)|
