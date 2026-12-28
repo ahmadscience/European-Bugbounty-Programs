@@ -1140,7 +1140,7 @@
   visibility: public
   type: contact-only
   rewards: []
-  security_txt: https://multiversity.it/.well-known/security.txt
+  security_txt: https://www.multiversity.it/security.txt
   source: https://api.gleif.org/api/v1/lei-records/8945002RM8LY280ZUC12
   source_name: LEI register record
   comment: The contact file of the Rome group of online universities, among them Pegaso, gives security@multiversity.it and has no expiry date.
@@ -1188,3 +1188,48 @@
   source: https://www.profumeriamarino.it/
   source_name: Profumeria Marino website
   comment: The contact file of the Crotone perfume shop gives security@profumeriamarino.it.
+
+- name: Open Fiber
+  url: https://openfiber.it
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://openfiber.it/chi-siamo/protezione-diritto-dautore-e-responsible-disclosure/
+  rewards: []
+  security_txt: https://openfiber.it/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/815600559F1C3AE6ED26
+  source_name: LEI register record
+  comment: The Milan fiber network operator takes vulnerability reports through the channel on this page and pays no reward. The contact file gives cybersecurity@openfiber.it.
+
+- name: Pontifical Gregorian University
+  url: https://www.unigre.it
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.unigre.it/.well-known/security.txt
+  source: https://www.unigre.it/it/
+  source_name: University website
+  comment: The contact file of the pontifical university at Piazza della Pilotta in Rome gives security@unigre.it.
+
+- name: Blumatica
+  url: https://www.blumatica.it
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.blumatica.it/.well-known/security.txt
+  source: https://www.blumatica.it/contatti
+  source_name: Blumatica contact page
+  comment: The contact file of the construction and safety software company in Pontecagnano Faiano gives security@blumatica.it.
+
+- name: Rooters
+  url: https://www.rooters.it
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.rooters.it/.well-known/security.txt
+  source: https://www.rooters.it/
+  source_name: Rooters website
+  comment: The contact file of the managed IT services company in Benevento gives security@rooters.it.

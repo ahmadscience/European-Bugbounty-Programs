@@ -2123,7 +2123,7 @@
   comment: The contact file of the spare parts shop in Nijmegen gives security@fixpart.com.
 
 - name: Canon
-  url: https://www.canon-europe.com
+  url: https://global.canon
   unit: Canon Europe
   unit_url: https://www.canon-europe.com
   platform: none
