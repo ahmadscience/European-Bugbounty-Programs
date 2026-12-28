@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Estonia: 8 bug bounties, 28 disclosure policies and 52 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Estonia: 8 bug bounties, 27 disclosure policies and 52 security contacts, each with a link to its source.
 
-**88 named entries** · 88 active · 0 uncertain · 0 paused
+**87 named entries** · 87 active · 0 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (7) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (28) · [Contact only](#contact-only) (52) · [Hall of Fame](#hall-of-fame) (9)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (7) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (27) · [Contact only](#contact-only) (52) · [Hall of Fame](#hall-of-fame) (9)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -60,7 +60,6 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Patchstack](https://patchstack.com)|[Policy](https://patchstack.com/vulnerability-disclosure-policy/)|-|Covers Patchstack's own website, plugin and APIs, with safe harbour. Rewards are at its discretion.<br>[Patchstack privacy policy](https://patchstack.com/privacy-policy/)|
 |[Plausible Analytics](https://plausible.io)|[Policy](https://plausible.io/vulnerability-disclosure-program)|-|The program offers safe harbour. Plausible Insights is registered in Tartu.<br>[Plausible imprint](https://plausible.io/imprint)|
 |[RaulWalter](https://raulwalter.com) - [Cybsis](https://cybsis.ee)|[Policy](https://cybsis.ee/en/trust/security)<br>[security.txt](https://cybsis.ee/.well-known/security.txt)|-|The page promises an acknowledgement within 24 hours and no action against good-faith research, and offers no paid bounty.<br>[Cybsis terms](https://cybsis.ee/en/terms)|
-|[Request](https://request.ee)|[Policy](https://request.ee/turvalisus/avalikustamise-poliitika/)<br>[security.txt](https://request.ee/.well-known/security.txt)|-|-|
 |[Salv](https://salv.com)|[Policy](https://salv.com/bug-bounty/)<br>[security.txt](https://salv.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The page is titled bug bounty but offers a hall of fame and safe harbour, with no payment. The registered operator is in Tallinn.<br>[Salv privacy policy](https://salv.com/privacy-policy/)|
 |[Scoro](https://www.scoro.com)|[Policy](https://www.scoro.com/security/)|-|The program calls itself a VDP, not a bug bounty, and may give a token of appreciation. Scoro Software is registered in Tallinn. Its contact file expires on 2026-12-31.<br>[Scoro terms](https://www.scoro.com/terms-of-use/)|
 |[SEB Pank](https://www.seb.ee)|[Policy](https://www.seb.ee/en/vulnerability-reporting)|-|The Estonian bank accepts anonymous reports and pays no financial reward.<br>[SEB Pank contacts](https://www.seb.ee/en/contacts)|

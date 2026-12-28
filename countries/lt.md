@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Lithuania: 11 bug bounties, 10 disclosure policies and 4 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Lithuania: 11 bug bounties, 12 disclosure policies and 4 security contacts, each with a link to its source.
 
-**28 named entries** · 25 active · 2 uncertain · 1 paused
+**31 named entries** · 27 active · 2 uncertain · 2 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (12) · [Disclosure policies](#disclosure-policies) (12) · [Contact only](#contact-only) (4) · [Hall of Fame](#hall-of-fame) (5)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (13) · [Disclosure policies](#disclosure-policies) (14) · [Contact only](#contact-only) (4) · [Hall of Fame](#hall-of-fame) (5)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -30,6 +30,7 @@ Active programs with cash rewards · **11**
 |[Paysera](https://www.paysera.com)|[Policy](https://www.paysera.com/v2/en/safety/bug-bounty-program)|<span title="Money">💰</span>|The Lithuanian payment institution publishes the programme and sets reward amounts by the harm a vulnerability could cause; reports go to security@paysera.com.|
 |[Vinted](https://www.vinted.com)|[Bugcrowd](https://bugcrowd.com/engagements/vinted-uab-mbb)|<span title="Money">💰</span>|-|
 |[Hostinger](https://www.hostinger.com) - [Sprint program](https://www.hostinger.com) <span title="Paused">⏸️</span>|[Intigriti](https://www.intigriti.com/programs/hostinger/hostingersprintprogrampov/detail)|<span title="Money">💰</span>|A second, time-limited program with rewards from 100 to 25,000 EUR. Intigriti showed the program as suspended on 2026-12-27.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/894500QM0U6LWXLTOR14)|
+|[Vilnius City Municipality](https://vilnius.lt) <span title="Paused">⏸️</span>|[Policy](https://vilnius.lt/savivaldybe/bug-bounty/konkurso-taikymo-ribos)|<span title="Money">💰</span>|A yearly contest paying 70 to 3,000 EUR per confirmed flaw in systems of the city and seven of its bodies. The 2026 round closed in August when the prize fund ran out. The city site blocks automated reading.<br>[15min on the paused round](https://www.15min.lt/naujiena/aktualu/lietuva/rekordinis-susidomejimas-vilnius-stabdo-sistemu-spragu-pranesimu-konkursa-56-2738330)|
 
 ## Disclosure policies
 
@@ -41,12 +42,14 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[CyberMind](https://cybermind.lt)|[Policy](https://cybermind.lt/security/disclosure-policy.html)<br>[security.txt](https://cybermind.lt/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The Kaunas company accepts reports at security@cybermind.lt and offers public recognition and a referral letter. No cash bounty is offered.<br>[CyberMind privacy policy and operator](https://cybermind.lt/privacy-policy.html)|
 |[Edukamentas](https://edukamentas.lt)|[Policy](https://edukamentas.lt/saugumas)|-|The policy gives labas@edukamentas.lt and covers the website and mobile apps. The terms identify MB Uncascade in Vilnius.<br>[Edukamentas terms and operator](https://edukamentas.lt/en/tos)|
 |[Litgrid](https://www.litgrid.eu)|[Policy](https://www.litgrid.eu/en/responsible-disclosure-of-vulnerabilities-in-information-systems)|-|The policy gives incidentai@litgrid.eu. The page footer identifies Litgrid AB in Vilnius.|
+|[Liūto media](https://liutomedia.lt)|[Policy](https://liutomedia.lt/security)|-|The Shopify app maker takes vulnerability reports at app@liutomedia.lt.|
 |[Oxylabs](https://oxylabs.io)|[Policy](https://oxylabs.io/legal/vulnerability-disclosure-policy)|-|The policy pauses the full-scope programme and asks researchers to report only critical issues to security@oxylabs.io.<br>[Oxylabs general conditions and operator](https://oxylabs.io/legal/oxylabs-general-conditions)|
 |[RasterSec](https://www.rastersec.com)|[Policy](https://www.rastersec.com/policy/disclosure)|-|The security company's policy covers its own products and its research. Contact is cve-coordination@rastersec.com.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/RasterSec)|
 |[RelyShield](https://relyshield.com)|[Policy](https://relyshield.com/vulnerability-disclosure/)<br>[security.txt](https://relyshield.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span> <span title="Swag">👕</span>|The Klaipėda company offers a public Hall of Fame and possible branded goods. No paid bug bounty is offered.<br>[Relyshield legal notice](https://relyshield.com/lt/impressum/)|
 |[SEB bankas](https://www.seb.lt)|[Policy](https://www.seb.lt/en/vulnerability-reporting)|-|AB SEB bankas in Vilnius accepts vulnerability reports at vulnerability.reporting@seb.lt. No financial reward is offered.<br>[SEB bankas contacts](https://www.seb.lt/en/contacts)|
 |[Teltonika Networks](https://teltonika-networks.com)|[Policy](https://teltonika-networks.com/support/security-center)|-|The router maker takes product reports through the form on its security center.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/tlt_net)|
 |[Teltonika Telematics](https://www.teltonika-gps.com)|[Policy](https://www.teltonika-gps.com/support/cybersecurity-center)|-|The cybersecurity centre gives telematics.security@teltonika.lt for product reports. The contacts page places UAB Teltonika Telematics in Vilnius.<br>[Teltonika Telematics contacts](https://www.teltonika-gps.com/about-us/contacts)|
+|[VP Solutions](https://vpsolutions.lt)|[Policy](https://vpsolutions.lt/trust/)|-|The Vilnius company invites vulnerability reports by email on its trust page.|
 |[Klaipėda State Seaport Authority](https://portofklaipeda.lt) <span title="Uncertain status">⚠️</span>|[Policy](https://portofklaipeda.lt/pranesti-apie-spraga/)|-|The port's indexed first-party policy includes a reporting form. Direct automated requests returned HTTP 403.|
 |[National Cyber Security Centre Lithuania](https://www.nksc.lt) <span title="Uncertain status">⚠️</span>|[Policy](https://www.nksc.lt/pranesti-spraga.html)|-|The primary source was readable through web search, but the direct automated check was blocked.|
 

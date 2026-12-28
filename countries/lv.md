@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Latvia: 2 bug bounties, 34 disclosure policies and 1 security contact, each with a link to its source.
+Where to report a security vulnerability to organizations based in Latvia: 2 bug bounties, 37 disclosure policies and 1 security contact, each with a link to its source.
 
-**37 named entries** · 37 active · 0 uncertain · 0 paused
+**40 named entries** · 40 active · 0 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (2) · [Disclosure policies](#disclosure-policies) (34) · [Contact only](#contact-only) (1)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (2) · [Disclosure policies](#disclosure-policies) (37) · [Contact only](#contact-only) (1)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -50,17 +50,20 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Motify](https://motify.lv)|[Policy](https://cvd.cert.lv/programs/view/46)|-|-|
 |[NIC.LV](https://www.nic.lv)|[Policy](https://cvd.cert.lv/programs/view/25)|-|-|
 |[OffSeq](https://offseq.com)|[Policy](https://cvd.cert.lv/programs/view/101)|-|-|
+|[Request](https://request.lv)|[Policy](https://request.lv/security/vulnerability-disclosure-policy)<br>[security.txt](https://request.lv/.well-known/security.txt)|-|The Riga web agency takes reports at security@request.lv, with an encryption key. Its Estonian and Lithuanian sites use the same policy. The file expires on 2026-12-31.<br>[Request policy and operator](https://request.lv/lt/saugumas/pazeidziamumu-atskleidimo-politika/)|
 |[Riga East Clinical University Hospital](https://aslimnica.lv)|[Policy](https://cvd.cert.lv/programs/view/106)|-|-|
 |[Riga Technical University](https://www.rtu.lv)|[Policy](https://cvd.cert.lv/programs/view/58)|-|-|
 |[Rīgas meži](https://rigasmezi.lv)|[Policy](https://cvd.cert.lv/programs/view/62)|-|-|
 |[Ropaži Municipality](https://www.ropazi.lv)|[Policy](https://cvd.cert.lv/programs/view/23)|-|-|
 |[Sadales tīkls](https://sadalestikls.lv)|[Policy](https://cvd.cert.lv/programs/view/107)|-|-|
+|[securIT](https://securit.lv)|[Policy](https://securit.lv/security/)<br>[security.txt](https://securit.lv/.well-known/security.txt)|-|The Riga security company coordinates reports and CVE numbers. Reports go to cve@securit.lv. The file expires on 2027-06-29.<br>[securIT website](https://securit.lv/)|
 |[State Emergency Medical Service](https://www.nmpd.gov.lv)|[Policy](https://cvd.cert.lv/programs/view/95)|-|-|
 |[State Revenue Service](https://www.vid.gov.lv/en)|[Policy](https://cvd.cert.lv/programs/view/74)|-|The Latvian agency publishes a dedicated program on the CERT.LV reporting platform.|
 |[Text2reach](https://text2reach.com)|[Policy](https://cvd.cert.lv/programs/view/109)|-|-|
 |[University of Latvia](https://www.lu.lv)|[Policy](https://cvd.cert.lv/programs/view/117)|-|-|
 |[University of Latvia Institute of Mathematics and Computer Science](https://www.lumii.lv)|[Policy](https://cvd.cert.lv/programs/view/113)|-|-|
 |[Vidzemes slimnīca](https://www.vidzemesslimnica.lv)|[Policy](https://cvd.cert.lv/programs/view/56)|-|-|
+|[ZEVS Security Group](https://www.zevs.lv)|[Policy](https://www.zevs.lv/zinosana-par-ievainojamibam/)<br>[security.txt](https://www.zevs.lv/.well-known/security.txt)|-|The security consultancy asks for the subject line Drošības ziņojums. Reports go to info@zevs.lv.<br>[ZEVS website](https://www.zevs.lv/)|
 
 ## Contact only
 

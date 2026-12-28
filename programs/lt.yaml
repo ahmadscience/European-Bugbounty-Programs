@@ -310,3 +310,37 @@
   source: https://www.cve.org/PartnerInformation/ListofPartners/partner/RasterSec
   source_name: CVE partner record
   comment: The security company's policy covers its own products and its research. Contact is cve-coordination@rastersec.com.
+
+- name: Vilnius City Municipality
+  url: https://vilnius.lt
+  platform: none
+  visibility: public
+  type: bug-bounty
+  status: paused
+  program_url: https://vilnius.lt/savivaldybe/bug-bounty/konkurso-taikymo-ribos
+  rewards: [money]
+  source: https://www.15min.lt/naujiena/aktualu/lietuva/rekordinis-susidomejimas-vilnius-stabdo-sistemu-spragu-pranesimu-konkursa-56-2738330
+  source_name: 15min on the paused round
+  comment: A yearly contest paying 70 to 3,000 EUR per confirmed flaw in systems of the city and seven of its bodies. The 2026 round closed in August when the prize fund ran out. The city site blocks automated reading.
+
+- name: Liūto media
+  url: https://liutomedia.lt
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://liutomedia.lt/security
+  rewards: []
+  source: https://liutomedia.lt/security
+  source_name: Security page and operator
+  comment: The Shopify app maker takes vulnerability reports at app@liutomedia.lt.
+
+- name: VP Solutions
+  url: https://vpsolutions.lt
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://vpsolutions.lt/trust/
+  rewards: []
+  source: https://vpsolutions.lt/trust/
+  source_name: Trust page and operator
+  comment: The Vilnius company invites vulnerability reports by email on its trust page.

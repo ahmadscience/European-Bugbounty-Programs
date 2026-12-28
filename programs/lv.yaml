@@ -313,3 +313,39 @@
   source: https://www.cve.org/PartnerInformation/ListofPartners/partner/Zabbix
   source_name: CVE partner record
   comment: The monitoring software maker runs a bug bounty with HackerOne that pays up to 3,000 USD. The policy page also explains how to report without it.
+
+- name: "Request"
+  url: https://request.lv
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://request.lv/security/vulnerability-disclosure-policy
+  rewards: []
+  security_txt: https://request.lv/.well-known/security.txt
+  source: https://request.lv/lt/saugumas/pazeidziamumu-atskleidimo-politika/
+  source_name: Request policy and operator
+  comment: The Riga web agency takes reports at security@request.lv, with an encryption key. Its Estonian and Lithuanian sites use the same policy. The file expires on 2026-12-31.
+
+- name: securIT
+  url: https://securit.lv
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://securit.lv/security/
+  rewards: []
+  security_txt: https://securit.lv/.well-known/security.txt
+  source: https://securit.lv/
+  source_name: securIT website
+  comment: The Riga security company coordinates reports and CVE numbers. Reports go to cve@securit.lv. The file expires on 2027-06-29.
+
+- name: ZEVS Security Group
+  url: https://www.zevs.lv
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.zevs.lv/zinosana-par-ievainojamibam/
+  rewards: []
+  security_txt: https://www.zevs.lv/.well-known/security.txt
+  source: https://www.zevs.lv/
+  source_name: ZEVS website
+  comment: The security consultancy asks for the subject line Drošības ziņojums. Reports go to info@zevs.lv.
