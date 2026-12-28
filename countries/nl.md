@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in the Netherlands: 29 bug bounties, 136 disclosure policies and 41 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in the Netherlands: 29 bug bounties, 138 disclosure policies and 44 security contacts, each with a link to its source.
 
-**218 named entries** · 206 active · 9 uncertain · 3 paused
+**223 named entries** · 211 active · 9 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (25) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (145) · [Contact only](#contact-only) (41) · [Hall of Fame](#hall-of-fame) (34)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (25) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (147) · [Contact only](#contact-only) (44) · [Hall of Fame](#hall-of-fame) (34)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -83,6 +83,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Brandaris](https://www.brandaris.it)|[Policy](https://www.brandaris.it/en/report-a-vulnerability/)|-|The Alkmaar security company publishes a coordinated disclosure policy. Reports go to support@brandaris.it.<br>[Brandaris contact page](https://www.brandaris.it/en/contact/)|
 |[Buckaroo](https://www.buckaroo.nl)|[Policy](https://www.buckaroo.nl/media/2213/responsible-disclosure-policy.pdf)<br>[security.txt](https://buckaroo.nl/.well-known/security.txt)|-|May give a reward set by risk and report quality, form not stated.|
 |[bunq](https://www.bunq.com)|[Policy](https://www.bunq.com/responsible-disclosure)<br>[security.txt](https://www.bunq.com/.well-known/security.txt)|-|bunq may give a reward of a type and size it decides, but is not required to.|
+|[Catawiki](https://www.catawiki.com)|[Policy](https://www.catawiki.com/en/help/buyer-terms/responsible-disclosure-statement)<br>[security.txt](https://www.catawiki.es/.well-known/security.txt)|-|The Amsterdam auction site links a disclosure statement that blocks automated reading. Reports go to security@catawiki.com.<br>[GLEIF LEI record](https://api.gleif.org/api/v1/lei-records/7245004S7FHR7YXKEK85)|
 |[CBS](https://www.cbs.nl)|[Policy](https://www.cbs.nl/en-gb/about-us/website/coordinated-vulnerability-disclosure--cvd--)<br>[security.txt](https://www.cbs.nl/.well-known/security.txt)|-|Statistics Netherlands.|
 |[Centric](https://centric.eu)|[Policy](https://centric.eu/nl/over-centric/trust-center/responsible-disclosure-policy/)<br>[security.txt](https://centric.eu/.well-known/security.txt)|-|The Dutch IT company takes reports at security.disclosures@centric.eu.<br>[Centric contact page](https://centric.eu/nl/contact/)|
 |[ChipSoft](https://www.chipsoft.com)|[Policy](https://www.chipsoft.com/nl-NL/responsibledisclosure)<br>[security.txt](https://www.chipsoft.com/.well-known/security.txt)|<span title="Swag">👕</span> <span title="Hall of Fame">🏆</span>|-|
@@ -170,6 +171,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Siemens](https://www.siemens.com) - [Mendix](https://www.mendix.com)|[HackerOne](https://hackerone.com/mendix)<br>[security.txt](https://www.mendix.com/.well-known/security.txt)|-|Mendix was founded in Rotterdam and runs its own program within the Siemens group.|
 |[Signify](https://www.signify.com)|[Policy](https://www.signify.com/global/product-security/coordinated-vulnerability-disclosure)<br>[security.txt](https://www.signify.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
 |[Sketch](https://www.sketch.com)|[Policy](https://www.sketch.com/disclosure/)|-|No monetary rewards at the moment. The design tool is made by the Dutch company Sketch B.V.|
+|[Snappet](https://snappet.org)|[Policy](https://snappet.org/incl/Reporting-security-issues.pdf)<br>[security.txt](https://snappet.org/.well-known/security.txt)|-|The Utrecht maker of school learning software publishes its reporting rules as a PDF. Reports go to cvd@snappet.org.<br>[GLEIF LEI record](https://api.gleif.org/api/v1/lei-records/724500B4V5YF7VDHYC29)|
 |[Solvinity](https://www.solvinity.com)|[Policy](https://www.solvinity.com/coordinated-vulnerability-disclosure/)<br>[security.txt](https://www.solvinity.com/.well-known/security.txt)|-|-|
 |[Speakap](https://www.speakap.com)|[Intigriti](https://www.intigriti.com/programs/speakap/speakapresponsibledisclosure/detail)|-|-|
 |[SuperSaaS](https://supersaas.com)|[Policy](https://www.supersaas.com/info/disclosure_policy)<br>[security.txt](https://supersaas.com/.well-known/security.txt)|-|The booking software company accepts reports at security@supersaas.com and pays no rewards.<br>[SuperSaaS terms](https://www.supersaas.com/info/terms)|
@@ -227,11 +229,13 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Eerste Kamer](https://www.eerstekamer.nl)|[security.txt](https://eerstekamer.nl/.well-known/security.txt)|The contact file of the upper house of the Dutch parliament sends reports to the national cyber security centre. It expires on 2027-01-31.|
 |[enflow](https://enflow.nl)|[security.txt](https://enflow.nl/.well-known/security.txt)|The contact file of the web agency in Alphen aan den Rijn gives security@enflow.nl.<br>[enflow contact page](https://enflow.nl/contact)|
 |[FixPart](https://fixpart.nl)|[security.txt](https://fixpart.nl/.well-known/security.txt)|The contact file of the spare parts shop in Nijmegen gives security@fixpart.com.<br>[FixPart terms](https://fixpart.nl/algemene-voorwaarden)|
+|[Frank Energie](https://frankenergie.nl)|[security.txt](https://www.frankenergie.nl/.well-known/security.txt)|The contact file of the Amsterdam energy supplier gives security@frankenergie.nl.<br>[GLEIF LEI record](https://api.gleif.org/api/v1/lei-records/724500QTBNJON28IE973)|
 |[Gemeente Almere](https://www.almere.nl)|[security.txt](https://www.almere.nl/.well-known/security.txt)|-|
 |[Gemeente Eindhoven](https://www.eindhoven.nl)|[security.txt](https://www.eindhoven.nl/.well-known/security.txt)|-|
 |[GLS](https://gls-group.com)|[security.txt](https://gls-group.com/.well-known/security.txt)|The contact file of the parcel group in Amsterdam gives security@gls-group.com and expires on 2026-12-31.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/254900PK4043U0Q50W93)|
 |[Gomibo](https://www.gomibo.com)|[security.txt](https://www.gomibo.cz/.well-known/security.txt)|The contact file of the phone shop group in Groningen gives soc@gomibogroup.com. The file expires on 2027-01-01.<br>[Gomibo privacy page](https://www.gomibo.cz/zakaznicky-servis/o-spolecnosti-gomibo/zabezpeceni-soukromi)|
 |[Groningen Seaports](https://www.groningen-seaports.com)|[security.txt](https://groningen-seaports.com/.well-known/security.txt)|The port authority is based in Delfzijl. Its contact file gives security@groningen-seaports.com and expires on 2026-12-31.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/724500SO0SHESA97LL53)|
+|[Logic4](https://logic4.nl)|[security.txt](https://logic4.nl/.well-known/security.txt)|The contact file of the business software maker in Hengelo gives security@logic4.nl. The file expired on 2025-10-29.<br>[Logic4 contact page](https://www.logic4.nl/contact)|
 |[Maastricht UMC+](https://www.mumc.nl)|[security.txt](https://www.mumc.nl/.well-known/security.txt)|-|
 |[Maastricht University](https://www.maastrichtuniversity.nl)|[security.txt](https://www.maastrichtuniversity.nl/.well-known/security.txt)|-|
 |[Mediq](https://mediq.nl)|[security.txt](https://mediq.nl/.well-known/security.txt)|The contact file of the medical supplies company in De Meern gives security@mediq.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/724500JGRXOQ13P2PA88)|
@@ -249,6 +253,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Sunweb Group](https://www.sunweb.nl)|[security.txt](https://www.sunweb.nl/.well-known/security.txt)|-|
 |[TenneT](https://www.tennet.eu)|[security.txt](https://www.tennet.eu/.well-known/security.txt)|-|
 |[Tilburg University](https://www.tilburguniversity.edu)|[security.txt](https://www.tilburguniversity.edu/.well-known/security.txt)|-|
+|[Triple](https://triple.nl)|[security.txt](https://triple.nl/.well-known/security.txt)|The contact file of the digital agency in Alkmaar gives security@triple.nl. The file expired on 2026-05-10.<br>[GLEIF LEI record](https://api.gleif.org/api/v1/lei-records/7245005AWQF0D9EN7S35)|
 |[Van Ons](https://van-ons.nl)|[security.txt](https://van-ons.nl/.well-known/security.txt)|The contact file of the web agency in Amsterdam gives security@van-ons.nl.<br>[Van Ons contact page](https://van-ons.nl/contact/)|
 |[VanMoof](https://www.vanmoof.com)|[security.txt](https://vanmoof.com/.well-known/security.txt)|The contact file of the Dutch bicycle maker gives security@vanmoof.com. The policy page it links to returns an error.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/724500QSAA892GYJSK06)|
 |[VDL Groep](https://www.vdl.nl)|[security.txt](https://www.vdlgroep.com/.well-known/security.txt)|The contact file of the industrial group in Eindhoven gives securityreport@vdl.nl.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/724500I05YHL1O7NOV32)|

@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in France: 33 bug bounties, 63 disclosure policies and 47 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in France: 33 bug bounties, 63 disclosure policies and 48 security contacts, each with a link to its source.
 
-**150 named entries** · 143 active · 7 uncertain · 0 paused
+**151 named entries** · 144 active · 7 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (31) · [Private bug bounties](#private-bug-bounties) (5) · [Disclosure policies](#disclosure-policies) (65) · [Contact only](#contact-only) (49) · [Hall of Fame](#hall-of-fame) (23)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (31) · [Private bug bounties](#private-bug-bounties) (5) · [Disclosure policies](#disclosure-policies) (65) · [Contact only](#contact-only) (50) · [Hall of Fame](#hall-of-fame) (23)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -186,6 +186,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[VINCI](https://www.vinci.com) - [VINCI Autoroutes](https://www.vinci-autoroutes.com)|[security.txt](https://www.vinci-autoroutes.com/.well-known/security.txt)|-|
 |[VINCI Energies](https://www.vinci-energies.com)|[security.txt](https://www.vinci-energies.com/.well-known/security.txt)|The contact file of the energy and technology services group in Nanterre gives csirt@vinci-energies.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/213800CIE2A3PL24C432)|
 |[Webqam](https://webqam.fr)|[security.txt](https://webqam.fr/.well-known/security.txt)|The contact file of the web agency in Saint-Étienne gives securitytxt@webqam.fr.<br>[Webqam legal notice](https://www.webqam.fr/mentions-legales)|
+|[Yespark](https://www.yespark.fr)|[security.txt](https://www.yespark.es/.well-known/security.txt)|The contact file of the Paris parking rental company gives security@yespark.fr.<br>[Yespark legal notice](https://www.yespark.fr/mentions-legales)|
 |[Zenpark](https://zenpark.com)|[security.txt](https://zenpark.com/.well-known/security.txt)|The contact file of the French parking service gives security@zenpark.com.<br>[Zenpark website](https://zenpark.com/)|
 |[LVMH](https://www.lvmh.com) <span title="Uncertain status">⚠️</span>|-|security.txt expired on 2025-12-31.<br>[Expired security.txt](https://www.lvmh.com/.well-known/security.txt)|
 |[Matmut](https://www.matmut.fr) <span title="Uncertain status">⚠️</span>|-|security.txt expired on 2024-05-05.<br>[Expired security.txt](https://www.matmut.fr/.well-known/security.txt)|

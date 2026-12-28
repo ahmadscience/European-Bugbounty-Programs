@@ -2600,3 +2600,49 @@
   source: https://api.gleif.org/api/v1/lei-records/5299008BPLZT1T4KJC32
   source_name: GLEIF LEI record
   comment: The contact file of the European headquarters of the lab equipment maker in Hamburg gives psirt@sysmex-europe.com for products and csirt@sysmex-europe.com for IT systems.
+
+- name: Bender
+  url: https://www.bender.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.bender.de/en/service-support/cybersecurity-at-bender/cvd/
+  rewards: []
+  security_txt: https://www.bender.es/.well-known/security.txt
+  source: https://www.bender.de/en/imprint
+  source_name: Bender imprint
+  comment: The maker of electrical safety devices in Grünberg takes reports about its products and IT systems. Reports go to psirt@bender.de.
+
+- name: Jenoptik
+  url: https://www.jenoptik.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://jenoptik.com/security-policy
+  rewards: []
+  security_txt: https://www.jenoptik.es/.well-known/security.txt
+  source: https://www.jenoptik.com/legal-notice
+  source_name: Jenoptik legal notice
+  comment: The optics group in Jena takes reports about its online services, software and hardware. Reports go to security@jenoptik.com.
+
+- name: Next Kraftwerke
+  url: https://www.next-kraftwerke.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.next-kraftwerke.com/.well-known/security.txt
+  source: https://www.next-kraftwerke.com/legal-notice
+  source_name: Next Kraftwerke legal notice
+  comment: The contact file of the virtual power plant operator in Cologne gives it-security@next-kraftwerke.de.
+
+- name: WashTec
+  url: https://washtec.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.washtec.com/.well-known/security.txt
+  source: https://www.washtec.com/imprint
+  source_name: WashTec imprint
+  comment: The contact file of the car wash maker in Augsburg gives cyber-security@washtec.com.

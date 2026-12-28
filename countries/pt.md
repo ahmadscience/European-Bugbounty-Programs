@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Portugal: 1 bug bounty, 16 disclosure policies and 34 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Portugal: 1 bug bounty, 16 disclosure policies and 35 security contacts, each with a link to its source.
 
-**51 named entries** · 51 active · 0 uncertain · 0 paused
+**52 named entries** · 52 active · 0 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (16) · [Contact only](#contact-only) (34) · [Hall of Fame](#hall-of-fame) (5)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (16) · [Contact only](#contact-only) (35) · [Hall of Fame](#hall-of-fame) (5)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -72,6 +72,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Oryksa](https://oryksa.com)|[security.txt](https://oryksa.pt/.well-known/security.txt)|The contact file of the Lisbon customer messaging service gives security@oryksa.com. W8 Atlantic runs it.<br>[Oryksa website](https://oryksa.com/en)|
 |[Polismar](https://www.polismar.pt)|[security.txt](https://polismar.pt/.well-known/security.txt)|The contact file of the plastics company gives security@polismar.pt and expired on 2026-11-13.<br>[Polismar website](https://www.polismar.pt/?lang=pt)|
 |[Portal Virtual](https://portalvirtual.pt)|[security.txt](https://portalvirtual.pt/.well-known/security.txt)|The contact file of the web hosting service in Portimão gives security@portalvirtual.pt.<br>[Portal Virtual terms](https://portalvirtual.pt/termos)|
+|[Refleczo](https://refleczo.eu)|[security.txt](https://refleczo.es/.well-known/security.txt)|The contact file of the sunglasses brand in Lourinhã gives security@refleczo.eu.<br>[Refleczo website](https://refleczo.eu/)|
 |[REN](https://www.ren.pt)|[security.txt](https://www.ren.pt/.well-known/security.txt)|Contact is the SOC of the national electricity and gas grid operator.|
 |[Sooma](https://sooma.com)|[security.txt](https://sooma.com/.well-known/security.txt)|The contact file of the web services company in Matosinhos gives security@sooma.com.<br>[Sooma legal notice](https://sooma.com/en/legal-notice/)|
 |[Taxovate](https://taxovate.pt)|[security.txt](https://taxovate.pt/.well-known/security.txt)|The contact file of the tax and accounting service gives security@taxovate.pt. It has an office in Lisbon.<br>[Taxovate about page](https://taxovate.pt/about)|

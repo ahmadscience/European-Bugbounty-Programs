@@ -450,3 +450,26 @@
   source: https://soundear.com/
   source_name: SoundEar website
   comment: The noise meter maker fixes confirmed flaws free of charge and publishes what it fixed. Reports go to security@soundear.com.
+
+- name: DEIF
+  url: https://www.deif.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.deif.com/about-us/security-at-deif/deif-cybersecurity/vulnerability-disclosure-policy/
+  rewards: []
+  security_txt: https://www.deif.com/?altTemplate=securityTxt
+  source: https://api.gleif.org/api/v1/lei-records/213800Z18XGV1538LC97
+  source_name: GLEIF LEI record
+  comment: The maker of power control systems in Skive can name reporters in its security advisories. Reports go to security@deif.com.
+
+- name: iMusic
+  url: https://imusic.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://imusic.es/security.txt
+  source: https://imusic.dk/page/contact
+  source_name: iMusic contact page
+  comment: The contact file of the music shop near Aarhus gives security@imusic.dk and has no expiry date.

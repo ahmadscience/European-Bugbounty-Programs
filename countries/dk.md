@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Denmark: 2 bug bounties, 20 disclosure policies and 19 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Denmark: 2 bug bounties, 21 disclosure policies and 20 security contacts, each with a link to its source.
 
-**46 named entries** · 41 active · 5 uncertain · 0 paused
+**48 named entries** · 43 active · 5 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (2) · [Disclosure policies](#disclosure-policies) (22) · [Contact only](#contact-only) (22) · [Hall of Fame](#hall-of-fame) (2)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (2) · [Disclosure policies](#disclosure-policies) (23) · [Contact only](#contact-only) (23) · [Hall of Fame](#hall-of-fame) (2)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -31,6 +31,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Danaher](https://www.danaher.com) - [Radiometer](https://www.radiometer.com)|[Policy](https://www.radiometer.com/en/about-radiometer/legal/coordinated-vulnerability-disclosure)|-|The blood gas analyzer maker takes product reports at product.security@radiometer.dk or through its form.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/Radiometer)|
 |[Danfoss](https://www.danfoss.com)|[Policy](https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/)|-|No monetary rewards. The engineering group is based in Nordborg.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/5493007I2KABJNYPD639)|
 |[Danske Bank](https://danskebank.com)|[Policy](https://danskebank.com/responsible-disclosure)|-|No monetary rewards, discounts or other compensation.|
+|[DEIF](https://www.deif.com)|[Policy](https://www.deif.com/about-us/security-at-deif/deif-cybersecurity/vulnerability-disclosure-policy/)<br>[security.txt](https://www.deif.com/?altTemplate=securityTxt)|-|The maker of power control systems in Skive can name reporters in its security advisories. Reports go to security@deif.com.<br>[GLEIF LEI record](https://api.gleif.org/api/v1/lei-records/213800Z18XGV1538LC97)|
 |[DFDS](https://www.dfds.com)|[Policy](https://www.dfds.com/en/legal/responsible-disclosure-policy)|-|No monetary rewards.|
 |[Enkl Sound](https://enklsound.dk)|[Policy](https://enklsound.dk/pages/product-security)|-|The Copenhagen manufacturer accepts reports for its connected products and online services.|
 |[Idura](https://idura.eu)|[Policy](https://idura.eu/legal/vulnerability-disclosure-policy)<br>[security.txt](https://idura.eu/.well-known/security.txt)|-|Rewards have been paused since 2026-10-26, but reports are still welcome at cvd@idura.eu. The digital identity company is based in Copenhagen.|
@@ -64,6 +65,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[DR](https://www.dr.dk)|[security.txt](https://www.dr.dk/.well-known/security.txt)|Danish public broadcaster.|
 |[DSB](https://www.dsb.dk)|[security.txt](https://www.dsb.dk/.well-known/security.txt)|The policy page linked from security.txt returned 404 in December 2026.|
 |[Flatpay](https://flatpay.com)|[security.txt](https://flatpay.com/.well-known/security.txt)|The Danish card terminal company's contact file gives security@flatpay.com and expires on 2026-12-31.<br>[Flatpay privacy policy](https://flatpay.com/privacy-policy)|
+|[iMusic](https://imusic.dk)|[security.txt](https://imusic.es/security.txt)|The contact file of the music shop near Aarhus gives security@imusic.dk and has no expiry date.<br>[iMusic contact page](https://imusic.dk/page/contact)|
 |[JYSK](https://www.jysk.com)|[security.txt](https://www.jysk.com/.well-known/security.txt)|-|
 |[Københavns Kommune](https://www.kk.dk)|[security.txt](https://www.kk.dk/.well-known/security.txt)|City of Copenhagen.|
 |[MASCOT](https://mascot.dk)|[security.txt](https://mascot.dk/.well-known/security.txt)|The contact file of the workwear maker in Silkeborg gives security@mascot.dk.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900A9P08YHGD01P46)|

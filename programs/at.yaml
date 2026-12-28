@@ -460,3 +460,25 @@
   source: https://www.cve.org/PartnerInformation/ListofPartners/partner/CyberDanube
   source_name: CVE partner record
   comment: The industrial security company's policy covers its own products and its research. Contact is office@cyberdanube.com.
+
+- name: easyname
+  url: https://www.easyname.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.easyname.com/security.txt
+  source: https://www.easyname.com/en/company/imprint
+  source_name: easyname imprint
+  comment: The contact file of the Vienna web host gives bugbounty@easyname.com. The file expired on 2022-12-30.
+
+- name: Eversports
+  url: https://eversports.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://eversports.com/.well-known/security.txt
+  source: https://www.eversportsmanager.com/imprint/
+  source_name: Eversports imprint
+  comment: The contact file of the sports booking platform in Vienna gives security@eversports.com.

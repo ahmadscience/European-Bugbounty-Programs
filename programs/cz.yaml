@@ -1863,3 +1863,16 @@
   source: https://www.techsys.cz/
   source_name: TECHSYS website
   comment: The maker of energy monitoring and control systems takes product reports at psirt@techsys.cz and confirms them within three working days. It names reporters in its notices and pays no money.
+
+- name: Dasonele
+  url: https://medicamento-prospecto.es
+  unit: Medicamento Prospecto
+  unit_url: https://medicamento-prospecto.es
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://medicamento-prospecto.es/.well-known/security.txt
+  source: https://medicamento-prospecto.es/
+  source_name: Medicamento Prospecto website
+  comment: The contact file of the Spanish medicine leaflet site gives security@medicamento-prospecto.es.

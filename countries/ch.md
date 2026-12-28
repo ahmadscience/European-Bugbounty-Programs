@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Switzerland: 35 bug bounties, 85 disclosure policies and 26 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Switzerland: 35 bug bounties, 86 disclosure policies and 26 security contacts, each with a link to its source.
 
-**156 named entries** · 146 active · 8 uncertain · 2 paused
+**157 named entries** · 147 active · 8 uncertain · 2 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (37) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (88) · [Contact only](#contact-only) (30) · [Hall of Fame](#hall-of-fame) (4)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (37) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (89) · [Contact only](#contact-only) (30) · [Hall of Fame](#hall-of-fame) (4)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -102,6 +102,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[FHNW University of Applied Sciences and Arts Northwestern Switzerland](https://www.fhnw.ch)|[Policy](https://app.gobugfree.com/public/engagements/fhnw-org/fhnw-vdp)|-|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[fortControl](https://www.fortcontrol.ch)|[Policy](https://app.gobugfree.com/public/engagements/fortit-org/fortcontrol-vdp)|-|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[gibb Berufsfachschule Bern](https://www.gibb.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/62a21a99-6a44-4569-bbc7-dea6cfa9e3e0)<br>[security.txt](https://www.gibb.ch/.well-known/security.txt)|-|Launched May 2025|
+|[Glencore](https://glencore.com)|[Policy](https://www.glencore.com/service/report-vulnerability)<br>[security.txt](https://www.glencore.com/.well-known/security.txt)|-|The mining and trading group in Baar runs a disclosure program with a report form.|
 |[Gmelius](https://gmelius.com)|[HackerOne](https://hackerone.com/gmelius)|-|-|
 |[GObugfree](https://gobugfree.com)|[Policy](https://app.gobugfree.com/public/engagements/gobugfree-org/gobugfree-vdp)<br>[security.txt](https://gobugfree.com/.well-known/security.txt)|-|The platform's own VDP.|
 |[Gösgen-Däniken Nuclear Power Plant](https://www.kkg.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/3b8277b1-4b39-41ad-b7d8-74c6a5ec78cf)|-|Launched Apr 2025|

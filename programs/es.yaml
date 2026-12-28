@@ -532,3 +532,215 @@
   source: https://wandoo.es/
   source_name: Wandoo website
   comment: The contact file of the online lender in Madrid gives security@wandoofinance.com.
+
+- name: IA Pamplona
+  url: https://ai-squads.es
+  unit: AI-Squads
+  unit_url: https://ai-squads.es
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ai-squads.es/security.txt
+  source: https://ai-squads.es/aviso-legal
+  source_name: AI-Squads legal notice
+  comment: The contact file of the AI consulting company in Pamplona gives security@ai-squads.es. The file expired on 2024-12-31.
+
+- name: ALD Premium Automotive
+  url: https://aldmobility.es
+  unit: ALD Mobility
+  unit_url: https://aldmobility.es
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://aldmobility.es/legal/seguridad
+  rewards: []
+  security_txt: https://aldmobility.es/.well-known/security.txt
+  source: https://aldmobility.es/legal/seguridad
+  source_name: ALD Mobility security page
+  comment: The car rental company's security page has a section for reporting vulnerabilities. Reports go to seguridad@aldmobility.es.
+
+- name: Asperis Security
+  url: https://asperis.es
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.asperis.es/.well-known/security.txt
+  source: https://www.asperis.es/aviso-legal
+  source_name: Asperis legal notice
+  comment: The contact file of the Barcelona penetration testing company gives security@asperis.es.
+
+- name: CIC Consulting Informático
+  url: https://www.cic.es
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.grupocic.es/security/
+  rewards: []
+  security_txt: https://grupocic.es/.well-known/security.txt
+  source: https://www.cic.es/aviso-legal/
+  source_name: CIC legal notice
+  comment: The IT company in Santander promises not to take legal action over good-faith research. Reports go to security@grupocic.es.
+
+- name: Hepta Technologies
+  url: https://easypresta.es
+  unit: EasyPresta
+  unit_url: https://easypresta.es
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://easypresta.es/content/7-seguridad
+  rewards: []
+  security_txt: https://easypresta.es/.well-known/security.txt
+  source: https://easypresta.es/content/7-seguridad
+  source_name: EasyPresta security page
+  comment: The PrestaShop module maker explains how to report a flaw and how customers are told. Reports go to security@easypresta.es.
+
+- name: Government of Andalusia
+  url: https://www.juntadeandalucia.es
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.juntadeandalucia.es/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/959800G42HFTN7MWAY79
+  source_name: GLEIF LEI record
+  comment: The contact file of the regional government's response team AndalucíaCERT gives atencion.cert@juntadeandalucia.es and has no expiry date.
+
+- name: Talleres ABSA
+  url: https://keya.es
+  unit: KEYA
+  unit_url: https://www.keyalocks.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://keyalocks.com/security
+  rewards: []
+  security_txt: https://www.keyalocks.com/security.txt
+  source: https://keyalocks.com/security
+  source_name: KEYA security page
+  comment: The lock maker's Spanish policy covers its electronic locks and software. Reports go to security@keyalocks.com.
+
+- name: City of Madrid
+  url: https://www.madrid.es
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.madrid.es/.well-known/vulnerability-disclosure-policy-en
+  rewards: []
+  security_txt: https://www.madrid.es/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/9598000KQHFX2BBJ0T57
+  source_name: GLEIF LEI record
+  comment: The city publishes a disclosure policy in Spanish and English and a page of thanks. Both block automated reading. Reports go to security@madrid.es.
+
+- name: Royal Academy of Valencian Culture
+  url: https://racv.es
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://racv.es/.well-known/security.txt
+  source: https://www.racv.es/
+  source_name: Academy website
+  comment: The contact file of the cultural academy in Valencia gives security@racv.es.
+
+- name: SELAE
+  url: https://www.selae.es
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.selae.es/politica-de-divulgacion-responsable.pdf
+  rewards: []
+  security_txt: https://www.selae.es/.well-known/security.txt
+  source: https://www.selae.es/.well-known/security.txt
+  source_name: security.txt
+  comment: The state lottery company publishes a disclosure policy as a PDF. The site blocks automated reading. Reports go to incidentes.seginf@selae.es.
+
+- name: Gestión Empresarial Servibit
+  url: https://servibit.es
+  unit: SERVIBIT
+  unit_url: https://servibit.es
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://servibit.es/security.php
+  rewards: []
+  security_txt: https://servibit.es/.well-known/security.txt
+  source: https://servibit.es/security.php
+  source_name: SERVIBIT security page
+  comment: The security company near Madrid explains how to report a flaw with little risk to users. Reports go to contacto@servibit.es.
+
+- name: Startia Operadora
+  url: https://startia.es
+  unit: STARTIA
+  unit_url: https://startia.es
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://startia.es/csirt/rfc2350.txt
+  rewards: []
+  security_txt: https://startia.es/.well-known/security.txt
+  source: https://startia.es/csirt/rfc2350.txt
+  source_name: STARTIA response team profile
+  comment: The Córdoba internet provider describes how its response team works. Reports go to cert@startia.es.
+
+- name: Terapeutas Holis Global
+  url: https://terapeutasholis.es
+  unit: TerapeutasHolis
+  unit_url: https://www.terapeutasholis.es
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.terapeutasholis.es/.well-known/security.txt
+  source: https://www.terapeutasholis.es/aviso-legal
+  source_name: TerapeutasHolis legal notice
+  comment: The contact file of the therapist search site in Navarre gives security@terapeutasholis.com.
+
+- name: TRAK Health Solutions
+  url: https://www.clinicatrak.com
+  unit: TRAK
+  unit_url: https://trak.es
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.trak.es/.well-known/security.txt
+  source: https://www.clinicatrak.com/es/legal/politica-de-seguridad-de-la-informacion/
+  source_name: TRAK security policy
+  comment: The contact file of the physiotherapy app maker in San Sebastián gives security@trak.es.
+
+- name: Royal Spanish Academy
+  url: https://rae.es
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://rae.es/.well-known/security.txt
+  source: https://www.rae.es/aviso-legal
+  source_name: RAE legal notice
+  comment: The contact file of the Spanish language academy gives seguridad@rae.es.
+
+- name: Ontinet.com
+  url: https://ontinet.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://ontinet.com/.well-known/policy.html
+  rewards: []
+  security_txt: https://ontinet.com/.well-known/security.txt
+  source: https://ontinet.com/aviso-legal/
+  source_name: Ontinet legal notice
+  comment: The Valencia security software distributor covers its websites and services. Reports go to cibersecurity@ontinet.com. The file expired on 2026-07-14.
+
+- name: Provincial Council of A Coruña
+  url: https://dacoruna.gal
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://dacoruna.gal/.well-known/security.txt
+  source: https://www.dacoruna.gal/
+  source_name: Council website
+  comment: The contact file of the provincial government gives seguridade@dacoruna.gal.

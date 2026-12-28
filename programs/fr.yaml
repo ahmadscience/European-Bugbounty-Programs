@@ -1476,3 +1476,14 @@
   source: https://www.cve.org/PartnerInformation/ListofPartners/partner/Centreon
   source_name: CVE partner record
   comment: The monitoring software maker runs a disclosure portal. Reports can also go to security@centreon.com.
+
+- name: Yespark
+  url: https://www.yespark.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.yespark.es/.well-known/security.txt
+  source: https://www.yespark.fr/mentions-legales
+  source_name: Yespark legal notice
+  comment: The contact file of the Paris parking rental company gives security@yespark.fr.

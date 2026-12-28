@@ -1553,3 +1553,15 @@
   source: https://www.cve.org/PartnerInformation/ListofPartners/partner/Airlock
   source_name: CVE partner record
   comment: Reports about Airlock products go to security@airlock.com. The team aims to confirm them within five business days.
+
+- name: Glencore
+  url: https://glencore.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.glencore.com/service/report-vulnerability
+  rewards: []
+  security_txt: https://www.glencore.com/.well-known/security.txt
+  source: https://www.glencore.com/service/report-vulnerability
+  source_name: Glencore report page
+  comment: The mining and trading group in Baar runs a disclosure program with a report form.

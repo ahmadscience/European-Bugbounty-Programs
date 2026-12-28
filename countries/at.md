@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Austria: 5 bug bounties, 19 disclosure policies and 22 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Austria: 5 bug bounties, 19 disclosure policies and 24 security contacts, each with a link to its source.
 
-**46 named entries** · 46 active · 0 uncertain · 0 paused
+**48 named entries** · 48 active · 0 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (5) · [Disclosure policies](#disclosure-policies) (19) · [Contact only](#contact-only) (22) · [Hall of Fame](#hall-of-fame) (1)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (5) · [Disclosure policies](#disclosure-policies) (19) · [Contact only](#contact-only) (24) · [Hall of Fame](#hall-of-fame) (1)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -62,7 +62,9 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[dm drogerie markt](https://www.dm.at)|[security.txt](https://www.dm.at/.well-known/security.txt)|The contact file gives disclosure@dm.de for the Austrian drugstore chain.|
 |[Doka](https://www.doka.com)|[security.txt](https://www.doka.com/.well-known/security.txt)|The contact file routes reports about Doka systems to security@umdaschgroup.com.|
 |[Donau Versicherung](https://www.donauversicherung.at)|[security.txt](https://www.donauversicherung.at/.well-known/security.txt)|The contact file gives security2027@donauversicherung.at; the policy page in the file returned HTTP 404 on recheck.|
+|[easyname](https://www.easyname.com)|[security.txt](https://www.easyname.com/security.txt)|The contact file of the Vienna web host gives bugbounty@easyname.com. The file expired on 2022-12-30.<br>[easyname imprint](https://www.easyname.com/en/company/imprint)|
 |[Europapier](https://europapier.at)|[security.txt](https://europapier.at/.well-known/security.txt)|The contact file of the paper wholesaler in Vienna gives security@europapier.at.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900H8060UQ48NXW62)|
+|[Eversports](https://eversports.com)|[security.txt](https://eversports.com/.well-known/security.txt)|The contact file of the sports booking platform in Vienna gives security@eversports.com.<br>[Eversports imprint](https://www.eversportsmanager.com/imprint/)|
 |[GGEZ.GG](https://ggez.gg)|[security.txt](https://ggez.gg/.well-known/security.txt)|The contact file gives security@ggez.gg and expires on 2027-03-31. A registered sole trader in Vienna runs the game statistics site.<br>[GGEZ.GG imprint](https://ggez.gg/impressum)|
 |[JKU Linz](https://www.jku.at)|[security.txt](https://www.jku.at/.well-known/security.txt)|-|
 |[Land Oberösterreich](https://www.land-oberoesterreich.gv.at)|[security.txt](https://www.land-oberoesterreich.gv.at/security.txt)|The provincial government publishes its contact file at a non-standard path and gives Security@ooe.gv.at.|

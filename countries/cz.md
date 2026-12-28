@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Czechia: 10 bug bounties, 41 disclosure policies and 110 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Czechia: 10 bug bounties, 41 disclosure policies and 111 security contacts, each with a link to its source.
 
-**163 named entries** · 161 active · 1 uncertain · 1 paused
+**164 named entries** · 162 active · 1 uncertain · 1 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (12) · [Disclosure policies](#disclosure-policies) (41) · [Contact only](#contact-only) (110) · [Hall of Fame](#hall-of-fame) (7)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (12) · [Disclosure policies](#disclosure-policies) (41) · [Contact only](#contact-only) (111) · [Hall of Fame](#hall-of-fame) (7)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -108,6 +108,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[CSIRT.CZ](https://csirt.cz)|-|National CSIRT operated by CZ.NIC. The security.txt has no Expires field.<br>[security.txt](https://csirt.cz/.well-known/security.txt)|
 |[CZ.NIC](https://www.nic.cz)|[security.txt](https://nic.cz/.well-known/security.txt)|-|
 |[CZ.NIC](https://www.nic.cz) - [Turris](https://www.turris.cz)|[security.txt](https://www.turris.cz/.well-known/security.txt)|The contact file of the Turris router project gives security@turris.cz.<br>[Turris website](https://www.turris.cz/)|
+|[Dasonele](https://medicamento-prospecto.es) - [Medicamento Prospecto](https://medicamento-prospecto.es)|[security.txt](https://medicamento-prospecto.es/.well-known/security.txt)|The contact file of the Spanish medicine leaflet site gives security@medicamento-prospecto.es.<br>[Medicamento Prospecto website](https://medicamento-prospecto.es/)|
 |[Dasonele](https://nonstop-lekarna.cz) - [Nonstop Lékárna](https://nonstop-lekarna.cz)|[security.txt](https://nonstop-lekarna.cz/.well-known/security.txt)|The contact file of the medicine information site gives security@nonstop-lekarna.cz. The company is registered in Prague.<br>[ARES business register record](https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/24307998)|
 |[Dasonele](https://slozeni-produktu.cz) - [Složení produktů](https://slozeni-produktu.cz)|[security.txt](https://slozeni-produktu.cz/.well-known/security.txt)|The contact file of the food supplement database gives security@slozeni-produktu.cz. The company is registered in Prague.<br>[ARES business register record](https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/24307998)|
 |[DIGINEX Technology](https://pesekmudra.cz) - [Pešek & Mudra](https://www.pesekmudra.cz)|[security.txt](https://security.pesekmudra.cz/.well-known/security.txt)|The contact file of the solar installer Pešek & Mudra gives security@pesekmudra.cz. The company is registered in Kamenný Újezd. The file expires on 2026-12-31.<br>[ARES business register record](https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/04012291)|
