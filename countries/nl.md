@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in the Netherlands: 29 bug bounties, 138 disclosure policies and 45 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in the Netherlands: 29 bug bounties, 138 disclosure policies and 46 security contacts, each with a link to its source.
 
-**224 named entries** · 212 active · 9 uncertain · 3 paused
+**225 named entries** · 213 active · 9 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (25) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (147) · [Contact only](#contact-only) (45) · [Hall of Fame](#hall-of-fame) (34)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (25) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (147) · [Contact only](#contact-only) (46) · [Hall of Fame](#hall-of-fame) (34)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -255,6 +255,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[TenneT](https://www.tennet.eu)|[security.txt](https://www.tennet.eu/.well-known/security.txt)|-|
 |[Tilburg University](https://www.tilburguniversity.edu)|[security.txt](https://www.tilburguniversity.edu/.well-known/security.txt)|-|
 |[Triple](https://triple.nl)|[security.txt](https://triple.nl/.well-known/security.txt)|The contact file of the digital agency in Alkmaar gives security@triple.nl. The file expired on 2026-05-10.<br>[GLEIF LEI record](https://api.gleif.org/api/v1/lei-records/7245005AWQF0D9EN7S35)|
+|[UX](https://ux.nl)|[security.txt](https://ux.nl/.well-known/security.txt)|The digital agency in Nijmegen takes reports at security@ux.nl and gives an encryption key.<br>[UX contacts and operator](https://ux.nl/contact/)|
 |[Van Ons](https://van-ons.nl)|[security.txt](https://van-ons.nl/.well-known/security.txt)|The contact file of the web agency in Amsterdam gives security@van-ons.nl.<br>[Van Ons contact page](https://van-ons.nl/contact/)|
 |[VanMoof](https://www.vanmoof.com)|[security.txt](https://vanmoof.com/.well-known/security.txt)|The contact file of the Dutch bicycle maker gives security@vanmoof.com. The policy page it links to returns an error.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/724500QSAA892GYJSK06)|
 |[VDL Groep](https://www.vdl.nl)|[security.txt](https://www.vdlgroep.com/.well-known/security.txt)|The contact file of the industrial group in Eindhoven gives securityreport@vdl.nl.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/724500I05YHL1O7NOV32)|

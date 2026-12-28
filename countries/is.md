@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Iceland: 1 bug bounty, 9 disclosure policies and 4 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Iceland: 1 bug bounty, 9 disclosure policies and 8 security contacts, each with a link to its source.
 
-**14 named entries** · 14 active · 0 uncertain · 0 paused
+**18 named entries** · 18 active · 0 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (9) · [Contact only](#contact-only) (4) · [Hall of Fame](#hall-of-fame) (3)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (9) · [Contact only](#contact-only) (8) · [Hall of Fame](#hall-of-fame) (3)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -42,9 +42,13 @@ Only a reporting channel is documented, such as a `security.txt`.
 
 |Organization|Reporting|Notes and source|
 |---|---|---|
+|[Ambaga](https://ambaga.is)|[security.txt](https://ambaga.is/.well-known/security.txt)|The Reykjavík company takes reports at security@ambaga.is.<br>[Ambaga website and operator](https://ambaga.is/)|
 |[Controlant](https://www.controlant.com)|[security.txt](https://www.controlant.com/.well-known/security.txt)|The security contact file publishes security@controlant.com and expires on 2027-09-19. The terms identify Controlant hf. as a company incorporated in Iceland.<br>[Terms of use with Icelandic operator](https://www.controlant.com/terms-of-use)|
+|[FlokiNET](https://flokinet.is)|[security.txt](https://flokinet.is/.well-known/security.txt)|The web host in Reykjavík takes reports at security@flokinet.is. The file has no expiry date.<br>[FlokiNET contacts and operator](https://flokinet.is/contact)|
 |[GRID](https://grid.is)|[Contact](https://grid.is/security)<br>[security.txt](https://grid.is/.well-known/security.txt)|The security page gives security@grid.is for vulnerability reports and asks for reasonable time before public disclosure. The privacy policy identifies GRID ehf. as the controller.<br>[Privacy policy with GRID ehf. details](https://grid.is/privacy-policy)|
 |[Íslandsbanki](https://www.islandsbanki.is)|[security.txt](https://www.islandsbanki.is/.well-known/security.txt)|The contact file publishes secops@islandsbanki.is, points to Defend Iceland for bounty reports and links the acknowledgement page.<br>[Acknowledgement page](https://www.islandsbanki.is/en/article/thanks)|
+|[Reykjanes Tech](https://rnt.is)|[security.txt](https://rnt.is/.well-known/security.txt)|The file asks researchers not to spam, overload services or trick staff. It expired on 2024-12-16. Reports go to security@rnt.is.<br>[Reykjanes Tech website and operator](https://rnt.is/)|
+|[SecureIT](https://secureit.is)|[security.txt](https://secureit.is/.well-known/security.txt)|The Icelandic security company takes reports at security@secureit.is.<br>[SecureIT website](https://secureit.is/)|
 |[Síminn](https://www.siminn.is)|[security.txt](https://www.siminn.is/.well-known/security.txt)|The security contact file publishes security@siminn.is and expires on 2030-01-02.<br>[Source](https://static.siminn.is/Webflow/Skjol/skilmalar/S%C3%ADminn/vottad_stjornunarkerfi_upplysingaoryggis.pdf#page=1)|
 
 ## Hall of Fame

@@ -383,3 +383,25 @@
   source: https://www.telos.lv/
   source_name: Telos website and publisher
   comment: The online magazine of the association Peripatos has a security address in its file. The file has no expiry date.
+
+- name: Latvijas valsts meži
+  url: https://www.lvm.lv
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://lvm.lv/.well-known/security.txt
+  source: https://www.lvm.lv/par-mums/kontakti
+  source_name: Latvijas valsts meži contacts
+  comment: Latvia's state forest company takes reports at drosiba@lvm.lv. The file expires on 2027-06-01.
+
+- name: Files.fm
+  url: https://files.fm
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://files.fm/.well-known/security.txt
+  source: https://files.fm/contacts
+  source_name: Files.fm contacts and operator
+  comment: The file storage service in Riga takes reports at security@files.fm and gives an encryption key.

@@ -152,3 +152,47 @@
   source: https://www.keppniskerfi.is/
   source_name: Keppniskerfi website and operator
   comment: The sports competition system of Baron ehf. in Reykjavík asks finders of security flaws to get in touch.
+
+- name: Ambaga
+  url: https://ambaga.is
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ambaga.is/.well-known/security.txt
+  source: https://ambaga.is/
+  source_name: Ambaga website and operator
+  comment: The Reykjavík company takes reports at security@ambaga.is.
+
+- name: SecureIT
+  url: https://secureit.is
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://secureit.is/.well-known/security.txt
+  source: https://secureit.is/
+  source_name: SecureIT website
+  comment: The Icelandic security company takes reports at security@secureit.is.
+
+- name: FlokiNET
+  url: https://flokinet.is
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://flokinet.is/.well-known/security.txt
+  source: https://flokinet.is/contact
+  source_name: FlokiNET contacts and operator
+  comment: The web host in Reykjavík takes reports at security@flokinet.is. The file has no expiry date.
+
+- name: Reykjanes Tech
+  url: https://rnt.is
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://rnt.is/.well-known/security.txt
+  source: https://rnt.is/
+  source_name: Reykjanes Tech website and operator
+  comment: The file asks researchers not to spam, overload services or trick staff. It expired on 2024-12-16. Reports go to security@rnt.is.

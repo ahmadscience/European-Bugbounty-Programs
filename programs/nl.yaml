@@ -2283,3 +2283,14 @@
   source: https://api.gleif.org/api/v1/lei-records/724500U8QXS169WHSI41
   source_name: GLEIF record
   comment: The contact file of the packaging group in Groningen gives security@nnz.nl. The file expired on 2024-06-01.
+
+- name: UX
+  url: https://ux.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ux.nl/.well-known/security.txt
+  source: https://ux.nl/contact/
+  source_name: UX contacts and operator
+  comment: The digital agency in Nijmegen takes reports at security@ux.nl and gives an encryption key.

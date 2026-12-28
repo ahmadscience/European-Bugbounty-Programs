@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Latvia: 2 bug bounties, 38 disclosure policies and 3 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Latvia: 2 bug bounties, 38 disclosure policies and 5 security contacts, each with a link to its source.
 
-**43 named entries** · 43 active · 0 uncertain · 0 paused
+**45 named entries** · 45 active · 0 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (2) · [Disclosure policies](#disclosure-policies) (38) · [Contact only](#contact-only) (3) · [Hall of Fame](#hall-of-fame) (1)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (2) · [Disclosure policies](#disclosure-policies) (38) · [Contact only](#contact-only) (5) · [Hall of Fame](#hall-of-fame) (1)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -73,6 +73,8 @@ Only a reporting channel is documented, such as a `security.txt`.
 |Organization|Reporting|Notes and source|
 |---|---|---|
 |[Andele Mandele](https://www.andelemandele.lv)|[security.txt](https://andelemandele.lv/.well-known/security.txt)|The contact file of the Latvian second-hand marketplace gives security@andelemandele.lv.<br>[Andele Mandele contact page](https://www.andelemandele.lv/info/4/kontakti/)|
+|[Files.fm](https://files.fm)|[security.txt](https://files.fm/.well-known/security.txt)|The file storage service in Riga takes reports at security@files.fm and gives an encryption key.<br>[Files.fm contacts and operator](https://files.fm/contacts)|
+|[Latvijas valsts meži](https://www.lvm.lv)|[security.txt](https://lvm.lv/.well-known/security.txt)|Latvia's state forest company takes reports at drosiba@lvm.lv. The file expires on 2027-06-01.<br>[Latvijas valsts meži contacts](https://www.lvm.lv/par-mums/kontakti)|
 |[Spotwise](https://spotwise.ai)|[security.txt](https://spotwise.ai/.well-known/security.txt)|The ad monitoring company in Riga takes reports at security@spotwise.ai.<br>[Spotwise privacy policy and operator](https://spotwise.lv/privacy)|
 |[Telos](https://telos.lv)|[security.txt](https://telos.lv/.well-known/security.txt)|The online magazine of the association Peripatos has a security address in its file. The file has no expiry date.<br>[Telos website and publisher](https://www.telos.lv/)|
 
