@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Germany: 38 bug bounties, 94 disclosure policies and 90 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Germany: 38 bug bounties, 95 disclosure policies and 93 security contacts, each with a link to its source.
 
-**228 named entries** · 222 active · 3 uncertain · 3 paused
+**232 named entries** · 226 active · 3 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (34) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (96) · [Contact only](#contact-only) (91) · [Hall of Fame](#hall-of-fame) (21)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (34) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (97) · [Contact only](#contact-only) (94) · [Hall of Fame](#hall-of-fame) (21)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -101,6 +101,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Deutsche Bank](https://www.db.com)|[Policy](https://www.db.com/security-disclosure)<br>[security.txt](https://www.db.com/.well-known/security.txt)|-|The bank's responsible disclosure process accepts reports; no reward is listed.|
 |[DHL Group](https://www.dhl.com)|[Intigriti](https://www.intigriti.com/programs/dhlgroup/dhlvdp/detail)|-|The Intigriti VDP lists DHL Group domains such as dhl.com, deutschepost.de and dpdhl.com with no bounties.|
 |[diconium](https://diconium.com)|[Policy](https://diconium.com/en/more/vulnerability-disclosure-rules)<br>[security.txt](https://diconium.com/hubfs/.well-known/security.txt)|-|The disclosure rules cover the IT systems and digital services of the Stuttgart consultancy. Reports go to security@diconium.com.<br>[diconium imprint](https://diconium.com/en/more/imprint)|
+|[Dieffenbacher](https://dieffenbacher.com)|[Policy](https://dieffenbacher.com/en/contact/it-security)<br>[security.txt](https://dieffenbacher.com/.well-known/security.txt)|-|The maker of industrial presses in Eppingen takes reports about its IT systems through its reporting page.<br>[Dieffenbacher imprint](https://dieffenbacher.com/en/imprint)|
 |[Document Foundation](https://www.documentfoundation.org)|[Policy](https://www.libreoffice.org/security/)|-|The foundation behind LibreOffice takes reports at security@documentfoundation.org and credits finders in its advisories.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/Document_Fdn.)|
 |[Dürr Group](https://www.durr-group.com)|[Policy](https://www.durr-group.com/en/cybersecurity)|-|A web form takes reports on the products of the machinery group, including HOMAG, Schenck and iTAC.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/5299003APZ54EDTSRO20)|
 |[Erwin Hymer Group](https://www.erwinhymergroup.com)|[Policy](https://www.erwinhymergroup.com/product-security)|-|The product security page takes reports on motorhomes, apps and services at product-security@erwinhymergroup.com. The company is based in Bad Waldsee and belongs to Thor Industries.<br>[Erwin Hymer Group imprint](https://www.erwinhymergroup.com/de/impressum)|
@@ -184,6 +185,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Allianz](https://www.allianz.com)|[security.txt](https://www.allianz.com/security.txt)|The contact file gives security@allianz.com; the disclosure policy page blocks automated checks.|
 |[Allianz](https://www.allianz.com) - [Allianz Direct](https://www.allianzdirect.de)|[security.txt](https://www.allianzdirect.de/.well-known/security.txt)|The contact file of the online insurer in Munich gives informationsecurity@allianzdirect.de. The file expired on 2025-12-31.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/5299008FXA9QQZ79GM59)|
 |[Amazone](https://amazone.de)|[security.txt](https://amazone.de/.well-known/security.txt)|The contact file of the farm machinery maker in Hasbergen gives psirt@amazone.de and csirt@amazone.de.<br>[Amazone imprint](https://amazone.de/de-de/impressum/impressum-86256)|
+|[Atruvia](https://atruvia.de)|[security.txt](https://atruvia.de/.well-known/security.txt)|The contact file of the IT provider of the German cooperative banks gives security-contact@atruvia.de.<br>[Atruvia imprint](https://atruvia.de/impressum)|
 |[Axel Springer](https://www.axelspringer.com)|[security.txt](https://www.axelspringer.com/.well-known/security.txt)|The contact file gives security-incident@axelspringer.de.|
 |[Beckhoff](https://www.beckhoff.com)|[security.txt](https://beckhoff.com/.well-known/security.txt)|The automation company is based in Verl. Its contact file gives security@beckhoff.com and expires on 2027-02-02. The policy page blocks automated reading.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/391200Q447PVKNMP5R36)|
 |[BlueBottle](https://bluebottle.gg)|[security.txt](https://bluebottle.gg/.well-known/security.txt)|The contact file gives contact@bluebottle.gg and expires on 2027-08-08. BlueBottle GmbH is a studio in Bruckmühl.<br>[BlueBottle site](https://bluebottle.gg/)|
@@ -255,6 +257,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Techniker Krankenkasse](https://www.tk.de)|[security.txt](https://www.tk.de/.well-known/security.txt)|The contact file gives vulnerability-disclosure@tk.de.|
 |[Technische Universität Braunschweig](https://www.tu-braunschweig.de)|[security.txt](https://www.tu-braunschweig.de/.well-known/security.txt)|-|
 |[Technische Universität Ilmenau](https://www.tu-ilmenau.de)|[security.txt](https://www.tu-ilmenau.de/.well-known/security.txt)|-|
+|[Telegärtner Elektronik](https://tge-gruppe.de)|[security.txt](https://tge-gruppe.de/.well-known/security.txt)|The contact file of the electronics maker in Crailsheim gives security@tge-gruppe.de.<br>[TGE website](https://www.tge-gruppe.de/)|
 |[Thomann](https://www.thomann.de)|[security.txt](https://www.thomann.de/security.txt)|The contact file of the music shop in Burgebrach gives security@thomann.io.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/5299009PV5VMAEHDIZ51)|
 |[TRUMPF](https://www.trumpf.com)|[security.txt](https://www.trumpf.com/.well-known/security.txt)|The contact file gives security@trumpf.com.|
 |[TU Dresden](https://tu-dresden.de)|[security.txt](https://tu-dresden.de/.well-known/security.txt)|-|
@@ -263,6 +266,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[University of Stuttgart](https://www.uni-stuttgart.de)|[security.txt](https://uni-stuttgart.de/.well-known/security.txt)|-|
 |[Vorwerk](https://www.vorwerk.com)|[security.txt](https://www.vorwerk.com/.well-known/security.txt)|The contact file gives security@vorwerk.com.|
 |[WEBSALE](https://websale.de)|[security.txt](https://websale.de/.well-known/security.txt)|The contact file of the online store platform in Nuremberg gives security@websale.de.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/391200EKPNQ0UV032502)|
+|[Weidmüller](https://www.weidmueller.com)|[security.txt](https://www.weidmueller.cz/.well-known/security.txt)|The contact file of the industrial connector maker in Detmold gives psirt@weidmueller.com. The linked policy page blocks automated reading.<br>[GLEIF LEI record](https://api.gleif.org/api/v1/lei-records/529900M91S6LTVNOPO98)|
 |[XING](https://www.xing.com)|[Contact](https://www.xing.com/.well-known/rfc-2350.txt)<br>[security.txt](https://xing.com/.well-known/security.txt)|The security team takes reports at security-reports@xing.com. The careers network is registered in Hamburg.<br>[XING legal notice](https://www.xing.com/legalnotice)|
 |[ZDF](https://www.zdf.de)|[security.txt](https://www.zdf.de/.well-known/security.txt)|The contact file gives security@zdf.de.|
 |[ZF](https://www.zf.com)|[security.txt](https://www.zf.com/.well-known/security.txt)|The contact file gives psirt@zf.com for product security and information-security@zf.com for IT; the policy page blocks automated checks.|

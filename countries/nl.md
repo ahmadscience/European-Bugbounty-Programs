@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in the Netherlands: 29 bug bounties, 134 disclosure policies and 38 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in the Netherlands: 29 bug bounties, 135 disclosure policies and 40 security contacts, each with a link to its source.
 
-**213 named entries** · 201 active · 9 uncertain · 3 paused
+**216 named entries** · 204 active · 9 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (25) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (143) · [Contact only](#contact-only) (38) · [Hall of Fame](#hall-of-fame) (34)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (25) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (144) · [Contact only](#contact-only) (40) · [Hall of Fame](#hall-of-fame) (34)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -120,6 +120,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Inholland](https://www.inholland.nl)|[Policy](https://www.inholland.nl/inhollandcom/responsible-disclosure)<br>[security.txt](https://www.inholland.nl/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
 |[Internet.nl](https://internet.nl)|[Policy](https://internet.nl/disclosure/)<br>[security.txt](https://internet.nl/.well-known/security.txt)|<span title="Hall of Fame">🏆</span> <span title="Swag">👕</span>|Each new report earns a T-shirt. The website testing tool is run from The Hague.|
 |[IQSIGHT](https://www.iqsight.com)|[Policy](https://www.iqsight.com/en/support/product-security/)|-|The video security maker, formerly part of Bosch Building Technologies, takes product reports at psirt@iqsight.com.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/IQSIGHT)|
+|[ISPWeb](https://ispweb.nl)|[Policy](https://security.ispweb.nl/)<br>[security.txt](https://security.ispweb.nl/.well-known/security.txt)|-|The internet provider's response team answers reports within three working days.<br>[ISPWeb contact page](https://www.ispweb.nl/contact)|
 |[Jumbo](https://www.jumbo.com)|[Zerocopter](https://www.jumbo.com/service/responsible-disclosure)<br>[security.txt](https://www.jumbo.com/.well-known/security.txt)|-|-|
 |[Kiwa](https://www.kiwa.com)|[Intigriti](https://www.intigriti.com/programs/kiwa/kiwavdp/detail)|-|[Kiwa](https://www.kiwa.com/en/responsible-disclosure-policy/)|
 |[Knab](https://www.knab.nl)|[Policy](https://www.knab.nl/veiligheid/beveiligingslek-melden)|-|Its security.txt expired in December 2025.|
@@ -228,6 +229,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Gemeente Almere](https://www.almere.nl)|[security.txt](https://www.almere.nl/.well-known/security.txt)|-|
 |[Gemeente Eindhoven](https://www.eindhoven.nl)|[security.txt](https://www.eindhoven.nl/.well-known/security.txt)|-|
 |[GLS](https://gls-group.com)|[security.txt](https://gls-group.com/.well-known/security.txt)|The contact file of the parcel group in Amsterdam gives security@gls-group.com and expires on 2026-12-31.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/254900PK4043U0Q50W93)|
+|[Gomibo](https://www.gomibo.com)|[security.txt](https://www.gomibo.cz/.well-known/security.txt)|The contact file of the phone shop group in Groningen gives soc@gomibogroup.com. The file expires on 2027-01-01.<br>[Gomibo privacy page](https://www.gomibo.cz/zakaznicky-servis/o-spolecnosti-gomibo/zabezpeceni-soukromi)|
 |[Groningen Seaports](https://www.groningen-seaports.com)|[security.txt](https://groningen-seaports.com/.well-known/security.txt)|The port authority is based in Delfzijl. Its contact file gives security@groningen-seaports.com and expires on 2026-12-31.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/724500SO0SHESA97LL53)|
 |[Maastricht UMC+](https://www.mumc.nl)|[security.txt](https://www.mumc.nl/.well-known/security.txt)|-|
 |[Maastricht University](https://www.maastrichtuniversity.nl)|[security.txt](https://www.maastrichtuniversity.nl/.well-known/security.txt)|-|
@@ -238,6 +240,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Qreate](https://qreate.gg)|[security.txt](https://qreate.gg/.well-known/security.txt)|The contact file gives security@qreate.gg and expires on 2027-11-10. An individual operator in the Netherlands runs the Discord bot.<br>[Qreate privacy policy](https://qreate.gg/legal/privacy)|
 |[RET](https://www.ret.nl)|[security.txt](https://www.ret.nl/.well-known/security.txt)|Rotterdam public transport operator.|
 |[Robeco](https://www.robeco.com)|[security.txt](https://robeco.com/.well-known/security.txt)|The asset manager is based in Rotterdam. Its contact file gives securitymngt@robeco.nl.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/IS8DZW1TZSQ8YPXVRC46)|
+|[Rotom](https://www.rotom.eu)|[security.txt](https://rotom.cz/.well-known/security.txt)|The contact file of the pallet company gives security@rotom.eu. The file expired on 2024-08-02.<br>[GLEIF LEI record](https://api.gleif.org/api/v1/lei-records/724500I07CGJZCA6PN65)|
 |[Royal IHC](https://www.royalihc.com)|[security.txt](https://royalihc.com/.well-known/security.txt)|The Dutch shipbuilder's contact file gives abuse@royalihc.com and links to a disclosure policy that blocks automated reading.<br>[Royal IHC contact page](https://www.royalihc.com/contact)|
 |[Simbase](https://simbase.com)|[security.txt](https://simbase.com/.well-known/security.txt)|The contact file of the Dutch SIM card company links to a report form. It expires on 2027-03-13.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/724500LIHDRWWCLGL204)|
 |[Simulator Corporate](https://liquidfc.gg) - [Liquid FC](https://liquidfc.gg)|[security.txt](https://liquidfc.gg/.well-known/security.txt)|The contact file gives info@teamliquid.com and expires on 2027-04-15. The mailbox belongs to Team Liquid. Simulator Corporate B.V. in Alkmaar runs the academy site.<br>[Liquid FC privacy policy](https://liquidfc.gg/privacy-policy)|

@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Norway: 19 bug bounties, 57 disclosure policies and 18 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Norway: 19 bug bounties, 57 disclosure policies and 19 security contacts, each with a link to its source.
 
-**112 named entries** · 94 active · 15 uncertain · 3 paused
+**113 named entries** · 95 active · 15 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (9) · [Private bug bounties](#private-bug-bounties) (13) · [Disclosure policies](#disclosure-policies) (67) · [Contact only](#contact-only) (23) · [Hall of Fame](#hall-of-fame) (21)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (9) · [Private bug bounties](#private-bug-bounties) (13) · [Disclosure policies](#disclosure-policies) (67) · [Contact only](#contact-only) (24) · [Hall of Fame](#hall-of-fame) (21)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -148,6 +148,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Statkraft](https://www.statkraft.com)|[Contact](https://www.statkraft.com/about-statkraft/irt/)<br>[security.txt](https://www.statkraft.com/.well-known/security.txt)|IRT contact: csirt@statkraft.com, no dedicated policy page.|
 |[Telenor](https://www.telenor.no) - Telenor Norge|[security.txt](https://www.telenor.no/.well-known/security.txt)|-|
 |[Valgdirektoratet](https://www.valg.no)|[security.txt](https://www.valg.no/.well-known/security.txt)|Contact: sikkerhet@valg.no.|
+|[WAYSCloud](https://wayscloud.net)|[security.txt](https://wayscloud.eu/.well-known/security.txt)|The contact file of the Norwegian cloud platform gives security@wayscloud.net.<br>[WAYSCloud security page](https://wayscloud.eu/security/)|
 |[Bane NOR](https://www.banenor.no) <span title="Uncertain status">⚠️</span>|[security.txt](https://www.banenor.no/.well-known/security.txt)|No contact details returned in December 2026.|
 |[Holtålen kommune](https://holtalen.kommune.no) <span title="Uncertain status">⚠️</span>|-|The contact file returned HTTP 404 in December 2026.<br>[Historical Norwegian directory entry](https://github.com/ahmadscience/norwegian-bug-bounty-disclosure-programs/blob/56a9d1a3823fdef108152d9ee694808939f71669/programs.yaml#L596)|
 |[Ringerike kommune](https://www.ringerike.kommune.no) <span title="Uncertain status">⚠️</span>|-|security.txt expired 2026-10-13. Confirm contact details with the municipality.<br>[Expired security.txt](https://www.ringerike.kommune.no/.well-known/security.txt)|

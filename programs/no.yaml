@@ -1146,3 +1146,14 @@
   source: https://www.cve.org/PartnerInformation/ListofPartners/partner/Zenitel
   source_name: CVE partner record
   comment: The intercom maker takes product reports at security@zenitel.com and aims to confirm them within two business days.
+
+- name: WAYSCloud
+  url: https://wayscloud.net
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://wayscloud.eu/.well-known/security.txt
+  source: https://wayscloud.eu/security/
+  source_name: WAYSCloud security page
+  comment: The contact file of the Norwegian cloud platform gives security@wayscloud.net.

@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Italy: 3 bug bounties, 74 disclosure policies and 33 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Italy: 3 bug bounties, 75 disclosure policies and 33 security contacts, each with a link to its source.
 
-**111 named entries** · 110 active · 0 uncertain · 1 paused
+**112 named entries** · 111 active · 0 uncertain · 1 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (4) · [Disclosure policies](#disclosure-policies) (74) · [Contact only](#contact-only) (33) · [Hall of Fame](#hall-of-fame) (9)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (4) · [Disclosure policies](#disclosure-policies) (75) · [Contact only](#contact-only) (33) · [Hall of Fame](#hall-of-fame) (9)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -34,6 +34,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Almaviva](https://www.almavivagroup.com)|[Policy](https://www.almavivagroup.com/it/cna-vulnerability-disclosure-policy)|-|The disclosure policy covers software made by the Rome IT group, such as Joshua CybeRisk Vision. Almaviva assigns CVE numbers for its own products.<br>[Almaviva contact page](https://www.almavivagroup.com/it/contatti)|
 |[BIMON](https://bimon.it)|[Policy](https://bimon.it/it/security)|<span title="Hall of Fame">🏆</span>|The building design company treats good-faith research as authorised, names reporters on request and pays no money. Reports go to security@bimon.it. The company is in Ostuni.|
 |[Bocconi University](https://www.unibocconi.it)|[Policy](https://unibocconi.it/security/vulnerability-disclosure)<br>[security.txt](https://unibocconi.it/.well-known/security.txt)|-|The disclosure policy of the Milan university covers unibocconi.it and sdabocconi.it. Reports go to soc@unibocconi.it.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/8156002841CB96730921)|
+|[CAREL](https://www.carel.com)|[Policy](https://www.carel.com/cybersecurity)|-|The maker of controls for heating and cooling systems takes product reports at psirt@carel.com and keeps the reporter informed.<br>[CAREL legal notes](https://www.carel.com/legal-notes)|
 |[CheckSig](https://www.checksig.com)|[Policy](https://www.checksig.com/eu/en/vulnerability-disclosure)<br>[security.txt](https://www.checksig.com/.well-known/security.txt)|-|The policy of the Milan crypto custody company covers all its digital assets. Reports go to security@checksig.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/8156006C715AAACC5D19)|
 |[Claypaky](https://www.claypaky.it)|[Policy](https://www.claypaky.it/en/vulnerability-disclosure-policy/)|-|The stage lighting maker in Seriate supports coordinated disclosure and takes reports in English at security@claypaky.it.<br>[Claypaky legal notices](https://www.claypaky.it/en/legal-notices/)|
 |[Clipperz](https://clipperz.is)|[Policy](https://clipperz.is/security_privacy/responsible_disclosure_policy/)|-|Reports go to security@clipperz.is. The password manager is run from Imola.<br>[Clipperz about page](https://clipperz.is/about/)|

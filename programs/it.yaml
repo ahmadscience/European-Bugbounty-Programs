@@ -1246,3 +1246,14 @@
   source: https://www.cve.org/PartnerInformation/ListofPartners/partner/Leonardo
   source_name: CVE partner record
   comment: The policy covers the SC2 security management platform. Reports go to psirt@leonardo.com.
+
+- name: CAREL
+  url: https://www.carel.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.carel.com/cybersecurity
+  rewards: []
+  source: https://www.carel.com/legal-notes
+  source_name: CAREL legal notes
+  comment: The maker of controls for heating and cooling systems takes product reports at psirt@carel.com and keeps the reporter informed.

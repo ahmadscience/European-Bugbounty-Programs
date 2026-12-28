@@ -2156,3 +2156,37 @@
   source: https://www.cve.org/PartnerInformation/ListofPartners/partner/IQSIGHT
   source_name: CVE partner record
   comment: The video security maker, formerly part of Bosch Building Technologies, takes product reports at psirt@iqsight.com.
+
+- name: Gomibo
+  url: https://www.gomibo.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.gomibo.cz/.well-known/security.txt
+  source: https://www.gomibo.cz/zakaznicky-servis/o-spolecnosti-gomibo/zabezpeceni-soukromi
+  source_name: Gomibo privacy page
+  comment: The contact file of the phone shop group in Groningen gives soc@gomibogroup.com. The file expires on 2027-01-01.
+
+- name: Rotom
+  url: https://www.rotom.eu
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://rotom.cz/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/724500I07CGJZCA6PN65
+  source_name: GLEIF LEI record
+  comment: The contact file of the pallet company gives security@rotom.eu. The file expired on 2024-08-02.
+
+- name: ISPWeb
+  url: https://ispweb.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://security.ispweb.nl/
+  rewards: []
+  security_txt: https://security.ispweb.nl/.well-known/security.txt
+  source: https://www.ispweb.nl/contact
+  source_name: ISPWeb contact page
+  comment: The internet provider's response team answers reports within three working days.

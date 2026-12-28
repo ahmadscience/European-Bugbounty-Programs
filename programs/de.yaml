@@ -2455,3 +2455,48 @@
   source: https://3st.de/impressum
   source_name: 3st imprint
   comment: The contact file of the communications agency in Mainz gives security@3st.de.
+
+- name: Dieffenbacher
+  url: https://dieffenbacher.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://dieffenbacher.com/en/contact/it-security
+  rewards: []
+  security_txt: https://dieffenbacher.com/.well-known/security.txt
+  source: https://dieffenbacher.com/en/imprint
+  source_name: Dieffenbacher imprint
+  comment: The maker of industrial presses in Eppingen takes reports about its IT systems through its reporting page.
+
+- name: Weidmüller
+  url: https://www.weidmueller.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.weidmueller.cz/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900M91S6LTVNOPO98
+  source_name: GLEIF LEI record
+  comment: The contact file of the industrial connector maker in Detmold gives psirt@weidmueller.com. The linked policy page blocks automated reading.
+
+- name: Telegärtner Elektronik
+  url: https://tge-gruppe.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://tge-gruppe.de/.well-known/security.txt
+  source: https://www.tge-gruppe.de/
+  source_name: TGE website
+  comment: The contact file of the electronics maker in Crailsheim gives security@tge-gruppe.de.
+
+- name: Atruvia
+  url: https://atruvia.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://atruvia.de/.well-known/security.txt
+  source: https://atruvia.de/impressum
+  source_name: Atruvia imprint
+  comment: The contact file of the IT provider of the German cooperative banks gives security-contact@atruvia.de.
