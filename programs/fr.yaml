@@ -1388,3 +1388,102 @@
   source: https://www.tranquil.it/
   source_name: Tranquil IT website
   comment: The contact file of the software company behind WAPT gives security@tranquil.it. The company is in Saint-Sébastien-sur-Loire.
+
+- name: IDEMIA Public Security
+  url: https://www.idemia.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.idemia.com/idemia-product-security-incident-response-team-psirt
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/IDEMIA
+  source_name: CVE partner record
+  comment: Product reports go to psirt@ps-idemia.com.
+
+- name: ARC Informatique
+  url: https://www.pcvue.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.pcvue.com/policies/vuln_disclosure
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/arcinfo
+  source_name: CVE partner record
+  comment: The maker of the PcVue control software takes reports at secure@arcinfo.com and aims to confirm them within five business days.
+
+- name: Ygreky
+  url: https://ygreky.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://ygreky.com/disclosure-policy/
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/Ygreky
+  source_name: CVE partner record
+  comment: The policy covers the company's own products and infrastructure. Reports go to vulns@ygreky.com.
+
+- name: Scality
+  url: https://www.scality.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.scality.com/legal/scality-vulnerability-disclosure-policy
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/Scality
+  source_name: CVE partner record
+  comment: The storage software maker takes reports at security@scality.com and aims to confirm them within three business days.
+
+- name: Symfony
+  url: https://symfony.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://symfony.com/security
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/Symfony
+  source_name: CVE partner record
+  comment: Reports about Symfony, Twig and related projects go to security@symfony.com.
+
+- name: XWiki
+  url: https://www.xwiki.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://dev.xwiki.org/xwiki/bin/view/Community/SecurityPolicy/
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/XWiki
+  source_name: CVE partner record
+  comment: The policy covers all products of the wiki software company. Its contact for security records is cve@xwiki.com.
+
+- name: Cyberwatch
+  url: https://cyberwatch.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://security.cyberwatch.com/vulnerability-disclosure-policy/
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/Cyberwatch
+  source_name: CVE partner record
+  comment: The policy covers all Cyberwatch products. Reports go to security@cyberwatch.com.
+
+- name: Centreon
+  url: https://www.centreon.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://vdp.centreon.com/p/centreon-VDP
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/Centreon
+  source_name: CVE partner record
+  comment: The monitoring software maker runs a disclosure portal. Reports can also go to security@centreon.com.
+
+- name: Yespark
+  url: https://www.yespark.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.yespark.es/.well-known/security.txt
+  source: https://www.yespark.fr/mentions-legales
+  source_name: Yespark legal notice
+  comment: The contact file of the Paris parking rental company gives security@yespark.fr.

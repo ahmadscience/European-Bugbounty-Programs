@@ -537,3 +537,14 @@
   source: https://sooma.com/en/legal-notice/
   source_name: Sooma legal notice
   comment: The contact file of the web services company in Matosinhos gives security@sooma.com.
+
+- name: Refleczo
+  url: https://refleczo.eu
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://refleczo.es/.well-known/security.txt
+  source: https://refleczo.eu/
+  source_name: Refleczo website
+  comment: The contact file of the sunglasses brand in Lourinhã gives security@refleczo.eu.

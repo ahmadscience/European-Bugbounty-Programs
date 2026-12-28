@@ -302,3 +302,14 @@
   source: https://www.andelemandele.lv/info/4/kontakti/
   source_name: Andele Mandele contact page
   comment: The contact file of the Latvian second-hand marketplace gives security@andelemandele.lv.
+
+- name: Zabbix
+  url: https://www.zabbix.com
+  platform: hackerone
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.zabbix.com/zabbix_security_policy
+  rewards: [money]
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/Zabbix
+  source_name: CVE partner record
+  comment: The monitoring software maker runs a bug bounty with HackerOne that pays up to 3,000 USD. The policy page also explains how to report without it.

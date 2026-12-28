@@ -2145,3 +2145,130 @@
   source: https://enflow.nl/contact
   source_name: enflow contact page
   comment: The contact file of the web agency in Alphen aan den Rijn gives security@enflow.nl.
+
+- name: IQSIGHT
+  url: https://www.iqsight.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.iqsight.com/en/support/product-security/
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/IQSIGHT
+  source_name: CVE partner record
+  comment: The video security maker, formerly part of Bosch Building Technologies, takes product reports at psirt@iqsight.com.
+
+- name: Gomibo
+  url: https://www.gomibo.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.gomibo.cz/.well-known/security.txt
+  source: https://www.gomibo.cz/zakaznicky-servis/o-spolecnosti-gomibo/zabezpeceni-soukromi
+  source_name: Gomibo privacy page
+  comment: The contact file of the phone shop group in Groningen gives soc@gomibogroup.com. The file expires on 2027-01-01.
+
+- name: Rotom
+  url: https://www.rotom.eu
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://rotom.cz/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/724500I07CGJZCA6PN65
+  source_name: GLEIF LEI record
+  comment: The contact file of the pallet company gives security@rotom.eu. The file expired on 2024-08-02.
+
+- name: ISPWeb
+  url: https://ispweb.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://security.ispweb.nl/
+  rewards: []
+  security_txt: https://security.ispweb.nl/.well-known/security.txt
+  source: https://www.ispweb.nl/contact
+  source_name: ISPWeb contact page
+  comment: The internet provider's response team answers reports within three working days.
+
+- name: Digital Revolution
+  url: https://www.123inkt.nl
+  unit: 123inkt
+  unit_url: https://www.123inkt.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.123inkt.nl/page/responsible_disclosure.html
+  rewards: []
+  security_txt: https://www.123tinta.es/.well-known/security.txt
+  source: https://www.123inkt.nl/page/responsible_disclosure.html
+  source_name: 123inkt disclosure page
+  comment: The Dutch office supplies group behind 123inkt takes reports about its shops by email and offers a PGP key. Reports go to security@123tinta.es.
+
+- name: WP Provider
+  url: https://wpprovider.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://wpprovider.es/.well-known/security.txt
+  source: https://wpprovider.nl/contact/
+  source_name: WP Provider contact page
+  comment: The contact file of the WordPress host gives security@wpprovider.nl.
+
+- name: Catawiki
+  url: https://www.catawiki.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.catawiki.com/en/help/buyer-terms/responsible-disclosure-statement
+  rewards: []
+  security_txt: https://www.catawiki.es/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/7245004S7FHR7YXKEK85
+  source_name: GLEIF LEI record
+  comment: The Amsterdam auction site links a disclosure statement that blocks automated reading. Reports go to security@catawiki.com.
+
+- name: Snappet
+  url: https://snappet.org
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://snappet.org/incl/Reporting-security-issues.pdf
+  rewards: []
+  security_txt: https://snappet.org/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/724500B4V5YF7VDHYC29
+  source_name: GLEIF LEI record
+  comment: The Utrecht maker of school learning software publishes its reporting rules as a PDF. Reports go to cvd@snappet.org.
+
+- name: Logic4
+  url: https://logic4.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://logic4.nl/.well-known/security.txt
+  source: https://www.logic4.nl/contact
+  source_name: Logic4 contact page
+  comment: The contact file of the business software maker in Hengelo gives security@logic4.nl. The file expired on 2025-10-29.
+
+- name: Triple
+  url: https://triple.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://triple.nl/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/7245005AWQF0D9EN7S35
+  source_name: GLEIF LEI record
+  comment: The contact file of the digital agency in Alkmaar gives security@triple.nl. The file expired on 2026-05-10.
+
+- name: Frank Energie
+  url: https://frankenergie.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.frankenergie.nl/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/724500QTBNJON28IE973
+  source_name: GLEIF LEI record
+  comment: The contact file of the Amsterdam energy supplier gives security@frankenergie.nl.

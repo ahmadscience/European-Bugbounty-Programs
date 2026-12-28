@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Lithuania: 11 bug bounties, 8 disclosure policies and 4 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Lithuania: 11 bug bounties, 10 disclosure policies and 4 security contacts, each with a link to its source.
 
-**26 named entries** · 23 active · 2 uncertain · 1 paused
+**28 named entries** · 25 active · 2 uncertain · 1 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (12) · [Disclosure policies](#disclosure-policies) (10) · [Contact only](#contact-only) (4) · [Hall of Fame](#hall-of-fame) (5)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (12) · [Disclosure policies](#disclosure-policies) (12) · [Contact only](#contact-only) (4) · [Hall of Fame](#hall-of-fame) (5)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -42,8 +42,10 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Edukamentas](https://edukamentas.lt)|[Policy](https://edukamentas.lt/saugumas)|-|The policy gives labas@edukamentas.lt and covers the website and mobile apps. The terms identify MB Uncascade in Vilnius.<br>[Edukamentas terms and operator](https://edukamentas.lt/en/tos)|
 |[Litgrid](https://www.litgrid.eu)|[Policy](https://www.litgrid.eu/en/responsible-disclosure-of-vulnerabilities-in-information-systems)|-|The policy gives incidentai@litgrid.eu. The page footer identifies Litgrid AB in Vilnius.|
 |[Oxylabs](https://oxylabs.io)|[Policy](https://oxylabs.io/legal/vulnerability-disclosure-policy)|-|The policy pauses the full-scope programme and asks researchers to report only critical issues to security@oxylabs.io.<br>[Oxylabs general conditions and operator](https://oxylabs.io/legal/oxylabs-general-conditions)|
+|[RasterSec](https://www.rastersec.com)|[Policy](https://www.rastersec.com/policy/disclosure)|-|The security company's policy covers its own products and its research. Contact is cve-coordination@rastersec.com.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/RasterSec)|
 |[RelyShield](https://relyshield.com)|[Policy](https://relyshield.com/vulnerability-disclosure/)<br>[security.txt](https://relyshield.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span> <span title="Swag">👕</span>|The Klaipėda company offers a public Hall of Fame and possible branded goods. No paid bug bounty is offered.<br>[Relyshield legal notice](https://relyshield.com/lt/impressum/)|
 |[SEB bankas](https://www.seb.lt)|[Policy](https://www.seb.lt/en/vulnerability-reporting)|-|AB SEB bankas in Vilnius accepts vulnerability reports at vulnerability.reporting@seb.lt. No financial reward is offered.<br>[SEB bankas contacts](https://www.seb.lt/en/contacts)|
+|[Teltonika Networks](https://teltonika-networks.com)|[Policy](https://teltonika-networks.com/support/security-center)|-|The router maker takes product reports through the form on its security center.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/tlt_net)|
 |[Teltonika Telematics](https://www.teltonika-gps.com)|[Policy](https://www.teltonika-gps.com/support/cybersecurity-center)|-|The cybersecurity centre gives telematics.security@teltonika.lt for product reports. The contacts page places UAB Teltonika Telematics in Vilnius.<br>[Teltonika Telematics contacts](https://www.teltonika-gps.com/about-us/contacts)|
 |[Klaipėda State Seaport Authority](https://portofklaipeda.lt) <span title="Uncertain status">⚠️</span>|[Policy](https://portofklaipeda.lt/pranesti-apie-spraga/)|-|The port's indexed first-party policy includes a reporting form. Direct automated requests returned HTTP 403.|
 |[National Cyber Security Centre Lithuania](https://www.nksc.lt) <span title="Uncertain status">⚠️</span>|[Policy](https://www.nksc.lt/pranesti-spraga.html)|-|The primary source was readable through web search, but the direct automated check was blocked.|

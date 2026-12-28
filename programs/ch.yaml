@@ -1515,3 +1515,53 @@
   source: https://visiongroup.io/responsible-disclosure/
   source_name: Vision Group policy
   comment: The policy of the Dietlikon holding covers its subsidiaries too. It usually offers no reward. Reports go to security@visiongroup.io.
+
+- name: Hitachi
+  url: https://www.hitachi.com
+  unit: Hitachi Energy
+  unit_url: https://www.hitachienergy.com
+  platform: none
+  visibility: public
+  type: vdp
+  status: unknown
+  program_url: https://publisher.hitachienergy.com/preview?DocumentID=9AKK107991A7713&LanguageCode=en&DocumentPartId=&Action=Launch
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/Hitachi_Energy
+  source_name: CVE partner record
+  comment: Product reports go to cybersecurity@hitachienergy.com. The policy document needs a script to open, so its text was not read. The company is based in Zurich.
+
+- name: KNIME
+  url: https://www.knime.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.knime.com/security/policy
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/KNIME
+  source_name: CVE partner record
+  comment: The analytics software maker takes reports at security@knime.com and aims to confirm them within one business day.
+
+- name: Ergon Informatik
+  url: https://www.ergon.ch
+  unit: Airlock
+  unit_url: https://www.airlock.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.airlock.com/security-advisories
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/Airlock
+  source_name: CVE partner record
+  comment: Reports about Airlock products go to security@airlock.com. The team aims to confirm them within five business days.
+
+- name: Glencore
+  url: https://glencore.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.glencore.com/service/report-vulnerability
+  rewards: []
+  security_txt: https://www.glencore.com/.well-known/security.txt
+  source: https://www.glencore.com/service/report-vulnerability
+  source_name: Glencore report page
+  comment: The mining and trading group in Baar runs a disclosure program with a report form.

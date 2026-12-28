@@ -1122,3 +1122,38 @@
   source: https://kommunion.no/
   source_name: Kommunion website
   comment: The contact file of the software company in Askim gives security@kommunion.no.
+
+- name: HISP Centre at the University of Oslo
+  url: https://dhis2.org
+  unit: DHIS2
+  unit_url: https://dhis2.org
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://dhis2.org/security/vulnerability-policy/
+  rewards: [hall-of-fame]
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/DHIS2
+  source_name: CVE partner record
+  comment: Reports about the DHIS2 health data platform go to security@dhis2.org. It pays no money and lists reporters in a hall of fame.
+
+- name: Zenitel
+  url: https://zenitel.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://zenitel.com/security/vulnerability-disclosure
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/Zenitel
+  source_name: CVE partner record
+  comment: The intercom maker takes product reports at security@zenitel.com and aims to confirm them within two business days.
+
+- name: WAYSCloud
+  url: https://wayscloud.net
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://wayscloud.eu/.well-known/security.txt
+  source: https://wayscloud.eu/security/
+  source_name: WAYSCloud security page
+  comment: The contact file of the Norwegian cloud platform gives security@wayscloud.net.

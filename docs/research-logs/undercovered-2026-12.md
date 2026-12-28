@@ -821,3 +821,42 @@ Pages at common policy addresses were read on the same domains.
 - Already expired: Imobox, PODUSHKA, Credipass, Raiffeisen Information Service, Rivne Regional Energy Supply Company and the Ukrainian Deposit Guarantee Fund.
 
 **Link check.** On 2026-12-28 a full check of 7,765 URLs, run before the last batches were added, returned 7,387 ok, 363 blocked and 15 dead. The dead ones were GOVCERT.LU (expired certificate), Ticked, Verify.ge, NXP, the S-Pankki file, PODUSHKA and Andele Mandele, and the last two are fixed. The URLs added after that were checked separately: none returned 404, and about 35 block automated reading.
+
+## Host-inventory pass · Spain, Czechia and Slovakia · 2026-12-28
+
+**Method.** Same as the earlier host-inventory passes. 633,538 domains were asked for a contact file. Domains came from the December Common Crawl index and the top-site lists. Slovakia was asked in full. For Czechia and Spain the pass asked 250,000 domains each, starting with top sites, pages whose address looks like a policy, and public bodies, then the most captured others. Czechia has about 370,000 domains in the index and Spain about 334,000. The rest have not been asked.
+
+| Country domain | Domains asked | Contact files found | Refused (403) | TLS, connection or timeout failures |
+|---|---|---|---|---|
+| .sk | 133,538 | 6,435 | 9,378 | 14,643 |
+| .cz | 250,000 | 23,594 | 31,014 | 17,698 |
+| .es | 250,000 | 2,299 | 9,428 | 23,949 |
+
+Most contact files belong to site builders, hosts and shop platforms and were set aside. The rest were matched to an operator through the Czech business register, the legal entity register or the site's own legal page.
+
+**New source: the CVE partner list.** Every [CVE numbering authority](https://www.cve.org/PartnerInformation/ListofPartners) must publish a disclosure policy, and the list gives its country. Of 586 partners, 165 are European and about 105 were not in the directory. Each policy page was opened and 67 organizations were added, plus Secomea and IDBS after a second look. Repeat this comparison every few months, because partners join often.
+
+**What was added.** 293 entries: Czechia 115, Germany 41, Spain 38, Slovakia 36, the Netherlands 11, France 9, Denmark 7, the United Kingdom 5, Poland 5, Switzerland 4, Austria 4, Sweden 3, Norway 3, Italy 2, Lithuania 2, Türkiye 2, and one each for Finland, Ireland, Portugal, Belgium, Latvia and Romania.
+
+**Rejected**
+
+- Partners that only report flaws in other companies' products: SCHUTZWERK, OpenSource Security, SEC Consult, Toreon, HackRTU, VulNow, Grayback, Secur0, Security4Media and AppCheck.
+- Head office outside Europe: Snyk, Neo4j, WPScan, Snow Software and Play Digital Signage. Qoria Spain uses the policy of its Australian parent.
+- Agency or vendor mailboxes on customer sites: WPJ, BlueGhost and web-revolution customers in Czechia, and the plugin form of one Basque agency on about ten Spanish sites.
+- Sole traders and private individuals, who are not listed by name.
+- A general mailbox with no reporting section: several Czech and Spanish shops.
+
+**Leads left for later**
+
+- Partner policy page blocked or empty here: VulDB, SBA Research, upKeeper, OMICRON, Alias Robotics, DFINITY, systemd, Bareos, Collabora, NATO NCSC, CODRA, SafeSource Lab, Bull, Circutor, TR-CERT, Ribose, S21sec and Fsas Technologies.
+- Contact file seen, but the operator page is blocked or does not say where it is based: idealo, Helloprint, Betway Spain, tombola, Yoopies, Wamiz, Superstruct, RealAdvisor, Lucca, Albastar, Alexphone, Litmind, Cool Tabs, MapUs, Pleh, Dredes and Zinn Digital.
+- Czech and Slovak files whose operator was not located: Dimenso of the TTC group, IDEA Systems, e-gaming, 1url.cz, Regino, Brand Force, Dexa, Elnec and portalvs.sk.
+- QuantumChat in Barcelona province has a security page and a support mailbox, but its reporting section was not read.
+- SNYFT and Unlock Security answer GitHub's link checker with an error on some runs and open normally elsewhere. Do not remove them on one failed run.
+
+**Recheck soon**
+
+- Files that end on 2026-12-31: ComAp, STREICHER, DIGINEX Technology and SNYFT. Nux and LamaPoll follow on 2027-01-01, and Gomibo on the same day.
+- Already expired: Písek Hospital, Rotom, RedSión, AI-Squads, easyname, FaceUp, Logic4, Triple and Ontinet.
+
+**Link check.** On 2026-12-28 a full check of 8,826 URLs, run before the last Spanish batch was added, returned 8,227 ok, 585 blocked and 14 dead. Nine of the dead ones are older entries: GOVCERT.LU (expired certificate), Verify.ge and the Canton of Jura. The other five, SNYFT and Unlock Security, fail only on some runs and open normally from elsewhere. The URLs added after that were opened separately and none returned 404.

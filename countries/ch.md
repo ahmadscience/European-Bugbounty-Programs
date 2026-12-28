@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Switzerland: 35 bug bounties, 83 disclosure policies and 26 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Switzerland: 35 bug bounties, 86 disclosure policies and 26 security contacts, each with a link to its source.
 
-**153 named entries** · 144 active · 7 uncertain · 2 paused
+**157 named entries** · 147 active · 8 uncertain · 2 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (37) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (85) · [Contact only](#contact-only) (30) · [Hall of Fame](#hall-of-fame) (4)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (37) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (89) · [Contact only](#contact-only) (30) · [Hall of Fame](#hall-of-fame) (4)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -97,10 +97,12 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[EKT Energie Thurgau](https://www.ekt.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/7c6f9d41-44eb-4fdb-a046-dd742cfb661c)<br>[security.txt](https://www.ekt.ch/.well-known/security.txt)|-|Launched May 2024|
 |[Energie Wasser Bern](https://www.ewb.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/60614891-2c06-4dca-9aa5-b2309136b8ac)<br>[security.txt](https://www.ewb.ch/.well-known/security.txt)|-|Launched Feb 2026|
 |[Energy Web](https://energyweb.org)|[Policy](https://energyweb.org/security/)<br>[security.txt](https://energyweb.org/.well-known/security.txt)|-|The contact file gives security@energyweb.org and expires on 2027-10-08. The page asks for reproduction steps and promises to review every report. Energy Web AG is based in Zug.<br>[Energy Web privacy policy](https://energyweb.org/privacy/)|
+|[Ergon Informatik](https://www.ergon.ch) - [Airlock](https://www.airlock.com)|[Policy](https://www.airlock.com/security-advisories)|-|Reports about Airlock products go to security@airlock.com. The team aims to confirm them within five business days.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/Airlock)|
 |[ETH Zurich](https://ethz.ch)|[Policy](https://www.ethz.ch/content/dam/ethz/associates/services/Service/IT-Services/files/documents/eth-disclosure-policy-en.pdf)<br>[security.txt](https://ethz.ch/.well-known/security.txt)|-|-|
 |[FHNW University of Applied Sciences and Arts Northwestern Switzerland](https://www.fhnw.ch)|[Policy](https://app.gobugfree.com/public/engagements/fhnw-org/fhnw-vdp)|-|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[fortControl](https://www.fortcontrol.ch)|[Policy](https://app.gobugfree.com/public/engagements/fortit-org/fortcontrol-vdp)|-|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[gibb Berufsfachschule Bern](https://www.gibb.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/62a21a99-6a44-4569-bbc7-dea6cfa9e3e0)<br>[security.txt](https://www.gibb.ch/.well-known/security.txt)|-|Launched May 2025|
+|[Glencore](https://glencore.com)|[Policy](https://www.glencore.com/service/report-vulnerability)<br>[security.txt](https://www.glencore.com/.well-known/security.txt)|-|The mining and trading group in Baar runs a disclosure program with a report form.|
 |[Gmelius](https://gmelius.com)|[HackerOne](https://hackerone.com/gmelius)|-|-|
 |[GObugfree](https://gobugfree.com)|[Policy](https://app.gobugfree.com/public/engagements/gobugfree-org/gobugfree-vdp)<br>[security.txt](https://gobugfree.com/.well-known/security.txt)|-|The platform's own VDP.|
 |[Gösgen-Däniken Nuclear Power Plant](https://www.kkg.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/3b8277b1-4b39-41ad-b7d8-74c6a5ec78cf)|-|Launched Apr 2025|
@@ -108,6 +110,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Hypotheke.ch](https://www.hypotheke.ch)|[Policy](https://app.gobugfree.com/public/engagements/hypotheke/hypotheke-ch-vdp)<br>[security.txt](https://www.hypotheke.ch/.well-known/security.txt)|-|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[Infomaniak](https://www.infomaniak.com)|[Policy](https://infomaniak.vulnerability-disclosure.com)|-|-|
 |[Jungfrau Railways](https://www.jungfrau.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/cc9f13b5-5568-4cc6-8f83-6ca747751b1a)<br>[security.txt](https://www.jungfrau.ch/.well-known/security.txt)|-|Launched Mar 2025|
+|[KNIME](https://www.knime.com)|[Policy](https://www.knime.com/security/policy)|-|The analytics software maker takes reports at security@knime.com and aims to confirm them within one business day.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/KNIME)|
 |[KPT](https://www.kpt.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/291c747e-d690-45bd-9aa3-54990d75e265)<br>[security.txt](https://www.kpt.ch/.well-known/security.txt)|-|Launched Feb 2024|
 |[Kudelski Group](https://www.kudelski.com)|[Policy](https://vdp.kudelski.com)<br>[security.txt](https://www.kudelski.com/.well-known/security.txt)|-|-|
 |[Kudelski Group](https://www.kudelski.com) - [Nagra](https://www.nagra.com)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/13237a73-75c3-49a9-ab0d-26655f0fcf31)<br>[security.txt](https://www.nagra.com/.well-known/security.txt)|-|Launched Oct 2025|
@@ -153,6 +156,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[ylah](https://ylah.ch)|[Policy](https://app.gobugfree.com/public/engagements/ylah/ylah-vdp)<br>[security.txt](https://static.ylah.ch/.well-known/security.txt)|-|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[Zitadel](https://zitadel.com)|[Policy](https://zitadel.com/vulnerability)<br>[security.txt](https://zitadel.com/.well-known/security.txt)|-|The identity software company is based in St. Gallen.<br>[Zitadel terms of service](https://zitadel.com/legal/terms-of-service)|
 |[Zurich Insurance](https://www.zurich.com)|[HackerOne](https://hackerone.com/zurich-insurance)|-|-|
+|[Hitachi](https://www.hitachi.com) - [Hitachi Energy](https://www.hitachienergy.com) <span title="Uncertain status">⚠️</span>|[Policy](https://publisher.hitachienergy.com/preview?DocumentID=9AKK107991A7713&LanguageCode=en&DocumentPartId=&Action=Launch)|-|Product reports go to cybersecurity@hitachienergy.com. The policy document needs a script to open, so its text was not read. The company is based in Zurich.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/Hitachi_Energy)|
 |[Roche](https://www.roche.com) <span title="Uncertain status">⚠️</span>|HackerOne|-|security.txt points to a HackerOne policy, but the programme is not in the public HackerOne directory and the file has no Expires.<br>[security.txt](https://www.roche.com/.well-known/security.txt)|
 |[University of Basel](https://www.unibas.ch) <span title="Paused">⏸️</span>|[Intigriti](https://www.intigriti.com/programs/universityofbasel/universityofbaselvdp/detail)|-|Intigriti showed the program as suspended on 2026-12-27.|
 

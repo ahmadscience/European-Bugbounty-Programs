@@ -474,3 +474,58 @@
   source: https://www.sonel.pl/en/contact/
   source_name: Sonel contact page
   comment: The contact file of the electrical test equipment maker in Świdnica gives security@sonel.pl.
+
+- name: AtomStore
+  url: https://atomstore.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.atomstore.pl/.well-known/security.txt
+  source: https://atomstore.pl/kontakt/
+  source_name: AtomStore contact page
+  comment: The contact file of the Kraków online shop platform gives security@atomstore.pl.
+
+- name: RED TEAM
+  url: https://redteam.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://redteam.pl/.well-known/security.txt
+  source: https://redteam.pl/
+  source_name: RED TEAM website
+  comment: The contact file of the Warsaw security company and response team gives cert@redteam.pl.
+
+- name: RTFS
+  url: https://rtfs.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://rtfs.pl/.well-known/security.txt
+  source: https://rtfs.pl/
+  source_name: RTFS website
+  comment: The contact file of the Katowice security operations company gives soc@rtfs.pl.
+
+- name: Satel
+  url: https://www.satel.pl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://cra.satel.pl/cvd-policy.html
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/Satel
+  source_name: CVE partner record
+  comment: The alarm system maker's policy covers its hardware, software and online services. Reports go to psirt@satel.pl or through its form.
+
+- name: LITEX SERVICE
+  url: https://litexservice.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://litexservice.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000150851?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The contact file of the IT services company gives security@litexservice.pl. The company is registered in Ostrów Wielkopolski.

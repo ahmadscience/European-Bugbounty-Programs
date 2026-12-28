@@ -513,3 +513,1366 @@
   source: https://www.railsformers.com/
   source_name: Railsformers website
   comment: The policy of the Ostrava software company also covers Reservatic, Hedurio and Sucto. Reports go to security@railsformers.com.
+
+- name: NETservis
+  url: https://www.netservis.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://netservis.cz/.well-known/security.txt
+  source: https://www.netservis.cz/
+  source_name: NETservis website
+  comment: The contact file of the Prague web agency gives security@netservis.cz and has no expiry date.
+
+- name: Nux
+  url: https://nux.cz
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.nux.cz/csirt/
+  rewards: []
+  security_txt: https://nux.cz/.well-known/security.txt
+  source: https://nux.cz/
+  source_name: Nux website
+  comment: The contact file of the Prague web development company gives security@nux.cz and expires on 2027-01-01.
+
+- name: SiteOne
+  url: https://www.siteone.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.siteone.cz/.well-known/security.txt
+  source: https://www.siteone.cz/kontakt
+  source_name: SiteOne contact page
+  comment: The contact file of the Prague web agency gives security@siteone.cz and has no expiry date.
+
+- name: OKsystem
+  url: https://www.oksystem.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.oksystem.com/en/security-policy
+  rewards: []
+  security_txt: https://oksystem.com/.well-known/security.txt
+  source: https://www.oksystem.com/en/security-policy
+  source_name: OKsystem policy page
+  comment: The policy of the Prague software company explains how to report a vulnerability. Its contact file gives security@oksystem.cz.
+
+- name: ineShop
+  url: https://www.ineshop.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ineshop.cz/security.txt
+  source: https://www.ineshop.cz/
+  source_name: ineShop website
+  comment: The contact file of the online shop maker in Litvínov gives security@ineshop.cz and has no expiry date.
+
+- name: MeDitorial
+  url: https://www.meditorial.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.meditorial.cz/security.txt
+  source: https://www.meditorial.cz/kontakt
+  source_name: MeDitorial contact page
+  comment: The contact file of the Prague health media company gives security@meditorial.cz.
+
+- name: Redbit
+  url: https://www.redbit.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.redbit.cz/.well-known/security.txt
+  source: https://www.redbit.cz/kontakt
+  source_name: Redbit contact page
+  comment: The contact file of the web agency in Kolín gives security@redbit.cz and has no expiry date.
+
+- name: Pixman
+  url: https://pixman.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.pixman.cz/security.txt
+  source: https://pixman.cz/kontakt
+  source_name: Pixman contact page
+  comment: The contact file of the Prague web agency gives bezpecnost@pixman.cz and has no expiry date.
+
+- name: NAM system
+  url: https://helplivi.cz
+  unit: HelpLivi
+  unit_url: https://helplivi.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://helplivi.cz/.well-known/security.txt
+  source: https://helplivi.cz/
+  source_name: HelpLivi website
+  comment: The contact file of the care alarm service from the Havířov security technology company gives security@helplivi.cz.
+
+- name: NAM system
+  url: https://www.onisystem.cz
+  unit: ONI system
+  unit_url: https://www.onisystem.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.onisystem.cz/.well-known/security.txt
+  source: https://www.onisystem.cz/
+  source_name: ONI system website
+  comment: The contact file of the vehicle tracking service from the Havířov security technology company gives security@onisystem.cz.
+
+- name: NAM system
+  url: https://1box.cz
+  unit: 1Box
+  unit_url: https://1box.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://1box.cz/.well-known/security.txt
+  source: https://1box.cz/
+  source_name: 1Box website
+  comment: The contact file of the building security service from the Havířov security technology company gives security@1box.cz.
+
+- name: LaFlora
+  url: https://laflora.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://laflora.com/.well-known/security.txt
+  source: https://laflora.com/
+  source_name: LaFlora website
+  comment: The contact file of the Prague online shop gives security@laflora.com.
+
+- name: just4web.cz
+  url: https://www.just4web.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.just4web.cz/.well-known/security.txt
+  source: https://www.just4web.cz/kontakty/
+  source_name: just4web contact page
+  comment: The contact file of the web agency in Havlíčkův Brod gives security@just4web.cz and has no expiry date.
+
+- name: Home Credit
+  url: https://www.homecredit.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://homecredit.cz/.well-known/security.txt
+  source: https://www.homecredit.cz/kontakt
+  source_name: Home Credit contact page
+  comment: The contact file of the Czech consumer lender gives itsecurity@homecredit.cz and has no expiry date.
+
+- name: DIGIVO Labs
+  url: https://muj-horoskop.cz
+  unit: Můj horoskop
+  unit_url: https://muj-horoskop.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://muj-horoskop.cz/.well-known/security.txt
+  source: https://muj-horoskop.cz/
+  source_name: Můj horoskop website
+  comment: The contact file of the Prague company's horoscope site gives security@muj-horoskop.cz.
+
+- name: Klik.cz a ePojisteni.cz
+  url: https://www.srovnejto.cz
+  unit: Srovnejto
+  unit_url: https://www.srovnejto.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.srovnejto.cz/security.txt
+  source: https://www.srovnejto.cz/kontakt/
+  source_name: Srovnejto contact page
+  comment: The contact file of the Prague price comparison service gives security@srovnejto.cz.
+
+- name: Wren Security
+  url: https://wrensecurity.org
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://wrensecurity.org/community/disclosure.html
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/WrenSecurity
+  source_name: CVE partner record
+  comment: The open source identity software community takes reports at disclosure@wrensecurity.org.
+
+- name: Canon
+  url: https://global.canon
+  unit: 2N
+  unit_url: https://www.2n.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.2n.com/en-GB/about-2n/cybersecurity/vulnerability-management
+  rewards: [hall-of-fame]
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/2N
+  source_name: CVE partner record
+  comment: The intercom maker takes product reports through its form and may name reporters in its hall of fame.
+
+- name: Acrobits
+  url: https://acrobits.net
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://acrobits.net/security
+  rewards: []
+  security_txt: https://acrobits.net/.well-known/security.txt
+  source: https://acrobits.net/security
+  source_name: Acrobits security page
+  comment: The softphone maker explains how to report a flaw in its products and confirms receipt within two business days. Reports go to security@acrobits.net.
+
+- name: Aibility
+  url: https://aibility.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://aibility.org/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/10684395
+  source_name: ARES business register record
+  comment: The contact file of the AI training company gives security@aibility.org. The company is registered in Brno.
+
+- name: Up Česká republika
+  url: https://aktivnimesto.cz
+  unit: Aktivní město
+  unit_url: https://aktivnimesto.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://aktivnimesto.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/62913671
+  source_name: ARES business register record
+  comment: The contact file of the Aktivní město app gives domain-security@upcz.cz. The company is registered in Prague.
+
+- name: TALKEY
+  url: https://aloo.cz
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://aloo.cz/hlaseni-zranitelnosti/
+  rewards: []
+  security_txt: https://aloo.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/09101942
+  source_name: ARES business register record
+  comment: The maker of the encrypted messenger aloo takes reports about its apps and servers. It pays no rewards yet. Reports go to security@talkey.com. The company is registered in Ostrava.
+
+- name: Alvarez
+  url: https://alvarez.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.alvarez.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/27502066
+  source_name: ARES business register record
+  comment: The contact file of the travel agency gives security@alvarez.cz. The company is registered in Hradec Králové.
+
+- name: Air Navigation Services of the Czech Republic
+  url: https://ans.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ans.cz/.well-known/security.txt
+  source: https://www.ans.cz/
+  source_name: Company website
+  comment: The contact file of the state air traffic control company gives cybersec@ans.cz and has no expiry date.
+
+- name: ApS Brno
+  url: https://aps-brno.cz
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.aps-brno.cz/responsible-disclosure
+  rewards: []
+  security_txt: https://aps-brno.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/00543535
+  source_name: ARES business register record
+  comment: The company publishes a disclosure policy in Czech and English. Reports go to security@aps-brno.cz. The company is registered in Brno.
+
+- name: Business Academy Network
+  url: https://banl.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.banl.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/24697630
+  source_name: ARES business register record
+  comment: The contact file of the training company gives security@banl.cz. The company is registered in Prague.
+
+- name: BONNEL TECHNOLOGIE
+  url: https://bonnel.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.bonnel.eu/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/18230407
+  source_name: ARES business register record
+  comment: The contact file of the technology company gives security@bonnel.cz. The company is registered in Cheb.
+
+- name: Cestolino
+  url: https://cestolino.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.cestolino.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/03131513
+  source_name: ARES business register record
+  comment: The contact file of the holiday search site gives security@cestolino.cz and has no expiry date. The company is registered in Prague.
+
+- name: ComAp
+  url: https://comap-control.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.comap-control.com/.well-known/security.txt
+  source: https://www.comap-control.com/
+  source_name: ComAp website
+  comment: The contact file of the maker of generator controllers in Prague gives security@comap-control.com. The file expires on 2026-12-31.
+
+- name: Alledra.cz
+  url: https://comunea.cz
+  unit: Comunea
+  unit_url: https://comunea.cz
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://comunea.cz/security/policy/
+  rewards: []
+  security_txt: https://comunea.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/06179665
+  source_name: ARES business register record
+  comment: The course and community platform publishes how to report a vulnerability and what it promises in return. Reports go to security@comunea.cz. The company is registered in Moravany.
+
+- name: Cryptomania
+  url: https://cryptomania.cz
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.cryptomania.cz/.well-known/security-policy.txt
+  rewards: []
+  security_txt: https://www.cryptomania.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/29248370
+  source_name: ARES business register record
+  comment: The puzzle game maker asks for direct reports. It offers no bounty or public thanks. Reports go to it@cryptomania.cz. The company is registered in Brno.
+
+- name: KBC Group
+  url: https://www.kbc.com
+  unit: ČSOB Hypoteční banka
+  unit_url: https://www.csobhypotecni.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.csobhypotecni.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/13584324
+  source_name: ARES business register record
+  comment: The contact file of the Czech mortgage bank gives websecurity@csobhypotecni.cz and has no expiry date. The company is registered in Prague.
+
+- name: KBC Group
+  url: https://www.kbc.com
+  unit: ČSOB Pojišťovna
+  unit_url: https://www.csobpoj.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://csobpoj.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/45534306
+  source_name: ARES business register record
+  comment: The contact file of the Czech insurer gives websecurity@csobpoj.cz and has no expiry date. The company is registered in Pardubice.
+
+- name: KBC Group
+  url: https://www.kbc.com
+  unit: ČSOB Stavební spořitelna
+  unit_url: https://www.csobstavebni.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.csobstavebni.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/49241397
+  source_name: ARES business register record
+  comment: The contact file of the Czech building savings bank gives websecurity@csobstavebni.cz and has no expiry date. The company is registered in Prague.
+
+- name: EOS Digital
+  url: https://eos.cz
+  unit: EOS
+  unit_url: https://www.eos.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.eos.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/05110645
+  source_name: ARES business register record
+  comment: The contact file of the sports club management platform gives security@eosclub.zone and has no expiry date. The company is registered in Ústí nad Orlicí.
+
+- name: Virtual Market
+  url: https://etyka.cz
+  unit: Etyka
+  unit_url: https://etyka.cz
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://etyka.cz/bezpecnostni-politika
+  rewards: []
+  security_txt: https://etyka.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/27723909
+  source_name: ARES business register record
+  comment: The software company invites reports about its site, projects and infrastructure. Reports go to security@etyka.cz. The company is registered in Brno.
+
+- name: Formula Student Czech Republic
+  url: https://fsczech.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://fsczech.cz/.well-known/security.txt
+  source: https://fsczech.cz/
+  source_name: Competition website
+  comment: The contact file of the student racing competition gives security@fsczech.cz.
+
+- name: GARNI technology
+  url: https://garni-meteo.cz
+  unit: Garni-meteo
+  unit_url: https://www.garni-meteo.cz
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.garni-meteo.cz/security-policy
+  rewards: []
+  security_txt: https://www.garni-meteo.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/06339115
+  source_name: ARES business register record
+  comment: The weather station maker confirms reports within 24 hours and thanks the reporter after a fix. Reports go to security@garni-meteo.cz. The company is registered in Ostrava.
+
+- name: GEOLINE
+  url: https://groma.cz
+  unit: Groma
+  unit_url: https://www.groma.cz
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.groma.cz/security
+  rewards: []
+  security_txt: https://groma.cz/.well-known/security.txt
+  source: https://www.groma.cz/
+  source_name: Groma website
+  comment: The maker of the Groma surveying software takes reports about the program and its related services. It is based in Prague. Reports go to security@groma.cz.
+
+- name: ICT union
+  url: https://ictunion.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ictunion.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/11657502
+  source_name: ARES business register record
+  comment: The contact file of the trade union for IT workers gives security@ictunion.cz. It is registered in Prague.
+
+- name: innogy Energie
+  url: https://innogy.cz
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://innogy.cz/nahlaseni-zranitelnosti/
+  rewards: []
+  security_txt: https://innogy.cz/.well-known/security.txt
+  source: https://innogy.cz/
+  source_name: innogy website
+  comment: The Czech gas and electricity supplier explains how to report a vulnerability and offers a PGP key. Reports go to vulnerability@innogy.cz.
+
+- name: Internet 1 CZ
+  url: https://internet1.cz
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://internet1.cz/security
+  rewards: []
+  security_txt: https://internet1.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/26473003
+  source_name: ARES business register record
+  comment: The software and hosting company confirms reports within two working days and credits reporters who want it. Reports go to security@internet1.cz. The company is registered in Prague.
+
+- name: KASA FIK
+  url: https://kasafik.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.kasafik.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/04286324
+  source_name: ARES business register record
+  comment: The contact file of the cash register software company gives security@kasafik.cz. The company is registered in Brno.
+
+- name: Kománkův mlýn
+  url: https://komankuvmlyn.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://komankuvmlyn.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/09287507
+  source_name: ARES business register record
+  comment: The contact file of the wedding and event venue in southern Moravia gives security@komankuvmlyn.cz. The company is registered in Javorník.
+
+- name: Karlovy Vary Region
+  url: https://kr-karlovarsky.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.kr-karlovarsky.cz/.well-known/security.txt
+  source: https://www.kr-karlovarsky.cz/
+  source_name: Region website
+  comment: The contact file of the regional authority in Karlovy Vary gives security@kr-karlovarsky.cz and has no expiry date.
+
+- name: ASIANA
+  url: https://letuska.cz
+  unit: Letuška.cz
+  unit_url: https://www.letuska.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.letuska.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/49704362
+  source_name: ARES business register record
+  comment: The contact file of the flight ticket seller Letuška.cz gives security@asiana.cz. The company is registered in Prague.
+
+- name: MyDreams innovations
+  url: https://mydreams.cz
+  unit: MyDreams
+  unit_url: https://www.mydreams.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.mydreams.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/02543524
+  source_name: ARES business register record
+  comment: The contact file of the server hosting company gives security@mydreams.cz. The company is registered in Hýskov.
+
+- name: NAM system
+  url: https://nam.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://nam.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/25862731
+  source_name: ARES business register record
+  comment: The contact file of the monitoring technology company gives security@nam.cz. The company is registered in Havířov.
+
+- name: NAM system
+  url: https://odpadyefektivne.cz
+  unit: Odpady efektivně
+  unit_url: https://odpadyefektivne.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://odpadyefektivne.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/25862731
+  source_name: ARES business register record
+  comment: The contact file of the waste collection records service gives security@odpadyefektivne.cz. The company is registered in Havířov.
+
+- name: NASTARTUJTO
+  url: https://nastartujto.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://startitup.io/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/08857431
+  source_name: ARES business register record
+  comment: The contact file of the AI consulting company gives security@startitup.io. The company is registered in Prague.
+
+- name: National Pedagogical Institute
+  url: https://npi.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.npi.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/45768455
+  source_name: ARES business register record
+  comment: The contact file of the state teacher training institute gives security@npi.cz. It is registered in Prague.
+
+- name: OSA
+  url: https://osa.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.osa.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/63839997
+  source_name: ARES business register record
+  comment: The contact file of the music authors' rights society gives security@osa.cz and has no expiry date. It is registered in Prague.
+
+- name: PAMICO CZECH
+  url: https://pamico.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://pamico.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/27488098
+  source_name: ARES business register record
+  comment: The contact file of the regional internet provider gives security@pamico.cz. The company is registered in Turnov.
+
+- name: Plantyst
+  url: https://plantyst.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://plantyst.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/01927850
+  source_name: ARES business register record
+  comment: The contact file of the production data software company gives security@plantyst.com. The company is registered in Kolín.
+
+- name: Reknihy
+  url: https://reknihy.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://reknihy.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/09336273
+  source_name: ARES business register record
+  comment: The contact file of the second-hand book marketplace gives security@reknihy.cz. The company is registered in Prague.
+
+- name: ShinyLabs
+  url: https://shyni.cz
+  unit: Shyni
+  unit_url: https://shyni.cz
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://shyni.cz/security
+  rewards: []
+  security_txt: https://shyni.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/29627753
+  source_name: ARES business register record
+  comment: The security page of the booking service takes reports and answers within five working days. Reports go to security@shyni.cz. The company is registered in Brno.
+
+- name: SUITU websites
+  url: https://suitu.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://suitu.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/01976311
+  source_name: ARES business register record
+  comment: The contact file of the web agency gives security@suitu.cz. The company is registered in Prague.
+
+- name: SvetHostingu.cz
+  url: https://svethostingu.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.svethostingu.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/23591102
+  source_name: ARES business register record
+  comment: The contact file of the web hosting company gives csirt@svethostingu.cz and has no expiry date. The company is registered in Ostrava.
+
+- name: Hubert Burda Media
+  url: https://www.burda.com
+  unit: Toprecepty.cz
+  unit_url: https://www.toprecepty.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.toprecepty.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/15273598
+  source_name: ARES business register record
+  comment: The contact file of the Czech recipe site gives security@toprecepty.cz and has no expiry date. The company is registered in Prague.
+
+- name: TOTAL SERVICE
+  url: https://totalservice.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.totalservice.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/25618067
+  source_name: ARES business register record
+  comment: The contact file of the IT services company gives csirt@totalservice.cz and has no expiry date. The company is registered in Prague.
+
+- name: Ušetřeno.cz
+  url: https://usetreno.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.usetreno.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/24684295
+  source_name: ARES business register record
+  comment: The contact file of the price comparison site gives security@usetreno.cz and has no expiry date. The company is registered in Prague.
+
+- name: Vsetín Hospital
+  url: https://nemocnice-vs.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://nemocnice-vs.cz/.well-known/security.txt
+  source: https://nemocnice-vs.cz/
+  source_name: Hospital website
+  comment: The contact file of the hospital owned by the Zlín Region gives security@nemocnice-vs.cz.
+
+- name: Wikimedia Czech Republic
+  url: https://wikimedia.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.wikimedia.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/22680560
+  source_name: ARES business register record
+  comment: The contact file of the Czech Wikimedia association gives security@wikimedia.cz and has no expiry date. It is registered in Prague.
+
+- name: Web4U
+  url: https://web4u.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://web4u.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/17311501
+  source_name: ARES business register record
+  comment: The contact file of the web hosting company gives csirt@web4u.cz. The company is registered in Prague.
+
+- name: TREMI
+  url: https://tremi.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://tremi.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/60279214
+  source_name: ARES business register record
+  comment: The contact file of the Czech IT company gives security@tremi.cz and has no expiry date. The company is registered in Liberec.
+
+- name: Prague Stock Exchange
+  url: https://pse.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://pse.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/47115629
+  source_name: ARES business register record
+  comment: The contact file of the stock exchange gives cert@pse.cz and has no expiry date. It is registered in Prague.
+
+- name: Laboratory Imaging
+  url: https://lim.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://lim.cz/.well-known/security.txt
+  source: https://lim.cz/
+  source_name: Laboratory Imaging website
+  comment: The contact file of the microscope software company gives security@lim.cz.
+
+- name: GRIFART
+  url: https://grifart.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://grifart.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/25501186
+  source_name: ARES business register record
+  comment: The contact file of the software company gives security@grifart.cz and has no expiry date. The company is registered in Brno.
+
+- name: HARDWARIO
+  url: https://hardwario.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.hardwario.com/security/
+  rewards: []
+  security_txt: https://www.hardwario.com/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/04998511
+  source_name: ARES business register record
+  comment: The industrial sensor maker publishes a disclosure policy. Reports go to security@hardwario.com. The company is registered in Liberec.
+
+- name: Excello
+  url: https://excello.cz
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.excello.cz/vulnerability-disclosure-policy.txt
+  rewards: []
+  security_txt: https://www.excello.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/27444899
+  source_name: ARES business register record
+  comment: The email security company publishes its disclosure policy as a text file. Reports go to security@excello.cz. The company is registered in Prague.
+
+- name: AIKEN
+  url: https://aiken.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.aiken.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/24698440
+  source_name: ARES business register record
+  comment: The contact file of the web and hosting company gives security@aiken.cz and has no expiry date. The company is registered in Kutná Hora.
+
+- name: Aplicus
+  url: https://coumes.cz
+  unit: CouMeS
+  unit_url: https://www.coumes.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.coumes.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/28924487
+  source_name: ARES business register record
+  comment: The contact file of the CouMeS website system gives security@coumes.cz. The company is registered in Prague.
+
+- name: "2marsa"
+  url: https://2marsa.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://2marsa.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/08695342
+  source_name: ARES business register record
+  comment: The contact file of the 2Marsa city page service gives security@2marsa.cz. The company is registered in Benátky nad Jizerou.
+
+- name: Actinet Informační systémy
+  url: https://actinet.cz
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://actinet.cz/security-policy
+  rewards: []
+  security_txt: https://actinet.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/25552635
+  source_name: ARES business register record
+  comment: The security company publishes rules for reporting flaws in its own systems. Reports go to info@actinet.cz. The company is registered in Prague. The file expires on 2027-01-01.
+
+- name: ALIS
+  url: https://alis.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://alis.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/00672416
+  source_name: ARES business register record
+  comment: The contact file of the maker of software for towns and schools gives security@alis.cz. The company is registered in Česká Lípa.
+
+- name: Allwyn
+  url: https://allwyn.cz
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.allwyn.cz/.well-known/responsible_disclosure_policy.pdf
+  rewards: []
+  security_txt: https://www.allwyn.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/26493993
+  source_name: ARES business register record
+  comment: The lottery operator confirms reports within 72 hours. It says it has no reward program. Reports go to security@allwyn.cz. The company is registered in Prague.
+
+- name: Business Academy Network
+  url: https://otestuj-se.cz
+  unit: Otestuj se
+  unit_url: https://otestuj-se.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://otestuj-se.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/24697630
+  source_name: ARES business register record
+  comment: The contact file of the online psychology test site gives security@otestuj-se.cz. The company is registered in Prague.
+
+- name: UMARUTTI
+  url: https://areteapp.cz
+  unit: Arete
+  unit_url: https://areteapp.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://areteapp.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/41690885
+  source_name: ARES business register record
+  comment: The contact file of the diamond marketplace gives security@areteapp.eu. The company is registered in Prague.
+
+- name: BlueGhost.cz
+  url: https://blueghost.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.blueghost.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/28901061
+  source_name: ARES business register record
+  comment: The contact file of the web and app developer gives security@blueghost.cz and has no expiry date. The company is registered in Prague.
+
+- name: Czech Post
+  url: https://www.ceskaposta.cz
+  unit: Data boxes
+  unit_url: https://www.datovka.gov.cz
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.datovka.gov.cz/.well-known/security-policy.txt
+  rewards: []
+  security_txt: https://datovka.gov.cz/.well-known/security.txt
+  source: https://www.datovka.gov.cz/
+  source_name: Data box website
+  comment: The policy covers the state data box system, which Czech Post runs for the Digital and Information Agency. Reports go to isds.soc@cpost.cz.
+
+- name: Czech Post
+  url: https://www.ceskaposta.cz
+  unit: Postservis
+  unit_url: https://online.postservis.cz
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://online.postservis.cz/.well-known/security-policy.txt
+  rewards: []
+  security_txt: https://online.postservis.cz/.well-known/security.txt
+  source: https://online.postservis.cz/.well-known/security-policy.txt
+  source_name: Security policy
+  comment: The policy covers the online letter service in Czech and English. Reports go to hp.prog@cpost.cz.
+
+- name: Flídr metal
+  url: https://flidr.cz
+  unit: Flídr group
+  unit_url: https://flidr.cz
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://flidr.cz/bezpecnost
+  rewards: []
+  security_txt: https://flidr.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/60110813
+  source_name: ARES business register record
+  comment: The metal parts maker takes reports about incidents and vulnerabilities. Reports go to security@flidr.cz. The company is registered in Široký Důl.
+
+- name: "Green:Code"
+  url: https://greencode.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://greencode.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/14118343
+  source_name: ARES business register record
+  comment: The contact file of the software company gives security@greencode.cz. The company is registered in Prague.
+
+- name: ILICO Europe
+  url: https://hygessa.cz
+  unit: Hygessa
+  unit_url: https://hygessa.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://hygessa.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/06385974
+  source_name: ARES business register record
+  comment: The contact file of the dental hygiene software Hygessa gives security@hygessa.cz. The company is registered in Řevničov.
+
+- name: JEDNIČKY
+  url: https://jednicky.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.jednicky.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/02821877
+  source_name: ARES business register record
+  comment: The contact file of the online shop developer gives security@jednicky.cz and has no expiry date. The company is registered in Prague.
+
+- name: KPCS CZ
+  url: https://kpcs.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.kpcs.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/27218848
+  source_name: ARES business register record
+  comment: The contact file of the IT services company gives security@kpcs.cz and has no expiry date. The company is registered in Prague.
+
+- name: JNCG Digital
+  url: https://lustrio.cz
+  unit: Lustrio
+  unit_url: https://www.lustrio.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.lustrio.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/08826463
+  source_name: ARES business register record
+  comment: The contact file of the debt enforcement check service gives security@lustrio.cz and has no expiry date. The company is registered in Prague.
+
+- name: Master Therm
+  url: https://mastertherm.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.mastertherm.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/28892275
+  source_name: ARES business register record
+  comment: The contact file of the heat pump maker gives security@mastertherm.cz. The company is registered in Prague.
+
+- name: Písek Hospital
+  url: https://nemopisek.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://nemopisek.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/26095190
+  source_name: ARES business register record
+  comment: The contact file of the hospital gives security@nemopisek.cz. The company is registered in Písek. The file expired on 2025-01-01.
+
+- name: NETHOST
+  url: https://nethost.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://nethost.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/26226979
+  source_name: ARES business register record
+  comment: The contact file of the hosting and cloud company gives security@nethost.cz. The company is registered in Brno.
+
+- name: Dasonele
+  url: https://nonstop-lekarna.cz
+  unit: Nonstop Lékárna
+  unit_url: https://nonstop-lekarna.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://nonstop-lekarna.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/24307998
+  source_name: ARES business register record
+  comment: The contact file of the medicine information site gives security@nonstop-lekarna.cz. The company is registered in Prague.
+
+- name: Dasonele
+  url: https://slozeni-produktu.cz
+  unit: Složení produktů
+  unit_url: https://slozeni-produktu.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://slozeni-produktu.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/24307998
+  source_name: ARES business register record
+  comment: The contact file of the food supplement database gives security@slozeni-produktu.cz. The company is registered in Prague.
+
+- name: Open Cities
+  url: https://otevrenamesta.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://otevrenamesta.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/05129061
+  source_name: ARES business register record
+  comment: The contact file of the association of Czech towns that share open source software gives security@otevrenamesta.cz and has no expiry date. It is registered in Brno.
+
+- name: KBC Group
+  url: https://www.kbc.com
+  unit: Patria.cz
+  unit_url: https://www.patria.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.patria.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/00001350
+  source_name: ARES business register record
+  comment: The contact file of the Czech investment news site gives websecurity@patria.cz and has no expiry date. The company is registered in Prague.
+
+- name: DIGINEX Technology
+  url: https://pesekmudra.cz
+  unit: Pešek & Mudra
+  unit_url: https://www.pesekmudra.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://security.pesekmudra.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/04012291
+  source_name: ARES business register record
+  comment: The contact file of the solar installer Pešek & Mudra gives security@pesekmudra.cz. The company is registered in Kamenný Újezd. The file expires on 2026-12-31.
+
+- name: RIMATEC
+  url: https://rimatec.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://rimatec.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/28897072
+  source_name: ARES business register record
+  comment: The contact file of the laser and metalworking machine seller gives security@rimatec.cz. The company is registered in Brno.
+
+- name: Smartrok
+  url: https://smartrok.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://smartrok.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/24739570
+  source_name: ARES business register record
+  comment: The contact file of the security training company gives security@smartrok.cz. The company is registered in Prague.
+
+- name: SNYFT
+  url: https://snyft.cz
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://snyft.cz/en/security
+  rewards: []
+  security_txt: https://snyft.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/24383732
+  source_name: ARES business register record
+  comment: The maker of a security monitoring platform asks reporters to wait for a fix before publishing. It is registered in Brno. Reports go to security@snyft.cz. The file expires on 2026-12-31.
+
+- name: SPWeb
+  url: https://spweb.cz
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://spweb.cz/security-policy/
+  rewards: []
+  security_txt: https://spweb.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/29264782
+  source_name: ARES business register record
+  comment: The web agency publishes how to report a vulnerability and offers a PGP key. Reports go to notifikace@spweb.cz. The company is registered in Brno.
+
+- name: VHJ servis
+  url: https://tapygo.cz
+  unit: Tapygo
+  unit_url: https://www.tapygo.cz
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.tapygo.cz/bezpecnost
+  rewards: []
+  security_txt: https://www.tapygo.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/26134152
+  source_name: ARES business register record
+  comment: The security page of the cash register service explains how to report a vulnerability. Reports go to internal.security@sobit.cz. The company is registered in Prague.
+
+- name: Tiskárny Havlíčkův Brod
+  url: https://thb.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://thb.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/46504796
+  source_name: ARES business register record
+  comment: The contact file of the book printer gives security@thb.cz. The company is registered in Havlíčkův Brod.
+
+- name: TSK Praha
+  url: https://tsk-praha.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://tsk-praha.cz/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/03447286
+  source_name: ARES business register record
+  comment: The contact file of the Prague road management company gives itsecurity@tsk-praha.cz and has no expiry date.
+
+- name: CZ.NIC
+  url: https://www.nic.cz
+  unit: Turris
+  unit_url: https://www.turris.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.turris.cz/.well-known/security.txt
+  source: https://www.turris.cz/
+  source_name: Turris website
+  comment: The contact file of the Turris router project gives security@turris.cz.
+
+- name: uLékaře.cz
+  url: https://ulekare.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.ulekare.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/05341051
+  source_name: ARES business register record
+  comment: The contact file of the health advice site gives security@ulekare.cz and has no expiry date.
+
+- name: Váš Hosting
+  url: https://vas-hosting.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.vas-hosting.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/24742252
+  source_name: ARES business register record
+  comment: The contact file of the server hosting company gives security@vas-hosting.cz. The company is registered in Nymburk.
+
+- name: VETRA International
+  url: https://vetrainternational.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://vetrainternational.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/63506670
+  source_name: ARES business register record
+  comment: The contact file of the maker of mobile weighing systems gives security@vetrainternational.cz. The company is registered in Kdyně.
+
+- name: CarTrax
+  url: https://vincheck.cz
+  unit: VINcheck
+  unit_url: https://www.vincheck.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://vincheck.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/10827226
+  source_name: ARES business register record
+  comment: The contact file of the used car check service gives security@vincheck.cz. The company is registered in Prague.
+
+- name: SAFRES Group
+  url: https://vysijuto.cz
+  unit: VyšijuTo.cz
+  unit_url: https://www.vysijuto.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.vysijuto.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/28786700
+  source_name: ARES business register record
+  comment: The contact file of the embroidery and textile printing service gives security@vysijuto.cz. The company is registered in Česká Skalice.
+
+- name: ZaložFarmu
+  url: https://zalozfarmu.cz
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://zalozfarmu.cz/.well-known/security-policy.txt
+  rewards: []
+  security_txt: https://zalozfarmu.cz/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/03853080
+  source_name: ARES business register record
+  comment: The smart chicken coop maker's policy covers its app, cloud, firmware and shop. Reports go to bezpecnost@zalozfarmu.cz. The company is registered in Dolní Němčí.
+
+- name: Levebee
+  url: https://levebee.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.levebee.com/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/03362078
+  source_name: ARES business register record
+  comment: The contact file of the math learning app maker gives security@levebee.com and has no expiry date.
+
+- name: FaceUp Technology
+  url: https://faceup.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.faceup.com/.well-known/security.txt
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/06142630
+  source_name: ARES business register record
+  comment: The contact file of the whistleblowing platform gives security@faceup.com. The file expired on 2026-09-01.
+
+- name: CORE SYSTEMS
+  url: https://www.core.cz
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.core.cz/en/legal/responsible-disclosure/
+  rewards: []
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/24207667
+  source_name: ARES business register record
+  comment: The software company's policy asks for at least 90 days to fix an issue before it is made public. It is registered in Prague.
+
+- name: Czech Institute for AI and Data
+  url: https://ciad.cz
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://ciad.cz/zranitelnosti/
+  rewards: [hall-of-fame]
+  source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/29752736
+  source_name: ARES business register record
+  comment: The Prague institute publishes the scope, rules and response times for vulnerability reports about its systems. It pays no money but thanks reporters in a hall of fame.
+
+- name: TECHSYS
+  url: https://www.techsys.cz
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.techsys.cz/politika-koordinovaneho-zverejnovani-zranitelnosti-cvd
+  rewards: []
+  source: https://www.techsys.cz/
+  source_name: TECHSYS website
+  comment: The maker of energy monitoring and control systems takes product reports at psirt@techsys.cz and confirms them within three working days. It names reporters in its notices and pays no money.
+
+- name: Dasonele
+  url: https://medicamento-prospecto.es
+  unit: Medicamento Prospecto
+  unit_url: https://medicamento-prospecto.es
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://medicamento-prospecto.es/.well-known/security.txt
+  source: https://medicamento-prospecto.es/
+  source_name: Medicamento Prospecto website
+  comment: The contact file of the Spanish medicine leaflet site gives security@medicamento-prospecto.es.

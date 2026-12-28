@@ -1875,3 +1875,62 @@
   source: https://api.gleif.org/api/v1/lei-records/64881L9L9PQ2HJ9C1660
   source_name: LEI register record
   comment: A private bounty program runs on HackerOne. A message to bugbounty@sumup.com returns a link to join it. Only reports sent through HackerOne can earn a reward.
+
+- name: Xen Project
+  url: https://xenproject.org
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://xenproject.org/about/security-policy/
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/XEN
+  source_name: CVE partner record
+  comment: The hypervisor project takes reports at security@xen.org and publishes how it handles them, including its early notice list.
+
+- name: Payara
+  url: https://www.payara.fish
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://docs.payara.fish/community/docs/Security/Overview.html
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/Payara
+  source_name: CVE partner record
+  comment: Reports about the Payara Platform go to security@payara.fish.
+
+- name: Imagination Technologies
+  url: https://www.imaginationtech.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.imaginationtech.com/product-security-policy/
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/imaginationtech
+  source_name: CVE partner record
+  comment: The chip designer takes reports at product.security@imgtec.com and has no product bug bounty.
+
+- name: Linaro
+  url: https://www.linaro.org
+  unit: Trusted Firmware
+  unit_url: https://www.trustedfirmware.org
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://general.docs.trustedfirmware.org/en/latest/security_center/incident_handling_process.html
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/Linaro
+  source_name: CVE partner record
+  comment: The Trusted Firmware process takes reports at security@lists.trustedfirmware.org. Arm runs a separate bounty for the same projects on Intigriti.
+
+- name: Danaher
+  url: https://www.danaher.com
+  unit: IDBS
+  unit_url: https://www.idbs.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.idbs.com/about/coordinated-vulnerability-disclosure/
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/IDBS
+  source_name: CVE partner record
+  comment: The laboratory software maker takes product reports through the form linked from its disclosure policy.

@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Finland: 10 bug bounties, 57 disclosure policies and 78 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Finland: 10 bug bounties, 58 disclosure policies and 78 security contacts, each with a link to its source.
 
-**147 named entries** · 145 active · 2 uncertain · 0 paused
+**148 named entries** · 146 active · 2 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (10) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (58) · [Contact only](#contact-only) (78) · [Hall of Fame](#hall-of-fame) (7)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (10) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (59) · [Contact only](#contact-only) (78) · [Hall of Fame](#hall-of-fame) (7)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -67,6 +67,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[KONE](https://www.kone.com)|[Policy](https://www.kone.com/global/en/company/cybersecurity/vulnerability.html)<br>[security.txt](https://www.kone.com/.well-known/security.txt)|-|The contact file gives security@kone.com and expires on 2027-12-31. The page describes coordinated disclosure for products and connected services. The lift maker is Finnish.<br>[Finnish business register](https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=1927400-1)|
 |[Logoteknia](https://logoteknia.fi)|[Policy](https://www.lionrapid.com/security)<br>[security.txt](https://www.lionrapid.com/.well-known/security.txt)|-|The contact file gives a contact page and expires on 2027-07-01. The translation company in Kuopio runs the Lionrapid localisation service and practises coordinated disclosure.<br>[Lionrapid contact page](https://www.lionrapid.com/contact)|
 |[Logset](https://logset.fi)|[Policy](https://logset.fi/vulnerability-disclosure/)|-|The Finnish machinery manufacturer's disclosure policy names its product security team.|
+|[M-Files](https://www.m-files.com)|[Policy](https://www.m-files.com/company/trust-center/vulnerability-disclosure/)|-|Reports about M-Files and Hubshare go to security@m-files.com. The company aims to confirm receipt within seven days.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/M-Files)|
 |[Matriculation Examination Board](https://www.ylioppilastutkinto.fi)|[Policy](https://www.abitti.fi/security/)<br>[security.txt](https://www.abitti.fi/.well-known/security.txt)|-|The contact file gives a contact page and expires on 2027-03-29. The page covers the Abitti exam system and says rewards are not normally paid. The state board runs the Finnish school leaving exam.|
 |[Meshly](https://meshly.fi)|[Policy](https://meshly.fi/trust)<br>[security.txt](https://meshly.fi/.well-known/security.txt)|-|The contact file gives hello@meshly.fi and expires on 2027-05-17. The trust page has a section on reporting vulnerabilities. The software company is based in Helsinki.<br>[Meshly company details](https://meshly.fi/)|
 |[Mirka](https://mirka.com)|[Policy](https://www.mirka.com/en/vdp/)<br>[security.txt](https://www.mirka.com/.well-known/security.txt)|-|The contact file gives security@mirka.com and expires on 2027-12-31. The policy authorises research done in good faith. The abrasives maker is based in Jepua.<br>[Finnish business register](https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=0721789-4)|

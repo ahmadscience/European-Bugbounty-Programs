@@ -643,3 +643,25 @@
   source: https://eryilmaz.com/en/contact
   source_name: Eryılmaz contact page
   comment: The contact file of the Istanbul IT company gives security@eryilmaz.com.
+
+- name: Simplinx
+  url: https://simplinx.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://simplinx.com/en/vulnerability-handling-and-disclosure-process/
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/Simplinx
+  source_name: CVE partner record
+  comment: Reports go to security@simplinx.com, with a first answer within 72 hours.
+
+- name: Vestel
+  url: https://vestelinternational.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://vestelinternational.com/en/vulnerability-disclose-policy
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/Vestel
+  source_name: CVE partner record
+  comment: The electronics maker takes reports about its own brands at psirt@vestel.com.tr.

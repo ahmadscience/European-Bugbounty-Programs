@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Türkiye: 1 bug bounty, 32 disclosure policies and 22 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Türkiye: 1 bug bounty, 34 disclosure policies and 22 security contacts, each with a link to its source.
 
-**58 named entries** · 55 active · 2 uncertain · 1 paused
+**60 named entries** · 57 active · 2 uncertain · 1 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (2) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (33) · [Contact only](#contact-only) (22) · [Hall of Fame](#hall-of-fame) (4)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (2) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (35) · [Contact only](#contact-only) (22) · [Hall of Fame](#hall-of-fame) (4)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -62,10 +62,12 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Proper Zaman](https://properpdks.com.tr)|[Policy](https://properpdks.com.tr/guvenlik)<br>[security.txt](https://properpdks.com.tr/.well-known/security.txt)|-|The security page of the time tracking product takes vulnerability reports at info@properzaman.com and asks people not to access other users' data.|
 |[Puki](https://www.puki.com.tr)|[Policy](https://www.puki.com.tr/guvenlik)<br>[security.txt](https://www.puki.com.tr/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|Puki Yazılım Teknoloji A.Ş. in Bursa pays no bug bounty; valid reporters are named publicly with consent.|
 |[Şahinler Tercüme](https://sahinlertercume.com.tr)|[Policy](https://sahinlertercume.com.tr/guvenlik)|<span title="Hall of Fame">🏆</span>|The Istanbul business publishes a direct disclosure channel and offers optional public thanks.<br>[Şahinler Tercüme imprint](https://sahinlertercume.com.tr/de/impressum)|
+|[Simplinx](https://simplinx.com)|[Policy](https://simplinx.com/en/vulnerability-handling-and-disclosure-process/)|-|Reports go to security@simplinx.com, with a first answer within 72 hours.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/Simplinx)|
 |[Softeconomics](https://lopus.com.tr)|[Policy](https://lopus.com.tr/bilgi-guvenligi-politikasi/)|-|The security policy for the Lopus business software takes vulnerability reports at lopus@softeconomics.com and treats them as confidential.<br>[Lopus contact page](https://lopus.com.tr/iletisim/)|
 |[Spitfire](https://spitfire.tr)|[Policy](https://spitfire.tr/guvenlik)<br>[security.txt](https://spitfire.tr/.well-known/security.txt)|-|The security page of the load testing tool takes vulnerability reports at iletisim@spitfire.tr. Albiferro in Etimesgut, Ankara makes it.<br>[Spitfire contact page](https://spitfire.tr/iletisim)|
 |[TegmenSoft](https://www.tegmensoft.com.tr)|[Policy](https://www.tegmensoft.com.tr/en/responsible-disclosure)<br>[security.txt](https://www.tegmensoft.com.tr/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The Istanbul company credits reporters by name after a fix; reports go to contact@tegmensoft.com.tr.|
 |[udf.org.tr](https://udf.org.tr)|[Policy](https://udf.org.tr/guvenlik/)|-|The document tool asks for vulnerability reports before publication and does not allow scanning of the live system. Stela Event in Etimesgut, Ankara runs it.|
+|[Vestel](https://vestelinternational.com)|[Policy](https://vestelinternational.com/en/vulnerability-disclose-policy)|-|The electronics maker takes reports about its own brands at psirt@vestel.com.tr.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/Vestel)|
 |[vMob](https://vmob.tr)|[Policy](https://vmob.tr/tr/security)|-|The security page of the electric car app has a report button that writes to security@vmob.tr. The Turkish company Vamos Dijital develops it.<br>[vMob privacy page](https://vmob.tr/tr/privacy)|
 |[Ticked](https://ticked.com.tr) <span title="Uncertain status">⚠️</span>|[Policy](https://ticked.com.tr/guvenlik)|-|The domain redirected to another company's site, x99 Creative, and the policy returned HTTP 404 on 2026-12-25. The Ankara software provider published responsible disclosure instructions there before.<br>[Ticked company information](https://ticked.com.tr/sirket-bilgileri)|
 

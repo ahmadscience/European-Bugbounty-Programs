@@ -879,3 +879,14 @@
   source: https://api.gleif.org/api/v1/lei-records/699400A4JGZ5QAH02X75
   source_name: LEI register record
   comment: The contact file of the trade fair organizer near Brussels gives security@easyfairs.com and has no expiry date.
+
+- name: Eclipse Foundation
+  url: https://www.eclipse.org
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.eclipse.org/security
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/eclipse
+  source_name: CVE partner record
+  comment: The open source foundation takes reports about its hosted projects at security@eclipse.org.

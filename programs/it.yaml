@@ -761,7 +761,7 @@
   type: vdp
   program_url: https://www.unlock-security.it/en/vulnerability-disclosure-policy/
   rewards: []
-  security_txt: https://unlock-security.it/.well-known/security.txt
+  security_txt: https://www.unlock-security.it/.well-known/security.txt
   source: https://www.unlock-security.it/en/contact-us/
   source_name: Unlock Security contact page
   comment: The Rome security company offers safe harbour for good-faith research. Reports go to security@unlock-security.it.
@@ -1233,3 +1233,27 @@
   source: https://www.rooters.it/
   source_name: Rooters website
   comment: The contact file of the managed IT services company in Benevento gives security@rooters.it.
+
+- name: Leonardo
+  url: https://www.leonardo.com
+  unit: Cyber and Security Solutions
+  unit_url: https://cybersecurity.leonardo.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://cybersecurity.leonardo.com/documents/16277703/0/VULNERABILITIES+REPORT+%28LDO_IT25_01520%29.pdf?t=1757318888035
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/Leonardo
+  source_name: CVE partner record
+  comment: The policy covers the SC2 security management platform. Reports go to psirt@leonardo.com.
+
+- name: CAREL
+  url: https://www.carel.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.carel.com/cybersecurity
+  rewards: []
+  source: https://www.carel.com
+  source_name: CAREL website
+  comment: The maker of controls for heating and cooling systems takes product reports at psirt@carel.com and keeps the reporter informed.

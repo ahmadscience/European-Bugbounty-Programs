@@ -212,10 +212,9 @@
   type: vdp
   program_url: https://www.johnsoncontrols.com/trust-center/cybersecurity/response
   rewards: [hall-of-fame]
-  security_txt: https://www.johnsoncontrols.com/.well-known/security.txt
   source: https://data.sec.gov/submissions/CIK0000833444.json
   source_name: US securities filings record
-  comment: The contact file gives trustcenter@jci.com and expires on 2027-09-14. The page covers its building products and keeps a wall of thanks. Johnson Controls International plc has its head office in Cork and most of its operations in the United States.
+  comment: The page takes reports through a form or at TrustCenter@jci.com. It covers its building products and keeps a wall of thanks. Johnson Controls International plc has its head office in Cork and most of its operations in the United States.
 
 - name: Allegion
   url: https://www.allegion.com
@@ -750,3 +749,15 @@
   source: https://sitefully.ie/privacy
   source_name: Sitefully privacy page
   comment: The security page of the Dublin web design company asks for vulnerability reports at info@sitefully.ie.
+
+- name: Eaton
+  url: https://www.eaton.com
+  platform: none
+  visibility: public
+  type: vdp
+  status: unknown
+  program_url: https://www.eaton.com/us/en-us/company/news-insights/cybersecurity/vulnerabilitydisclosure.html
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/Eaton
+  source_name: CVE partner record
+  comment: Product reports go to psirt@eaton.com. The policy page blocks automated reading. The group is registered in Ireland.

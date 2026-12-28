@@ -1252,3 +1252,14 @@
   source: https://www.mogo.ro/responsible-vulnerability-disclosure
   source_name: Mogo Romania policy
   comment: The Romanian lender publishes the disclosure policy of its Latvian group. Reports go to security@eleving.com.
+
+- name: Syncro Soft
+  url: https://www.oxygenxml.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.oxygenxml.com/security/
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/Syncro
+  source_name: CVE partner record
+  comment: The maker of Oxygen XML Editor takes reports at security@oxygenxml.com and credits reporters.

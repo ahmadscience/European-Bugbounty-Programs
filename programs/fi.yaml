@@ -1645,3 +1645,14 @@
   source: https://api.gleif.org/api/v1/lei-records/74370049C1FCHS7P1267
   source_name: LEI register record
   comment: The contact file of the national library in Helsinki gives security@natlib.fi.
+
+- name: M-Files
+  url: https://www.m-files.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.m-files.com/company/trust-center/vulnerability-disclosure/
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/M-Files
+  source_name: CVE partner record
+  comment: Reports about M-Files and Hubshare go to security@m-files.com. The company aims to confirm receipt within seven days.
