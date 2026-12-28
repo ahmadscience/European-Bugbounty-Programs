@@ -4,7 +4,7 @@
 
 Every organization in this directory with a published way to report a security vulnerability, in one searchable list.
 
-**3217 entries.** Press Ctrl+F or ⌘F and type a name. The country page has notes, sources and all reward details.
+**3219 entries.** Press Ctrl+F or ⌘F and type a name. The country page has notes, sources and all reward details.
 
 [0-9 and other](#0-9-and-other) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Y](#y) · [Z](#z)
 
@@ -2338,6 +2338,7 @@ Every organization in this directory with a published way to report a security v
 |**Prodel Electronics**|🇵🇱 [Poland](pl.md)|Contact|[security.txt](https://prodel.com.pl/.well-known/security.txt)|
 |**Profumeria Marino**|🇮🇹 [Italy](it.md)|Contact|[security.txt](https://www.profumeriamarino.it/.well-known/security.txt)|
 |**Prokon**|🇦🇿 [Azerbaijan](az.md)|Contact|[security.txt](https://prokon.az/.well-known/security.txt)|
+|**Proline**|🇵🇱 [Poland](pl.md)|Policy|[Policy](https://proline.pl/psirt)|
 |**Prom-Test**|🇦🇲 [Armenia](am.md)|Contact|[Contact](https://promtest.am/.well-known/security.txt)|
 |**Promon**|🇳🇴 [Norway](no.md)|Private bounty 💰|[Policy](https://trust.promon.io/)|
 |**Proper Zaman**|🇹🇷 [Türkiye](tr.md)|Policy|[Policy](https://properpdks.com.tr/guvenlik)|
@@ -2455,7 +2456,7 @@ Every organization in this directory with a published way to report a security v
 |**Revidicon**|🇭🇷 [Croatia](hr.md)|Contact|[security.txt](https://www.revidicon.hr/.well-known/security.txt)|
 |**RevioReputation**|🇧🇬 [Bulgaria](bg.md)|Contact|[Contact](https://revioreputation.com/security)|
 |**Revolut**|🇬🇧 [United Kingdom](gb.md)|Policy|[Intigriti](https://www.intigriti.com/programs/revolut/revolutvdp/detail)|
-|**Revotech** / Revo3D|🇵🇱 [Poland](pl.md)|Contact|[security.txt](https://revo3d.pl/.well-known/security.txt)|
+|**Revotech** / Revo3D|🇵🇱 [Poland](pl.md)|Policy|[Policy](https://revo3d.pl/en/security/)|
 |**Reyði Krossur Føroya**|🇫🇴 [Faroe Islands](fo.md)|Contact|[security.txt](https://www.redcross.fo/.well-known/security.txt)|
 |**Rezervo**|🇬🇷 [Greece](gr.md)|Contact|[security.txt](https://rezervo.gr/.well-known/security.txt)|
 |**Riello UPS**|🇮🇹 [Italy](it.md)|Policy|[Policy](https://www.riello-ups.com/pages/177-vulnerability-and-incident-disclosure)|
@@ -2474,7 +2475,7 @@ Every organization in this directory with a published way to report a security v
 |**Rivne Regional Energy Supply Company**|🇺🇦 [Ukraine](ua.md)|Contact|[security.txt](https://ez.rv.ua/.well-known/security.txt)|
 |**RIZIV-INAMI**|🇧🇪 [Belgium](be.md)|Policy|[Policy](https://www.inami.fgov.be/.well-known/responsible-disclosure/index.html)|
 |**RMF FM**|🇵🇱 [Poland](pl.md)|Policy|[Policy](https://www.rmf.fm/security-policy.txt)|
-|**Roadwise Group**|🇳🇱 [Netherlands](nl.md)|Bug bounty|[Policy](https://elektronskavinjeta.si/en-GB/responsible-disclosure-policy)|
+|**Roadwise Group**|🇳🇱 [Netherlands](nl.md)|Bug bounty 💰|[Policy](https://elektronskavinjeta.si/en-GB/responsible-disclosure-policy)|
 |**Robeco**|🇳🇱 [Netherlands](nl.md)|Contact|[security.txt](https://robeco.com/.well-known/security.txt)|
 |**Roche** ⚠️|🇨🇭 [Switzerland](ch.md)|Policy|[security.txt](https://www.roche.com/.well-known/security.txt)|
 |**Rockstar Trade** / 212 Moldova|🇲🇩 [Moldova](md.md)|Contact|[security.txt](https://212.md/.well-known/security.txt)|
@@ -2715,7 +2716,7 @@ Every organization in this directory with a published way to report a security v
 |**Spitfire**|🇹🇷 [Türkiye](tr.md)|Policy|[Policy](https://spitfire.tr/guvenlik)|
 |**Športno društvo Gorje**|🇸🇮 [Slovenia](si.md)|Contact|[security.txt](https://sd-gorje.si/.well-known/security.txt)|
 |**Spotify**|🇸🇪 [Sweden](se.md)|Bug bounty 💰|[HackerOne](https://hackerone.com/spotify)|
-|**SprintTech**|🇵🇱 [Poland](pl.md)|Contact|[security.txt](https://www.sprinttech.pl/.well-known/security.txt)|
+|**SprintTech**|🇵🇱 [Poland](pl.md)|Policy|[Policy](https://www.sprinttech.pl/csirt)|
 |**SprytnyKupiec**|🇵🇱 [Poland](pl.md)|Contact|[security.txt](https://sprytnykupiec.pl/.well-known/security.txt)|
 |**SPWeb**|🇨🇿 [Czechia](cz.md)|Policy|[Policy](https://spweb.cz/security-policy/)|
 |**Sqills** ⏸️|🇳🇱 [Netherlands](nl.md)|Bug bounty 💰|[Intigriti](https://www.intigriti.com/programs/sqills/sqillscorporatewebsite/detail)|
@@ -3249,6 +3250,7 @@ Every organization in this directory with a published way to report a security v
 |**Weirix** / Evaluation.ee|🇪🇪 [Estonia](ee.md)|Contact|[security.txt](https://evaluation.ee/.well-known/security.txt)|
 |**WESTELECOM**|🇺🇦 [Ukraine](ua.md)|Contact|[security.txt](https://westelecom.ua/.well-known/security.txt)|
 |**WeTransfer**|🇳🇱 [Netherlands](nl.md)|Policy|[Policy](https://wetransfer.com/explore/legal/disclosure)|
+|**Wetrok**|🇨🇭 [Switzerland](ch.md)|Policy|[Policy](https://wetrok.pl/pl_en/vulnerability-disclosure-policy)|
 |**Wevion**|🇮🇹 [Italy](it.md)|Contact|[security.txt](https://wevion.ai/.well-known/security.txt)|
 |**weweave**|🇩🇪 [Germany](de.md)|Bug bounty 💰|[Bugcrowd](https://bugcrowd.com/engagements/we-weave)|
 |**Whereby**|🇳🇴 [Norway](no.md)|Policy|[Policy](https://whereby.com/information/security/vdp/)|

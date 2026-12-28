@@ -14,7 +14,7 @@ Read the organization's current terms before testing. Neither this list nor a `s
 
 ## Public bug bounties
 
-Active programs with cash rewards · **21**
+Active programs with cash rewards · **22**
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
@@ -35,7 +35,7 @@ Active programs with cash rewards · **21**
 |[NCSC-NL](https://www.ncsc.nl)|[Policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd)<br>[security.txt](https://www.ncsc.nl/.well-known/security.txt)|<span title="Money">💰</span> <span title="Swag">👕</span> <span title="Hall of Fame">🏆</span>|Central CVD desk for central government; many ministries and agencies, e.g. DigiD, Logius, Defensie and Rijkswaterstaat, refer here. Rewards range from a T-shirt to a gift voucher.|
 |[NHG](https://www.nhg.org)|[Policy](https://www.nhg.org/coordinatedvulnerabilitydisclosure/)<br>[security.txt](https://www.thuisarts.nl/.well-known/security.txt)|<span title="Money">💰</span>|Dutch College of General Practitioners, also runs Thuisarts.nl. Minimum reward is a 50 euro voucher.|
 |[Prosus](https://www.prosus.com)|[Bugcrowd](https://bugcrowd.com/engagements/prosus-og)|<span title="Money">💰</span>|-|
-|[Roadwise Group](https://elektronskavinjeta.si)|[Policy](https://elektronskavinjeta.si/en-GB/responsible-disclosure-policy)|<span title="Swag">👕</span> <span title="Hall of Fame">🏆</span>|The e-vignette seller offers a reward for previously unknown issues, starting at a 50 euro gift certificate, and public credit. Roadwise Group B.V. is based in Utrecht and the policy is on its Slovenian shop.<br>[Roadwise Group terms](https://elektronskavinjeta.si/en-GB/terms-and-conditions)|
+|[Roadwise Group](https://elektronskavinjeta.si)|[Policy](https://elektronskavinjeta.si/en-GB/responsible-disclosure-policy)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|The e-vignette seller offers a reward for previously unknown issues, starting at a 50 euro gift certificate, and public credit. Roadwise Group B.V. is based in Utrecht and the policy is on its Slovenian and Polish shops.<br>[Roadwise Group terms](https://elektronskavinjeta.si/en-GB/terms-and-conditions)|
 |[Sendcloud](https://www.sendcloud.com)|[Policy](https://www.sendcloud.com/bug-bounty-program/)|Unspecified|Reports go to security@sendcloud.com. No amounts are published. The shipping software company is registered in the Netherlands.<br>[Sendcloud about page](https://www.sendcloud.com/about-us/)|
 |[Social Deal](https://www.socialdeal.nl)|[Intigriti](https://www.intigriti.com/programs/socialdeal/socialdeal/detail)|<span title="Money">💰</span>|-|
 |[University of Amsterdam](https://www.uva.nl)|[Zerocopter](https://www.uva.nl/en/about-the-university/information-for-suppliers-and-external-contacts/security-working-safely-online/coordinated-vulnerability-disclosure)|<span title="Money">💰</span> <span title="Swag">👕</span>|Rewards range from a small token of appreciation to gift cards.|

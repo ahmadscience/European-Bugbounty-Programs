@@ -1083,7 +1083,8 @@
   unit_url: https://revo3d.pl
   platform: none
   visibility: public
-  type: contact-only
+  type: vdp
+  program_url: https://revo3d.pl/en/security/
   rewards: []
   security_txt: https://revo3d.pl/.well-known/security.txt
   source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000817116?rejestr=P&format=json
@@ -1140,7 +1141,8 @@
   url: https://sprinttech.pl
   platform: none
   visibility: public
-  type: contact-only
+  type: rdp
+  program_url: https://www.sprinttech.pl/csirt
   rewards: []
   security_txt: https://www.sprinttech.pl/.well-known/security.txt
   source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000230501?rejestr=P&format=json
@@ -1406,3 +1408,14 @@
   source: https://www.happykids.org.pl/polityka-prywatnosci/
   source_name: Foundation privacy notice
   comment: The contact file of the foster care charity in Łódź gives security@happykids.ngo.
+
+- name: Proline
+  url: https://proline.pl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://proline.pl/psirt
+  rewards: []
+  source: https://proline.pl/kontakt
+  source_name: Proline contacts
+  comment: The computer shop near Wrocław takes reports about the products it sells through a form or at psirt@proline.pl.
