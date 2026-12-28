@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Germany: 38 bug bounties, 102 disclosure policies and 99 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Germany: 38 bug bounties, 102 disclosure policies and 100 security contacts, each with a link to its source.
 
-**245 named entries** · 239 active · 3 uncertain · 3 paused
+**246 named entries** · 240 active · 3 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (34) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (104) · [Contact only](#contact-only) (100) · [Hall of Fame](#hall-of-fame) (21)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (34) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (104) · [Contact only](#contact-only) (101) · [Hall of Fame](#hall-of-fame) (21)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -234,6 +234,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Johannes Gutenberg University Mainz](https://www.uni-mainz.de)|[security.txt](https://www.uni-mainz.de/.well-known/security.txt)|-|
 |[Jungheinrich](https://www.jungheinrich.com)|[security.txt](https://www.jungheinrich.com/.well-known/security.txt)|The contact file of the forklift maker in Hamburg gives security@jungheinrich.com and JH-PSIRT@jungheinrich.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900PHZORTU6FSXE73)|
 |[kaiserkraft](https://www.kaiserkraft.de)|[security.txt](https://www.export.kaiserkraft.com/.well-known/security.txt)|The contact file of the business equipment supplier in Stuttgart gives it-sec@kaiserkraft-europa.de.<br>[kaiserkraft imprint](https://www.kaiserkraft.de/legal/imprint/w/imprint/)|
+|[Kampmann](https://kampmann.pl)|[security.txt](https://kampmann.pl/.well-known/security.txt)|The contact file of the heating and ventilation maker in Lingen gives security-issues@kampmanngroup.com.<br>[Kampmann imprint](https://www.kampmann.de/impressum)|
 |[Karlsruhe Institute of Technology](https://www.kit.edu)|[security.txt](https://www.kit.edu/.well-known/security.txt)|-|
 |[KION Group](https://www.kiongroup.com)|[security.txt](https://www.kiongroup.com/.well-known/security.txt)|The contact file of the forklift maker in Frankfurt gives security@kiongroup.com and PSIRT@kiongroup.com and expires on 2026-12-31.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/5299005KY91C4C6U9H17)|
 |[Knowunity](https://knowunity.com)|[security.txt](https://knowunity.com/.well-known/security.txt)|The contact file of the learning app in Berlin gives security@knowunity.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/5299005AF3WDY0XLPT37)|

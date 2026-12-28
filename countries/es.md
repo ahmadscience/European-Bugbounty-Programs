@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Spain: 6 bug bounties, 38 disclosure policies and 18 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Spain: 6 bug bounties, 39 disclosure policies and 18 security contacts, each with a link to its source.
 
-**67 named entries** · 62 active · 3 uncertain · 2 paused
+**68 named entries** · 63 active · 3 uncertain · 2 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (7) · [Private bug bounties](#private-bug-bounties) (3) · [Disclosure policies](#disclosure-policies) (39) · [Contact only](#contact-only) (18) · [Hall of Fame](#hall-of-fame) (3)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (7) · [Private bug bounties](#private-bug-bounties) (3) · [Disclosure policies](#disclosure-policies) (40) · [Contact only](#contact-only) (18) · [Hall of Fame](#hall-of-fame) (3)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -66,6 +66,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Jobandtalent](https://www.jobandtalent.com)|[Policy](https://www.jobandtalent.com/legal/vulnerability-disclosure-policy)<br>[security.txt](https://www.jobandtalent.com/.well-known/security.txt)|-|-|
 |[JOBO People Technologies](https://joboapp.es) - [JOBO](https://joboapp.es)|[Policy](https://joboapp.es/security-policy)<br>[security.txt](https://joboapp.es/.well-known/security.txt)|-|The security page of the hiring software has a section for responsible disclosure. Reports go to dpo@joboapp.es.<br>[JOBO legal notice](https://joboapp.es/legal-notice)|
 |[Mailsuite](https://mailsuite.com)|[Policy](https://mailsuite.com/en/responsible-vulnerability)|-|The policy says not to ask for payment. Reports go to security-report@mailsuite.com. The email tool, once called Mailtrack, is run by the Spanish company Mailsuite S.L.|
+|[Noxium](https://noxium.es)|[Policy](https://www.noxium.es/politica-psirt/)|-|The Seville device maker answers in office hours. It has no paid bounty but thanks reporters publicly. Reports go to security@noxium.es.<br>[Noxium legal notice](https://www.noxium.es/aviso-legal/)|
 |[Ontinet.com](https://ontinet.com)|[Policy](https://ontinet.com/.well-known/policy.html)<br>[security.txt](https://ontinet.com/.well-known/security.txt)|-|The Valencia security software distributor covers its websites and services. Reports go to cibersecurity@ontinet.com. The file expired on 2026-07-14.<br>[Ontinet legal notice](https://ontinet.com/aviso-legal/)|
 |[Opengea](https://intergrid.es) - [Intergrid](https://www.intergrid.cat)|[Policy](https://www.intergrid.cat/ca/security)<br>[security.txt](https://intergrid.es/.well-known/security.txt)|-|The Catalan hosting cooperative explains in Catalan how to report a vulnerability. Reports go to sistemes@intergrid.cat.<br>[Intergrid privacy page](https://intergrid.es/es/privacy-policy)|
 |[Pandora FMS](https://pandorafms.com)|[Policy](https://pandorafms.com/en/security/vulnerability-disclosure-policy/)|-|Reports about the monitoring software and its related products go to security@pandorafms.com.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/PandoraFMS)|

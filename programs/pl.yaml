@@ -529,3 +529,131 @@
   source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000150851?rejestr=P&format=json
   source_name: KRS court register record
   comment: The contact file of the IT services company gives security@litexservice.pl. The company is registered in Ostrów Wielkopolski.
+
+- name: Clearwise
+  url: https://aibusinesslab.pl
+  unit: AI Business Lab
+  unit_url: https://aibusinesslab.pl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://aibusinesslab.pl/trust-center/
+  rewards: []
+  security_txt: https://aibusinesslab.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0001181410?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The automation company takes no legal action against good-faith reporters. Reports go to kontakt@aibusinesslab.pl. The company is registered in Gdańsk.
+
+- name: Budmater
+  url: https://budmater.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://budmater.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000748232?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The contact file of the precast concrete maker gives security@budmater.pl. The company is registered in Opole.
+
+- name: Connecto
+  url: https://connecto.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.connecto.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000237462?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The contact file of the business software company gives security@connecto.pl. The company is registered in Sosnowiec.
+
+- name: Firmao
+  url: https://firmao.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://firmao.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000440920?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The contact file of the business management software gives security@firmao.pl. The company is registered in Łódź.
+
+- name: Blue Energy
+  url: https://grupablue.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.grupablue.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000361608?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The contact file of the consulting group gives soc@grupablue.pl. The company is registered in Poznań.
+
+- name: InsERT
+  url: https://insert.com.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://insert.com.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000306888?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The contact file of the accounting and sales software maker gives security@insert.com.pl. The company is registered in Wrocław.
+
+- name: JG Invest
+  url: https://kontowtescie.pl
+  unit: Konto w teście
+  unit_url: https://kontowtescie.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://kontowtescie.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000915798?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The contact file of the bank comparison site gives security@kontowtescie.pl. The company is registered in Oświęcim.
+
+- name: Malbork Housing Cooperative
+  url: https://msm.malbork.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://msm.malbork.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000005864?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The contact file of the housing cooperative gives security@msm.malbork.pl. The company is registered in Malbork.
+
+- name: OTKS
+  url: https://terminovo.pl
+  unit: Terminovo
+  unit_url: https://www.terminovo.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.terminovo.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000949826?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The contact file of the payment reminder service gives security@terminovo.pl. The company is registered in Kraków.
+
+- name: Verseo
+  url: https://verseo.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://verseo.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000910174?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The contact file of the marketing agency gives security@verseo.pl and has no expiry date. The company is registered in Poznań.
+
+- name: "Żuławski Bank Spółdzielczy"
+  url: https://zulawskibs.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://zulawskibs.pl/.well-known/security.txt
+  source: https://zulawskibs.pl/
+  source_name: Bank website
+  comment: The contact file of the cooperative bank in Nowy Dwór Gdański gives security@zulawskibs.pl.

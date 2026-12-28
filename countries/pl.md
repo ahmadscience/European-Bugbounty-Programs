@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Poland: 16 bug bounties, 10 disclosure policies and 21 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Poland: 16 bug bounties, 11 disclosure policies and 31 security contacts, each with a link to its source.
 
-**51 named entries** · 47 active · 3 uncertain · 1 paused
+**62 named entries** · 58 active · 3 uncertain · 1 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (18) · [Disclosure policies](#disclosure-policies) (11) · [Contact only](#contact-only) (22)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (18) · [Disclosure policies](#disclosure-policies) (12) · [Contact only](#contact-only) (32)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -45,6 +45,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |---|---|---|---|
 |[castomo](https://castomo.com)|[Policy](https://castomo.com/security/)<br>[security.txt](https://castomo.com/.well-known/security.txt)|-|The Wrocław software company takes reports at hello@castomo.com and pays no bounties.<br>[castomo website](https://castomo.it/security/)|
 |[CERT Polska](https://cert.pl)|[Policy](https://cert.pl/en/cvd/)<br>[security.txt](https://cert.pl/.well-known/security.txt)|-|National CVD coordinator. The policy also routes reports to CSIRT GOV and CSIRT MON where they are responsible.|
+|[Clearwise](https://aibusinesslab.pl) - [AI Business Lab](https://aibusinesslab.pl)|[Policy](https://aibusinesslab.pl/trust-center/)<br>[security.txt](https://aibusinesslab.pl/.well-known/security.txt)|-|The automation company takes no legal action against good-faith reporters. Reports go to kontakt@aibusinesslab.pl. The company is registered in Gdańsk.<br>[KRS court register record](https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0001181410?rejestr=P&format=json)|
 |[Flowtly](https://flowtly.eu)|[Policy](https://flowtly.eu/vulnerability-disclosure)|-|The finance software company in Warsaw sets rules for testing. Reports go to security@flowtly.eu.<br>[Flowtly website](https://flowtly.it/segnalazione-vulnerabilita)|
 |[Globema](https://globema.pl)|[Policy](https://www.globema.pl/polityka-ujawniania-podatnosci/)<br>[security.txt](https://globema.pl/.well-known/security.txt)|-|The Warsaw software company publishes a coordinated disclosure policy in Polish. Reports go to soc@globema.pl.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/2594005OMOEK11QHFV12)|
 |[InPost](https://inpost.pl)|[Policy](https://vdp.inpost.pl/p/Policy?lang=en-gb)<br>[security.txt](https://inpost.pl/.well-known/security.txt)|-|Self-hosted VDP portal. Reward terms could not be read, as the portal needs JavaScript.|
@@ -62,26 +63,36 @@ Only a reporting channel is documented, such as a `security.txt`.
 |Organization|Reporting|Notes and source|
 |---|---|---|
 |[AtomStore](https://atomstore.pl)|[security.txt](https://www.atomstore.pl/.well-known/security.txt)|The contact file of the Kraków online shop platform gives security@atomstore.pl.<br>[AtomStore contact page](https://atomstore.pl/kontakt/)|
+|[Blue Energy](https://grupablue.pl)|[security.txt](https://www.grupablue.pl/.well-known/security.txt)|The contact file of the consulting group gives soc@grupablue.pl. The company is registered in Poznań.<br>[KRS court register record](https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000361608?rejestr=P&format=json)|
+|[Budmater](https://budmater.pl)|[security.txt](https://budmater.pl/.well-known/security.txt)|The contact file of the precast concrete maker gives security@budmater.pl. The company is registered in Opole.<br>[KRS court register record](https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000748232?rejestr=P&format=json)|
 |[CD Projekt](https://www.cdprojekt.com)|-|Reports go through a web form. The security.txt has no Expires field.<br>[security.txt](https://cdprojekt.com/.well-known/security.txt)|
 |[CD Projekt](https://www.cdprojekt.com) - [GOG](https://www.gog.com)|-|The security.txt has no Expires field.<br>[security.txt](https://gog.com/.well-known/security.txt)|
+|[Connecto](https://connecto.pl)|[security.txt](https://www.connecto.pl/.well-known/security.txt)|The contact file of the business software company gives security@connecto.pl. The company is registered in Sosnowiec.<br>[KRS court register record](https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000237462?rejestr=P&format=json)|
 |[Docplanner](https://www.docplanner.com) - [ZnanyLekarz](https://www.znanylekarz.pl)|-|The security.txt has no Expires field.<br>[security.txt](https://znanylekarz.pl/.well-known/security.txt)|
 |[Empik](https://www.empik.com)|-|The security.txt has no Expires field.<br>[security.txt](https://empik.com/.well-known/security.txt)|
 |[eSky](https://esky.com)|[security.txt](https://esky.com/.well-known/security.txt)|The contact file of the online travel agency in Katowice gives security@esky.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/25940017BU46N7DLKW83)|
+|[Firmao](https://firmao.pl)|[security.txt](https://firmao.pl/.well-known/security.txt)|The contact file of the business management software gives security@firmao.pl. The company is registered in Łódź.<br>[KRS court register record](https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000440920?rejestr=P&format=json)|
 |[home.pl](https://home.pl)|[security.txt](https://home.pl/.well-known/security.txt)|-|
 |[IAI](https://www.idosell.com) - [IdoSell](https://www.idosell.com)|[security.txt](https://iai-sa.com/.well-known/security.txt)|-|
 |[IdoSell](https://www.idosell.com)|[security.txt](https://www.iai-sa.com/.well-known/security.txt)|The contact file of the online store platform in Szczecin gives security@iaisa.com.<br>[IdoSell contact page](https://www.idosell.com/pl/kontakt-idosell/)|
+|[InsERT](https://insert.com.pl)|[security.txt](https://insert.com.pl/.well-known/security.txt)|The contact file of the accounting and sales software maker gives security@insert.com.pl. The company is registered in Wrocław.<br>[KRS court register record](https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000306888?rejestr=P&format=json)|
+|[JG Invest](https://kontowtescie.pl) - [Konto w teście](https://kontowtescie.pl)|[security.txt](https://kontowtescie.pl/.well-known/security.txt)|The contact file of the bank comparison site gives security@kontowtescie.pl. The company is registered in Oświęcim.<br>[KRS court register record](https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000915798?rejestr=P&format=json)|
 |[LITEX SERVICE](https://litexservice.pl)|[security.txt](https://litexservice.pl/.well-known/security.txt)|The contact file of the IT services company gives security@litexservice.pl. The company is registered in Ostrów Wielkopolski.<br>[KRS court register record](https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000150851?rejestr=P&format=json)|
+|[Malbork Housing Cooperative](https://msm.malbork.pl)|[security.txt](https://msm.malbork.pl/.well-known/security.txt)|The contact file of the housing cooperative gives security@msm.malbork.pl. The company is registered in Malbork.<br>[KRS court register record](https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000005864?rejestr=P&format=json)|
 |[mBank](https://www.mbank.pl)|[Contact](https://www.mbank.pl/bezpieczenstwo/cert/)|CERT mBank accepts reports of vulnerabilities. The security.txt has no Expires field.<br>[security.txt](https://mbank.pl/.well-known/security.txt)|
 |[Medup Technology](https://kello.md) - [Kello](https://kello.md)|[security.txt](https://kello.md/.well-known/security.txt)|The contact file gives support@kello.md and expires on 2027-10-06. The registered company in Starachowice makes the medical software.<br>[Kello contact page](https://kello.md/kontakt)|
 |[Mirjan24](https://www.mirjan24.com)|[security.txt](https://mirjan24.com/.well-known/security.txt)|The contact file of the furniture shop in Baranów gives security@mirjan24.com and expires on 2026-12-31.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/259400WCQROV8ME5KJ57)|
 |[Onet](https://www.onet.pl)|-|Contact is Ringier Axel Springer Polska. The security.txt has no Expires field.<br>[security.txt](https://www.onet.pl/.well-known/security.txt)|
+|[OTKS](https://terminovo.pl) - [Terminovo](https://www.terminovo.pl)|[security.txt](https://www.terminovo.pl/.well-known/security.txt)|The contact file of the payment reminder service gives security@terminovo.pl. The company is registered in Kraków.<br>[KRS court register record](https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000949826?rejestr=P&format=json)|
 |[PKO Bank Polski](https://www.pkobp.pl)|[Contact](https://www.pkobp.pl/en/cert)|CERT PKO BP publishes an incident reporting address.|
 |[RED TEAM](https://redteam.pl)|[security.txt](https://redteam.pl/.well-known/security.txt)|The contact file of the Warsaw security company and response team gives cert@redteam.pl.<br>[RED TEAM website](https://redteam.pl/)|
 |[RTFS](https://rtfs.pl)|[security.txt](https://rtfs.pl/.well-known/security.txt)|The contact file of the Katowice security operations company gives soc@rtfs.pl.<br>[RTFS website](https://rtfs.pl/)|
 |[Sonel](https://www.sonel.pl)|[security.txt](https://sonel.pl/.well-known/security.txt)|The contact file of the electrical test equipment maker in Świdnica gives security@sonel.pl.<br>[Sonel contact page](https://www.sonel.pl/en/contact/)|
 |[Terg](https://www.mediaexpert.pl) - [Media Expert](https://www.mediaexpert.pl)|[security.txt](https://mediaexpert.pl/.well-known/security.txt)|-|
+|[Verseo](https://verseo.pl)|[security.txt](https://verseo.pl/.well-known/security.txt)|The contact file of the marketing agency gives security@verseo.pl and has no expiry date. The company is registered in Poznań.<br>[KRS court register record](https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000910174?rejestr=P&format=json)|
 |[Wirtualna Polska](https://www.wp.pl)|[security.txt](https://holding.wp.pl/.well-known/security.txt)|-|
 |[XTB](https://www.xtb.com)|[security.txt](https://www.xtb.com/.well-known/security.txt)|The contact file of the Warsaw broker gives security@xtb.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/259400AVUPSABLEXNT19)|
+|[Żuławski Bank Spółdzielczy](https://zulawskibs.pl)|[security.txt](https://zulawskibs.pl/.well-known/security.txt)|The contact file of the cooperative bank in Nowy Dwór Gdański gives security@zulawskibs.pl.<br>[Bank website](https://zulawskibs.pl/)|
 |[Ceneo](https://www.ceneo.pl) <span title="Uncertain status">⚠️</span>|-|The file uses a nonstandard expiry format and gives 31 January 2023 as its expiry date.<br>[Historical security.txt](https://www.ceneo.pl/.well-known/security.txt)|
 
 Generated from [`programs/pl.yaml`](../programs/pl.yaml). Do not edit this page by hand.

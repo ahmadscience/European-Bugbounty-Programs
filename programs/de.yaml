@@ -2657,3 +2657,14 @@
   source: https://joola.de/policies/legal-notice
   source_name: JOOLA legal notice
   comment: The table tennis brand in Siebeldingen takes reports at security@joola.de.
+
+- name: Kampmann
+  url: https://kampmann.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://kampmann.pl/.well-known/security.txt
+  source: https://www.kampmann.de/impressum
+  source_name: Kampmann imprint
+  comment: The contact file of the heating and ventilation maker in Lingen gives security-issues@kampmanngroup.com.

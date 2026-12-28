@@ -31,7 +31,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**3125 named entries** in 55 countries · 2964 active · 399 bug bounties · 1316 disclosure policies · 1249 contact only · Last updated 2026-12-28
+**3138 named entries** in 55 countries · 2977 active · 399 bug bounties · 1318 disclosure policies · 1260 contact only · Last updated 2026-12-28
 
 ## Countries
 
@@ -57,7 +57,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇫🇮 [Finland](countries/fi.md) | 10 | 58 | 78 | 146 |
 | 🇫🇷 [France](countries/fr.md) | 33 | 63 | 48 | 144 |
 | 🇬🇪 [Georgia](countries/ge.md) | - | 8 | 4 | 12 |
-| 🇩🇪 [Germany](countries/de.md) | 38 | 102 | 99 | 239 |
+| 🇩🇪 [Germany](countries/de.md) | 38 | 102 | 100 | 240 |
 | 🇬🇮 [Gibraltar](countries/gi.md) | - | 4 | 9 | 13 |
 | 🇬🇷 [Greece](countries/gr.md) | 1 | 12 | 11 | 24 |
 | 🇬🇬 [Guernsey](countries/gg.md) | - | 5 | 2 | 7 |
@@ -80,7 +80,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇳🇱 [Netherlands](countries/nl.md) | 29 | 138 | 44 | 211 |
 | 🇲🇰 [North Macedonia](countries/mk.md) | - | 3 | 13 | 16 |
 | 🇳🇴 [Norway](countries/no.md) | 19 | 57 | 19 | 95 |
-| 🇵🇱 [Poland](countries/pl.md) | 16 | 10 | 21 | 47 |
+| 🇵🇱 [Poland](countries/pl.md) | 16 | 11 | 31 | 58 |
 | 🇵🇹 [Portugal](countries/pt.md) | 1 | 16 | 35 | 52 |
 | 🇷🇴 [Romania](countries/ro.md) | 3 | 46 | 61 | 110 |
 | 🇷🇺 [Russia](countries/ru.md) | 21 | 3 | - | 24 |
@@ -88,7 +88,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇷🇸 [Serbia](countries/rs.md) | - | 9 | 5 | 14 |
 | 🇸🇰 [Slovakia](countries/sk.md) | 4 | 31 | 28 | 63 |
 | 🇸🇮 [Slovenia](countries/si.md) | - | 8 | 53 | 61 |
-| 🇪🇸 [Spain](countries/es.md) | 6 | 38 | 18 | 62 |
+| 🇪🇸 [Spain](countries/es.md) | 6 | 39 | 18 | 63 |
 | 🇸🇪 [Sweden](countries/se.md) | 12 | 33 | 42 | 87 |
 | 🇨🇭 [Switzerland](countries/ch.md) | 35 | 86 | 26 | 147 |
 | 🇹🇷 [Türkiye](countries/tr.md) | 1 | 34 | 22 | 57 |
@@ -97,7 +97,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇻🇦 Vatican City | - | - | - | - |
 | 🇪🇺 [European Union institutions](countries/eu.md) | - | 4 | - | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 4 | 14 |
-| **Total** | **399** | **1316** | **1249** | **2964** |
+| **Total** | **399** | **1318** | **1260** | **2977** |
 
 ## Public bug bounties with cash rewards
 
