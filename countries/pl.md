@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Poland: 16 bug bounties, 10 disclosure policies and 20 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Poland: 16 bug bounties, 10 disclosure policies and 21 security contacts, each with a link to its source.
 
-**50 named entries** · 46 active · 3 uncertain · 1 paused
+**51 named entries** · 47 active · 3 uncertain · 1 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (18) · [Disclosure policies](#disclosure-policies) (11) · [Contact only](#contact-only) (21)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (18) · [Disclosure policies](#disclosure-policies) (11) · [Contact only](#contact-only) (22)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -70,6 +70,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[home.pl](https://home.pl)|[security.txt](https://home.pl/.well-known/security.txt)|-|
 |[IAI](https://www.idosell.com) - [IdoSell](https://www.idosell.com)|[security.txt](https://iai-sa.com/.well-known/security.txt)|-|
 |[IdoSell](https://www.idosell.com)|[security.txt](https://www.iai-sa.com/.well-known/security.txt)|The contact file of the online store platform in Szczecin gives security@iaisa.com.<br>[IdoSell contact page](https://www.idosell.com/pl/kontakt-idosell/)|
+|[LITEX SERVICE](https://litexservice.pl)|[security.txt](https://litexservice.pl/.well-known/security.txt)|The contact file of the IT services company gives security@litexservice.pl. The company is registered in Ostrów Wielkopolski.<br>[KRS court register record](https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000150851?rejestr=P&format=json)|
 |[mBank](https://www.mbank.pl)|[Contact](https://www.mbank.pl/bezpieczenstwo/cert/)|CERT mBank accepts reports of vulnerabilities. The security.txt has no Expires field.<br>[security.txt](https://mbank.pl/.well-known/security.txt)|
 |[Medup Technology](https://kello.md) - [Kello](https://kello.md)|[security.txt](https://kello.md/.well-known/security.txt)|The contact file gives support@kello.md and expires on 2027-10-06. The registered company in Starachowice makes the medical software.<br>[Kello contact page](https://kello.md/kontakt)|
 |[Mirjan24](https://www.mirjan24.com)|[security.txt](https://mirjan24.com/.well-known/security.txt)|The contact file of the furniture shop in Baranów gives security@mirjan24.com and expires on 2026-12-31.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/259400WCQROV8ME5KJ57)|

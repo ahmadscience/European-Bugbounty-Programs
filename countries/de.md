@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Germany: 38 bug bounties, 93 disclosure policies and 88 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Germany: 38 bug bounties, 94 disclosure policies and 90 security contacts, each with a link to its source.
 
-**225 named entries** · 219 active · 3 uncertain · 3 paused
+**228 named entries** · 222 active · 3 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (34) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (95) · [Contact only](#contact-only) (89) · [Hall of Fame](#hall-of-fame) (21)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (34) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (96) · [Contact only](#contact-only) (91) · [Hall of Fame](#hall-of-fame) (21)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -128,6 +128,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Kirby](https://getkirby.com)|[Policy](https://getkirby.com/security)<br>[security.txt](https://getkirby.com/.well-known/security.txt)|-|Reports go to security@getkirby.com. The content management system is made by Content Folder GmbH & Co. KG.<br>[Kirby contact page](https://getkirby.com/contact)|
 |[komoot](https://www.komoot.com)|[Policy](https://www.komoot.com/security/bug-bounty)<br>[security.txt](https://www.komoot.com/.well-known/security.txt)|-|The outdoor route app in Schönefeld calls its page a reward program. Reports go to the address on the page. The contact file expired in 2022.<br>[komoot imprint](https://www.komoot.com/imprint)|
 |[linqi](https://linqi.help)|[Policy](https://linqi.help/en/reference/security/vulnerability-disclosure-policy)|-|The process software maker takes product reports at security@linqi.de.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/linqi)|
+|[Matrix42](https://matrix42.com)|[Policy](https://docs.matrix42.com/en_US/3885798_vulnerability-disclosure-policy)<br>[security.txt](https://www.matrix42.com/.well-known/security.txt)|-|The Frankfurt software maker covers its own products and services. Reports go to psirt@matrix42.com.<br>[Matrix42 imprint](https://www.matrix42.com/en/imprint)|
 |[MEIKO](https://www.meiko.com)|[Policy](https://meiko.com/cyber-security)<br>[security.txt](https://www.meiko.com/.well-known/security.txt)|-|The policy covers the products of the dishwashing technology maker in Offenburg.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900BPLYIPA6WWCP28)|
 |[MENNEKES](https://www.mennekes.org)|[Policy](https://www.mennekes.org/company/security/disclosure-of-vulnerabilities)<br>[security.txt](https://www.mennekes.org/.well-known/security.txt)|-|The coordinated disclosure policy covers charging products and plugs. Product reports go to psirt@mennekes.org and infrastructure reports to csirt@mennekes.org. MENNEKES is based in Kirchhundem.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900TD6ATYNBROLZ98)|
 |[Mercedes-Benz](https://www.mercedes-benz.com)|[Policy](https://www.mercedes-benz.com/en/whitehat/)<br>[security.txt](https://mercedes-benz.com/.well-known/security.txt)|-|The vulnerability reporting programme covers Mercedes-Benz products and services; no reward is listed.|
@@ -175,6 +176,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 
 |Organization|Reporting|Notes and source|
 |---|---|---|
+|[3st kommunikation](https://3st.de)|[security.txt](https://www.3st.de/.well-known/security.txt)|The contact file of the communications agency in Mainz gives security@3st.de.<br>[3st imprint](https://3st.de/impressum)|
 |[About You](https://aboutyou.com)|[security.txt](https://aboutyou.com/.well-known/security.txt)|The contact file gives security@aboutyou.com.|
 |[ACO Group](https://www.aco.com)|[security.txt](https://www.aco.com/.well-known/security.txt)|The contact file of the drainage and building products group in Büdelsdorf gives security@aco.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900FY9PYE1J9LMG85)|
 |[adesso](https://www.adesso.de)|[security.txt](https://www.adesso-group.de/.well-known/security.txt)|The contact file of the IT services group in Dortmund gives security@adesso.de.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900KOICE97ZSA1O52)|
@@ -246,6 +248,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Scalable Capital](https://www.scalable.capital)|[security.txt](https://de.scalable.capital/.well-known/security.txt)|The contact file gives security@scalable.capital.|
 |[SIMON PROtec](https://simon-protec.com)|[security.txt](https://simon-protec.com/.well-known/security.txt)|The contact file of the building technology maker in Passau gives security@simon-protec.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/391200UQVNCYV3S70A84)|
 |[Storck](https://www.storck.com)|[security.txt](https://www.storck.com/.well-known/security.txt)|The contact file of the confectionery maker in Halle gives it-security@de.storck.com and expires on 2026-12-31.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900YNBT62HCUPRG10)|
+|[STREICHER Group](https://streicher.de)|[security.txt](https://www.streicher.de/.well-known/security.txt)|The contact file of the construction and engineering group in Deggendorf gives it-security@streicher.de. The file expires on 2026-12-31.<br>[STREICHER imprint](https://www.streicher.de/impressum)|
 |[SWR](https://www.swr.de)|[security.txt](https://www.swr.de/.well-known/security.txt)|The contact file gives it-sicherheit@swr.de.|
 |[Tchibo](https://www.tchibo.de)|[security.txt](https://www.tchibo.de/.well-known/security.txt)|The contact file of the coffee and retail company in Hamburg gives security@tchibo.de.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900XMANN03JXXOA57)|
 |[Technical University of Munich](https://www.tum.de)|[security.txt](https://tum.de/.well-known/security.txt)|-|

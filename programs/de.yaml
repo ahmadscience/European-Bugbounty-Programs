@@ -2421,3 +2421,37 @@
   source: https://www.cve.org/PartnerInformation/ListofPartners/partner/CERTVDE
   source_name: CVE partner record
   comment: The response team for industrial automation takes reports about its partners' products at info@cert.vde.com or through its form.
+
+- name: STREICHER Group
+  url: https://streicher.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.streicher.de/.well-known/security.txt
+  source: https://www.streicher.de/impressum
+  source_name: STREICHER imprint
+  comment: The contact file of the construction and engineering group in Deggendorf gives it-security@streicher.de. The file expires on 2026-12-31.
+
+- name: Matrix42
+  url: https://matrix42.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://docs.matrix42.com/en_US/3885798_vulnerability-disclosure-policy
+  rewards: []
+  security_txt: https://www.matrix42.com/.well-known/security.txt
+  source: https://www.matrix42.com/en/imprint
+  source_name: Matrix42 imprint
+  comment: The Frankfurt software maker covers its own products and services. Reports go to psirt@matrix42.com.
+
+- name: "3st kommunikation"
+  url: https://3st.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.3st.de/.well-known/security.txt
+  source: https://3st.de/impressum
+  source_name: 3st imprint
+  comment: The contact file of the communications agency in Mainz gives security@3st.de.

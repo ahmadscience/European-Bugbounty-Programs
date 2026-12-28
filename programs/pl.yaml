@@ -518,3 +518,14 @@
   source: https://www.cve.org/PartnerInformation/ListofPartners/partner/Satel
   source_name: CVE partner record
   comment: The alarm system maker's policy covers its hardware, software and online services. Reports go to psirt@satel.pl or through its form.
+
+- name: LITEX SERVICE
+  url: https://litexservice.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://litexservice.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000150851?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The contact file of the IT services company gives security@litexservice.pl. The company is registered in Ostrów Wielkopolski.

@@ -31,7 +31,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**2955 named entries** in 55 countries · 2794 active · 399 bug bounties · 1255 disclosure policies · 1140 contact only · Last updated 2026-12-28
+**3013 named entries** in 55 countries · 2852 active · 399 bug bounties · 1269 disclosure policies · 1184 contact only · Last updated 2026-12-28
 
 ## Countries
 
@@ -50,14 +50,14 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇧🇬 [Bulgaria](countries/bg.md) | 5 | 15 | 9 | 29 |
 | 🇭🇷 [Croatia](countries/hr.md) | 1 | 11 | 23 | 35 |
 | 🇨🇾 [Cyprus](countries/cy.md) | 8 | 13 | 4 | 25 |
-| 🇨🇿 [Czechia](countries/cz.md) | 10 | 15 | 40 | 65 |
+| 🇨🇿 [Czechia](countries/cz.md) | 10 | 28 | 81 | 119 |
 | 🇩🇰 [Denmark](countries/dk.md) | 2 | 19 | 19 | 40 |
 | 🇪🇪 [Estonia](countries/ee.md) | 8 | 28 | 52 | 88 |
 | 🇫🇴 [Faroe Islands](countries/fo.md) | - | 1 | 23 | 24 |
 | 🇫🇮 [Finland](countries/fi.md) | 10 | 58 | 78 | 146 |
 | 🇫🇷 [France](countries/fr.md) | 33 | 63 | 47 | 143 |
 | 🇬🇪 [Georgia](countries/ge.md) | - | 8 | 4 | 12 |
-| 🇩🇪 [Germany](countries/de.md) | 38 | 93 | 88 | 219 |
+| 🇩🇪 [Germany](countries/de.md) | 38 | 94 | 90 | 222 |
 | 🇬🇮 [Gibraltar](countries/gi.md) | - | 4 | 9 | 13 |
 | 🇬🇷 [Greece](countries/gr.md) | 1 | 12 | 11 | 24 |
 | 🇬🇬 [Guernsey](countries/gg.md) | - | 5 | 2 | 7 |
@@ -80,7 +80,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇳🇱 [Netherlands](countries/nl.md) | 29 | 134 | 38 | 201 |
 | 🇲🇰 [North Macedonia](countries/mk.md) | - | 3 | 13 | 16 |
 | 🇳🇴 [Norway](countries/no.md) | 19 | 57 | 18 | 94 |
-| 🇵🇱 [Poland](countries/pl.md) | 16 | 10 | 20 | 46 |
+| 🇵🇱 [Poland](countries/pl.md) | 16 | 10 | 21 | 47 |
 | 🇵🇹 [Portugal](countries/pt.md) | 1 | 16 | 34 | 51 |
 | 🇷🇴 [Romania](countries/ro.md) | 3 | 46 | 61 | 110 |
 | 🇷🇺 [Russia](countries/ru.md) | 21 | 3 | - | 24 |
@@ -97,7 +97,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇻🇦 Vatican City | - | - | - | - |
 | 🇪🇺 [European Union institutions](countries/eu.md) | - | 4 | - | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 4 | 14 |
-| **Total** | **399** | **1255** | **1140** | **2794** |
+| **Total** | **399** | **1269** | **1184** | **2852** |
 
 ## Public bug bounties with cash rewards
 
