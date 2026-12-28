@@ -482,3 +482,14 @@
   source: https://www.eversportsmanager.com/imprint/
   source_name: Eversports imprint
   comment: The contact file of the sports booking platform in Vienna gives security@eversports.com.
+
+- name: Hargassner
+  url: https://www.hargassner.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.hargassner.com/.well-known/security.txt
+  source: https://www.hargassner.com/at-de/impressum
+  source_name: Hargassner imprint
+  comment: The contact file of the boiler maker in Weng gives product_security@hargassner.at. The Polish sites of Heiztechnik and Rakoczy use the same address.

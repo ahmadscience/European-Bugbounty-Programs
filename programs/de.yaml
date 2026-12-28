@@ -2668,3 +2668,138 @@
   source: https://www.kampmann.de/impressum
   source_name: Kampmann imprint
   comment: The contact file of the heating and ventilation maker in Lingen gives security-issues@kampmanngroup.com.
+
+- name: Albrecht Bäumer
+  url: https://www.baeumer.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.baeumer.pl/.well-known/security.txt
+  source: https://www.baeumer.com/de/impressum
+  source_name: Bäumer imprint
+  comment: The contact file of the foam cutting machine maker in Freudenberg gives security@baeumer.com.
+
+- name: EFAFLEX
+  url: https://www.efaflex.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://efaflex.com/.well-known/security.txt
+  source: https://www.efaflex.com/de/impressum
+  source_name: EFAFLEX imprint
+  comment: The contact file of the industrial door maker in Bruckberg gives security@efaflex.com.
+
+- name: Rossmann
+  url: https://www.rossmann.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.rossmann.pl/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900X331QLHQ7RN239
+  source_name: GLEIF record
+  comment: The contact file of the drugstore chain in Burgwedel gives security@rossmann.de. The file expires on 2026-12-31.
+
+- name: WILKA
+  url: https://www.wilka.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.wilka.de/security
+  rewards: []
+  security_txt: https://www.wilka.pl/.well-known/security.txt
+  source: https://www.wilka.de/impressum
+  source_name: WILKA imprint
+  comment: The lock maker in Velbert takes reports through this form and pays no bounty. Reports go to psirt@wilka.de.
+
+- name: Zalando
+  url: https://www.zalando.com
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://corporate.zalando.com/en/about-us/report-vulnerability
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/529900YRFFGH5AXU4S86
+  source_name: GLEIF record
+  comment: The fashion shop in Berlin links from this page to its disclosure program on Intigriti.
+
+- name: CBR Fashion
+  url: https://cbr.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.cbr.de/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900P5VUKYGYDL7K04
+  source_name: GLEIF record
+  comment: The contact file of the fashion group in Isernhagen gives web-security@cbr.de.
+
+- name: Thomas Group
+  url: https://thomas-gruppe.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.thomas-gruppe.de/.well-known/security.txt
+  source: https://www.thomas-gruppe.de/impressum
+  source_name: Thomas imprint
+  comment: The contact file of the concrete and logistics group in Simmern gives it-security@thomas-gruppe.de.
+
+- name: PHYTEC
+  url: https://phytec.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.phytec.de/support/psirt/
+  rewards: []
+  security_txt: https://www.phytec.de/.well-known/security.txt
+  source: https://www.phytec.de/impressum/
+  source_name: PHYTEC imprint
+  comment: The embedded board maker in Mainz publishes an encryption key for reports. Reports go to psirt@phytec.de.
+
+- name: Possehl Secure
+  url: https://possehl-secure.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.possehl-secure.de/cvd
+  rewards: []
+  security_txt: https://www.possehl-secure.de/security.txt
+  source: https://www.possehl-secure.de/impressum
+  source_name: Possehl Secure imprint
+  comment: The security electronics maker in Cologne supports encrypted reports. Reports go to psirt@support.possehl-secure.de.
+
+- name: ICIG Business Services
+  url: https://icig-bs.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://icig-bs.com/.well-known/security.txt
+  source: https://www.icig-bs.com/en/imprint
+  source_name: ICIG page footer
+  comment: The contact file of the industrial services company in Wuppertal gives Security@icig-bs.com.
+
+- name: DOLD
+  url: https://dold.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.dold.com/.well-known/security.txt
+  source: https://www.dold.com/de/impressum
+  source_name: DOLD page footer
+  comment: The contact file of the relay maker in Furtwangen gives psirt@dold.com.
+
+- name: Winkhaus
+  url: https://www.winkhaus.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.winkhaus.pl/informacje-prawne/vulnerabity-disclosure-policy
+  rewards: []
+  source: https://www.winkhaus.de/impressum
+  source_name: Winkhaus imprint
+  comment: The lock and window hardware maker takes reports through its reporting portal and answers in five days.

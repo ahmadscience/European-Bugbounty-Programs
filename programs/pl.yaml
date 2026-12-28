@@ -657,3 +657,752 @@
   source: https://zulawskibs.pl/
   source_name: Bank website
   comment: The contact file of the cooperative bank in Nowy Dwór Gdański gives security@zulawskibs.pl.
+
+- name: AAT Systemy Bezpieczeństwa
+  url: https://aat.pl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://security.aat.pl/polityka
+  rewards: []
+  security_txt: https://aat.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000838329?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The maker of the NOVUS and KaDe security systems pays no bounty. Reports go to security@aat.pl. The company is registered in Warsaw.
+
+- name: ArchiPlaner
+  url: https://archiplaner.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://archiplaner.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000880124?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The contact file of the floor plan software gives security@archiplaner.pl. The company is registered in Wrocław.
+
+- name: Asseco Business Solutions
+  url: https://assecobs.pl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://assecobs.pl/security/vulnerability-disclosure.md
+  rewards: []
+  security_txt: https://assecobs.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000028257?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The business software maker pays no bounty. Reports go to vuln@assecobs.pl. The company is registered in Lublin.
+
+- name: Auraco
+  url: https://auraco.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://auraco.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000516759?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The contact file of the data protection consultancy gives security@auraco.pl. The company is registered in Warsaw.
+
+- name: Brager
+  url: https://brager.pl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.brager.pl/pl/security
+  rewards: []
+  security_txt: https://brager.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000513883?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The heating controller maker also takes reports through a form on this page. Reports go to security@brager.com.pl. The company is registered in Pleszew.
+
+- name: Busko-Zdrój
+  url: https://busko.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.busko.pl/.well-known/security.txt
+  source: https://www.busko.pl/
+  source_name: Town website
+  comment: The contact file of the town and commune office gives security@umig.busko.pl and has no expiry date.
+
+- name: Connecta
+  url: https://connecta.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://connecta.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000262792?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The contact file of the Wrocław internet provider gives security@connecta.pl.
+
+- name: Ela-compil
+  url: https://ela.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ela.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000057074?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The contact file of the building security software maker gives security@ela.pl. The company is registered in Poznań.
+
+- name: Enter Air
+  url: https://enterair.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://enterair.pl/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/259400ISS4NOAMTC9I17
+  source_name: GLEIF record
+  comment: The contact file of the charter airline gives it.security@enterair.pl.
+
+- name: Grenton
+  url: https://grenton.pl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.grenton.com/security.html
+  rewards: []
+  security_txt: https://grenton.pl/.well-known/security.txt
+  source: https://www.grenton.com/contact.html
+  source_name: Grenton contacts
+  comment: The smart home maker in Kraków covers devices, apps and cloud services. Reports go to security@grenton.com.
+
+- name: Helion
+  url: https://helion.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://helion.pl/.well-known/security.txt
+  source: https://helion.pl/
+  source_name: Helion website
+  comment: The contact file of the publisher in Gliwice gives security@helion.pl and has no expiry date.
+
+- name: IC Solutions
+  url: https://icsolutions.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://icpen.pl/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000514504?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The contact file of the electronic signature software maker gives security@icsolutions.pl and has no expiry date. The company is registered in Poznań.
+
+- name: Idea Makers
+  url: https://ideamakers.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ideamakers.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000972285?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The contact file of the web software company gives security@ideamakers.pl. The company is registered in Katowice.
+
+- name: iFirma
+  url: https://ifirma.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.ifirma.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000281947?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The contact file of the online accounting service gives security@ifirma.pl. The company is registered in Wrocław.
+
+- name: Infover
+  url: https://infover.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://infover.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000397869?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The contact file of the IT services company gives security@infover.pl. The company is registered in Kielce.
+
+- name: INPROX
+  url: https://inprox.pl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.inprox.pl/bezpieczenstwo
+  rewards: []
+  security_txt: https://www.inprox.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000466649?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The IT services company takes incidents and vulnerabilities by email or phone. Reports go to security@inprox.pl. The company is registered in Gdańsk.
+
+- name: Inventia
+  url: https://inventia.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.inventia.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000023113?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The contact file of the telemetry device maker gives security@inventia.pl. The company is registered in Warsaw.
+
+- name: IP Connect
+  url: https://ipconnect.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ipconnect.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000099260?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The contact file of the critical communications integrator gives security@ipconnect.pl. The company is registered in Rybnik.
+
+- name: JTAB
+  url: https://justtakealesson.pl
+  unit: Just Take A Lesson
+  unit_url: https://justtakealesson.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://justtakealesson.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000830076?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The contact file of the English course site gives security@justtakealesson.pl. The company is registered in Warsaw.
+
+- name: ECBOX
+  url: https://ksefobieg.pl
+  unit: KSeFobieg
+  unit_url: https://ksefobieg.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ksefobieg.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000598921?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The contact file of the invoice approval service gives security@ksefobieg.pl. The company is registered in Warsaw.
+
+- name: Kolejowe Zakłady Łączności
+  url: https://kzl.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://kzl.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000157565?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The contact file of the railway systems maker gives security@kzl.com.pl. The company is registered in Bydgoszcz.
+
+- name: Lumel
+  url: https://lumel.com.pl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://cra.lumel.com.pl/
+  rewards: []
+  security_txt: https://www.lumel.com.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000592422?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The industrial automation maker takes reports through this form and accepts anonymous ones. Reports go to securityCRA@lumel.com.pl. The company is registered in Zielona Góra.
+
+- name: Koleje Mazowieckie
+  url: https://mazowieckie.com.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://mazowieckie.com.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000222735?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The contact file of the regional railway gives security@mazowieckie.com.pl. The company is registered in Warsaw.
+
+- name: MegaMarket
+  url: https://megamarket.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://megamarket.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000522574?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The contact file of the shop equipment supplier gives security@megamarket.pl. The company is registered in Chmielów.
+
+- name: Merrid Controls
+  url: https://merrid.com.pl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://merrid.com.pl/cybersecurity
+  rewards: []
+  security_txt: https://merrid.com.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000154220?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The industrial automation company follows coordinated disclosure. Reports go to cybersecurity@merrid.com.pl. The company is registered in Łódź. The file expires on 2027-01-01.
+
+- name: Domeny.tv MSERWIS
+  url: https://mserwis.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.mserwis.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0001090436?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The contact file of the domain and hosting company gives security@mserwis.pl. The company is registered in Wrocław.
+
+- name: Netventure
+  url: https://netventure.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.netventure.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000347932?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The contact file of the IT outsourcing company gives security@netventure.pl. The company is registered in Warsaw.
+
+- name: NoMonday
+  url: https://nomonday.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://nomonday.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000523216?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The contact file of the digital agency gives security@nomonday.pl. The company is registered in Rybnik.
+
+- name: Norwit
+  url: https://norwit.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.norwit.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000762835?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The contact file of the construction machine shop gives security@norwit.pl. The company is registered in Chorzów.
+
+- name: Independent Students' Association
+  url: https://nzs.org.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://nzs.org.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000166951?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The contact file of the student association NZS gives security@nzs.org.pl. The company is registered in Warsaw.
+
+- name: National Information Processing Institute
+  url: https://opi.org.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://opi.org.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000127372?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The contact file of the state research institute OPI PIB gives security@opi.org.pl. The company is registered in Warsaw.
+
+- name: PESA Bydgoszcz
+  url: https://pesa.pl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://pesa.pl/en/pesa-vulnerability-disclosure-programme/
+  rewards: []
+  security_txt: https://pesa.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000036552?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The train and tram maker accepts anonymous reports and has safe harbor rules. Reports go to csirt@pesa.pl. The company is registered in Bydgoszcz. The file expired on 2026-07-02.
+
+- name: Platan
+  url: https://platan.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.platan.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000815911?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The contact file of the telephone system maker gives security@platan.pl. The company is registered in Sopot.
+
+- name: Prodel Electronics
+  url: https://prodel.com.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://prodel.com.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0001008297?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The contact file of the electronics maker gives cybersecurity@prodel.com.pl. The company is registered in Zgierz.
+
+- name: QBICO
+  url: https://qbico.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://qbico.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000659792?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The contact file of the data services company gives security@qbico.pl. The company is registered in Wrocław.
+
+- name: Radio Wrocław
+  url: https://radiowroclaw.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://radiowroclaw.pl/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/259400OZ821KPQU10389
+  source_name: GLEIF record
+  comment: The contact file of the public regional radio station gives security@radiowroclaw.pl.
+
+- name: Rankomat
+  url: https://rankomat.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://rankomat.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000877277?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The contact file of the insurance comparison site gives security@rankomat.pl. The company is registered in Warsaw.
+
+- name: Revotech
+  url: https://revo3d.pl
+  unit: Revo3D
+  unit_url: https://revo3d.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://revo3d.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000817116?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The contact file of the 3D printer maker gives security@revo3d.pl. The company is registered in Czeladź.
+
+- name: R&G Plus
+  url: https://rg.com.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://rg.com.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000167331?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The contact file of the industrial software company gives security@rg.com.pl. The company is registered in Mielec.
+
+- name: SecIQ
+  url: https://seciq.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://seciq.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000175011?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The contact file of the security company gives security@seciq.pl. The company is registered in Lublin.
+
+- name: Sesto
+  url: https://sesto.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://sesto.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000311386?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The contact file of the machine and tool company gives security@sesto.pl. The company is registered in Łódź.
+
+- name: Payments Solution
+  url: https://simpay.pl
+  unit: SimPay
+  unit_url: https://simpay.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://simpay.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000711723?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The contact file of the online payment service gives security@simpay.pl. The company is registered in Krasnosielc.
+
+- name: SprintTech
+  url: https://sprinttech.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.sprinttech.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000230501?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The contact file of the security company gives soc@sprinttech.org. The company is registered in Gdańsk.
+
+- name: SprytnyKupiec
+  url: https://sprytnykupiec.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://sprytnykupiec.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000888869?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The contact file of the wholesale ordering platform gives security@sprytnykupiec.pl. The company is registered in Roczyny.
+
+- name: Vehis
+  url: https://vehis.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://vehis.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000778463?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The contact file of the car leasing company gives security@vehis.pl. The company is registered in Katowice.
+
+- name: Mazura
+  url: https://webdisk.pl
+  unit: WebDisk
+  unit_url: https://webdisk.pl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://webdisk.pl/vdp
+  rewards: []
+  security_txt: https://webdisk.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000971559?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The cloud storage service pays no bounty. Reports go to security@webdisk.io. The company is registered in Ząbki.
+
+- name: Zapytaj Lekarza
+  url: https://zapytaj-lekarza.pl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://zapytaj-lekarza.pl/security
+  rewards: []
+  security_txt: https://zapytaj-lekarza.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000819130?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The telemedicine service accepts reports in Polish and English. Reports go to security@zapytaj-lekarza.pl. The company is registered in Chełm.
+
+- name: "123drukuj"
+  url: https://123drukuj.pl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.123drukuj.pl/page/responsible_disclosure.html
+  rewards: []
+  security_txt: https://www.123drukuj.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000274836?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The ink and toner shop answers reports under a published disclosure policy. Reports go to security@123drukuj.pl. The company is registered in Żerniki Wrocławskie.
+
+- name: Abexil
+  url: https://abexil.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://abexil.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0001010083?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The contact file of the cleaning and garden machine shop gives security@abexil.pl. The company is registered in Warsaw.
+
+- name: SmartWeb Media
+  url: https://android.com.pl
+  unit: Android.com.pl
+  unit_url: https://android.com.pl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://android.com.pl/.well-known/security-policy.txt
+  rewards: []
+  security_txt: https://android.com.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000620406?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The technology news site pays no rewards and ignores automated scan results. Reports go to security@android.com.pl. The company is registered in Warsaw.
+
+- name: CMA PL
+  url: https://cma.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://cma.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000287685?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The contact file of the event technology company gives security@cma.pl. The company is registered in Kraków.
+
+- name: DevaGroup
+  url: https://devagroup.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://devagroup.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000904014?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The contact file of the marketing agency gives security@devagroup.pl. The company is registered in Kraków.
+
+- name: Enika
+  url: https://enika.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.enika.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000247470?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The contact file of the tram and bus electronics maker gives security@enika.pl. The company is registered in Łódź.
+
+- name: Kombud
+  url: https://kombud.com.pl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://kombud.com.pl/security/vulnerability-disclosure-policy
+  rewards: []
+  security_txt: https://kombud.com.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000101312?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The railway signalling maker promises no reward. Reports go to psirt@kombudgroup.com. The company is registered in Radom.
+
+- name: MSG Siedlecki Group
+  url: https://medycynapracy24.pl
+  unit: Medycyna Pracy 24
+  unit_url: https://medycynapracy24.pl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://medycynapracy24.pl/security-policy
+  rewards: []
+  security_txt: https://medycynapracy24.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0001215875?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The occupational medicine service asks for steps to reproduce the issue. Reports go to security@medycynapracy24.pl. The company is registered in Grodzisk Mazowiecki.
+
+- name: PayU
+  url: https://payu.pl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://corporate.payu.com/responsible-disclosure-policy/
+  rewards: []
+  security_txt: https://poland.payu.com/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000274399?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The policy covers the payu.pl, payu.ro and payu.com sites. Reports go to security@payu.com. The company is registered in Poznań.
+
+- name: Polska Spółka Gazownictwa
+  url: https://psgaz.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.psgaz.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000374001?rejestr=P&format=json
+  source_name: Polish court register
+  comment: The contact file of the national gas network operator gives soc@psgaz.pl.
+
+- name: MailingR
+  url: https://zanfia.com
+  unit: Zanfia
+  unit_url: https://zanfia.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://zanfia.com/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000922648?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The contact file of the course and newsletter platform gives bezpieczenstwo@zanfia.com. The company is registered in Warsaw.
+
+- name: OneCare
+  url: https://onecare.com.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://onecare.com.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0001221324?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The contact file of the medical software maker gives bezpieczenstwo@onecare.com.pl. The company is registered in Kręczki.
+
+- name: Kombotech
+  url: https://kombotech.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://kombotech.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000973450?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The contact file of the IT company gives security@kombotech.pl. The company is registered in Koszalin.
+
+- name: iLabs
+  url: https://ilabs.dev
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ilabs.dev/.well-known/security.txt
+  source: https://sitecare.pl/kontakt/
+  source_name: SiteCare contacts
+  comment: The contact file of the software company gives security@ilabs.dev.
+
+- name: SoftwareStudio Group
+  url: https://softwarestudio.com.pl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.softwarestudio.com.pl/polityka-ujawniania-podatnosci/
+  rewards: []
+  security_txt: https://www.softwarestudio.com.pl/.well-known/security.txt
+  source: https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0001238555?rejestr=P&format=json
+  source_name: KRS court register record
+  comment: The warehouse software maker asks for the word PODATNOŚĆ in the subject line. Reports go to pomoc@softwarestudio.com.pl. The company is registered in Dąbrowa.
+
+- name: FLIS
+  url: https://flis.pl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://flis.pl/bezpieczenstwo/
+  rewards: []
+  security_txt: https://flis.pl/.well-known/security.txt
+  source: https://www.flis.pl/
+  source_name: FLIS website
+  comment: The sweets maker in Radziejowice explains how to report a flaw in its websites. Reports go to itflis@flis.pl.
+
+- name: RMF FM
+  url: https://rmf.fm
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.rmf.fm/security-policy.txt
+  rewards: []
+  security_txt: https://www.rmf.fm/security.txt
+  source: https://www.rmf.fm/regulamin.html
+  source_name: RMF FM terms
+  comment: The radio station says it has no bounty but asks to be told about problems. Reports go to issue@rmf.fm.
+
+- name: Happy Kids Foundation
+  url: https://www.happykids.org.pl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.happykids.org.pl/security.txt
+  source: https://www.happykids.org.pl/polityka-prywatnosci/
+  source_name: Foundation privacy notice
+  comment: The contact file of the foster care charity in Łódź gives security@happykids.ngo.
