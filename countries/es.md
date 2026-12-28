@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Spain: 6 bug bounties, 36 disclosure policies and 18 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Spain: 6 bug bounties, 37 disclosure policies and 18 security contacts, each with a link to its source.
 
-**65 named entries** · 60 active · 3 uncertain · 2 paused
+**66 named entries** · 61 active · 3 uncertain · 2 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (7) · [Private bug bounties](#private-bug-bounties) (3) · [Disclosure policies](#disclosure-policies) (37) · [Contact only](#contact-only) (18) · [Hall of Fame](#hall-of-fame) (3)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (7) · [Private bug bounties](#private-bug-bounties) (3) · [Disclosure policies](#disclosure-policies) (38) · [Contact only](#contact-only) (18) · [Hall of Fame](#hall-of-fame) (3)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -47,6 +47,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Arteche](https://www.arteche.com)|[Policy](https://www.arteche.com/es/cmis/document/default/848286f4-236d-4b55-896b-c9e503ea688e)|-|The electrical equipment maker takes product reports at psirt@arteche.com. The policy is a Spanish PDF.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/Arteche)|
 |[ATISoluciones](https://www.atisoluciones.com)|[Policy](https://www.atisoluciones.com/politica-cve)|-|The electronics design company takes product reports at cve@atisoluciones.com.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/ATIS)|
 |[Atlantis Global System](https://ags-atlantis.es)|[Policy](https://www.ags-atlantis.es/.well-known/CVD_policy.txt)<br>[security.txt](https://ags-atlantis.es/.well-known/security.txt)|-|The Almería trailer telematics company, part of Schmitz Cargobull, publishes its reporting policy in English. Reports go to cert@cargobull.com.<br>[Atlantis contact page](https://ags-atlantis.es/contacto/)|
+|[AUTA](https://auta.es)|[Policy](https://auta.es/politica-vulnerabilidades/)|-|The door entry system maker in Ribarroja del Turia takes reports about its products through the channel on this page.<br>[AUTA legal notice](https://auta.es/aviso-legal/)|
 |[Banco de España](https://www.bde.es)|[Policy](https://www.bde.es/wbe/en/punto-informacion/contenidos/csirt/divulgacion-coordinada-de-vulnerabilidades-cvd.html)<br>[security.txt](https://www.bde.es/.well-known/security.txt)|-|-|
 |[BBVA](https://www.bbva.com)|[Policy](https://vdp.bbva.com)|-|Hosted on YesWeHack VDP infrastructure.|
 |[Check-in Scan](https://www.checkinscan.com)|[Policy](https://www.checkinscan.com/security/)<br>[security.txt](https://www.checkinscan.com/.well-known/security.txt)|-|The disclosure policy covers the guest check-in service and takes reports at security@checkinscan.com. The company is based in Mijas.<br>[Check-in Scan legal notice](https://www.checkinscan.com/aviso-legal/)|

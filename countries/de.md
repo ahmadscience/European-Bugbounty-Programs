@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Germany: 38 bug bounties, 101 disclosure policies and 99 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Germany: 38 bug bounties, 102 disclosure policies and 99 security contacts, each with a link to its source.
 
-**244 named entries** · 238 active · 3 uncertain · 3 paused
+**245 named entries** · 239 active · 3 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (34) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (103) · [Contact only](#contact-only) (100) · [Hall of Fame](#hall-of-fame) (21)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (34) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (104) · [Contact only](#contact-only) (100) · [Hall of Fame](#hall-of-fame) (21)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -128,6 +128,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Infineon Technologies](https://www.infineon.com)|[Policy](https://www.infineon.com/quality/security/psirt)<br>[security.txt](https://www.infineon.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|Public recognition is opt-in for validated reports about internet-facing IT systems.<br>[Infineon Security Wall of Fame](https://www.infineon.com/about/company/cybersecurity/wall-of-fame)|
 |[IONOS](https://www.ionos.com)|[Policy](https://www.ionos.com/it-security)|-|Reports go to security@ionos.com. The web host is based in Montabaur. Its contact file expired in February 2026.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/54930038KPLOYRDHV375)|
 |[Jenoptik](https://www.jenoptik.com)|[Policy](https://jenoptik.com/security-policy)<br>[security.txt](https://www.jenoptik.es/.well-known/security.txt)|-|The optics group in Jena takes reports about its online services, software and hardware. Reports go to security@jenoptik.com.<br>[Jenoptik legal notice](https://www.jenoptik.com/legal-notice)|
+|[JOOLA](https://joola.de)|[Policy](https://joola.de/pages/sicherheitsluecke-melden)|-|The table tennis brand in Siebeldingen takes reports at security@joola.de.<br>[JOOLA legal notice](https://joola.de/policies/legal-notice)|
 |[KDE](https://kde.org)|[Policy](https://kde.org/info/security/)<br>[security.txt](https://kde.org/.well-known/security.txt)|-|No bug bounty. Reports go to security@kde.org. The association behind the free desktop software is registered in Germany.<br>[KDE e.V. contact page](https://ev.kde.org/contact/)|
 |[Keenetic](https://keenetic.com)|[Policy](https://keenetic.com/en/security)<br>[security.txt](https://keenetic.com/.well-known/security.txt)|-|The router maker in Offenbach takes vulnerability reports by form and at security@keenetic.com, with safe harbor. Its bug bounty is paused while it moves to a private Bugcrowd program.<br>[Keenetic legal information](https://keenetic.com/en/legal)|
 |[Kirby](https://getkirby.com)|[Policy](https://getkirby.com/security)<br>[security.txt](https://getkirby.com/.well-known/security.txt)|-|Reports go to security@getkirby.com. The content management system is made by Content Folder GmbH & Co. KG.<br>[Kirby contact page](https://getkirby.com/contact)|

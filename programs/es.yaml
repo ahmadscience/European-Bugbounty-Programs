@@ -744,3 +744,14 @@
   source: https://www.dacoruna.gal/
   source_name: Council website
   comment: The contact file of the provincial government gives seguridade@dacoruna.gal.
+
+- name: AUTA
+  url: https://auta.es
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://auta.es/politica-vulnerabilidades/
+  rewards: []
+  source: https://auta.es/aviso-legal/
+  source_name: AUTA legal notice
+  comment: The door entry system maker in Ribarroja del Turia takes reports about its products through the channel on this page.

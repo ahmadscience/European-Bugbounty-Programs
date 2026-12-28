@@ -2646,3 +2646,14 @@
   source: https://www.washtec.com/imprint
   source_name: WashTec imprint
   comment: The contact file of the car wash maker in Augsburg gives cyber-security@washtec.com.
+
+- name: JOOLA
+  url: https://joola.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://joola.de/pages/sicherheitsluecke-melden
+  rewards: []
+  source: https://joola.de/policies/legal-notice
+  source_name: JOOLA legal notice
+  comment: The table tennis brand in Siebeldingen takes reports at security@joola.de.
