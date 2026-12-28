@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Spain: 6 bug bounties, 37 disclosure policies and 18 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Spain: 6 bug bounties, 38 disclosure policies and 18 security contacts, each with a link to its source.
 
-**66 named entries** · 61 active · 3 uncertain · 2 paused
+**67 named entries** · 62 active · 3 uncertain · 2 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (7) · [Private bug bounties](#private-bug-bounties) (3) · [Disclosure policies](#disclosure-policies) (38) · [Contact only](#contact-only) (18) · [Hall of Fame](#hall-of-fame) (3)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (7) · [Private bug bounties](#private-bug-bounties) (3) · [Disclosure policies](#disclosure-policies) (39) · [Contact only](#contact-only) (18) · [Hall of Fame](#hall-of-fame) (3)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -62,6 +62,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Hellomatik](https://hellomatik.com)|[Policy](https://hellomatik.com/en/legal/security)<br>[security.txt](https://hellomatik.com/.well-known/security.txt)|-|Reports go to administracion@hellomatik.com. Run by the Spanish company Hellomatik S.L.<br>[Hellomatik privacy policy](https://hellomatik.com/en/legal/privacy)|
 |[Hepta Technologies](https://easypresta.es) - [EasyPresta](https://easypresta.es)|[Policy](https://easypresta.es/content/7-seguridad)<br>[security.txt](https://easypresta.es/.well-known/security.txt)|-|The PrestaShop module maker explains how to report a flaw and how customers are told. Reports go to security@easypresta.es.|
 |[INCIBE](https://www.incibe.es) - [INCIBE-CERT](https://www.incibe.es/en/incibe-cert)|[Policy](https://www.incibe.es/en/incibe-cert/about-us/vulnerability-disclosure-policy)|<span title="Hall of Fame">🏆</span>|National CSIRT and CVE CNA. Coordinates disclosure for third-party vulnerabilities.|
+|[Itresit Soluciones Informáticas](https://itresit.es) - [ITRES-CSIRT](https://itresit.es/en/itres-csirt-en/)|[Policy](https://itresit.es/en/itres-csirt-en/)|-|The IT company in Alcantarilla takes reports from researchers and customers through its response team.<br>[Itresit legal notice](https://itresit.es/aviso-legal/)|
 |[Jobandtalent](https://www.jobandtalent.com)|[Policy](https://www.jobandtalent.com/legal/vulnerability-disclosure-policy)<br>[security.txt](https://www.jobandtalent.com/.well-known/security.txt)|-|-|
 |[JOBO People Technologies](https://joboapp.es) - [JOBO](https://joboapp.es)|[Policy](https://joboapp.es/security-policy)<br>[security.txt](https://joboapp.es/.well-known/security.txt)|-|The security page of the hiring software has a section for responsible disclosure. Reports go to dpo@joboapp.es.<br>[JOBO legal notice](https://joboapp.es/legal-notice)|
 |[Mailsuite](https://mailsuite.com)|[Policy](https://mailsuite.com/en/responsible-vulnerability)|-|The policy says not to ask for payment. Reports go to security-report@mailsuite.com. The email tool, once called Mailtrack, is run by the Spanish company Mailsuite S.L.|
@@ -74,7 +75,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Sanoma](https://www.sanoma.com) - [Clickedu](https://clickedu.net)|[Policy](https://clickedu.net/ca/declaracio-divulgacio-responsable/)|-|The statement takes reports at security@clickedu.net. Clickart in L'Hospitalet de Llobregat runs the school platform.<br>[Clickedu privacy policy](https://clickedu.net/ca/politica-de-privacitat/)|
 |[SELAE](https://www.selae.es)|[Policy](https://www.selae.es/politica-de-divulgacion-responsable.pdf)<br>[security.txt](https://www.selae.es/.well-known/security.txt)|-|The state lottery company publishes a disclosure policy as a PDF. The site blocks automated reading. Reports go to incidentes.seginf@selae.es.|
 |[Stalwart Labs](https://stalw.art)|[Policy](https://stalw.art/legal/security/)<br>[security.txt](https://stalw.art/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|No paid bug bounty. Reports go to security@stalw.art. The mail server maker is the Spanish company Stalwart Labs S.L.<br>[Stalwart privacy policy](https://stalw.art/legal/privacy)|
-|[Startia Operadora](https://startia.es) - [STARTIA](https://startia.es)|[Policy](https://startia.es/csirt/rfc2350.txt)<br>[security.txt](https://startia.es/.well-known/security.txt)|-|The Córdoba internet provider describes how its response team works. Reports go to cert@startia.es.|
+|[Startia Operadora](https://startia.es) - [STARTIA](https://startia.es)|[Policy](https://startia.es/en/security)<br>[security.txt](https://startia.es/.well-known/security.txt)|-|The Córdoba internet provider publishes a disclosure policy and runs its own response team. Reports go to cert@startia.es.<br>[STARTIA response team profile](https://startia.es/csirt/rfc2350.txt)|
 |[Talleres ABSA](https://keya.es) - [KEYA](https://www.keyalocks.com)|[Policy](https://keyalocks.com/security)<br>[security.txt](https://www.keyalocks.com/security.txt)|-|The lock maker's Spanish policy covers its electronic locks and software. Reports go to security@keyalocks.com.|
 |[Telefónica](https://www.telefonica.com)|[Policy](https://vdp.digitalsec.telefonica.com)<br>[security.txt](https://www.telefonica.com/.well-known/security.txt)|-|Hosted on YesWeHack VDP infrastructure.|
 |[Velneo](https://velneo.es)|[Policy](https://velneo.es/mivelneo/politica-de-divulgacion-de-vulnerabilidades/)|-|The development platform maker takes reports at security@velneo.com.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/Velneo)|

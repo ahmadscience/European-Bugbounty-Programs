@@ -4,7 +4,7 @@
 
 Every organization in this directory with a published way to report a security vulnerability, in one searchable list.
 
-**3124 entries.** Press Ctrl+F or ⌘F and type a name. The country page has notes, sources and all reward details.
+**3125 entries.** Press Ctrl+F or ⌘F and type a name. The country page has notes, sources and all reward details.
 
 [0-9 and other](#0-9-and-other) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Y](#y) · [Z](#z)
 
@@ -1469,6 +1469,7 @@ Every organization in this directory with a published way to report a security v
 |**ITER Organization**|🌐 [International organisations](int.md)|Policy|[Policy](https://www.iter.org/vulnerability-report)|
 |**IThink**|🇱🇹 [Lithuania](lt.md)|Contact|[Contact](https://ithink.lt/en/trust/)|
 |**iTrack Ventures** / iTrackAML|🇯🇪 [Jersey](je.md)|Contact|[Contact](https://itrackaml.com/acceptable-use)|
+|**Itresit Soluciones Informáticas** / ITRES-CSIRT|🇪🇸 [Spain](es.md)|Policy|[Policy](https://itresit.es/en/itres-csirt-en/)|
 |**ITS**|🇧🇾 [Belarus](by.md)|Contact|[security.txt](https://its.by/.well-known/security.txt)|
 |**itslearning**|🇳🇴 [Norway](no.md)|Policy|[Policy](https://itslearning.com/privacy-commitment)|
 |**itsme**|🇧🇪 [Belgium](be.md)|Contact|[security.txt](https://www.itsme-id.com/.well-known/security.txt)|
@@ -2648,7 +2649,7 @@ Every organization in this directory with a published way to report a security v
 |**Starling Bank**|🇬🇧 [United Kingdom](gb.md)|Policy|[HackerOne](https://hackerone.com/starling_bank)|
 |**Starmax**|🇸🇮 [Slovenia](si.md)|Contact|[security.txt](https://starmax.si/.well-known/security.txt)|
 |**StarPRO** / FaturaPRO|🇽🇰 [Kosovo](xk.md)|Policy|[Policy](https://faturapro-ks.org/security-info)|
-|**Startia Operadora** / STARTIA|🇪🇸 [Spain](es.md)|Policy|[Policy](https://startia.es/csirt/rfc2350.txt)|
+|**Startia Operadora** / STARTIA|🇪🇸 [Spain](es.md)|Policy|[Policy](https://startia.es/en/security)|
 |**State Electoral Office**|🇪🇪 [Estonia](ee.md)|Contact|[security.txt](https://www.valimised.ee/.well-known/security.txt)|
 |**State Emergency Medical Service**|🇱🇻 [Latvia](lv.md)|Policy|[Policy](https://cvd.cert.lv/programs/view/95)|
 |**State Revenue Service**|🇱🇻 [Latvia](lv.md)|Policy|[Policy](https://cvd.cert.lv/programs/view/74)|

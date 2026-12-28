@@ -677,13 +677,13 @@
   unit_url: https://startia.es
   platform: none
   visibility: public
-  type: rdp
-  program_url: https://startia.es/csirt/rfc2350.txt
+  type: vdp
+  program_url: https://startia.es/en/security
   rewards: []
   security_txt: https://startia.es/.well-known/security.txt
   source: https://startia.es/csirt/rfc2350.txt
   source_name: STARTIA response team profile
-  comment: The Córdoba internet provider describes how its response team works. Reports go to cert@startia.es.
+  comment: The Córdoba internet provider publishes a disclosure policy and runs its own response team. Reports go to cert@startia.es.
 
 - name: Terapeutas Holis Global
   url: https://terapeutasholis.es
@@ -755,3 +755,16 @@
   source: https://auta.es/aviso-legal/
   source_name: AUTA legal notice
   comment: The door entry system maker in Ribarroja del Turia takes reports about its products through the channel on this page.
+
+- name: Itresit Soluciones Informáticas
+  url: https://itresit.es
+  unit: ITRES-CSIRT
+  unit_url: https://itresit.es/en/itres-csirt-en/
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://itresit.es/en/itres-csirt-en/
+  rewards: []
+  source: https://itresit.es/aviso-legal/
+  source_name: Itresit legal notice
+  comment: The IT company in Alcantarilla takes reports from researchers and customers through its response team.
