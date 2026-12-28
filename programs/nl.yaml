@@ -2190,3 +2190,28 @@
   source: https://www.ispweb.nl/contact
   source_name: ISPWeb contact page
   comment: The internet provider's response team answers reports within three working days.
+
+- name: Digital Revolution
+  url: https://www.123inkt.nl
+  unit: 123inkt
+  unit_url: https://www.123inkt.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.123inkt.nl/page/responsible_disclosure.html
+  rewards: []
+  security_txt: https://www.123tinta.es/.well-known/security.txt
+  source: https://www.123inkt.nl/page/responsible_disclosure.html
+  source_name: 123inkt disclosure page
+  comment: The Dutch office supplies group behind 123inkt takes reports about its shops by email and offers a PGP key. Reports go to security@123tinta.es.
+
+- name: WP Provider
+  url: https://wpprovider.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://wpprovider.es/.well-known/security.txt
+  source: https://wpprovider.nl/contact/
+  source_name: WP Provider contact page
+  comment: The contact file of the WordPress host gives security@wpprovider.nl.

@@ -438,3 +438,15 @@
   source: https://www.cve.org/PartnerInformation/ListofPartners/partner/Secomea
   source_name: CVE partner record
   comment: The industrial remote access company takes reports about its products and services at vulnerabilityreporting@secomea.com.
+
+- name: SoundEar
+  url: https://soundear.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://cloud.soundear.dk/security/
+  rewards: []
+  security_txt: https://www.soundear.com/.well-known/security.txt
+  source: https://soundear.com/
+  source_name: SoundEar website
+  comment: The noise meter maker fixes confirmed flaws free of charge and publishes what it fixed. Reports go to security@soundear.com.

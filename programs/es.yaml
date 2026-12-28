@@ -372,3 +372,163 @@
   source: https://www.cve.org/PartnerInformation/ListofPartners/partner/Velneo
   source_name: CVE partner record
   comment: The development platform maker takes reports at security@velneo.com.
+
+- name: Atlantis Global System
+  url: https://ags-atlantis.es
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.ags-atlantis.es/.well-known/CVD_policy.txt
+  rewards: []
+  security_txt: https://ags-atlantis.es/.well-known/security.txt
+  source: https://ags-atlantis.es/contacto/
+  source_name: Atlantis contact page
+  comment: The Almería trailer telematics company, part of Schmitz Cargobull, publishes its reporting policy in English. Reports go to cert@cargobull.com.
+
+- name: Motorflash Ibérica de Negocios
+  url: https://apexcrm.es
+  unit: ApexCRM
+  unit_url: https://apexcrm.es
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://apexcrm.es/.well-known/security.txt
+  source: https://apexcrm.es/aviso-legal
+  source_name: ApexCRM legal notice
+  comment: The contact file of the Madrid maker of software for car dealers gives security@apexcrm.es.
+
+- name: Arsys
+  url: https://arsys.es
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.arsys.es/it-security
+  rewards: [hall-of-fame]
+  security_txt: https://www.arsys.es/.well-known/security.txt
+  source: https://www.arsys.es/legal
+  source_name: Arsys legal notice
+  comment: The web host in Logroño, part of the IONOS group, has no bug bounty and thanks reporters in its hall of fame. Reports go to security@arsys.es.
+
+- name: FlexiDrop Technologies
+  url: https://flexidrop.es
+  unit: FlexiDrop
+  unit_url: https://flexidrop.es
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://flexidrop.es/seguridad/divulgacion
+  rewards: []
+  security_txt: https://flexidrop.es/.well-known/security.txt
+  source: https://flexidrop.es/
+  source_name: FlexiDrop website
+  comment: The ride and parcel sharing service in Gijón says it has no paid bounty for now. Reports go to security@flexidrop.es.
+
+- name: GuardedBox
+  url: https://guardedbox.es
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://guardedbox.es/.well-known/security.txt
+  source: https://www.guardedbox.es/aviso-legal-y-terminos-de-uso/
+  source_name: GuardedBox legal notice
+  comment: The contact file of the secure file exchange service in Guadalajara gives security@guardedbox.es and has no expiry date.
+
+- name: Opengea
+  url: https://intergrid.es
+  unit: Intergrid
+  unit_url: https://www.intergrid.cat
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.intergrid.cat/ca/security
+  rewards: []
+  security_txt: https://intergrid.es/.well-known/security.txt
+  source: https://intergrid.es/es/privacy-policy
+  source_name: Intergrid privacy page
+  comment: The Catalan hosting cooperative explains in Catalan how to report a vulnerability. Reports go to sistemes@intergrid.cat.
+
+- name: JOBO People Technologies
+  url: https://joboapp.es
+  unit: JOBO
+  unit_url: https://joboapp.es
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://joboapp.es/security-policy
+  rewards: []
+  security_txt: https://joboapp.es/.well-known/security.txt
+  source: https://joboapp.es/legal-notice
+  source_name: JOBO legal notice
+  comment: The security page of the hiring software has a section for responsible disclosure. Reports go to dpo@joboapp.es.
+
+- name: LawActive
+  url: https://lawactive.es
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://lawactive.es/.well-known/security.txt
+  source: https://lawactive.es/legal/politica-cookies
+  source_name: LawActive cookie page
+  comment: The contact file of the lawyer search service in Portugalete gives security@lawactive.es and has no expiry date.
+
+- name: PAYTEF
+  url: https://paytef.es
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://paytef.es/security
+  rewards: []
+  security_txt: https://paytef.es/.well-known/security.txt
+  source: https://paytef.es/politica-de-privacidad/
+  source_name: PAYTEF privacy page
+  comment: The payment company near Madrid confirms reports within five working days where possible. Reports go to security@paytef.es.
+
+- name: Pyramid Consulting
+  url: https://pyramidconsulting.es
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://pyramidconsulting.es/responsible-disclosure.txt
+  rewards: []
+  security_txt: https://www.pyramidconsulting.es/.well-known/security.txt
+  source: https://www.pyramidconsulting.es/politica-de-privacidad/
+  source_name: Pyramid privacy page
+  comment: The Madrid law and consulting firm confirms reports within five days. Reports go to security@pyramidconsulting.es.
+
+- name: RedSión
+  url: https://redsion.es
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://redsion.es/.well-known/security.txt
+  source: https://redsion.es/aviso-legal/
+  source_name: RedSión legal notice
+  comment: The contact file of the IT company in Madrid province gives security@redsion.es. The file expired on 2026-03-07.
+
+- name: SERESCO
+  url: https://seresco.es
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://seresco.es/.well-known/security.txt
+  source: https://seresco.es/aviso-legal-politica-uso/
+  source_name: SERESCO legal notice
+  comment: The contact file of the IT services company in Oviedo gives csirt@seresco.es.
+
+- name: Wandoo Finance
+  url: https://wandoo.es
+  unit: Wandoo
+  unit_url: https://wandoo.es
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://wandoo.es/.well-known/security.txt
+  source: https://wandoo.es/
+  source_name: Wandoo website
+  comment: The contact file of the online lender in Madrid gives security@wandoofinance.com.

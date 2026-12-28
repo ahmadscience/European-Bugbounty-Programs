@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Denmark: 2 bug bounties, 19 disclosure policies and 19 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Denmark: 2 bug bounties, 20 disclosure policies and 19 security contacts, each with a link to its source.
 
-**45 named entries** · 40 active · 5 uncertain · 0 paused
+**46 named entries** · 41 active · 5 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (2) · [Disclosure policies](#disclosure-policies) (21) · [Contact only](#contact-only) (22) · [Hall of Fame](#hall-of-fame) (2)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (2) · [Disclosure policies](#disclosure-policies) (22) · [Contact only](#contact-only) (22) · [Hall of Fame](#hall-of-fame) (2)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -43,6 +43,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Punktum dk](https://punktum.dk)|[Policy](https://punktum.dk/en/societal-responsibility/a-secure-dk/security-in-punktum-dk/responsible-disclosure-of-security-vulnerabilities)<br>[security.txt](https://punktum.dk/.well-known/security.txt)|-|Registry for the .dk domain, formerly DK Hostmaster.|
 |[Saxo Bank](https://www.home.saxo)|[Policy](https://www.home.saxo/legal/vulnerability-disclosure-policy/vulnerability-disclosure-policy)|<span title="Hall of Fame">🏆</span>|-|
 |[Secomea](https://www.secomea.com)|[Policy](https://www.secomea.com/cybersecurity-advisory/)|-|The industrial remote access company takes reports about its products and services at vulnerabilityreporting@secomea.com.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/Secomea)|
+|[SoundEar](https://soundear.com)|[Policy](https://cloud.soundear.dk/security/)<br>[security.txt](https://www.soundear.com/.well-known/security.txt)|-|The noise meter maker fixes confirmed flaws free of charge and publishes what it fixed. Reports go to security@soundear.com.<br>[SoundEar website](https://soundear.com/)|
 |[Teradyne](https://www.teradyne.com) - [Teradyne Robotics](https://www.universal-robots.com)|[Policy](https://www.universal-robots.com/articles/coordinated-disclosure/)|-|The policy covers Universal Robots and MiR products. It gives full attribution but no reward. Reports go to productsecurity@teradyne-robotics.com.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/TRO)|
 |[Tryg](https://tryg.com)|[Policy](https://tryg.com/en/responsible-disclosure/)|-|-|
 |[Umbraco](https://umbraco.com)|[Policy](https://umbraco.com/trust-center/security-and-umbraco/how-to-report-a-vulnerability-in-umbraco/)<br>[security.txt](https://umbraco.com/.well-known/security.txt)|-|Reports go to security@umbraco.com. The content management company is based in Odense.<br>[Umbraco contact page](https://umbraco.com/contact-us/)|

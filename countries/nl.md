@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in the Netherlands: 29 bug bounties, 135 disclosure policies and 40 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in the Netherlands: 29 bug bounties, 136 disclosure policies and 41 security contacts, each with a link to its source.
 
-**216 named entries** · 204 active · 9 uncertain · 3 paused
+**218 named entries** · 206 active · 9 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (25) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (144) · [Contact only](#contact-only) (40) · [Hall of Fame](#hall-of-fame) (34)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (25) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (145) · [Contact only](#contact-only) (41) · [Hall of Fame](#hall-of-fame) (34)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -93,6 +93,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[De Nederlandsche Bank](https://www.dnb.nl)|[Policy](https://www.dnb.nl/en/privacy-and-security/report-vulnerability/)|-|The Dutch central bank may pay a reward that depends on severity. Reports go to cvd@dnb.nl.|
 |[De Rechtspraak](https://www.rechtspraak.nl)|[Policy](https://www.rechtspraak.nl/Paginas/Meldpunt-kwetsbaarheden.aspx)|<span title="Swag">👕</span>|Dutch judiciary. Reports go through the NCSC form; useful reports receive a small token of thanks.|
 |[Decos](https://decos.com)|[Policy](https://info.decos.com/en/security)<br>[security.txt](https://decos.com/.well-known/security.txt)|-|Reports go to security@decos.com. The page says which reports can earn a reward. It covers the Dutch companies of Decos Technology Group.|
+|[Digital Revolution](https://www.123inkt.nl) - [123inkt](https://www.123inkt.nl)|[Policy](https://www.123inkt.nl/page/responsible_disclosure.html)<br>[security.txt](https://www.123tinta.es/.well-known/security.txt)|-|The Dutch office supplies group behind 123inkt takes reports about its shops by email and offers a PGP key. Reports go to security@123tinta.es.|
 |[Dirk van den Broek](https://www.dirk.nl)|[Policy](https://dirk.nl/meer/over-dirk/BugBountyProgram)<br>[security.txt](https://www.dirk.nl/.well-known/security.txt)|-|Despite the page name, no reward is described.|
 |[DIVD](https://www.divd.nl)|[Zerocopter](https://www.divd.nl/security/)<br>[security.txt](https://www.divd.nl/.well-known/security.txt)|-|Dutch Institute for Vulnerability Disclosure. Reports go through Zerocopter.|
 |[Driessen](https://www.driessen.nl)|[Intigriti](https://www.intigriti.com/programs/driessengroep/driessenvdp/detail)|-|-|
@@ -255,6 +256,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[VodafoneZiggo](https://www.vodafoneziggo.nl)|[security.txt](https://www.vodafone.nl/.well-known/security.txt)|security.txt links to a reporting page that no longer shows a policy.|
 |[Wageningen University & Research](https://www.wur.nl)|[security.txt](https://www.wur.nl/.well-known/security.txt)|-|
 |[WebOké](https://www.weboke.nl)|[security.txt](https://www.weboke.nl/.well-known/security.txt)|The contact file gives security@weboke.nl and expires on 2027-11-12. WebaWere Internet Solutions BV runs the web host from Abcoude.<br>[WebOké about page](https://www.weboke.nl/en/about-us)|
+|[WP Provider](https://wpprovider.nl)|[security.txt](https://wpprovider.es/.well-known/security.txt)|The contact file of the WordPress host gives security@wpprovider.nl.<br>[WP Provider contact page](https://wpprovider.nl/contact/)|
 
 ## Hall of Fame
 

@@ -2500,3 +2500,103 @@
   source: https://atruvia.de/impressum
   source_name: Atruvia imprint
   comment: The contact file of the IT provider of the German cooperative banks gives security-contact@atruvia.de.
+
+- name: Drahtseile24
+  url: https://www.drahtseile24.de
+  unit: Cablesacero24
+  unit_url: https://www.cablesacero24.es
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.cablesacero24.es/security-report
+  rewards: []
+  security_txt: https://www.cablesacero24.es/.well-known/security.txt
+  source: https://www.drahtseile24.de/impressum
+  source_name: Drahtseile24 imprint
+  comment: The German wire rope shop takes reports through a form and looks into each one.
+
+- name: imc Test & Measurement
+  url: https://www.imc-tm.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.imc-tm.com/about-imc/security-policy
+  rewards: []
+  security_txt: https://www.imc-tm.es/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900S5UZFE2KKVEE37
+  source_name: GLEIF LEI record
+  comment: The Berlin maker of measuring systems takes reports about its products and services through its reporting page.
+
+- name: KISTERS
+  url: https://www.kisters.eu
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.kisters.eu/kisters_is_vulnerabilitydisclosurepolicy/
+  rewards: []
+  security_txt: https://www.kisters.es/.well-known/security.txt
+  source: https://www.kisters.de/impressum
+  source_name: KISTERS imprint
+  comment: The Aachen software company for energy and water publishes its disclosure policy as a PDF.
+
+- name: Lamano
+  url: https://www.lamapoll.de
+  unit: LamaPoll
+  unit_url: https://www.lamapoll.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.lamapoll.es/.well-known/security.txt
+  source: https://www.lamapoll.de/Support/Impressum
+  source_name: LamaPoll imprint
+  comment: The contact file of the Berlin survey tool LamaPoll gives security@lamapoll.de. The file expires on 2027-01-01.
+
+- name: Schäfer Shop
+  url: https://www.schaefer-shop.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.schaefer-shop.es/.well-known/security.txt
+  source: https://www.schaefer-shop.de/impressum
+  source_name: Schäfer Shop imprint
+  comment: The contact file of the office equipment seller in Betzdorf gives security@schaefer-shop.digital.
+
+- name: Sario Marketing
+  url: https://www.textbroker.de
+  unit: Textbroker
+  unit_url: https://www.textbroker.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.textbroker.es/security.txt
+  source: https://www.textbroker.de/impressum
+  source_name: Textbroker imprint
+  comment: The contact file of the content service Textbroker in Mainz gives security@textbroker.com and has no expiry date.
+
+- name: WALDNER
+  url: https://www.waldner.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.waldner.de/de/schwachstelle-melden-product-security/
+  rewards: []
+  security_txt: https://www.waldner.es/.well-known/security.txt
+  source: https://www.waldner.de/de/impressum/
+  source_name: WALDNER imprint
+  comment: The maker of laboratories and packaging machines in Wangen takes product reports by form or email. Reports go to psirt@waldner.de.
+
+- name: Sysmex
+  url: https://www.sysmex-europe.com
+  unit: Sysmex Europe
+  unit_url: https://www.sysmex-europe.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.sysmex.es/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/5299008BPLZT1T4KJC32
+  source_name: GLEIF LEI record
+  comment: The contact file of the European headquarters of the lab equipment maker in Hamburg gives psirt@sysmex-europe.com for products and csirt@sysmex-europe.com for IT systems.
