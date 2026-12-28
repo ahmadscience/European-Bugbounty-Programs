@@ -4,7 +4,7 @@
 
 Every organization in this directory with a published way to report a security vulnerability, in one searchable list.
 
-**3226 entries.** Press Ctrl+F or ⌘F and type a name. The country page has notes, sources and all reward details.
+**3230 entries.** Press Ctrl+F or ⌘F and type a name. The country page has notes, sources and all reward details.
 
 [0-9 and other](#0-9-and-other) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Y](#y) · [Z](#z)
 
@@ -316,6 +316,7 @@ Every organization in this directory with a published way to report a security v
 |**Banque Cantonale Neuchâteloise**|🇨🇭 [Switzerland](ch.md)|Policy|[Policy](https://app.gobugfree.com/public/engagements/bcn/bcn-vdp)|
 |**Banque Transatlantique** / Banque Transatlantique Luxembourg|🇱🇺 [Luxembourg](lu.md)|Policy|[Policy](https://www.banquetransatlantique.lu/en/vulnerability-disclosure-policy.html)|
 |**Bar Ogilvy**|🇵🇹 [Portugal](pt.md)|Policy|[Policy](https://barogilvy.pt/responsible-disclosures-policy)|
+|**Barbora**|🇱🇹 [Lithuania](lt.md)|Contact|[security.txt](https://barbora.lt/.well-known/security.txt)|
 |**Barclays**|🇬🇧 [United Kingdom](gb.md)|Contact|[security.txt](https://home.barclays/.well-known/security.txt)|
 |**Barco** ⚠️|🇧🇪 [Belgium](be.md)|Policy|[Policy](https://www.barco.com/en/about/trust-center/responsible-disclosure)|
 |**BASF**|🇩🇪 [Germany](de.md)|Policy|[Policy](https://www.basf.com/global/en/legal/responsible-disclosure-statement)|
@@ -2248,6 +2249,7 @@ Every organization in this directory with a published way to report a security v
 |**Pexip**|🇳🇴 [Norway](no.md)|Policy|[Policy](https://www.pexip.com/trust-center/vulnerability-disclosure)|
 |**PGGM** ⚠️|🇳🇱 [Netherlands](nl.md)|Policy|[Policy](https://www.pggm.nl/en/responsible-disclosure)|
 |**Phaistos Networks** / BestPrice.gr|🇬🇷 [Greece](gr.md)|Contact|[Contact](https://www.bestprice.gr/.well-known/security.txt)|
+|**PharmIdea**|🇱🇻 [Latvia](lv.md)|Policy|[Policy](https://www.pharmidea.lv/en/security-policy/)|
 |**Phenomenal**|🇫🇮 [Finland](fi.md)|Contact|[security.txt](https://phenomenal.fi/.well-known/security.txt)|
 |**Philips**|🇳🇱 [Netherlands](nl.md)|Policy|[Policy](https://www.philips.com/a-w/security/coordinated-vulnerability-disclosure.html)|
 |**Phorest**|🇮🇪 [Ireland](ie.md)|Policy|[Policy](https://www.phorest.com/security/)|
@@ -2720,6 +2722,7 @@ Every organization in this directory with a published way to report a security v
 |**Spitfire**|🇹🇷 [Türkiye](tr.md)|Policy|[Policy](https://spitfire.tr/guvenlik)|
 |**Športno društvo Gorje**|🇸🇮 [Slovenia](si.md)|Contact|[security.txt](https://sd-gorje.si/.well-known/security.txt)|
 |**Spotify**|🇸🇪 [Sweden](se.md)|Bug bounty 💰|[HackerOne](https://hackerone.com/spotify)|
+|**Spotwise**|🇱🇻 [Latvia](lv.md)|Contact|[security.txt](https://spotwise.ai/.well-known/security.txt)|
 |**SprintTech**|🇵🇱 [Poland](pl.md)|Policy|[Policy](https://www.sprinttech.pl/csirt)|
 |**SprytnyKupiec**|🇵🇱 [Poland](pl.md)|Contact|[security.txt](https://sprytnykupiec.pl/.well-known/security.txt)|
 |**SPWeb**|🇨🇿 [Czechia](cz.md)|Policy|[Policy](https://spweb.cz/security-policy/)|
@@ -2883,6 +2886,7 @@ Every organization in this directory with a published way to report a security v
 |**Teleradio-Moldova** / Eurovision Moldova|🇲🇩 [Moldova](md.md)|Contact|[security.txt](https://eurovision.md/.well-known/security.txt)|
 |**Telia** / Telia Eesti|🇪🇪 [Estonia](ee.md)|Policy|[security.txt](https://www.telia.ee/.well-known/security.txt)|
 |**Telia Company**|🇸🇪 [Sweden](se.md)|Contact|[Trusted Introducer directory of security teams](https://trusted-introducer.org/trusted-introducer/directory/teams/teliacert/)|
+|**Telos**|🇱🇻 [Latvia](lv.md)|Contact|[security.txt](https://telos.lv/.well-known/security.txt)|
 |**Teltonika Networks**|🇱🇹 [Lithuania](lt.md)|Policy|[Policy](https://teltonika-networks.com/support/security-center)|
 |**Teltonika Telematics**|🇱🇹 [Lithuania](lt.md)|Policy|[Policy](https://www.teltonika-gps.com/support/cybersecurity-center)|
 |**TenneT**|🇳🇱 [Netherlands](nl.md)|Contact|[security.txt](https://www.tennet.eu/.well-known/security.txt)|

@@ -2778,7 +2778,7 @@
   type: contact-only
   rewards: []
   security_txt: https://icig-bs.com/.well-known/security.txt
-  source: https://www.icig-bs.com/en/imprint
+  source: https://www.icig-bs.com/impressum
   source_name: ICIG page footer
   comment: The contact file of the industrial services company in Wuppertal gives Security@icig-bs.com.
 
@@ -2789,7 +2789,7 @@
   type: contact-only
   rewards: []
   security_txt: https://www.dold.com/.well-known/security.txt
-  source: https://www.dold.com/de/impressum
+  source: https://www.dold.com/impressum
   source_name: DOLD page footer
   comment: The contact file of the relay maker in Furtwangen gives psirt@dold.com.
 

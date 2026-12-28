@@ -344,3 +344,14 @@
   source: https://vpsolutions.lt/trust/
   source_name: Trust page and operator
   comment: The Vilnius company invites vulnerability reports by email on its trust page.
+
+- name: Barbora
+  url: https://barbora.lt
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://barbora.lt/.well-known/security.txt
+  source: https://www.barbora.lt/info/kontaktai
+  source_name: Barbora contacts and operator
+  comment: The online grocery shop's file names its security team at soc@barbora.lt. The Latvian shop uses the same contact.

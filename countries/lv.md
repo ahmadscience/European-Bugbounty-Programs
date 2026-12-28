@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Latvia: 2 bug bounties, 37 disclosure policies and 1 security contact, each with a link to its source.
+Where to report a security vulnerability to organizations based in Latvia: 2 bug bounties, 38 disclosure policies and 3 security contacts, each with a link to its source.
 
-**40 named entries** · 40 active · 0 uncertain · 0 paused
+**43 named entries** · 43 active · 0 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (2) · [Disclosure policies](#disclosure-policies) (37) · [Contact only](#contact-only) (1)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (2) · [Disclosure policies](#disclosure-policies) (38) · [Contact only](#contact-only) (3) · [Hall of Fame](#hall-of-fame) (1)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -50,6 +50,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Motify](https://motify.lv)|[Policy](https://cvd.cert.lv/programs/view/46)|-|-|
 |[NIC.LV](https://www.nic.lv)|[Policy](https://cvd.cert.lv/programs/view/25)|-|-|
 |[OffSeq](https://offseq.com)|[Policy](https://cvd.cert.lv/programs/view/101)|-|-|
+|[PharmIdea](https://www.pharmidea.lv)|[Policy](https://www.pharmidea.lv/en/security-policy/)<br>[security.txt](https://www.pharmidea.lv/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The drug maker promises a reply within 10 business days and credits reporters who want it on its thanks page.<br>[PharmIdea website](https://www.pharmidea.lv/en/)|
 |[Request](https://request.lv)|[Policy](https://request.lv/security/vulnerability-disclosure-policy)<br>[security.txt](https://request.lv/.well-known/security.txt)|-|The Riga web agency takes reports at security@request.lv, with an encryption key. Its Estonian and Lithuanian sites use the same policy. The file expires on 2026-12-31.<br>[Request policy and operator](https://request.lv/lt/saugumas/pazeidziamumu-atskleidimo-politika/)|
 |[Riga East Clinical University Hospital](https://aslimnica.lv)|[Policy](https://cvd.cert.lv/programs/view/106)|-|-|
 |[Riga Technical University](https://www.rtu.lv)|[Policy](https://cvd.cert.lv/programs/view/58)|-|-|
@@ -72,6 +73,14 @@ Only a reporting channel is documented, such as a `security.txt`.
 |Organization|Reporting|Notes and source|
 |---|---|---|
 |[Andele Mandele](https://www.andelemandele.lv)|[security.txt](https://andelemandele.lv/.well-known/security.txt)|The contact file of the Latvian second-hand marketplace gives security@andelemandele.lv.<br>[Andele Mandele contact page](https://www.andelemandele.lv/info/4/kontakti/)|
+|[Spotwise](https://spotwise.ai)|[security.txt](https://spotwise.ai/.well-known/security.txt)|The ad monitoring company in Riga takes reports at security@spotwise.ai.<br>[Spotwise privacy policy and operator](https://spotwise.lv/privacy)|
+|[Telos](https://telos.lv)|[security.txt](https://telos.lv/.well-known/security.txt)|The online magazine of the association Peripatos has a security address in its file. The file has no expiry date.<br>[Telos website and publisher](https://www.telos.lv/)|
+
+## Hall of Fame
+
+These programs may credit researchers publicly. Terms vary.
+
+- [PharmIdea](https://www.pharmidea.lv/en/security-policy/)
 
 Generated from [`programs/lv.yaml`](../programs/lv.yaml). Do not edit this page by hand.
 
