@@ -4,7 +4,7 @@
 
 Every organization in this directory with a published way to report a security vulnerability, in one searchable list.
 
-**3063 entries.** Press Ctrl+F or ⌘F and type a name. The country page has notes, sources and all reward details.
+**3064 entries.** Press Ctrl+F or ⌘F and type a name. The country page has notes, sources and all reward details.
 
 [0-9 and other](#0-9-and-other) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Y](#y) · [Z](#z)
 
@@ -2019,7 +2019,7 @@ Every organization in this directory with a published way to report a security v
 |**NÚKIB**|🇨🇿 [Czechia](cz.md)|Policy|[Policy](https://nukib.gov.cz/cs/kontakty/cvd-politika/)|
 |**Numberly**|🇫🇷 [France](fr.md)|Contact|[security.txt](https://numberly.com/.well-known/security.txt)|
 |**Nutrio**|🇬🇪 [Georgia](ge.md)|Contact|[security.txt](https://nutrio.ge/.well-known/security.txt)|
-|**Nux**|🇨🇿 [Czechia](cz.md)|Contact|[security.txt](https://nux.cz/.well-known/security.txt)|
+|**Nux**|🇨🇿 [Czechia](cz.md)|Policy|[Policy](https://www.nux.cz/csirt/)|
 |**NWB Bank**|🇳🇱 [Netherlands](nl.md)|Policy|[Policy](https://www.nwbbank.com/en/responsible-disclosure)|
 |**NXP**|🇳🇱 [Netherlands](nl.md)|Policy|[Policy](https://www.nxp.com/support/support/product-security-vulnerability:PSIRT)|
 |**Nykredit**|🇩🇰 [Denmark](dk.md)|Contact|[security.txt](https://www.nykredit.dk/.well-known/security.txt)|
@@ -2722,6 +2722,7 @@ Every organization in this directory with a published way to report a security v
 |**Technische Universität Ilmenau**|🇩🇪 [Germany](de.md)|Contact|[security.txt](https://www.tu-ilmenau.de/.well-known/security.txt)|
 |**Technobabble**|🇭🇷 [Croatia](hr.md)|Contact|[security.txt](https://technobabble.hr/.well-known/security.txt)|
 |**TECHPLANET**|🇲🇩 [Moldova](md.md)|Policy|[Policy](https://techplanet.md/informatii/securitate/)|
+|**TECHSYS**|🇨🇿 [Czechia](cz.md)|Policy|[Policy](https://www.techsys.cz/politika-koordinovaneho-zverejnovani-zranitelnosti-cvd)|
 |**TegmenSoft**|🇹🇷 [Türkiye](tr.md)|Policy|[Policy](https://www.tegmensoft.com.tr/en/responsible-disclosure)|
 |**Tehisabiline**|🇪🇪 [Estonia](ee.md)|Policy|[Policy](https://tehisabiline.ee/avalikustamine/)|
 |**Teknet Arvutid**|🇪🇪 [Estonia](ee.md)|Contact|[security.txt](https://teknet.ee/.well-known/security.txt)|

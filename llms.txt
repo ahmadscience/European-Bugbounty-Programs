@@ -1,6 +1,6 @@
 # European Bugbounty Programs
 
-> A directory of bug bounty programs, vulnerability disclosure policies (VDP) and security contacts of organizations based in Europe. 3063 entries, 2902 active, each with a link to its source.
+> A directory of bug bounty programs, vulnerability disclosure policies (VDP) and security contacts of organizations based in Europe. 3064 entries, 2903 active, each with a link to its source.
 
 Use it to answer where to report a security vulnerability to a European organization, which European programs pay rewards, and what is known for one country.
 
@@ -31,7 +31,7 @@ Use it to answer where to report a security vulnerability to a European organiza
 - [Bulgaria](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/bg.md): 29 active
 - [Croatia](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/hr.md): 35 active
 - [Cyprus](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/cy.md): 25 active
-- [Czechia](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/cz.md): 160 active
+- [Czechia](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/cz.md): 161 active
 - [Denmark](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/dk.md): 40 active
 - [Estonia](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/ee.md): 88 active
 - [Faroe Islands](https://raw.githubusercontent.com/ahmadscience/European-Bugbounty-Programs/main/countries/fo.md): 24 active

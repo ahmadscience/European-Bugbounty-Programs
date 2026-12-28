@@ -529,7 +529,8 @@
   url: https://nux.cz
   platform: none
   visibility: public
-  type: contact-only
+  type: vdp
+  program_url: https://www.nux.cz/csirt/
   rewards: []
   security_txt: https://nux.cz/.well-known/security.txt
   source: https://nux.cz/
@@ -1851,3 +1852,14 @@
   source: https://ares.gov.cz/ekonomicke-subjekty-v-be/rest/ekonomicke-subjekty/29752736
   source_name: ARES business register record
   comment: The Prague institute publishes the scope, rules and response times for vulnerability reports about its systems. It pays no money but thanks reporters in a hall of fame.
+
+- name: TECHSYS
+  url: https://www.techsys.cz
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.techsys.cz/politika-koordinovaneho-zverejnovani-zranitelnosti-cvd
+  rewards: []
+  source: https://www.techsys.cz/
+  source_name: TECHSYS website
+  comment: The maker of energy monitoring and control systems takes product reports at psirt@techsys.cz and confirms them within three working days. It names reporters in its notices and pays no money.
