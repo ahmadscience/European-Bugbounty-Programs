@@ -658,7 +658,7 @@ Every organization in this directory with a published way to report a security v
 |**Compass Security**|🇨🇭 [Switzerland](ch.md)|Bug bounty 💰|[Policy](https://bugbounty.compass-security.com/service-details.html?id=3)|
 |**Compass Security** / Hacking-Lab|🇨🇭 [Switzerland](ch.md)|Bug bounty 💰|[Policy](https://bugbounty.compass-security.com/service-details.html?id=4)|
 |**ComputoLab**|🇸🇮 [Slovenia](si.md)|Policy|[Policy](https://computolab.it/sicurezza)|
-|**concilio et labore**|🇩🇪 [Germany](de.md)|Policy|[Policy](https://financialcrime.lu/security/)|
+|**concilio et labore** / FinancialCrime.lu|🇩🇪 [Germany](de.md)|Policy|[Policy](https://financialcrime.lu/security/)|
 |**concilio et labore** / ifm.lu|🇩🇪 [Germany](de.md)|Policy|[Policy](https://ifm.lu/security/)|
 |**Conclusion**|🇳🇱 [Netherlands](nl.md)|Contact|[security.txt](https://conclusion.nl/.well-known/security.txt)|
 |**Concordia**|🇨🇭 [Switzerland](ch.md)|Contact|[security.txt](https://www.concordia.ch/.well-known/security.txt)|

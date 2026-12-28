@@ -2816,7 +2816,9 @@
   comment: The gas measuring device maker in Haselünne asks for the model and serial number. Reports go to edv@esders.de.
 
 - name: concilio et labore
-  url: https://financialcrime.lu
+  unit: FinancialCrime.lu
+  url: https://cetl.lu
+  unit_url: https://financialcrime.lu
   platform: none
   visibility: public
   type: vdp
@@ -2825,4 +2827,4 @@
   security_txt: https://financialcrime.lu/.well-known/security.txt
   source: https://financialcrime.lu/legal-notices/
   source_name: Legal notice and operator
-  comment: The compliance firm in Kordel runs FinancialCrime.lu and ifm.lu. It takes reports in English or German at e-mail@cetl.lu.
+  comment: This site has its own policy, separate from the one on ifm.lu. It takes reports in English or German at e-mail@cetl.lu.
