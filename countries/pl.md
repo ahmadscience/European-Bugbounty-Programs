@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Poland: 16 bug bounties, 32 disclosure policies and 76 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Poland: 16 bug bounties, 33 disclosure policies and 76 security contacts, each with a link to its source.
 
-**128 named entries** · 124 active · 3 uncertain · 1 paused
+**129 named entries** · 125 active · 3 uncertain · 1 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (18) · [Disclosure policies](#disclosure-policies) (33) · [Contact only](#contact-only) (77)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (18) · [Disclosure policies](#disclosure-policies) (34) · [Contact only](#contact-only) (77)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -62,6 +62,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Mazura](https://webdisk.pl) - [WebDisk](https://webdisk.pl)|[Policy](https://webdisk.pl/vdp)<br>[security.txt](https://webdisk.pl/.well-known/security.txt)|-|The cloud storage service pays no bounty. Reports go to security@webdisk.io. The company is registered in Ząbki.<br>[KRS court register record](https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000971559?rejestr=P&format=json)|
 |[Merrid Controls](https://merrid.com.pl)|[Policy](https://merrid.com.pl/cybersecurity)<br>[security.txt](https://merrid.com.pl/.well-known/security.txt)|-|The industrial automation company follows coordinated disclosure. Reports go to cybersecurity@merrid.com.pl. The company is registered in Łódź. The file expires on 2027-01-01.<br>[KRS court register record](https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000154220?rejestr=P&format=json)|
 |[MSG Siedlecki Group](https://medycynapracy24.pl) - [Medycyna Pracy 24](https://medycynapracy24.pl)|[Policy](https://medycynapracy24.pl/security-policy)<br>[security.txt](https://medycynapracy24.pl/.well-known/security.txt)|-|The occupational medicine service asks for steps to reproduce the issue. Reports go to security@medycynapracy24.pl. The company is registered in Grodzisk Mazowiecki.<br>[KRS court register record](https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0001215875?rejestr=P&format=json)|
+|[Nako Automation](https://nako.com.pl)|[Policy](https://nako.com.pl/en/vulnerability-disclosure/)|-|The Katowice automation company takes reports about its FlowVizJs software at biuro@nako.com.pl.<br>[Nako contacts](https://nako.com.pl/en/contact/)|
 |[Netguru](https://www.netguru.com)|[Policy](https://www.netguru.com/report-a-vulnerability)<br>[security.txt](https://netguru.com/.well-known/security.txt)|<span title="Swag">👕</span>|Rewards are swag only. Reports go to security@netguru.com. The software company is based in Poznań.<br>[Netguru contact page](https://www.netguru.com/estimate-project)|
 |[PayU](https://payu.pl)|[Policy](https://corporate.payu.com/responsible-disclosure-policy/)<br>[security.txt](https://poland.payu.com/.well-known/security.txt)|-|The policy covers the payu.pl, payu.ro and payu.com sites. Reports go to security@payu.com. The company is registered in Poznań.<br>[KRS court register record](https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000274399?rejestr=P&format=json)|
 |[PESA Bydgoszcz](https://pesa.pl)|[Policy](https://pesa.pl/en/pesa-vulnerability-disclosure-programme/)<br>[security.txt](https://pesa.pl/.well-known/security.txt)|-|The train and tram maker accepts anonymous reports and has safe harbor rules. Reports go to csirt@pesa.pl. The company is registered in Bydgoszcz. The file expired on 2026-07-02.<br>[KRS court register record](https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000036552?rejestr=P&format=json)|

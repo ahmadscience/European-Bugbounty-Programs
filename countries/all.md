@@ -4,7 +4,7 @@
 
 Every organization in this directory with a published way to report a security vulnerability, in one searchable list.
 
-**3219 entries.** Press Ctrl+F or ⌘F and type a name. The country page has notes, sources and all reward details.
+**3221 entries.** Press Ctrl+F or ⌘F and type a name. The country page has notes, sources and all reward details.
 
 [0-9 and other](#0-9-and-other) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Y](#y) · [Z](#z)
 
@@ -1026,6 +1026,7 @@ Every organization in this directory with a published way to report a security v
 |**Eryılmaz Bilgisayar**|🇹🇷 [Türkiye](tr.md)|Contact|[security.txt](https://eryilmaz.com/.well-known/security.txt)|
 |**esaqa**|🇩🇪 [Germany](de.md)|Policy|[Policy](https://esaqa.com/vulnerability-disclosure-policy)|
 |**ESAT** / Vol.sk|🇸🇰 [Slovakia](sk.md)|Policy|[Policy](https://vol.sk/security-policy)|
+|**Esders**|🇩🇪 [Germany](de.md)|Policy|[Policy](https://www.esders.pl/cyberbezpieczenstwo/)|
 |**ESET** ⚠️|🇸🇰 [Slovakia](sk.md)|Policy|[Policy](https://www.eset.com/int/security-vulnerability-reporting/)|
 |**Eshop-rychle**|🇨🇿 [Czechia](cz.md)|Contact|[security.txt](https://eshop-rychle.cz/.well-known/security.txt)|
 |**eSky**|🇵🇱 [Poland](pl.md)|Contact|[security.txt](https://esky.com/.well-known/security.txt)|
@@ -1974,6 +1975,7 @@ Every organization in this directory with a published way to report a security v
 |**N26**|🇩🇪 [Germany](de.md)|Bug bounty 💰|[Policy](https://n26.com/en-eu/bug-bounty-program)|
 |**n8n**|🇩🇪 [Germany](de.md)|Policy|[Policy](https://n8n.io/report-a-vulnerability/)|
 |**Najmojster**|🇸🇮 [Slovenia](si.md)|Contact|[security.txt](https://najmojster.si/.well-known/security.txt)|
+|**Nako Automation**|🇵🇱 [Poland](pl.md)|Policy|[Policy](https://nako.com.pl/en/vulnerability-disclosure/)|
 |**NAM system**|🇨🇿 [Czechia](cz.md)|Contact|[security.txt](https://nam.cz/.well-known/security.txt)|
 |**NAM system** / 1Box|🇨🇿 [Czechia](cz.md)|Contact|[security.txt](https://1box.cz/.well-known/security.txt)|
 |**NAM system** / HelpLivi|🇨🇿 [Czechia](cz.md)|Contact|[security.txt](https://helplivi.cz/.well-known/security.txt)|

@@ -2803,3 +2803,14 @@
   source: https://www.winkhaus.de/impressum
   source_name: Winkhaus imprint
   comment: The lock and window hardware maker takes reports through its reporting portal and answers in five days.
+
+- name: Esders
+  url: https://www.esders.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.esders.pl/cyberbezpieczenstwo/
+  rewards: []
+  source: https://www.esders.de/impressum/
+  source_name: Esders imprint
+  comment: The gas measuring device maker in Haselünne asks for the model and serial number. Reports go to edv@esders.de.

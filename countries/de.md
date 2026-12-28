@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Germany: 38 bug bounties, 107 disclosure policies and 107 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Germany: 38 bug bounties, 108 disclosure policies and 107 security contacts, each with a link to its source.
 
-**258 named entries** · 252 active · 3 uncertain · 3 paused
+**259 named entries** · 253 active · 3 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (34) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (109) · [Contact only](#contact-only) (108) · [Hall of Fame](#hall-of-fame) (21)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (34) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (110) · [Contact only](#contact-only) (108) · [Hall of Fame](#hall-of-fame) (21)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -108,6 +108,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Dürr Group](https://www.durr-group.com)|[Policy](https://www.durr-group.com/en/cybersecurity)|-|A web form takes reports on the products of the machinery group, including HOMAG, Schenck and iTAC.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/5299003APZ54EDTSRO20)|
 |[Erwin Hymer Group](https://www.erwinhymergroup.com)|[Policy](https://www.erwinhymergroup.com/product-security)|-|The product security page takes reports on motorhomes, apps and services at product-security@erwinhymergroup.com. The company is based in Bad Waldsee and belongs to Thor Industries.<br>[Erwin Hymer Group imprint](https://www.erwinhymergroup.com/de/impressum)|
 |[esaqa](https://esaqa.com)|[Policy](https://esaqa.com/vulnerability-disclosure-policy)|-|Reports about the company's products go to security@esaqa.com.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/esaqa)|
+|[Esders](https://www.esders.de)|[Policy](https://www.esders.pl/cyberbezpieczenstwo/)|-|The gas measuring device maker in Haselünne asks for the model and serial number. Reports go to edv@esders.de.<br>[Esders imprint](https://www.esders.de/impressum/)|
 |[Federal Office for Information Security](https://www.bsi.bund.de)|[Policy](https://mip2.bsi.bund.de/de/info-nis2-registrierung/)<br>[security.txt](https://www.bsi.bund.de/static/security/security.txt)|-|Germany's national coordinator. The BSI Portal accepts anonymous vulnerability reports.|
 |[Flix](https://global.flixbus.com)|[Policy](https://global.flixbus.com/responsible-disclosure)<br>[security.txt](https://responsible-disclosure.security.flix.tech/.well-known/security.txt)|-|Flix states that it does not offer bug bounties or other compensation for reports.|
 |[floragunn](https://search-guard.com)|[Policy](https://search-guard.com/disclosure-policy)|<span title="Hall of Fame">🏆</span>|The maker of Search Guard takes reports at security@search-guard.com and lists first reporters in its hall of fame.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/floragunn)|

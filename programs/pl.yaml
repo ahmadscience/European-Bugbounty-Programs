@@ -1419,3 +1419,14 @@
   source: https://proline.pl/kontakt
   source_name: Proline contacts
   comment: The computer shop near Wrocław takes reports about the products it sells through a form or at psirt@proline.pl.
+
+- name: Nako Automation
+  url: https://nako.com.pl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://nako.com.pl/en/vulnerability-disclosure/
+  rewards: []
+  source: https://nako.com.pl/en/contact/
+  source_name: Nako contacts
+  comment: The Katowice automation company takes reports about its FlowVizJs software at biuro@nako.com.pl.
