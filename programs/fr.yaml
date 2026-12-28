@@ -1487,3 +1487,14 @@
   source: https://www.yespark.fr/mentions-legales
   source_name: Yespark legal notice
   comment: The contact file of the Paris parking rental company gives security@yespark.fr.
+
+- name: Equans
+  url: https://www.equans.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.equans.com/.well-known/security.txt
+  source: https://search.gleif.org/#/record/969500YC6ZKE2VXLI756
+  source_name: GLEIF company record
+  comment: The technical services group in Courbevoie names its security team at csirt@equans.com and gives an encryption key.

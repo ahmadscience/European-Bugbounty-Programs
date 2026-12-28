@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Norway: 19 bug bounties, 57 disclosure policies and 19 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Norway: 19 bug bounties, 57 disclosure policies and 20 security contacts, each with a link to its source.
 
-**113 named entries** · 95 active · 15 uncertain · 3 paused
+**114 named entries** · 96 active · 15 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (9) · [Private bug bounties](#private-bug-bounties) (13) · [Disclosure policies](#disclosure-policies) (67) · [Contact only](#contact-only) (24) · [Hall of Fame](#hall-of-fame) (21)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (9) · [Private bug bounties](#private-bug-bounties) (13) · [Disclosure policies](#disclosure-policies) (67) · [Contact only](#contact-only) (25) · [Hall of Fame](#hall-of-fame) (21)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -131,6 +131,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |Organization|Reporting|Notes and source|
 |---|---|---|
 |[BankID Norge](https://www.bankid.no)|[security.txt](https://bankid.no/.well-known/security.txt)|No dedicated policy page found, only security.txt.|
+|[DNB](https://www.dnb.no)|[security.txt](https://www.dnb.no/.well-known/security.txt)|Norway's largest bank names its incident response team at irt@dnb.no. Sbanken uses the same contact.<br>[DNB about page](https://www.dnb.no/en/about-us)|
 |[Forsvaret](https://www.forsvaret.no)|[security.txt](https://www.forsvaret.no/.well-known/security.txt)|-|
 |[Gelato](https://www.gelato.com)|[security.txt](https://www.gelato.com/.well-known/security.txt)|Report vulnerabilities to responsible.disclosure@gelato.com.<br>[Gelato Trust Centre](https://www.gelato.com/trust)|
 |[Gjensidige](https://www.gjensidige.no)|[security.txt](https://www.gjensidige.no/.well-known/security.txt)|The contact file gives sikkerhet@gjensidige.no and expires on 2026-12-31.|

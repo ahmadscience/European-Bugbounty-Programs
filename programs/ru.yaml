@@ -261,3 +261,14 @@
   source_name: TeamHero offer and operator
   rewards: []
   comment: The policy gives security@teamhero.ru and states that no paid bug bounty is run. The offer places OOO AI Labs in Moscow.
+
+- name: Tensor
+  url: https://tensor.ru
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://tensor.ru/.well-known/security.txt
+  source: https://tensor.ru/contacts
+  source_name: Tensor contacts
+  comment: The business software company in Yaroslavl, maker of Saby, takes reports at security@tensor.ru. The file says a bug bounty is still being prepared. It expires on 2027-01-30.

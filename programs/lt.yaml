@@ -344,3 +344,118 @@
   source: https://vpsolutions.lt/trust/
   source_name: Trust page and operator
   comment: The Vilnius company invites vulnerability reports by email on its trust page.
+
+- name: Barbora
+  url: https://barbora.lt
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://barbora.lt/.well-known/security.txt
+  source: https://www.barbora.lt/info/kontaktai
+  source_name: Barbora contacts and operator
+  comment: The online grocery shop's file names its security team at soc@barbora.lt. The Latvian shop uses the same contact.
+
+- name: Apdailos
+  url: https://apdailos.lt
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://apdailos.lt/.well-known/security.txt
+  source: https://apdailos.lt/privatumo-politika
+  source_name: Apdailos privacy policy and operator
+  comment: The building trades platform takes reports at security@apdailos.lt.
+
+- name: LIPTA
+  url: https://lipta.lt
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://lipta.lt/.well-known/security.txt
+  source: https://lipta.lt/kontaktai
+  source_name: LIPTA contacts and operator
+  comment: The association of Lithuanian internet providers lists security@lipta.lt and an abuse mailbox.
+
+- name: Torena
+  url: https://www.torena.lt
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.torena.lt/en/policy/disclosure
+  rewards: []
+  security_txt: https://www.torena.lt/.well-known/security.txt
+  source: https://www.torena.lt/lt/contact
+  source_name: Torena contacts and operator
+  comment: The Kaunas company publishes a full policy with an encryption key. Reports go to security@torena.lt.
+
+- name: Vandens jėga
+  url: https://vandensjega.lt
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://vandensjega.lt/csirt
+  rewards: []
+  security_txt: https://vandensjega.lt/.well-known/security.txt
+  source: https://vandensjega.lt/kontaktai
+  source_name: Vandens jėga contacts and operator
+  comment: The water utilities association runs a security team for the sector. Reports go to soc@vandensjega.lt, with an encryption key.
+
+- name: Detagama
+  url: https://detagama.lt
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://detagama.lt/.well-known/security-policy.txt
+  rewards: []
+  security_txt: https://detagama.lt/.well-known/security.txt
+  source: https://detagama.lt/
+  source_name: Detagama website and operator
+  comment: The Kaunas tachograph supplier replies within 5 working days. Reports go to info@detagama.lt.
+
+- name: Bitcat
+  url: https://invox.lt
+  unit: INVOX
+  unit_url: https://invox.lt
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://invox.lt/.well-known/security.txt
+  source: https://invox.lt/privatumo-politika
+  source_name: INVOX privacy policy and operator
+  comment: The invoice scanning service of the Kaunas company takes reports at security@invox.lt.
+
+- name: Waavo
+  url: https://www.waavo.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://waavo.com/.well-known/security.txt
+  source: https://waavo.com/contact
+  source_name: Waavo contacts
+  comment: The travel software company in Vilnius takes reports at security@waavo.com.
+
+- name: Novus IT
+  url: https://novusit.lt
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://novusit.lt/.well-known/security.txt
+  source: https://novusit.lt/
+  source_name: Novus IT website and operator
+  comment: The IT support company in Vilnius takes reports at security@novusit.lt.
+
+- name: Rocket assistance
+  url: https://rocketassistance.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://rocketassistance.com/.well-known/security.txt
+  source: https://rocketassistance.com/
+  source_name: Rocket assistance website and operator
+  comment: The roadside help service takes reports at security@rocketassistance.com. The file expires on 2027-01-01.

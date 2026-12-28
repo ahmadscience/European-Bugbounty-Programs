@@ -899,3 +899,52 @@ Most contact files belong to site builders, hosts and shop platforms and were se
 - Rossmann ends on 2026-12-31 and Merrid Controls on 2027-01-01. The PESA file expired on 2026-07-02, but its policy page is current.
 
 **Link check.** On 2026-12-28 a full check of 8,990 URLs, run on the first Polish batch, returned 8,474 ok, 508 blocked and 8 dead. All eight are older entries: SNYFT, which fails only on GitHub's checker, Verify.ge, which is marked unknown, and the Canton of Jura. The Polish URLs added after that were opened separately and none returned 404.
+
+## Host-inventory pass · Lithuania, Latvia, Iceland, Luxembourg, Georgia and Kazakhstan · 2026-12-28
+
+**Method.** Same as the pass over [Poland](#host-inventory-pass--poland--2026-12-28), but with no cap: every domain found for the six countries in the December Common Crawl index and the top-site lists was asked for a contact file, 173,833 in all. Latvian operators were matched to the official company register. The Lithuanian register refused automated access, so Lithuanian operators rest on each site's own legal details.
+
+| Country domain | Domains asked | Contact files found | Refused (403) | TLS, connection or timeout failures |
+|---|---|---|---|---|
+| .lt | 62,003 | 557 | 2,634 | 8,009 |
+| .lv | 28,786 | 337 | 2,046 | 2,758 |
+| .is | 17,713 | 193 | 1,096 | 1,537 |
+| .lu | 17,802 | 414 | 863 | 1,775 |
+| .ge | 12,641 | 202 | 378 | 1,559 |
+| .kz | 34,888 | 175 | 3,094 | 3,460 |
+
+About 12,700 pages with a policy-like address were read, with search words in Lithuanian, Latvian, Icelandic, French, German, Georgian, Kazakh and Russian. Parent and contact domains named in the files were asked for their own file. That is how DNB, BIT, SMS group, UX and FERI were found.
+
+**Vilnius pays for flaws.** The city runs a yearly contest with prizes from 70 to 3,000 EUR. The 2026 round opened on 29 July and closed on 6 August, when the prize fund ran out. The entry is marked paused. Check for a new round in summer 2027. The city site blocks automated reading, so the entry rests on press reports and search results that show the rules page.
+
+**The Latvian national platform is fully covered.** cvd.cert.lv lists 32 programs and each one is in the directory.
+
+**What was added.** 66 entries: Kazakhstan 19, Lithuania 13, Iceland 10, Latvia 8, Luxembourg 4, Georgia 3, Germany 3, the Netherlands 2, and one each for Russia, France, Belgium and Norway.
+
+**Corrected**
+
+- Request moved from Estonia to Latvia. Its policy names a company in Riga.
+- Dead source links of DOLD, ICIG Business Services, Grenton and Wetrok now point to working legal pages.
+
+**Rejected**
+
+- Operator outside Europe: Olive, DonateTh.is, DID.is and bushido (United States), Vulnesis (Australia), SOTI (Canada), and the ABCP car parts shops.
+- Casino names such as slots.lv and ignitioncasino.lv that advertise a bug bounty. They look like clones or belong to operators outside Europe.
+- BG Baldai. A generator made its file, which still tells the owner to replace the placeholder address.
+- A general mailbox only and no policy found: Merchbarinn, whose linked policy page is missing, energy.lv, Codify and similar small sites.
+- Sole traders, private individuals and hobby sites.
+- Already covered by the group: Paysera Georgia, MediaMarkt Luxembourg, DEEP of POST Luxembourg.
+
+**Leads left for later**
+
+- Operator not named or not found: Hybrid War Tracker, H1 Studio, e2.lu, IO Consulting, webo.ge, Yoopies, Straetus, Hubor and the auviras.lt and anjese.lt shops, which block automated reading.
+- Garmur in Iceland has a full policy for several tools, but says its company registration is pending.
+- Critical Security in Vilnius lists a policy page that came back almost empty.
+- Third Light in Cambridge has a policy, but belongs to PhotoShelter in the United States.
+- Kazakhstan and Georgia, operator not named or site blocked: Jet Finance, memleket.kz, UWork, nrg-max.kz, Dezsatu, Baq Stroy, Carguru, Kazinsys, Euromaster Georgia, OMO, Tether Georgia, AI IA Labs and the local 1xBet site.
+
+**Recheck soon**
+
+- Request, Allianz Luxembourg and Botzen.lu end on 2026-12-31 and Rocket assistance on 2027-01-01. The Reykjanes Tech file expired on 2024-12-16.
+
+**Link check.** On 2026-12-28 a full check of 9,425 URLs, run before the last Kazakh and Georgian entries, returned 8,902 ok, 515 blocked and 8 dead. All eight are the older entries already known: SNYFT, Verify.ge and the Canton of Jura. The addresses added after that were opened separately and none returned 404.

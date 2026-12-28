@@ -150,3 +150,42 @@
   source: https://nutrio.ge/ka/contact
   source_name: Nutrio contact page
   comment: The contact file publishes info@vweb.digital and expires on 2030-01-01. The contact page places the shop in Tbilisi.
+
+- name: Cenaly
+  url: https://meni.ge
+  unit: Meni.ge
+  unit_url: https://meni.ge
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://meni.ge/en/security
+  rewards: []
+  source: https://meni.ge/en/contact
+  source_name: Meni.ge contacts and operator
+  comment: The restaurant platform gives a dedicated address for reports, security@cenaly.com. The company is in Batumi.
+
+- name: PASHA Bank
+  url: https://www.pashabank.az
+  unit: PASHA Bank Georgia
+  unit_url: https://pashabank.ge
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://pashabank.ge/.well-known/security.txt
+  source: https://pashabank.ge/ka/legal-notice
+  source_name: PASHA Bank Georgia legal notice
+  comment: The Georgian bank of the Azerbaijani group names its security team at cert@pashabank.ge.
+
+- name: Argia Trading
+  url: https://kwik.ge
+  unit: Kwik
+  unit_url: https://kwik.ge
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://kwik.ge/.well-known/security.txt
+  source: https://kwik.ge/ka
+  source_name: Kwik website and operator
+  comment: The smart home shop takes reports at security@kwik.ge.

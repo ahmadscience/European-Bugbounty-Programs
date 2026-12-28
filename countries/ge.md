@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Georgia: 8 disclosure policies and 4 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Georgia: 9 disclosure policies and 6 security contacts, each with a link to its source.
 
-**14 named entries** · 12 active · 2 uncertain · 0 paused
+**17 named entries** · 15 active · 2 uncertain · 0 paused
 
-**Jump to:** [Disclosure policies](#disclosure-policies) (10) · [Contact only](#contact-only) (4) · [Hall of Fame](#hall-of-fame) (1)
+**Jump to:** [Disclosure policies](#disclosure-policies) (11) · [Contact only](#contact-only) (6) · [Hall of Fame](#hall-of-fame) (1)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -19,6 +19,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
 |[Bitsec](https://bitsec.ge)|[Policy](https://bitsec.ge/responsible-disclosure)|-|The responsible disclosure page accepts vulnerability reports.<br>[Bitsec contact page](https://bitsec.ge/contact)|
+|[Cenaly](https://meni.ge) - [Meni.ge](https://meni.ge)|[Policy](https://meni.ge/en/security)|-|The restaurant platform gives a dedicated address for reports, security@cenaly.com. The company is in Batumi.<br>[Meni.ge contacts and operator](https://meni.ge/en/contact)|
 |[Craftwebstudio](https://craftwebstudio.ge)|[Policy](https://craftwebstudio.ge/en/security-policy)<br>[security.txt](https://craftwebstudio.ge/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The policy offers public credit. The contact file publishes info@craftwebstudio.ge and expires on 2027-05-01.<br>[Craftwebstudio privacy policy](https://craftwebstudio.ge/en/privacy)|
 |[GeoCasting](https://geocasting.ge)|[Policy](https://geocasting.ge/en/legal/security)|-|The Georgian casting service publishes an email reporting contact and coordinated disclosure instructions.<br>[GeoCasting operator and terms](https://geocasting.ge/en/legal/terms)|
 |[PayProbe](https://www.payprobe.io)|[Policy](https://www.payprobe.io/security)<br>[security.txt](https://payprobe.io/.well-known/security.txt)|-|The company identifies Tbilisi as its headquarters.|
@@ -35,10 +36,12 @@ Only a reporting channel is documented, such as a `security.txt`.
 
 |Organization|Reporting|Notes and source|
 |---|---|---|
+|[Argia Trading](https://kwik.ge) - [Kwik](https://kwik.ge)|[security.txt](https://kwik.ge/.well-known/security.txt)|The smart home shop takes reports at security@kwik.ge.<br>[Kwik website and operator](https://kwik.ge/ka)|
 |[CorX](https://corx.ge)|[security.txt](https://corx.ge/.well-known/security.txt)|The contact file publishes info@corx.ge and expires on 2027-12-13.<br>[CorX terms](https://corx.ge/terms.html)|
 |[findjobs.ge](https://findjobs.ge)|[security.txt](https://findjobs.ge/.well-known/security.txt)|The contact file expires on 2027-10-01.<br>[findjobs.ge terms](https://findjobs.ge/en/terms)|
 |[Netstat](https://netstat.ge)|[security.txt](https://netstat.ge/.well-known/security.txt)|The contact file expires on 2026-12-31.<br>[Netstat about page](https://netstat.ge/en/about)|
 |[Nutrio](https://nutrio.ge)|[security.txt](https://nutrio.ge/.well-known/security.txt)|The contact file publishes info@vweb.digital and expires on 2030-01-01. The contact page places the shop in Tbilisi.<br>[Nutrio contact page](https://nutrio.ge/ka/contact)|
+|[PASHA Bank](https://www.pashabank.az) - [PASHA Bank Georgia](https://pashabank.ge)|[security.txt](https://pashabank.ge/.well-known/security.txt)|The Georgian bank of the Azerbaijani group names its security team at cert@pashabank.ge.<br>[PASHA Bank Georgia legal notice](https://pashabank.ge/ka/legal-notice)|
 
 ## Hall of Fame
 

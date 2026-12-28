@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Russia: 21 bug bounties and 3 disclosure policies, each with a link to its source.
+Where to report a security vulnerability to organizations based in Russia: 21 bug bounties, 3 disclosure policies and 1 security contact, each with a link to its source.
 
-**24 named entries** · 24 active · 0 uncertain · 0 paused
+**25 named entries** · 25 active · 0 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (21) · [Disclosure policies](#disclosure-policies) (3) · [Hall of Fame](#hall-of-fame) (1)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (21) · [Disclosure policies](#disclosure-policies) (3) · [Contact only](#contact-only) (1) · [Hall of Fame](#hall-of-fame) (1)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -49,6 +49,14 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Domodedovo Airport](https://dme.ru)|[Policy](https://dme.ru/security/disclosure-policy/)<br>[security.txt](https://dme.ru/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The policy gives security@dme.ru and optional public recognition by agreement. The group page places OOO Domodedovo International Airport in Moscow Oblast.<br>[Domodedovo group information](https://business.dme.ru/company/group/daf)|
 |[RuDesktop](https://rudesktop.ru)|[Policy](https://rudesktop.ru/security/disclosure)<br>[security.txt](https://rudesktop.ru/.well-known/security.txt)|-|The policy gives security@rudesktop.ru, and the contacts place the company in Moscow.<br>[RuDesktop contacts](https://rudesktop.ru/contacts/)|
 |[TeamHero](https://teamhero.ru)|[Policy](https://teamhero.ru/vulnerability-disclosure-policy)<br>[security.txt](https://teamhero.ru/.well-known/security.txt)|-|The policy gives security@teamhero.ru and states that no paid bug bounty is run. The offer places OOO AI Labs in Moscow.<br>[TeamHero offer and operator](https://teamhero.ru/offer)|
+
+## Contact only
+
+Only a reporting channel is documented, such as a `security.txt`.
+
+|Organization|Reporting|Notes and source|
+|---|---|---|
+|[Tensor](https://tensor.ru)|[security.txt](https://tensor.ru/.well-known/security.txt)|The business software company in Yaroslavl, maker of Saby, takes reports at security@tensor.ru. The file says a bug bounty is still being prepared. It expires on 2027-01-30.<br>[Tensor contacts](https://tensor.ru/contacts)|
 
 ## Hall of Fame
 

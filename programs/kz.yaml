@@ -294,3 +294,228 @@
   source: https://kaf.kz/en/contacts/central-staff
   source_name: KazAgroFinance central office contacts
   comment: The contact file publishes security@kazinsys.kz and expires on 2027-12-31. The contacts page places the company in Astana.
+
+- name: Freedom Holding Corp
+  url: https://freedomholdingcorp.com
+  unit: Freedom Travel
+  unit_url: https://freedom-travel.kz
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://freedom-travel.kz/en/security
+  rewards: []
+  security_txt: https://freedom-travel.kz/.well-known/security.txt
+  source: https://freedom-travel.kz/en/contacts
+  source_name: Freedom Travel contacts
+  comment: The ticket service, formerly Aviata, usually replies within 24 hours. Reports go to security@aviata.me.
+
+- name: Gamechanger
+  url: https://gamechanger.kz
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://gamechanger.kz/kz/vulnerability-disclosure/
+  rewards: []
+  source: https://gamechanger.kz/
+  source_name: Gamechanger website
+  comment: The Karaganda company takes reports at Developers@Gamechanger.kz. Client systems are not covered.
+
+- name: Shertaev Tech
+  url: https://shertaev-tech.kz
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://shertaev-tech.kz/kk/legal/security
+  rewards: []
+  security_txt: https://shertaev-tech.kz/.well-known/security.txt
+  source: https://shertaev-tech.kz/
+  source_name: Shertaev Tech website
+  comment: The Almaty company replies within 5 working days. The page also covers client sites that it hosts.
+
+- name: TehProf
+  url: https://tehprof.kz
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://support.tehprof.kz/security.html
+  rewards: []
+  source: https://tehprof.kz/
+  source_name: TehProf website and operator
+  comment: The Karaganda software maker takes vulnerability reports at security@tehprof.kz.
+
+- name: Satcredit
+  url: https://satcredit.kz
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://satcredit.kz/help/security
+  rewards: []
+  source: https://satcredit.kz/
+  source_name: Satcredit website and operator
+  comment: The microfinance company in Almaty has a section for reporting flaws and security incidents.
+
+- name: G1 Software Kazakhstan
+  url: https://airouter.kz
+  unit: AI Router
+  unit_url: https://airouter.kz
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://airouter.kz/kk/security
+  rewards: []
+  source: https://airouter.kz/terms
+  source_name: AI Router terms and operator
+  comment: Reports go through the contact form.
+
+- name: Workforce Solutions
+  url: https://aidayapp.kz
+  unit: Aiday
+  unit_url: https://aidayapp.kz
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://aidayapp.kz/security
+  rewards: []
+  source: https://aidayapp.kz/privacy
+  source_name: Aiday privacy policy and operator
+  comment: The HR app from Almaty takes reports at legal@aidayapp.kz.
+
+- name: Kolesa Group
+  url: https://kolesa.group
+  unit: Kolesa.kz
+  unit_url: https://kolesa.kz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://kolesa.kz/.well-known/security.txt
+  source: https://kolesa.kz/content/rules/
+  source_name: Kolesa.kz rules and operator
+  comment: The company behind the Kolesa.kz car market and Krisha.kz takes reports at bugs@kolesa.kz.
+
+- name: NUR.KZ
+  url: https://www.nur.kz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.nur.kz/.well-known/security.txt
+  source: https://www.nur.kz/about-us.html
+  source_name: NUR.KZ about page and operator
+  comment: The news portal takes reports at security@corp.nur.kz. The file has no expiry date.
+
+- name: PS Cloud Services
+  url: https://www.ps.kz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.ps.kz/.well-known/security.txt
+  source: https://www.ps.kz/company/contacts
+  source_name: PS Cloud Services contacts and operator
+  comment: The cloud provider and domain registrar takes reports at security@ps.kz. The file expires on 2026-12-31.
+
+- name: Doodocs
+  url: https://doodocs.kz
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://doodocs.kz/security
+  rewards: []
+  security_txt: https://doodocs.kz/.well-known/security.txt
+  source: https://doodocs.kz/
+  source_name: Doodocs website and operator
+  comment: The document signing service in Astana confirms reports within 5 working days and gives a verdict within 30. Reports go to security@doodocs.kz.
+
+- name: Unicredo
+  url: https://gmoney.kz
+  unit: GMoney
+  unit_url: https://gmoney.kz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://gmoney.kz/.well-known/security.txt
+  source: https://gmoney.kz/ru/page/contacts
+  source_name: GMoney contacts and operator
+  comment: The microfinance company in Almaty takes reports at security@gmoney.kz.
+
+- name: MoneyPlus
+  url: https://moneyplus.kz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://moneyplus.kz/.well-known/security.txt
+  source: https://moneyplus.kz/page/contacts
+  source_name: MoneyPlus contacts and operator
+  comment: The microfinance company in Almaty takes reports at security@moneyplus.kz.
+
+- name: Armeta AI
+  url: https://armeta.ai
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://armeta.ai/security/
+  rewards: []
+  security_txt: https://armeta.ai/.well-known/security.txt
+  source: https://armeta.kz/
+  source_name: Armeta website and operator
+  comment: The maker of construction estimate software in Astana replies within one business day. Reports go to security@armeta.ai.
+
+- name: ApiPay
+  url: https://apipay.kz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://apipay.kz/.well-known/security.txt
+  source: https://apipay.kz/
+  source_name: ApiPay website and operator
+  comment: The payment automation service in Almaty takes reports at security@apipay.kz.
+
+- name: OnePay LTD
+  url: https://onepayltd.kz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://onepayltd.kz/.well-known/security.txt
+  source: https://onepayltd.kz/
+  source_name: OnePay website and operator
+  comment: The online payment company in Almaty takes reports at soc@onepayltd.kz.
+
+- name: Birinshi Exchange
+  url: https://1obmen.kz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://1obmen.kz/.well-known/security.txt
+  source: https://1obmen.kz/ru/
+  source_name: Birinshi Exchange website and operator
+  comment: The currency exchange company in Almaty takes reports at soc@1obmen.kz.
+
+- name: Documentolog
+  url: https://d8n.kz
+  unit: d8n
+  unit_url: https://d8n.kz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://d8n.kz/.well-known/security.txt
+  source: https://d8n.kz/ru/terms/
+  source_name: d8n terms and operator
+  comment: The document and AI service takes reports at security@d8n.ai.
+
+- name: Margulan Institute of Archaeology
+  url: https://archeo.kz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://archeo.kz/.well-known/security.txt
+  source: https://archeo.kz/
+  source_name: Institute website
+  comment: The research institute takes reports at security@archeo.kz. The policy page named in the file is missing.

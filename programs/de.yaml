@@ -2778,7 +2778,7 @@
   type: contact-only
   rewards: []
   security_txt: https://icig-bs.com/.well-known/security.txt
-  source: https://www.icig-bs.com/en/imprint
+  source: https://www.icig-bs.com/impressum
   source_name: ICIG page footer
   comment: The contact file of the industrial services company in Wuppertal gives Security@icig-bs.com.
 
@@ -2789,7 +2789,7 @@
   type: contact-only
   rewards: []
   security_txt: https://www.dold.com/.well-known/security.txt
-  source: https://www.dold.com/de/impressum
+  source: https://www.dold.com/impressum
   source_name: DOLD page footer
   comment: The contact file of the relay maker in Furtwangen gives psirt@dold.com.
 
@@ -2814,3 +2814,40 @@
   source: https://www.esders.de/impressum/
   source_name: Esders imprint
   comment: The gas measuring device maker in Haselünne asks for the model and serial number. Reports go to edv@esders.de.
+
+- name: concilio et labore
+  unit: FinancialCrime.lu
+  url: https://cetl.lu
+  unit_url: https://financialcrime.lu
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://financialcrime.lu/security/
+  rewards: []
+  security_txt: https://financialcrime.lu/.well-known/security.txt
+  source: https://financialcrime.lu/legal-notices/
+  source_name: Legal notice and operator
+  comment: This site has its own policy, separate from the one on ifm.lu. It takes reports in English or German at e-mail@cetl.lu.
+
+- name: FERI
+  url: https://www.feri.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.feri.de/.well-known/security.txt
+  source: https://www.feri.de/impressum
+  source_name: FERI imprint
+  comment: The asset manager in Bad Homburg takes reports at vulnerablesecurity@feri.de. Its Luxembourg site uses the same contact.
+
+- name: SMS group
+  url: https://www.sms-group.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.sms-group.com/cert-services-vulnerability-process
+  rewards: []
+  security_txt: https://www.sms-group.com/.well-known/security.txt
+  source: https://search.gleif.org/#/record/5299004MA4IQUPEWN638
+  source_name: GLEIF company record
+  comment: The metals plant maker in Mönchengladbach has a report form and takes product flaws at productsecurity@sms-group.com. The policy page blocks automated reading.

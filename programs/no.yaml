@@ -1157,3 +1157,14 @@
   source: https://wayscloud.eu/security/
   source_name: WAYSCloud security page
   comment: The contact file of the Norwegian cloud platform gives security@wayscloud.net.
+
+- name: DNB
+  url: https://www.dnb.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.dnb.no/.well-known/security.txt
+  source: https://www.dnb.no/en/about-us
+  source_name: DNB about page
+  comment: Norway's largest bank names its incident response team at irt@dnb.no. Sbanken uses the same contact.

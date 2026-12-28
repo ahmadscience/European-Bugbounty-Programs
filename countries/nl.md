@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in the Netherlands: 29 bug bounties, 138 disclosure policies and 45 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in the Netherlands: 29 bug bounties, 139 disclosure policies and 46 security contacts, each with a link to its source.
 
-**224 named entries** · 212 active · 9 uncertain · 3 paused
+**226 named entries** · 214 active · 9 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (25) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (147) · [Contact only](#contact-only) (45) · [Hall of Fame](#hall-of-fame) (34)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (25) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (148) · [Contact only](#contact-only) (46) · [Hall of Fame](#hall-of-fame) (34)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -76,6 +76,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[AVROTROS](https://www.avrotros.nl)|[Policy](https://www.avrotros.nl/privacy/responsible-disclosure/)|-|The Dutch public broadcaster offers a reward that depends on severity. Reports go to security@avrotros.nl. Its contact file expired in January 2026.|
 |[Belastingdienst](https://www.belastingdienst.nl)|[Policy](https://www.belastingdienst.nl/wps/wcm/connect/bldcontenten/standaard_functies/individuals/contact/data-leak-vulnerability-abuse-computer-systems/coordinated-vulnerability-disclosure)<br>[security.txt](https://www.belastingdienst.nl/.well-known/security.txt)|<span title="Swag">👕</span> <span title="Hall of Fame">🏆</span>|Dutch Tax and Customs Administration, also covers Douane and FIOD. Rewards include a letter or the Tax Administration Trophy.|
 |[Bird](https://bird.com)|HackerOne<br>[security.txt](https://bird.com/.well-known/security.txt)|-|Formerly MessageBird. Program type and reward terms are not public.|
+|[BIT](https://www.bit.nl)|[Policy](https://www.bit.nl/en/about-bit/terms-and-policies/responsible-disclosure-en)<br>[security.txt](https://www.bit.nl/.well-known/security.txt)|-|The data centre and internet provider in Ede publishes a full policy and an encryption key. Reports go to cert@bit.nl.<br>[BIT contacts](https://www.bit.nl/contact)|
 |[Bits of Freedom](https://www.bitsoffreedom.nl)|[Policy](https://www.bitsoffreedom.nl/coordinated-vulnerability-disclosure/)|-|-|
 |[Bitvavo](https://bitvavo.com)|[Intigriti](https://www.intigriti.com/programs/bitvavo/bitvavovdp/detail)|-|-|
 |[Blender](https://www.blender.org)|[Policy](https://developer.blender.org/docs/handbook/bug_reports/vulnerability_reports/)<br>[security.txt](https://blender.org/.well-known/security.txt)|-|No bug bounty. The makers of the free 3D software take reports at security@blender.org. The Blender Institute is based in Amsterdam.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/894500AERMUVTYPA4758)|
@@ -255,6 +256,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[TenneT](https://www.tennet.eu)|[security.txt](https://www.tennet.eu/.well-known/security.txt)|-|
 |[Tilburg University](https://www.tilburguniversity.edu)|[security.txt](https://www.tilburguniversity.edu/.well-known/security.txt)|-|
 |[Triple](https://triple.nl)|[security.txt](https://triple.nl/.well-known/security.txt)|The contact file of the digital agency in Alkmaar gives security@triple.nl. The file expired on 2026-05-10.<br>[GLEIF LEI record](https://api.gleif.org/api/v1/lei-records/7245005AWQF0D9EN7S35)|
+|[UX](https://ux.nl)|[security.txt](https://ux.nl/.well-known/security.txt)|The digital agency in Nijmegen takes reports at security@ux.nl and gives an encryption key.<br>[UX contacts and operator](https://ux.nl/contact/)|
 |[Van Ons](https://van-ons.nl)|[security.txt](https://van-ons.nl/.well-known/security.txt)|The contact file of the web agency in Amsterdam gives security@van-ons.nl.<br>[Van Ons contact page](https://van-ons.nl/contact/)|
 |[VanMoof](https://www.vanmoof.com)|[security.txt](https://vanmoof.com/.well-known/security.txt)|The contact file of the Dutch bicycle maker gives security@vanmoof.com. The policy page it links to returns an error.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/724500QSAA892GYJSK06)|
 |[VDL Groep](https://www.vdl.nl)|[security.txt](https://www.vdlgroep.com/.well-known/security.txt)|The contact file of the industrial group in Eindhoven gives securityreport@vdl.nl.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/724500I05YHL1O7NOV32)|

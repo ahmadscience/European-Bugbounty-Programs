@@ -349,3 +349,59 @@
   source: https://www.zevs.lv/
   source_name: ZEVS website
   comment: The security consultancy asks for the subject line Drošības ziņojums. Reports go to info@zevs.lv.
+
+- name: PharmIdea
+  url: https://www.pharmidea.lv
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.pharmidea.lv/en/security-policy/
+  rewards: [hall-of-fame]
+  security_txt: https://www.pharmidea.lv/.well-known/security.txt
+  source: https://www.pharmidea.lv/en/
+  source_name: PharmIdea website
+  comment: The drug maker promises a reply within 10 business days and credits reporters who want it on its thanks page.
+
+- name: Spotwise
+  url: https://spotwise.ai
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://spotwise.ai/.well-known/security.txt
+  source: https://spotwise.lv/privacy
+  source_name: Spotwise privacy policy and operator
+  comment: The ad monitoring company in Riga takes reports at security@spotwise.ai.
+
+- name: Telos
+  url: https://telos.lv
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://telos.lv/.well-known/security.txt
+  source: https://www.telos.lv/
+  source_name: Telos website and publisher
+  comment: The online magazine of the association Peripatos has a security address in its file. The file has no expiry date.
+
+- name: Latvijas valsts meži
+  url: https://www.lvm.lv
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://lvm.lv/.well-known/security.txt
+  source: https://www.lvm.lv/par-mums/kontakti
+  source_name: Latvijas valsts meži contacts
+  comment: Latvia's state forest company takes reports at drosiba@lvm.lv. The file expires on 2027-06-01.
+
+- name: Files.fm
+  url: https://files.fm
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://files.fm/.well-known/security.txt
+  source: https://files.fm/contacts
+  source_name: Files.fm contacts and operator
+  comment: The file storage service in Riga takes reports at security@files.fm and gives an encryption key.
