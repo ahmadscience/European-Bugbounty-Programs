@@ -890,3 +890,15 @@
   source: https://www.cve.org/PartnerInformation/ListofPartners/partner/eclipse
   source_name: CVE partner record
   comment: The open source foundation takes reports about its hosted projects at security@eclipse.org.
+
+- name: Telemis
+  url: https://www.telemis.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.telemis.com/contact-us/
+  rewards: []
+  security_txt: https://www.telemis.com/.well-known/security.txt
+  source: https://www.telemis.com/disclaimer/
+  source_name: Telemis legal details
+  comment: The medical imaging software maker in Louvain-la-Neuve replies within 5 working days. Leave out patient data. Reports go to security@telemis.com.

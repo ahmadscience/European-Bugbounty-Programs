@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Belgium: 29 bug bounties, 29 disclosure policies and 7 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Belgium: 29 bug bounties, 30 disclosure policies and 7 security contacts, each with a link to its source.
 
-**91 named entries** · 65 active · 9 uncertain · 17 paused
+**92 named entries** · 66 active · 9 uncertain · 17 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (38) · [Private bug bounties](#private-bug-bounties) (5) · [Disclosure policies](#disclosure-policies) (40) · [Contact only](#contact-only) (8) · [Hall of Fame](#hall-of-fame) (3)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (38) · [Private bug bounties](#private-bug-bounties) (5) · [Disclosure policies](#disclosure-policies) (41) · [Contact only](#contact-only) (8) · [Hall of Fame](#hall-of-fame) (3)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -99,6 +99,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[RIZIV-INAMI](https://www.riziv.fgov.be)|[Policy](https://www.inami.fgov.be/.well-known/responsible-disclosure/index.html)<br>[security.txt](https://riziv.fgov.be/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|National Institute for Health and Disability Insurance. The security.txt has no Expires field.|
 |[RTBF](https://www.rtbf.be)|[Policy](https://security.rtbf.be/cvdp.txt)<br>[security.txt](https://www.rtbf.be/.well-known/security.txt)|-|-|
 |[Showpad](https://www.showpad.com)|[Intigriti](https://www.intigriti.com/programs/showpad/vdp/detail)|-|Showpad has dual headquarters in Ghent and Chicago.|
+|[Telemis](https://www.telemis.com)|[Policy](https://www.telemis.com/contact-us/)<br>[security.txt](https://www.telemis.com/.well-known/security.txt)|-|The medical imaging software maker in Louvain-la-Neuve replies within 5 working days. Leave out patient data. Reports go to security@telemis.com.<br>[Telemis legal details](https://www.telemis.com/disclaimer/)|
 |[Telenet](https://www.telenet.be)|[Policy](https://www2.telenet.be/content/dam/www-telenet-be/assets/Pdf/responsible_disclosure_policy_en.pdf)|-|Telenet may grant a reward at its discretion. See also its Intigriti program.|
 |[Vivaqua](https://www.vivaqua.be)|[Policy](https://www.vivaqua.be/en/vulnerability-report/)<br>[security.txt](https://vivaqua.be/.well-known/security.txt)|-|-|
 |[Vlerick Business School](https://www.vlerick.com)|[Intigriti](https://www.intigriti.com/programs/vlerickbusinessschool/vlerickbusinessschool/detail)|-|-|

@@ -196,3 +196,62 @@
   source: https://rnt.is/
   source_name: Reykjanes Tech website and operator
   comment: The file asks researchers not to spam, overload services or trick staff. It expired on 2024-12-16. Reports go to security@rnt.is.
+
+- name: Upsell
+  url: https://upsell.is
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://security.upsell.is/
+  rewards: []
+  security_txt: https://upsell.is/.well-known/security.txt
+  source: https://upsell.is/personuverndarstefna
+  source_name: Upsell privacy policy and operator
+  comment: The restaurant software maker aims to fix critical flaws within 30 days. It credits reporters but does not pay. Reports go to security@upsell.is.
+
+- name: Datatech
+  url: https://datatech.is
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://datatech.is/en/oryggisstefna
+  rewards: []
+  security_txt: https://datatech.is/.well-known/security.txt
+  source: https://datatech.is/
+  source_name: Datatech website and operator
+  comment: The data recovery and cloud backup company confirms reports within three working days. Reports go to hjalp@datatech.is.
+
+- name: Vergo
+  url: https://vergo.is
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://vergo.is/.well-known/security.txt
+  source: https://vergo.is/terms
+  source_name: Vergo terms and operator
+  comment: The case management system from Reykjavík takes reports at security@vergo.is.
+
+- name: Hera software
+  url: https://gagnaleit.is
+  unit: Gagnaleit
+  unit_url: https://gagnaleit.is
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://gagnaleit.is/.well-known/security.txt
+  source: https://gagnaleit.is/
+  source_name: Gagnaleit website and operator
+  comment: The Icelandic company directory takes reports at security@gagnaleit.is.
+
+- name: Gervigreindarkeppni Íslands
+  url: https://gki.is
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://gki.is/.well-known/security.txt
+  source: https://gki.is/
+  source_name: Competition website and operator
+  comment: The nonprofit behind Iceland's AI competition for students takes reports at security@gki.is.

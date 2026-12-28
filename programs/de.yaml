@@ -2828,3 +2828,26 @@
   source: https://financialcrime.lu/legal-notices/
   source_name: Legal notice and operator
   comment: This site has its own policy, separate from the one on ifm.lu. It takes reports in English or German at e-mail@cetl.lu.
+
+- name: FERI
+  url: https://www.feri.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.feri.de/.well-known/security.txt
+  source: https://www.feri.de/impressum
+  source_name: FERI imprint
+  comment: The asset manager in Bad Homburg takes reports at vulnerablesecurity@feri.de. Its Luxembourg site uses the same contact.
+
+- name: SMS group
+  url: https://www.sms-group.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.sms-group.com/cert-services-vulnerability-process
+  rewards: []
+  security_txt: https://www.sms-group.com/.well-known/security.txt
+  source: https://search.gleif.org/#/record/5299004MA4IQUPEWN638
+  source_name: GLEIF company record
+  comment: The metals plant maker in Mönchengladbach has a report form and takes product flaws at productsecurity@sms-group.com. The policy page blocks automated reading.

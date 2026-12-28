@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Germany: 38 bug bounties, 109 disclosure policies and 107 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Germany: 38 bug bounties, 110 disclosure policies and 108 security contacts, each with a link to its source.
 
-**260 named entries** · 254 active · 3 uncertain · 3 paused
+**262 named entries** · 256 active · 3 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (34) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (111) · [Contact only](#contact-only) (108) · [Hall of Fame](#hall-of-fame) (21)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (34) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (112) · [Contact only](#contact-only) (109) · [Hall of Fame](#hall-of-fame) (21)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -163,6 +163,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[SICK](https://www.sick.com)|[Policy](https://www.sick.com/de/de/product-security-incident-response-team-psirt/vulnerability-disclosure-policy/s/psirt-policy)|<span title="Hall of Fame">🏆</span>|The sensor maker takes product reports at psirt@sick.de. It states that it has no bug bounty, and names reporters in its hall of fame on request.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/SICK_AG)|
 |[Siemens](https://www.siemens.com)|[Policy](https://cert-portal.siemens.com/vulnerability-handling-and-disclosure-process/)<br>[security.txt](https://www.siemens.com/.well-known/security.txt)|-|-|
 |[SMA Solar Technology](https://www.sma.de)|[Policy](https://www.sma.de/en/cybersecurity/responsible-disclosure)<br>[security.txt](https://www.sma.de/.well-known/security.txt)|-|The coordinated disclosure process covers the products of the solar inverter maker in Niestetal.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900Q6JQHI8X451Q21)|
+|[SMS group](https://www.sms-group.com)|[Policy](https://www.sms-group.com/cert-services-vulnerability-process)<br>[security.txt](https://www.sms-group.com/.well-known/security.txt)|-|The metals plant maker in Mönchengladbach has a report form and takes product flaws at productsecurity@sms-group.com. The policy page blocks automated reading.<br>[GLEIF company record](https://search.gleif.org/#/record/5299004MA4IQUPEWN638)|
 |[Softing](https://company.softing.com)|[Policy](https://company.softing.com/psirt.html)|-|The industrial technology group takes product reports at psirt@softing.com.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/Softing)|
 |[Stackable](https://stackable.tech)|[Policy](https://stackable.tech/en/vulnerability-disclosure-policy/)|<span title="Hall of Fame">🏆</span>|The data platform maker pays no bounty but credits valid reports in its Hall of Thanks. Reports about its products go to cve-coordination@stackable.tech.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/Stackable)|
 |[STIHL](https://www.stihl.com)|[YesWeHack](https://vdp.stihl.com/p/Policy)<br>[security.txt](https://www.stihl.com/.well-known/security.txt)|-|The VDP portal is hosted by YesWeHack and the contact file gives security@stihl.com.|
@@ -221,6 +222,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[E.ON](https://eon.com)|[security.txt](https://eon.com/.well-known/security.txt)|The contact file of the energy group in Essen gives security@eon.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/Q9MAIUP40P25UFBFG033)|
 |[EFAFLEX](https://www.efaflex.com)|[security.txt](https://efaflex.com/.well-known/security.txt)|The contact file of the industrial door maker in Bruckberg gives security@efaflex.com.<br>[EFAFLEX imprint](https://www.efaflex.com/de/impressum)|
 |[Eurogate](https://eurogate.com)|[security.txt](https://eurogate.com/.well-known/security.txt)|The contact file of the container terminal operator in Bremen gives security@eurogate.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900CQF342LC25F702)|
+|[FERI](https://www.feri.de)|[security.txt](https://www.feri.de/.well-known/security.txt)|The asset manager in Bad Homburg takes reports at vulnerablesecurity@feri.de. Its Luxembourg site uses the same contact.<br>[FERI imprint](https://www.feri.de/impressum)|
 |[Festo](https://www.festo.com)|[security.txt](https://www.festo.com/.well-known/security.txt)|The contact file gives psirt@festo.com.|
 |[fischer Group](https://fischer.de)|[security.txt](https://fischer.de/.well-known/security.txt)|The contact file of the fixings maker in Waldachtal gives it-security@fischer.de.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/5299005ANVE3LTHO2U55)|
 |[flatexDEGIRO](https://www.flatexdegiro.com)|[security.txt](https://www.flatexdegiro.com/.well-known/security.txt)|The online broker is based in Frankfurt. Its contact file gives vulnerability@flatexdegiro.com. The policy page blocks automated reading.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900IRBZTADXJB6757)|

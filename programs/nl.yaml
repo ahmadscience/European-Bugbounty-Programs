@@ -2294,3 +2294,15 @@
   source: https://ux.nl/contact/
   source_name: UX contacts and operator
   comment: The digital agency in Nijmegen takes reports at security@ux.nl and gives an encryption key.
+
+- name: BIT
+  url: https://www.bit.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.bit.nl/en/about-bit/terms-and-policies/responsible-disclosure-en
+  rewards: []
+  security_txt: https://www.bit.nl/.well-known/security.txt
+  source: https://www.bit.nl/contact
+  source_name: BIT contacts
+  comment: The data centre and internet provider in Ede publishes a full policy and an encryption key. Reports go to cert@bit.nl.

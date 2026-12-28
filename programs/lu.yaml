@@ -168,3 +168,53 @@
   source: https://www.passbolt.com/about
   source_name: Passbolt about page
   comment: The page describes the bug bounty scope and points to security@passbolt.com. The password manager company is based in Luxembourg.
+
+- name: Allianz
+  url: https://www.allianz.com
+  unit: Allianz Luxembourg
+  unit_url: https://www.allianz.lu
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.allianz.lu/.well-known/security.txt
+  source: https://www.allianz.lu/
+  source_name: Allianz Luxembourg website
+  comment: The insurer's Luxembourg company has its own address for reports, security@allianz.lu. The file expires on 2026-12-31.
+
+- name: Cyber Solutions
+  url: https://cybersolutions.lu
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://cybersolutions.lu/legal/
+  rewards: []
+  security_txt: https://cybersolutions.lu/.well-known/security.txt
+  source: https://cybersolutions.lu/legal/
+  source_name: Legal page and operator
+  comment: The consultancy has a security disclosure section on its legal page. Reports go to contact@cybersolutions.lu.
+
+- name: Yet Another Artificial Intelligence Company
+  url: https://botzen.lu
+  unit: Botzen.lu
+  unit_url: https://botzen.lu
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://botzen.lu/.well-known/security.txt
+  source: https://www.botzen.lu/privacy
+  source_name: Botzen.lu privacy policy and operator
+  comment: The cleaning company directory takes reports at security@botzen.lu. The file expires on 2026-12-31.
+
+- name: wierk
+  url: https://wierk.lu
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://wierk.lu/security
+  rewards: []
+  security_txt: https://wierk.lu/.well-known/security.txt
+  source: https://wierk.lu/security
+  source_name: Contact page and operator
+  comment: The software maker in Eppeldorf reviews every report but does not pay. Reports go to security@wierk.lu.
