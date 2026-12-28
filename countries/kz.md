@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Kazakhstan: 14 bug bounties, 18 disclosure policies and 2 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Kazakhstan: 14 bug bounties, 20 disclosure policies and 12 security contacts, each with a link to its source.
 
-**34 named entries** · 34 active · 0 uncertain · 0 paused
+**46 named entries** · 46 active · 0 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (14) · [Disclosure policies](#disclosure-policies) (18) · [Contact only](#contact-only) (2) · [Hall of Fame](#hall-of-fame) (3)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (14) · [Disclosure policies](#disclosure-policies) (20) · [Contact only](#contact-only) (12) · [Hall of Fame](#hall-of-fame) (3)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -40,7 +40,9 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
 |[Apex Bridge Technology](https://bugspotter.io) - BugSpotter|[Policy](https://bugspotter.io/ru/security)|-|The security page sets out how to report vulnerabilities. The terms place Apex Bridge Technology LLP in the Republic of Kazakhstan.<br>[BugSpotter terms of service](https://bugspotter.io/en/terms)|
+|[Armeta AI](https://armeta.ai)|[Policy](https://armeta.ai/security/)<br>[security.txt](https://armeta.ai/.well-known/security.txt)|-|The maker of construction estimate software in Astana replies within one business day. Reports go to security@armeta.ai.<br>[Armeta website and operator](https://armeta.kz/)|
 |[Arzan Cloud Qazaqstan](https://arzan.cloud) - [Arzan Hub](https://hub.arzan.cloud)|[Policy](https://hub.arzan.cloud/ru/security)|<span title="Hall of Fame">🏆</span>|The disclosure policy offers public credit. The terms place Arzan Cloud Qazaqstan LLP in the Turkistan region.<br>[Arzan Hub terms of service](https://hub.arzan.cloud/terms)|
+|[Doodocs](https://doodocs.kz)|[Policy](https://doodocs.kz/security)<br>[security.txt](https://doodocs.kz/.well-known/security.txt)|-|The document signing service in Astana confirms reports within 5 working days and gives a verdict within 30. Reports go to security@doodocs.kz.<br>[Doodocs website and operator](https://doodocs.kz/)|
 |[Freedom Bank Kazakhstan](https://bankffin.kz)|[Policy](https://bankffin.kz/kk/vulnerability-reporting-policy)|-|[Bank operator and licensing details](https://bankffin.kz/ru/about)|
 |[Freedom Holding Corp](https://freedomholdingcorp.com) - [Freedom Travel](https://freedom-travel.kz)|[Policy](https://freedom-travel.kz/en/security)<br>[security.txt](https://freedom-travel.kz/.well-known/security.txt)|-|The ticket service, formerly Aviata, usually replies within 24 hours. Reports go to security@aviata.me.<br>[Freedom Travel contacts](https://freedom-travel.kz/en/contacts)|
 |[G1 Software Kazakhstan](https://airouter.kz) - [AI Router](https://airouter.kz)|[Policy](https://airouter.kz/kk/security)|-|Reports go through the contact form.<br>[AI Router terms and operator](https://airouter.kz/terms)|
@@ -64,8 +66,18 @@ Only a reporting channel is documented, such as a `security.txt`.
 
 |Organization|Reporting|Notes and source|
 |---|---|---|
+|[ApiPay](https://apipay.kz)|[security.txt](https://apipay.kz/.well-known/security.txt)|The payment automation service in Almaty takes reports at security@apipay.kz.<br>[ApiPay website and operator](https://apipay.kz/)|
+|[Birinshi Exchange](https://1obmen.kz)|[security.txt](https://1obmen.kz/.well-known/security.txt)|The currency exchange company in Almaty takes reports at soc@1obmen.kz.<br>[Birinshi Exchange website and operator](https://1obmen.kz/ru/)|
+|[Documentolog](https://d8n.kz) - [d8n](https://d8n.kz)|[security.txt](https://d8n.kz/.well-known/security.txt)|The document and AI service takes reports at security@d8n.ai.<br>[d8n terms and operator](https://d8n.kz/ru/terms/)|
 |[KazAgroFinance](https://kaf.kz)|[security.txt](https://kaf.kz/.well-known/security.txt)|The contact file publishes security@kazinsys.kz and expires on 2027-12-31. The contacts page places the company in Astana.<br>[KazAgroFinance central office contacts](https://kaf.kz/en/contacts/central-staff)|
+|[Kolesa Group](https://kolesa.group) - [Kolesa.kz](https://kolesa.kz)|[security.txt](https://kolesa.kz/.well-known/security.txt)|The company behind the Kolesa.kz car market and Krisha.kz takes reports at bugs@kolesa.kz.<br>[Kolesa.kz rules and operator](https://kolesa.kz/content/rules/)|
+|[Margulan Institute of Archaeology](https://archeo.kz)|[security.txt](https://archeo.kz/.well-known/security.txt)|The research institute takes reports at security@archeo.kz. The policy page named in the file is missing.<br>[Institute website](https://archeo.kz/)|
+|[MoneyPlus](https://moneyplus.kz)|[security.txt](https://moneyplus.kz/.well-known/security.txt)|The microfinance company in Almaty takes reports at security@moneyplus.kz.<br>[MoneyPlus contacts and operator](https://moneyplus.kz/page/contacts)|
+|[NUR.KZ](https://www.nur.kz)|[security.txt](https://www.nur.kz/.well-known/security.txt)|The news portal takes reports at security@corp.nur.kz. The file has no expiry date.<br>[NUR.KZ about page and operator](https://www.nur.kz/about-us.html)|
+|[OnePay LTD](https://onepayltd.kz)|[security.txt](https://onepayltd.kz/.well-known/security.txt)|The online payment company in Almaty takes reports at soc@onepayltd.kz.<br>[OnePay website and operator](https://onepayltd.kz/)|
+|[PS Cloud Services](https://www.ps.kz)|[security.txt](https://www.ps.kz/.well-known/security.txt)|The cloud provider and domain registrar takes reports at security@ps.kz. The file expires on 2026-12-31.<br>[PS Cloud Services contacts and operator](https://www.ps.kz/company/contacts)|
 |[Ticketon Events](https://ticketon.kz) - Freedom Ticketon|[security.txt](https://ticketon.kz/.well-known/security.txt)|The contact file validated. The separate Kazakh reporting page returned HTTP 403 on direct automated requests.<br>[Ticketon operator terms](https://api-gw.ticketon.kz/f3/v1/images/oferta_ru.pdf)|
+|[Unicredo](https://gmoney.kz) - [GMoney](https://gmoney.kz)|[security.txt](https://gmoney.kz/.well-known/security.txt)|The microfinance company in Almaty takes reports at security@gmoney.kz.<br>[GMoney contacts and operator](https://gmoney.kz/ru/page/contacts)|
 
 ## Hall of Fame
 

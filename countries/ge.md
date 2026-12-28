@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Georgia: 9 disclosure policies and 4 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Georgia: 9 disclosure policies and 6 security contacts, each with a link to its source.
 
-**15 named entries** · 13 active · 2 uncertain · 0 paused
+**17 named entries** · 15 active · 2 uncertain · 0 paused
 
-**Jump to:** [Disclosure policies](#disclosure-policies) (11) · [Contact only](#contact-only) (4) · [Hall of Fame](#hall-of-fame) (1)
+**Jump to:** [Disclosure policies](#disclosure-policies) (11) · [Contact only](#contact-only) (6) · [Hall of Fame](#hall-of-fame) (1)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -36,10 +36,12 @@ Only a reporting channel is documented, such as a `security.txt`.
 
 |Organization|Reporting|Notes and source|
 |---|---|---|
+|[Argia Trading](https://kwik.ge) - [Kwik](https://kwik.ge)|[security.txt](https://kwik.ge/.well-known/security.txt)|The smart home shop takes reports at security@kwik.ge.<br>[Kwik website and operator](https://kwik.ge/ka)|
 |[CorX](https://corx.ge)|[security.txt](https://corx.ge/.well-known/security.txt)|The contact file publishes info@corx.ge and expires on 2027-12-13.<br>[CorX terms](https://corx.ge/terms.html)|
 |[findjobs.ge](https://findjobs.ge)|[security.txt](https://findjobs.ge/.well-known/security.txt)|The contact file expires on 2027-10-01.<br>[findjobs.ge terms](https://findjobs.ge/en/terms)|
 |[Netstat](https://netstat.ge)|[security.txt](https://netstat.ge/.well-known/security.txt)|The contact file expires on 2026-12-31.<br>[Netstat about page](https://netstat.ge/en/about)|
 |[Nutrio](https://nutrio.ge)|[security.txt](https://nutrio.ge/.well-known/security.txt)|The contact file publishes info@vweb.digital and expires on 2030-01-01. The contact page places the shop in Tbilisi.<br>[Nutrio contact page](https://nutrio.ge/ka/contact)|
+|[PASHA Bank](https://www.pashabank.az) - [PASHA Bank Georgia](https://pashabank.ge)|[security.txt](https://pashabank.ge/.well-known/security.txt)|The Georgian bank of the Azerbaijani group names its security team at cert@pashabank.ge.<br>[PASHA Bank Georgia legal notice](https://pashabank.ge/ka/legal-notice)|
 
 ## Hall of Fame
 
