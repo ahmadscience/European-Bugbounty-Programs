@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Romania: 3 bug bounties, 45 disclosure policies and 61 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Romania: 3 bug bounties, 46 disclosure policies and 61 security contacts, each with a link to its source.
 
-**110 named entries** · 109 active · 1 uncertain · 0 paused
+**111 named entries** · 110 active · 1 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (3) · [Disclosure policies](#disclosure-policies) (46) · [Contact only](#contact-only) (61) · [Hall of Fame](#hall-of-fame) (13)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (3) · [Disclosure policies](#disclosure-policies) (47) · [Contact only](#contact-only) (61) · [Hall of Fame](#hall-of-fame) (13)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -65,6 +65,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[ProDefence](https://www.prodefence.ro)|[Policy](https://www.prodefence.ro/en/responsible-disclosure/)<br>[security.txt](https://www.prodefence.ro/.well-known/security.txt)|-|-|
 |[Smart Axis](https://smartaxis.ro)|[Policy](https://smartaxis.ro/termeni-si-conditii/#vulnerabilitati)<br>[security.txt](https://smartaxis.ro/.well-known/security.txt)|-|The terms of the Romanian IT company have a section on reporting vulnerabilities. Reports go to office@smartaxis.ro.<br>[Smart Axis terms](https://smartaxis.ro/termeni-si-conditii/)|
 |[SUP Râșnov](https://utilitati-rasnov.ro)|[Policy](https://utilitati-rasnov.ro/raportare-vulnerabilitati/)<br>[security.txt](https://utilitati-rasnov.ro/.well-known/security.txt)|-|The public utility service of Râșnov publishes a policy on reporting vulnerabilities. Reports go to secretariat@utilitati-rasnov.ro.<br>[SUP Râșnov website](https://utilitati-rasnov.ro/)|
+|[Syncro Soft](https://www.oxygenxml.com)|[Policy](https://www.oxygenxml.com/security/)|-|The maker of Oxygen XML Editor takes reports at security@oxygenxml.com and credits reporters.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/Syncro)|
 |[Tezaur](https://www.tezaur.com)|[Policy](https://www.tezaur.com/politica-de-divulgare)<br>[security.txt](https://www.tezaur.com/.well-known/security.txt)|-|The Romanian-language policy covers the site and app of the Bucharest pawn and jewellery company. Reports go to it@tezaur.com, and helpers can be credited.<br>[Tezaur terms](https://www.tezaur.com/termeni-si-conditii)|
 |[Transalpina Resorts](https://www.transalpinaresorts.ro)|[Policy](https://www.transalpinaresorts.ro/.well-known/security-policy.txt)<br>[security.txt](https://www.transalpinaresorts.ro/.well-known/security.txt)|-|A short responsible disclosure policy takes reports at contact@transalpinaresorts.ro. Spagescom SRL runs the site.<br>[Transalpina Resorts website](https://www.transalpinaresorts.ro/)|
 |[VITAL S.A.](https://vitalmm.ro)|[Policy](https://vitalmm.ro/ro/informatii-publice/divulgare-vulnerabilitati)<br>[security.txt](https://vitalmm.ro/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The Baia Mare water utility accepts reports at securitate@vitalmm.ro and offers public thanks with consent. No monetary rewards are offered.|

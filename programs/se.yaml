@@ -947,3 +947,38 @@
   source: https://api.gleif.org/api/v1/lei-records/529900DFOEU1FU7XZ998
   source_name: LEI register record
   comment: The contact file of the publishing system in Örebro gives soc@sitevision.se.
+
+- name: Danaher
+  url: https://www.danaher.com
+  unit: HemoCue
+  unit_url: https://global.hemocue.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://global.hemocue.com/product-security/
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/HemoCue
+  source_name: CVE partner record
+  comment: The blood testing device maker takes product reports at productsecurity@hemocue.se.
+
+- name: Pointsharp
+  url: https://www.pointsharp.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.pointsharp.com/en/security-pointsharp-vulnerability-disclosure-policy
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/Pointsharp
+  source_name: CVE partner record
+  comment: The identity software maker takes reports at security@pointsharp.com.
+
+- name: RT-Labs
+  url: https://rt-labs.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://rt-labs.com/about-rt-labs/our-policies/#vulnerability_disclosure_policy
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/rt-labs
+  source_name: CVE partner record
+  comment: The industrial communication software maker takes reports at security@rt-labs.com and aims to confirm them within five business days.

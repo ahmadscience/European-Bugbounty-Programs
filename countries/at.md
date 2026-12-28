@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Austria: 5 bug bounties, 17 disclosure policies and 22 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Austria: 5 bug bounties, 19 disclosure policies and 22 security contacts, each with a link to its source.
 
-**44 named entries** · 44 active · 0 uncertain · 0 paused
+**46 named entries** · 46 active · 0 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (5) · [Disclosure policies](#disclosure-policies) (17) · [Contact only](#contact-only) (22) · [Hall of Fame](#hall-of-fame) (1)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (5) · [Disclosure policies](#disclosure-policies) (19) · [Contact only](#contact-only) (22) · [Hall of Fame](#hall-of-fame) (1)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -35,9 +35,11 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Bundesministerium für Inneres](https://www.bmi.gv.at)|[Policy](https://www.bmi.gv.at/security-policy/)<br>[security.txt](https://www.bmi.gv.at/.well-known/security.txt)|-|The ministry's CVD policy covers its systems and states that it runs no commercial bug bounty and pays no compensation.|
 |[CERT.at](https://www.cert.at)|[Policy](https://www.cert.at/en/services/report-vulnerability/)<br>[security.txt](https://www.cert.at/.well-known/security.txt)|-|Austria's national vulnerability coordination channel.|
 |[Coesia](https://www.coesia.com) - [Amaco](https://www.amaco-solutions.com)|[Policy](https://www.amaco-solutions.com/en/vulnerability-disclosure)|-|The medical printing company in Lustenau takes reports on actively exploited flaws and serious incidents in its machines at psirt@amaco-solutions.com.<br>[Amaco contact page](https://www.amaco-solutions.com/en/contacts)|
+|[CyberDanube](https://cyberdanube.com)|[Policy](https://cyberdanube.com/en/responsible-disclosure-policy/)|-|The industrial security company's policy covers its own products and its research. Contact is office@cyberdanube.com.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/CyberDanube)|
 |[Erste Bank und Sparkasse](https://www.sparkasse.at/erstebank/privatkunden)|[Policy](https://www.sparkasse.at/sicherheitscenter/melden-von-sicherheitsluecken-und-schwachstellen)|-|The Austrian banking network publishes a dedicated vulnerability reporting address.|
 |[Fluxiom](https://www.fluxiom.com)|[Policy](https://www.fluxiom.com/security)|-|Reports go to security@fluxiom.com. The file management service is run by Wollzelle GmbH, an Austrian company.<br>[Fluxiom imprint](https://www.fluxiom.com/imprint)|
 |[Frequentis](https://www.frequentis.com)|[Policy](https://www.frequentis.com/security)<br>[security.txt](https://www.frequentis.com/.well-known/security.txt)|-|The security page states that Frequentis offers no rewards and runs no bug bounty; reports go through its contact form.|
+|[Greiner](https://www.greiner.com)|[Policy](https://www.greiner.com/information-security.txt)<br>[security.txt](https://www.greiner.com/security.txt)|-|The Austrian plastics and foam group's policy covers all its systems and services. Reports go to information-security@greiner.com. It names no reward.<br>[Greiner imprint](https://www.greiner.com/en/imprint/)|
 |[Objective Development](https://obdev.at)|[Policy](https://obdev.at/cve/vulnerability-disclosure-policy.html)<br>[security.txt](https://obdev.at/.well-known/security.txt)|-|The Vienna maker of Little Snitch publishes a vulnerability disclosure policy for its products.|
 |[Oesterreichische Nationalbank](https://www.oenb.at)|[Policy](https://www.oenb.at/serviceportal/responsible-disclosure)<br>[security.txt](https://www.oenb.at/.well-known/security.txt)|-|The bank's signed contact file links its current disclosure policy.|
 |[ORF](https://orf.at)|[Policy](https://der.orf.at/vdp100.html)<br>[security.txt](https://orf.at/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The policy states that ORF cannot pay a bounty because of its funding structure, but thanks reporters in a Hall of Fame and offers a token of appreciation.|

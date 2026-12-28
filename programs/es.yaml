@@ -306,3 +306,69 @@
   source: https://www.volpak.com/en/privacy-policy
   source_name: Volpak privacy policy
   comment: The pouch packaging machine maker near Barcelona takes reports on actively exploited flaws and serious incidents in its machines at customercare@volpak.com.
+
+- name: Pandora FMS
+  url: https://pandorafms.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://pandorafms.com/en/security/vulnerability-disclosure-policy/
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/PandoraFMS
+  source_name: CVE partner record
+  comment: Reports about the monitoring software and its related products go to security@pandorafms.com.
+
+- name: ZGR
+  url: https://www.zigor.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.zigor.com/vulnerability-disclosure-policy/
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/ZGR
+  source_name: CVE partner record
+  comment: The power equipment maker takes product reports at cna@zigor.com.
+
+- name: ATISoluciones
+  url: https://www.atisoluciones.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.atisoluciones.com/politica-cve
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/ATIS
+  source_name: CVE partner record
+  comment: The electronics design company takes product reports at cve@atisoluciones.com.
+
+- name: Arteche
+  url: https://www.arteche.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.arteche.com/es/cmis/document/default/848286f4-236d-4b55-896b-c9e503ea688e
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/Arteche
+  source_name: CVE partner record
+  comment: The electrical equipment maker takes product reports at psirt@arteche.com. The policy is a Spanish PDF.
+
+- name: Fermax
+  url: https://www.fermax.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.fermax.com/legal/en/vulnerability-management-policy
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/FERMAX
+  source_name: CVE partner record
+  comment: The video door entry maker's policy covers its products, including MeetMe and DuoxMe. Reports go to security@fermax.com.
+
+- name: Velneo
+  url: https://velneo.es
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://velneo.es/mivelneo/politica-de-divulgacion-de-vulnerabilidades/
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/Velneo
+  source_name: CVE partner record
+  comment: The development platform maker takes reports at security@velneo.com.

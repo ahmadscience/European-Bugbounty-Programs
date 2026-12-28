@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Italy: 3 bug bounties, 73 disclosure policies and 33 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Italy: 3 bug bounties, 74 disclosure policies and 33 security contacts, each with a link to its source.
 
-**110 named entries** · 109 active · 0 uncertain · 1 paused
+**111 named entries** · 110 active · 0 uncertain · 1 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (4) · [Disclosure policies](#disclosure-policies) (73) · [Contact only](#contact-only) (33) · [Hall of Fame](#hall-of-fame) (9)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (4) · [Disclosure policies](#disclosure-policies) (74) · [Contact only](#contact-only) (33) · [Hall of Fame](#hall-of-fame) (9)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -67,6 +67,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[IoTReady](https://iotready.it)|[Policy](https://www.iotready.it/politica-divulgazione-coordinata-vulnerabilita/)<br>[security.txt](https://iotready.it/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|IOTREADY S.r.l. in Pedrengo offers credit in advisories but no paid bug bounty; reports go to support@iotready.it.|
 |[ISGroup](https://www.isgroup.it)|[Policy](https://consulenza.isgroup.it/kb/vulnerability-disclosure-guidelines/)<br>[security.txt](https://www.isgroup.it/security.txt)|-|The Verona security company publishes disclosure guidelines. Reports go to tech@isgroup.it. The contact file expires on 2026-12-31.<br>[ISGroup website](https://www.isgroup.it/)|
 |[Ivory](https://ivory.live)|[Policy](https://ivory.live/security/policy/)<br>[security.txt](https://ivory.live/.well-known/security.txt)|-|The short security policy takes reports at security@ivory.live. Ivory S.r.l. is based in Benevento.|
+|[Leonardo](https://www.leonardo.com) - [Cyber and Security Solutions](https://cybersecurity.leonardo.com)|[Policy](https://cybersecurity.leonardo.com/documents/16277703/0/VULNERABILITIES+REPORT+%28LDO_IT25_01520%29.pdf?t=1757318888035)|-|The policy covers the SC2 security management platform. Reports go to psirt@leonardo.com.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/Leonardo)|
 |[MCZ Group](https://www.mczgroup.it)|[Policy](https://www.mczgroup.it/en/report-a-vulnerability/)|-|A web form takes reports on MCZ stoves, heating systems, firmware and digital services. The group is based in Fontanafredda.<br>[MCZ Group contact page](https://www.mczgroup.it/it/contattaci/)|
 |[Mecc Alte](https://www.meccalte.com)|[Policy](https://app.kunnus.tech/disclose/mecc-alte-spa)|-|The alternator maker in Creazzo links a web form for reporting vulnerabilities and security incidents from its website.<br>[Mecc Alte website](https://www.meccalte.com/)|
 |[Metal Work](https://metalwork.it)|[Policy](https://www.metalwork.it/pneumatic-components/cra-0143464.html)<br>[security.txt](https://metalwork.it/.well-known/security.txt)|-|The Cyber Resilience Act page of the pneumatics maker has a disclosure policy. Reports go to psirt@metalwork.it.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/8156002C39CA5B768C73)|

@@ -388,3 +388,53 @@
   source: https://api.gleif.org/api/v1/lei-records/529900A9P08YHGD01P46
   source_name: LEI register record
   comment: The contact file of the workwear maker in Silkeborg gives security@mascot.dk.
+
+- name: Canon
+  url: https://global.canon
+  unit: Milestone Systems
+  unit_url: https://www.milestonesys.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://doc.milestonesys.com/latest/en-US/portal/htm/chapter-page-cve-vulnerabilitymanagementpolicy.htm
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/milestonesys
+  source_name: CVE partner record
+  comment: The video software maker's policy covers supported XProtect products. Reports go to psirt@milestonesys.com.
+
+- name: Danaher
+  url: https://www.danaher.com
+  unit: Radiometer
+  unit_url: https://www.radiometer.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.radiometer.com/en/about-radiometer/legal/coordinated-vulnerability-disclosure
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/Radiometer
+  source_name: CVE partner record
+  comment: The blood gas analyzer maker takes product reports at product.security@radiometer.dk or through its form.
+
+- name: Teradyne
+  url: https://www.teradyne.com
+  unit: Teradyne Robotics
+  unit_url: https://www.universal-robots.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.universal-robots.com/articles/coordinated-disclosure/
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/TRO
+  source_name: CVE partner record
+  comment: The policy covers Universal Robots and MiR products. It gives full attribution but no reward. Reports go to productsecurity@teradyne-robotics.com.
+
+- name: Secomea
+  url: https://www.secomea.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.secomea.com/cybersecurity-advisory/
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/Secomea
+  source_name: CVE partner record
+  comment: The industrial remote access company takes reports about its products and services at vulnerabilityreporting@secomea.com.

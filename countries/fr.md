@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in France: 33 bug bounties, 55 disclosure policies and 47 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in France: 33 bug bounties, 63 disclosure policies and 47 security contacts, each with a link to its source.
 
-**142 named entries** · 135 active · 7 uncertain · 0 paused
+**150 named entries** · 143 active · 7 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (31) · [Private bug bounties](#private-bug-bounties) (5) · [Disclosure policies](#disclosure-policies) (57) · [Contact only](#contact-only) (49) · [Hall of Fame](#hall-of-fame) (23)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (31) · [Private bug bounties](#private-bug-bounties) (5) · [Disclosure policies](#disclosure-policies) (65) · [Contact only](#contact-only) (49) · [Hall of Fame](#hall-of-fame) (23)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -72,16 +72,19 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Air France](https://www.airfrance.com)|[Zerocopter](https://app.zerocopter.com/rd/abb086df-1f96-4912-b046-b3396b4744d7)<br>[security.txt](https://www.airfrance.com/.well-known/security.txt)|-|Responsible disclosure form on Zerocopter, linked from security.txt.|
 |[Airbus](https://www.airbus.com)|[Policy](https://www.airbus.com/en/airbus-contact-us)<br>[security.txt](https://www.airbus.com/.well-known/security.txt)|-|See Vulnerability disclosure guidelines, reports to vuln@airbus.com. Airbus SE is registered in the Netherlands, listed here for its Toulouse head office.|
 |[ANSSI](https://cyber.gouv.fr) - [CERT-FR](https://cert.cyber.gouv.fr)|[Policy](https://cert.cyber.gouv.fr/contact/)<br>[security.txt](https://cert.cyber.gouv.fr/.well-known/security.txt)|-|National reporting channel for vulnerabilities in third-party systems, with protection of the reporter's identity.<br>[CERT-FR RFC 2350](https://cert.cyber.gouv.fr/uploads/CERT-FR_RFC2350_EN.pdf)|
+|[ARC Informatique](https://www.pcvue.com)|[Policy](https://www.pcvue.com/policies/vuln_disclosure)|-|The maker of the PcVue control software takes reports at secure@arcinfo.com and aims to confirm them within five business days.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/arcinfo)|
 |[Assurance Maladie](https://www.ameli.fr)|[YesWeHack](https://assurance-maladie.vulnerability-disclosure.com)|-|VDP run by the CSIRT of the national health insurance fund CNAM.|
 |[Bouygues Telecom](https://www.bouyguestelecom.fr)|[Policy](https://app.yogosha.com/cvd/bouygues-telecom/PkK9PX6Iia0Ts5ya8A5dl)<br>[security.txt](https://www.bouyguestelecom.fr/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|Disclosure form hosted on Yogosha; security.txt links an acknowledgements page.|
 |[BPCE](https://www.groupebpce.com)|[Policy](https://app.yogosha.com/cvd/bpce-sa-cert/boYG4zQy7o72BFdpp1Gk1)<br>[security.txt](https://www.banquepopulaire.fr/.well-known/security.txt)|-|Reports go through a disclosure form hosted on Yogosha, linked from the group CERT security.txt on the Banque Populaire and Caisse d'Epargne sites. The copy on groupebpce.com expired on 2025-12-31.|
 |[Caisse des Dépôts](https://www.caissedesdepots.fr)|[YesWeHack](https://vdp.caissedesdepots.fr)|-|-|
 |[Capgemini](https://www.capgemini.com)|[YesWeHack](https://capgemini.vulnerability-disclosure.com/p/Policy)|-|[Publisher reporting instructions](https://www.capgemini.com/security-vulnerability-notification/)|
 |[Carrefour](https://www.carrefour.com)|[Policy](https://www.carrefour.com/disclosure)<br>[security.txt](https://www.carrefour.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
+|[Centreon](https://www.centreon.com)|[Policy](https://vdp.centreon.com/p/centreon-VDP)|-|The monitoring software maker runs a disclosure portal. Reports can also go to security@centreon.com.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/Centreon)|
 |[CHU de Lyon](https://www.chu-lyon.fr)|[Policy](https://www.chu-lyon.fr/security-policy.html)|-|Hospices Civils de Lyon. The security.txt expired on 2026-09-01, the policy page is still online.|
 |[Coesia](https://www.coesia.com) - [Citus Kalix](https://www.citus-kalix.fr)|[Policy](https://www.citus-kalix.fr/en/vulnerability-disclosure)|-|The cosmetics packaging machine maker in Évry-Courcouronnes takes reports on actively exploited flaws and serious incidents in its machines at rpa.support@citus-kalix.fr.<br>[Citus Kalix contact page](https://www.citus-kalix.fr/en/contacts)|
 |[Colas](https://www.colas.com)|[YesWeHack](https://vdp.colas.com)|-|-|
 |[CyberHealth](https://cyberhealth.fr)|[Policy](https://cyberhealth.fr/securite)<br>[security.txt](https://cyberhealth.fr/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The Paris cybersecurity business offers optional public acknowledgement.|
+|[Cyberwatch](https://cyberwatch.com)|[Policy](https://security.cyberwatch.com/vulnerability-disclosure-policy/)|-|The policy covers all Cyberwatch products. Reports go to security@cyberwatch.com.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/Cyberwatch)|
 |[Dailymotion](https://www.dailymotion.com)|[Policy](https://faq.dailymotion.com/hc/en-us/p/vulnerability-disclosure)|-|-|
 |[Danone](https://www.danone.com)|[YesWeHack](https://vdp.danone.com/)<br>[security.txt](https://www.danone.com/.well-known/security.txt)|-|-|
 |[Decathlon](https://www.decathlon.com)|[YesWeHack](https://vdp.decathlon.net)<br>[security.txt](https://www.decathlon.fr/.well-known/security.txt)|-|Covers connected sport products and European e-commerce sites.|
@@ -98,6 +101,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Gandi](https://www.gandi.net)|[Policy](https://www.gandi.net/fr/security-acknowledgements)<br>[security.txt](https://www.gandi.net/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
 |[GitGuardian](https://www.gitguardian.com)|[YesWeHack](https://vdp.gitguardian.com/)|-|The security.txt expired on 2025-12-31, the VDP is still online.|
 |[Hermès](https://www.hermes.com)|[YesWeHack](https://vdp.hermes.com/)<br>[security.txt](https://www.hermes.com/.well-known/security.txt)|-|-|
+|[IDEMIA Public Security](https://www.idemia.com)|[Policy](https://www.idemia.com/idemia-product-security-incident-response-team-psirt)|-|Product reports go to psirt@ps-idemia.com.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/IDEMIA)|
 |[Iliad](https://www.iliad.fr) - [Free](https://www.free.fr)|[YesWeHack](https://vdp.iliad-free.fr/p/Policy)<br>[security.txt](https://free.fr/.well-known/security.txt)|-|-|
 |[Kering](https://www.kering.com)|[YesWeHack](https://vdp.kering.com)|-|Covers Kering and all brands of the group.|
 |[L'Oréal](https://www.loreal.com)|[YesWeHack](https://vdp.loreal.com)<br>[security.txt](https://loreal.com/.well-known/security.txt)|-|-|
@@ -110,19 +114,23 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Orange](https://www.orange.com) - [Orange Cyberdefense](https://www.orangecyberdefense.com)|[Policy](https://www.orangecyberdefense.com/de/vulnerability-disclosure-policy)|-|No rewards. Reports go to vulnerability@orangecyberdefense.com. The security company is based in Paris La Défense.<br>[Orange Cyberdefense legal notice](https://www.orangecyberdefense.com/global/legal-notice)|
 |[Pluxee](https://www.pluxeegroup.com)|[YesWeHack](https://pluxee.vulnerability-disclosure.com)|-|-|
 |[Renault Group](https://www.renaultgroup.com)|[Policy](https://www.renaultgroup.com/en/vulnerability-disclosure-policy/)|-|-|
+|[Scality](https://www.scality.com)|[Policy](https://www.scality.com/legal/scality-vulnerability-disclosure-policy)|-|The storage software maker takes reports at security@scality.com and aims to confirm them within three business days.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/Scality)|
 |[Schneider Electric](https://www.se.com)|[Policy](https://www.se.com/ww/en/work/support/cybersecurity/vulnerability-policy/)|-|Product reports go to cpcert@se.com. The energy technology group is based near Paris.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/969500A1YF1XUYYXS284)|
 |[Société Générale](https://www.societegenerale.com)|[YesWeHack](https://vdp.societegenerale.com)<br>[security.txt](https://www.societegenerale.com/.well-known/security.txt)|-|-|
 |[Sodexo](https://www.sodexo.com)|[YesWeHack](https://vdp.sodexo.com)|-|The security.txt expired on 2026-01-01, the VDP is still online.|
 |[Spartoo](https://spartoo.com)|[Policy](https://app.yogosha.com/cvd/spartoo/uedVNZEL1nDEaFOlTWY7g)<br>[security.txt](https://spartoo.com/.well-known/security.txt)|-|The online shoe shop in Grenoble takes reports through Yogosha, which needs an account, or at security@spartoo.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/969500CHE47COB873G22)|
 |[Stago](https://www.stago.com)|[Policy](https://vdp.stago.com/p/vulnerability-disclosure-policy)<br>[security.txt](https://www.stago.com/.well-known/security.txt)|-|A web form takes reports on the products, services and websites of the diagnostics maker.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/9695009KTWSSYPY4O665)|
 |[Swile](https://www.swile.co)|[Policy](https://swile.co/security/disclosure-policy.txt)<br>[security.txt](https://www.swile.co/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
+|[Symfony](https://symfony.com)|[Policy](https://symfony.com/security)|-|Reports about Symfony, Twig and related projects go to security@symfony.com.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/Symfony)|
 |[TotalEnergies](https://totalenergies.com)|[YesWeHack](https://vdp.totalenergies.com)|-|Reporting form of the TotalEnergies CERT. The security.txt expired on 2025-01-01.|
 |[Ubisoft](https://www.ubisoft.com)|[Intigriti](https://www.intigriti.com/programs/ubisoft/ubisoftvdp/detail)|-|-|
 |[University of Strasbourg](https://www.unistra.fr)|[Policy](https://unistra.fr/.well-known/policy.txt)<br>[security.txt](https://www.unistra.fr/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
 |[Veepee](https://www.veepee.fr)|[Policy](https://app.yogosha.com/cvd/veepee/2n0EdN0bx3TyqXwcxWJr40)<br>[security.txt](https://www.veepee.fr/.well-known/security.txt)|-|Disclosure form hosted on Yogosha, linked from security.txt.|
 |[Worldline](https://worldline.com)|[Policy](https://worldline.com/en/home/responsible-disclosure-program.html)|-|No bug bounty and no rewards. The payment company is based in Puteaux, near Paris.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/549300CJMQNCA0U4TS33)|
+|[XWiki](https://www.xwiki.com)|[Policy](https://dev.xwiki.org/xwiki/bin/view/Community/SecurityPolicy/)|-|The policy covers all products of the wiki software company. Its contact for security records is cve@xwiki.com.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/XWiki)|
 |[YesWeHack](https://www.yeswehack.com)|[YesWeHack](https://vdp.yeswehack.com)<br>[security.txt](https://yeswehack.com/.well-known/security.txt)|-|-|
 |[YesWeHack](https://www.yeswehack.com) - [Dojo](https://dojo-yeswehack.com)|[YesWeHack](https://yeswehack.com/programs/dojo)|<span title="Hall of Fame">🏆</span>|Program for the Dojo training platform, without bounties.|
+|[Ygreky](https://ygreky.com)|[Policy](https://ygreky.com/disclosure-policy/)|-|The policy covers the company's own products and infrastructure. Reports go to vulns@ygreky.com.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/Ygreky)|
 |[Legrand](https://www.legrand.com) <span title="Uncertain status">⚠️</span>|[Policy](https://www.legrand.com/cybersecurity/en/cvd-policy)<br>[security.txt](https://www.legrand.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span> ?|The signed security.txt is valid and links policy and wall of thanks, but those pages block automated requests.|
 |[Veolia](https://www.veolia.com) <span title="Uncertain status">⚠️</span>|[Policy](https://www.veolia.com/fr/formulaire-signalement-vulnerabilite)|-|Vulnerability report form found via search; the page blocks automated requests.|
 

@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Poland: 16 bug bounties, 9 disclosure policies and 17 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Poland: 16 bug bounties, 10 disclosure policies and 20 security contacts, each with a link to its source.
 
-**46 named entries** · 42 active · 3 uncertain · 1 paused
+**50 named entries** · 46 active · 3 uncertain · 1 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (18) · [Disclosure policies](#disclosure-policies) (10) · [Contact only](#contact-only) (18)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (18) · [Disclosure policies](#disclosure-policies) (11) · [Contact only](#contact-only) (21)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -50,6 +50,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[InPost](https://inpost.pl)|[Policy](https://vdp.inpost.pl/p/Policy?lang=en-gb)<br>[security.txt](https://inpost.pl/.well-known/security.txt)|-|Self-hosted VDP portal. Reward terms could not be read, as the portal needs JavaScript.|
 |[Komputronik](https://www.komputronik.pl)|[Policy](https://www.komputronik.pl/bezpieczenstwo-produktow)|-|The Polish company publishes a dedicated form for reporting vulnerabilities.|
 |[Netguru](https://www.netguru.com)|[Policy](https://www.netguru.com/report-a-vulnerability)<br>[security.txt](https://netguru.com/.well-known/security.txt)|<span title="Swag">👕</span>|Rewards are swag only. Reports go to security@netguru.com. The software company is based in Poznań.<br>[Netguru contact page](https://www.netguru.com/estimate-project)|
+|[Satel](https://www.satel.pl)|[Policy](https://cra.satel.pl/cvd-policy.html)|-|The alarm system maker's policy covers its hardware, software and online services. Reports go to psirt@satel.pl or through its form.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/Satel)|
 |[Woodpecker](https://woodpecker.co)|[Policy](https://woodpecker.co/vulnerability-disclosure-program/)|-|Rewards are not promised. Reports go to bugbounty@woodpecker.co. The email software company is based in Wrocław.<br>[Woodpecker terms](https://woodpecker.co/cold-email-camp/terms/)|
 |[Żabka Group](https://zabkagroup.com)|[Intigriti](https://app.intigriti.com/programs/zabkapolska/zabkagroup-vdp/detail)<br>[security.txt](https://zabka.pl/.well-known/security.txt)|-|-|
 |[Brainly](https://brainly.com) <span title="Uncertain status">⚠️</span>|[Policy](https://brainly.com/responsible-disclosure-program)<br>[security.txt](https://brainly.com/.well-known/security.txt)|-|The security.txt points to this policy, but the page blocks automated requests, so its terms are unverified.|
@@ -60,6 +61,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 
 |Organization|Reporting|Notes and source|
 |---|---|---|
+|[AtomStore](https://atomstore.pl)|[security.txt](https://www.atomstore.pl/.well-known/security.txt)|The contact file of the Kraków online shop platform gives security@atomstore.pl.<br>[AtomStore contact page](https://atomstore.pl/kontakt/)|
 |[CD Projekt](https://www.cdprojekt.com)|-|Reports go through a web form. The security.txt has no Expires field.<br>[security.txt](https://cdprojekt.com/.well-known/security.txt)|
 |[CD Projekt](https://www.cdprojekt.com) - [GOG](https://www.gog.com)|-|The security.txt has no Expires field.<br>[security.txt](https://gog.com/.well-known/security.txt)|
 |[Docplanner](https://www.docplanner.com) - [ZnanyLekarz](https://www.znanylekarz.pl)|-|The security.txt has no Expires field.<br>[security.txt](https://znanylekarz.pl/.well-known/security.txt)|
@@ -73,6 +75,8 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Mirjan24](https://www.mirjan24.com)|[security.txt](https://mirjan24.com/.well-known/security.txt)|The contact file of the furniture shop in Baranów gives security@mirjan24.com and expires on 2026-12-31.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/259400WCQROV8ME5KJ57)|
 |[Onet](https://www.onet.pl)|-|Contact is Ringier Axel Springer Polska. The security.txt has no Expires field.<br>[security.txt](https://www.onet.pl/.well-known/security.txt)|
 |[PKO Bank Polski](https://www.pkobp.pl)|[Contact](https://www.pkobp.pl/en/cert)|CERT PKO BP publishes an incident reporting address.|
+|[RED TEAM](https://redteam.pl)|[security.txt](https://redteam.pl/.well-known/security.txt)|The contact file of the Warsaw security company and response team gives cert@redteam.pl.<br>[RED TEAM website](https://redteam.pl/)|
+|[RTFS](https://rtfs.pl)|[security.txt](https://rtfs.pl/.well-known/security.txt)|The contact file of the Katowice security operations company gives soc@rtfs.pl.<br>[RTFS website](https://rtfs.pl/)|
 |[Sonel](https://www.sonel.pl)|[security.txt](https://sonel.pl/.well-known/security.txt)|The contact file of the electrical test equipment maker in Świdnica gives security@sonel.pl.<br>[Sonel contact page](https://www.sonel.pl/en/contact/)|
 |[Terg](https://www.mediaexpert.pl) - [Media Expert](https://www.mediaexpert.pl)|[security.txt](https://mediaexpert.pl/.well-known/security.txt)|-|
 |[Wirtualna Polska](https://www.wp.pl)|[security.txt](https://holding.wp.pl/.well-known/security.txt)|-|

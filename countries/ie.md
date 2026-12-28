@@ -4,9 +4,9 @@
 
 Where to report a security vulnerability to organizations based in Ireland: 2 bug bounties, 36 disclosure policies and 29 security contacts, each with a link to its source.
 
-**68 named entries** · 67 active · 1 uncertain · 0 paused
+**69 named entries** · 67 active · 2 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (2) · [Disclosure policies](#disclosure-policies) (37) · [Contact only](#contact-only) (29) · [Hall of Fame](#hall-of-fame) (3)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (2) · [Disclosure policies](#disclosure-policies) (38) · [Contact only](#contact-only) (29) · [Hall of Fame](#hall-of-fame) (3)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -64,6 +64,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Wilson Hartnell](https://www.wilsonhartnell.ie)|[Policy](https://www.wilsonhartnell.ie/responsible-disclosure-policy/)|-|-|
 |[xTrace](https://www.xtrace.ie)|[Policy](https://www.xtrace.ie/security/)<br>[security.txt](https://xtrace.ie/.well-known/security.txt)|-|The contact file gives info@xtrace.ie and expires on 2027-12-06. The policy covers its food traceability software and refers to the EU Cyber Resilience Act.<br>[Irish companies register](https://opendata.cro.ie/api/3/action/datastore_search?resource_id=3fef41bc-b8f4-4b10-8434-ce51c29b1bba&limit=1&filters=%7B%22company_num%22%3A690758%7D)|
 |[AIB](https://aib.ie) <span title="Uncertain status">⚠️</span>|[Policy](https://www.aib.ie/security-centre/responsible-disclosure)|-|The primary source was readable through web search, but the direct automated check was blocked.|
+|[Eaton](https://www.eaton.com) <span title="Uncertain status">⚠️</span>|[Policy](https://www.eaton.com/us/en-us/company/news-insights/cybersecurity/vulnerabilitydisclosure.html)|-|Product reports go to psirt@eaton.com. The policy page blocks automated reading. The group is registered in Ireland.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/Eaton)|
 
 ## Contact only
 

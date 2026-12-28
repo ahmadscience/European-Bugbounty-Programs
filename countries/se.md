@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Sweden: 12 bug bounties, 30 disclosure policies and 42 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Sweden: 12 bug bounties, 33 disclosure policies and 42 security contacts, each with a link to its source.
 
-**96 named entries** · 84 active · 8 uncertain · 4 paused
+**99 named entries** · 87 active · 8 uncertain · 4 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (15) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (34) · [Contact only](#contact-only) (46) · [Hall of Fame](#hall-of-fame) (10)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (15) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (37) · [Contact only](#contact-only) (46) · [Hall of Fame](#hall-of-fame) (10)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -55,6 +55,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Coesia](https://www.coesia.com) - [Norden Machinery](https://www.nordenmachinery.com)|[Policy](https://www.nordenmachinery.com/en/vulnerability-disclosure)|-|The tube filling machine maker in Kalmar takes reports on actively exploited flaws and serious incidents in its machines at cyber.incidents@nordenmachinery.se.<br>[Norden Machinery contact page](https://www.nordenmachinery.com/en/contacts)|
 |[curl](https://curl.se)|[HackerOne](https://hackerone.com/curl)<br>[security.txt](https://curl.se/.well-known/security.txt)|-|Open-source project led from Sweden. The project states it offers no bug bounty.<br>[curl](https://curl.se/dev/vuln-disclosure.html)|
 |[Custellence](https://www.custellence.com)|[Policy](https://www.custellence.com/responsible-disclosure-policy/)|<span title="Hall of Fame">🏆</span>|Reports go to security@custellence.com. The customer journey software is made in Stockholm.<br>[Custellence contact page](https://www.custellence.com/contact-us/)|
+|[Danaher](https://www.danaher.com) - [HemoCue](https://global.hemocue.com)|[Policy](https://global.hemocue.com/product-security/)|-|The blood testing device maker takes product reports at productsecurity@hemocue.se.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/HemoCue)|
 |[Ebeco](https://www.ebeco.com)|[Policy](https://www.ebeco.com/sv/sakerhet/sarbarhetspolicy)<br>[security.txt](https://www.ebeco.com/.well-known/security.txt)|-|The policy, in Swedish, covers the connected products, app and services of the underfloor heating maker. Reports go to security@ebeco.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/549300D7XGC8FBTY1B61)|
 |[eclean Labs](https://eclean.gg)|[Policy](https://eclean.gg/legal/security/)<br>[security.txt](https://eclean.gg/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The contact file gives security@eclean.gg and expires on 2028-10-01. eclean Labs AB in Skellefteå makes a Windows cleaning app. Its policy offers safe harbour and optional credit.<br>[eclean imprint](https://eclean.gg/legal/impressum/)|
 |[Einride](https://www.einride.tech)|[Policy](https://www.einride.tech/security/vulnerability-disclosure-policy)|-|-|
@@ -67,7 +68,9 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Lysa](https://www.lysa.se)|[Policy](https://www.lysa.se/.well-known/security.txt)|-|The disclosure policy is written inside security.txt. No bug bounty.|
 |[Mullvad VPN](https://mullvad.net)|[Policy](https://mullvad.net/en/help/how-report-bug-or-vulnerability/)<br>[security.txt](https://mullvad.net/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|No bug bounty. Reporters are named on request when the fix is published.|
 |[NIBE](https://www.nibegroup.com)|[Policy](https://vdp.nibegroup.com)<br>[security.txt](https://www.nibegroup.com/.well-known/security.txt)|-|A web form takes confidential reports on the products and services of every NIBE Group company.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/549300ZQH0FIF1P0MX67)|
+|[Pointsharp](https://www.pointsharp.com)|[Policy](https://www.pointsharp.com/en/security-pointsharp-vulnerability-disclosure-policy)|-|The identity software maker takes reports at security@pointsharp.com.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/Pointsharp)|
 |[Polestar](https://www.polestar.com)|[Policy](https://www.polestar.com/global/vulnerability-disclosure/)<br>[security.txt](https://polestar.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|Reports go to vdp@polestar.com, or psirt@polestar.com for cars. The car maker is based in Gothenburg.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900B82PQQIJYYGY91)|
+|[RT-Labs](https://rt-labs.com)|[Policy](https://rt-labs.com/about-rt-labs/our-policies/#vulnerability_disclosure_policy)|-|The industrial communication software maker takes reports at security@rt-labs.com and aims to confirm them within five business days.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/rt-labs)|
 |[SBAB](https://www.sbab.se)|[Policy](https://www.sbab.se/1/sidfotsmeny_2/sakerhet/responsible_disclosure.html)<br>[security.txt](https://sbab.se/.well-known/security.txt)|-|-|
 |[Skandia](https://www.skandia.se)|[Policy](https://www.skandia.se/responsible-disclosure/)<br>[security.txt](https://www.skandia.se/.well-known/security.txt)|-|-|
 |[Storytel](https://www.storytel.com)|[Policy](https://security.storytel.com/)|-|Generally no cash rewards. The site's security.txt expired in August 2025.|

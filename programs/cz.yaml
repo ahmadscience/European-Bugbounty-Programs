@@ -513,3 +513,214 @@
   source: https://www.railsformers.com/
   source_name: Railsformers website
   comment: The policy of the Ostrava software company also covers Reservatic, Hedurio and Sucto. Reports go to security@railsformers.com.
+
+- name: NETservis
+  url: https://www.netservis.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://netservis.cz/.well-known/security.txt
+  source: https://www.netservis.cz/
+  source_name: NETservis website
+  comment: The contact file of the Prague web agency gives security@netservis.cz and has no expiry date.
+
+- name: Nux
+  url: https://nux.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://nux.cz/.well-known/security.txt
+  source: https://nux.cz/
+  source_name: Nux website
+  comment: The contact file of the Prague web development company gives security@nux.cz and expires on 2027-01-01.
+
+- name: SiteOne
+  url: https://www.siteone.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.siteone.cz/.well-known/security.txt
+  source: https://www.siteone.cz/kontakt
+  source_name: SiteOne contact page
+  comment: The contact file of the Prague web agency gives security@siteone.cz and has no expiry date.
+
+- name: OKsystem
+  url: https://www.oksystem.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.oksystem.com/en/security-policy
+  rewards: []
+  security_txt: https://oksystem.com/.well-known/security.txt
+  source: https://www.oksystem.com/en/security-policy
+  source_name: OKsystem policy page
+  comment: The policy of the Prague software company explains how to report a vulnerability. Its contact file gives security@oksystem.cz.
+
+- name: ineShop
+  url: https://www.ineshop.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ineshop.cz/security.txt
+  source: https://www.ineshop.cz/
+  source_name: ineShop website
+  comment: The contact file of the online shop maker in Litvínov gives security@ineshop.cz and has no expiry date.
+
+- name: MeDitorial
+  url: https://www.meditorial.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.meditorial.cz/security.txt
+  source: https://www.meditorial.cz/kontakt
+  source_name: MeDitorial contact page
+  comment: The contact file of the Prague health media company gives security@meditorial.cz.
+
+- name: Redbit
+  url: https://www.redbit.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.redbit.cz/.well-known/security.txt
+  source: https://www.redbit.cz/kontakt
+  source_name: Redbit contact page
+  comment: The contact file of the web agency in Kolín gives security@redbit.cz and has no expiry date.
+
+- name: Pixman
+  url: https://pixman.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.pixman.cz/security.txt
+  source: https://pixman.cz/kontakt
+  source_name: Pixman contact page
+  comment: The contact file of the Prague web agency gives bezpecnost@pixman.cz and has no expiry date.
+
+- name: NAM system
+  url: https://helplivi.cz
+  unit: HelpLivi
+  unit_url: https://helplivi.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://helplivi.cz/.well-known/security.txt
+  source: https://helplivi.cz/
+  source_name: HelpLivi website
+  comment: The contact file of the care alarm service from the Havířov security technology company gives security@helplivi.cz.
+
+- name: NAM system
+  url: https://www.onisystem.cz
+  unit: ONI system
+  unit_url: https://www.onisystem.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.onisystem.cz/.well-known/security.txt
+  source: https://www.onisystem.cz/
+  source_name: ONI system website
+  comment: The contact file of the vehicle tracking service from the Havířov security technology company gives security@onisystem.cz.
+
+- name: NAM system
+  url: https://1box.cz
+  unit: 1Box
+  unit_url: https://1box.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://1box.cz/.well-known/security.txt
+  source: https://1box.cz/
+  source_name: 1Box website
+  comment: The contact file of the building security service from the Havířov security technology company gives security@1box.cz.
+
+- name: LaFlora
+  url: https://laflora.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://laflora.com/.well-known/security.txt
+  source: https://laflora.com/
+  source_name: LaFlora website
+  comment: The contact file of the Prague online shop gives security@laflora.com.
+
+- name: just4web.cz
+  url: https://www.just4web.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.just4web.cz/.well-known/security.txt
+  source: https://www.just4web.cz/kontakty/
+  source_name: just4web contact page
+  comment: The contact file of the web agency in Havlíčkův Brod gives security@just4web.cz and has no expiry date.
+
+- name: Home Credit
+  url: https://www.homecredit.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://homecredit.cz/.well-known/security.txt
+  source: https://www.homecredit.cz/kontakt
+  source_name: Home Credit contact page
+  comment: The contact file of the Czech consumer lender gives itsecurity@homecredit.cz and has no expiry date.
+
+- name: DIGIVO Labs
+  url: https://muj-horoskop.cz
+  unit: Můj horoskop
+  unit_url: https://muj-horoskop.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://muj-horoskop.cz/.well-known/security.txt
+  source: https://muj-horoskop.cz/
+  source_name: Můj horoskop website
+  comment: The contact file of the Prague company's horoscope site gives security@muj-horoskop.cz.
+
+- name: Klik.cz a ePojisteni.cz
+  url: https://www.srovnejto.cz
+  unit: Srovnejto
+  unit_url: https://www.srovnejto.cz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.srovnejto.cz/security.txt
+  source: https://www.srovnejto.cz/kontakt/
+  source_name: Srovnejto contact page
+  comment: The contact file of the Prague price comparison service gives security@srovnejto.cz.
+
+- name: Wren Security
+  url: https://wrensecurity.org
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://wrensecurity.org/community/disclosure.html
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/WrenSecurity
+  source_name: CVE partner record
+  comment: The open source identity software community takes reports at disclosure@wrensecurity.org.
+
+- name: Canon
+  url: https://global.canon
+  unit: 2N
+  unit_url: https://www.2n.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.2n.com/en-GB/about-2n/cybersecurity/vulnerability-management
+  rewards: [hall-of-fame]
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/2N
+  source_name: CVE partner record
+  comment: The intercom maker takes product reports through its form and may name reporters in its hall of fame.

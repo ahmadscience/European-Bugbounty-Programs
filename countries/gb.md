@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in the United Kingdom: 50 bug bounties, 86 disclosure policies and 43 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in the United Kingdom: 50 bug bounties, 91 disclosure policies and 43 security contacts, each with a link to its source.
 
-**187 named entries** · 179 active · 5 uncertain · 3 paused
+**192 named entries** · 184 active · 5 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (47) · [Private bug bounties](#private-bug-bounties) (6) · [Disclosure policies](#disclosure-policies) (91) · [Contact only](#contact-only) (43) · [Hall of Fame](#hall-of-fame) (25)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (47) · [Private bug bounties](#private-bug-bounties) (6) · [Disclosure policies](#disclosure-policies) (96) · [Contact only](#contact-only) (43) · [Hall of Fame](#hall-of-fame) (25)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -107,6 +107,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Consumer Council for Water](https://www.ccw.org.uk)|[HackerOne](https://www.ccw.org.uk/vulnerability-reporting/)|-|The official reporting policy directs submissions to the organisation's HackerOne form.|
 |[Contensis](https://www.contensis.com)|[Policy](https://www.contensis.com/security)|-|No monetary rewards. Reports go to security@contensis.com. The content management system is made by the British company Zengenti Ltd.|
 |[Coventry Building Society](https://www.coventrybuildingsociety.co.uk) - [The Co-operative Bank](https://www.co-operativebank.co.uk)|[Policy](https://www.co-operativebank.co.uk/help-and-support/fraud-and-security/responsible-security-disclosure/)|-|Also covers the smile brand.|
+|[Danaher](https://www.danaher.com) - [IDBS](https://www.idbs.com)|[Policy](https://www.idbs.com/about/coordinated-vulnerability-disclosure/)|-|The laboratory software maker takes product reports through the form linked from its disclosure policy.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/IDBS)|
 |[Darktrace](https://www.darktrace.com)|[Policy](https://www.darktrace.com/legal/vulnerability-disclosure-policy)|-|-|
 |[Department of Finance Northern Ireland](https://www.finance-ni.gov.uk)|[HackerOne](https://www.finance-ni.gov.uk/articles/vulnerability-disclosure)<br>[security.txt](https://www.nidirect.gov.uk/.well-known/security.txt)|-|Covers nidirect.|
 |[Driver and Vehicle Standards Agency](https://www.gov.uk/government/organisations/driver-and-vehicle-standards-agency)|[HackerOne](https://www.gov.uk/guidance/report-a-vulnerability-on-a-dvsa-system)|-|The security.txt on dvsa.gov.uk expired in 2024; the policy page is current.|
@@ -115,12 +116,14 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Gymshark](https://www.gymshark.com)|[HackerOne](https://hackerone.com/gymshark)|-|-|
 |[Hack The Box](https://www.hackthebox.com)|[HackerOne](https://hackerone.com/hack_the_box)<br>[security.txt](https://www.hackthebox.com/.well-known/security.txt)|-|-|
 |[Hitachi Rail](https://www.hitachirail.com)|[Policy](https://www.hitachirail.com/media/re0d1h54/coordinated_vulnerability_disclosure_policy.pdf)<br>[security.txt](https://hitachirail.com/.well-known/security.txt)|-|The coordinated disclosure policy of the London-based rail company takes reports at cert@hitachirail.com. Its parent is Hitachi in Japan.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/213800LPXQQUVDXSN309)|
+|[Imagination Technologies](https://www.imaginationtech.com)|[Policy](https://www.imaginationtech.com/product-security-policy/)|-|The chip designer takes reports at product.security@imgtec.com and has no product bug bounty.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/imaginationtech)|
 |[incident.io](https://incident.io)|[Policy](https://incident.io/legal/vulnerability-disclosure)<br>[security.txt](https://incident.io/.well-known/security.txt)|-|No monetary rewards. Reports go to security@incident.io. The company is based in London.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/64887X0VMLA3868JE393)|
 |[John Lewis Partnership](https://www.johnlewispartnership.co.uk)|[Policy](https://hackerone.com/john_lewis)|-|Policy listed in the HackerOne directory; reports go by email.|
 |[Kape Technologies](https://www.kape.com)|[Policy](https://www.kape.com/vulnerability-disclosure-program/)<br>[security.txt](https://www.kape.com/.well-known/security.txt)|-|-|
 |[Keepnet Labs](https://keepnetlabs.com)|[Policy](https://doc.keepnetlabs.com/legal-hub/for-everyone/security-policy)<br>[security.txt](https://keepnetlabs.com/.well-known/security.txt)|-|The London security training company takes good-faith reports at security@keepnetlabs.com. Testing needs its written authorization, and there is no bug bounty.<br>[Keepnet contact page](https://keepnetlabs.com/contact-us)|
 |[KORDU](https://changelog.gg) - [Changelog.gg](https://changelog.gg)|[Policy](https://changelog.gg/security)<br>[security.txt](https://changelog.gg/.well-known/security.txt)|-|The contact file gives security@kordu.gg and expires on 2027-06-24. KORDU LTD in London publishes a disclosure policy with safe harbour. It promises neither payment nor credit.<br>[Changelog.gg terms of service](https://changelog.gg/terms-of-service)|
 |[Kroo](https://kroo.com)|[Policy](https://kroo.com/responsible-disclosure)<br>[security.txt](https://kroo.com/.well-known/security.txt)|-|-|
+|[Linaro](https://www.linaro.org) - [Trusted Firmware](https://www.trustedfirmware.org)|[Policy](https://general.docs.trustedfirmware.org/en/latest/security_center/incident_handling_process.html)|-|The Trusted Firmware process takes reports at security@lists.trustedfirmware.org. Arm runs a separate bounty for the same projects on Intigriti.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/Linaro)|
 |[Liverpool Victoria](https://www.lv.com)|[HackerOne](https://hackerone.com/liverpool_victoria)|-|-|
 |[Matrix.org Foundation](https://matrix.org)|[Policy](https://matrix.org/security-disclosure-policy/)|<span title="Hall of Fame">🏆</span>|No bug bounty. Reports go to security@matrix.org. The foundation is registered in the United Kingdom. Its contact file expired in 2024.<br>[Matrix.org Foundation about page](https://matrix.org/foundation/about/)|
 |[Mention Me](https://mention-me.com)|[Policy](https://mention-me.com/vulnerability-disclosure)<br>[security.txt](https://mention-me.com/.well-known/security.txt)|-|No monetary rewards. Reports go to security@mention-me.com. The referral marketing company is registered in the United Kingdom.|
@@ -146,6 +149,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Ofgem](https://www.ofgem.gov.uk)|[HackerOne](https://www.ofgem.gov.uk/report-vulnerability)|-|-|
 |[OVO](https://www.ovoenergy.com)|[Policy](https://www.ovoenergy.com/security)<br>[security.txt](https://www.ovoenergy.com/.well-known/security.txt)|-|-|
 |[Paddle](https://www.paddle.com)|[Policy](https://www.paddle.com/vulnerability-disclosure-policy)<br>[security.txt](https://www.paddle.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
+|[Payara](https://www.payara.fish)|[Policy](https://docs.payara.fish/community/docs/Security/Overview.html)|-|Reports about the Payara Platform go to security@payara.fish.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/Payara)|
 |[Payhawk](https://payhawk.com)|[Policy](https://payhawk.com/security/disclosure)<br>[security.txt](https://payhawk.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|Payhawk Limited in London offers no paid bounty, but lists qualifying reporters on its acknowledgments page.|
 |[PIB Group](https://www.pibgroup.co.uk)|[Policy](https://www.pibgroup.co.uk/responsible-disclosure)<br>[security.txt](https://www.pib-insurance.com/.well-known/security.txt)|-|The insurance broker takes reports at security@pib-insurance.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/9845006F9I7B3RXDE367)|
 |[Pitchero](https://www.pitchero.com)|[Policy](https://www.pitchero.com/security-policy)<br>[security.txt](https://pitchero.com/.well-known/security.txt)|-|No formal bug bounty, but serious reports sometimes earn a payment. Reports go to security@pitchero.com. Run by the English company Pitch Hero Ltd.|
@@ -170,6 +174,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[University of York](https://www.york.ac.uk)|[Policy](https://www.york.ac.uk/it-services/about/policies/vulnerability-disclosure/)<br>[security.txt](https://www.york.ac.uk/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
 |[UNLOQ](https://unloq.io)|[Policy](https://unloq.io/security)|-|The login service is run by a company registered in England and Wales.|
 |[Vodafone Group](https://www.vodafone.com)|[HackerOne](https://hackerone.com/vodafone)|-|-|
+|[Xen Project](https://xenproject.org)|[Policy](https://xenproject.org/about/security-policy/)|-|The hypervisor project takes reports at security@xen.org and publishes how it handles them, including its early notice list.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/XEN)|
 |[ZebraByte](https://www.zebrabyte.ro)|[Policy](https://www.zebrabyte.ro/security/report)<br>[security.txt](https://www.zebrabyte.ro/.well-known/security.txt)|-|A web form takes vulnerability reports for the web host. ZebraByte Limited is based in London and serves Romania.<br>[ZebraByte website](https://www.zebrabyte.ro/)|
 |[Co-op](https://www.coop.co.uk) <span title="Uncertain status">⚠️</span>|[Policy](https://www.coop.co.uk/terms/vulnerability-disclosure)|-|The security.txt expired in September 2026 and the policy page blocks automated access.|
 |[GSMA](https://www.gsma.com) <span title="Uncertain status">⚠️</span>|[Policy](https://www.gsma.com/solutions-and-impact/technologies/security/gsma-coordinated-vulnerability-disclosure-programme/)|-|The mobile industry body's program covers flaws that affect many operators or device makers. It gives security@gsma.com and pays no rewards. The site blocks automated reading, so the page was only seen through a web search.|

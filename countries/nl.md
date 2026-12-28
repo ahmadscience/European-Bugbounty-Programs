@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in the Netherlands: 29 bug bounties, 133 disclosure policies and 38 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in the Netherlands: 29 bug bounties, 134 disclosure policies and 38 security contacts, each with a link to its source.
 
-**212 named entries** · 200 active · 9 uncertain · 3 paused
+**213 named entries** · 201 active · 9 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (25) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (142) · [Contact only](#contact-only) (38) · [Hall of Fame](#hall-of-fame) (34)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (25) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (143) · [Contact only](#contact-only) (38) · [Hall of Fame](#hall-of-fame) (34)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -119,6 +119,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[ING](https://www.ing.com)|[Intigriti](https://www.intigriti.com/programs/ing/ing-responsible-disclosure/detail)|-|-|
 |[Inholland](https://www.inholland.nl)|[Policy](https://www.inholland.nl/inhollandcom/responsible-disclosure)<br>[security.txt](https://www.inholland.nl/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
 |[Internet.nl](https://internet.nl)|[Policy](https://internet.nl/disclosure/)<br>[security.txt](https://internet.nl/.well-known/security.txt)|<span title="Hall of Fame">🏆</span> <span title="Swag">👕</span>|Each new report earns a T-shirt. The website testing tool is run from The Hague.|
+|[IQSIGHT](https://www.iqsight.com)|[Policy](https://www.iqsight.com/en/support/product-security/)|-|The video security maker, formerly part of Bosch Building Technologies, takes product reports at psirt@iqsight.com.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/IQSIGHT)|
 |[Jumbo](https://www.jumbo.com)|[Zerocopter](https://www.jumbo.com/service/responsible-disclosure)<br>[security.txt](https://www.jumbo.com/.well-known/security.txt)|-|-|
 |[Kiwa](https://www.kiwa.com)|[Intigriti](https://www.intigriti.com/programs/kiwa/kiwavdp/detail)|-|[Kiwa](https://www.kiwa.com/en/responsible-disclosure-policy/)|
 |[Knab](https://www.knab.nl)|[Policy](https://www.knab.nl/veiligheid/beveiligingslek-melden)|-|Its security.txt expired in December 2025.|

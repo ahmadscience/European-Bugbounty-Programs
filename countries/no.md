@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Norway: 19 bug bounties, 55 disclosure policies and 18 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Norway: 19 bug bounties, 57 disclosure policies and 18 security contacts, each with a link to its source.
 
-**110 named entries** · 92 active · 15 uncertain · 3 paused
+**112 named entries** · 94 active · 15 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (9) · [Private bug bounties](#private-bug-bounties) (13) · [Disclosure policies](#disclosure-policies) (65) · [Contact only](#contact-only) (23) · [Hall of Fame](#hall-of-fame) (20)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (9) · [Private bug bounties](#private-bug-bounties) (13) · [Disclosure policies](#disclosure-policies) (67) · [Contact only](#contact-only) (23) · [Hall of Fame](#hall-of-fame) (21)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -69,6 +69,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Gadder](https://gadder.no)|[Policy](https://gadder.no/sikkerhet)<br>[security.txt](https://gadder.no/.well-known/security.txt)|-|The Norwegian policy provides a reporting address, and the privacy notice identifies Gadder AS in Kristiansand.|
 |[Gi Effektivt](https://gieffektivt.no)|[Policy](https://gieffektivt.no/responsible-disclosure)|<span title="Hall of Fame">🏆</span>|Public credit, no cash reward.|
 |[Helse Sør-Øst](https://helse-sorost.no)|[security.txt](https://helse-sorost.no/.well-known/security.txt)|-|Same policy as Sykehuspartner.<br>[Sykehuspartner HF](https://www.sykehuspartner.no/4a7d73/siteassets/documents/sikkerhet/sikkerhet---regionale-bruksvilkar/en-38-responsible-disclosure-policy.pdf)|
+|[HISP Centre at the University of Oslo](https://dhis2.org) - [DHIS2](https://dhis2.org)|[Policy](https://dhis2.org/security/vulnerability-policy/)|<span title="Hall of Fame">🏆</span>|Reports about the DHIS2 health data platform go to security@dhis2.org. It pays no money and lists reporters in a hall of fame.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/DHIS2)|
 |[Horde](https://horde.no)|[Policy](https://horde.no/responsible-disclosure/)<br>[security.txt](https://horde.no/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
 |[itslearning](https://itslearning.com)|[Policy](https://itslearning.com/privacy-commitment)<br>[security.txt](https://itslearning.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The school platform is based in Bergen.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/5493002ONR2ZOD2IRI53)|
 |[ITX Norge](https://itxuc.com)|[Policy](https://itxuc.com/vulnerability-disclosure-policy/)|<span title="Hall of Fame">🏆</span>|Public credit, no cash reward.|
@@ -111,6 +112,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Voss herad](https://voss.herad.no)|[Policy](https://voss.herad.no/security/policy)<br>[security.txt](https://voss.herad.no/.well-known/security.txt)|-|-|
 |[Vy](https://www.vy.no)|[Policy](https://www.vy.no/en/conditions-and-privacy/vulnerability-disclosure-policy)<br>[security.txt](https://www.vy.no/.well-known/security.txt)|-|Formerly NSB.|
 |[Whereby](https://whereby.com)|[Policy](https://whereby.com/information/security/vdp/)|<span title="Hall of Fame">🏆</span>|Compensation is discretionary.|
+|[Zenitel](https://zenitel.com)|[Policy](https://zenitel.com/security/vulnerability-disclosure)|-|The intercom maker takes product reports at security@zenitel.com and aims to confirm them within two business days.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/Zenitel)|
 |[Bergen kommune](https://www.bergen.kommune.no) <span title="Uncertain status">⚠️</span>|-|-|security.txt expired 2024-10-24. Confirm contact details with the municipality.<br>[Expired security.txt](https://www.bergen.kommune.no/.well-known/security.txt)|
 |[Dagbladet](https://www.dagbladet.no) <span title="Uncertain status">⚠️</span>|[HackerOne](https://hackerone.com/dagbladet)|-|Generic HackerOne listing, scope and terms are unclear.|
 |[Digdir](https://www.digdir.no) <span title="Uncertain status">⚠️</span>|[Policy](https://www.digdir.no/digdir/responsible-disclosure-policy/6386)<br>[security.txt](https://www.digdir.no/.well-known/security.txt)|<span title="Hall of Fame">🏆</span> ?|The indexed policy confirms the reporting channel, but the site blocked the direct check.|
@@ -158,6 +160,7 @@ These programs may credit researchers publicly. Terms vary.
 
 - [BankID Norge](https://bankid.no/.well-known/security.txt)
 - [Gi Effektivt](https://gieffektivt.no/responsible-disclosure)
+- [HISP Centre at the University of Oslo / DHIS2](https://dhis2.org/security/vulnerability-policy/)
 - [Horde](https://horde.no/responsible-disclosure/)
 - [itslearning](https://itslearning.com/privacy-commitment)
 - [ITX Norge](https://itxuc.com/vulnerability-disclosure-policy/)

@@ -31,7 +31,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**2832 named entries** in 55 countries · 2673 active · 397 bug bounties · 1182 disclosure policies · 1094 contact only · Last updated 2026-12-28
+**2955 named entries** in 55 countries · 2794 active · 399 bug bounties · 1255 disclosure policies · 1140 contact only · Last updated 2026-12-28
 
 ## Countries
 
@@ -42,22 +42,22 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇦🇱 [Albania](countries/al.md) | - | 6 | 9 | 15 |
 | 🇦🇩 [Andorra](countries/ad.md) | - | 2 | 8 | 10 |
 | 🇦🇲 [Armenia](countries/am.md) | - | 8 | 10 | 18 |
-| 🇦🇹 [Austria](countries/at.md) | 5 | 17 | 22 | 44 |
+| 🇦🇹 [Austria](countries/at.md) | 5 | 19 | 22 | 46 |
 | 🇦🇿 [Azerbaijan](countries/az.md) | 2 | 3 | 21 | 26 |
 | 🇧🇾 [Belarus](countries/by.md) | - | 3 | 36 | 39 |
-| 🇧🇪 [Belgium](countries/be.md) | 29 | 28 | 7 | 64 |
+| 🇧🇪 [Belgium](countries/be.md) | 29 | 29 | 7 | 65 |
 | 🇧🇦 [Bosnia and Herzegovina](countries/ba.md) | - | 3 | 17 | 20 |
 | 🇧🇬 [Bulgaria](countries/bg.md) | 5 | 15 | 9 | 29 |
 | 🇭🇷 [Croatia](countries/hr.md) | 1 | 11 | 23 | 35 |
 | 🇨🇾 [Cyprus](countries/cy.md) | 8 | 13 | 4 | 25 |
-| 🇨🇿 [Czechia](countries/cz.md) | 10 | 12 | 25 | 47 |
-| 🇩🇰 [Denmark](countries/dk.md) | 2 | 15 | 19 | 36 |
+| 🇨🇿 [Czechia](countries/cz.md) | 10 | 15 | 40 | 65 |
+| 🇩🇰 [Denmark](countries/dk.md) | 2 | 19 | 19 | 40 |
 | 🇪🇪 [Estonia](countries/ee.md) | 8 | 28 | 52 | 88 |
 | 🇫🇴 [Faroe Islands](countries/fo.md) | - | 1 | 23 | 24 |
-| 🇫🇮 [Finland](countries/fi.md) | 10 | 57 | 78 | 145 |
-| 🇫🇷 [France](countries/fr.md) | 33 | 55 | 47 | 135 |
+| 🇫🇮 [Finland](countries/fi.md) | 10 | 58 | 78 | 146 |
+| 🇫🇷 [France](countries/fr.md) | 33 | 63 | 47 | 143 |
 | 🇬🇪 [Georgia](countries/ge.md) | - | 8 | 4 | 12 |
-| 🇩🇪 [Germany](countries/de.md) | 37 | 74 | 87 | 198 |
+| 🇩🇪 [Germany](countries/de.md) | 38 | 93 | 88 | 219 |
 | 🇬🇮 [Gibraltar](countries/gi.md) | - | 4 | 9 | 13 |
 | 🇬🇷 [Greece](countries/gr.md) | 1 | 12 | 11 | 24 |
 | 🇬🇬 [Guernsey](countries/gg.md) | - | 5 | 2 | 7 |
@@ -65,43 +65,43 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇮🇸 [Iceland](countries/is.md) | 1 | 8 | 4 | 13 |
 | 🇮🇪 [Ireland](countries/ie.md) | 2 | 36 | 29 | 67 |
 | 🇮🇲 [Isle of Man](countries/im.md) | 1 | 4 | 3 | 8 |
-| 🇮🇹 [Italy](countries/it.md) | 3 | 73 | 33 | 109 |
+| 🇮🇹 [Italy](countries/it.md) | 3 | 74 | 33 | 110 |
 | 🇯🇪 [Jersey](countries/je.md) | - | 8 | 5 | 13 |
 | 🇰🇿 [Kazakhstan](countries/kz.md) | 14 | 11 | 2 | 27 |
 | 🇽🇰 [Kosovo](countries/xk.md) | - | 2 | 11 | 13 |
-| 🇱🇻 [Latvia](countries/lv.md) | 1 | 34 | 1 | 36 |
+| 🇱🇻 [Latvia](countries/lv.md) | 2 | 34 | 1 | 37 |
 | 🇱🇮 [Liechtenstein](countries/li.md) | 4 | 2 | 8 | 14 |
-| 🇱🇹 [Lithuania](countries/lt.md) | 11 | 8 | 4 | 23 |
+| 🇱🇹 [Lithuania](countries/lt.md) | 11 | 10 | 4 | 25 |
 | 🇱🇺 [Luxembourg](countries/lu.md) | 2 | 10 | 3 | 15 |
 | 🇲🇹 [Malta](countries/mt.md) | 1 | 8 | 6 | 15 |
 | 🇲🇩 [Moldova](countries/md.md) | - | 9 | 19 | 28 |
 | 🇲🇨 [Monaco](countries/mc.md) | - | - | 2 | 2 |
 | 🇲🇪 [Montenegro](countries/me.md) | - | 1 | 7 | 8 |
-| 🇳🇱 [Netherlands](countries/nl.md) | 29 | 133 | 38 | 200 |
+| 🇳🇱 [Netherlands](countries/nl.md) | 29 | 134 | 38 | 201 |
 | 🇲🇰 [North Macedonia](countries/mk.md) | - | 3 | 13 | 16 |
-| 🇳🇴 [Norway](countries/no.md) | 19 | 55 | 18 | 92 |
-| 🇵🇱 [Poland](countries/pl.md) | 16 | 9 | 17 | 42 |
+| 🇳🇴 [Norway](countries/no.md) | 19 | 57 | 18 | 94 |
+| 🇵🇱 [Poland](countries/pl.md) | 16 | 10 | 20 | 46 |
 | 🇵🇹 [Portugal](countries/pt.md) | 1 | 16 | 34 | 51 |
-| 🇷🇴 [Romania](countries/ro.md) | 3 | 45 | 61 | 109 |
+| 🇷🇴 [Romania](countries/ro.md) | 3 | 46 | 61 | 110 |
 | 🇷🇺 [Russia](countries/ru.md) | 21 | 3 | - | 24 |
 | 🇸🇲 [San Marino](countries/sm.md) | 1 | - | 5 | 6 |
 | 🇷🇸 [Serbia](countries/rs.md) | - | 9 | 5 | 14 |
-| 🇸🇰 [Slovakia](countries/sk.md) | 4 | 22 | 1 | 27 |
+| 🇸🇰 [Slovakia](countries/sk.md) | 4 | 31 | 28 | 63 |
 | 🇸🇮 [Slovenia](countries/si.md) | - | 8 | 53 | 61 |
-| 🇪🇸 [Spain](countries/es.md) | 6 | 14 | 4 | 24 |
-| 🇸🇪 [Sweden](countries/se.md) | 12 | 30 | 42 | 84 |
-| 🇨🇭 [Switzerland](countries/ch.md) | 35 | 83 | 26 | 144 |
-| 🇹🇷 [Türkiye](countries/tr.md) | 1 | 32 | 22 | 55 |
+| 🇪🇸 [Spain](countries/es.md) | 6 | 20 | 4 | 30 |
+| 🇸🇪 [Sweden](countries/se.md) | 12 | 33 | 42 | 87 |
+| 🇨🇭 [Switzerland](countries/ch.md) | 35 | 85 | 26 | 146 |
+| 🇹🇷 [Türkiye](countries/tr.md) | 1 | 34 | 22 | 57 |
 | 🇺🇦 [Ukraine](countries/ua.md) | 5 | 9 | 33 | 47 |
-| 🇬🇧 [United Kingdom](countries/gb.md) | 50 | 86 | 43 | 179 |
+| 🇬🇧 [United Kingdom](countries/gb.md) | 50 | 91 | 43 | 184 |
 | 🇻🇦 Vatican City | - | - | - | - |
 | 🇪🇺 [European Union institutions](countries/eu.md) | - | 4 | - | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 4 | 14 |
-| **Total** | **397** | **1182** | **1094** | **2673** |
+| **Total** | **399** | **1255** | **1140** | **2794** |
 
 ## Public bug bounties with cash rewards
 
-343 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
+345 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -177,6 +177,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Centralny Ośrodek Informatyki](https://www.gov.pl/web/coi) - [Portal gov.pl](https://www.gov.pl)|🇵🇱 [Poland](countries/pl.md)|[Policy](https://hack.cert.pl/programs/centralny-osrodek-informatyki/portal-www-gov-pl/editions/1/)|<span title="Money">💰</span>|Run in monthly editions on CERT Polska's hack.cert.pl platform. Rewards up to 20,000 PLN.<br>Launched Nov 2026|
 |[CERT Polska](https://cert.pl)|🇵🇱 [Poland](countries/pl.md)|[Policy](https://hack.cert.pl/programs/cert-polska/bug-bounty-cert-polska/editions/2/)<br>[security.txt](https://cert.pl/.well-known/security.txt)|<span title="Money">💰</span>|Run in monthly editions on CERT Polska's own hack.cert.pl platform, which also hosts programs of other public bodies. Rewards up to 20,000 PLN.<br>Launched Nov 2026|
 |[Childcare.co.uk](https://www.childcare.co.uk)|🇬🇧 [United Kingdom](countries/gb.md)|[Policy](https://www.childcare.co.uk/responsible-disclosure-policy)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Cash or voucher rewards at its discretion.|
+|[cirosec](https://cirosec.de)|🇩🇪 [Germany](countries/de.md)|[Policy](https://cirosec.de/cirosec-responsible-disclosure-policy/)|<span title="Money">💰</span>|The Heilbronn security company invites reports about its own websites and systems and may pay a bounty depending on how critical the finding is.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/cirosec)|
 |[City of Vienna](https://www.wien.gv.at)|🇦🇹 [Austria](countries/at.md)|[Bugcrowd](https://bugcrowd.com/engagements/city-of-vienna-mbb-og)<br>[security.txt](https://www.wien.gv.at/.well-known/security.txt)|<span title="Money">💰</span>|The public managed bug bounty pays USD 200 to USD 3,500 by priority and covers wien.gv.at, the city health group and city apps.|
 |[Cloud.ru](https://cloud.ru)|🇷🇺 [Russia](countries/ru.md)|[Standoff 365](https://bugbounty.standoff365.com/en-US/programs/cloud_ru)|<span title="Money">💰</span>|The public programme pays up to RUB 400,000. The contacts place OOO Cloud Technologies in Moscow.<br>[Cloud.ru contacts](https://cloud.ru/contacts)|
 |[CloudPayments](https://cloudpayments.ru)|🇷🇺 [Russia](countries/ru.md)|[BI.ZONE Bug Bounty](https://bugbounty.bi.zone/companies/cloudpayments/main)|<span title="Money">💰</span>|The public programme pays up to RUB 600,000. The contacts place OOO CloudPayments in Moscow.<br>[CloudPayments contacts](https://cloudpayments.ru/contacts)|
@@ -446,6 +447,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[YesWeHack](https://www.yeswehack.com)|🇫🇷 [France](countries/fr.md)|[YesWeHack](https://yeswehack.com/programs/yes-we-hack)<br>[security.txt](https://yeswehack.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|-|
 |[YooMoney](https://yoomoney.ru)|🇷🇺 [Russia](countries/ru.md)|[Standoff 365](https://bugbounty.standoff365.com/en-US/programs/yoomoney)|<span title="Money">💰</span>|The public programme pays up to RUB 400,000. The legal details page identifies OOO NKO YooMoney at Sadovnicheskaya 82 in Moscow.<br>[YooMoney legal details](https://yoomoney.ru/document/rekviziti-ooo-nko-yoomoney?lang=ru)|
 |[Yoti](https://www.yoti.com)|🇬🇧 [United Kingdom](countries/gb.md)|[HackerOne](https://hackerone.com/yoti)|<span title="Money">💰</span>|-|
+|[Zabbix](https://www.zabbix.com)|🇱🇻 [Latvia](countries/lv.md)|[HackerOne](https://www.zabbix.com/zabbix_security_policy)|<span title="Money">💰</span>|The monitoring software maker runs a bug bounty with HackerOne that pays up to 3,000 USD. The policy page also explains how to report without it.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/Zabbix)|
 |[Zecible](https://www.zecible.fr)|🇫🇷 [France](countries/fr.md)|[YesWeHack](https://yeswehack.com/programs/zecible-public-bug-bounty-program)<br>[security.txt](https://zecible.fr/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|-|
 |[zooplus](https://www.zooplus.com)|🇩🇪 [Germany](countries/de.md)|[HackerOne](https://hackerone.com/zooplus)|<span title="Money">💰</span>|The Munich retailer pays bounties from USD 500 to USD 5,000 by severity on HackerOne.|
 |[ZOZO](https://corp.zozo.com) - [Lyst](https://www.lyst.com)|🇬🇧 [United Kingdom](countries/gb.md)|[HackerOne](https://hackerone.com/lyst)|<span title="Money">💰</span>|Lyst is a London-based subsidiary of the Japanese ZOZO group since 2025.|

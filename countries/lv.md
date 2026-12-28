@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Latvia: 1 bug bounty, 34 disclosure policies and 1 security contact, each with a link to its source.
+Where to report a security vulnerability to organizations based in Latvia: 2 bug bounties, 34 disclosure policies and 1 security contact, each with a link to its source.
 
-**36 named entries** · 36 active · 0 uncertain · 0 paused
+**37 named entries** · 37 active · 0 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (34) · [Contact only](#contact-only) (1)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (2) · [Disclosure policies](#disclosure-policies) (34) · [Contact only](#contact-only) (1)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -14,11 +14,12 @@ Read the organization's current terms before testing. Neither this list nor a `s
 
 ## Public bug bounties
 
-Active programs with cash rewards · **1**
+Active programs with cash rewards · **2**
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
 |[eazyBI](https://eazybi.com)|[Bugcrowd](https://bugcrowd.com/engagements/eazybi)|<span title="Money">💰</span>|Atlassian Marketplace app vendor in Jurmala. Rewards of up to 3,000 USD on the roster.<br>[Atlassian Marketplace vendor address](https://marketplace.atlassian.com/vendors/866502)|
+|[Zabbix](https://www.zabbix.com)|[HackerOne](https://www.zabbix.com/zabbix_security_policy)|<span title="Money">💰</span>|The monitoring software maker runs a bug bounty with HackerOne that pays up to 3,000 USD. The policy page also explains how to report without it.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/Zabbix)|
 
 ## Disclosure policies
 

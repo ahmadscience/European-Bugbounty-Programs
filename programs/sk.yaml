@@ -309,3 +309,428 @@
   source: https://www.postaffiliatepro.com/faq/bug-bounty-program-and-vulnerability-reporting/
   source_name: Post Affiliate Pro program guide
   comment: The guide says that researchers are rewarded but gives no amounts. Quality Unit in Bratislava makes the software, as well as LiveAgent.
+
+- name: exe
+  url: https://www.exe.sk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://exesoc.sk/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/097900BHEG0000073586
+  source_name: LEI register record
+  comment: The contact file of the Bratislava software and IT company gives security@exe.sk.
+
+- name: NLH
+  url: https://nlh.sk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://nlh.sk/.well-known/security.txt
+  source: https://nlh.sk/terms.html
+  source_name: NLH terms
+  comment: The contact file of the Prešov web hosting brand of Northlight Ventures gives security@nlh.sk.
+
+- name: Symbios
+  url: https://symbios.sk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://symbios.sk/.well-known/security.txt
+  source: https://symbios.sk/kontakt/
+  source_name: Symbios contact page
+  comment: The contact file of the managed IT company in Bratislava gives security@symbios.sk.
+
+- name: Byteminds
+  url: https://byteminds.sk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://byteminds.sk/.well-known/security.txt
+  source: https://byteminds.sk/
+  source_name: Byteminds website
+  comment: The contact file of the web agency in Rajec gives security@byteminds.sk.
+
+- name: Digitálny Inovátor
+  url: https://grantus.sk
+  unit: Grantus
+  unit_url: https://grantus.sk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://grantus.sk/.well-known/security.txt
+  source: https://grantus.sk/impressum
+  source_name: Grantus imprint
+  comment: The contact file of the grants and public registers search service in Trnava gives security@grantus.sk.
+
+- name: ESAT
+  url: https://vol.sk
+  unit: Vol.sk
+  unit_url: https://vol.sk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://vol.sk/security-policy
+  rewards: []
+  security_txt: https://vol.sk/.well-known/security.txt
+  source: https://vol.sk/podmienky
+  source_name: Vol.sk terms
+  comment: The security page of the caller lookup service Kto Vám volal explains how to report a vulnerability. Its contact file gives security@vol.sk. ESAT in Kežmarok runs the site.
+
+- name: Trinetus
+  url: https://www.trinetus.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.trinetus.com/security.txt
+  source: https://www.trinetus.com/contact
+  source_name: Trinetus contact page
+  comment: The contact file of the software company in Nitra gives security@trinetus.com.
+
+- name: PKV
+  url: https://www.pkv.sk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.pkv.sk/.well-known/security.txt
+  source: https://www.pkv.sk/o-nas
+  source_name: PKV about page
+  comment: The contact file of the family company that has traded in the Nitra region since 1991 gives security@pkv.sk.
+
+- name: iStores
+  url: https://www.istores.sk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.istores.sk/.well-known/security.txt
+  source: https://www.istores.sk/obchodne-podmienky
+  source_name: iStores terms
+  comment: The contact file of the Bratislava online shop gives security@istores.sk and has no expiry date.
+
+- name: Studio 0x0F
+  url: https://www.0x0f.sk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.0x0f.sk/.well-known/security.txt
+  source: https://www.0x0f.sk/en
+  source_name: Studio 0x0F website
+  comment: The contact file of the Bratislava software studio gives security@0x0f.sk.
+
+- name: Lampada Lighting
+  url: https://klima24.sk
+  unit: Klima24
+  unit_url: https://klima24.sk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://klima24.sk/security-policy/
+  rewards: []
+  security_txt: https://klima24.sk/.well-known/security.txt
+  source: https://klima24.sk/kontakt/
+  source_name: Klima24 contact page
+  comment: The policy of the air conditioning shop near Pezinok takes reports at info@klima24.sk and prefers encrypted mail.
+
+- name: Lampada Lighting
+  url: https://cam-connect.sk
+  unit: Cam-connect
+  unit_url: https://cam-connect.sk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://cam-connect.sk/.well-known/security.txt
+  source: https://cam-connect.sk/
+  source_name: Cam-connect website
+  comment: The contact file of the camera and security systems shop in Modra gives security@cam-connect.sk. Its policy link does not open.
+
+- name: TechDrive
+  url: https://techdrive.sk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.techdrive.sk/.well-known/security.txt
+  source: https://techdrive.sk/ochrana-osobnych-udajov
+  source_name: TechDrive privacy notice
+  comment: The contact file of the IT company in Poprad gives security@techdrive.sk.
+
+- name: Lighting Beetle
+  url: https://www.lbstudio.sk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.lbstudio.sk/sk/bezpecnost
+  rewards: []
+  source: https://www.lbstudio.sk/sk/bezpecnost
+  source_name: Lighting Beetle security page
+  comment: The Bratislava design studio takes reports of security incidents in its products and projects at security@lbstudio.sk.
+
+- name: omnius
+  url: https://www.omnius.sk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.omnius.sk/.well-known/security.txt
+  source: https://www.omnius.sk/sk/kontakt
+  source_name: omnius contact page
+  comment: The contact file of the IT company with offices in Bratislava, Žilina and Michalovce gives security@omnius.sk.
+
+- name: Codebase
+  url: https://digitalnapostarka.sk
+  unit: Digitálna Poštárka
+  unit_url: https://digitalnapostarka.sk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://digitalnapostarka.sk/.well-known/security.txt
+  source: https://digitalnapostarka.sk/
+  source_name: Digitálna Poštárka website
+  comment: The contact file of the e-invoice delivery service in Bratislava gives security@digitalnapostarka.sk.
+
+- name: Západoslovenská distribučná
+  url: https://www.zsdis.sk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.zsdis.sk/.well-known/security.txt
+  source: https://www.zsdis.sk/
+  source_name: Company website
+  comment: The contact file of the electricity network operator for western Slovakia gives cyber-security@zsdis.sk.
+
+- name: thinkio
+  url: https://fakturix.sk
+  unit: Fakturix
+  unit_url: https://fakturix.sk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://fakturix.sk/.well-known/security.txt
+  source: https://fakturix.sk/
+  source_name: Fakturix website
+  comment: The contact file of the e-invoicing service in Trnava gives security@fakturix.sk.
+
+- name: instarea
+  url: https://dingodot.sk
+  unit: Dingodot
+  unit_url: https://dingodot.sk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://dingodot.sk/docs/data-and-security
+  rewards: []
+  security_txt: https://dingodot.sk/.well-known/security.txt
+  source: https://dingodot.sk/docs/data-and-security
+  source_name: Dingodot security page
+  comment: The security page of the Dingodot service explains how to report a security problem to ahoj@dingodot.sk. The company is in Bratislava.
+
+- name: Inger
+  url: https://www.inger.sk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.inger.sk/trust.html
+  rewards: []
+  security_txt: https://www.inger.sk/.well-known/security.txt
+  source: https://www.inger.sk/
+  source_name: Inger website
+  comment: The trust page of the web development company in Banská Bystrica has a responsible disclosure section. Its contact file gives security@inger.sk.
+
+- name: WEB Vision
+  url: https://moduly.webvision.sk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://moduly.webvision.sk/content/12-hlasenie-zranitelnosti
+  rewards: []
+  security_txt: https://webvision.sk/.well-known/security.txt
+  source: https://moduly.webvision.sk/content/12-hlasenie-zranitelnosti
+  source_name: WEB Vision reporting page
+  comment: The Košice maker of PrestaShop modules explains how to report a vulnerability and how long it supplies fixes. Its contact file gives security@webvision.sk.
+
+- name: SABYT
+  url: https://www.sabyt.sk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://sabyt.sk/.well-known/security.txt
+  source: https://www.sabyt.sk/kontakty/
+  source_name: SABYT contact page
+  comment: The contact file of the housing and heat management company in Sabinov gives security@sabyt.sk and has no expiry date.
+
+- name: eFaktúra
+  url: https://efaktura.sk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://efaktura.sk/.well-known/security.txt
+  source: https://efaktura.sk/
+  source_name: eFaktúra website
+  comment: The contact file of the Slovak e-invoicing service gives security@efaktura.sk.
+
+- name: Auto-Piko
+  url: https://www.truckershop.sk
+  unit: Truckershop
+  unit_url: https://www.truckershop.sk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://truckershop.sk/.well-known/security.txt
+  source: https://www.truckershop.sk/
+  source_name: Truckershop website
+  comment: The contact file of the truck accessories shop in Banská Bystrica gives security@truckershop.sk.
+
+- name: BiznisWeb
+  url: https://www.flox.sk
+  unit: FLOX
+  unit_url: https://www.flox.sk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.biznisweb.sk/security.txt
+  source: https://www.flox.sk/
+  source_name: FLOX website
+  comment: The contact file of the online shop platform in Trenčín gives security@floxcloud.net and has no expiry date.
+
+- name: IOSEC Slovakia
+  url: https://iosec.eu
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://iosec.eu/sk/nasa-bezpecnost
+  rewards: []
+  security_txt: https://iosec.eu/.well-known/security.txt
+  source: https://iosec.eu/sk/kontakt
+  source_name: IOSEC contact page
+  comment: The security page of the Bratislava IT security company asks for reports about its website at security@iosec.eu.
+
+- name: TOPPC
+  url: https://www.toppc.sk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://toppc.sk/.well-known/security.txt
+  source: https://www.toppc.sk/
+  source_name: TOPPC website
+  comment: The contact file of the computer service in Urmince gives security@toppc.sk and expires on 2026-12-31.
+
+- name: BIONT
+  url: https://www.biont.sk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://biont.sk/.well-known/security.txt
+  source: https://www.biont.sk/kontakty-a-informacie/
+  source_name: BIONT contact page
+  comment: The contact file of the Bratislava maker of radiopharmaceuticals gives websecurity@biont.sk.
+
+- name: KOOR
+  url: https://koor.sk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://koor.sk/.well-known/security.txt
+  source: https://koor.sk/
+  source_name: KOOR website
+  comment: The contact file of the Bratislava energy services company gives security.report@koor.sk.
+
+- name: Good Friends
+  url: https://renly.sk
+  unit: Renly
+  unit_url: https://renly.sk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://renly.sk/en/trust
+  rewards: []
+  security_txt: https://renly.sk/.well-known/security.txt
+  source: https://renly.sk/en/trust
+  source_name: Renly trust page
+  comment: The trust page of the Renly platform has a section for reporting vulnerabilities. The company is in Trenčín.
+
+- name: Majkosoft
+  url: https://majkosoft.sk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://majkosoft.sk/.well-known/security.txt
+  source: https://majkosoft.sk/ochrana-sukromia
+  source_name: Majkosoft privacy notice
+  comment: The contact file of the software company in Šintava gives security@majkosoft.sk.
+
+- name: MAURIT
+  url: https://maurit.sk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://maurit.sk/.well-known/security.txt
+  source: https://maurit.sk/
+  source_name: MAURIT website
+  comment: The contact file of the IT company in Dubnica nad Váhom gives security@maurit.sk.
+
+- name: AGEL SK
+  url: https://www.agel.sk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.agel.sk/.well-known/security.txt
+  source: https://www.agel.sk/kontakty.html
+  source_name: AGEL SK contact page
+  comment: The contact file of the Slovak hospital group gives bezpecnost@agel.sk. The file expired on 2023-12-31.
+
+- name: TSK Hospitals
+  url: https://www.tsk-hospitals.sk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.tskhospitals.sk/.well-known/security.txt
+  source: https://www.tsk-hospitals.sk/
+  source_name: TSK Hospitals website
+  comment: The contact file of the holding of the Trenčín region's three hospitals gives bezpecnost@tsk-hospitals.sk.
+
+- name: Slovak Centre of Scientific and Technical Information
+  url: https://eosc.sk
+  unit: EOSC Slovakia
+  unit_url: https://eosc.sk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://eosc.sk/.well-known/security.txt
+  source: https://eosc.sk/
+  source_name: EOSC Slovakia website
+  comment: The contact file of the Slovak node of the European Open Science Cloud gives security.eosc@cvtisr.sk.
+
+- name: HDS
+  url: https://www.hds.sk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.hds.sk/cybersecurity-policy
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/HDS
+  source_name: CVE partner record
+  comment: Reports about products that HDS develops or distributes go to product.security@hds.sk.

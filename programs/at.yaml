@@ -437,3 +437,26 @@
   source: https://api.gleif.org/api/v1/lei-records/529900I6GX6MT28MJA80
   source_name: LEI register record
   comment: The policy covers the software and digital services of the car trade IT company in Salzburg. The contact file expires on 2026-12-31.
+
+- name: Greiner
+  url: https://www.greiner.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.greiner.com/information-security.txt
+  rewards: []
+  security_txt: https://www.greiner.com/security.txt
+  source: https://www.greiner.com/en/imprint/
+  source_name: Greiner imprint
+  comment: The Austrian plastics and foam group's policy covers all its systems and services. Reports go to information-security@greiner.com. It names no reward.
+
+- name: CyberDanube
+  url: https://cyberdanube.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://cyberdanube.com/en/responsible-disclosure-policy/
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/CyberDanube
+  source_name: CVE partner record
+  comment: The industrial security company's policy covers its own products and its research. Contact is office@cyberdanube.com.

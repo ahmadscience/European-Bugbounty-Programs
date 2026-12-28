@@ -2188,3 +2188,236 @@
   source: https://forgejo.org/
   source_name: Forgejo website
   comment: The contact file of the open source code hosting software gives security@forgejo.org. The Codeberg association in Berlin backs the project.
+
+- name: FORUM MEDIA GROUP
+  url: https://www.forum-media.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://forum-media.com/.well-known/security.txt
+  source: https://www.forum-media.com/en/imprint
+  source_name: FORUM MEDIA GROUP imprint
+  comment: The contact file of the media group in Merching, Bavaria gives websecurity@forum-media.com.
+
+- name: Document Foundation
+  url: https://www.documentfoundation.org
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.libreoffice.org/security/
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/Document_Fdn.
+  source_name: CVE partner record
+  comment: The foundation behind LibreOffice takes reports at security@documentfoundation.org and credits finders in its advisories.
+
+- name: floragunn
+  url: https://search-guard.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://search-guard.com/disclosure-policy
+  rewards: [hall-of-fame]
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/floragunn
+  source_name: CVE partner record
+  comment: The maker of Search Guard takes reports at security@search-guard.com and lists first reporters in its hall of fame.
+
+- name: OTRS
+  url: https://otrs.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://otrs.com/vulnerability-disclosure-policy/
+  rewards: [hall-of-fame]
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/OTRS
+  source_name: CVE partner record
+  comment: Reports go to security@otrs.com. First reporters can be named in the hall of fame when a report leads to a fix.
+
+- name: SICK
+  url: https://www.sick.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.sick.com/de/de/product-security-incident-response-team-psirt/vulnerability-disclosure-policy/s/psirt-policy
+  rewards: [hall-of-fame]
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/SICK_AG
+  source_name: CVE partner record
+  comment: The sensor maker takes product reports at psirt@sick.de. It states that it has no bug bounty, and names reporters in its hall of fame on request.
+
+- name: Hallo Welt!
+  url: https://bluespice.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://bluespice.com/filebase/vulnerability-disclosure-policy/
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/Hallo_Welt
+  source_name: CVE partner record
+  comment: Reports about the BlueSpice wiki software go to security@bluespice.com.
+
+- name: ONEKEY
+  url: https://www.onekey.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.onekey.com/responsible-disclosure-policy
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/ONEKEY
+  source_name: CVE partner record
+  comment: The product security company's policy covers its research and its own products. Reports go to research@onekey.com.
+
+- name: B. Braun
+  url: https://www.bbraun.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.bbraun.com/en/products-and-solutions/b--braun-product-security.html
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/B.Braun
+  source_name: CVE partner record
+  comment: The medical technology company takes product reports at productsecurity@bbraun.com and credits reporters on its site.
+
+- name: pretix
+  url: https://pretix.eu
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://docs.pretix.eu/trust/security/disclosure/
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/pretix
+  source_name: CVE partner record
+  comment: The ticketing software maker takes reports at security@pretix.eu. It has no formal bounty and only considers paying for critical findings.
+
+- name: cirosec
+  url: https://cirosec.de
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://cirosec.de/cirosec-responsible-disclosure-policy/
+  rewards: [money]
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/cirosec
+  source_name: CVE partner record
+  comment: The Heilbronn security company invites reports about its own websites and systems and may pay a bounty depending on how critical the finding is.
+
+- name: Danaher
+  url: https://www.danaher.com
+  unit: Leica Microsystems
+  unit_url: https://www.leica-microsystems.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.leica-microsystems.com/company/product-security
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/LMS
+  source_name: CVE partner record
+  comment: The microscope maker takes product reports at productsecurity@leica-microsystems.com.
+
+- name: Bizerba
+  url: https://www.bizerba.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.bizerba.com/int/en/family-owned-and-operated-company-since-1866/corporate-governance-acting-responsibly-globally/security-policy
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/bizerba
+  source_name: CVE partner record
+  comment: The scale and slicer maker takes product reports at security@bizerba.com.
+
+- name: Securepoint
+  url: https://www.securepoint.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.securepoint.de/disclosure-policy
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/securepoint
+  source_name: CVE partner record
+  comment: The firewall maker takes reports at security@securepoint.de.
+
+- name: Softing
+  url: https://company.softing.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://company.softing.com/psirt.html
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/Softing
+  source_name: CVE partner record
+  comment: The industrial technology group takes product reports at psirt@softing.com.
+
+- name: Stackable
+  url: https://stackable.tech
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://stackable.tech/en/vulnerability-disclosure-policy/
+  rewards: [hall-of-fame]
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/Stackable
+  source_name: CVE partner record
+  comment: The data platform maker pays no bounty but credits valid reports in its Hall of Thanks. Reports about its products go to cve-coordination@stackable.tech.
+
+- name: linqi
+  url: https://linqi.help
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://linqi.help/en/reference/security/vulnerability-disclosure-policy
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/linqi
+  source_name: CVE partner record
+  comment: The process software maker takes product reports at security@linqi.de.
+
+- name: WIBU-SYSTEMS
+  url: https://www.wibu.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.wibu.com/.well-known/WIBU-SYSTEMS_Vulnerability_Disclosure_Policy.pdf
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/wibu
+  source_name: CVE partner record
+  comment: The software licensing company takes product reports at cert@wibu.com. The policy is a PDF.
+
+- name: esaqa
+  url: https://esaqa.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://esaqa.com/vulnerability-disclosure-policy
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/esaqa
+  source_name: CVE partner record
+  comment: Reports about the company's products go to security@esaqa.com.
+
+- name: Mesalvo
+  url: https://mesalvo.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://mesalvo.com/de/vdp
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/Mesalvo
+  source_name: CVE partner record
+  comment: The healthcare software maker takes reports at isb@mesalvo.com.
+
+- name: Open-Xchange
+  url: https://www.open-xchange.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://vdp.open-xchange.com/
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/OX
+  source_name: CVE partner record
+  comment: The disclosure portal covers Open-Xchange, PowerDNS and Dovecot. Reports can also go to security@open-xchange.com.
+
+- name: CERT@VDE
+  url: https://certvde.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://certvde.com/en/about-us/disclosure-policy/
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/CERTVDE
+  source_name: CVE partner record
+  comment: The response team for industrial automation takes reports about its partners' products at info@cert.vde.com or through its form.

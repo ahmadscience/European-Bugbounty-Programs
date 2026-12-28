@@ -750,3 +750,15 @@
   source: https://sitefully.ie/privacy
   source_name: Sitefully privacy page
   comment: The security page of the Dublin web design company asks for vulnerability reports at info@sitefully.ie.
+
+- name: Eaton
+  url: https://www.eaton.com
+  platform: none
+  visibility: public
+  type: vdp
+  status: unknown
+  program_url: https://www.eaton.com/us/en-us/company/news-insights/cybersecurity/vulnerabilitydisclosure.html
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/Eaton
+  source_name: CVE partner record
+  comment: Product reports go to psirt@eaton.com. The policy page blocks automated reading. The group is registered in Ireland.

@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Belgium: 29 bug bounties, 28 disclosure policies and 7 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Belgium: 29 bug bounties, 29 disclosure policies and 7 security contacts, each with a link to its source.
 
-**90 named entries** · 64 active · 9 uncertain · 17 paused
+**91 named entries** · 65 active · 9 uncertain · 17 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (38) · [Private bug bounties](#private-bug-bounties) (5) · [Disclosure policies](#disclosure-policies) (39) · [Contact only](#contact-only) (8) · [Hall of Fame](#hall-of-fame) (3)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (38) · [Private bug bounties](#private-bug-bounties) (5) · [Disclosure policies](#disclosure-policies) (40) · [Contact only](#contact-only) (8) · [Hall of Fame](#hall-of-fame) (3)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -84,6 +84,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Daikin Europe](https://www.daikin.eu)|[Policy](https://www.daikin.eu/en_us/vulnerability-reporting-and-disclosure-policy.html)|-|[Serbian version of the group policy](https://www.daikin.rs/sr_rs/vulnerability-reporting-and-disclosure-policy.html)|
 |[DIJIWEB](https://www.dijiweb.be)|[Policy](https://www.dijiweb.be/nl/responsible-disclosure)|-|The Dutch-language policy gives reporting instructions, and the privacy notice identifies the company in Diksmuide.|
 |[DNS Belgium](https://www.dnsbelgium.be)|[Policy](https://www.dnsbelgium.be/responsible-disclosure-policy)<br>[security.txt](https://www.dnsbelgium.be/.well-known/security.txt)|-|-|
+|[Eclipse Foundation](https://www.eclipse.org)|[Policy](https://www.eclipse.org/security)|-|The open source foundation takes reports about its hosted projects at security@eclipse.org.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/eclipse)|
 |[EURid](https://eurid.eu)|[Policy](https://eurid.eu/en/eurid-responsible-disclosure-policy/)|-|Direct disclosure channel separate from EURid's Intigriti bounty.|
 |[Guardsquare](https://www.guardsquare.com)|[Policy](https://www.guardsquare.com/disclosure-policy)<br>[security.txt](https://www.guardsquare.com/.well-known/security.txt)|-|-|
 |[House of HR](https://houseofhr.com)|[Intigriti](https://www.intigriti.com/programs/houseofhr/houseofhrvulnerabilitydisclosureprogram/detail)|-|-|

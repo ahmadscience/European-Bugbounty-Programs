@@ -288,3 +288,25 @@
   source: https://www.franmax.eu/kontaktai/
   source_name: Franmax contact page
   comment: The contact file of the retail IT company in Vilnius gives soc@franmax.eu.
+
+- name: Teltonika Networks
+  url: https://teltonika-networks.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://teltonika-networks.com/support/security-center
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/tlt_net
+  source_name: CVE partner record
+  comment: The router maker takes product reports through the form on its security center.
+
+- name: RasterSec
+  url: https://www.rastersec.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.rastersec.com/policy/disclosure
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/RasterSec
+  source_name: CVE partner record
+  comment: The security company's policy covers its own products and its research. Contact is cve-coordination@rastersec.com.

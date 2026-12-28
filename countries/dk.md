@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Denmark: 2 bug bounties, 15 disclosure policies and 19 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Denmark: 2 bug bounties, 19 disclosure policies and 19 security contacts, each with a link to its source.
 
-**41 named entries** · 36 active · 5 uncertain · 0 paused
+**45 named entries** · 40 active · 5 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (2) · [Disclosure policies](#disclosure-policies) (17) · [Contact only](#contact-only) (22) · [Hall of Fame](#hall-of-fame) (2)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (2) · [Disclosure policies](#disclosure-policies) (21) · [Contact only](#contact-only) (22) · [Hall of Fame](#hall-of-fame) (2)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -27,6 +27,8 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
+|[Canon](https://global.canon) - [Milestone Systems](https://www.milestonesys.com)|[Policy](https://doc.milestonesys.com/latest/en-US/portal/htm/chapter-page-cve-vulnerabilitymanagementpolicy.htm)|-|The video software maker's policy covers supported XProtect products. Reports go to psirt@milestonesys.com.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/milestonesys)|
+|[Danaher](https://www.danaher.com) - [Radiometer](https://www.radiometer.com)|[Policy](https://www.radiometer.com/en/about-radiometer/legal/coordinated-vulnerability-disclosure)|-|The blood gas analyzer maker takes product reports at product.security@radiometer.dk or through its form.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/Radiometer)|
 |[Danfoss](https://www.danfoss.com)|[Policy](https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/)|-|No monetary rewards. The engineering group is based in Nordborg.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/5493007I2KABJNYPD639)|
 |[Danske Bank](https://danskebank.com)|[Policy](https://danskebank.com/responsible-disclosure)|-|No monetary rewards, discounts or other compensation.|
 |[DFDS](https://www.dfds.com)|[Policy](https://www.dfds.com/en/legal/responsible-disclosure-policy)|-|No monetary rewards.|
@@ -40,6 +42,8 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Pleo](https://www.pleo.io)|[Policy](https://www.pleo.io/en/vulnerability-disclosure-policy)<br>[security.txt](https://www.pleo.io/.well-known/security.txt)|-|-|
 |[Punktum dk](https://punktum.dk)|[Policy](https://punktum.dk/en/societal-responsibility/a-secure-dk/security-in-punktum-dk/responsible-disclosure-of-security-vulnerabilities)<br>[security.txt](https://punktum.dk/.well-known/security.txt)|-|Registry for the .dk domain, formerly DK Hostmaster.|
 |[Saxo Bank](https://www.home.saxo)|[Policy](https://www.home.saxo/legal/vulnerability-disclosure-policy/vulnerability-disclosure-policy)|<span title="Hall of Fame">🏆</span>|-|
+|[Secomea](https://www.secomea.com)|[Policy](https://www.secomea.com/cybersecurity-advisory/)|-|The industrial remote access company takes reports about its products and services at vulnerabilityreporting@secomea.com.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/Secomea)|
+|[Teradyne](https://www.teradyne.com) - [Teradyne Robotics](https://www.universal-robots.com)|[Policy](https://www.universal-robots.com/articles/coordinated-disclosure/)|-|The policy covers Universal Robots and MiR products. It gives full attribution but no reward. Reports go to productsecurity@teradyne-robotics.com.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/TRO)|
 |[Tryg](https://tryg.com)|[Policy](https://tryg.com/en/responsible-disclosure/)|-|-|
 |[Umbraco](https://umbraco.com)|[Policy](https://umbraco.com/trust-center/security-and-umbraco/how-to-report-a-vulnerability-in-umbraco/)<br>[security.txt](https://umbraco.com/.well-known/security.txt)|-|Reports go to security@umbraco.com. The content management company is based in Odense.<br>[Umbraco contact page](https://umbraco.com/contact-us/)|
 |[LEGO](https://www.lego.com) <span title="Uncertain status">⚠️</span>|[Policy](https://www.lego.com/en-us/legal/notices-and-policies/responsible-disclosure-policy)|-|Policy found via search on lego.com, but the page blocked automated access in December 2026.|

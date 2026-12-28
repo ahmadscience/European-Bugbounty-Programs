@@ -2145,3 +2145,14 @@
   source: https://enflow.nl/contact
   source_name: enflow contact page
   comment: The contact file of the web agency in Alphen aan den Rijn gives security@enflow.nl.
+
+- name: IQSIGHT
+  url: https://www.iqsight.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.iqsight.com/en/support/product-security/
+  rewards: []
+  source: https://www.cve.org/PartnerInformation/ListofPartners/partner/IQSIGHT
+  source_name: CVE partner record
+  comment: The video security maker, formerly part of Bosch Building Technologies, takes product reports at psirt@iqsight.com.
