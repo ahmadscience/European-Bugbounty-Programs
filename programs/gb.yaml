@@ -1934,3 +1934,14 @@
   source: https://www.cve.org/PartnerInformation/ListofPartners/partner/IDBS
   source_name: CVE partner record
   comment: The laboratory software maker takes product reports through the form linked from its disclosure policy.
+
+- name: Secret Escapes
+  url: https://www.secretescapes.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.secretescapes.com/.well-known/security.txt
+  source: https://www.secretescapes.com/terms-and-conditions
+  source_name: Secret Escapes terms
+  comment: The travel club gives bugbounty@secretescapes.com but publishes no bounty terms.

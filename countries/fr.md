@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in France: 33 bug bounties, 63 disclosure policies and 49 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in France: 33 bug bounties, 64 disclosure policies and 50 security contacts, each with a link to its source.
 
-**152 named entries** · 145 active · 7 uncertain · 0 paused
+**154 named entries** · 147 active · 7 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (31) · [Private bug bounties](#private-bug-bounties) (5) · [Disclosure policies](#disclosure-policies) (65) · [Contact only](#contact-only) (51) · [Hall of Fame](#hall-of-fame) (23)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (31) · [Private bug bounties](#private-bug-bounties) (5) · [Disclosure policies](#disclosure-policies) (66) · [Contact only](#contact-only) (52) · [Hall of Fame](#hall-of-fame) (23)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -104,6 +104,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[IDEMIA Public Security](https://www.idemia.com)|[Policy](https://www.idemia.com/idemia-product-security-incident-response-team-psirt)|-|Product reports go to psirt@ps-idemia.com.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/IDEMIA)|
 |[Iliad](https://www.iliad.fr) - [Free](https://www.free.fr)|[YesWeHack](https://vdp.iliad-free.fr/p/Policy)<br>[security.txt](https://free.fr/.well-known/security.txt)|-|-|
 |[Kering](https://www.kering.com)|[YesWeHack](https://vdp.kering.com)|-|Covers Kering and all brands of the group.|
+|[Kreezalid](https://www.kreezalid.com)|[Policy](https://www.kreezalid.com/trust/responsible-disclosure)<br>[security.txt](https://kreezalid.com/.well-known/security.txt)|-|The marketplace software company in Montmorency thanks reporters but pays no bounty.|
 |[L'Oréal](https://www.loreal.com)|[YesWeHack](https://vdp.loreal.com)<br>[security.txt](https://loreal.com/.well-known/security.txt)|-|-|
 |[La Poste](https://www.lapostegroupe.com)|[YesWeHack](https://vdp.laposte.fr/p/Security-Information)<br>[security.txt](https://laposte.fr/.well-known/security.txt)|-|Covers La Poste S.A. and its subsidiaries, incl. La Banque Postale.|
 |[lemlist](https://www.lemlist.com)|[HackerOne](https://hackerone.com/lemlist)<br>[security.txt](https://www.lemlist.com/.well-known/security.txt)|-|-|
@@ -162,6 +163,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Grasp](https://grasp.gg)|[security.txt](https://grasp.gg/.well-known/security.txt)|The contact file gives support@grasp.gg and expires on 2027-12-15. Grasp SAS in Tours makes media buying software.<br>[Grasp privacy statement](https://grasp.gg/privacy)|
 |[Groupe Cyllene](https://groupe-cyllene.com)|[security.txt](https://groupe-cyllene.com/.well-known/security.txt)|The contact file of the hosting company in Nanterre gives website-security@groupe-cyllene.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/9695001FXZ7WL4QZFG81)|
 |[HiPay](https://www.hipay.com)|[security.txt](https://www.hipay.com/.well-known/security.txt)|-|
+|[HomeServe France](https://www.homeserve.fr)|[security.txt](https://www.homeserve.fr/.well-known/security.txt)|The home repair company in Lyon gives vulnerability@homeserve.fr.<br>[HomeServe legal notice](https://www.homeserve.fr/mentions-legales)|
 |[La Redoute](https://www.laredoute.fr)|[security.txt](https://www.laredoute.fr/.well-known/security.txt)|The contact file of the Roubaix fashion and home shop links to a report form on Yogosha. The file expired on 2025-12-31 and its policy page blocks automated reading.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/969500N8478XR49SLX54)|
 |[Leroy Merlin](https://www.leroymerlin.fr)|[security.txt](https://www.leroymerlin.it/.well-known/security.txt)|The contact file on the Italian site gives the French company's address, csirt@leroymerlin.fr. The home improvement chain is based in Ronchin.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/549300MIFJ37MRBXG431)|
 |[Lydia Solutions](https://lydia-app.com) - [Sumeria](https://sumeria.eu)|[security.txt](https://lydia-app.com/.well-known/security.txt)|-|

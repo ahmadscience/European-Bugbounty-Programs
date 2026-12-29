@@ -982,3 +982,15 @@
   source: https://www.cve.org/PartnerInformation/ListofPartners/partner/rt-labs
   source_name: CVE partner record
   comment: The industrial communication software maker takes reports at security@rt-labs.com and aims to confirm them within five business days.
+
+- name: Batteriexperten
+  url: https://www.batteriexperten.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.batteriexperten.com/sv/rapportera-brist
+  rewards: []
+  security_txt: https://www.batteriexperten.com/.well-known/security.txt
+  source: https://www.batteriexperten.com/sv/om-oss
+  source_name: Batteriexperten company page
+  comment: Spares Nordic AB in Malmö runs the shop. Reports go to disclosure@k-nets.se.

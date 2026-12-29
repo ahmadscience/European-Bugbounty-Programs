@@ -473,3 +473,606 @@
   source: https://imusic.dk/page/contact
   source_name: iMusic contact page
   comment: The contact file of the music shop near Aarhus gives security@imusic.dk and has no expiry date.
+
+- name: Vue
+  url: https://www.myvue.com
+  unit: Vue Denmark
+  unit_url: https://www.biografenvue.dk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.biografenvue.dk/security/
+  rewards: []
+  source: https://www.biografenvue.dk/security/
+  source_name: Vue Denmark security page
+  comment: The cinema chain runs no bug bounty but may give a nonfinancial reward, depending on risk.
+
+- name: Sentiq
+  url: https://www.sentiq.dk
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.sentiq.dk/responsible-disclosure/
+  rewards: [money]
+  source: https://www.sentiq.dk/kontakt/
+  source_name: Sentiq contact page
+  comment: The Aarhus security company pays EUR 200 to 1,000 for unknown flaws that can be exploited from outside without a login. Reports go to security@sentiq.dk.
+
+- name: Danish Defence Intelligence Service
+  url: https://www.fe-ddis.dk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://fe-ddis.dk/vulnerability-disclosure.txt
+  rewards: [hall-of-fame]
+  security_txt: https://fe-ddis.dk/.well-known/security.txt
+  source: https://fe-ddis.dk/.well-known/security.txt
+  source_name: DDIS contact file
+  comment: The service, called FE in Danish, pays no rewards but may send a token of appreciation. Start the subject line with Att. SOC.
+
+- name: Veridata
+  url: https://www.veridata.dk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.veridata.dk/ansvarlig-offentliggorelse
+  rewards: []
+  security_txt: https://www.veridata.dk/.well-known/security.txt
+  source: https://www.veridata.dk/ansvarlig-offentliggorelse
+  source_name: Veridata policy, CVR 41817690
+  comment: The IT company in Værløse states that it pays no rewards. Reports go to secops@veridata.dk.
+
+- name: RiskFinder
+  url: https://www.riskfinder.dk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.riskfinder.dk/security/
+  rewards: []
+  security_txt: https://www.riskfinder.dk/.well-known/security.txt
+  source: https://www.riskfinder.dk/security/
+  source_name: RiskFinder policy, CVR 44911760
+  comment: The policy gives safe harbor and a first reply within 3 business days. There is no bounty, but serious findings get public credit.
+
+- name: Teknologiens Mediehus
+  url: https://ing.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ing.dk/.well-known/security.txt
+  source: https://ing.dk/kontakt
+  source_name: Ingeniøren contact page
+  comment: The publisher of Ingeniøren gives security@ing.dk. It states that it runs no paid bug bounty.
+
+- name: Naviair
+  url: https://www.naviair.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://naviair.dk/.well-known/security.txt
+  source: https://www.naviair.dk/kontakt
+  source_name: Naviair contact page
+  comment: The Danish air traffic control company gives security@naviair.dk.
+
+- name: RTX
+  url: https://www.rtx.dk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.rtx.dk/support/non-disclosure-reporting/
+  rewards: []
+  security_txt: https://rtx.dk/.well-known/security.txt
+  source: https://www.rtx.dk/contact/
+  source_name: RTX contact page
+  comment: The wireless product maker in Nørresundby handles product flaws through its own security response team. Reports go to security@rtx.dk.
+
+- name: Vertica
+  url: https://www.vertica.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://vertica.dk/.well-known/security.txt
+  source: https://vertica.dk/kontakt
+  source_name: Vertica contact page
+  comment: The Aarhus e-commerce developer gives verticaProductSecurity@vertica.dk.
+
+- name: Wannafind
+  url: https://www.wannafind.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://wannafind.dk/.well-known/security.txt
+  source: https://www.wannafind.dk
+  source_name: Wannafind site footer, CVR 29412006
+  comment: The web host in Skanderborg gives security@wannafind.dk.
+
+- name: Senbee
+  url: https://senbee.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://senbee.com/.well-known/security.txt
+  source: https://senbee.com/legal/abuse/
+  source_name: Senbee abuse page
+  comment: The room booking software company in Aarhus gives security@senbee.com.
+
+- name: BizzAssist
+  url: https://bizzassist.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://bizzassist.dk/.well-known/security.txt
+  source: https://bizzassist.dk
+  source_name: BizzAssist site footer
+  comment: Pecunia IT ApS runs the company data service. The file gives security@bizzassist.dk.
+
+- name: Leaf
+  url: https://leaf.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://leaf.dk/.well-known/security.txt
+  source: https://leaf.dk
+  source_name: Leaf site footer
+  comment: The insurance and pension platform in Copenhagen gives security@leaf.dk.
+
+- name: Whistleblow.dk
+  url: https://whistleblow.dk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://whistleblow.dk/security
+  rewards: []
+  security_txt: https://whistleblow.dk/.well-known/security.txt
+  source: https://whistleblow.dk/security
+  source_name: Whistleblow security page, CVR 46316576
+  comment: Xigmatic ApS runs the whistleblower service. Reports go to support@xigmatic.com, in Danish or English.
+
+- name: GrantOne
+  url: https://web.grantone.dk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://web.grantone.dk/sikkerhed/
+  rewards: []
+  source: https://web.grantone.dk/sikkerhed/
+  source_name: GrantOne security page, CVR 38683276
+  comment: The grant management software company asks for flaw reports at security@grantone.dk.
+
+- name: SnapKey
+  url: https://www.snapkey.dk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.snapkey.dk/sv/trust
+  rewards: []
+  source: https://www.snapkey.dk/sv/trust
+  source_name: SnapKey trust page
+  comment: The digital key company takes vulnerability reports at security@snapkey.dk.
+
+- name: FLC Danmark
+  url: https://www.flc.dk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.flc.dk/anmeld-sikkerhedsbrist
+  rewards: []
+  source: https://www.flc.dk/anmeld-sikkerhedsbrist
+  source_name: FLC reporting page, CVR 14708979
+  comment: The IT company in Aarhus has a page for reporting security flaws and explains what to include.
+
+- name: Danadresse.dk
+  url: https://danadresse.dk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://danadresse.dk/aabenhed
+  rewards: []
+  security_txt: https://danadresse.dk/.well-known/security.txt
+  source: https://danadresse.dk/aabenhed
+  source_name: Danadresse openness page, CVR 46321499
+  comment: LynBro ApS runs the address service. Its openness page promises a reply within 48 hours at security@lynbro.dk.
+
+- name: Dagrofa
+  url: https://dagrofa.dk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://dagrofa.dk/.well-known/responsible_disclosure.pdf
+  rewards: []
+  security_txt: https://dagrofa.dk/.well-known/security.txt
+  source: https://dagrofa.dk/kontakt
+  source_name: Dagrofa contact page
+  comment: The food retail and wholesale group in Ringsted runs no bug bounty. Reports go to sikkerhed@dagrofa.dk, and scanner-only findings are out of scope.
+
+- name: WhistleSafe
+  url: https://whistlesafe.dk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://whistlesafe.dk/sikkerhed
+  rewards: []
+  source: https://whistlesafe.dk/sikkerhed
+  source_name: WhistleSafe security page, CVR 44412667
+  comment: The page names the website, app and API as in scope. Reports go to kontakt@whistlesafe.dk, in Danish or English.
+
+- name: MyJournal
+  url: https://www.myjournal.dk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.myjournal.dk/trust
+  rewards: []
+  source: https://www.myjournal.dk/trust
+  source_name: MyJournal trust page, CVR 46286294
+  comment: MyHealth Platforms ApS runs the health record service. Reports go to kontakt@myjournal.dk.
+
+- name: it's ai
+  url: https://www.itsai.dk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.itsai.dk/trust
+  rewards: []
+  source: https://www.itsai.dk/trust
+  source_name: it's ai trust page, CVR 46464737
+  comment: The Aalborg company confirms vulnerability reports within one business day at privacy@itsai.dk.
+
+- name: Aalborg Kommune
+  url: https://www.aalborg.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.aalborg.dk/.well-known/security.txt
+  source: https://www.aalborg.dk/kontakt
+  source_name: Aalborg contact page
+  comment: The municipality gives sikkerhed@aalborg.dk and security@aalborg.dk.
+
+- name: Magenta
+  url: https://www.magenta.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://magenta.dk/.well-known/security.txt
+  source: https://magenta.dk/kontakt/
+  source_name: Magenta contact page
+  comment: The open source software company in Åbyhøj gives security@magenta.dk. It is not related to Magenta Telekom.
+
+- name: SOUNDBOKS
+  url: https://soundboks.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://soundboks.com/policies/vulnerability-disclosure-policy
+  rewards: []
+  security_txt: https://soundboks.com/.well-known/security.txt
+  source: https://soundboks.com/policies/legal-notice
+  source_name: SOUNDBOKS legal notice
+  comment: The Copenhagen speaker maker takes reports at security@soundboks.com.
+
+- name: Købersmægler
+  url: https://koebersmaegler.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://koebersmaegler.dk/.well-known/security.txt
+  source: https://koebersmaegler.dk
+  source_name: Købersmægler site footer, CVR 36391030
+  comment: The home buyer advisory company in Copenhagen gives security@koebersmaegler.dk.
+
+- name: Campfire Security
+  url: https://campfiresecurity.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://campfiresecurity.dk/.well-known/security.txt
+  source: https://campfiresecurity.dk
+  source_name: Campfire Security site footer, CVR 44318563
+  comment: The Danish security training company gives security@campfiresecurity.dk.
+
+- name: DK Medier
+  url: https://www.dkmedier.dk
+  unit: DKNYT
+  unit_url: https://dknyt.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://dknyt.dk/.well-known/security.txt
+  source: https://dknyt.dk
+  source_name: DKNYT site footer, CVR 31598559
+  comment: DK Medier runs the public sector news site. The file gives security@dknyt.dk.
+
+- name: Broberg.ai
+  url: https://broberg.ai
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://broberg.ai/trust
+  rewards: []
+  security_txt: https://broberg.ai/.well-known/security.txt
+  source: https://broberg.ai/trust
+  source_name: Broberg.ai trust page, CVR 21221198
+  comment: Web House ApS in Blokhus answers reports within one working day at security@broberg.ai.
+
+- name: BilligKanel
+  url: https://billigkanel.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://billigkanel.dk/.well-known/security.txt
+  source: https://billigkanel.dk/kontakt/
+  source_name: BilligKanel contact page, CVR 41759836
+  comment: TZTrade ApS in Vejle runs the cinnamon webshop. The file gives security@billigkanel.dk.
+
+- name: DigiRehab
+  url: https://digirehab.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://digirehab.dk/.well-known/security.txt
+  source: https://digirehab.dk/kontakt
+  source_name: DigiRehab contact page
+  comment: The digital rehabilitation company in Viborg gives security@digirehab.dk.
+
+- name: Fjernvarme Fyn
+  url: https://www.fjernvarmefyn.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.fjernvarmefyn.dk/.well-known/security.txt
+  source: https://www.fjernvarmefyn.dk/.well-known/security.txt
+  source_name: Fjernvarme Fyn contact file
+  comment: The district heating company on Funen gives cybersikkerhed@fjernvarmefyn.dk and an encryption key.
+
+- name: Grundejernes Investeringsfond
+  url: https://gi.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://gi.dk/.well-known/security.txt
+  source: https://gi.dk
+  source_name: GI site footer, CVR 26092515
+  comment: The Copenhagen fund for rental property owners gives security@gi.dk.
+
+- name: Gladsaxe Kommune
+  url: https://gladsaxe.dk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://gladsaxe.dk/sikkerhedsproblem
+  rewards: []
+  security_txt: https://gladsaxe.dk/.well-known/security.txt
+  source: https://gladsaxe.dk/sikkerhedsproblem
+  source_name: Gladsaxe reporting page
+  comment: The municipality replies within 15 working days. Reports go to security@gladsaxe.dk.
+
+- name: ScanNet
+  url: https://www.scannet.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://scannet.dk/.well-known/security.txt
+  source: https://www.scannet.dk
+  source_name: ScanNet site footer, CVR 29412006
+  comment: The web host gives security@scannet.dk. It shares a company number with Wannafind.
+
+- name: VS Automatic
+  url: https://vs-automatic.dk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://vs-automatic.dk/vulnerability-disclosure-policy-vdp/
+  rewards: []
+  security_txt: https://vs-automatic.dk/.well-known/security.txt
+  source: https://vs-automatic.dk/vulnerability-disclosure-policy-vdp/
+  source_name: VS Automatic policy, CVR 21381802
+  comment: The company in Horsens runs no bounty but may donate to charity on the reporter's behalf for very valuable findings.
+
+- name: MCB
+  url: https://www.mcb.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://mcb.dk/.well-known/security.txt
+  source: https://www.mcb.dk/kontakt
+  source_name: MCB contact page
+  comment: The web agency in Holstebro gives security@mcb.dk.
+
+- name: Danish Meteorological Institute
+  url: https://www.dmi.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://dmi.dk/.well-known/security.txt
+  source: https://www.dmi.dk/kontakt
+  source_name: DMI contact page
+  comment: The Danish weather service gives security@dmi.dk.
+
+- name: Viborg Kommune
+  url: https://viborg.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://viborg.dk/.well-known/security.txt
+  source: https://viborg.dk/.well-known/security.txt
+  source_name: Viborg contact file
+  comment: The municipality gives security_txt1@viborg.dk.
+
+- name: ClearContract
+  url: https://clearcontract.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://clearcontract.dk/.well-known/security.txt
+  source: https://clearcontract.dk
+  source_name: ClearContract site footer, CVR 44331969
+  comment: The contract software company in Aarhus gives security@clearcontract.dk.
+
+- name: FanDays
+  url: https://fodboldpakker.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://fodboldpakker.dk/.well-known/security.txt
+  source: https://fodboldpakker.dk
+  source_name: FanDays site footer, CVR 41967218
+  comment: FanDays ApS in Søborg sells football trips. The file gives security@fodboldpakker.dk.
+
+- name: HOODI
+  url: https://hoodi.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://hoodi.dk/.well-known/security.txt
+  source: https://hoodi.dk
+  source_name: HOODI site footer, CVR 43993283
+  comment: The software company for homeowners' associations in Hillerød gives security@hoodi.dk.
+
+- name: KinTact
+  url: https://kintact.dk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://kintact.dk/security.html
+  rewards: []
+  security_txt: https://kintact.dk/.well-known/security.txt
+  source: https://kintact.dk/security.html
+  source_name: KinTact security page
+  comment: Digital Assist ApS takes reports at support@kintact.dk with the word Sikkerhed in the subject.
+
+- name: Prochimp
+  url: https://prochimp.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://prochimp.dk/.well-known/security.txt
+  source: https://prochimp.dk
+  source_name: Prochimp site footer, CVR 41661631
+  comment: The company in Vedbæk gives security@prochimp.dk.
+
+- name: BCS
+  url: https://bcs.dk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://bcs.dk/responsible-disclosure
+  rewards: []
+  security_txt: https://bcs.dk/.well-known/security.txt
+  source: https://bcs.dk/responsible-disclosure
+  source_name: BCS disclosure page
+  comment: The Danish company takes reports at security@bcs.dk and answers in Danish or English.
+
+- name: Lolland Kommune
+  url: https://www.lolland.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.lolland.dk/.well-known/security.txt
+  source: https://www.lolland.dk
+  source_name: Lolland Kommune website
+  comment: The municipality gives it-sikkerhed@lolland.dk.
+
+- name: WhiteAway
+  url: https://www.whiteaway.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.whiteaway.com/.well-known/security.txt
+  source: https://www.whiteaway.com
+  source_name: WhiteAway site footer
+  comment: The appliance retail group in Aarhus also runs Skousen and Tretti. The file gives security-advisories@whiteawaygroup.com.
+
+- name: Apoteka
+  url: https://apoteka.dk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://apoteka.dk/security/vulnerability-disclosure
+  rewards: []
+  security_txt: https://apoteka.dk/.well-known/security.txt
+  source: https://apoteka.dk/security/vulnerability-disclosure
+  source_name: Apoteka policy, CVR 36905549
+  comment: The pharmacy software company also covers apopro.dk. Reports go to security@apoteka.dk.
+
+- name: Levano
+  url: https://levano.dk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://levano.dk/sikkerhed
+  rewards: []
+  security_txt: https://levano.io/.well-known/security.txt
+  source: https://levano.dk/sikkerhed
+  source_name: Levano security page
+  comment: The legal software company sends reports to its developers. The address is security@levano.io.
+
+- name: Budtz Innovation
+  url: https://budtzi.dk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://budtzi.dk/sikkerhed/?domaene=budtzi.dk
+  rewards: []
+  security_txt: https://budtzi.dk/.well-known/security.txt
+  source: https://budtzi.dk/sikkerhed/?domaene=budtzi.dk
+  source_name: Budtz Innovation report form, CVR 44574349
+  comment: The Copenhagen consultancy takes reports by form on its own site and the sites it runs.
+
+- name: Fionia IT
+  url: https://fioniait.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://fioniait.dk/.well-known/security.txt
+  source: https://fioniait.dk
+  source_name: Fionia IT website
+  comment: The hosting company behind cHosting and Enavn gives security@fioniait.dk.
+
+- name: BitTech IT
+  url: https://bittech.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://bittech.dk/.well-known/security.txt
+  source: https://bittech.dk
+  source_name: BitTech site footer, CVR 37576352
+  comment: The IT support company in Hvidovre gives security@bittech.dk.
+
+- name: Class Booking
+  url: https://class-booking.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://class-booking.com/.well-known/security.txt
+  source: https://class-booking.com
+  source_name: Class Booking site footer, CVR 45880583
+  comment: Nahbo ApS makes the booking software. The file gives security@class-booking.com.

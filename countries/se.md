@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Sweden: 12 bug bounties, 33 disclosure policies and 42 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Sweden: 12 bug bounties, 34 disclosure policies and 42 security contacts, each with a link to its source.
 
-**99 named entries** · 87 active · 8 uncertain · 4 paused
+**100 named entries** · 88 active · 8 uncertain · 4 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (15) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (37) · [Contact only](#contact-only) (46) · [Hall of Fame](#hall-of-fame) (10)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (15) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (38) · [Contact only](#contact-only) (46) · [Hall of Fame](#hall-of-fame) (10)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -50,6 +50,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |---|---|---|---|
 |[84codes](https://www.84codes.com)|[Policy](https://www.84codes.com/security/)|-|Reports go to security@84codes.com. The company, which runs CloudAMQP, is based in Stockholm.<br>[84codes about page](https://www.84codes.com/about)|
 |[BankID](https://www.bankid.com)|[Policy](https://www.bankid.com/en/disclosure)<br>[security.txt](https://www.bankid.com/.well-known/security.txt)|-|Swedish BankID. The policy page is rendered client-side.|
+|[Batteriexperten](https://www.batteriexperten.com)|[Policy](https://www.batteriexperten.com/sv/rapportera-brist)<br>[security.txt](https://www.batteriexperten.com/.well-known/security.txt)|-|Spares Nordic AB in Malmö runs the shop. Reports go to disclosure@k-nets.se.<br>[Batteriexperten company page](https://www.batteriexperten.com/sv/om-oss)|
 |[Canon](https://global.canon) - [Axis Communications](https://www.axis.com)|[Policy](https://help.axis.com/en-us/axis-vulnerability-management-policy)<br>[security.txt](https://www.axis.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
 |[Coesia](https://www.coesia.com) - [FlexLink](https://www.flexlink.com)|[Policy](https://www.flexlink.com/en/vulnerability-disclosure)|-|The conveyor system maker in Gothenburg takes reports on actively exploited flaws and serious incidents in its machines at PSIRT@flexlink.com.<br>[FlexLink legal information](https://www.flexlink.com/en/about-us/legal/legal-info)|
 |[Coesia](https://www.coesia.com) - [Norden Machinery](https://www.nordenmachinery.com)|[Policy](https://www.nordenmachinery.com/en/vulnerability-disclosure)|-|The tube filling machine maker in Kalmar takes reports on actively exploited flaws and serious incidents in its machines at cyber.incidents@nordenmachinery.se.<br>[Norden Machinery contact page](https://www.nordenmachinery.com/en/contacts)|

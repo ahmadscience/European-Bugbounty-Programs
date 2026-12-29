@@ -948,3 +948,55 @@ About 12,700 pages with a policy-like address were read, with search words in Li
 - Request, Allianz Luxembourg and Botzen.lu end on 2026-12-31 and Rocket assistance on 2027-01-01. The Reykjanes Tech file expired on 2024-12-16.
 
 **Link check.** On 2026-12-28 a full check of 9,425 URLs, run before the last Kazakh and Georgian entries, returned 8,902 ok, 515 blocked and 8 dead. All eight are the older entries already known: SNYFT, Verify.ge and the Canton of Jura. The addresses added after that were opened separately and none returned 404.
+
+## Host-inventory pass · Denmark, Austria and Belgium · 2026-12-29
+
+**Method.** Same as the pass over [Poland](#host-inventory-pass--poland--2026-12-28). The December Common Crawl index and the top-site lists gave 297,110 Danish, 263,023 Austrian and 291,585 Belgian domains. Each country was capped at 100,000 domains, 300,000 in all, so about 197,000 Danish, 163,000 Austrian and 192,000 Belgian domains have not been asked.
+
+| Country domain | Domains asked | Contact files found | Refused (403) | TLS, connection or timeout failures |
+|---|---|---|---|---|
+| .dk | 100,000 | 1,275 | 2,033 | 4,311 |
+| .at | 100,000 | 1,796 | 5,750 | 6,170 |
+| .be | 100,000 | 4,314 | 4,468 | 4,594 |
+
+About 18,800 pages with a policy-like address were read: 5,383 Danish, 5,622 Austrian and 7,756 Belgian. Parent and contact domains named in the files were asked for their own file. That is how R+V, Zeppelin, sevDesk, WhiteAway and many Dutch and German groups were found. Belgian public sites under fgov.be, belgium.be, vlaanderen.be, wallonie.be and brussels.be count as one domain in the main search, so 708 of their host names were asked separately. The only new contact there was Digitaal Vlaanderen.
+
+**Operators.** Each new entry rests on the site's imprint, terms, privacy page or footer, or on the contact file itself where the organization is plainly the owner.
+
+**Programs with published amounts**
+
+- Vanbreda pays EUR 50 to 5,000, Sentiq EUR 200 to 1,000, finanzen.net EUR 25 to 1,200, KNAPP up to EUR 1,000 and Poppy EUR 500 or 1,000 for its two top severities.
+- Magenta Telekom pays a finder's fee. DELA Belgium gives vouchers up to EUR 300, Kaartje2go from EUR 50 and Dynamate from EUR 25.
+- Berenschot, Mijn Partnergroep and Second Love mention a reward without amounts. They are listed without a reward.
+
+**What was added.** 250 entries: Belgium 90, Austria 64, Denmark 53, the Netherlands 22, Germany 17, France 2, and one each for the United Kingdom and Sweden.
+
+**Corrected**
+
+- The Austrian Interior Ministry is now contact-only. Its policy page returned 404 on 2026-12-29, here and on GitHub. DSN links to the same missing page.
+
+**Rejected**
+
+- Web agencies' template policies on customer sites that name the agency's mailbox, and files that still hold the placeholder user@example.com.
+- Moodle, Atlassian, Opendatasoft and Go Vocal files on public sites. They belong to the software supplier.
+- Operator outside Europe: Getty Images, SmartNews, Recorded Future and Betway.
+- Allianz Belgium. Its file names the Dutch unit's mailbox.
+- Sole traders and private individuals: DSMK, imatrix, PartyPPL and several personal sites.
+- A general or personal mailbox only and no policy found: sflow, ticketsystem.dk and similar.
+- Expired files with no policy: renosyd.dk, kleinezeitung.at, bdo.dk, various.at, cloth.be, avocadostore.de and motatos.at.
+- Visma Dinero is covered by Visma's program.
+
+**Leads left for later**
+
+- University of Salzburg. Its contact file points to a security page that shows no reporting instructions to an automated reader.
+- Liantis. Its disclosure page returned 429 and its contact file expired on 2025-12-31.
+- BAWAG has a Responsible Disclosure footer link whose address was not found. win2day and Austrian Lotteries return 403. alexandra.dk has an empty policy page. ltw.at needs a browser.
+- Idealo and Galaxus return 403.
+- Operator not named or not confirmed: comail.at, byggers.dk, anouk.be, BMaiKR, Pointon, Carvex, gigahost.dk, fewly.dk, instantcall.dk, dashcloud, rasok.at, hoster-check.at, minti.be, probex.be, aapnootmies.be, padelinsider, Raven Computers, stempla, info-patient.at, happyproto.at, nanoblue.at, companybelgium.be, Bookingmood, orientaeuro.be, 360sprint.dk, blooo.be, flowvi.be, imageplus.be and alinoa.be.
+- Moetiknaardedokter belongs to a Dutch operator. onexillium links to a missing page.
+
+**Recheck soon**
+
+- DSN, Lolland Kommune, Secret Escapes, HomeServe France, Nexxwave, PS Cloud Services, Wemolo, DKNYT, the Interior Ministry and migration.gv.at end on 2026-12-31. Digitaal Vlaanderen and BizzAssist end on 2027-01-01, karriere.at and Schwarz Informatik in mid-January, and Tensor, Viborg, Wiener Städtische and myID.be at the end of January.
+
+**Link check.** On 2026-12-29 a full check of 9,947 URLs, run before the last 27 entries, returned 9,401 ok, 538 blocked and 8 dead. All eight are the older entries already known: SNYFT, Verify.ge and the Canton of Jura. The addresses added after that were opened separately and none returned 404.

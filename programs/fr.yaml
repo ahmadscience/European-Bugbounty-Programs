@@ -1498,3 +1498,26 @@
   source: https://search.gleif.org/#/record/969500YC6ZKE2VXLI756
   source_name: GLEIF company record
   comment: The technical services group in Courbevoie names its security team at csirt@equans.com and gives an encryption key.
+
+- name: Kreezalid
+  url: https://www.kreezalid.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.kreezalid.com/trust/responsible-disclosure
+  rewards: []
+  security_txt: https://kreezalid.com/.well-known/security.txt
+  source: https://www.kreezalid.com/trust/responsible-disclosure
+  source_name: Kreezalid disclosure page
+  comment: The marketplace software company in Montmorency thanks reporters but pays no bounty.
+
+- name: HomeServe France
+  url: https://www.homeserve.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.homeserve.fr/.well-known/security.txt
+  source: https://www.homeserve.fr/mentions-legales
+  source_name: HomeServe legal notice
+  comment: The home repair company in Lyon gives vulnerability@homeserve.fr.

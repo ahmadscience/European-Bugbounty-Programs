@@ -2306,3 +2306,257 @@
   source: https://www.bit.nl/contact
   source_name: BIT contacts
   comment: The data centre and internet provider in Ede publishes a full policy and an encryption key. Reports go to cert@bit.nl.
+
+- name: Payt
+  url: https://www.payt.nl
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.payt.nl/beveiliging/
+  rewards: [money]
+  source: https://paytsoftware.com/security/
+  source_name: Payt security page, KvK 08155915
+  comment: The billing software company pays a bounty that depends on the impact of the flaw. Reports go to security@paytsoftware.com.
+
+- name: Sigmax
+  url: https://www.sigmax.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.sigmax.nl/responsible-disclosure
+  rewards: []
+  source: https://www.sigmax.nl/responsible-disclosure
+  source_name: Sigmax disclosure page
+  comment: The enforcement and field service software company in Enschede takes reports at SecurityOfficer@sigmax.nl.
+
+- name: SecuDoc
+  url: https://www.secudoc.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.secudoc.nl/security-policy-for-secudoc
+  rewards: []
+  security_txt: https://www.secudoc.nl/.well-known/security.txt
+  source: https://www.secudoc.nl/contact
+  source_name: SecuDoc contact page
+  comment: The document security company in Arnhem takes reports at security@secudoc.nl.
+
+- name: Berenschot
+  url: https://www.berenschot.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.berenschot.nl/contact/cvd-melding
+  rewards: []
+  source: https://www.berenschot.nl/contact/cvd-melding
+  source_name: Berenschot disclosure page
+  comment: The consultancy promises a reward for each unknown problem, depending on severity and report quality. It names no amounts.
+
+- name: Vebego
+  url: https://www.vebego.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.vebego.com/.well-known/security.txt
+  source: https://www.vebego.com
+  source_name: Vebego website
+  comment: The cleaning and care services group in Voerendaal gives security.alerts@vebego.com.
+
+- name: Arnold & Siedsma
+  url: https://www.arnold-siedsma.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.arnold-siedsma.com/.well-known/security.txt
+  source: https://www.arnold-siedsma.com/privacy-statement/
+  source_name: Arnold & Siedsma privacy statement
+  comment: The patent and trademark firm gives security@arnold-siedsma.nl.
+
+- name: Prijsvrij
+  url: https://www.prijsvrij.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.prijsvrij.nl/.well-known/security.txt
+  source: https://www.prijsvrij.nl/.well-known/security.txt
+  source_name: Prijsvrij contact file
+  comment: The travel company gives security@prijsvrij.nl.
+
+- name: NORVATO
+  url: https://norvato.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://norvato.com/responsible-disclosure
+  rewards: []
+  security_txt: https://norvato.com/.well-known/security.txt
+  source: https://norvato.com/responsible-disclosure
+  source_name: NORVATO disclosure page
+  comment: The company in Amersfoort pays no rewards. Reports go to responsible.disclosure@norvato.com.
+
+- name: Prepr
+  url: https://prepr.io
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://prepr.io/responsible-disclosure
+  rewards: []
+  security_txt: https://prepr.io/.well-known/security.txt
+  source: https://prepr.io/responsible-disclosure
+  source_name: Prepr disclosure page
+  comment: The content management software company in Utrecht pays no rewards. Reports go to security@prepr.io.
+
+- name: NederHost
+  url: https://www.nederhost.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.nederhost.nl/security
+  rewards: []
+  security_txt: https://nederhost.nl/.well-known/security.txt
+  source: https://www.nederhost.nl/security
+  source_name: NederHost security page
+  comment: The hosting company takes reports by form or at cert@nederhost.nl.
+
+- name: MisterDot
+  url: https://www.misterdot.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.misterdot.nl/.well-known/responsible_disclosure.txt
+  rewards: []
+  security_txt: https://misterdot.nl/.well-known/security.txt
+  source: https://www.misterdot.nl/.well-known/responsible_disclosure.txt
+  source_name: MisterDot policy
+  comment: Encrypted reports go to security@misterdot.nl.
+
+- name: Mijn Partnergroep
+  url: https://www.mijnpartnergroep.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.mijnpartnergroep.nl/security-policy/
+  rewards: []
+  security_txt: https://mijnpartnergroep.nl/.well-known/security.txt
+  source: https://www.mijnpartnergroep.nl/security-policy/
+  source_name: Mijn Partnergroep policy
+  comment: The company promises a reward for each unknown problem, depending on severity and report quality. It names no amounts.
+
+- name: KovoKs
+  url: https://www.kovoks.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.kovoks.nl/responsible-disclosure/
+  rewards: []
+  security_txt: https://kovoks.nl/.well-known/security.txt
+  source: https://www.kovoks.nl/responsible-disclosure/
+  source_name: KovoKs disclosure page
+  comment: The hosting and software company in Culemborg takes reports at security@kovoks.nl.
+
+- name: CycleSoftware
+  url: https://cyclesoftware.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://cyclesoftware.nl/responsible-disclosure/
+  rewards: []
+  security_txt: https://cyclesoftware.nl/.well-known/security.txt
+  source: https://cyclesoftware.nl/responsible-disclosure/
+  source_name: CycleSoftware disclosure page
+  comment: The company makes software for bicycle shops. The contact file gives security@cyclesoftware.nl.
+
+- name: SitePack
+  url: https://sitepack.eu
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://sitepack.eu/european-website-platform/report-a-vulnerability
+  rewards: []
+  security_txt: https://sitepack.eu/.well-known/security.txt
+  source: https://sitepack.eu/european-website-platform/report-a-vulnerability
+  source_name: SitePack reporting page
+  comment: The website platform pays no bounty but thanks reporters by name. Reports go to support@sitepack.eu.
+
+- name: DiscountOffice
+  url: https://www.discountoffice.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.discountoffice.nl/.well-known/security.txt
+  source: https://www.discountoffice.nl/.well-known/security.txt
+  source_name: DiscountOffice contact file
+  comment: The office supplies shop gives security@discountoffice.nl.
+
+- name: The DJ Company
+  url: https://www.thedjcompany.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://thedjcompany.nl/security.txt
+  source: https://www.thedjcompany.nl
+  source_name: The DJ Company site footer, KvK 73421413
+  comment: The Groningen company gives security@thedjcompany.nl.
+
+- name: Second Love
+  url: https://www.secondlove.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.secondlove.nl/responsible-disclosure.html
+  rewards: []
+  security_txt: https://secondlove.nl/.well-known/security.txt
+  source: https://www.secondlove.nl/responsible-disclosure.html
+  source_name: Second Love disclosure page
+  comment: The dating site may give a reward for an unknown problem. It decides whether and how much, and names no amounts.
+
+- name: Wortell
+  url: https://www.wortell.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://wortell.nl/.well-known/security.txt
+  source: https://www.wortell.nl
+  source_name: Wortell site footer
+  comment: The Microsoft cloud services company in Lijnden gives security@wortell.com.
+
+- name: Kaartje2go
+  url: https://www.kaartje2go.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.kaartje2go.nl/responsible-disclosure
+  rewards: [swag]
+  security_txt: https://www.kaartje2go.nl/.well-known/security.txt
+  source: https://www.kaartje2go.nl/responsible-disclosure
+  source_name: Kaartje2go disclosure page
+  comment: The greeting card shop gives a voucher worth at least EUR 50 for each unknown problem. Reports go to security@kaartje2go.nl.
+
+- name: Booking Experts
+  url: https://www.bookingexperts.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.bookingexperts.com/.well-known/security.txt
+  source: https://www.bookingexperts.com/trust-center
+  source_name: Booking Experts trust center
+  comment: The holiday park software company gives security@bookingexperts.com. Its trust center mentions a responsible disclosure program.
+
+- name: Integratiepartners
+  url: https://www.integratiepartners.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.integratiepartners.nl/security-en-privacy
+  rewards: []
+  security_txt: https://www.integratiepartners.nl/.well-known/security.txt
+  source: https://www.integratiepartners.nl/security-en-privacy
+  source_name: Integratiepartners security page
+  comment: The software integration company takes reports at its general address with the subject Security-melding.
