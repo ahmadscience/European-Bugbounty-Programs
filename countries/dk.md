@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Denmark: 3 bug bounties, 31 disclosure policies and 27 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Denmark: 3 bug bounties, 35 disclosure policies and 28 security contacts, each with a link to its source.
 
-**66 named entries** · 61 active · 5 uncertain · 0 paused
+**71 named entries** · 66 active · 5 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (3) · [Disclosure policies](#disclosure-policies) (33) · [Contact only](#contact-only) (30) · [Hall of Fame](#hall-of-fame) (3)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (3) · [Disclosure policies](#disclosure-policies) (37) · [Contact only](#contact-only) (31) · [Hall of Fame](#hall-of-fame) (3)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -29,6 +29,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
 |[Canon](https://global.canon) - [Milestone Systems](https://www.milestonesys.com)|[Policy](https://doc.milestonesys.com/latest/en-US/portal/htm/chapter-page-cve-vulnerabilitymanagementpolicy.htm)|-|The video software maker's policy covers supported XProtect products. Reports go to psirt@milestonesys.com.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/milestonesys)|
+|[Dagrofa](https://dagrofa.dk)|[Policy](https://dagrofa.dk/.well-known/responsible_disclosure.pdf)<br>[security.txt](https://dagrofa.dk/.well-known/security.txt)|-|The food retail and wholesale group in Ringsted runs no bug bounty. Reports go to sikkerhed@dagrofa.dk, and scanner-only findings are out of scope.<br>[Dagrofa contact page](https://dagrofa.dk/kontakt)|
 |[Danadresse.dk](https://danadresse.dk)|[Policy](https://danadresse.dk/aabenhed)<br>[security.txt](https://danadresse.dk/.well-known/security.txt)|-|LynBro ApS runs the address service. Its openness page promises a reply within 48 hours at security@lynbro.dk.|
 |[Danaher](https://www.danaher.com) - [Radiometer](https://www.radiometer.com)|[Policy](https://www.radiometer.com/en/about-radiometer/legal/coordinated-vulnerability-disclosure)|-|The blood gas analyzer maker takes product reports at product.security@radiometer.dk or through its form.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/Radiometer)|
 |[Danfoss](https://www.danfoss.com)|[Policy](https://www.danfoss.com/en/service-and-support/coordinated-vulnerability-disclosure/)|-|No monetary rewards. The engineering group is based in Nordborg.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/5493007I2KABJNYPD639)|
@@ -41,8 +42,10 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[GrantOne](https://web.grantone.dk)|[Policy](https://web.grantone.dk/sikkerhed/)|-|The grant management software company asks for flaw reports at security@grantone.dk.|
 |[Idura](https://idura.eu)|[Policy](https://idura.eu/legal/vulnerability-disclosure-policy)<br>[security.txt](https://idura.eu/.well-known/security.txt)|-|Rewards have been paused since 2026-10-26, but reports are still welcome at cvd@idura.eu. The digital identity company is based in Copenhagen.|
 |[IT University of Copenhagen](https://www.itu.dk)|[Policy](https://www.itu.dk/.well-known/security-policy.txt)|-|No bug bounty.|
+|[it's ai](https://www.itsai.dk)|[Policy](https://www.itsai.dk/trust)|-|The Aalborg company confirms vulnerability reports within one business day at privacy@itsai.dk.|
 |[Lunar](https://www.lunar.app)|[Policy](https://www.lunar.app/.well-known/vulnerability-disclosure-policy.txt)|-|Reports go to security@lunar.app. The online bank is based in Aarhus.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/98450084D5AL4091AA36)|
 |[METRO THERM](https://www.metrotherm.dk)|[Policy](https://www.metrotherm.dk/om-metro-therm/cybersikkerhed)|-|The Danish heating equipment provider publishes a confidential reporting channel.|
+|[MyJournal](https://www.myjournal.dk)|[Policy](https://www.myjournal.dk/trust)|-|MyHealth Platforms ApS runs the health record service. Reports go to kontakt@myjournal.dk.|
 |[Netcompany](https://www.netcompany.com)|[Policy](https://www.netcompany.com/responsible-disclosure)<br>[security.txt](https://netcompany.com/.well-known/security.txt)|-|No bug bounty or hall of fame.|
 |[Novo Nordisk](https://www.novonordisk.com)|[Policy](https://www.novonordisk.com/contact-us/report-a-security-vulnerability.html)|-|-|
 |[Pleo](https://www.pleo.io)|[Policy](https://www.pleo.io/en/vulnerability-disclosure-policy)<br>[security.txt](https://www.pleo.io/.well-known/security.txt)|-|-|
@@ -59,6 +62,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Veridata](https://www.veridata.dk)|[Policy](https://www.veridata.dk/ansvarlig-offentliggorelse)<br>[security.txt](https://www.veridata.dk/.well-known/security.txt)|-|The IT company in Værløse states that it pays no rewards. Reports go to secops@veridata.dk.|
 |[Vue](https://www.myvue.com) - [Vue Denmark](https://www.biografenvue.dk)|[Policy](https://www.biografenvue.dk/security/)|-|The cinema chain runs no bug bounty but may give a nonfinancial reward, depending on risk.|
 |[Whistleblow.dk](https://whistleblow.dk)|[Policy](https://whistleblow.dk/security)<br>[security.txt](https://whistleblow.dk/.well-known/security.txt)|-|Xigmatic ApS runs the whistleblower service. Reports go to support@xigmatic.com, in Danish or English.|
+|[WhistleSafe](https://whistlesafe.dk)|[Policy](https://whistlesafe.dk/sikkerhed)|-|The page names the website, app and API as in scope. Reports go to kontakt@whistlesafe.dk, in Danish or English.|
 |[LEGO](https://www.lego.com) <span title="Uncertain status">⚠️</span>|[Policy](https://www.lego.com/en-us/legal/notices-and-policies/responsible-disclosure-policy)|-|Policy found via search on lego.com, but the page blocked automated access in December 2026.|
 |[Ørsted](https://orsted.com) <span title="Uncertain status">⚠️</span>|[Policy](https://orsted.com/.well-known/vulnerability-disclosure-policy.html)|-|Policy found via search on orsted.com, but the page blocked automated access in December 2026.|
 
@@ -68,6 +72,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 
 |Organization|Reporting|Notes and source|
 |---|---|---|
+|[Aalborg Kommune](https://www.aalborg.dk)|[security.txt](https://www.aalborg.dk/.well-known/security.txt)|The municipality gives sikkerhed@aalborg.dk and security@aalborg.dk.<br>[Aalborg contact page](https://www.aalborg.dk/kontakt)|
 |[Aarhus University](https://au.dk)|[security.txt](https://au.dk/.well-known/security.txt)|-|
 |[ATP](https://www.atp.dk)|[security.txt](https://www.atp.dk/.well-known/security.txt)|-|
 |[Bang & Olufsen](https://www.bang-olufsen.com)|[security.txt](https://www.bang-olufsen.com/.well-known/security.txt)|security.txt has no Expires field.|

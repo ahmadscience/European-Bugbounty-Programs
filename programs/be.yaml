@@ -902,3 +902,187 @@
   source: https://www.telemis.com/disclaimer/
   source_name: Telemis legal details
   comment: The medical imaging software maker in Louvain-la-Neuve replies within 5 working days. Leave out patient data. Reports go to security@telemis.com.
+
+- name: Vanbreda
+  url: https://www.vanbreda.be
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.vanbreda.be/en/legal/vulnerability-report
+  rewards: [money]
+  source: https://www.vanbreda.be/en/legal/vulnerability-report
+  source_name: Vanbreda policy
+  comment: The insurance broker pays EUR 50 to 500 for website flaws and up to EUR 5,000 for its IT systems and data. Only unknown issues earn a reward.
+
+- name: DELA
+  url: https://www.dela.be
+  unit: DELA Belgium
+  unit_url: https://www.dela.be
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.dela.be/nl/responsible-disclosure
+  rewards: [swag,hall-of-fame]
+  source: https://www.dela.be/nl/responsible-disclosure
+  source_name: DELA Belgium disclosure page
+  comment: The funeral insurer gives gift vouchers worth up to EUR 300 and a hall of fame mention for serious, unknown flaws. Anonymous reports earn nothing.
+
+- name: Infrabel
+  url: https://infrabel.be
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://infrabel.be/nl/CVDP
+  rewards: []
+  source: https://infrabel.be/nl/CVDP
+  source_name: Infrabel policy
+  comment: The Belgian rail network manager takes reports at vulnerabilitydisclosure@infrabel.be.
+
+- name: Council of State
+  url: https://raadvanstate.be
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://raadvanstate.be/nl/gecooerdineerde-bekendmaking-van-kwetsbaarheden/
+  rewards: []
+  source: https://raadvanstate.be/nl/gecooerdineerde-bekendmaking-van-kwetsbaarheden/
+  source_name: Council of State policy
+  comment: The Belgian court asks for a short report within 24 hours, also sent to the Centre for Cybersecurity Belgium, and a full one within 72 hours. It pays no rewards.
+
+- name: Crédit Mutuel
+  url: https://www.creditmutuel.com
+  unit: Beobank
+  unit_url: https://www.beobank.be
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.beobank.be/fr/informations-reglementaires/politique-de-divulgation-de-vulnerabilites.html
+  rewards: []
+  source: https://www.beobank.be/fr/informations-reglementaires/politique-de-divulgation-de-vulnerabilites.html
+  source_name: Beobank policy
+  comment: The Brussels bank takes vulnerability reports through the form on its policy page.
+
+- name: Athumi
+  url: https://athumi.eu
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://athumi.eu/en/vulnerability-disclosure-policy
+  rewards: [hall-of-fame]
+  source: https://athumi.eu/en/vulnerability-disclosure-policy
+  source_name: Athumi policy
+  comment: The Flemish data company pays nothing but lists reporters in its hall of fame. Reports go to security@athumi.eu.
+
+- name: MobilityPlus
+  url: https://www.mobilityplus.be
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.mobilityplus.be/en/coordinated-vulnerability-disclosure-policy
+  rewards: [swag]
+  source: https://www.mobilityplus.be/en/coordinated-vulnerability-disclosure-policy
+  source_name: MobilityPlus policy
+  comment: The electric car charging company in Ghent runs no bug bounty but sometimes sends small gifts. Reports go to vulnerabilityreport@mobilityplus.be.
+
+- name: Emmaüs
+  url: https://www.emmaus.be
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.emmaus.be/responsible-disclosure
+  rewards: []
+  source: https://www.emmaus.be/responsible-disclosure
+  source_name: Emmaüs policy
+  comment: The care organization in Mechelen pays no rewards. Its member UPC Duffel publishes the same policy.
+
+- name: Olympus Mobility
+  url: https://www.olympus-mobility.be
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.olympus-mobility.be/en/trust-center
+  rewards: []
+  source: https://www.olympus-mobility.be/en/trust-center
+  source_name: Olympus Mobility trust center
+  comment: The mobility app company takes vulnerability reports through a contact button for its security team.
+
+- name: MAXQlabs
+  url: https://maxqlabs.be
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://maxqlabs.be/responsible-disclosure.html
+  rewards: []
+  source: https://maxqlabs.be/responsible-disclosure.html
+  source_name: MAXQlabs disclosure page, BE 0646.890.525
+  comment: The software company in Kontich, part of the Cronos Group, has a page with reporting rules and contact details.
+
+- name: GPS Time & Security
+  url: https://gps-time.be
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://gps-time.be/fr/resposible-disclosure
+  rewards: []
+  source: https://gps-time.be/fr/contact
+  source_name: GPS Time contact page
+  comment: The time registration company takes reports at security@admin.gps-time.be.
+
+- name: KH IT Solutions
+  url: https://www.khit.be
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.khit.be/kwetsbaarheid-melden
+  rewards: []
+  source: https://www.khit.be/kwetsbaarheid-melden
+  source_name: KH IT Solutions policy
+  comment: The engineering software company pays no rewards. Reports go to info@khit.be with the subject Kwetsbaarheid.
+
+- name: Smart Energy Control
+  url: https://smartenergycontrol.be
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://smartenergycontrol.be/security/
+  rewards: []
+  source: https://smartenergycontrol.be/security/
+  source_name: Smart Energy Control policy, BE 0785.761.168
+  comment: Nimbus2060 BV in Antwerp pays no rewards. Reports go to security@smartenergycontrol.be.
+
+- name: Areb Techniek
+  url: https://www.areb-techniek.be
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.areb-techniek.be/beveiliging
+  rewards: []
+  source: https://www.areb-techniek.be/beveiliging
+  source_name: Areb Techniek security page, BE 0748.672.328
+  comment: The Antwerp company asks for confidential flaw reports at info@areb-techniek.be.
+
+- name: AddSecure
+  url: https://www.addsecure.com
+  unit: Traxgo
+  unit_url: https://www.traxgo.be
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.traxgo.be/security/
+  rewards: []
+  source: https://www.traxgo.be/security/
+  source_name: Traxgo policy
+  comment: The track-and-trace company takes reports at privacy-smartmobility@addsecure.com.
+
+- name: Intus
+  url: https://www.intus.nl
+  unit: Swisio
+  unit_url: https://swisio.be
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://swisio.be/security
+  rewards: []
+  source: https://swisio.be/security
+  source_name: Swisio policy, BE 1030.993.204
+  comment: The staff scheduling software company in Hasselt sends reports to security@intus.nl.

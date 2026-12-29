@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Austria: 6 bug bounties, 31 disclosure policies and 28 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Austria: 6 bug bounties, 36 disclosure policies and 29 security contacts, each with a link to its source.
 
-**65 named entries** · 65 active · 0 uncertain · 0 paused
+**71 named entries** · 71 active · 0 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (6) · [Disclosure policies](#disclosure-policies) (31) · [Contact only](#contact-only) (28) · [Hall of Fame](#hall-of-fame) (1)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (6) · [Disclosure policies](#disclosure-policies) (36) · [Contact only](#contact-only) (29) · [Hall of Fame](#hall-of-fame) (1)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -50,14 +50,19 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[GTech](https://www.gtech.at)|[Policy](https://www.gtech.at/en/cybersecurity)|-|The policy covers the machine builder's products, control software, web applications and cloud services.|
 |[HEXLE](https://hexle.at)|[Policy](https://hexle.at/en/security/)<br>[security.txt](https://hexle.at/.well-known/security.txt)|-|The hosting company pays no rewards but credits reporters on request. Reports go to security@hexle.at.<br>[HEXLE imprint](https://hexle.at/en/imprint/)|
 |[IBF Solutions](https://www.ibf-solutions.com)|[Policy](https://www.ibf-solutions.com/security/cvd-policy)<br>[security.txt](https://www.ibf-solutions.com/.well-known/security.txt)|-|The policy of the machine safety software maker in Vils covers its products and online services. It pays no rewards. Reports go to security@ibf-solutions.com.<br>[IBF Solutions imprint](https://www.ibf-solutions.com/impressum)|
+|[it20one](https://it20one.at)|[Policy](https://it20one.at/sicherheitsrichtlinie-security-disclosure-policy/)|-|The policy covers its on-premise conversion tool and its own systems. Reports go to security@it20one.com.<br>[it20one imprint](https://it20one.at/impressum/)|
+|[loupe](https://loupe.at)|[Policy](https://loupe.at/trust-center/)|-|The software company takes reports of flaws and incidents through a form that needs no login.<br>[loupe imprint](https://loupe.at/impressum/)|
+|[medcom](https://www.medcom.at)|[Policy](https://www.medcom.at/security)<br>[security.txt](https://www.medcom.at/.well-known/security.txt)|-|The Vienna laboratory software company takes reports about labcomplete and its websites at security@medcom.at.<br>[medcom imprint](https://www.medcom.at/impressum)|
 |[Objective Development](https://obdev.at)|[Policy](https://obdev.at/cve/vulnerability-disclosure-policy.html)<br>[security.txt](https://obdev.at/.well-known/security.txt)|-|The Vienna maker of Little Snitch publishes a vulnerability disclosure policy for its products.|
 |[Oesterreichische Nationalbank](https://www.oenb.at)|[Policy](https://www.oenb.at/serviceportal/responsible-disclosure)<br>[security.txt](https://www.oenb.at/.well-known/security.txt)|-|The bank's signed contact file links its current disclosure policy.|
 |[ORF](https://orf.at)|[Policy](https://der.orf.at/vdp100.html)<br>[security.txt](https://orf.at/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The policy states that ORF cannot pay a bounty because of its funding structure, but thanks reporters in a Hall of Fame and offers a token of appreciation.|
 |[Österreichische Staatsdruckerei](https://www.staatsdruckerei.at)|[Policy](https://www.staatsdruckerei.at/responsible-vulnerability/)|-|The Austrian state printing house pays no bug bounty. Reports go to csirt@staatsdruckerei.at.<br>[Staatsdruckerei imprint](https://www.staatsdruckerei.at/impressum/)|
 |[Porsche Informatik](https://porscheinformatik.com)|[Policy](https://security-report.porscheinformatik.com/security-reporting-policy/)<br>[security.txt](https://security-report.porscheinformatik.com/security.txt)|-|The policy covers the software and digital services of the car trade IT company in Salzburg. The contact file expires on 2026-12-31.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900I6GX6MT28MJA80)|
 |[Proxmox](https://www.proxmox.com)|[Policy](https://pve.proxmox.com/wiki/Security_Reporting)<br>[security.txt](https://proxmox.com/.well-known/security.txt)|-|No bounties. Reports go to security@proxmox.com. The maker of the virtualization software is based in Vienna.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/984500A5EF393ADD6C85)|
+|[psido](https://www.psido.at)|[Policy](https://www.psido.at/services/security/)|-|The practice software company in Luftenberg takes reports at security@psido.at.<br>[psido imprint](https://www.psido.at/impressum/)|
 |[RELISTE](https://www.reliste.at)|[Policy](https://www.reliste.at/security/)|-|The automation and vision systems company takes product flaw reports at security@reliste.at.<br>[RELISTE imprint](https://www.reliste.at/impressum/)|
 |[Schrack Technik](https://www.schrack.com)|[Policy](https://www.schrack.com/schrack-technik/product-safety-risk-reporting)|-|[Serbian version of the group policy](https://www.schrack.rs/footer-navigation/prijava-rizika-po-sajber-bezbednost-proizvoda)|
+|[SMARTFOX](https://smartfox.at)|[Policy](https://smartfox.at/security/)|-|DAfi GmbH makes the energy managers. The policy covers firmware, apps and the portal. Reports go to security@smartfox.at or through CERT.at.<br>[SMARTFOX imprint](https://smartfox.at/impressum/)|
 |[Studo](https://studo.com)|[Policy](https://studo.com/security)<br>[security.txt](https://studo.com/.well-known/security.txt)|-|Reports go to security@studo.com. The page also mentions a bug bounty program but gives no reward terms. The student app is run from Graz.<br>[Studo imprint](https://studo.com/de/imprint)|
 |[willhaben](https://www.willhaben.at)|[YesWeHack](https://vdp.willhaben.at)<br>[security.txt](https://www.willhaben.at/.well-known/security.txt)|-|The policy page is a JavaScript form on a VDP portal hosted by YesWeHack; the contact file lists it as the policy.|
 |[World4You](https://www.world4you.com)|[Policy](https://www.world4you.com/unternehmen/it-sicherheit)<br>[security.txt](https://www.world4you.com/.well-known/security.txt)|-|The web host is based in Linz. Its contact file gives security@world4you.com and expires on 2026-12-31.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900AKSYAL7T9CHM52)|
@@ -89,6 +94,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[ÖBB](https://www.oebb.at)|[security.txt](https://www.oebb.at/.well-known/security.txt)|The contact file of the Austrian Federal Railways in Vienna gives security@oebb.at.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900Q4SDRO8QNBBJ33)|
 |[OMV](https://www.omv.com)|[security.txt](https://www.omv.com/.well-known/security.txt)|The contact file gives security@omv.com.|
 |[Österreichische Sozialversicherung](https://www.sozialversicherung.at)|[security.txt](https://www.sozialversicherung.at/.well-known/security.txt)|The Austrian social insurance system gives its own CERT mailbox, reports-svcert@sozialversicherung.at.<br>[Social insurance site footer](https://www.sozialversicherung.at/cdscontent/?contentid=10007.821628)|
+|[Samariterbund Linz](https://www.asb.or.at)|[security.txt](https://www.asb.or.at/.well-known/security.txt)|The Linz group of the Austrian ambulance and aid organization gives security@asb.or.at.<br>[Samariterbund Linz imprint](https://www.asb.or.at/impressum)|
 |[SWARCO](https://www.swarco.com)|[security.txt](https://www.swarco.com/.well-known/security.txt)|The contact file of the traffic technology group in Wattens gives Security-Meldungen@swarco.de and has no expiry date.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900BTWJ6SISLJ5854)|
 |[Swarovski](https://swarovski.com)|[security.txt](https://swarovski.com/.well-known/security.txt)|The contact file gives security.txt@swarovski.com.|
 |[TU Graz](https://www.tugraz.at)|[security.txt](https://www.tugraz.at/.well-known/security.txt)|-|

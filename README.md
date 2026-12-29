@@ -31,7 +31,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**3320 named entries** in 55 countries · 3158 active · 401 bug bounties · 1396 disclosure policies · 1361 contact only · Last updated 2026-12-29
+**3349 named entries** in 55 countries · 3187 active · 403 bug bounties · 1421 disclosure policies · 1363 contact only · Last updated 2026-12-29
 
 ## Countries
 
@@ -42,16 +42,16 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇦🇱 [Albania](countries/al.md) | - | 6 | 9 | 15 |
 | 🇦🇩 [Andorra](countries/ad.md) | - | 2 | 8 | 10 |
 | 🇦🇲 [Armenia](countries/am.md) | - | 8 | 10 | 18 |
-| 🇦🇹 [Austria](countries/at.md) | 6 | 31 | 28 | 65 |
+| 🇦🇹 [Austria](countries/at.md) | 6 | 36 | 29 | 71 |
 | 🇦🇿 [Azerbaijan](countries/az.md) | 2 | 3 | 21 | 26 |
 | 🇧🇾 [Belarus](countries/by.md) | - | 3 | 36 | 39 |
-| 🇧🇪 [Belgium](countries/be.md) | 29 | 30 | 7 | 66 |
+| 🇧🇪 [Belgium](countries/be.md) | 30 | 45 | 7 | 82 |
 | 🇧🇦 [Bosnia and Herzegovina](countries/ba.md) | - | 3 | 17 | 20 |
 | 🇧🇬 [Bulgaria](countries/bg.md) | 5 | 15 | 9 | 29 |
 | 🇭🇷 [Croatia](countries/hr.md) | 1 | 11 | 23 | 35 |
 | 🇨🇾 [Cyprus](countries/cy.md) | 8 | 13 | 4 | 25 |
 | 🇨🇿 [Czechia](countries/cz.md) | 10 | 41 | 111 | 162 |
-| 🇩🇰 [Denmark](countries/dk.md) | 3 | 31 | 27 | 61 |
+| 🇩🇰 [Denmark](countries/dk.md) | 3 | 35 | 28 | 66 |
 | 🇪🇪 [Estonia](countries/ee.md) | 8 | 27 | 52 | 87 |
 | 🇫🇴 [Faroe Islands](countries/fo.md) | - | 1 | 23 | 24 |
 | 🇫🇮 [Finland](countries/fi.md) | 10 | 58 | 78 | 146 |
@@ -77,7 +77,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇲🇩 [Moldova](countries/md.md) | - | 9 | 19 | 28 |
 | 🇲🇨 [Monaco](countries/mc.md) | - | - | 2 | 2 |
 | 🇲🇪 [Montenegro](countries/me.md) | - | 1 | 7 | 8 |
-| 🇳🇱 [Netherlands](countries/nl.md) | 29 | 139 | 46 | 214 |
+| 🇳🇱 [Netherlands](countries/nl.md) | 30 | 140 | 46 | 216 |
 | 🇲🇰 [North Macedonia](countries/mk.md) | - | 3 | 13 | 16 |
 | 🇳🇴 [Norway](countries/no.md) | 19 | 57 | 20 | 96 |
 | 🇵🇱 [Poland](countries/pl.md) | 16 | 33 | 76 | 125 |
@@ -97,11 +97,11 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇻🇦 Vatican City | - | - | - | - |
 | 🇪🇺 [European Union institutions](countries/eu.md) | - | 4 | - | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 4 | 14 |
-| **Total** | **401** | **1396** | **1361** | **3158** |
+| **Total** | **403** | **1421** | **1363** | **3187** |
 
 ## Public bug bounties with cash rewards
 
-348 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
+350 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -343,6 +343,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Paddle](https://www.paddle.com)|🇬🇧 [United Kingdom](countries/gb.md)|[YesWeHack](https://yeswehack.com/programs/paddle-com-public-bug-bounty-program)<br>[security.txt](https://www.paddle.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|-|
 |[Patchstack](https://patchstack.com) - [WordPress and npm bounty](https://patchstack.com/bug-bounty/)|🇪🇪 [Estonia](countries/ee.md)|[Policy](https://patchstack.com/bug-bounty/)|<span title="Money">💰</span>|Pays for vulnerabilities in third-party WordPress and npm software and handles disclosure with the vendor. Payouts reach 33,000 USD.<br>[Patchstack privacy policy](https://patchstack.com/privacy-policy/)|
 |[Paysera](https://www.paysera.com)|🇱🇹 [Lithuania](countries/lt.md)|[Policy](https://www.paysera.com/v2/en/safety/bug-bounty-program)|<span title="Money">💰</span>|The Lithuanian payment institution publishes the programme and sets reward amounts by the harm a vulnerability could cause; reports go to security@paysera.com.|
+|[Payt](https://www.payt.nl)|🇳🇱 [Netherlands](countries/nl.md)|[Policy](https://www.payt.nl/beveiliging/)|<span title="Money">💰</span>|The billing software company pays a bounty that depends on the impact of the flaw. Reports go to security@paytsoftware.com.<br>[Payt security page, KvK 08155915](https://paytsoftware.com/security/)|
 |[Port of Antwerp-Bruges](https://www.portofantwerpbruges.com)|🇧🇪 [Belgium](countries/be.md)|[Intigriti](https://www.intigriti.com/programs/portofantwerp/portofantwerp/detail)<br>[security.txt](https://portofantwerpbruges.com/.well-known/security.txt)|<span title="Money">💰</span>|-|
 |[PortSwigger](https://portswigger.net)|🇬🇧 [United Kingdom](countries/gb.md)|[HackerOne](https://hackerone.com/portswigger)|<span title="Money">💰</span>|-|
 |[Posti](https://posti.fi)|🇫🇮 [Finland](countries/fi.md)|[Intigriti](https://www.intigriti.com/programs/posti/postibugbounty/detail)|<span title="Money">💰</span>|Rewards run from 100 to 2,000 EUR. The postal company is based in Helsinki.<br>[Finnish business register](https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=1531864-4)|
@@ -427,6 +428,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Unique AI](https://www.unique.ai)|🇨🇭 [Switzerland](countries/ch.md)|[Policy](https://app.gobugfree.com/public/engagements/unique-ag-org/unique-1)|<span title="Money">💰</span>|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[University of Amsterdam](https://www.uva.nl)|🇳🇱 [Netherlands](countries/nl.md)|[Zerocopter](https://www.uva.nl/en/about-the-university/information-for-suppliers-and-external-contacts/security-working-safely-online/coordinated-vulnerability-disclosure)|<span title="Money">💰</span> <span title="Swag">👕</span>|Rewards range from a small token of appreciation to gift cards.|
 |[UZ Leuven](https://www.uzleuven.be) - [eHealth Hub VZN KUL](https://www.vznkul.be)|🇧🇪 [Belgium](countries/be.md)|[Intigriti](https://www.intigriti.com/programs/uz%20leuven/ehealthhub%26meta-hubvznkul/detail)|<span title="Money">💰</span>|-|
+|[Vanbreda](https://www.vanbreda.be)|🇧🇪 [Belgium](countries/be.md)|[Policy](https://www.vanbreda.be/en/legal/vulnerability-report)|<span title="Money">💰</span>|The insurance broker pays EUR 50 to 500 for website flaws and up to EUR 5,000 for its IT systems and data. Only unknown issues earn a reward.|
 |[verdigado](https://verdigado.com)|🇩🇪 [Germany](countries/de.md)|[Policy](https://security.verdigado.com/policy.txt)<br>[security.txt](https://verdigado.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|The contact file gives security@verdigado.com and expires on 2027-01-25. The policy sets rewards by severity and also covers services run by Netzbegrünung. The cooperative hosts IT for the German Greens and is registered in Nuremberg.<br>[verdigado imprint](https://verdigado.com/impressum/)|
 |[VFS Global](https://www.vfsglobal.com)|🇨🇭 [Switzerland](countries/ch.md)|[YesWeHack](https://yeswehack.com/programs/vfs-global-bug-bounty-program)|<span title="Money">💰</span>|Rewards of up to 1,500 EUR. The visa application company has headquarters in Zürich and Dubai.<br>[VFS Global about page](https://www.vfsglobal.com/en/general/about.html)|
 |[VI Company](https://www.vicompany.nl)|🇳🇱 [Netherlands](countries/nl.md)|[Policy](https://www.vicompany.nl/legal/responsible-disclosure)|<span title="Money">💰</span>|The minimum reward is 75 EUR. Reports go to security@vicompany.nl. The software company is based in Rotterdam.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/724500383SQU9G5BB651)|

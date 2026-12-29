@@ -679,3 +679,59 @@
   source: https://danadresse.dk/aabenhed
   source_name: Danadresse openness page, CVR 46321499
   comment: LynBro ApS runs the address service. Its openness page promises a reply within 48 hours at security@lynbro.dk.
+
+- name: Dagrofa
+  url: https://dagrofa.dk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://dagrofa.dk/.well-known/responsible_disclosure.pdf
+  rewards: []
+  security_txt: https://dagrofa.dk/.well-known/security.txt
+  source: https://dagrofa.dk/kontakt
+  source_name: Dagrofa contact page
+  comment: The food retail and wholesale group in Ringsted runs no bug bounty. Reports go to sikkerhed@dagrofa.dk, and scanner-only findings are out of scope.
+
+- name: WhistleSafe
+  url: https://whistlesafe.dk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://whistlesafe.dk/sikkerhed
+  rewards: []
+  source: https://whistlesafe.dk/sikkerhed
+  source_name: WhistleSafe security page, CVR 44412667
+  comment: The page names the website, app and API as in scope. Reports go to kontakt@whistlesafe.dk, in Danish or English.
+
+- name: MyJournal
+  url: https://www.myjournal.dk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.myjournal.dk/trust
+  rewards: []
+  source: https://www.myjournal.dk/trust
+  source_name: MyJournal trust page, CVR 46286294
+  comment: MyHealth Platforms ApS runs the health record service. Reports go to kontakt@myjournal.dk.
+
+- name: it's ai
+  url: https://www.itsai.dk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.itsai.dk/trust
+  rewards: []
+  source: https://www.itsai.dk/trust
+  source_name: it's ai trust page, CVR 46464737
+  comment: The Aalborg company confirms vulnerability reports within one business day at privacy@itsai.dk.
+
+- name: Aalborg Kommune
+  url: https://www.aalborg.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.aalborg.dk/.well-known/security.txt
+  source: https://www.aalborg.dk/kontakt
+  source_name: Aalborg contact page
+  comment: The municipality gives sikkerhed@aalborg.dk and security@aalborg.dk.

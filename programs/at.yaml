@@ -673,3 +673,70 @@
   source: https://www.sozialversicherung.at/cdscontent/?contentid=10007.821628
   source_name: Social insurance site footer
   comment: The Austrian social insurance system gives its own CERT mailbox, reports-svcert@sozialversicherung.at.
+
+- name: psido
+  url: https://www.psido.at
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.psido.at/services/security/
+  rewards: []
+  source: https://www.psido.at/impressum/
+  source_name: psido imprint
+  comment: The practice software company in Luftenberg takes reports at security@psido.at.
+
+- name: it20one
+  url: https://it20one.at
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://it20one.at/sicherheitsrichtlinie-security-disclosure-policy/
+  rewards: []
+  source: https://it20one.at/impressum/
+  source_name: it20one imprint
+  comment: The policy covers its on-premise conversion tool and its own systems. Reports go to security@it20one.com.
+
+- name: SMARTFOX
+  url: https://smartfox.at
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://smartfox.at/security/
+  rewards: []
+  source: https://smartfox.at/impressum/
+  source_name: SMARTFOX imprint
+  comment: DAfi GmbH makes the energy managers. The policy covers firmware, apps and the portal. Reports go to security@smartfox.at or through CERT.at.
+
+- name: loupe
+  url: https://loupe.at
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://loupe.at/trust-center/
+  rewards: []
+  source: https://loupe.at/impressum/
+  source_name: loupe imprint
+  comment: The software company takes reports of flaws and incidents through a form that needs no login.
+
+- name: Samariterbund Linz
+  url: https://www.asb.or.at
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.asb.or.at/.well-known/security.txt
+  source: https://www.asb.or.at/impressum
+  source_name: Samariterbund Linz imprint
+  comment: The Linz group of the Austrian ambulance and aid organization gives security@asb.or.at.
+
+- name: medcom
+  url: https://www.medcom.at
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.medcom.at/security
+  rewards: []
+  security_txt: https://www.medcom.at/.well-known/security.txt
+  source: https://www.medcom.at/impressum
+  source_name: medcom imprint
+  comment: The Vienna laboratory software company takes reports about labcomplete and its websites at security@medcom.at.

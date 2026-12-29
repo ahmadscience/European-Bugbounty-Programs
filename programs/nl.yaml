@@ -2306,3 +2306,25 @@
   source: https://www.bit.nl/contact
   source_name: BIT contacts
   comment: The data centre and internet provider in Ede publishes a full policy and an encryption key. Reports go to cert@bit.nl.
+
+- name: Payt
+  url: https://www.payt.nl
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.payt.nl/beveiliging/
+  rewards: [money]
+  source: https://paytsoftware.com/security/
+  source_name: Payt security page, KvK 08155915
+  comment: The billing software company pays a bounty that depends on the impact of the flaw. Reports go to security@paytsoftware.com.
+
+- name: Sigmax
+  url: https://www.sigmax.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.sigmax.nl/responsible-disclosure
+  rewards: []
+  source: https://www.sigmax.nl/responsible-disclosure
+  source_name: Sigmax disclosure page
+  comment: The enforcement and field service software company in Enschede takes reports at SecurityOfficer@sigmax.nl.

@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in the Netherlands: 29 bug bounties, 139 disclosure policies and 46 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in the Netherlands: 30 bug bounties, 140 disclosure policies and 46 security contacts, each with a link to its source.
 
-**226 named entries** · 214 active · 9 uncertain · 3 paused
+**228 named entries** · 216 active · 9 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (25) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (148) · [Contact only](#contact-only) (46) · [Hall of Fame](#hall-of-fame) (34)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (26) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (149) · [Contact only](#contact-only) (46) · [Hall of Fame](#hall-of-fame) (34)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -14,7 +14,7 @@ Read the organization's current terms before testing. Neither this list nor a `s
 
 ## Public bug bounties
 
-Active programs with cash rewards · **22**
+Active programs with cash rewards · **23**
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
@@ -34,6 +34,7 @@ Active programs with cash rewards · **22**
 |[Moneybird](https://www.moneybird.com)|[HackerOne](https://hackerone.com/moneybird)|<span title="Money">💰</span>|[Moneybird](https://www.moneybird.nl/security/)|
 |[NCSC-NL](https://www.ncsc.nl)|[Policy](https://www.ncsc.nl/dienstverlening/kwetsbaarheid-melden-cvd)<br>[security.txt](https://www.ncsc.nl/.well-known/security.txt)|<span title="Money">💰</span> <span title="Swag">👕</span> <span title="Hall of Fame">🏆</span>|Central CVD desk for central government; many ministries and agencies, e.g. DigiD, Logius, Defensie and Rijkswaterstaat, refer here. Rewards range from a T-shirt to a gift voucher.|
 |[NHG](https://www.nhg.org)|[Policy](https://www.nhg.org/coordinatedvulnerabilitydisclosure/)<br>[security.txt](https://www.thuisarts.nl/.well-known/security.txt)|<span title="Money">💰</span>|Dutch College of General Practitioners, also runs Thuisarts.nl. Minimum reward is a 50 euro voucher.|
+|[Payt](https://www.payt.nl)|[Policy](https://www.payt.nl/beveiliging/)|<span title="Money">💰</span>|The billing software company pays a bounty that depends on the impact of the flaw. Reports go to security@paytsoftware.com.<br>[Payt security page, KvK 08155915](https://paytsoftware.com/security/)|
 |[Prosus](https://www.prosus.com)|[Bugcrowd](https://bugcrowd.com/engagements/prosus-og)|<span title="Money">💰</span>|-|
 |[Roadwise Group](https://elektronskavinjeta.si)|[Policy](https://elektronskavinjeta.si/en-GB/responsible-disclosure-policy)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|The e-vignette seller offers a reward for previously unknown issues, starting at a 50 euro gift certificate, and public credit. Roadwise Group B.V. is based in Utrecht and the policy is on its Slovenian and Polish shops.<br>[Roadwise Group terms](https://elektronskavinjeta.si/en-GB/terms-and-conditions)|
 |[Sendcloud](https://www.sendcloud.com)|[Policy](https://www.sendcloud.com/bug-bounty-program/)|Unspecified|Reports go to security@sendcloud.com. No amounts are published. The shipping software company is registered in the Netherlands.<br>[Sendcloud about page](https://www.sendcloud.com/about-us/)|
@@ -170,6 +171,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Security Delta](https://securitydelta.nl)|[Policy](https://securitydelta.nl/responsible-disclosure)|-|No money, but reporters may be offered a stage for their work. The Dutch security cluster is based in The Hague.|
 |[SIDN](https://www.sidn.nl)|[Policy](https://www.sidn.nl/en/cybersecurity/reporting-a-security-breach)<br>[security.txt](https://www.sidn.nl/.well-known/security.txt)|-|Registry for the .nl domain.|
 |[Siemens](https://www.siemens.com) - [Mendix](https://www.mendix.com)|[HackerOne](https://hackerone.com/mendix)<br>[security.txt](https://www.mendix.com/.well-known/security.txt)|-|Mendix was founded in Rotterdam and runs its own program within the Siemens group.|
+|[Sigmax](https://www.sigmax.nl)|[Policy](https://www.sigmax.nl/responsible-disclosure)|-|The enforcement and field service software company in Enschede takes reports at SecurityOfficer@sigmax.nl.|
 |[Signify](https://www.signify.com)|[Policy](https://www.signify.com/global/product-security/coordinated-vulnerability-disclosure)<br>[security.txt](https://www.signify.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
 |[Sketch](https://www.sketch.com)|[Policy](https://www.sketch.com/disclosure/)|-|No monetary rewards at the moment. The design tool is made by the Dutch company Sketch B.V.|
 |[Snappet](https://snappet.org)|[Policy](https://snappet.org/incl/Reporting-security-issues.pdf)<br>[security.txt](https://snappet.org/.well-known/security.txt)|-|The Utrecht maker of school learning software publishes its reporting rules as a PDF. Reports go to cvd@snappet.org.<br>[GLEIF LEI record](https://api.gleif.org/api/v1/lei-records/724500B4V5YF7VDHYC29)|
