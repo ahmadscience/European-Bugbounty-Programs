@@ -994,3 +994,231 @@
   source: https://www.batteriexperten.com/sv/om-oss
   source_name: Batteriexperten company page
   comment: Spares Nordic AB in Malmö runs the shop. Reports go to disclosure@k-nets.se.
+
+- name: Xenit
+  url: https://xenit.se
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://xenit.se/vulnerability-disclosure-policy/
+  rewards: []
+  security_txt: https://xenit.se/.well-known/security.txt
+  source: https://xenit.se/vulnerability-disclosure-policy/
+  source_name: Xenit policy
+  comment: The Gothenburg IT services company pays no compensation. Reports go to security@xenit.se.
+
+- name: Kry
+  url: https://www.kry.se
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.kry.se/vulnerability-disclosure/
+  rewards: []
+  source: https://www.kry.se/vulnerability-disclosure/
+  source_name: Kry disclosure page
+  comment: The healthcare provider covers all its systems, apps and infrastructure. Encrypted reports go to security@kry.se.
+
+- name: Thermia
+  url: https://www.thermia.se
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.thermia.se/legal/vdppolicy/vdp-english/
+  rewards: []
+  source: https://www.thermia.se/legal/vdppolicy/vdp-english/
+  source_name: Thermia policy
+  comment: The heat pump maker confirms reports within 3 business days. Reports go to security@thermia.com.
+
+- name: Fluit
+  url: https://fluit.se
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://fluit.se/en/vulnerability-disclosure
+  rewards: []
+  security_txt: https://fluit.se/.well-known/security.txt
+  source: https://fluit.se/en/vulnerability-disclosure
+  source_name: Fluit policy
+  comment: The business software company takes reports at info@fluit.se.
+
+- name: Entit
+  url: https://www.entit.se
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.entit.se/trust
+  rewards: []
+  security_txt: https://www.entit.se/.well-known/security.txt
+  source: https://www.entit.se
+  source_name: Entit website
+  comment: The technology consultancy takes reports at info@entit.se.
+
+- name: PayAtt
+  url: https://payattclub.se
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://payattclub.se/en/about/security/
+  rewards: []
+  source: https://payattclub.se/en/about/security/
+  source_name: PayAtt security page
+  comment: The loyalty card company replies within one business day. Reports go to security@payatt.store.
+
+- name: Rimtell
+  url: https://www.rimtell.se
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.rimtell.se/en/security/
+  rewards: []
+  security_txt: https://www.rimtell.se/.well-known/security.txt
+  source: https://www.rimtell.se/en/security/
+  source_name: Rimtell security page
+  comment: The company pays no bounty. Reports go to info@rimtell.se.
+
+- name: Qollective
+  url: https://qollective.se
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://qollective.se/sakerhet
+  rewards: []
+  source: https://qollective.se/sakerhet
+  source_name: Qollective security page, org. no. 559058-1087
+  comment: The support network for women confirms reports within 3 business days. Reports go to security@qollective.se.
+
+- name: Jarel
+  url: https://jarel.se
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://jarel.se/en/security
+  rewards: []
+  security_txt: https://jarel.se/.well-known/security.txt
+  source: https://jarel.se/en/security
+  source_name: Jarel security page, org. no. 559264-7050
+  comment: Bizlution AB makes the legal software. Reports go to security@jarel.se.
+
+- name: HydX
+  url: https://www.hydx.se
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.hydx.se/en-us/product-cyber-security-incidents-or-vulnerability-reports/
+  rewards: []
+  source: https://www.hydx.se/en-us/product-cyber-security-incidents-or-vulnerability-reports/
+  source_name: HydX reporting page
+  comment: The hydraulics company takes product reports at PCIRT@hydx.se.
+
+- name: ETP Kraftelektronik
+  url: https://etpab.se
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://etpab.se/product-cyber-security-incidents-or-vulnerability-reports/
+  rewards: []
+  source: https://etpab.se/product-cyber-security-incidents-or-vulnerability-reports/
+  source_name: ETP reporting page
+  comment: The power electronics company, part of Volito Industri, has a product security team that takes reports by email.
+
+- name: Svenska PostkodLotteriet
+  url: https://www.postkodlotteriet.se
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.postkodlotteriet.se/om-oss/legalt/responsible-disclosure-en
+  rewards: []
+  security_txt: https://www.postkodlotteriet.se/.well-known/security.txt
+  source: https://www.postkodlotteriet.se/om-oss/legalt/responsible-disclosure-en
+  source_name: Swedish Postcode Lottery policy
+  comment: The Swedish Postcode Lottery takes reports through the Postcode Lottery Group program on Intigriti and pays no rewards.
+
+- name: SSP North
+  url: https://www.sspnorth.se
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.sspnorth.se/security/
+  rewards: []
+  source: https://www.sspnorth.se/security/
+  source_name: SSP North security page
+  comment: The maker of industrial safety products takes product reports at security@sspnorth.se.
+
+- name: E-Sharp
+  url: https://esharp.se
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://esharp.se/en/security/
+  rewards: []
+  security_txt: https://esharp.se/.well-known/security.txt
+  source: https://esharp.se/en/
+  source_name: E-Sharp site footer
+  comment: The software company in Kävlinge covers all its products. Reports go to security@esharp.se.
+
+- name: GigPort
+  url: https://gigport.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://gigport.se/.well-known/security.txt
+  source: https://gigport.se/sv/sakerhet/
+  source_name: GigPort security page, org. no. 559321-3373
+  comment: The consultant marketplace in Ängelholm gives security@gigport.se.
+
+- name: Tidvis
+  url: https://tidvis.se
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://tidvis.se/no/informasjonssikkerhet
+  rewards: []
+  source: https://tidvis.se/no/informasjonssikkerhet
+  source_name: Tidvis security page
+  comment: The scheduling software company for care providers takes reports at security@tidvis.se.
+
+- name: A-Electronix
+  url: https://a-electronix.se
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://a-electronix.se/security/
+  rewards: []
+  security_txt: https://a-electronix.se/.well-known/security.txt
+  source: https://a-electronix.se/security/
+  source_name: A-Electronix policy
+  comment: The electronics company covers all its products and software. Reports go to security@a-electronix.se.
+
+- name: Siteflow
+  url: https://siteflow.se
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://siteflow.se/sakerhet
+  rewards: []
+  source: https://siteflow.se/sakerhet
+  source_name: Siteflow security page, org. no. 559420-8752
+  comment: The Stockholm web agency covers the sites and services it runs. Reports go to support@siteflow.se.
+
+- name: Kundo
+  url: https://www.kundo.se
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://kb.kundo.se/guide/policy-for-inrapportering-for-sakerhetsbrister?category=driftstorningarochsakerhet
+  rewards: []
+  source: https://kb.kundo.se/guide/policy-for-inrapportering-for-sakerhetsbrister?category=driftstorningarochsakerhet
+  source_name: Kundo policy
+  comment: The customer service software company takes reports by form or at security@kundo.se.
+
+- name: "84 Grams"
+  url: https://www.84grams.se
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.84grams.se/informationssakerhet
+  rewards: []
+  source: https://www.84grams.se/informationssakerhet
+  source_name: 84 Grams security page
+  comment: The internet provider promises no legal action for reports in good faith. Reports go to security@84grams.se.

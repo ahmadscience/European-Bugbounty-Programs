@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in the United Kingdom: 50 bug bounties, 91 disclosure policies and 44 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in the United Kingdom: 50 bug bounties, 92 disclosure policies and 44 security contacts, each with a link to its source.
 
-**193 named entries** · 185 active · 5 uncertain · 3 paused
+**194 named entries** · 186 active · 5 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (47) · [Private bug bounties](#private-bug-bounties) (6) · [Disclosure policies](#disclosure-policies) (96) · [Contact only](#contact-only) (44) · [Hall of Fame](#hall-of-fame) (25)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (47) · [Private bug bounties](#private-bug-bounties) (6) · [Disclosure policies](#disclosure-policies) (97) · [Contact only](#contact-only) (44) · [Hall of Fame](#hall-of-fame) (25)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -116,6 +116,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Gymshark](https://www.gymshark.com)|[HackerOne](https://hackerone.com/gymshark)|-|-|
 |[Hack The Box](https://www.hackthebox.com)|[HackerOne](https://hackerone.com/hack_the_box)<br>[security.txt](https://www.hackthebox.com/.well-known/security.txt)|-|-|
 |[Hitachi Rail](https://www.hitachirail.com)|[Policy](https://www.hitachirail.com/media/re0d1h54/coordinated_vulnerability_disclosure_policy.pdf)<br>[security.txt](https://hitachirail.com/.well-known/security.txt)|-|The coordinated disclosure policy of the London-based rail company takes reports at cert@hitachirail.com. Its parent is Hitachi in Japan.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/213800LPXQQUVDXSN309)|
+|[HoyCall](https://hoycall.co.uk)|[Policy](https://hoycall.co.uk/security)<br>[security.txt](https://hoycall.no/.well-known/security.txt)|-|The phone assistant company confirms reports within 5 working days. Reports go to security@hoycall.com.<br>[HoyCall privacy policy](https://hoycall.no/privacy)|
 |[Imagination Technologies](https://www.imaginationtech.com)|[Policy](https://www.imaginationtech.com/product-security-policy/)|-|The chip designer takes reports at product.security@imgtec.com and has no product bug bounty.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/imaginationtech)|
 |[incident.io](https://incident.io)|[Policy](https://incident.io/legal/vulnerability-disclosure)<br>[security.txt](https://incident.io/.well-known/security.txt)|-|No monetary rewards. Reports go to security@incident.io. The company is based in London.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/64887X0VMLA3868JE393)|
 |[John Lewis Partnership](https://www.johnlewispartnership.co.uk)|[Policy](https://hackerone.com/john_lewis)|-|Policy listed in the HackerOne directory; reports go by email.|

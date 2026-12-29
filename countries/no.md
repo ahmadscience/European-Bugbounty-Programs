@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Norway: 19 bug bounties, 57 disclosure policies and 20 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Norway: 19 bug bounties, 69 disclosure policies and 29 security contacts, each with a link to its source.
 
-**114 named entries** · 96 active · 15 uncertain · 3 paused
+**135 named entries** · 117 active · 15 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (9) · [Private bug bounties](#private-bug-bounties) (13) · [Disclosure policies](#disclosure-policies) (67) · [Contact only](#contact-only) (25) · [Hall of Fame](#hall-of-fame) (21)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (9) · [Private bug bounties](#private-bug-bounties) (13) · [Disclosure policies](#disclosure-policies) (79) · [Contact only](#contact-only) (34) · [Hall of Fame](#hall-of-fame) (23)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -57,10 +57,16 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
 |[Adnuntius](https://adnuntius.com)|[Policy](https://adnuntius.com/responsible-disclosure)|-|-|
+|[Andøya Space](https://andoyaspace.no)|[Policy](https://andoyaspace.no/responsible-disclosure-policy.txt)<br>[security.txt](https://andoyaspace.no/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The space launch company thanks the first reporter of a flaw that leads to a fix. Reports go to responsible-disclosure@andoyaspace.no.|
 |[Anvist](https://anvist.no)|[Policy](https://anvist.no/sikkerhet)|-|May credit the reporter after a fix.|
+|[Arveprotokollen](https://www.arveprotokollen.no)|[Policy](https://www.arveprotokollen.no/sikkerhet/)|-|Fargeland AS publishes the inheritance planning guide. Reports go to sikkerhet@arveprotokollen.no.<br>[Arveprotokollen site footer, org. no. 937 171 366](https://www.arveprotokollen.no)|
 |[AutoStore](https://www.autostoresystem.com)|[Policy](https://www.autostoresystem.com/legal/vulnerability-disclosure-policy-responsible-research-guidelines)|-|No bounty. Public credit is discretionary.|
+|[Avinor](https://www.avinor.no)|[Policy](https://om.avinor.no/en/about-us/Avinor-IT-security/)<br>[security.txt](https://avinor.no/.well-known/security.txt)|-|Norway's airport operator gives csirt@avinor.no.|
+|[Brigg](https://brigg.no)|[Policy](https://brigg.no/sikkerhet)|-|Nora Software AS in Oslo makes the AI sales assistant. Its security page tells how to report a flaw.<br>[Brigg site footer, org. no. 931 407 449](https://brigg.no)|
+|[CalWin](https://www.calwin.no)|[Policy](https://www.calwin.no/coordinated-vulnerability-disclosure-policy)<br>[security.txt](https://www.calwin.no/.well-known/security.txt)|-|The maker of software for window and door manufacturers takes product reports at security@calwin.no.|
 |[Clevo](https://clevo.no)|[Policy](https://clevo.no/ansvarlig-varsling)|-|Public credit available on request.|
 |[Cognite](https://www.cognite.com)|[Policy](https://docs.cognite.com/cdf/trust/vulnerability-disclosure-policy)<br>[security.txt](https://www.cognite.com/.well-known/security.txt)|-|-|
+|[Dolphin Interconnect Solutions](https://dolphinics.no)|[Policy](https://dolphinics.no/company/product_security.html)|-|The maker of PCI Express network hardware takes product reports at security@dolphinics.com.|
 |[Eirskrift](https://skrift.md) - [Skrift](https://skrift.md)|[Policy](https://skrift.md/security)<br>[security.txt](https://skrift.md/.well-known/security.txt)|-|The security page explains how to report and promises an answer when the flaw is fixed. The Norwegian company makes the medical notes service.<br>[Skrift site](https://skrift.md/)|
 |[Equinor](https://www.equinor.com)|[Policy](https://www.equinor.com/about-us/csirt)|-|-|
 |[Euronext Securities Oslo](https://www.euronext.com)|[Policy](https://www.euronext.com/en/post-trade/euronext-securities/oslo/about-us/vulnerability-reporting)|-|Formerly Verdipapirsentralen, abbreviated VPS.|
@@ -71,6 +77,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Helse Sør-Øst](https://helse-sorost.no)|[security.txt](https://helse-sorost.no/.well-known/security.txt)|-|Same policy as Sykehuspartner.<br>[Sykehuspartner HF](https://www.sykehuspartner.no/4a7d73/siteassets/documents/sikkerhet/sikkerhet---regionale-bruksvilkar/en-38-responsible-disclosure-policy.pdf)|
 |[HISP Centre at the University of Oslo](https://dhis2.org) - [DHIS2](https://dhis2.org)|[Policy](https://dhis2.org/security/vulnerability-policy/)|<span title="Hall of Fame">🏆</span>|Reports about the DHIS2 health data platform go to security@dhis2.org. It pays no money and lists reporters in a hall of fame.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/DHIS2)|
 |[Horde](https://horde.no)|[Policy](https://horde.no/responsible-disclosure/)<br>[security.txt](https://horde.no/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
+|[Insono](https://www.insono.no)|[Policy](https://www.insono.no/disclosure-policy.txt)<br>[security.txt](https://insono.no/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The company in Mandal credits the first reporter of a flaw on its acknowledgments page.<br>[Insono site footer, org. no. 930 944 742](https://www.insono.no)|
 |[itslearning](https://itslearning.com)|[Policy](https://itslearning.com/privacy-commitment)<br>[security.txt](https://itslearning.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The school platform is based in Bergen.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/5493002ONR2ZOD2IRI53)|
 |[ITX Norge](https://itxuc.com)|[Policy](https://itxuc.com/vulnerability-disclosure-policy/)|<span title="Hall of Fame">🏆</span>|Public credit, no cash reward.|
 |[Jotron](https://www.jotron.com)|[Policy](https://www.jotron.com/about-us/security-and-safety/responsible-disclosure-policy)<br>[security.txt](https://www.jotron.com/.well-known/security.txt)|-|-|
@@ -80,6 +87,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Klarbok](https://klarbok.no)|[Policy](https://klarbok.no/sikkerhet.html)|-|See section 10 on responsible disclosure.|
 |[KLP](https://www.klp.no)|[Policy](https://www.klp.no/om-klp/personvern/slik-sikrer-vi-din-informasjon)<br>[security.txt](https://www.klp.no/.well-known/security.txt)|-|Contact: sikkerhet@klp.no, PGP preferred.|
 |[Kravklar](https://kravklar.no)|[Policy](https://kravklar.no/security)<br>[security.txt](https://kravklar.no/.well-known/security.txt)|-|See the vulnerability reporting section.|
+|[Kveck](https://kveck.no)|[Policy](https://kveck.no/en/security)|-|The company can credit reporters by name. Reports go to hei@kveck.no.<br>[Kveck site footer, org. no. 937 484 771](https://kveck.no)|
 |[NBIM](https://www.nbim.no)|[Policy](https://www.nbim.no/en/responsible-disclosure-policy/)|<span title="Hall of Fame">🏆</span>|Manages the Government Pension Fund Global, known as the Oil Fund.|
 |[Neat](https://neat.no)|[Policy](https://support.neat.no/article/security-vulnerability-reporting-policy-at-neat/)<br>[security.txt](https://neat.no/.well-known/security.txt)|-|No monetary rewards. The Norwegian maker of video meeting devices takes reports at security@neat.no.<br>[Neat contact page](https://neat.no/contact)|
 |[nimly](https://nimly.no)|[Policy](https://nimly.no/rapportering-av-sarbarheter/)|-|For vulnerabilities in nimly products and services.|
@@ -90,13 +98,16 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[NRK](https://nrk.no)|[Policy](https://info.nrk.no/responsible-disclosure-policy/)<br>[security.txt](https://nrk.no/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
 |[Oslo kommune](https://www.oslo.kommune.no)|[Policy](https://www.oslo.kommune.no/security-policy/)<br>[security.txt](https://www.oslo.kommune.no/.well-known/security.txt)|-|-|
 |[Paralov](https://paralov.com)|[Policy](https://paralov.com/security-policy)<br>[security.txt](https://paralov.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The contact file gives security@paralov.com and expires on 2027-01-01. Paralov AS runs Studs, the game maker. Its policy offers safe harbour and optional credit.<br>[Studs terms of service](https://studs.gg/terms-of-service)|
+|[Pengefix](https://pengefix.no)|[Policy](https://pengefix.no/sikkerhet)<br>[security.txt](https://pengefix.no/.well-known/security.txt)|-|The personal finance app pays no rewards but can credit reporters by name. Reports go to security@pengefix.no.<br>[Pengefix site footer, org. no. 937 165 560](https://pengefix.no)|
 |[Pexip](https://www.pexip.com)|[Policy](https://www.pexip.com/trust-center/vulnerability-disclosure)<br>[security.txt](https://pexip.com/.well-known/security.txt)|-|Reports go to securityreports@pexip.com. The video meeting company is based in Oslo.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/549300Y1KLIPPT7PLJ47)|
 |[Posten Bring](https://www.postenbring.no)|[Intigriti](https://www.intigriti.com/programs/postenbringas/vdp/detail)|-|No rewards. Covers the mail and logistics group's bring.com and mybring.com services.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/213800TR2QUHTOHDPR41)|
 |[Postkodelotteriet](https://www.postkodelotteriet.no)|[Intigriti](https://app.intigriti.com/programs/postcodelotterygroup/postcodelotterygroupvdp/detail)|-|Report through the group program. No cash reward.<br>[Postkodelotteriet](https://www.postkodelotteriet.no/ovrigt/responsible-disclosure.html)|
 |[PostNord](https://www.postnord.com)|[YesWeHack](https://vdp.postnord.com/)<br>[security.txt](https://www.postnord.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
 |[Preppio](https://www.preppio.com)|[Policy](https://www.preppio.com/vulnerability-disclosure-program)|-|Rewards are discretionary.|
 |[reMarkable](https://remarkable.com)|[Policy](https://support.remarkable.com/s/article/Vulnerability-Disclosure-Policy)|<span title="Hall of Fame">🏆</span>|-|
+|[REN AS](https://ren.no)|[Policy](https://ren.no/.well-known/security-policy.html)<br>[security.txt](https://ren.no/.well-known/security.txt)|-|The Bergen company sets work standards for the power grid. Reports go to tech@ren.no.<br>[REN site footer, org. no. 979 986 211](https://ren.no)|
 |[SAS](https://www.flysas.com)|[Policy](https://www.sasgroup.net/contact/vulnerability-disclosure-policy/)<br>[security.txt](https://www.flysas.com/.well-known/security.txt)|-|No bounty. SAS may offer recognition at its discretion.|
+|[Sayable](https://sayable.no)|[Policy](https://sayable.no/sikkerhet/)|-|A-JOB AS makes the dictation app. Reports go to hei@sayable.no.<br>[Sayable privacy statement](https://sayable.no/personvern)|
 |[Signicat](https://www.signicat.com)|[Intigriti](https://app.intigriti.com/programs/signicat/signicatresponsibledisclosure/detail)<br>[security.txt](https://www.signicat.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
 |[Storebrand](https://www.storebrand.no)|[Intigriti](https://app.intigriti.com/programs/spp-storebrand/storebrand-rd/detail)<br>[security.txt](https://www.storebrand.no/.well-known/security.txt)|-|Launched Jan 2026|
 |[Sykehuspartner](https://www.sykehuspartner.no)|[Policy](https://www.sykehuspartner.no/4a7d73/siteassets/documents/sikkerhet/sikkerhet---regionale-bruksvilkar/en-38-responsible-disclosure-policy.pdf)<br>[security.txt](https://www.sykehuspartner.no/.well-known/security.txt)|-|Shared policy for Helse Sør-Øst. Letter of recognition, no cash reward.|
@@ -104,6 +115,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[TV 2](https://www.tv2.no)|[Policy](https://info.tv2.no/info/artikkel/responsible-disclosure-policy)<br>[security.txt](https://www.tv2.no/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
 |[Universitetet i Oslo](https://www.uio.no)|[Policy](https://www.uio.no/english/services/it/security/cert/vulnerability-disclosure-policy.html)<br>[security.txt](https://www.uio.no/.well-known/security.txt)|-|Run by UiO-CERT.|
 |[Universitetet i Oslo](https://www.uio.no) - Nettskjema|[Policy](https://www.uio.no/tjenester/it/adm-app/nettskjema/mer-om/informasjonssikkerhet/responsible-disclosure.html)|-|Separate policy for Nettskjema. No bounty program.|
+|[Utilitech](https://www.amsleser.no)|[Policy](https://www.amsleser.no/content/12-security-report-a-vulnerability)<br>[security.txt](https://www.amsleser.no/.well-known/security.txt)|-|The company in Frei covers its smart meter readers, their firmware and its cloud service. It prefers private reports through GitHub.<br>[amsleser.no site footer](https://www.amsleser.no)|
 |[Veisla Software](https://veislasoftware.no)|[Policy](https://veislasoftware.no/no/disclosure)|-|Covers Veisla. No paid bounty program.|
 |[Vend](https://vend.com)|[Policy](https://vend.com/responsible-disclosure-policy.txt)|<span title="Hall of Fame">🏆</span>|Vend publishes a group disclosure policy and recognizes qualifying reports in its Security Hall of Fame.|
 |[Vestland fylkeskommune](https://www.vestlandfylke.no)|[Policy](https://www.vestlandfylke.no/security-policy)|-|-|
@@ -130,17 +142,25 @@ Only a reporting channel is documented, such as a `security.txt`.
 
 |Organization|Reporting|Notes and source|
 |---|---|---|
+|[AGS IT-partner](https://ags.no)|[security.txt](https://ags.no/.well-known/security.txt)|The IT company in Horten gives security@ags.no.<br>[AGS site footer, org. no. 952 169 483](https://ags.no)|
 |[BankID Norge](https://www.bankid.no)|[security.txt](https://bankid.no/.well-known/security.txt)|No dedicated policy page found, only security.txt.|
+|[Brønnøysundregistrene](https://www.brreg.no)|[security.txt](https://www.brreg.no/.well-known/security.txt)|Norway's national company registers give cybersikkerhet@brreg.no.|
+|[Diett.no](https://www.diett.no)|[security.txt](https://diett.no/.well-known/security.txt)|Dietika AS runs the diet service. The file gives security@diett.no.<br>[Diett.no site footer, org. no. 997 110 420](https://diett.no)|
 |[DNB](https://www.dnb.no)|[security.txt](https://www.dnb.no/.well-known/security.txt)|Norway's largest bank names its incident response team at irt@dnb.no. Sbanken uses the same contact.<br>[DNB about page](https://www.dnb.no/en/about-us)|
+|[Fiken](https://fiken.no)|[security.txt](https://fiken.no/.well-known/security.txt)|The accounting software company gives security@fiken.no.|
 |[Forsvaret](https://www.forsvaret.no)|[security.txt](https://www.forsvaret.no/.well-known/security.txt)|-|
 |[Gelato](https://www.gelato.com)|[security.txt](https://www.gelato.com/.well-known/security.txt)|Report vulnerabilities to responsible.disclosure@gelato.com.<br>[Gelato Trust Centre](https://www.gelato.com/trust)|
 |[Gjensidige](https://www.gjensidige.no)|[security.txt](https://www.gjensidige.no/.well-known/security.txt)|The contact file gives sikkerhet@gjensidige.no and expires on 2026-12-31.|
 |[Kommunion](https://kommunion.no)|[security.txt](https://kommunion.no/.well-known/security.txt)|The contact file of the software company in Askim gives security@kommunion.no.<br>[Kommunion website](https://kommunion.no/)|
 |[Kongsberg Gruppen](https://www.kongsberg.com)|[security.txt](https://www.kongsberg.com/.well-known/security.txt)|Contact provided as plain text.|
+|[Midlaier](https://midlaier.no)|[security.txt](https://midlaier.no/.well-known/security.txt)|The company gives security@midlaier.no.<br>[Midlaier site footer, org. no. 931 422 936](https://midlaier.no)|
 |[Møller Mobility Group](https://moller.no)|[security.txt](https://moller.no/.well-known/security.txt)|The contact file of the car dealer group in Oslo gives itsecurity@moller.no.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/5299007KP4QRX6IGNE95)|
 |[Morrow Bank](https://morrowbank.com)|[security.txt](https://morrowbank.com/.well-known/security.txt)|The contact file of the consumer bank in Lysaker gives security@morrowbank.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/5967007LIEEXZXF0PK63)|
 |[NAV](https://www.nav.no)|[security.txt](https://nav.no/.well-known/security.txt)|Contact: soc@nav.no.|
 |[Norkart](https://www.norkart.no)|[security.txt](https://www.norkart.no/.well-known/security.txt)|-|
+|[Norsk Tele og Data](https://norskteleogdata.no)|[security.txt](https://norskteleogdata.no/.well-known/security.txt)|The IT and telecom company in Skedsmokorset gives soc@norskteleogdata.no.<br>[Norsk Tele og Data site footer, org. no. 985 619 271](https://norskteleogdata.no)|
+|[Norwegian Meteorological Institute](https://www.met.no)|[security.txt](https://met.no/.well-known/security.txt)|The institute behind Yr gives vulnerabilities@met.no.|
+|[NTNU](https://www.ntnu.no)|[security.txt](https://ntnu.no/.well-known/security.txt)|The university in Trondheim gives soc@ntnu.no.|
 |[Sbanken](https://www.sbanken.no)|[security.txt](https://sbanken.no/.well-known/security.txt)|Part of DNB, contact irt@dnb.no.|
 |[Secure Practice](https://securepractice.co)|[Contact](https://securepractice.co/support)<br>[security.txt](https://securepractice.co/.well-known/security.txt)|The support page gives security@securepractice.co for possible vulnerabilities. The security training company is registered in Norway.|
 |[Skatteetaten](https://www.skatteetaten.no)|[security.txt](https://www.skatteetaten.no/.well-known/security.txt)|Contact: csirt@skatteetaten.no.|
@@ -148,6 +168,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Statens vegvesen](https://www.vegvesen.no)|[security.txt](https://www.vegvesen.no/.well-known/security.txt)|-|
 |[Statkraft](https://www.statkraft.com)|[Contact](https://www.statkraft.com/about-statkraft/irt/)<br>[security.txt](https://www.statkraft.com/.well-known/security.txt)|IRT contact: csirt@statkraft.com, no dedicated policy page.|
 |[Telenor](https://www.telenor.no) - Telenor Norge|[security.txt](https://www.telenor.no/.well-known/security.txt)|-|
+|[Tolletaten](https://www.toll.no)|[security.txt](https://toll.no/.well-known/security.txt)|Norwegian Customs gives security@toll.no.|
 |[Valgdirektoratet](https://www.valg.no)|[security.txt](https://www.valg.no/.well-known/security.txt)|Contact: sikkerhet@valg.no.|
 |[WAYSCloud](https://wayscloud.net)|[security.txt](https://wayscloud.eu/.well-known/security.txt)|The contact file of the Norwegian cloud platform gives security@wayscloud.net.<br>[WAYSCloud security page](https://wayscloud.eu/security/)|
 |[Bane NOR](https://www.banenor.no) <span title="Uncertain status">⚠️</span>|[security.txt](https://www.banenor.no/.well-known/security.txt)|No contact details returned in December 2026.|
@@ -160,10 +181,12 @@ Only a reporting channel is documented, such as a `security.txt`.
 
 These programs may credit researchers publicly. Terms vary.
 
+- [Andøya Space](https://andoyaspace.no/responsible-disclosure-policy.txt)
 - [BankID Norge](https://bankid.no/.well-known/security.txt)
 - [Gi Effektivt](https://gieffektivt.no/responsible-disclosure)
 - [HISP Centre at the University of Oslo / DHIS2](https://dhis2.org/security/vulnerability-policy/)
 - [Horde](https://horde.no/responsible-disclosure/)
+- [Insono](https://www.insono.no/disclosure-policy.txt)
 - [itslearning](https://itslearning.com/privacy-commitment)
 - [ITX Norge](https://itxuc.com/vulnerability-disclosure-policy/)
 - [Kartverket](https://vdp.kartverket.no/responsible-disclosure-policy.txt)

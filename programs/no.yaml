@@ -1168,3 +1168,241 @@
   source: https://www.dnb.no/en/about-us
   source_name: DNB about page
   comment: Norway's largest bank names its incident response team at irt@dnb.no. Sbanken uses the same contact.
+
+- name: Avinor
+  url: https://www.avinor.no
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://om.avinor.no/en/about-us/Avinor-IT-security/
+  rewards: []
+  security_txt: https://avinor.no/.well-known/security.txt
+  source: https://avinor.no/.well-known/security.txt
+  source_name: Avinor contact file
+  comment: Norway's airport operator gives csirt@avinor.no.
+
+- name: Brønnøysundregistrene
+  url: https://www.brreg.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.brreg.no/.well-known/security.txt
+  source: https://www.brreg.no/.well-known/security.txt
+  source_name: Brønnøysund contact file
+  comment: Norway's national company registers give cybersikkerhet@brreg.no.
+
+- name: Norwegian Meteorological Institute
+  url: https://www.met.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://met.no/.well-known/security.txt
+  source: https://met.no/.well-known/security.txt
+  source_name: MET Norway contact file
+  comment: The institute behind Yr gives vulnerabilities@met.no.
+
+- name: NTNU
+  url: https://www.ntnu.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ntnu.no/.well-known/security.txt
+  source: https://ntnu.no/.well-known/security.txt
+  source_name: NTNU contact file
+  comment: The university in Trondheim gives soc@ntnu.no.
+
+- name: Tolletaten
+  url: https://www.toll.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://toll.no/.well-known/security.txt
+  source: https://toll.no/.well-known/security.txt
+  source_name: Norwegian Customs contact file
+  comment: Norwegian Customs gives security@toll.no.
+
+- name: Fiken
+  url: https://fiken.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://fiken.no/.well-known/security.txt
+  source: https://fiken.no/.well-known/security.txt
+  source_name: Fiken contact file
+  comment: The accounting software company gives security@fiken.no.
+
+- name: Andøya Space
+  url: https://andoyaspace.no
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://andoyaspace.no/responsible-disclosure-policy.txt
+  rewards: [hall-of-fame]
+  security_txt: https://andoyaspace.no/.well-known/security.txt
+  source: https://andoyaspace.no/responsible-disclosure-policy.txt
+  source_name: Andøya Space policy
+  comment: The space launch company thanks the first reporter of a flaw that leads to a fix. Reports go to responsible-disclosure@andoyaspace.no.
+
+- name: AGS IT-partner
+  url: https://ags.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ags.no/.well-known/security.txt
+  source: https://ags.no
+  source_name: AGS site footer, org. no. 952 169 483
+  comment: The IT company in Horten gives security@ags.no.
+
+- name: Diett.no
+  url: https://www.diett.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://diett.no/.well-known/security.txt
+  source: https://diett.no
+  source_name: Diett.no site footer, org. no. 997 110 420
+  comment: Dietika AS runs the diet service. The file gives security@diett.no.
+
+- name: Insono
+  url: https://www.insono.no
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.insono.no/disclosure-policy.txt
+  rewards: [hall-of-fame]
+  security_txt: https://insono.no/.well-known/security.txt
+  source: https://www.insono.no
+  source_name: Insono site footer, org. no. 930 944 742
+  comment: The company in Mandal credits the first reporter of a flaw on its acknowledgments page.
+
+- name: Midlaier
+  url: https://midlaier.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://midlaier.no/.well-known/security.txt
+  source: https://midlaier.no
+  source_name: Midlaier site footer, org. no. 931 422 936
+  comment: The company gives security@midlaier.no.
+
+- name: Norsk Tele og Data
+  url: https://norskteleogdata.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://norskteleogdata.no/.well-known/security.txt
+  source: https://norskteleogdata.no
+  source_name: Norsk Tele og Data site footer, org. no. 985 619 271
+  comment: The IT and telecom company in Skedsmokorset gives soc@norskteleogdata.no.
+
+- name: Pengefix
+  url: https://pengefix.no
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://pengefix.no/sikkerhet
+  rewards: []
+  security_txt: https://pengefix.no/.well-known/security.txt
+  source: https://pengefix.no
+  source_name: Pengefix site footer, org. no. 937 165 560
+  comment: The personal finance app pays no rewards but can credit reporters by name. Reports go to security@pengefix.no.
+
+- name: REN AS
+  url: https://ren.no
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://ren.no/.well-known/security-policy.html
+  rewards: []
+  security_txt: https://ren.no/.well-known/security.txt
+  source: https://ren.no
+  source_name: REN site footer, org. no. 979 986 211
+  comment: The Bergen company sets work standards for the power grid. Reports go to tech@ren.no.
+
+- name: Dolphin Interconnect Solutions
+  url: https://dolphinics.no
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://dolphinics.no/company/product_security.html
+  rewards: []
+  source: https://dolphinics.no/company/product_security.html
+  source_name: Dolphin product security page
+  comment: The maker of PCI Express network hardware takes product reports at security@dolphinics.com.
+
+- name: Utilitech
+  url: https://www.amsleser.no
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.amsleser.no/content/12-security-report-a-vulnerability
+  rewards: []
+  security_txt: https://www.amsleser.no/.well-known/security.txt
+  source: https://www.amsleser.no
+  source_name: amsleser.no site footer
+  comment: The company in Frei covers its smart meter readers, their firmware and its cloud service. It prefers private reports through GitHub.
+
+- name: CalWin
+  url: https://www.calwin.no
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.calwin.no/coordinated-vulnerability-disclosure-policy
+  rewards: []
+  security_txt: https://www.calwin.no/.well-known/security.txt
+  source: https://www.calwin.no/coordinated-vulnerability-disclosure-policy
+  source_name: CalWin policy
+  comment: The maker of software for window and door manufacturers takes product reports at security@calwin.no.
+
+- name: Arveprotokollen
+  url: https://www.arveprotokollen.no
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.arveprotokollen.no/sikkerhet/
+  rewards: []
+  source: https://www.arveprotokollen.no
+  source_name: Arveprotokollen site footer, org. no. 937 171 366
+  comment: Fargeland AS publishes the inheritance planning guide. Reports go to sikkerhet@arveprotokollen.no.
+
+- name: Kveck
+  url: https://kveck.no
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://kveck.no/en/security
+  rewards: []
+  source: https://kveck.no
+  source_name: Kveck site footer, org. no. 937 484 771
+  comment: The company can credit reporters by name. Reports go to hei@kveck.no.
+
+- name: Brigg
+  url: https://brigg.no
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://brigg.no/sikkerhet
+  rewards: []
+  source: https://brigg.no
+  source_name: Brigg site footer, org. no. 931 407 449
+  comment: Nora Software AS in Oslo makes the AI sales assistant. Its security page tells how to report a flaw.
+
+- name: Sayable
+  url: https://sayable.no
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://sayable.no/sikkerhet/
+  rewards: []
+  source: https://sayable.no/personvern
+  source_name: Sayable privacy statement
+  comment: A-JOB AS makes the dictation app. Reports go to hei@sayable.no.
