@@ -2300,7 +2300,7 @@
   type: vdp
   program_url: https://www.crans-montana.ch/securitypolicy
   rewards: []
-  security_txt: https://crans-montana.ch/.well-known/security.txt
+  security_txt: https://www.crans-montana.ch/security.txt
   source: https://www.crans-montana.ch/securitypolicy
   source_name: Crans-Montana policy
   comment: The resort promises no legal action if its testing rules are followed. The contact file gives OpenBugBounty@crans-montana.ch.

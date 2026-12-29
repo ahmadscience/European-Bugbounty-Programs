@@ -150,7 +150,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[BN Bank](https://www.bnbank.no)|[security.txt](https://bnbank.no/.well-known/security.txt)|The bank gives security@bnbank.no.|
 |[Brønnøysundregistrene](https://www.brreg.no)|[security.txt](https://www.brreg.no/.well-known/security.txt)|Norway's national company registers give cybersikkerhet@brreg.no.|
 |[Bryn Byggklima](https://brynbk.no)|[security.txt](https://brynbk.no/.well-known/security.txt)|The ventilation company gives security@brynbk.no and sikkerhet@brynbk.no.<br>[Bryn Byggklima website](https://brynbk.no)|
-|[Buypass](https://www.buypass.no)|[security.txt](https://buypass.no/.well-known/security.txt)|The company behind Buypass ID gives it-security@buypass.no.<br>[Buypass website](https://www.buypass.no)|
+|[Buypass](https://www.buypass.no)|[security.txt](https://www.buypass.no/security.txt)|The company behind Buypass ID gives it-security@buypass.no.<br>[Buypass website](https://www.buypass.no)|
 |[Calmocean](https://calmocean.no)|[security.txt](https://calmocean.no/.well-known/security.txt)|The maritime company gives security@calmocean.no.<br>[Calmocean privacy policy, org. no. 929 932 951](https://calmocean.no/privacy/)|
 |[Diett.no](https://www.diett.no)|[security.txt](https://diett.no/.well-known/security.txt)|Dietika AS runs the diet service. The file gives security@diett.no.<br>[Diett.no site footer, org. no. 997 110 420](https://diett.no)|
 |[DNB](https://www.dnb.no)|[security.txt](https://www.dnb.no/.well-known/security.txt)|Norway's largest bank names its incident response team at irt@dnb.no. Sbanken uses the same contact.<br>[DNB about page](https://www.dnb.no/en/about-us)|

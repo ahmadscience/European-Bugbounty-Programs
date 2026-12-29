@@ -1536,7 +1536,7 @@
   visibility: public
   type: contact-only
   rewards: []
-  security_txt: https://buypass.no/.well-known/security.txt
+  security_txt: https://www.buypass.no/security.txt
   source: https://www.buypass.no
   source_name: Buypass website
   comment: The company behind Buypass ID gives it-security@buypass.no.
