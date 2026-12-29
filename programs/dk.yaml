@@ -473,3 +473,16 @@
   source: https://imusic.dk/page/contact
   source_name: iMusic contact page
   comment: The contact file of the music shop near Aarhus gives security@imusic.dk and has no expiry date.
+
+- name: Vue
+  url: https://www.myvue.com
+  unit: Vue Denmark
+  unit_url: https://www.biografenvue.dk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.biografenvue.dk/security/
+  rewards: []
+  source: https://www.biografenvue.dk/security/
+  source_name: Vue Denmark security page
+  comment: The cinema chain runs no bug bounty but may give a nonfinancial reward, depending on risk.

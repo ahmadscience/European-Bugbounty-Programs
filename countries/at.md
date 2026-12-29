@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Austria: 5 bug bounties, 19 disclosure policies and 25 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Austria: 6 bug bounties, 21 disclosure policies and 25 security contacts, each with a link to its source.
 
-**49 named entries** · 49 active · 0 uncertain · 0 paused
+**52 named entries** · 52 active · 0 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (5) · [Disclosure policies](#disclosure-policies) (19) · [Contact only](#contact-only) (25) · [Hall of Fame](#hall-of-fame) (1)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (6) · [Disclosure policies](#disclosure-policies) (21) · [Contact only](#contact-only) (25) · [Hall of Fame](#hall-of-fame) (1)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -14,7 +14,7 @@ Read the organization's current terms before testing. Neither this list nor a `s
 
 ## Public bug bounties
 
-Active programs with cash rewards · **4**
+Active programs with cash rewards · **5**
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
@@ -22,6 +22,7 @@ Active programs with cash rewards · **4**
 |[Bitpanda](https://www.bitpanda.com)|[Bugcrowd](https://bugcrowd.com/engagements/bitpanda-og-bb)|<span title="Money">💰</span>|Rewards of up to 15,000 USD on the roster.<br>[Bitpanda bug bounty page](https://www.bitpanda.com/en/legal/bug-bounty)|
 |[celix Solutions](https://www.celix.at)|[Bugcrowd](https://bugcrowd.com/engagements/celix-solutions-market)|<span title="Money">💰</span>|Atlassian Marketplace app vendor in Wien. Rewards of up to 1,500 USD on the roster.<br>[Atlassian Marketplace vendor address](https://marketplace.atlassian.com/vendors/37642)|
 |[City of Vienna](https://www.wien.gv.at)|[Bugcrowd](https://bugcrowd.com/engagements/city-of-vienna-mbb-og)<br>[security.txt](https://www.wien.gv.at/.well-known/security.txt)|<span title="Money">💰</span>|The public managed bug bounty pays USD 200 to USD 3,500 by priority and covers wien.gv.at, the city health group and city apps.|
+|[Deutsche Telekom](https://www.telekom.com) - [Magenta Telekom](https://www.magenta.at)|[Policy](https://www.magenta.at/unternehmen/rechtliches/datenschutz/bug-bounty-program)|<span title="Money">💰</span>|Magenta pays a finder's fee for flaws that work without user interaction and lead to a compromised system. Tool-only findings do not count. Reports go to bugbounty-AT@t-mobile.cz.<br>[Magenta imprint](https://www.magenta.at/impressum)|
 |[Red Bull](https://www.redbull.com)|[Intigriti](https://www.intigriti.com/programs/redbull/redbull/detail)|<span title="Swag">👕</span>|Reports are rewarded with Red Bull products, not money. The company is based in Fuschl am See.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/5299000HTNHA5ACH9N32)|
 
 ## Disclosure policies
@@ -30,6 +31,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
+|[A-SIT](https://www.a-sit.at)|[Policy](https://www.a-sit.at/wp-content/uploads/2026/08/CVD_Policy_A-SIT-Verein_EN-2026-09.pdf)<br>[security.txt](https://www.a-sit.at/.well-known/security.txt)|-|The secure information technology center in Vienna gives no rewards and may ignore low-effort reports. Reports go to vulnerability@a-sit.at.<br>[A-SIT imprint](https://www.a-sit.at/impressum/)|
 |[A1 Telekom Austria Group](https://a1.com)|[Policy](https://www.a1.net/ueber-a1/responsible-disclosure)|-|A1 Serbia and A1 North Macedonia publish local disclosure instructions that route reports to the same group inbox.<br>[A1 Serbia disclosure instructions](https://a1.rs/o-a1/o_nama/odgovorno-obelodanjivanje)|
 |[Borealis](https://www.borealisgroup.com)|[Policy](https://www.borealisgroup.com/legal/responsible-disclosure)<br>[security.txt](https://borealisgroup.com/.well-known/security.txt)|-|The plastics maker is based in Vienna and takes reports at infosecurity@borealisgroup.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/549300TAT2TADBW0WR70)|
 |[Bundesministerium für Inneres](https://www.bmi.gv.at)|[Policy](https://www.bmi.gv.at/security-policy/)<br>[security.txt](https://www.bmi.gv.at/.well-known/security.txt)|-|The ministry's CVD policy covers its systems and states that it runs no commercial bug bounty and pays no compensation.|
@@ -40,6 +42,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Fluxiom](https://www.fluxiom.com)|[Policy](https://www.fluxiom.com/security)|-|Reports go to security@fluxiom.com. The file management service is run by Wollzelle GmbH, an Austrian company.<br>[Fluxiom imprint](https://www.fluxiom.com/imprint)|
 |[Frequentis](https://www.frequentis.com)|[Policy](https://www.frequentis.com/security)<br>[security.txt](https://www.frequentis.com/.well-known/security.txt)|-|The security page states that Frequentis offers no rewards and runs no bug bounty; reports go through its contact form.|
 |[Greiner](https://www.greiner.com)|[Policy](https://www.greiner.com/information-security.txt)<br>[security.txt](https://www.greiner.com/security.txt)|-|The Austrian plastics and foam group's policy covers all its systems and services. Reports go to information-security@greiner.com. It names no reward.<br>[Greiner imprint](https://www.greiner.com/en/imprint/)|
+|[IBF Solutions](https://www.ibf-solutions.com)|[Policy](https://www.ibf-solutions.com/security/cvd-policy)<br>[security.txt](https://www.ibf-solutions.com/.well-known/security.txt)|-|The policy of the machine safety software maker in Vils covers its products and online services. It pays no rewards. Reports go to security@ibf-solutions.com.<br>[IBF Solutions imprint](https://www.ibf-solutions.com/impressum)|
 |[Objective Development](https://obdev.at)|[Policy](https://obdev.at/cve/vulnerability-disclosure-policy.html)<br>[security.txt](https://obdev.at/.well-known/security.txt)|-|The Vienna maker of Little Snitch publishes a vulnerability disclosure policy for its products.|
 |[Oesterreichische Nationalbank](https://www.oenb.at)|[Policy](https://www.oenb.at/serviceportal/responsible-disclosure)<br>[security.txt](https://www.oenb.at/.well-known/security.txt)|-|The bank's signed contact file links its current disclosure policy.|
 |[ORF](https://orf.at)|[Policy](https://der.orf.at/vdp100.html)<br>[security.txt](https://orf.at/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The policy states that ORF cannot pay a bounty because of its funding structure, but thanks reporters in a Hall of Fame and offers a token of appreciation.|

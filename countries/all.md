@@ -4,7 +4,7 @@
 
 Every organization in this directory with a published way to report a security vulnerability, in one searchable list.
 
-**3286 entries.** Press Ctrl+F or ⌘F and type a name. The country page has notes, sources and all reward details.
+**3290 entries.** Press Ctrl+F or ⌘F and type a name. The country page has notes, sources and all reward details.
 
 [0-9 and other](#0-9-and-other) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Y](#y) · [Z](#z)
 
@@ -36,6 +36,7 @@ Every organization in this directory with a published way to report a security v
 |---|---|---|---|
 |**A & C Christofi Ltd**|🇨🇾 [Cyprus](cy.md)|Policy|[Policy](https://acccyp.com/vulnerability-disclosure-policy-checked/)|
 |**A-lehdet**|🇫🇮 [Finland](fi.md)|Contact|[security.txt](https://a-lehdet.fi/.well-known/security.txt)|
+|**A-SIT**|🇦🇹 [Austria](at.md)|Policy|[Policy](https://www.a-sit.at/wp-content/uploads/2026/08/CVD_Policy_A-SIT-Verein_EN-2026-09.pdf)|
 |**A.P. Moller - Maersk** ⚠️|🇩🇰 [Denmark](dk.md)|Contact|[Expired security.txt](https://www.maersk.com/.well-known/security.txt)|
 |**A.S. Watson** / Marionnaud|🇫🇷 [France](fr.md)|Bug bounty 💰|[Intigriti](https://www.intigriti.com/programs/aswatson/marionnaud/detail)|
 |**A.S. Watson Group** / Superdrug|🇬🇧 [United Kingdom](gb.md)|Bug bounty 💰|[Intigriti](https://www.intigriti.com/programs/aswatson/superdrug/detail)|
@@ -831,6 +832,7 @@ Every organization in this directory with a published way to report a security v
 |**Deutsche Bahn**|🇩🇪 [Germany](de.md)|Contact|[security.txt](https://www.deutschebahn.com/.well-known/security.txt)|
 |**Deutsche Bank**|🇩🇪 [Germany](de.md)|Policy|[Policy](https://www.db.com/security-disclosure)|
 |**Deutsche Telekom**|🇩🇪 [Germany](de.md)|Bug bounty 💰|[Policy](https://www.telekom.com/bug-bounty-program)|
+|**Deutsche Telekom** / Magenta Telekom|🇦🇹 [Austria](at.md)|Bug bounty 💰|[Policy](https://www.magenta.at/unternehmen/rechtliches/datenschutz/bug-bounty-program)|
 |**Deutsche Telekom** / T-Mobile Czech Republic|🇨🇿 [Czechia](cz.md)|Bug bounty 💰|[Policy](https://www.t-mobile.cz/bug-bounty)|
 |**DEUTZ**|🇩🇪 [Germany](de.md)|Contact|[security.txt](https://www.deutz.com/.well-known/security.txt)|
 |**DevAcrobats**|🇧🇬 [Bulgaria](bg.md)|Bug bounty 💰|[Bugcrowd](https://bugcrowd.com/engagements/devacrobats-market)|
@@ -1419,6 +1421,7 @@ Every organization in this directory with a published way to report a security v
 |**iBanFirst**|🇧🇪 [Belgium](be.md)|Policy|[Policy](https://ibanfirst.com/security-policy.html)|
 |**Iberdrola** ⚠️|🇪🇸 [Spain](es.md)|Policy|[Policy](https://www.iberdrola.com/contact/responsible-disclosure-vulnerabilities)|
 |**iBET**|🇵🇹 [Portugal](pt.md)|Contact|[security.txt](https://ibet.pt/.well-known/security.txt)|
+|**IBF Solutions**|🇦🇹 [Austria](at.md)|Policy|[Policy](https://www.ibf-solutions.com/security/cvd-policy)|
 |**IC Solutions**|🇵🇱 [Poland](pl.md)|Contact|[security.txt](https://icpen.pl/security.txt)|
 |**ICCOM**|🇮🇹 [Italy](it.md)|Contact|[security.txt](https://www.iccom.it/.well-known/security.txt)|
 |**iceCode**|🇷🇴 [Romania](ro.md)|Contact|[security.txt](https://icecode.ro/.well-known/security.txt)|
@@ -3262,6 +3265,7 @@ Every organization in this directory with a published way to report a security v
 |**Vsetín Hospital**|🇨🇿 [Czechia](cz.md)|Contact|[security.txt](https://nemocnice-vs.cz/.well-known/security.txt)|
 |**VSHN**|🇨🇭 [Switzerland](ch.md)|Contact|[Contact](https://kb.vshn.ch/kb/security_vulnerability_process.html)|
 |**VSware**|🇮🇪 [Ireland](ie.md)|Contact|[security.txt](https://vsware.ie/.well-known/security.txt)|
+|**Vue** / Vue Denmark|🇩🇰 [Denmark](dk.md)|Policy|[Policy](https://www.biografenvue.dk/security/)|
 |**Vy**|🇳🇴 [Norway](no.md)|Policy|[Policy](https://www.vy.no/en/conditions-and-privacy/vulnerability-disclosure-policy)|
 |**VZVZ**|🇳🇱 [Netherlands](nl.md)|Policy|[Policy](https://www.vzvz.nl/report-vulnerability)|
 

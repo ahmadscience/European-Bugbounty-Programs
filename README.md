@@ -31,7 +31,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**3286 named entries** in 55 countries · 3124 active · 399 bug bounties · 1374 disclosure policies · 1351 contact only · Last updated 2026-12-28
+**3290 named entries** in 55 countries · 3128 active · 400 bug bounties · 1377 disclosure policies · 1351 contact only · Last updated 2026-12-28
 
 ## Countries
 
@@ -42,7 +42,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇦🇱 [Albania](countries/al.md) | - | 6 | 9 | 15 |
 | 🇦🇩 [Andorra](countries/ad.md) | - | 2 | 8 | 10 |
 | 🇦🇲 [Armenia](countries/am.md) | - | 8 | 10 | 18 |
-| 🇦🇹 [Austria](countries/at.md) | 5 | 19 | 25 | 49 |
+| 🇦🇹 [Austria](countries/at.md) | 6 | 21 | 25 | 52 |
 | 🇦🇿 [Azerbaijan](countries/az.md) | 2 | 3 | 21 | 26 |
 | 🇧🇾 [Belarus](countries/by.md) | - | 3 | 36 | 39 |
 | 🇧🇪 [Belgium](countries/be.md) | 29 | 30 | 7 | 66 |
@@ -51,7 +51,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇭🇷 [Croatia](countries/hr.md) | 1 | 11 | 23 | 35 |
 | 🇨🇾 [Cyprus](countries/cy.md) | 8 | 13 | 4 | 25 |
 | 🇨🇿 [Czechia](countries/cz.md) | 10 | 41 | 111 | 162 |
-| 🇩🇰 [Denmark](countries/dk.md) | 2 | 21 | 20 | 43 |
+| 🇩🇰 [Denmark](countries/dk.md) | 2 | 22 | 20 | 44 |
 | 🇪🇪 [Estonia](countries/ee.md) | 8 | 27 | 52 | 87 |
 | 🇫🇴 [Faroe Islands](countries/fo.md) | - | 1 | 23 | 24 |
 | 🇫🇮 [Finland](countries/fi.md) | 10 | 58 | 78 | 146 |
@@ -97,11 +97,11 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇻🇦 Vatican City | - | - | - | - |
 | 🇪🇺 [European Union institutions](countries/eu.md) | - | 4 | - | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 4 | 14 |
-| **Total** | **399** | **1374** | **1351** | **3124** |
+| **Total** | **400** | **1377** | **1351** | **3128** |
 
 ## Public bug bounties with cash rewards
 
-346 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
+347 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -208,6 +208,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Delen Private Bank](https://www.delen.bank)|🇧🇪 [Belgium](countries/be.md)|[Intigriti](https://www.intigriti.com/programs/delenprivatebank/privatebankdelen/detail)|<span title="Money">💰</span>|-|
 |[Department of Digital Technologies of the Aktobe Region](https://www.gov.kz/memleket/entities/aktobe?lang=ru)|🇰🇿 [Kazakhstan](countries/kz.md)|[Tumar.One](https://tumar.one/programs/81)|<span title="Money">💰</span>|The Tumar.One programme pays about 900 KZT per point and covers darabala.kz and eaqtobe.kz.<br>Launched 2026|
 |[Deutsche Telekom](https://www.telekom.com)|🇩🇪 [Germany](countries/de.md)|[Policy](https://www.telekom.com/bug-bounty-program)<br>[security.txt](https://www.telekom.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|-|
+|[Deutsche Telekom](https://www.telekom.com) - [Magenta Telekom](https://www.magenta.at)|🇦🇹 [Austria](countries/at.md)|[Policy](https://www.magenta.at/unternehmen/rechtliches/datenschutz/bug-bounty-program)|<span title="Money">💰</span>|Magenta pays a finder's fee for flaws that work without user interaction and lead to a compromised system. Tool-only findings do not count. Reports go to bugbounty-AT@t-mobile.cz.<br>[Magenta imprint](https://www.magenta.at/impressum)|
 |[Deutsche Telekom](https://www.telekom.com) - [T-Mobile Czech Republic](https://www.t-mobile.cz)|🇨🇿 [Czechia](countries/cz.md)|[Policy](https://www.t-mobile.cz/bug-bounty)|<span title="Money">💰</span>|Covers www.t-mobile.cz and muj.t-mobile.cz. The security.txt has no Expires field.<br>[security.txt](https://t-mobile.cz/.well-known/security.txt)|
 |[DevAcrobats](https://devacrobats.com)|🇧🇬 [Bulgaria](countries/bg.md)|[Bugcrowd](https://bugcrowd.com/engagements/devacrobats-market)|<span title="Money">💰</span>|Atlassian Marketplace app vendor in Sofia. Rewards of up to 1,500 USD on the roster.<br>[Atlassian Marketplace vendor address](https://marketplace.atlassian.com/vendors/1215335)|
 |[Deview Studios](https://deview-studios.com)|🇧🇬 [Bulgaria](countries/bg.md)|[Bugcrowd](https://bugcrowd.com/engagements/deviewstudios-market)|<span title="Money">💰</span>|Atlassian Marketplace app vendor in Sofia. Rewards of up to 1,500 USD on the roster.<br>[Atlassian Marketplace vendor address](https://marketplace.atlassian.com/vendors/1223296)|

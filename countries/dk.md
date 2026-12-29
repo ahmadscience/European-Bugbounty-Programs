@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Denmark: 2 bug bounties, 21 disclosure policies and 20 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Denmark: 2 bug bounties, 22 disclosure policies and 20 security contacts, each with a link to its source.
 
-**48 named entries** · 43 active · 5 uncertain · 0 paused
+**49 named entries** · 44 active · 5 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (2) · [Disclosure policies](#disclosure-policies) (23) · [Contact only](#contact-only) (23) · [Hall of Fame](#hall-of-fame) (2)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (2) · [Disclosure policies](#disclosure-policies) (24) · [Contact only](#contact-only) (23) · [Hall of Fame](#hall-of-fame) (2)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -48,6 +48,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Teradyne](https://www.teradyne.com) - [Teradyne Robotics](https://www.universal-robots.com)|[Policy](https://www.universal-robots.com/articles/coordinated-disclosure/)|-|The policy covers Universal Robots and MiR products. It gives full attribution but no reward. Reports go to productsecurity@teradyne-robotics.com.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/TRO)|
 |[Tryg](https://tryg.com)|[Policy](https://tryg.com/en/responsible-disclosure/)|-|-|
 |[Umbraco](https://umbraco.com)|[Policy](https://umbraco.com/trust-center/security-and-umbraco/how-to-report-a-vulnerability-in-umbraco/)<br>[security.txt](https://umbraco.com/.well-known/security.txt)|-|Reports go to security@umbraco.com. The content management company is based in Odense.<br>[Umbraco contact page](https://umbraco.com/contact-us/)|
+|[Vue](https://www.myvue.com) - [Vue Denmark](https://www.biografenvue.dk)|[Policy](https://www.biografenvue.dk/security/)|-|The cinema chain runs no bug bounty but may give a nonfinancial reward, depending on risk.|
 |[LEGO](https://www.lego.com) <span title="Uncertain status">⚠️</span>|[Policy](https://www.lego.com/en-us/legal/notices-and-policies/responsible-disclosure-policy)|-|Policy found via search on lego.com, but the page blocked automated access in December 2026.|
 |[Ørsted](https://orsted.com) <span title="Uncertain status">⚠️</span>|[Policy](https://orsted.com/.well-known/vulnerability-disclosure-policy.html)|-|Policy found via search on orsted.com, but the page blocked automated access in December 2026.|
 

@@ -493,3 +493,40 @@
   source: https://www.hargassner.com/at-de/impressum
   source_name: Hargassner imprint
   comment: The contact file of the boiler maker in Weng gives product_security@hargassner.at. The Polish sites of Heiztechnik and Rakoczy use the same address.
+
+- name: Deutsche Telekom
+  url: https://www.telekom.com
+  unit: Magenta Telekom
+  unit_url: https://www.magenta.at
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.magenta.at/unternehmen/rechtliches/datenschutz/bug-bounty-program
+  rewards: [money]
+  source: https://www.magenta.at/impressum
+  source_name: Magenta imprint
+  comment: Magenta pays a finder's fee for flaws that work without user interaction and lead to a compromised system. Tool-only findings do not count. Reports go to bugbounty-AT@t-mobile.cz.
+
+- name: A-SIT
+  url: https://www.a-sit.at
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.a-sit.at/wp-content/uploads/2026/08/CVD_Policy_A-SIT-Verein_EN-2026-09.pdf
+  rewards: []
+  security_txt: https://www.a-sit.at/.well-known/security.txt
+  source: https://www.a-sit.at/impressum/
+  source_name: A-SIT imprint
+  comment: The secure information technology center in Vienna gives no rewards and may ignore low-effort reports. Reports go to vulnerability@a-sit.at.
+
+- name: IBF Solutions
+  url: https://www.ibf-solutions.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.ibf-solutions.com/security/cvd-policy
+  rewards: []
+  security_txt: https://www.ibf-solutions.com/.well-known/security.txt
+  source: https://www.ibf-solutions.com/impressum
+  source_name: IBF Solutions imprint
+  comment: The policy of the machine safety software maker in Vils covers its products and online services. It pays no rewards. Reports go to security@ibf-solutions.com.
