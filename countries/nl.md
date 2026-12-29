@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in the Netherlands: 30 bug bounties, 142 disclosure policies and 46 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in the Netherlands: 30 bug bounties, 142 disclosure policies and 49 security contacts, each with a link to its source.
 
-**230 named entries** · 218 active · 9 uncertain · 3 paused
+**233 named entries** · 221 active · 9 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (26) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (151) · [Contact only](#contact-only) (46) · [Hall of Fame](#hall-of-fame) (34)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (26) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (151) · [Contact only](#contact-only) (49) · [Hall of Fame](#hall-of-fame) (34)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -224,6 +224,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |Organization|Reporting|Notes and source|
 |---|---|---|
 |[Air Miles](https://www.airmiles.nl)|[security.txt](https://www.airmiles.nl/.well-known/security.txt)|The policy page named in security.txt did not render without JavaScript.|
+|[Arnold & Siedsma](https://www.arnold-siedsma.com)|[security.txt](https://www.arnold-siedsma.com/.well-known/security.txt)|The patent and trademark firm gives security@arnold-siedsma.nl.<br>[Arnold & Siedsma privacy statement](https://www.arnold-siedsma.com/privacy-statement/)|
 |[ASML](https://www.asml.com)|[security.txt](https://www.asml.com/.well-known/security.txt)|-|
 |[bol](https://www.bol.com)|[security.txt](https://bol.com/.well-known/security.txt)|The contact file gives rd@bol.com. The online shop is based in Utrecht.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/724500PI68UVLK7E3S11)|
 |[Canon](https://global.canon) - [Canon Europe](https://www.canon-europe.com)|[security.txt](https://www.canon.it/.well-known/security.txt)|The contact file on the group's local sites gives appsec@canon-europe.com, and product-security@canon-europe.com for products. The policy page blocks automated reading. The European head office is in Amstelveen.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/724500XYGKFSSGNW4611)|
@@ -247,6 +248,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Musicians Without Borders](https://www.musicianswithoutborders.org)|[security.txt](https://www.musicianswithoutborders.org/.well-known/security.txt)|The contact file gives security@musicianswithoutborders.org and expires on 2035-01-28. The foundation is based in Amsterdam and also serves the file for the Mitrovica Rock School.<br>[Musicians Without Borders contact page](https://www.musicianswithoutborders.org/contact/)|
 |[Nictiz](https://www.nictiz.nl)|[security.txt](https://www.nictiz.nl/.well-known/security.txt)|-|
 |[NLnet Foundation](https://nlnet.nl)|[security.txt](https://www.nlnet.nl/.well-known/security.txt)|-|
+|[Prijsvrij](https://www.prijsvrij.nl)|[security.txt](https://www.prijsvrij.nl/.well-known/security.txt)|The travel company gives security@prijsvrij.nl.|
 |[Qreate](https://qreate.gg)|[security.txt](https://qreate.gg/.well-known/security.txt)|The contact file gives security@qreate.gg and expires on 2027-11-10. An individual operator in the Netherlands runs the Discord bot.<br>[Qreate privacy policy](https://qreate.gg/legal/privacy)|
 |[RET](https://www.ret.nl)|[security.txt](https://www.ret.nl/.well-known/security.txt)|Rotterdam public transport operator.|
 |[Robeco](https://www.robeco.com)|[security.txt](https://robeco.com/.well-known/security.txt)|The asset manager is based in Rotterdam. Its contact file gives securitymngt@robeco.nl.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/IS8DZW1TZSQ8YPXVRC46)|
@@ -264,6 +266,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Van Ons](https://van-ons.nl)|[security.txt](https://van-ons.nl/.well-known/security.txt)|The contact file of the web agency in Amsterdam gives security@van-ons.nl.<br>[Van Ons contact page](https://van-ons.nl/contact/)|
 |[VanMoof](https://www.vanmoof.com)|[security.txt](https://vanmoof.com/.well-known/security.txt)|The contact file of the Dutch bicycle maker gives security@vanmoof.com. The policy page it links to returns an error.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/724500QSAA892GYJSK06)|
 |[VDL Groep](https://www.vdl.nl)|[security.txt](https://www.vdlgroep.com/.well-known/security.txt)|The contact file of the industrial group in Eindhoven gives securityreport@vdl.nl.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/724500I05YHL1O7NOV32)|
+|[Vebego](https://www.vebego.com)|[security.txt](https://www.vebego.com/.well-known/security.txt)|The cleaning and care services group in Voerendaal gives security.alerts@vebego.com.<br>[Vebego website](https://www.vebego.com)|
 |[Victron Energy](https://www.victronenergy.com)|[security.txt](https://www.victronenergy.com/.well-known/security.txt)|The contact file of the power equipment maker in Almere gives security-reports@victronenergy.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/724500VIGT4J7ESAXS27)|
 |[VodafoneZiggo](https://www.vodafoneziggo.nl)|[security.txt](https://www.vodafone.nl/.well-known/security.txt)|security.txt links to a reporting page that no longer shows a policy.|
 |[Wageningen University & Research](https://www.wur.nl)|[security.txt](https://www.wur.nl/.well-known/security.txt)|-|

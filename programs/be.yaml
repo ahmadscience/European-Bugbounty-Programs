@@ -1585,3 +1585,107 @@
   source: https://busibee.be/privacy
   source_name: Busibee privacy page
   comment: Evix BV in Ghent runs the company data service. The file gives security@busibee.be.
+
+- name: AZ Groeninge
+  url: https://www.azgroeninge.be
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.azgroeninge.be/nl/patient/responsible-disclosure
+  rewards: []
+  security_txt: https://www.azgroeninge.be/.well-known/security.txt
+  source: https://www.azgroeninge.be/nl/patient/responsible-disclosure
+  source_name: AZ Groeninge policy
+  comment: The hospital in Kortrijk takes reports at soc@azgroeninge.be.
+
+- name: Cu.be Solutions
+  url: https://cu.be
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://cu.be/.well-known/security-policy.txt
+  rewards: []
+  security_txt: https://cu.be/.well-known/security.txt
+  source: https://cu.be/contact
+  source_name: Cu.be contact page
+  comment: The web development and hosting company pays no rewards. Reports go to security-alert@cu.be.
+
+- name: iMio
+  url: https://www.imio.be
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.imio.be/.well-known/security.txt
+  source: https://www.imio.be/contact
+  source_name: iMio contact page
+  comment: The IT organization for Walloon local authorities gives security@imio.be.
+
+- name: Luminex
+  url: https://luminex.be
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://luminex.be/.well-known/security.txt
+  source: https://luminex.be/contact
+  source_name: Luminex contact page
+  comment: The maker of network equipment for lighting and events in Genk gives security@luminex.be.
+
+- name: NVISO
+  url: https://www.nviso.eu
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.nviso.eu/.well-known/security.txt
+  rewards: []
+  security_txt: https://www.nviso.eu/.well-known/security.txt
+  source: https://www.nviso.eu
+  source_name: NVISO website
+  comment: The Brussels security company puts its whole policy in the contact file. Reports go to security-officer@nviso.eu.
+
+- name: OpenDrone
+  url: https://opendrone.be
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://opendrone.be/security
+  rewards: []
+  security_txt: https://opendrone.be/.well-known/security.txt
+  source: https://opendrone.be/security
+  source_name: OpenDrone policy
+  comment: Incutec BV sells open source drone parts. The policy covers the firmware in its products. Reports go to security@opendrone.be.
+
+- name: Qity
+  url: https://www.qity.be
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.qity.be/trust-vulnerabilities.html
+  rewards: []
+  security_txt: https://qity.be/.well-known/security.txt
+  source: https://www.qity.be/trust-vulnerabilities.html
+  source_name: Qity vulnerability page
+  comment: Good-faith reports bring no legal action. There is no bug bounty. Reports go to security@qity.be.
+
+- name: Van Havermaet
+  url: https://www.vanhavermaet.be
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://vanhavermaet.be/.well-known/security.txt
+  source: https://www.vanhavermaet.be
+  source_name: Van Havermaet site footer, BE 0428.179.774
+  comment: The accountancy firm in Hasselt gives security@vanhavermaet.be.
+
+- name: EngiFlex
+  url: https://engiflex.be
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://engiflex.be/.well-known/security.txt
+  source: https://engiflex.be
+  source_name: EngiFlex site footer, BE 0792.584.030
+  comment: The engineering and IT staffing company gives security@engiflex.be.

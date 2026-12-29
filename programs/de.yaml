@@ -2943,3 +2943,14 @@
   source: https://www.wertgarantie.de/.well-known/security-policy.txt
   source_name: WERTGARANTIE policy
   comment: The device insurer publishes its program rules as a text file. Reports go to security@wertgarantie-group.com.
+
+- name: Loco-Soft
+  url: https://www.loco-soft.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.loco-soft.de/.well-known/security.txt
+  source: https://www.loco-soft.de/impressum
+  source_name: Loco-Soft imprint
+  comment: The car dealership software company in Lindlar gives security@loco-soft.de.

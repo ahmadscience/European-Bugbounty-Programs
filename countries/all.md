@@ -4,7 +4,7 @@
 
 Every organization in this directory with a published way to report a security vulnerability, in one searchable list.
 
-**3438 entries.** Press Ctrl+F or ⌘F and type a name. The country page has notes, sources and all reward details.
+**3463 entries.** Press Ctrl+F or ⌘F and type a name. The country page has notes, sources and all reward details.
 
 [0-9 and other](#0-9-and-other) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Y](#y) · [Z](#z)
 
@@ -229,6 +229,7 @@ Every organization in this directory with a published way to report a security v
 |**Armeta AI**|🇰🇿 [Kazakhstan](kz.md)|Policy|[Policy](https://armeta.ai/security/)|
 |**Arnes** / Register.si|🇸🇮 [Slovenia](si.md)|Policy|[Policy](https://www.register.si/en/responsible-disclosure-policy/)|
 |**Arnika kozmetika**|🇭🇷 [Croatia](hr.md)|Contact|[security.txt](https://arnika-kozmetika.hr/.well-known/security.txt)|
+|**Arnold & Siedsma**|🇳🇱 [Netherlands](nl.md)|Contact|[security.txt](https://www.arnold-siedsma.com/.well-known/security.txt)|
 |**Arnox**|🇺🇦 [Ukraine](ua.md)|Contact|[security.txt](https://arnox.com.ua/.well-known/security.txt)|
 |**Aroundhome**|🇩🇪 [Germany](de.md)|Contact|[security.txt](https://www.aroundhome.de/.well-known/security.txt)|
 |**Arrow Global Portugal**|🇵🇹 [Portugal](pt.md)|Policy|[Policy](https://www.arrowglobal.pt/seguranca-e-privacidade/)|
@@ -241,6 +242,7 @@ Every organization in this directory with a published way to report a security v
 |**Aruba**|🇮🇹 [Italy](it.md)|Contact|[security.txt](https://www.aruba.it/.well-known/security.txt)|
 |**Arveldaja** / Palgakalkulaator|🇪🇪 [Estonia](ee.md)|Policy|[Policy](https://www.palgakalkulaator.ee/turvalisus)|
 |**Arzan Cloud Qazaqstan** / Arzan Hub|🇰🇿 [Kazakhstan](kz.md)|Policy|[Policy](https://hub.arzan.cloud/ru/security)|
+|**Ärztekammer für Kärnten**|🇦🇹 [Austria](at.md)|Policy|[Policy](https://www.aekktn.at/security-policy/)|
 |**Asantis**|🇸🇮 [Slovenia](si.md)|Contact|[security.txt](https://asantis.si/.well-known/security.txt)|
 |**Asbestos.ie**|🇮🇪 [Ireland](ie.md)|Contact|[security.txt](https://asbestos.ie/.well-known/security.txt)|
 |**ASIANA** / Letuška.cz|🇨🇿 [Czechia](cz.md)|Contact|[security.txt](https://www.letuska.cz/.well-known/security.txt)|
@@ -308,6 +310,7 @@ Every organization in this directory with a published way to report a security v
 |**AxxonSoft**|🇮🇪 [Ireland](ie.md)|Policy|[Policy](https://www.axxonsoft.com/legal/axxonsoft-vulnerability-disclosure-policy)|
 |**Ayashi**|🇺🇦 [Ukraine](ua.md)|Contact|[security.txt](https://ayashi.com.ua/.well-known/security.txt)|
 |**Aydınlar Madencilik**|🇹🇷 [Türkiye](tr.md)|Policy|[Policy](https://www.aydinlarmadencilik.com.tr/bilgi-guvenligi/)|
+|**AZ Groeninge**|🇧🇪 [Belgium](be.md)|Policy|[Policy](https://www.azgroeninge.be/nl/patient/responsible-disclosure)|
 |**Azercosmos**|🇦🇿 [Azerbaijan](az.md)|Policy|[Policy](https://azercosmos.az/.well-known/security-policy.txt)|
 |**AZORG**|🇧🇪 [Belgium](be.md)|Contact|[security.txt](https://azorg.be/.well-known/security.txt)|
 |**Azərlotereya**|🇦🇿 [Azerbaijan](az.md)|Policy|[Policy](https://www.azerlotereya.com/mesuliyetli-aciqlama)|
@@ -329,6 +332,7 @@ Every organization in this directory with a published way to report a security v
 |**Banco de España**|🇪🇸 [Spain](es.md)|Policy|[Policy](https://www.bde.es/wbe/en/punto-informacion/contenidos/csirt/divulgacion-coordinada-de-vulnerabilidades-cvd.html)|
 |**Bane NOR** ⚠️|🇳🇴 [Norway](no.md)|Contact|[security.txt](https://www.banenor.no/.well-known/security.txt)|
 |**Bang & Olufsen**|🇩🇰 [Denmark](dk.md)|Contact|[security.txt](https://www.bang-olufsen.com/.well-known/security.txt)|
+|**bank99**|🇦🇹 [Austria](at.md)|Policy|[Policy](https://bank99.at/responsible-disclosure-policy)|
 |**Bankart**|🇸🇮 [Slovenia](si.md)|Policy|[Policy](https://www.bankart.si/responsible-disclosure/)|
 |**Bankdata**|🇩🇰 [Denmark](dk.md)|Contact|[security.txt](https://www.bankdata.dk/.well-known/security.txt)|
 |**Bankera**|🇲🇹 [Malta](mt.md)|Bug bounty 💰|[Policy](https://bankera.com/bug-bounty/)|
@@ -763,6 +767,7 @@ Every organization in this directory with a published way to report a security v
 |**CTI Systems**|🇱🇺 [Luxembourg](lu.md)|Policy|[Policy](https://www.ctisystems.com/documents/security/)|
 |**Ctrl Alt Grow**|🇭🇷 [Croatia](hr.md)|Policy|[Policy](https://ctrlaltgrow.hr/security)|
 |**CTS Eventim**|🇩🇪 [Germany](de.md)|Contact|[security.txt](https://eventim.de/.well-known/security.txt)|
+|**Cu.be Solutions**|🇧🇪 [Belgium](be.md)|Policy|[Policy](https://cu.be/.well-known/security-policy.txt)|
 |**Cultura**|🇫🇷 [France](fr.md)|Contact|[security.txt](https://www.cultura.com/.well-known/security.txt)|
 |**curl**|🇸🇪 [Sweden](se.md)|Policy|[HackerOne](https://hackerone.com/curl)|
 |**Custellence**|🇸🇪 [Sweden](se.md)|Policy|[Policy](https://www.custellence.com/responsible-disclosure-policy/)|
@@ -979,6 +984,7 @@ Every organization in this directory with a published way to report a security v
 |**Dust**|🇫🇷 [France](fr.md)|Policy|[HackerOne](https://hackerone.com/dust)|
 |**Dustin**|🇸🇪 [Sweden](se.md)|Contact|[security.txt](https://dustin.com/.well-known/security.txt)|
 |**Dynamate**|🇧🇪 [Belgium](be.md)|Policy|[Policy](https://www.dynamate.be/responsible-disclosure)|
+|**Dynell**|🇦🇹 [Austria](at.md)|Policy|[Policy](https://www.dynell.at/security/vulnerability-reporting)|
 
 ## E
 
@@ -1063,6 +1069,7 @@ Every organization in this directory with a published way to report a security v
 |**Enexis**|🇳🇱 [Netherlands](nl.md)|Policy|[Policy](https://www.enexis.nl/service-en-contact/beveiligingslek-melden)|
 |**enflow**|🇳🇱 [Netherlands](nl.md)|Contact|[security.txt](https://enflow.nl/.well-known/security.txt)|
 |**ENGIE**|🇫🇷 [France](fr.md)|Policy|[YesWeHack](https://vdp.engie.com/)|
+|**EngiFlex**|🇧🇪 [Belgium](be.md)|Contact|[security.txt](https://engiflex.be/.well-known/security.txt)|
 |**Enika**|🇵🇱 [Poland](pl.md)|Contact|[security.txt](https://www.enika.pl/.well-known/security.txt)|
 |**EnjoyGaming Ltd**|🇮🇲 [Isle of Man](im.md)|Policy|[Policy](https://enjoygaming.com/.well-known/security-policy.txt)|
 |**Enkl Sound**|🇩🇰 [Denmark](dk.md)|Policy|[Policy](https://enklsound.dk/pages/product-security)|
@@ -1172,6 +1179,7 @@ Every organization in this directory with a published way to report a security v
 |**FETH**|🇧🇦 [Bosnia and Herzegovina](ba.md)|Contact|[security.txt](https://feth.ba/.well-known/security.txt)|
 |**FG Forrest**|🇨🇿 [Czechia](cz.md)|Contact|[security.txt](https://www.fg.cz/.well-known/security.txt)|
 |**FHNW University of Applied Sciences and Arts Northwestern Switzerland**|🇨🇭 [Switzerland](ch.md)|Policy|[Policy](https://app.gobugfree.com/public/engagements/fhnw-org/fhnw-vdp)|
+|**FHV Vorarlberg University of Applied Sciences**|🇦🇹 [Austria](at.md)|Contact|[security.txt](https://www.fhv.at/security.txt)|
 |**Fiberix**|🇹🇷 [Türkiye](tr.md)|Contact|[security.txt](https://fiberix.com.tr/.well-known/security.txt)|
 |**FIDELA**|🇦🇹 [Austria](at.md)|Policy|[Policy](https://fidela.at/vulnerability-disclosure-policy/)|
 |**fidentity**|🇨🇭 [Switzerland](ch.md)|Bug bounty 💰|[Policy](https://app.gobugfree.com/public/engagements/fidentity-org/fidentity)|
@@ -1524,6 +1532,7 @@ Every organization in this directory with a published way to report a security v
 |**Imagination Technologies**|🇬🇧 [United Kingdom](gb.md)|Policy|[Policy](https://www.imaginationtech.com/product-security-policy/)|
 |**imc Test & Measurement**|🇩🇪 [Germany](de.md)|Policy|[Policy](https://www.imc-tm.com/about-imc/security-policy)|
 |**IMCD**|🇳🇱 [Netherlands](nl.md)|Policy|[Policy](https://www.imcdgroup.com/security-policy)|
+|**iMio**|🇧🇪 [Belgium](be.md)|Contact|[security.txt](https://www.imio.be/.well-known/security.txt)|
 |**Immobiliare Investment** / Immobiliare.md|🇲🇩 [Moldova](md.md)|Contact|[security.txt](https://immobiliare.md/.well-known/security.txt)|
 |**Imobox**|🇷🇴 [Romania](ro.md)|Policy|[Policy](https://imobox.ro/security-policy)|
 |**Impact Studio**|🇦🇱 [Albania](al.md)|Contact|[security.txt](https://impactstudio.al/.well-known/security.txt)|
@@ -1546,6 +1555,7 @@ Every organization in this directory with a published way to report a security v
 |**Infomaniak**|🇨🇭 [Switzerland](ch.md)|Bug bounty 💰|[YesWeHack](https://yeswehack.com/programs/infomaniak-bug-bounty-program)|
 |**Infomaniak**|🇨🇭 [Switzerland](ch.md)|Policy|[Policy](https://infomaniak.vulnerability-disclosure.com)|
 |**Information and Accounting Center**|🇰🇿 [Kazakhstan](kz.md)|Bug bounty 💰|[Tumar.One](https://tumar.one/programs/23)|
+|**INFOTECH**|🇦🇹 [Austria](at.md)|Contact|[security.txt](https://www.infotech.at/.well-known/security.txt)|
 |**Infover**|🇵🇱 [Poland](pl.md)|Contact|[security.txt](https://infover.pl/.well-known/security.txt)|
 |**Infrabel**|🇧🇪 [Belgium](be.md)|Policy|[Policy](https://infrabel.be/nl/CVDP)|
 |**Infront** / Oslo Market Solutions ⚠️|🇳🇴 [Norway](no.md)|Policy|[Historical Norwegian directory entry](https://github.com/ahmadscience/norwegian-bug-bounty-disclosure-programs/blob/56a9d1a3823fdef108152d9ee694808939f71669/programs.yaml#L376)|
@@ -1650,6 +1660,7 @@ Every organization in this directory with a published way to report a security v
 |**Jobandtalent**|🇪🇸 [Spain](es.md)|Policy|[Policy](https://www.jobandtalent.com/legal/vulnerability-disclosure-policy)|
 |**JOBO People Technologies** / JOBO|🇪🇸 [Spain](es.md)|Policy|[Policy](https://joboapp.es/security-policy)|
 |**Jobreg** ⚠️|🇳🇴 [Norway](no.md)|Policy|[Policy](https://www.jobreg.no/security.php?lang=en)|
+|**jobs.at**|🇦🇹 [Austria](at.md)|Contact|[security.txt](https://www.jobs.at/.well-known/security.txt)|
 |**Johannes Gutenberg University Mainz**|🇩🇪 [Germany](de.md)|Contact|[security.txt](https://www.uni-mainz.de/.well-known/security.txt)|
 |**John Lewis Partnership**|🇬🇧 [United Kingdom](gb.md)|Policy|[Policy](https://hackerone.com/john_lewis)|
 |**Johnson Controls**|🇮🇪 [Ireland](ie.md)|Policy|[Policy](https://www.johnsoncontrols.com/trust-center/cybersecurity/response)|
@@ -1696,6 +1707,7 @@ Every organization in this directory with a published way to report a security v
 |**KarlovoTech** / Actio|🇧🇬 [Bulgaria](bg.md)|Policy|[Policy](https://actio.bg/security)|
 |**Karlovy Vary Region**|🇨🇿 [Czechia](cz.md)|Contact|[security.txt](https://www.kr-karlovarsky.cz/.well-known/security.txt)|
 |**Karlsruhe Institute of Technology**|🇩🇪 [Germany](de.md)|Contact|[security.txt](https://www.kit.edu/.well-known/security.txt)|
+|**karriere.at**|🇦🇹 [Austria](at.md)|Contact|[security.txt](https://www.karriere.at/.well-known/security.txt)|
 |**Kartverket**|🇳🇴 [Norway](no.md)|Policy|[Policy](https://vdp.kartverket.no/responsible-disclosure-policy.txt)|
 |**Karu Kombucha**|🇪🇪 [Estonia](ee.md)|Policy|[Policy](https://www.karukombucha.ee/en/security)|
 |**KASA FIK**|🇨🇿 [Czechia](cz.md)|Contact|[security.txt](https://www.kasafik.cz/.well-known/security.txt)|
@@ -1880,6 +1892,7 @@ Every organization in this directory with a published way to report a security v
 |**Livesport**|🇨🇿 [Czechia](cz.md)|Bug bounty 💰|[Policy](https://bugbounty.livesport.eu/)|
 |**Livraria Espaço**|🇵🇹 [Portugal](pt.md)|Contact|[security.txt](https://lpespaco.pt/.well-known/security.txt)|
 |**Lloyd's of London**|🇬🇧 [United Kingdom](gb.md)|Contact|[security.txt](https://www.lloyds.com/.well-known/security.txt)|
+|**Loco-Soft**|🇩🇪 [Germany](de.md)|Contact|[security.txt](https://www.loco-soft.de/.well-known/security.txt)|
 |**LOG Group**|🇽🇰 [Kosovo](xk.md)|Contact|[security.txt](https://log-ks.com/.well-known/security.txt)|
 |**Logarithmic**|🇷🇴 [Romania](ro.md)|Contact|[security.txt](https://www.logarithmic.com/.well-known/security.txt)|
 |**Logic4**|🇳🇱 [Netherlands](nl.md)|Contact|[security.txt](https://logic4.nl/.well-known/security.txt)|
@@ -1898,6 +1911,7 @@ Every organization in this directory with a published way to report a security v
 |**Lufthansa Group** / Brussels Airlines|🇧🇪 [Belgium](be.md)|Contact|[security.txt](https://www.brusselsairlines.com/.well-known/security.txt)|
 |**LUMC**|🇳🇱 [Netherlands](nl.md)|Policy|[Policy](https://www.lumc.nl/coordinated-vulnerability-disclosure-cvd/)|
 |**Lumel**|🇵🇱 [Poland](pl.md)|Policy|[Policy](https://cra.lumel.com.pl/)|
+|**Luminex**|🇧🇪 [Belgium](be.md)|Contact|[security.txt](https://luminex.be/.well-known/security.txt)|
 |**Luminor**|🇪🇪 [Estonia](ee.md)|Policy|[HackerOne](https://hackerone.com/luminor)|
 |**Lunar**|🇩🇰 [Denmark](dk.md)|Policy|[Policy](https://www.lunar.app/.well-known/vulnerability-disclosure-policy.txt)|
 |**Lund University**|🇸🇪 [Sweden](se.md)|Contact|[security.txt](https://www.lu.se/.well-known/security.txt)|
@@ -2212,6 +2226,7 @@ Every organization in this directory with a published way to report a security v
 |**NLnet Foundation**|🇳🇱 [Netherlands](nl.md)|Contact|[security.txt](https://www.nlnet.nl/.well-known/security.txt)|
 |**NLnet Labs**|🇳🇱 [Netherlands](nl.md)|Policy|[Policy](https://www.nlnetlabs.nl/security-report/)|
 |**NN Group**|🇳🇱 [Netherlands](nl.md)|Policy|[Policy](https://www.nn-group.com/ethical-hacking-nn-groups-responsible-disclosure-policy.htm)|
+|**NÖ Landesgesundheitsagentur**|🇦🇹 [Austria](at.md)|Contact|[security.txt](https://www.noe-lga.at/.well-known/security.txt)|
 |**NOD Baltic**|🇱🇹 [Lithuania](lt.md)|Bug bounty 💰|[Policy](https://nodbaltic.com/bug-bounty-bug-bounty-programa/)|
 |**NodePoint**|🇧🇬 [Bulgaria](bg.md)|Contact|[security.txt](https://nodepoint.bg/.well-known/security.txt)|
 |**Nokia**|🇫🇮 [Finland](fi.md)|Policy|[Policy](https://www.nokia.com/we-are-nokia/security/products/cvd/)|
@@ -2255,6 +2270,7 @@ Every organization in this directory with a published way to report a security v
 |**NUR.KZ**|🇰🇿 [Kazakhstan](kz.md)|Contact|[security.txt](https://www.nur.kz/.well-known/security.txt)|
 |**Nutrio**|🇬🇪 [Georgia](ge.md)|Contact|[security.txt](https://nutrio.ge/.well-known/security.txt)|
 |**Nux**|🇨🇿 [Czechia](cz.md)|Policy|[Policy](https://www.nux.cz/csirt/)|
+|**NVISO**|🇧🇪 [Belgium](be.md)|Policy|[Policy](https://www.nviso.eu/.well-known/security.txt)|
 |**NWB Bank**|🇳🇱 [Netherlands](nl.md)|Policy|[Policy](https://www.nwbbank.com/en/responsible-disclosure)|
 |**NXP**|🇳🇱 [Netherlands](nl.md)|Policy|[Policy](https://www.nxp.com/support/support/product-security-vulnerability:PSIRT)|
 |**Nykredit**|🇩🇰 [Denmark](dk.md)|Contact|[security.txt](https://www.nykredit.dk/.well-known/security.txt)|
@@ -2310,6 +2326,7 @@ Every organization in this directory with a published way to report a security v
 |**Open Fiber**|🇮🇹 [Italy](it.md)|Policy|[Policy](https://openfiber.it/chi-siamo/protezione-diritto-dautore-e-responsible-disclosure/)|
 |**Open QCore**|🇦🇱 [Albania](al.md)|Policy|[Policy](https://www.openqcore.com/sq/company/security)|
 |**Open-Xchange**|🇩🇪 [Germany](de.md)|Policy|[Policy](https://vdp.open-xchange.com/)|
+|**OpenDrone**|🇧🇪 [Belgium](be.md)|Policy|[Policy](https://opendrone.be/security)|
 |**Opengea** / Intergrid|🇪🇸 [Spain](es.md)|Policy|[Policy](https://www.intergrid.cat/ca/security)|
 |**Opensolr**|🇷🇴 [Romania](ro.md)|Contact|[security.txt](https://opensolr.com/.well-known/security.txt)|
 |**Opera Software**|🇳🇴 [Norway](no.md)|Bug bounty 💰|[Bugcrowd](https://bugcrowd.com/opera)|
@@ -2460,6 +2477,7 @@ Every organization in this directory with a published way to report a security v
 |**PostNL** ⚠️|🇳🇱 [Netherlands](nl.md)|Policy|[Zerocopter](https://www.postnl.nl/en/responsible-disclosure/)|
 |**PostNord**|🇳🇴 [Norway](no.md)|Policy|[YesWeHack](https://vdp.postnord.com/)|
 |**PostNord Strålfors**|🇸🇪 [Sweden](se.md)|Contact|[security.txt](https://www.stralfors.com/security.txt)|
+|**PÖTTINGER**|🇦🇹 [Austria](at.md)|Contact|[security.txt](https://www.poettinger.at/.well-known/security.txt)|
 |**PQR**|🇳🇱 [Netherlands](nl.md)|Policy|[Policy](https://pqr.com/en/vulnerability-disclosure/)|
 |**Practic**|🇸🇮 [Slovenia](si.md)|Contact|[security.txt](https://practic.si/.well-known/security.txt)|
 |**Pragmatic Security**|🇮🇪 [Ireland](ie.md)|Contact|[security.txt](https://pragmaticsecurity.ie/.well-known/security.txt)|
@@ -2469,6 +2487,7 @@ Every organization in this directory with a published way to report a security v
 |**Presentor**|🇫🇮 [Finland](fi.md)|Policy|[Policy](https://presentor.fi/security-policy/)|
 |**Pretera**|🇧🇪 [Belgium](be.md)|Policy|[Policy](https://www.pretera.com/vulnerability-disclosure/)|
 |**pretix**|🇩🇪 [Germany](de.md)|Policy|[Policy](https://docs.pretix.eu/trust/security/disclosure/)|
+|**Prijsvrij**|🇳🇱 [Netherlands](nl.md)|Contact|[security.txt](https://www.prijsvrij.nl/.well-known/security.txt)|
 |**Prima**|🇮🇹 [Italy](it.md)|Policy|[Policy](https://www.helloprima.com/security)|
 |**Primăria Municipiului București**|🇷🇴 [Romania](ro.md)|Policy|[Policy](https://www.pmb.ro/interes-public/menu-page/cvd)|
 |**PrimeAutoSolution** / LaoCar|🇧🇾 [Belarus](by.md)|Contact|[security.txt](https://laocar.by/.well-known/security.txt)|
@@ -2519,6 +2538,7 @@ Every organization in this directory with a published way to report a security v
 |**Qarabug**|🇦🇿 [Azerbaijan](az.md)|Bug bounty 💰|[Policy](https://qarabug.az/en/legal/security-policy)|
 |**QBICO**|🇵🇱 [Poland](pl.md)|Contact|[security.txt](https://qbico.pl/.well-known/security.txt)|
 |**QinetiQ**|🇬🇧 [United Kingdom](gb.md)|Policy|[HackerOne](https://hackerone.com/qinetiq)|
+|**Qity**|🇧🇪 [Belgium](be.md)|Policy|[Policy](https://www.qity.be/trust-vulnerabilities.html)|
 |**Qonto**|🇫🇷 [France](fr.md)|Contact|[security.txt](https://qonto.com/.well-known/security.txt)|
 |**Qreate**|🇳🇱 [Netherlands](nl.md)|Contact|[security.txt](https://qreate.gg/.well-known/security.txt)|
 |**Qt Group**|🇫🇮 [Finland](fi.md)|Policy|[Policy](https://www.qt.io/terms-conditions/coordinated-vulnerability-disclosure-policy-2026-09)|
@@ -3096,6 +3116,7 @@ Every organization in this directory with a published way to report a security v
 |**thinkio** / Fakturix|🇸🇰 [Slovakia](sk.md)|Contact|[security.txt](https://fakturix.sk/.well-known/security.txt)|
 |**Thomann**|🇩🇪 [Germany](de.md)|Contact|[security.txt](https://www.thomann.de/security.txt)|
 |**Thomas Group**|🇩🇪 [Germany](de.md)|Contact|[security.txt](https://www.thomas-gruppe.de/.well-known/security.txt)|
+|**Thomas Schwarz Informatik**|🇦🇹 [Austria](at.md)|Policy|[Policy](https://schwarz-informatik.at/security-policy.html)|
 |**Threema**|🇨🇭 [Switzerland](ch.md)|Bug bounty 💰|[Policy](https://app.gobugfree.com/public/engagements/threema-org/threema)|
 |**Threema**|🇨🇭 [Switzerland](ch.md)|Policy|[Policy](https://app.gobugfree.com/public/engagements/threema-org/threema-vdp-kmszpichxhd9)|
 |**Thril**|🇫🇮 [Finland](fi.md)|Policy|[Policy](https://thril.fi/security-policy.txt)|
@@ -3264,6 +3285,7 @@ Every organization in this directory with a published way to report a security v
 |**Unlock Security**|🇮🇹 [Italy](it.md)|Policy|[Policy](https://www.unlock-security.it/en/vulnerability-disclosure-policy/)|
 |**UNLOQ**|🇬🇧 [United Kingdom](gb.md)|Policy|[Policy](https://unloq.io/security)|
 |**UNOPS** ⚠️|🌐 [International organisations](int.md)|Contact|[security.txt](https://unops.org/.well-known/security.txt)|
+|**Unwired Networks**|🇦🇹 [Austria](at.md)|Policy|[Policy](https://unwirednetworks.com/en/report-a-vulnerability/)|
 |**Up Česká republika** / Aktivní město|🇨🇿 [Czechia](cz.md)|Contact|[security.txt](https://aktivnimesto.cz/.well-known/security.txt)|
 |**UpCloud**|🇫🇮 [Finland](fi.md)|Private bounty 💰|[Intigriti](https://www.intigriti.com/programs/upcloud/upcloud/detail)|
 |**Upsell**|🇮🇸 [Iceland](is.md)|Policy|[Policy](https://security.upsell.is/)|
@@ -3292,6 +3314,7 @@ Every organization in this directory with a published way to report a security v
 |**Valio**|🇫🇮 [Finland](fi.md)|Contact|[security.txt](https://valio.fi/.well-known/security.txt)|
 |**Valmet**|🇫🇮 [Finland](fi.md)|Policy|[Policy](https://www.valmet.com/company/innovation/advisories/)|
 |**Valu Digital**|🇫🇮 [Finland](fi.md)|Contact|[security.txt](https://valu.fi/.well-known/security.txt)|
+|**Van Havermaet**|🇧🇪 [Belgium](be.md)|Contact|[security.txt](https://vanhavermaet.be/.well-known/security.txt)|
 |**Van Lanschot Kempen**|🇳🇱 [Netherlands](nl.md)|Policy|[Policy](https://www.vanlanschotkempen.com/en-nl/security/responsible-disclosure-policy)|
 |**Van Ons**|🇳🇱 [Netherlands](nl.md)|Contact|[security.txt](https://van-ons.nl/.well-known/security.txt)|
 |**Vanbreda**|🇧🇪 [Belgium](be.md)|Bug bounty 💰|[Policy](https://www.vanbreda.be/en/legal/vulnerability-report)|
@@ -3305,6 +3328,7 @@ Every organization in this directory with a published way to report a security v
 |**Vchasno**|🇺🇦 [Ukraine](ua.md)|Contact|[security.txt](https://vchasno.ua/.well-known/security.txt)|
 |**VDAB**|🇧🇪 [Belgium](be.md)|Policy|[Policy](https://www.vdab.be/responsible-disclosure)|
 |**VDL Groep**|🇳🇱 [Netherlands](nl.md)|Contact|[security.txt](https://www.vdlgroep.com/.well-known/security.txt)|
+|**Vebego**|🇳🇱 [Netherlands](nl.md)|Contact|[security.txt](https://www.vebego.com/.well-known/security.txt)|
 |**Veðurstova Føroya**|🇫🇴 [Faroe Islands](fo.md)|Contact|[security.txt](https://www.vedur.fo/.well-known/security.txt)|
 |**Veebimets**|🇪🇪 [Estonia](ee.md)|Contact|[security.txt](https://veebimets.ee/.well-known/security.txt)|
 |**Veepee**|🇫🇷 [France](fr.md)|Policy|[Policy](https://app.yogosha.com/cvd/veepee/2n0EdN0bx3TyqXwcxWJr40)|
@@ -3471,6 +3495,7 @@ Every organization in this directory with a published way to report a security v
 |**Wien Energie**|🇦🇹 [Austria](at.md)|Contact|[security.txt](https://www.wienenergie.at/.well-known/security.txt)|
 |**Wiener Stadtwerke**|🇦🇹 [Austria](at.md)|Contact|[security.txt](https://www.wienerstadtwerke.at/.well-known/security.txt)|
 |**wierk**|🇱🇺 [Luxembourg](lu.md)|Policy|[Policy](https://wierk.lu/security)|
+|**wiiw**|🇦🇹 [Austria](at.md)|Contact|[security.txt](https://wiiw.ac.at/.well-known/security.txt)|
 |**Wikimedia Czech Republic**|🇨🇿 [Czechia](cz.md)|Contact|[security.txt](https://www.wikimedia.cz/.well-known/security.txt)|
 |**Wildberries**|🇷🇺 [Russia](ru.md)|Bug bounty 💰|[Standoff 365](https://bugbounty.standoff365.com/en-US/programs/wildberries)|
 |**WILKA**|🇩🇪 [Germany](de.md)|Policy|[Policy](https://www.wilka.de/security)|

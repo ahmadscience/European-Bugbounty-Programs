@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Germany: 39 bug bounties, 113 disclosure policies and 112 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Germany: 39 bug bounties, 113 disclosure policies and 113 security contacts, each with a link to its source.
 
-**270 named entries** · 264 active · 3 uncertain · 3 paused
+**271 named entries** · 265 active · 3 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (35) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (115) · [Contact only](#contact-only) (113) · [Hall of Fame](#hall-of-fame) (21)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (35) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (115) · [Contact only](#contact-only) (114) · [Hall of Fame](#hall-of-fame) (21)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -261,6 +261,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Knowunity](https://knowunity.com)|[security.txt](https://knowunity.com/.well-known/security.txt)|The contact file of the learning app in Berlin gives security@knowunity.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/5299005AF3WDY0XLPT37)|
 |[Lamano](https://www.lamapoll.de) - [LamaPoll](https://www.lamapoll.de)|[security.txt](https://www.lamapoll.es/.well-known/security.txt)|The contact file of the Berlin survey tool LamaPoll gives security@lamapoll.de. The file expires on 2027-01-01.<br>[LamaPoll imprint](https://www.lamapoll.de/Support/Impressum)|
 |[Lidl](https://www.lidl.com)|[security.txt](https://www.lidl.com/security.txt)|The contact file of the supermarket chain in Neckarsulm gives bugbounty@lidl.com. No public program page was found.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900EW0ZH7KAZ11H71)|
+|[Loco-Soft](https://www.loco-soft.de)|[security.txt](https://www.loco-soft.de/.well-known/security.txt)|The car dealership software company in Lindlar gives security@loco-soft.de.<br>[Loco-Soft imprint](https://www.loco-soft.de/impressum)|
 |[Lufthansa Group](https://www.lufthansagroup.com)|[security.txt](https://www.lufthansa.com/.well-known/security.txt)|The contact file gives cert@dlh.de for the Lufthansa Group.|
 |[m3connect](https://m3connect.de)|[security.txt](https://m3connect.de/.well-known/security.txt)|The contact file of the network provider in Aachen gives security@m3connect.de.<br>[m3connect imprint](https://www.m3connect.de/imprint/)|
 |[Mensch und Maschine](https://www.mum.de)|[security.txt](https://www.mum.de/.well-known/security.txt)|The engineering software company gives psirt@mum.de for its products and compliance@mum.de for everything else.<br>[Mensch und Maschine website](https://www.mum.de)|

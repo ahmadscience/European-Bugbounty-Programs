@@ -2351,3 +2351,36 @@
   source: https://www.berenschot.nl/contact/cvd-melding
   source_name: Berenschot disclosure page
   comment: The consultancy promises a reward for each unknown problem, depending on severity and report quality. It names no amounts.
+
+- name: Vebego
+  url: https://www.vebego.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.vebego.com/.well-known/security.txt
+  source: https://www.vebego.com
+  source_name: Vebego website
+  comment: The cleaning and care services group in Voerendaal gives security.alerts@vebego.com.
+
+- name: Arnold & Siedsma
+  url: https://www.arnold-siedsma.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.arnold-siedsma.com/.well-known/security.txt
+  source: https://www.arnold-siedsma.com/privacy-statement/
+  source_name: Arnold & Siedsma privacy statement
+  comment: The patent and trademark firm gives security@arnold-siedsma.nl.
+
+- name: Prijsvrij
+  url: https://www.prijsvrij.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.prijsvrij.nl/.well-known/security.txt
+  source: https://www.prijsvrij.nl/.well-known/security.txt
+  source_name: Prijsvrij contact file
+  comment: The travel company gives security@prijsvrij.nl.
