@@ -1594,3 +1594,205 @@
   source: https://www.beijerelectronics.com/en/Support/Security___advisories
   source_name: Beijer Electronics advisories page
   comment: The maker of industrial operator panels in Malmö takes product reports at cs@beijerelectronics.com.
+
+- name: CANEA
+  url: https://www.canea.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.canea.se/.well-known/security.txt
+  source: https://www.canea.se
+  source_name: CANEA site footer
+  comment: The management system software company in Gothenburg has a dedicated vulnerability mailbox in its contact file.
+
+- name: Sajn
+  url: https://www.sajn.se
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.sajn.se/trust
+  rewards: []
+  security_txt: https://sajn.se/.well-known/security.txt
+  source: https://www.sajn.se/trust
+  source_name: Sajn trust page
+  comment: RIBBAN AB runs the e-signature service. Reports go to security@sajn.se.
+
+- name: Arbetsförmedlingen
+  url: https://arbetsformedlingen.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://arbetsformedlingen.se/download/18.28feed2519e47aff4a520d6/1797349195980/security.txt
+  source: https://arbetsformedlingen.se/download/18.28feed2519e47aff4a520d6/1797349195980/security.txt
+  source_name: Arbetsförmedlingen contact file
+  comment: The Swedish Public Employment Service gives security@arbetsformedlingen.se.
+
+- name: Bravomedia
+  url: https://bravomedia.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.bravomedia.se/.well-known/security.txt
+  source: https://bravomedia.se
+  source_name: Bravomedia website
+  comment: The web agency gives security@bravomedia.se.
+
+- name: Edith Care
+  url: https://edithcare.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.edithcare.se/.well-known/security.txt
+  source: https://edithcare.se
+  source_name: Edith Care site footer
+  comment: The Stockholm care software company gives security@edithcare.se.
+
+- name: Evoma
+  url: https://evoma.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://evoma.se/.well-known/security.txt
+  source: https://evoma.se
+  source_name: Evoma website
+  comment: The company in Skövde gives security@evoma.se.
+
+- name: Expisoft
+  url: https://www.expisoft.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://expisoft.se/.well-known/security.txt
+  source: https://expisoft.se/.well-known/security.txt
+  source_name: Expisoft contact file
+  comment: The issuer of organization certificates gives security@expisoft.se.
+
+- name: Göteborg Energi
+  url: https://www.goteborgenergi.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.goteborgenergi.se/.well-known/security.txt
+  source: https://www.goteborgenergi.se/.well-known/security.txt
+  source_name: Göteborg Energi contact file
+  comment: The energy company owned by the city of Gothenburg gives security@goteborgenergi.se.
+
+- name: Karlshamn
+  url: https://www.karlshamn.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.karlshamn.se/.well-known/security.txt
+  source: https://www.karlshamn.se/.well-known/security.txt
+  source_name: Karlshamn contact file
+  comment: The municipality gives security@karlshamn.se.
+
+- name: Kepler Cloud
+  url: https://keplercloud.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://keplercloud.se/.well-known/security.txt
+  source: https://keplercloud.se/integritetspolicy/
+  source_name: Kepler Cloud privacy policy, org. no. 556858-3131
+  comment: Kepler Technologies AB runs the service. The file gives security@keplercloud.se.
+
+- name: Svenska Ledargruppen
+  url: https://www.ledargruppen.se
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.ledargruppen.se/sakerhet/sarbarhetsrapportering/
+  rewards: []
+  security_txt: https://ledargruppen.se/.well-known/security.txt
+  source: https://www.ledargruppen.se/sakerhet/sarbarhetsrapportering/
+  source_name: Svenska Ledargruppen reporting page
+  comment: The company makes the HELP24 work environment system. Reports go to security@ledargruppen.se.
+
+- name: Mälarenergi
+  url: https://www.malarenergi.se
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.malarenergi.se/om-webbplatsen/digital-security/
+  rewards: []
+  security_txt: https://www.malarenergi.se/.well-known/security.txt
+  source: https://www.malarenergi.se/om-webbplatsen/digital-security/
+  source_name: Mälarenergi reporting page
+  comment: The energy company in Västerås takes reports on its systems and services at security@malarenergi.se.
+
+- name: Nobox
+  url: https://nobox.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://nobox.se/.well-known/security.txt
+  source: https://nobox.se
+  source_name: Nobox site footer
+  comment: Noboxsolutions AB in Karlstad gives security@nobox.se.
+
+- name: Omegapoint
+  url: https://www.omegapoint.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.omegapoint.se/.well-known/security.txt
+  source: https://www.omegapoint.se
+  source_name: Omegapoint website
+  comment: The security and IT consultancy gives security@omegapoint.se.
+
+- name: Region Kalmar län
+  url: https://regionkalmar.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://regionkalmar.se/wallpaper/security.txt
+  source: https://regionkalmar.se/wallpaper/security.txt
+  source_name: Region Kalmar contact file
+  comment: The regional authority runs public health care and gives security@regionkalmar.se.
+
+- name: Institutet för Solenergikvalitet
+  url: https://solenergikvalitet.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.solenergikvalitet.se/.well-known/security.txt
+  source: https://solenergikvalitet.se
+  source_name: IFSEK site footer, org. no. 559270-1949
+  comment: The solar inspection institute gives security@solenergikvalitet.se.
+
+- name: Team8
+  url: https://www.team8.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://team8.se/.well-known/security.txt
+  source: https://www.team8.se
+  source_name: Team8 site footer
+  comment: Team Mate Communication AB gives security@team8.se.
+
+- name: Techquity
+  url: https://techquity.se
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://techquity.se/responsible-disclosure-policy/
+  rewards: []
+  security_txt: https://techquity.se/.well-known/security.txt
+  source: https://techquity.se/responsible-disclosure-policy/
+  source_name: Techquity policy
+  comment: The fund software company takes reports at security@techquity.se.

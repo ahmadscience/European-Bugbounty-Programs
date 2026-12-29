@@ -3108,3 +3108,240 @@
   source: https://www.scmc.ch/privacy
   source_name: SCMC privacy statement
   comment: SCMC Swiss Cybersecurity Management Center GmbH gives security@scmc.ch.
+
+- name: aarReha Schinznach
+  url: https://www.aarreha.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://aarreha.ch/.well-known/security.txt
+  source: https://www.aarreha.ch/
+  source_name: aarReha website
+  comment: The rehabilitation clinic asks for vulnerability reports at security@aarreha.ch.
+
+- name: DQ Solutions
+  url: https://www.dq-solutions.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://dq-solutions.ch/.well-known/security.txt
+  source: https://dq-solutions.ch/.well-known/security.txt
+  source_name: DQ Solutions contact file
+  comment: The Apple reseller gives security@dq-solutions.ch.
+
+- name: PrevCheck
+  url: https://prevcheck.ch
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://prevcheck.ch/cyber-security
+  rewards: []
+  security_txt: https://prevcheck.ch/.well-known/security.txt
+  source: https://prevcheck.ch/cyber-security
+  source_name: PrevCheck policy
+  comment: The company publishes coordinated disclosure rules. Reports go to office@prevcheck.ch.
+
+- name: Rappident
+  url: https://www.rappident.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://rappident.ch/.well-known/security.txt
+  source: https://www.rappident.ch/
+  source_name: Rappident website
+  comment: The dental practice in Rapperswil gives security@rappident.ch.
+
+- name: Canton of Schwyz
+  url: https://www.sz.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.sz.ch/.well-known/security.txt
+  source: https://www.sz.ch/.well-known/security.txt
+  source_name: Canton of Schwyz contact file
+  comment: The canton asks for vulnerability reports at incidents.afi@sz.ch.
+
+- name: Swiss Post
+  url: https://www.post.ch
+  unit: Swiss Post Cybersecurity
+  unit_url: https://www.swisspost-cybersecurity.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://swisspost-cybersecurity.ch/.well-known/security.txt
+  source: https://swisspost-cybersecurity.ch/.well-known/security.txt
+  source_name: Swiss Post Cybersecurity contact file
+  comment: The security company of Swiss Post gives csirt@swisspost-cybersecurity.ch.
+
+- name: ALPEIN Software
+  url: https://alpeinsoft.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://alpeinsoft.ch/.well-known/security.txt
+  source: https://alpeinsoft.ch
+  source_name: ALPEIN Software website
+  comment: ALPEIN Software SWISS AG gives security@alpeinsoft.ch.
+
+- name: Anorac Studio
+  url: https://www.anoracstudio.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://anoracstudio.ch/.well-known/security.txt
+  source: https://www.anoracstudio.ch
+  source_name: Anorac Studio site footer
+  comment: The web agency in Fribourg gives security@anoracstudio.ch.
+
+- name: baseVISION
+  url: https://www.basevision.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://basevision.ch/.well-known/security.txt
+  source: https://basevision.ch/.well-known/security.txt
+  source_name: baseVISION contact file
+  comment: The IT security company gives security@basevision.ch.
+
+- name: Canton of Fribourg
+  url: https://www.fr.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.fr.ch/.well-known/security.txt
+  source: https://www.fr.ch/.well-known/security.txt
+  source_name: Canton of Fribourg contact file
+  comment: The canton gives security@fr.ch.
+
+- name: Gaznat
+  url: https://www.gaznat.ch
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.gaznat.ch/.well-known/policy.txt
+  rewards: []
+  security_txt: https://gaznat.ch/.well-known/security.txt
+  source: https://www.gaznat.ch/.well-known/policy.txt
+  source_name: Gaznat policy
+  comment: The gas supplier of western Switzerland takes reports at security@gaznat.ch.
+
+- name: Goldinger IT
+  url: https://goldingerit.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.goldingerit.ch/.well-known/security.txt
+  source: https://goldingerit.ch
+  source_name: Goldinger IT website
+  comment: The IT services company gives security@goldingerit.ch.
+
+- name: Von Graffenried
+  url: https://www.graffenried-bank.ch
+  unit: Privatbank Von Graffenried
+  unit_url: https://www.graffenried-bank.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.graffenried-bank.ch/.well-known/security.txt
+  source: https://www.graffenried-bank.ch
+  source_name: Von Graffenried bank website
+  comment: The private bank of the Bern group gives esecurity@graffenried-bank.ch.
+
+- name: Kantonsspital Aarau
+  url: https://www.ksa.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.ksa.ch/.well-known/security.txt
+  source: https://www.ksa.ch/.well-known/security.txt
+  source_name: Kantonsspital Aarau contact file
+  comment: The hospital has an address for vulnerability reports and bug bounty, ksa@soc.khost.ch. It publishes no bounty terms that we found.
+
+- name: Management Digital Data
+  url: https://www.mdd.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.mdd.ch/hubfs/.well-known/security.txt
+  source: https://www.mdd.ch
+  source_name: MDD website
+  comment: The reporting software company gives incidents@mdd.ch.
+
+- name: promatrix
+  url: https://promatrix.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://promatrix.ch/.well-known/security.txt
+  source: https://promatrix.ch
+  source_name: promatrix website
+  comment: The IT services company gives security@promatrix.ch.
+
+- name: ti&m
+  url: https://www.ti8m.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.ti8m.com/.well-known/security.txt
+  source: https://www.ti8m.com
+  source_name: ti&m website
+  comment: The software company gives security@ti8m.ch.
+
+- name: Tier im Fokus
+  url: https://tierimfokus.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://tierimfokus.ch/.well-known/security.txt
+  source: https://tierimfokus.ch
+  source_name: Tier im Fokus website
+  comment: The animal rights association in Bern gives security@tierimfokus.ch.
+
+- name: UNICEF Switzerland and Liechtenstein
+  url: https://www.unicef.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.unicef.ch/.well-known/security.txt
+  source: https://www.unicef.ch
+  source_name: UNICEF Switzerland website
+  comment: The national committee gives security@unicef.ch.
+
+- name: Vetdata
+  url: https://vetdata.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://vetdata.ch/.well-known/security.txt
+  source: https://vetdata.ch
+  source_name: Vetdata website
+  comment: kmudata ag makes the software for veterinary practices. The file gives security@vetdata.ch.
+
+- name: Victorinox
+  url: https://www.victorinox.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.victorinox.com/.well-known/security.txt
+  source: https://www.victorinox.com/.well-known/security.txt
+  source_name: Victorinox contact file
+  comment: The maker of the Swiss Army knife gives security.it.hq@victorinox.com.
