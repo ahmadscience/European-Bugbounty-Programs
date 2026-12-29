@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Switzerland: 38 bug bounties, 127 disclosure policies and 92 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Switzerland: 38 bug bounties, 130 disclosure policies and 115 security contacts, each with a link to its source.
 
-**268 named entries** · 257 active · 8 uncertain · 3 paused
+**294 named entries** · 283 active · 8 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (41) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (130) · [Contact only](#contact-only) (96) · [Hall of Fame](#hall-of-fame) (6)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (41) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (133) · [Contact only](#contact-only) (119) · [Hall of Fame](#hall-of-fame) (6)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -81,6 +81,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Adcubum](https://www.adcubum.com)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/a1ab667b-4229-44d3-82da-d79b3cd528ff)|-|Launched Nov 2024|
 |[Aequivalent](https://www.aequivalent.ch)|[Policy](https://app.gobugfree.com/public/engagements/aequivalent/aequivalent-vdp-eqht2f0ueamoia)<br>[security.txt](https://www.aequivalent.ch/.well-known/security.txt)|-|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[AIAgens](https://aiagens.ch)|[Policy](https://aiagens.ch/vulnerability-disclosure)<br>[security.txt](https://aiagens.ch/.well-known/security.txt)|-|Exatoshi AG runs the service and takes reports in Italian, English, German or French. Reports go to security@aiagens.ch.|
+|[Aivie](https://aivie.ch)|[Policy](https://aivie.ch/en/security/)<br>[security.txt](https://aivie.ch/.well-known/security.txt)|-|The marketing software company may pay voluntary rewards at its own discretion. It says this is not a bug bounty with guaranteed payouts.|
 |[Alohi](https://www.alohi.com)|[HackerOne](https://hackerone.com/alohi)|-|Maker of Fax.Plus and Sign.Plus.|
 |[Alters- und Pflegeheime Binningen](https://aph-binningen.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/d4996d43-20c3-4ad8-8702-14c62e507cb5)<br>[security.txt](https://www.aph-binningen.ch/.well-known/security.txt)|-|Launched Oct 2026|
 |[ANULUM](https://anulum.li)|[security.txt](https://anulum.li/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The contact file gives protoscience@anulum.li and expires on 2027-04-12. The file sets the scope and offers public credit without payment. The research business is based in Marbach, St. Gallen.<br>[ANULUM imprint](https://anulum.li/impressum.html)|
@@ -170,6 +171,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[seantis](https://www.seantis.ch)|[Policy](https://www.seantis.ch/security/)<br>[security.txt](https://www.seantis.ch/.well-known/security.txt)|-|The Lucerne software company acknowledges reporters in public if they wish. Reports go to security@seantis.ch.|
 |[Sensirion](https://sensirion.com)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/1783d3b1-7d98-4971-8dd0-0754c08b053a)|-|Launched Sep 2026|
 |[SignalFisher](https://signalfisher.com)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/de64822a-60a2-45be-96ba-cd24a48bca24)<br>[security.txt](https://signalfisher.com/.well-known/security.txt)|-|Formerly Bug Bounty Switzerland.<br>Launched Jan 2023|
+|[Sisag](https://sisag.ch)|[Policy](https://sisag.ch/security)<br>[security.txt](https://sisag.ch/.well-known/security.txt)|-|The control systems group covers its products, systems and online services. Reports go to security@sisag.ch.|
 |[Skribble](https://www.skribble.com)|[Policy](https://www.skribble.com/security/disclosure)<br>[security.txt](https://skribble.com/.well-known/security.txt)|-|Monetary rewards are not usual. Reports go to security@skribble.com. The e-signature company is registered in Zurich.<br>[Skribble imprint](https://www.skribble.com/en-eu/imprint/)|
 |[SonarSource](https://www.sonarsource.com)|[Policy](https://community.sonarsource.com/t/responsible-vulnerability-disclosure/9317)<br>[security.txt](https://www.sonarsource.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
 |[St. Gallisch-Appenzellische Kraftwerke](https://www.sak.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/1a3bae31-f20f-43fe-a3ce-ff4f59595076)|-|Launched Mar 2025|
@@ -182,6 +184,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Swiss Post](https://www.post.ch)|[Policy](https://vdp.post.ch/p/Information-Security)<br>[security.txt](https://www.post.ch/.well-known/security.txt)|-|-|
 |[Talus Informatik](https://www.talus.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/4311aa09-78ed-44f4-8005-f4dc6a0e4e3d)<br>[security.txt](https://www.talus.ch/.well-known/security.txt)|-|Launched Mar 2024|
 |[TaxWize](https://taxwize.ch)|[Policy](https://taxwize.ch/en/security)<br>[security.txt](https://taxwize.ch/.well-known/security.txt)|-|The tax software company in Aargau takes reports at security@taxwize.ch.<br>[TaxWize imprint, CHE-289.567.114](https://taxwize.ch/en/imprint)|
+|[Techway](https://www.techway.ch)|[Policy](https://www.techway.ch/responsible-disclosure/)<br>[security.txt](https://techway.ch/.well-known/security.txt)|-|The Zurich company takes reports at security@techway.ch.|
 |[Tezos Foundation](https://tezos.foundation)|[Policy](https://tezos.foundation/security/)<br>[security.txt](https://tezos.foundation/.well-known/security.txt)|-|The foundation behind the Tezos blockchain works under Swiss law. Its contact file gives security@tezos.com.<br>[Tezos Foundation terms of use](https://tezos.foundation/terms-of-use/)|
 |[Threema](https://threema.com)|[Policy](https://app.gobugfree.com/public/engagements/threema-org/threema-vdp-kmszpichxhd9)<br>[security.txt](https://threema.com/.well-known/security.txt)|-|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[Thurgauer Kantonalbank](https://www.tkb.ch)|[Policy](https://app.gobugfree.com/public/engagements/thurgauer-kantonalbank/thurgauer-kantonalbank-vdp)<br>[security.txt](https://www.tkb.ch/.well-known/security.txt)|-|Hosted on GObugfree, a Swiss bug bounty platform.|
@@ -211,6 +214,8 @@ Only a reporting channel is documented, such as a `security.txt`.
 
 |Organization|Reporting|Notes and source|
 |---|---|---|
+|[21 Analytics](https://www.21analytics.ch)|[security.txt](https://21analytics.ch/.well-known/security.txt)|The crypto compliance software company gives security@21analytics.ch.<br>[21 Analytics website](https://www.21analytics.ch/)|
+|[a&f systems](https://www.a-f.ch)|[security.txt](https://a-f.ch/.well-known/security.txt)|The publishing software company gives alert.security@a-f.ch.<br>[a&f systems imprint](https://www.a-f.ch/impressum)|
 |[Actra](https://www.actra.ch)|[security.txt](https://actra.ch/.well-known/security.txt)|The web agency in Embrach gives security@actra.ch.<br>[Actra contact page](https://www.actra.ch/kontakt.html)|
 |[Alpiq](https://www.alpiq.com)|[security.txt](https://www.alpiq.com/.well-known/security.txt)|The contact file of the Lausanne energy group gives vulnerabilities@alpiq.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/5299006COKGB66PUHW42)|
 |[Association des communes genevoises](https://www.acg.ch)|[security.txt](https://acg.ch/.well-known/security.txt)|The association of Geneva municipalities gives securite@acg.ch.|
@@ -218,14 +223,17 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Axpo](https://www.axpo.com) - [CKW](https://www.ckw.ch)|[security.txt](https://ckw.ch/.well-known/security.txt)|The energy company in central Switzerland gives itsecurity@ckw.ch.|
 |[Bachtelen](https://www.bachtelen.ch)|[security.txt](https://bachtelen.ch/.well-known/security.txt)|The education and childcare institution in Grenchen gives security@bachtelen.ch.<br>[Bachtelen website](https://www.bachtelen.ch)|
 |[BAUHAUS](https://www.bauhaus.info)|[security.txt](https://www.bauhaus.info/.well-known/security.txt)|The contact file of the hardware store chain gives security.txt@bahag.com. BAUHAUS AG is based in Belp and runs its German business from Mannheim.<br>[BAUHAUS imprint](https://partner.bauhaus/de/impressum)|
+|[BitHawk](https://www.bithawk.ch)|[security.txt](https://bithawk.ch/.well-known/security.txt)|The IT services company gives vulnerability@bithawk.ch.<br>[BitHawk website](https://www.bithawk.ch)|
 |[BKW](https://www.bkw.ch)|[security.txt](https://www.bkw.ch/.well-known/security.txt)|-|
 |[BLKB](https://www.blkb.ch)|[security.txt](https://www.blkb.ch/.well-known/security.txt)|The cantonal bank of Basel-Landschaft asks for vulnerability reports at vulnerability@blkb.ch.|
 |[BlueCare](https://www.bluecare.ch)|[security.txt](https://bluecare.ch/.well-known/security.txt)|The health software company gives security@bluecare.ch.<br>[BlueCare security page](https://www.bluecare.ch/cyber-security)|
 |[BPER Banca](https://www.bper.it) - [BPS Suisse](https://www.bps-suisse.ch)|[security.txt](https://www.bps-suisse.ch/.well-known/security.txt)|The Lugano bank has its own reporting mailbox, which its Monaco site also publishes. The file expires on 2027-02-11.<br>[BPS Suisse company profile](https://www.bps-suisse.ch/chi-siamo.php)|
 |[BRACK.CH](https://www.brack.ch)|[security.txt](https://brack.ch/.well-known/security.txt)|The online shop of Brack.Alltron gives it-security@brackalltron.ch.|
+|[brix Solutions](https://www.brix.ch)|[security.txt](https://brix.ch/.well-known/security.txt)|The IT company gives security@brix.ch.<br>[brix Solutions website](https://www.brix.ch)|
 |[BRUGG Group](https://www.brugg.com)|[security.txt](https://www.brugg.com/.well-known/security.txt)|The industrial group gives security@brugg.com.|
 |[BVK](https://www.bvk.ch)|[security.txt](https://www.bvk.ch/.well-known/security.txt)|The pension fund gives incidents@bvk.ch.<br>[BVK website](https://www.bvk.ch)|
 |[Canton of Graubünden](https://www.gr.ch)|[security.txt](https://www.gr.ch/.well-known/security.txt)|The canton gives security@gr.ch.|
+|[Canton of Ticino](https://www.ti.ch)|[security.txt](https://www.ti.ch/.well-known/security.txt)|The canton gives security@ti.ch.|
 |[Canton of Vaud](https://www.vd.ch)|[security.txt](https://www.vd.ch/.well-known/security.txt)|security.txt links to a VDP form that was unavailable when checked.|
 |[Canton of Zug](https://zg.ch)|[security.txt](https://zg.ch/.well-known/security.txt)|The canton asks for vulnerability reports at it.security@zg.ch.|
 |[Centriq](https://www.centriq.ch)|[security.txt](https://centriq.ch/.well-known/security.txt)|The IT services company gives incident-security@centriq.ch.<br>[Centriq website](https://www.centriq.ch)|
@@ -251,11 +259,16 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Galliker](https://galliker.com)|[security.txt](https://galliker.com/.well-known/security.txt)|The contact file of the logistics company in Altishofen gives security@galliker.com and expires on 2026-12-31.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/8945006DVBYGATMTTH53)|
 |[Genedis](https://www.genedis.ch)|[security.txt](https://genedis.ch/.well-known/security.txt)|The energy company in Valais gives cybersecurite@genedis.ch.<br>[Genedis website](https://www.genedis.ch)|
 |[GenTwo](https://gentwo.com)|[security.txt](https://gentwo.com/.well-known/security.txt)|The contact file gives security@gentwo.com and expires on 2027-12-31. GenTwo in Zurich runs a platform for investment products.<br>[GenTwo site](https://gentwo.com/)|
+|[GEOBOX](https://www.geobox.ch)|[security.txt](https://geobox.ch/.well-known/security.txt)|The surveying and map software company gives security@geobox.ch.<br>[GEOBOX website](https://www.geobox.ch)|
 |[Gietz](https://www.gietz.ch)|[security.txt](https://gietz.ch/.well-known/security.txt)|The maker of foil stamping machines gives security@gietz.ch.<br>[Gietz website](https://www.gietz.ch)|
 |[green.ch](https://www.green.ch)|[security.txt](https://www.green.ch/.well-known/security.txt)|-|
 |[HES-SO Fribourg](https://www.hefr.ch)|[security.txt](https://www.hefr.ch/.well-known/security.txt)|The university of applied sciences asks for reports at cybersec-incident@hefr.ch. The rules page linked in the file did not open for us.|
+|[HINT](https://www.hintag.ch)|[security.txt](https://hintag.ch/.well-known/security.txt)|The IT company for hospitals and care homes gives soc@hintag.ch.<br>[HINT website](https://www.hintag.ch)|
+|[Hüsler Nest](https://www.huesler-nest.ch)|[security.txt](https://huesler-nest.ch/.well-known/security.txt)|The bed maker gives it-security@huesler-nest.ch.|
 |[HYDRO Exploitation](https://hydro.ch)|[security.txt](https://hydro.ch/.well-known/security.txt)|The company in Sion runs hydropower plants and gives cyber@hydro.ch.<br>[HYDRO Exploitation website](https://hydro.ch)|
 |[Hypothekarbank Lenzburg](https://www.hbl.ch)|[security.txt](https://hbl.ch/.well-known/security.txt)|The bank gives security@hbl.ch.<br>[Hypothekarbank Lenzburg website](https://www.hbl.ch)|
+|[Imagic Bildverarbeitung](https://www.imagic.ch)|[security.txt](https://imagic.ch/.well-known/security.txt)|The imaging software company gives security@imagic.ch.<br>[Imagic website](https://www.imagic.ch)|
+|[Inside Paradeplatz](https://insideparadeplatz.ch)|[security.txt](https://insideparadeplatz.ch/.well-known/security.txt)|The finance news site gives security@insideparadeplatz.ch.<br>[Inside Paradeplatz website](https://insideparadeplatz.ch)|
 |[instride](https://www.instride.ch)|[security.txt](https://instride.ch/.well-known/security.txt)|The digital agency gives security@instride.ch.|
 |[Inventx](https://www.inventx.ch)|[security.txt](https://inventx.ch/.well-known/security.txt)|The IT company for banks and insurers gives cert@inventx.ch.|
 |[JobCloud](https://www.jobcloud.ch)|[security.txt](https://jobcloud.ch/.well-known/security.txt)|The company behind jobs.ch gives security@jobcloud.ch.|
@@ -263,6 +276,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Jurata](https://jurata.ch)|[security.txt](https://jurata.ch/.well-known/security.txt)|The legal and company formation service gives security@jurata.ch.|
 |[Kantonsspital Winterthur](https://www.ksw.ch)|[security.txt](https://www.ksw.ch/.well-known/security.txt)|The hospital gives vulnerability@ksw.ch.|
 |[Kraftwerke Oberhasli](https://www.grimselstrom.ch)|[security.txt](https://www.grimselstrom.ch/.well-known/security.txt)|The hydropower company at the Grimsel gives found_incident@kwo.ch.|
+|[Lindenhofgruppe](https://www.lindenhofgruppe.ch)|[security.txt](https://lindenhofgruppe.ch/.well-known/security.txt)|The Bern hospital group gives security@lindenhofgruppe.ch.<br>[Lindenhofgruppe website](https://www.lindenhofgruppe.ch)|
 |[Meeting.com](https://meeting-com.ch)|[security.txt](https://meeting-com.ch/.well-known/security.txt)|The company in Cheseaux gives securite@meeting-com.ch.<br>[Meeting.com site footer](https://meeting-com.ch/)|
 |[Meteotest](https://meteotest.ch)|[security.txt](https://meteotest.ch/.well-known/security.txt)|The weather and climate company in Bern gives security@meteotest.ch.|
 |[Migros](https://www.migros.ch)|[security.txt](https://www.migros.ch/.well-known/security.txt)|-|
@@ -271,13 +285,20 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[NeoVac](https://neovac.ch)|[security.txt](https://neovac.ch/.well-known/security.txt)|The metering and heating company gives securityissues@neovac.ch.<br>[NeoVac website](https://neovac.ch)|
 |[Novasina](https://www.novasina.ch)|[security.txt](https://novasina.ch/.well-known/security.txt)|The maker of measuring instruments in Lachen gives security@novasina.ch.<br>[Novasina website](https://www.novasina.ch)|
 |[Oviva](https://oviva.com)|[security.txt](https://oviva.com/.well-known/security.txt)|The digital health company is Swiss. Its contact file gives security@oviva.com and links to a security page that blocks automated reading.<br>[Oviva about page](https://oviva.com/global/en/about-us/)|
+|[Pax](https://www.pax.ch)|[security.txt](https://www.pax.ch/security.txt)|The life insurer gives it-security@pax.ch.<br>[Pax site footer](https://www.pax.ch)|
 |[PostFinance](https://www.postfinance.ch)|[security.txt](https://www.postfinance.ch/.well-known/security.txt)|-|
 |[Pragmatica](https://pragmatica.ch)|[security.txt](https://pragmatica.ch/.well-known/security.txt)|The consultancy in Zug gives security@pragmatica.ch.<br>[Pragmatica website](https://pragmatica.ch/security)|
 |[RealAdvisor](https://realadvisor.ch)|[security.txt](https://realadvisor.ch/.well-known/security.txt)|The contact file of the property portal in Plan-les-Ouates gives security@realadvisor.com.<br>[RealAdvisor contact page](https://realadvisor.ch/en/contact)|
 |[Redguard](https://www.redguard.ch)|[security.txt](https://redguard.ch/.well-known/security.txt)|The security company gives security@redguard.ch.<br>[Redguard website](https://www.redguard.ch/)|
 |[Renuo](https://www.renuo.ch)|[security.txt](https://renuo.ch/.well-known/security.txt)|The software company in Wallisellen gives security@renuo.ch.<br>[Renuo website](https://www.renuo.ch)|
 |[Resilience Guard](https://resilienceguard.ch)|[security.txt](https://resilienceguard.ch/.well-known/security.txt)|The business continuity consultancy in Steinhausen gives security@resilienceguard.ch.<br>[Resilience Guard site footer](https://resilienceguard.ch)|
+|[RomandIX](https://romandix.ch)|[security.txt](https://romandix.ch/.well-known/security.txt)|The internet exchange gives security@romandix.ch.<br>[RomandIX website](https://romandix.ch)|
+|[SCMC](https://www.scmc.ch)|[security.txt](https://scmc.ch/.well-known/security.txt)|SCMC Swiss Cybersecurity Management Center GmbH gives security@scmc.ch.<br>[SCMC privacy statement](https://www.scmc.ch/privacy)|
+|[SEPPmail](https://www.seppmail.com)|[security.txt](https://seppmail.ch/.well-known/security.txt)|The email encryption company gives security@seppmail.io. Its policy page did not open for us, so its terms are not confirmed.|
 |[Sidarion](https://sidarion.ch)|[security.txt](https://sidarion.ch/.well-known/security.txt)|The security and network company gives security@sidarion.ch.<br>[Sidarion website](https://sidarion.ch/)|
+|[SmartIT Services](https://www.smartit.ch)|[security.txt](https://smartit.ch/.well-known/security.txt)|The IT services company in Bern gives security@smartit.ch.<br>[SmartIT website](https://www.smartit.ch)|
+|[smoca](https://smoca.ch)|[security.txt](https://www.smoca.ch/.well-known/security.txt)|The app development company gives security@smoca.ch.<br>[smoca website](https://smoca.ch)|
+|[Solnet](https://www.solnet.ch)|[security.txt](https://solnet.ch/.well-known/security.txt)|BSE Software GmbH in Solothurn runs the internet provider. The file gives soc@solnet.ch.<br>[Solnet site footer](https://www.solnet.ch)|
 |[Spital Uster](https://spitaluster.ch)|[security.txt](https://spitaluster.ch/.well-known/security.txt)|The hospital gives security@spitaluster.ch.<br>[Spital Uster site footer](https://spitaluster.ch)|
 |[Stiftung Wendepunkt](https://wende.ch)|[security.txt](https://wende.ch/.well-known/security.txt)|The foundation gives web.security@wende.ch.<br>[Stiftung Wendepunkt site footer](https://wende.ch/)|
 |[Submira](https://submira.ch)|[security.txt](https://submira.ch/.well-known/security.txt)|Innopulse Consulting GmbH in Zug runs the service. The file gives security@submira.ch.<br>[Submira trust page, CHE-219.727.921](https://submira.ch/en/trust)|
@@ -285,17 +306,22 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Swisscard](https://www.swisscard.ch)|[security.txt](https://swisscard.ch/.well-known/security.txt)|The credit card company gives security@swisscard.ch.|
 |[SwissSign](https://www.swisssign.com)|[security.txt](https://www.swisssign.com/.well-known/security.txt)|-|
 |[SWITCH](https://www.switch.ch)|[security.txt](https://www.switch.ch/.well-known/security.txt)|SWITCH-CERT, also the .ch and .li registry.|
+|[Sylvac](https://sylvac.ch)|[security.txt](https://sylvac.ch/.well-known/security.txt)|The maker of measuring instruments in Yverdon gives security@sylvac.ch.<br>[Sylvac site footer](https://sylvac.ch)|
 |[SZU](https://www.szu.ch)|[security.txt](https://www.szu.ch/.well-known/security.txt)|The Sihltal Zürich Uetliberg railway asks for vulnerability reports at security@szu.ch.|
 |[TCS](https://www.tcs.ch)|[security.txt](https://tcs.ch/.well-known/security.txt)|The Touring Club Switzerland has a form for security incidents.<br>[TCS security report form](https://www.tcs.ch/en/security-form.php)|
 |[Tetra Pak](https://www.tetrapak.com)|[security.txt](https://www.tetrapak.com/.well-known/security.txt)|The signed contact file gives psirt@tetrapak.com for product security. Tetra Pak International SA is based in Pully.<br>[Tetra Pak legal information](https://www.tetrapak.com/about-tetra-pak/legal-information)|
 |[Tocco](https://www.tocco.ch)|[security.txt](https://tocco.ch/.well-known/security.txt)|The software company for schools and associations gives security@tocco.ch.<br>[Tocco website](https://www.tocco.ch)|
+|[UBS](https://www.ubs.com)|[security.txt](https://www.ubs.com/.well-known/security.txt)|The bank gives esecurity@ubs.com. The site blocks some automated checks.|
 |[Unisanté](https://www.unisante.ch)|[security.txt](https://www.unisante.ch/.well-known/security.txt)|The university center for primary care and public health in Lausanne gives securite@unisante.ch.|
 |[University of Bern](https://www.unibe.ch)|-|[University of Bern vulnerability reporting](https://www.unibesecure.unibe.ch/reporting_incidents/index_eng.html)|
+|[University of Lausanne](https://www.unil.ch)|[security.txt](https://www.unil.ch/.well-known/security.txt)|The university asks for vulnerability reports at security@unil.ch.|
 |[University of Zurich](https://www.uzh.ch)|[security.txt](https://www.uzh.ch/.well-known/security.txt)|-|
 |[v.FISCHER INVESTAS](https://www.vfischer-investas.ch)|[security.txt](https://www.vfischer-investas.ch/.well-known/security.txt)|The asset manager gives security@vfischer-investas.ch.<br>[v.FISCHER INVESTAS website](https://www.vfischer-investas.ch)|
 |[Visana](https://www.visana.ch)|[security.txt](https://www.visana.ch/.well-known/security.txt)|The health insurer in Bern asks for security reports at security@visana.ch.<br>[Visana site footer](https://www.visana.ch)|
 |[Von Graffenried](https://www.graffenried-liegenschaften.ch) - [Von Graffenried AG Liegenschaften](https://www.graffenried-liegenschaften.ch)|[security.txt](https://graffenried-liegenschaften.ch/.well-known/security.txt)|The property company of the Bern group gives esecurity@graffenried-liegenschaften.ch.<br>[Von Graffenried property website](https://www.graffenried-liegenschaften.ch/)|
+|[VSE](https://www.strom.ch)|[security.txt](https://www.strom.ch/security.txt)|The association of Swiss electricity companies gives security@strom.ch.<br>[VSE website](https://www.strom.ch)|
 |[VSHN](https://www.vshn.ch)|[Contact](https://kb.vshn.ch/kb/security_vulnerability_process.html)|The page takes security reports at support@vshn.ch. VSHN AG runs cloud operations from Zurich.<br>[VSHN imprint](https://www.vshn.ch/en/imprint/)|
+|[Wander](https://wander.ch)|[security.txt](https://wander.ch/.well-known/security.txt)|The maker of Ovomaltine gives security@wander.ch.<br>[Wander website](https://wander.ch)|
 |[webcloud7](https://webcloud7.ch)|[security.txt](https://www.webcloud7.ch/.well-known/security.txt)|The web company in Lucerne gives security@webcloud7.ch.|
 |[WeCanGroup](https://wecangroup.ch)|[security.txt](https://wecangroup.ch/.well-known/security.txt)|The Geneva compliance software company gives security@wecangroup.ch.<br>[WeCanGroup legal notice](https://wecangroup.ch/legal-notice)|
 |[Wüest Partner](https://www.wuestpartner.com)|[security.txt](https://www.wuestpartner.com/.well-known/security.txt)|The real estate consultancy gives csirt@wuestpartner.com.|

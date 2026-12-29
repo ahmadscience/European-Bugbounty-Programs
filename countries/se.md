@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Sweden: 12 bug bounties, 61 disclosure policies and 61 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Sweden: 12 bug bounties, 63 disclosure policies and 66 security contacts, each with a link to its source.
 
-**146 named entries** · 134 active · 8 uncertain · 4 paused
+**153 named entries** · 141 active · 8 uncertain · 4 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (15) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (65) · [Contact only](#contact-only) (65) · [Hall of Fame](#hall-of-fame) (10)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (15) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (67) · [Contact only](#contact-only) (70) · [Hall of Fame](#hall-of-fame) (10)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -56,6 +56,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[AmpliFlow](https://www.ampliflow.se)|[Policy](https://www.ampliflow.se/sakerhet/)<br>[security.txt](https://ampliflow.se/.well-known/security.txt)|-|The management system software company sets rules for testing its service. Reports go to security@ampliflow.com.|
 |[BankID](https://www.bankid.com)|[Policy](https://www.bankid.com/en/disclosure)<br>[security.txt](https://www.bankid.com/.well-known/security.txt)|-|Swedish BankID. The policy page is rendered client-side.|
 |[Batteriexperten](https://www.batteriexperten.com)|[Policy](https://www.batteriexperten.com/sv/rapportera-brist)<br>[security.txt](https://www.batteriexperten.com/.well-known/security.txt)|-|Spares Nordic AB in Malmö runs the shop. Reports go to disclosure@k-nets.se.<br>[Batteriexperten company page](https://www.batteriexperten.com/sv/om-oss)|
+|[Beijer Electronics](https://www.beijerelectronics.com)|[Policy](https://www.beijerelectronics.com/en/Support/Security___advisories)<br>[security.txt](https://beijerelectronics.no/.well-known/security.txt)|-|The maker of industrial operator panels in Malmö takes product reports at cs@beijerelectronics.com.|
 |[Canon](https://global.canon) - [Axis Communications](https://www.axis.com)|[Policy](https://help.axis.com/en-us/axis-vulnerability-management-policy)<br>[security.txt](https://www.axis.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
 |[Coesia](https://www.coesia.com) - [FlexLink](https://www.flexlink.com)|[Policy](https://www.flexlink.com/en/vulnerability-disclosure)|-|The conveyor system maker in Gothenburg takes reports on actively exploited flaws and serious incidents in its machines at PSIRT@flexlink.com.<br>[FlexLink legal information](https://www.flexlink.com/en/about-us/legal/legal-info)|
 |[Coesia](https://www.coesia.com) - [Norden Machinery](https://www.nordenmachinery.com)|[Policy](https://www.nordenmachinery.com/en/vulnerability-disclosure)|-|The tube filling machine maker in Kalmar takes reports on actively exploited flaws and serious incidents in its machines at cyber.incidents@nordenmachinery.se.<br>[Norden Machinery contact page](https://www.nordenmachinery.com/en/contacts)|
@@ -71,6 +72,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Essity](https://www.essity.com)|[HackerOne](https://hackerone.com/essity)|-|-|
 |[ETP Kraftelektronik](https://etpab.se)|[Policy](https://etpab.se/product-cyber-security-incidents-or-vulnerability-reports/)|-|The power electronics company, part of Volito Industri, has a product security team that takes reports by email.|
 |[Evolution](https://www.evolution.com)|[Policy](https://www.evolution.com/legal/vdp-policy)<br>[security.txt](https://www.evolution.com/.well-known/security.txt)|-|The policy has a Rewards section whose terms could not be read.|
+|[Farsight Tech Nordic](https://www.farsight.se)|[Policy](https://www.farsight.se/security-policy/)<br>[security.txt](https://farsight.se/.well-known/security.txt)|-|The maker of the ProVide file server covers its products. Reports go to security@farsight.se.|
 |[Fluit](https://fluit.se)|[Policy](https://fluit.se/en/vulnerability-disclosure)<br>[security.txt](https://fluit.se/.well-known/security.txt)|-|The business software company takes reports at info@fluit.se.|
 |[Fluxer](https://fluxer.com)|[Policy](https://fluxer.com/security)|-|No bug bounty. Reports go to security@fluxer.com. The chat app is run by Fluxer Platform AB in Haninge.|
 |[Glesys](https://www.glesys.com)|[Policy](https://docs.glesys.com/security/security-overview/responsible-disclosure-and-vulnerability-reporting)<br>[security.txt](https://www.glesys.com/.well-known/security.txt)|-|No formal bounty or hall of fame; a small discretionary token of appreciation is possible.|
@@ -143,6 +145,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[hallon](https://www.hallon.se)|[security.txt](https://hallon.se/.well-known/security.txt)|The mobile operator gives security-hallon@hallon.se.|
 |[Handelsbanken](https://www.handelsbanken.se)|[security.txt](https://www.handelsbanken.se/.well-known/security.txt)|-|
 |[Höglandsförbundet](https://hoglandet.se)|[security.txt](https://hoglandet.se/.well-known/security.txt)|The joint IT and services body of municipalities in Småland gives soc@hoglandet.se.|
+|[Högre](https://www.hogre.se)|[security.txt](https://hogre.se/.well-known/security.txt)|The rental housing service gives security@hogre.se.<br>[Högre website](https://www.hogre.se)|
 |[ICA](https://www.ica.se)|[security.txt](https://ica.se/.well-known/security.txt)|The grocery chain gives security@ica.se and opsec@ica.se. The site blocks some automated checks.|
 |[Inera](https://www.inera.se) - [1177](https://www.1177.se)|[security.txt](https://www.1177.se/.well-known/security.txt)|-|
 |[Karlskrona](https://www.karlskrona.se)|[security.txt](https://karlskrona.se/.well-known/security.txt)|The municipality gives csirt@karlskrona.se.|
@@ -152,6 +155,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Legora](https://legora.com)|[security.txt](https://legora.com/.well-known/security.txt)|-|
 |[Lund University](https://www.lu.se)|[security.txt](https://www.lu.se/.well-known/security.txt)|-|
 |[Marginalen Bank](https://www.marginalen.se)|[security.txt](https://www.marginalen.se/.well-known/security.txt)|The policy page linked from security.txt redirects to the home page.|
+|[MedMera Bank](https://www.medmerabank.se)|[security.txt](https://medmerabank.se/.well-known/security.txt)|The bank gives security@medmerabank.se.<br>[MedMera Bank website](https://www.medmerabank.se)|
 |[Myndigheten för civilt försvar](https://www.mcf.se)|[security.txt](https://www.mcf.se/.well-known/security.txt)|Formerly MSB. Its NCSC site ncsc.se serves a security.txt with the same expiry.|
 |[Nordnet](https://www.nordnet.se)|[security.txt](https://www.nordnet.se/.well-known/security.txt)|-|
 |[Pensionsmyndigheten](https://www.pensionsmyndigheten.se)|[security.txt](https://www.pensionsmyndigheten.se/.well-known/security.txt)|-|
@@ -169,7 +173,10 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Skatteverket](https://www.skatteverket.se)|[security.txt](https://www.skatteverket.se/.well-known/security.txt)|Swedish Tax Agency.|
 |[SKF](https://www.skf.com)|[security.txt](https://www.skf.com/.well-known/security.txt)|PSIRT contact.|
 |[Skyltmax](https://skyltmax.se)|[security.txt](https://skyltmax.se/.well-known/security.txt)|The contact file of the sign shop in Landvetter gives security@skyltmax.se.<br>[Skyltmax contact page](https://skyltmax.se/kontakt)|
+|[Standout](https://www.standout.se)|[security.txt](https://standout.se/.well-known/security.txt)|The web company in Växjö gives security@standout.se.<br>[Standout site footer, org. no. 556730-0073](https://www.standout.se)|
 |[Storeinn](https://www.storeinn.gr)|[security.txt](https://www.storeinn.gr/.well-known/security.txt)|The contact file gives security@storeinn.com and expires on 2027-01-01. The self storage company is run from Stockholm.<br>[Storeinn website](https://www.storeinn.gr/)|
+|[Svenska Fotbollförbundet](https://www.svenskfotboll.se)|[security.txt](https://www.svenskfotboll.se/.well-known/security.txt)|The Swedish Football Association gives security@svenskfotboll.se.|
+|[Svenska Guldkorn](https://svenskaguldkorn.se)|[security.txt](https://svenskaguldkorn.se/.well-known/security.txt)|Dig That Groove AB in Gothenburg runs the site. The file gives security@svenskaguldkorn.se.<br>[Svenska Guldkorn site footer, org. no. 559462-2135](https://svenskaguldkorn.se)|
 |[Svenska Spel](https://www.svenskaspel.se)|[security.txt](https://www.svenskaspel.se/.well-known/security.txt)|-|
 |[SVT](https://www.svt.se)|[security.txt](https://www.svt.se/.well-known/security.txt)|Public broadcaster. security.txt points to a general contact form and has no Expires field.|
 |[Swedish University of Agricultural Sciences](https://www.slu.se)|[security.txt](https://www.slu.se/.well-known/security.txt)|-|

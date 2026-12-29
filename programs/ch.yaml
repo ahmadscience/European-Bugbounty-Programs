@@ -2819,3 +2819,292 @@
   source: https://finpension.ch/.well-known/security.txt
   source_name: finpension contact file
   comment: The pension company sends reporters to a HackerOne program. The program page did not open for us, so its terms are not confirmed.
+
+- name: brix Solutions
+  url: https://www.brix.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://brix.ch/.well-known/security.txt
+  source: https://www.brix.ch
+  source_name: brix Solutions website
+  comment: The IT company gives security@brix.ch.
+
+- name: Imagic Bildverarbeitung
+  url: https://www.imagic.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://imagic.ch/.well-known/security.txt
+  source: https://www.imagic.ch
+  source_name: Imagic website
+  comment: The imaging software company gives security@imagic.ch.
+
+- name: Lindenhofgruppe
+  url: https://www.lindenhofgruppe.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://lindenhofgruppe.ch/.well-known/security.txt
+  source: https://www.lindenhofgruppe.ch
+  source_name: Lindenhofgruppe website
+  comment: The Bern hospital group gives security@lindenhofgruppe.ch.
+
+- name: RomandIX
+  url: https://romandix.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://romandix.ch/.well-known/security.txt
+  source: https://romandix.ch
+  source_name: RomandIX website
+  comment: The internet exchange gives security@romandix.ch.
+
+- name: SmartIT Services
+  url: https://www.smartit.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://smartit.ch/.well-known/security.txt
+  source: https://www.smartit.ch
+  source_name: SmartIT website
+  comment: The IT services company in Bern gives security@smartit.ch.
+
+- name: Sylvac
+  url: https://sylvac.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://sylvac.ch/.well-known/security.txt
+  source: https://sylvac.ch
+  source_name: Sylvac site footer
+  comment: The maker of measuring instruments in Yverdon gives security@sylvac.ch.
+
+- name: Techway
+  url: https://www.techway.ch
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.techway.ch/responsible-disclosure/
+  rewards: []
+  security_txt: https://techway.ch/.well-known/security.txt
+  source: https://www.techway.ch/responsible-disclosure/
+  source_name: Techway disclosure page
+  comment: The Zurich company takes reports at security@techway.ch.
+
+- name: Hüsler Nest
+  url: https://www.huesler-nest.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://huesler-nest.ch/.well-known/security.txt
+  source: https://huesler-nest.ch/.well-known/security.txt
+  source_name: Hüsler Nest contact file
+  comment: The bed maker gives it-security@huesler-nest.ch.
+
+- name: UBS
+  url: https://www.ubs.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.ubs.com/.well-known/security.txt
+  source: https://www.ubs.com/.well-known/security.txt
+  source_name: UBS contact file
+  comment: The bank gives esecurity@ubs.com. The site blocks some automated checks.
+
+- name: Wander
+  url: https://wander.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://wander.ch/.well-known/security.txt
+  source: https://wander.ch
+  source_name: Wander website
+  comment: The maker of Ovomaltine gives security@wander.ch.
+
+- name: BitHawk
+  url: https://www.bithawk.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://bithawk.ch/.well-known/security.txt
+  source: https://www.bithawk.ch
+  source_name: BitHawk website
+  comment: The IT services company gives vulnerability@bithawk.ch.
+
+- name: GEOBOX
+  url: https://www.geobox.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://geobox.ch/.well-known/security.txt
+  source: https://www.geobox.ch
+  source_name: GEOBOX website
+  comment: The surveying and map software company gives security@geobox.ch.
+
+- name: HINT
+  url: https://www.hintag.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://hintag.ch/.well-known/security.txt
+  source: https://www.hintag.ch
+  source_name: HINT website
+  comment: The IT company for hospitals and care homes gives soc@hintag.ch.
+
+- name: Inside Paradeplatz
+  url: https://insideparadeplatz.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://insideparadeplatz.ch/.well-known/security.txt
+  source: https://insideparadeplatz.ch
+  source_name: Inside Paradeplatz website
+  comment: The finance news site gives security@insideparadeplatz.ch.
+
+- name: SEPPmail
+  url: https://www.seppmail.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://seppmail.ch/.well-known/security.txt
+  source: https://seppmail.ch/.well-known/security.txt
+  source_name: SEPPmail contact file
+  comment: The email encryption company gives security@seppmail.io. Its policy page did not open for us, so its terms are not confirmed.
+
+- name: University of Lausanne
+  url: https://www.unil.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.unil.ch/.well-known/security.txt
+  source: https://www.unil.ch/.well-known/security.txt
+  source_name: University of Lausanne contact file
+  comment: The university asks for vulnerability reports at security@unil.ch.
+
+- name: Pax
+  url: https://www.pax.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.pax.ch/security.txt
+  source: https://www.pax.ch
+  source_name: Pax site footer
+  comment: The life insurer gives it-security@pax.ch.
+
+- name: smoca
+  url: https://smoca.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.smoca.ch/.well-known/security.txt
+  source: https://smoca.ch
+  source_name: smoca website
+  comment: The app development company gives security@smoca.ch.
+
+- name: Solnet
+  url: https://www.solnet.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://solnet.ch/.well-known/security.txt
+  source: https://www.solnet.ch
+  source_name: Solnet site footer
+  comment: BSE Software GmbH in Solothurn runs the internet provider. The file gives soc@solnet.ch.
+
+- name: VSE
+  url: https://www.strom.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.strom.ch/security.txt
+  source: https://www.strom.ch
+  source_name: VSE website
+  comment: The association of Swiss electricity companies gives security@strom.ch.
+
+- name: Canton of Ticino
+  url: https://www.ti.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.ti.ch/.well-known/security.txt
+  source: https://www.ti.ch/.well-known/security.txt
+  source_name: Canton of Ticino contact file
+  comment: The canton gives security@ti.ch.
+
+- name: Aivie
+  url: https://aivie.ch
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://aivie.ch/en/security/
+  rewards: []
+  security_txt: https://aivie.ch/.well-known/security.txt
+  source: https://aivie.ch/en/security/
+  source_name: Aivie disclosure page
+  comment: The marketing software company may pay voluntary rewards at its own discretion. It says this is not a bug bounty with guaranteed payouts.
+
+- name: Sisag
+  url: https://sisag.ch
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://sisag.ch/security
+  rewards: []
+  security_txt: https://sisag.ch/.well-known/security.txt
+  source: https://sisag.ch/security
+  source_name: Sisag policy
+  comment: The control systems group covers its products, systems and online services. Reports go to security@sisag.ch.
+
+- name: "21 Analytics"
+  url: https://www.21analytics.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://21analytics.ch/.well-known/security.txt
+  source: https://www.21analytics.ch/
+  source_name: 21 Analytics website
+  comment: The crypto compliance software company gives security@21analytics.ch.
+
+- name: a&f systems
+  url: https://www.a-f.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://a-f.ch/.well-known/security.txt
+  source: https://www.a-f.ch/impressum
+  source_name: a&f systems imprint
+  comment: The publishing software company gives alert.security@a-f.ch.
+
+- name: SCMC
+  url: https://www.scmc.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://scmc.ch/.well-known/security.txt
+  source: https://www.scmc.ch/privacy
+  source_name: SCMC privacy statement
+  comment: SCMC Swiss Cybersecurity Management Center GmbH gives security@scmc.ch.

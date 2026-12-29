@@ -1515,3 +1515,82 @@
   source: https://www.digg.se/download/18.129a4fef1939e2e1c1fbc96/1762869237353/security.txt
   source_name: Digg contact file
   comment: The Swedish Agency for Digital Government gives sakerhet@digg.se, also for the public mailbox Min myndighetspost.
+
+- name: Högre
+  url: https://www.hogre.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://hogre.se/.well-known/security.txt
+  source: https://www.hogre.se
+  source_name: Högre website
+  comment: The rental housing service gives security@hogre.se.
+
+- name: MedMera Bank
+  url: https://www.medmerabank.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://medmerabank.se/.well-known/security.txt
+  source: https://www.medmerabank.se
+  source_name: MedMera Bank website
+  comment: The bank gives security@medmerabank.se.
+
+- name: Standout
+  url: https://www.standout.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://standout.se/.well-known/security.txt
+  source: https://www.standout.se
+  source_name: Standout site footer, org. no. 556730-0073
+  comment: The web company in Växjö gives security@standout.se.
+
+- name: Farsight Tech Nordic
+  url: https://www.farsight.se
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.farsight.se/security-policy/
+  rewards: []
+  security_txt: https://farsight.se/.well-known/security.txt
+  source: https://www.farsight.se/security-policy/
+  source_name: Farsight policy
+  comment: The maker of the ProVide file server covers its products. Reports go to security@farsight.se.
+
+- name: Svenska Guldkorn
+  url: https://svenskaguldkorn.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://svenskaguldkorn.se/.well-known/security.txt
+  source: https://svenskaguldkorn.se
+  source_name: Svenska Guldkorn site footer, org. no. 559462-2135
+  comment: Dig That Groove AB in Gothenburg runs the site. The file gives security@svenskaguldkorn.se.
+
+- name: Svenska Fotbollförbundet
+  url: https://www.svenskfotboll.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.svenskfotboll.se/.well-known/security.txt
+  source: https://www.svenskfotboll.se/.well-known/security.txt
+  source_name: Swedish Football Association contact file
+  comment: The Swedish Football Association gives security@svenskfotboll.se.
+
+- name: Beijer Electronics
+  url: https://www.beijerelectronics.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.beijerelectronics.com/en/Support/Security___advisories
+  rewards: []
+  security_txt: https://beijerelectronics.no/.well-known/security.txt
+  source: https://www.beijerelectronics.com/en/Support/Security___advisories
+  source_name: Beijer Electronics advisories page
+  comment: The maker of industrial operator panels in Malmö takes product reports at cs@beijerelectronics.com.
