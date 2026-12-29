@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Sweden: 12 bug bounties, 60 disclosure policies and 53 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Sweden: 12 bug bounties, 61 disclosure policies and 61 security contacts, each with a link to its source.
 
-**137 named entries** · 125 active · 8 uncertain · 4 paused
+**146 named entries** · 134 active · 8 uncertain · 4 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (15) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (64) · [Contact only](#contact-only) (57) · [Hall of Fame](#hall-of-fame) (10)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (15) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (65) · [Contact only](#contact-only) (65) · [Hall of Fame](#hall-of-fame) (10)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -79,6 +79,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Jarel](https://jarel.se)|[Policy](https://jarel.se/en/security)<br>[security.txt](https://jarel.se/.well-known/security.txt)|-|Bizlution AB makes the legal software. Reports go to security@jarel.se.|
 |[Kry](https://www.kry.se)|[Policy](https://www.kry.se/vulnerability-disclosure/)|-|The healthcare provider covers all its systems, apps and infrastructure. Encrypted reports go to security@kry.se.|
 |[Kundo](https://www.kundo.se)|[Policy](https://kb.kundo.se/guide/policy-for-inrapportering-for-sakerhetsbrister?category=driftstorningarochsakerhet)|-|The customer service software company takes reports by form or at security@kundo.se.|
+|[Läkemedelsverket](https://www.lakemedelsverket.se)|[Policy](https://www.lakemedelsverket.se/en/security/responsible-disclosure)<br>[security.txt](https://www.lakemedelsverket.se/.well-known/security.txt)|-|The Swedish Medical Products Agency gives csirt@lakemedelsverket.se and links a responsible disclosure page.|
 |[Lovable](https://lovable.dev)|[HackerOne](https://hackerone.com/lovable-vdp)<br>[security.txt](https://lovable.dev/.well-known/security.txt)|-|-|
 |[Lysa](https://www.lysa.se)|[Policy](https://www.lysa.se/.well-known/security.txt)|-|The disclosure policy is written inside security.txt. No bug bounty.|
 |[Mullvad VPN](https://mullvad.net)|[Policy](https://mullvad.net/en/help/how-report-bug-or-vulnerability/)<br>[security.txt](https://mullvad.net/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|No bug bounty. Reporters are named on request when the fix is published.|
@@ -128,6 +129,8 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[CERT-SE](https://www.cert.se)|[security.txt](https://www.cert.se/.well-known/security.txt)|Swedish national CSIRT.|
 |[ChainSec](https://www.chainsec.se)|[security.txt](https://chainsec.se/.well-known/security.txt)|The supplier risk and compliance software company in Gothenburg gives security@chainsec.se.<br>[ChainSec website](https://www.chainsec.se)|
 |[Detectify](https://detectify.com)|[security.txt](https://detectify.com/.well-known/security.txt)|security.txt has no Expires field.|
+|[Digg](https://www.digg.se)|[security.txt](https://www.digg.se/download/18.129a4fef1939e2e1c1fbc96/1762869237353/security.txt)|The Swedish Agency for Digital Government gives sakerhet@digg.se, also for the public mailbox Min myndighetspost.|
+|[Digitona](https://www.digitona.com)|[security.txt](https://digitona.com/.well-known/security.txt)|The Stockholm company gives security@digitona.com.|
 |[Domstolsverket](https://www.domstol.se)|[security.txt](https://www.domstol.se/.well-known/security.txt)|Swedish National Courts Administration.|
 |[Dustin](https://dustin.com)|[security.txt](https://dustin.com/.well-known/security.txt)|The contact file of the IT reseller in Nacka Strand gives security@dustin.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/549300C3IRYAOWOT0783)|
 |[E-TRON](https://etron.se)|[security.txt](https://etron.se/.well-known/security.txt)|The supplier of electric work vehicles gives security@etron.se.<br>[E-TRON website](https://etron.se)|
@@ -139,6 +142,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Göteborgs Stad](https://goteborg.se)|[security.txt](https://goteborg.se/.well-known/security.txt)|-|
 |[hallon](https://www.hallon.se)|[security.txt](https://hallon.se/.well-known/security.txt)|The mobile operator gives security-hallon@hallon.se.|
 |[Handelsbanken](https://www.handelsbanken.se)|[security.txt](https://www.handelsbanken.se/.well-known/security.txt)|-|
+|[Höglandsförbundet](https://hoglandet.se)|[security.txt](https://hoglandet.se/.well-known/security.txt)|The joint IT and services body of municipalities in Småland gives soc@hoglandet.se.|
 |[ICA](https://www.ica.se)|[security.txt](https://ica.se/.well-known/security.txt)|The grocery chain gives security@ica.se and opsec@ica.se. The site blocks some automated checks.|
 |[Inera](https://www.inera.se) - [1177](https://www.1177.se)|[security.txt](https://www.1177.se/.well-known/security.txt)|-|
 |[Karlskrona](https://www.karlskrona.se)|[security.txt](https://karlskrona.se/.well-known/security.txt)|The municipality gives csirt@karlskrona.se.|
@@ -154,6 +158,11 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Plikt- och prövningsverket](https://www.pliktverket.se)|[security.txt](https://www.pliktverket.se/.well-known/security.txt)|The Swedish Defence Conscription and Assessment Agency gives security@pliktverket.se.|
 |[Polisen](https://polisen.se)|[security.txt](https://polisen.se/.well-known/security.txt)|Swedish Police Authority.|
 |[PostNord Strålfors](https://www.stralfors.com)|[security.txt](https://www.stralfors.com/security.txt)|The contact file of the business communication company in Malmö gives itsecurity@Stralfors.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/549300EZLNCCCLB4JC60)|
+|[Precise Biometrics](https://www.precisebiometrics.com)|[security.txt](https://www.precisebiometrics.com/.well-known/security.txt)|The fingerprint software company gives security@precisebiometrics.com and a trust center page.|
+|[Region Kronoberg](https://regionkronoberg.se)|[security.txt](https://regionkronoberg.se/.well-known/security.txt)|The regional authority runs public health care and gives security@regionkronoberg.se.|
+|[Region Östergötland](https://www.regionostergotland.se)|[security.txt](https://www.regionostergotland.se/.well-known/security.txt)|The regional authority runs public health care and gives security@regionostergotland.se.|
+|[Region Sörmland](https://regionsormland.se)|[security.txt](https://regionsormland.se/.well-known/security.txt)|The regional authority runs public health care and gives security@regionsormland.se.|
+|[Region Uppsala](https://regionuppsala.se)|[security.txt](https://regionuppsala.se/.well-known/security.txt)|The regional authority runs public health care and gives itsakerhet@regionuppsala.se.|
 |[Region Västerbotten](https://www.regionvasterbotten.se)|[security.txt](https://www.regionvasterbotten.se/.well-known/security.txt)|The regional authority runs public health care and gives security@regionvasterbotten.se.|
 |[Sandvik](https://www.home.sandvik)|[security.txt](https://www.home.sandvik/.well-known/security.txt)|-|
 |[Sitevision](https://sitevision.se)|[security.txt](https://sitevision.net/.well-known/security.txt)|The contact file of the publishing system in Örebro gives soc@sitevision.se.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900DFOEU1FU7XZ998)|

@@ -31,7 +31,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**3701 named entries** in 55 countries · 3538 active · 410 bug bounties · 1588 disclosure policies · 1540 contact only · Last updated 2026-12-29
+**3759 named entries** in 55 countries · 3596 active · 411 bug bounties · 1597 disclosure policies · 1588 contact only · Last updated 2026-12-29
 
 ## Countries
 
@@ -79,7 +79,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇲🇪 [Montenegro](countries/me.md) | - | 1 | 7 | 8 |
 | 🇳🇱 [Netherlands](countries/nl.md) | 30 | 153 | 53 | 236 |
 | 🇲🇰 [North Macedonia](countries/mk.md) | - | 3 | 13 | 16 |
-| 🇳🇴 [Norway](countries/no.md) | 20 | 71 | 46 | 137 |
+| 🇳🇴 [Norway](countries/no.md) | 20 | 75 | 66 | 161 |
 | 🇵🇱 [Poland](countries/pl.md) | 16 | 33 | 76 | 125 |
 | 🇵🇹 [Portugal](countries/pt.md) | 1 | 16 | 35 | 52 |
 | 🇷🇴 [Romania](countries/ro.md) | 3 | 46 | 61 | 110 |
@@ -89,19 +89,19 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇸🇰 [Slovakia](countries/sk.md) | 4 | 31 | 28 | 63 |
 | 🇸🇮 [Slovenia](countries/si.md) | - | 8 | 53 | 61 |
 | 🇪🇸 [Spain](countries/es.md) | 6 | 39 | 18 | 63 |
-| 🇸🇪 [Sweden](countries/se.md) | 12 | 60 | 53 | 125 |
-| 🇨🇭 [Switzerland](countries/ch.md) | 37 | 123 | 72 | 232 |
+| 🇸🇪 [Sweden](countries/se.md) | 12 | 61 | 61 | 134 |
+| 🇨🇭 [Switzerland](countries/ch.md) | 38 | 127 | 92 | 257 |
 | 🇹🇷 [Türkiye](countries/tr.md) | 1 | 34 | 22 | 57 |
 | 🇺🇦 [Ukraine](countries/ua.md) | 5 | 9 | 33 | 47 |
 | 🇬🇧 [United Kingdom](countries/gb.md) | 50 | 92 | 45 | 187 |
 | 🇻🇦 Vatican City | - | - | - | - |
 | 🇪🇺 [European Union institutions](countries/eu.md) | - | 4 | - | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 4 | 14 |
-| **Total** | **410** | **1588** | **1540** | **3538** |
+| **Total** | **411** | **1597** | **1588** | **3596** |
 
 ## Public bug bounties with cash rewards
 
-356 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
+357 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -302,6 +302,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Leaseweb](https://www.leaseweb.com)|🇳🇱 [Netherlands](countries/nl.md)|[Policy](https://www.leaseweb.com/en/about-us/security-certifications/responsible-disclosure)|<span title="Money">💰</span> <span title="Swag">👕</span>|Rewards are money, products or free hosting. The hosting company is Dutch.<br>[Leaseweb contact page](https://www.leaseweb.com/en/contact)|
 |[Ledger](https://www.ledger.com)|🇫🇷 [France](countries/fr.md)|[Policy](https://donjon.ledger.com/bounty/)|<span title="Money">💰</span>|Run by the Ledger Donjon security team; covers devices, Ledger Wallet apps and web services.|
 |[Liechtenstein National Administration](https://www.llv.li) - Public Bug Bounty|🇱🇮 [Liechtenstein](countries/li.md)|[Policy](https://app.gobugfree.com/public/engagements/llv/llv-pub)|<span title="Money">💰</span>|GObugfree hosts this paid public programme alongside the administration's separate disclosure policy.|
+|[Liip](https://www.liip.ch)|🇨🇭 [Switzerland](countries/ch.md)|[Policy](https://liip.to/security)|<span title="Money">💰</span>|The digital agency decides each reward itself. Researchers must register by email before testing and follow the testing rules on the page.|
 |[LiveAgent](https://www.liveagent.com)|🇸🇰 [Slovakia](countries/sk.md)|[Policy](https://www.liveagent.com/bug-bounty-program/)|<span title="Money">💰</span>|The usual reward is 100 US dollars per verified vulnerability, paid to the first reporter. Quality Unit in Bratislava makes the help desk software.|
 |[Livesport](https://www.livesport.eu)|🇨🇿 [Czechia](countries/cz.md)|[Policy](https://bugbounty.livesport.eu/)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Self-hosted program covering Flashscore and other brands. Pays up to 2,000 US dollars for critical findings and keeps a Hall of Fame.<br>[Livesport company details](https://www.livesport.eu/en/)|
 |[Logitech](https://www.logitech.com)|🇨🇭 [Switzerland](countries/ch.md)|[HackerOne](https://hackerone.com/logitech)<br>[security.txt](https://www.logitech.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|-|

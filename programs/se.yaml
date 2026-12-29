@@ -1415,3 +1415,103 @@
   source: https://www.afaforsakring.se
   source_name: AFA Försäkring website
   comment: The work insurance company gives security@afaforsakring.se.
+
+- name: Höglandsförbundet
+  url: https://hoglandet.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://hoglandet.se/.well-known/security.txt
+  source: https://hoglandet.se/.well-known/security.txt
+  source_name: Höglandsförbundet contact file
+  comment: The joint IT and services body of municipalities in Småland gives soc@hoglandet.se.
+
+- name: Region Östergötland
+  url: https://www.regionostergotland.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.regionostergotland.se/.well-known/security.txt
+  source: https://www.regionostergotland.se/.well-known/security.txt
+  source_name: Region Östergötland contact file
+  comment: The regional authority runs public health care and gives security@regionostergotland.se.
+
+- name: Region Uppsala
+  url: https://regionuppsala.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://regionuppsala.se/.well-known/security.txt
+  source: https://regionuppsala.se/.well-known/security.txt
+  source_name: Region Uppsala contact file
+  comment: The regional authority runs public health care and gives itsakerhet@regionuppsala.se.
+
+- name: Region Sörmland
+  url: https://regionsormland.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://regionsormland.se/.well-known/security.txt
+  source: https://regionsormland.se/.well-known/security.txt
+  source_name: Region Sörmland contact file
+  comment: The regional authority runs public health care and gives security@regionsormland.se.
+
+- name: Region Kronoberg
+  url: https://regionkronoberg.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://regionkronoberg.se/.well-known/security.txt
+  source: https://regionkronoberg.se/.well-known/security.txt
+  source_name: Region Kronoberg contact file
+  comment: The regional authority runs public health care and gives security@regionkronoberg.se.
+
+- name: Precise Biometrics
+  url: https://www.precisebiometrics.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.precisebiometrics.com/.well-known/security.txt
+  source: https://www.precisebiometrics.com/.well-known/security.txt
+  source_name: Precise Biometrics contact file
+  comment: The fingerprint software company gives security@precisebiometrics.com and a trust center page.
+
+- name: Läkemedelsverket
+  url: https://www.lakemedelsverket.se
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.lakemedelsverket.se/en/security/responsible-disclosure
+  rewards: []
+  security_txt: https://www.lakemedelsverket.se/.well-known/security.txt
+  source: https://www.lakemedelsverket.se/en/security/responsible-disclosure
+  source_name: Läkemedelsverket policy
+  comment: The Swedish Medical Products Agency gives csirt@lakemedelsverket.se and links a responsible disclosure page.
+
+- name: Digitona
+  url: https://www.digitona.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://digitona.com/.well-known/security.txt
+  source: https://digitona.com/.well-known/security.txt
+  source_name: Digitona contact file
+  comment: The Stockholm company gives security@digitona.com.
+
+- name: Digg
+  url: https://www.digg.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.digg.se/download/18.129a4fef1939e2e1c1fbc96/1762869237353/security.txt
+  source: https://www.digg.se/download/18.129a4fef1939e2e1c1fbc96/1762869237353/security.txt
+  source_name: Digg contact file
+  comment: The Swedish Agency for Digital Government gives sakerhet@digg.se, also for the public mailbox Min myndighetspost.

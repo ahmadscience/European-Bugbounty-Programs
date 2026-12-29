@@ -1629,3 +1629,271 @@
   source: https://poweroffice.no/.well-known/security.txt
   source_name: PowerOffice contact file
   comment: The accounting software company gives security@poweroffice.no.
+
+- name: NC-Spectrum
+  url: https://nc-spectrum.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://nc-spectrum.no/.well-known/security.txt
+  source: https://nc-spectrum.no/.well-known/security.txt
+  source_name: NC-Spectrum contact file
+  comment: The industrial IT and automation company gives soc@nc-spectrum.no.
+
+- name: Databank
+  url: https://databank.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://databank.no/.well-known/security.txt
+  source: https://databank.no
+  source_name: Databank site footer, org. no. 930 905 658
+  comment: NAND Technologies AS in Skodje runs the cloud service. The file gives security@databank.no.
+
+- name: Approach AI
+  url: https://approach.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://approach.no/.well-known/security.txt
+  source: https://approach.no
+  source_name: Approach site footer, org. no. 918 782 486
+  comment: The Oslo AI company gives security@approach.no.
+
+- name: Elfo
+  url: https://www.elfo.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://elfo.no/.well-known/security.txt
+  source: https://www.elfo.no
+  source_name: Elfo website
+  comment: The maker of point of sale systems for shops gives security@elfo.no.
+
+- name: Sparebanken Møre
+  url: https://www.sbm.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://sbm.no/.well-known/security.txt
+  source: https://www.sbm.no
+  source_name: Sparebanken Møre website
+  comment: The savings bank gives security@sbm.no.
+
+- name: Tekna
+  url: https://www.tekna.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://tekna.no/.well-known/security.txt
+  source: https://www.tekna.no
+  source_name: Tekna website
+  comment: The union for technology and science graduates gives security@tekna.no.
+
+- name: Arbeidstilsynet
+  url: https://www.arbeidstilsynet.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.arbeidstilsynet.no/.well-known/security.txt
+  source: https://www.arbeidstilsynet.no/.well-known/security.txt
+  source_name: Arbeidstilsynet contact file
+  comment: The Norwegian Labour Inspection Authority gives secops@arbeidstilsynet.no.
+
+- name: Vendo
+  url: https://vendo.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://vendo.no/.well-known/security.txt
+  source: https://vendo.no/.well-known/security.txt
+  source_name: Vendo contact file
+  comment: The company makes software for online auctions and art collections and gives security@vendo.no.
+
+- name: FRID IKS
+  url: https://frid-iks.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://frid-iks.no/.well-known/security.txt
+  source: https://frid-iks.no/.well-known/security.txt
+  source_name: FRID IKS contact file
+  comment: The shared IT body of Norwegian county councils gives cybersecurity@frid-iks.no.
+
+- name: Geta
+  url: https://getadigital.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.getadigital.com/.well-known/security.txt
+  source: https://www.getadigital.com/.well-known/security.txt
+  source_name: Geta contact file
+  comment: The e-commerce agency gives a security mailbox at getadigital.com.
+
+- name: Omega 365
+  url: https://omega365.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://omega365.com/security-policy
+  rewards: []
+  security_txt: https://omega365.com/.well-known/security.txt
+  source: https://omega365.com/security-policy
+  source_name: Omega 365 policy
+  comment: The business software company credits reporters if they want and runs no paid bug bounty. Reports go to security@omega365.com.
+
+- name: Sikt
+  url: https://sikt.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.sikt.no/.well-known/security.txt
+  source: https://www.sikt.no/.well-known/security.txt
+  source_name: Sikt contact file
+  comment: Norway's shared services agency for education and research gives irt@sikt.no. The policy page linked in the file blocked our automated check.
+
+- name: Olav Thon Gruppen
+  url: https://thon.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.thonhotels.com/.well-known/security.txt
+  source: https://www.thonhotels.com/.well-known/security.txt
+  source_name: Olav Thon Gruppen contact file
+  comment: The property and hotel group gives vulnerability@thon.no in the file of Thon Hotels. It asks to be contacted before tests that could cause an outage.
+
+- name: Sikom Connect
+  url: https://sikomconnect.no
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://sikomconnect.no/cybersikkerhet
+  rewards: []
+  security_txt: https://sikomconnect.no/.well-known/security.txt
+  source: https://sikomconnect.no/cybersikkerhet
+  source_name: Sikom Connect policy
+  comment: The maker of smart home systems, including Futurehome, confirms reports within 5 working days. Reports go to security@sikom.no.
+
+- name: NSM
+  url: https://nsm.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://nsm.no/.well-known/security.txt
+  source: https://nsm.no/.well-known/security.txt
+  source_name: NSM contact file
+  comment: The Norwegian National Security Authority gives cert@ncsc.no, the mailbox of the national cyber security centre.
+
+- name: NORSAR
+  url: https://www.norsar.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://norsar.no/.well-known/security.txt
+  source: https://norsar.no/.well-known/security.txt
+  source_name: NORSAR contact file
+  comment: The seismology research foundation gives security@norsar.no.
+
+- name: Medal Social
+  url: https://medalsocial.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://medalsocial.com/.well-known/security.txt
+  source: https://medalsocial.com/.well-known/security.txt
+  source_name: Medal Social contact file
+  comment: The marketing software company gives security@medalsocial.com.
+
+- name: Kommunalbanken
+  url: https://www.kbn.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.kbn.com/.well-known/security.txt
+  source: https://www.kbn.com/.well-known/security.txt
+  source_name: Kommunalbanken contact file
+  comment: The state-owned lender to municipalities gives irt@kbn.com for vulnerability reports.
+
+- name: mnemonic
+  url: https://www.mnemonic.io
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.mnemonic.io/.well-known/security.txt
+  source: https://www.mnemonic.io/.well-known/security.txt
+  source_name: mnemonic contact file
+  comment: The security company gives the mailbox of its incident response team, mirt@mnemonic.no.
+
+- name: ITX
+  url: https://itx.no
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://itx.no/vulnerability-disclosure-policy/
+  rewards: []
+  security_txt: https://itxuc.com/.well-known/security.txt
+  source: https://itx.no/vulnerability-disclosure-policy/
+  source_name: ITX policy
+  comment: ITX Norge AS confirms reports within 2 business days. Reports go to security@itxuc.com.
+
+- name: Entur
+  url: https://entur.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://entur.no/.well-known/security.txt
+  source: https://entur.no/.well-known/security.txt
+  source_name: Entur contact file
+  comment: The state-owned public transport ticketing company gives security@entur.org.
+
+- name: Direktoratet for medisinske produkter
+  url: https://www.dmp.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.dmp.no/.well-known/security.txt
+  source: https://www.dmp.no/.well-known/security.txt
+  source_name: Direktoratet for medisinske produkter contact file
+  comment: The Norwegian Medical Products Agency gives informasjonssikkerhet@dmp.no.
+
+- name: Bertel O. Steen
+  url: https://www.bos.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.bos.no/.well-known/security.txt
+  source: https://www.bos.no/.well-known/security.txt
+  source_name: Bertel O. Steen contact file
+  comment: The car dealer group gives security@bos.no.
+
+- name: FORMHEIM
+  url: https://www.formheim.no
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.formheim.no/.well-known/security-policy
+  rewards: []
+  security_txt: https://formheim.com/.well-known/security.txt
+  source: https://www.formheim.no/.well-known/security-policy
+  source_name: FORMHEIM policy
+  comment: The company credits reporters with permission and pays no bounty. Reports go to security@formheim.com.

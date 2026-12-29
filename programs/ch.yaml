@@ -2540,3 +2540,282 @@
   source: https://www.tocco.ch
   source_name: Tocco website
   comment: The software company for schools and associations gives security@tocco.ch.
+
+- name: EPS Software Engineering
+  url: https://eps.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://eps.ch/.well-known/security.txt
+  source: https://eps.ch
+  source_name: EPS website
+  comment: The software company gives security@eps.ch.
+
+- name: FMV
+  url: https://www.fmv.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://fmv.ch/.well-known/security.txt
+  source: https://www.fmv.ch
+  source_name: FMV website
+  comment: Forces Motrices Valaisannes, the hydropower company of Valais, gives security@fmv.ch.
+
+- name: Liip
+  url: https://www.liip.ch
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://liip.to/security
+  rewards: [money]
+  source: https://liip.to/security
+  source_name: Liip bug bounty page
+  comment: The digital agency decides each reward itself. Researchers must register by email before testing and follow the testing rules on the page.
+
+- name: AIAgens
+  url: https://aiagens.ch
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://aiagens.ch/vulnerability-disclosure
+  rewards: []
+  security_txt: https://aiagens.ch/.well-known/security.txt
+  source: https://aiagens.ch/vulnerability-disclosure
+  source_name: AIAgens policy, CHE-266.634.159
+  comment: Exatoshi AG runs the service and takes reports in Italian, English, German or French. Reports go to security@aiagens.ch.
+
+- name: Centura
+  url: https://www.centura.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://centura.ch/.well-known/security.txt
+  source: https://www.centura.ch
+  source_name: Centura website
+  comment: The company in Rapperswil gives security@centura.ch.
+
+- name: CHUV
+  url: https://www.chuv.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.chuv.ch/.well-known/security.txt
+  source: https://www.chuv.ch/.well-known/security.txt
+  source_name: CHUV contact file
+  comment: The Lausanne university hospital gives security@chuv.ch.
+
+- name: Genedis
+  url: https://www.genedis.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://genedis.ch/.well-known/security.txt
+  source: https://www.genedis.ch
+  source_name: Genedis website
+  comment: The energy company in Valais gives cybersecurite@genedis.ch.
+
+- name: Jurata
+  url: https://jurata.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://jurata.ch/.well-known/security.txt
+  source: https://jurata.ch/.well-known/security.txt
+  source_name: Jurata contact file
+  comment: The legal and company formation service gives security@jurata.ch.
+
+- name: Kantonsspital Winterthur
+  url: https://www.ksw.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.ksw.ch/.well-known/security.txt
+  source: https://www.ksw.ch/.well-known/security.txt
+  source_name: Kantonsspital Winterthur contact file
+  comment: The hospital gives vulnerability@ksw.ch.
+
+- name: Novasina
+  url: https://www.novasina.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://novasina.ch/.well-known/security.txt
+  source: https://www.novasina.ch
+  source_name: Novasina website
+  comment: The maker of measuring instruments in Lachen gives security@novasina.ch.
+
+- name: Canton of Zug
+  url: https://zg.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://zg.ch/.well-known/security.txt
+  source: https://zg.ch/.well-known/security.txt
+  source_name: Canton of Zug contact file
+  comment: The canton asks for vulnerability reports at it.security@zg.ch.
+
+- name: Zuger Kantonalbank
+  url: https://www.zugerkb.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.zugerkb.ch/.well-known/security.txt
+  source: https://www.zugerkb.ch/.well-known/security.txt
+  source_name: Zuger Kantonalbank contact file
+  comment: The cantonal bank asks for vulnerability reports at incidents@zugerkb.ch.
+
+- name: webcloud7
+  url: https://webcloud7.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.webcloud7.ch/.well-known/security.txt
+  source: https://www.webcloud7.ch/.well-known/security.txt
+  source_name: webcloud7 contact file
+  comment: The web company in Lucerne gives security@webcloud7.ch.
+
+- name: Canton of Lucerne
+  url: https://www.lu.ch
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://informatik.lu.ch/vdp
+  rewards: []
+  security_txt: https://www.lu.ch/.well-known/security.txt
+  source: https://informatik.lu.ch/vdp
+  source_name: Canton of Lucerne policy
+  comment: The policy covers public systems and services of the canton. Reports go to itsecurity@lu.ch.
+
+- name: Wüest Partner
+  url: https://www.wuestpartner.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.wuestpartner.com/.well-known/security.txt
+  source: https://www.wuestpartner.com/.well-known/security.txt
+  source_name: Wüest Partner contact file
+  comment: The real estate consultancy gives csirt@wuestpartner.com.
+
+- name: OST Eastern Switzerland University of Applied Sciences
+  url: https://www.ost.ch
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.ost.ch/de/vulnerability-disclosure-policy
+  rewards: []
+  security_txt: https://www.ost.ch/.well-known/security.txt
+  source: https://www.ost.ch/de/vulnerability-disclosure-policy
+  source_name: OST Eastern Switzerland University of Applied Sciences policy
+  comment: The university publishes a disclosure policy and takes reports by form.
+
+- name: WNG
+  url: https://www.wng.ch
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://security.wng.ch/policy.php
+  rewards: []
+  security_txt: https://www.wng.ch/.well-known/security.txt
+  source: https://security.wng.ch/policy.php
+  source_name: WNG policy
+  comment: WNG SA takes reports by form and pays no rewards. Its policy does not permit testing of its customers' websites.
+
+- name: Meteotest
+  url: https://meteotest.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://meteotest.ch/.well-known/security.txt
+  source: https://meteotest.ch/.well-known/security.txt
+  source_name: Meteotest contact file
+  comment: The weather and climate company in Bern gives security@meteotest.ch.
+
+- name: Kraftwerke Oberhasli
+  url: https://www.grimselstrom.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.grimselstrom.ch/.well-known/security.txt
+  source: https://www.grimselstrom.ch/.well-known/security.txt
+  source_name: Kraftwerke Oberhasli contact file
+  comment: The hydropower company at the Grimsel gives found_incident@kwo.ch.
+
+- name: instride
+  url: https://www.instride.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://instride.ch/.well-known/security.txt
+  source: https://instride.ch/.well-known/security.txt
+  source_name: instride contact file
+  comment: The digital agency gives security@instride.ch.
+
+- name: Frutiger
+  url: https://www.frutiger.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://frutiger.com/.well-known/security.txt
+  source: https://frutiger.com/.well-known/security.txt
+  source_name: Frutiger contact file
+  comment: The construction group gives it-security@frutiger.com.
+
+- name: flink think
+  url: https://www.flinkthink.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.flinkthink.ch/.well-known/security.txt
+  source: https://www.flinkthink.ch/.well-known/security.txt
+  source_name: flink think contact file
+  comment: The web agency in Pratteln gives security@flinkthink.ch.
+
+- name: ELCA
+  url: https://www.elca.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.elca.ch/.well-known/security.txt
+  source: https://www.elca.ch/.well-known/security.txt
+  source_name: ELCA contact file
+  comment: The IT services group gives security@elca.ch, also in the files of its companies SecuTix, Sumex and ELCASecurity.
+
+- name: BRUGG Group
+  url: https://www.brugg.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.brugg.com/.well-known/security.txt
+  source: https://www.brugg.com/.well-known/security.txt
+  source_name: BRUGG Group contact file
+  comment: The industrial group gives security@brugg.com.
+
+- name: finpension
+  url: https://finpension.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://finpension.ch/.well-known/security.txt
+  source: https://finpension.ch/.well-known/security.txt
+  source_name: finpension contact file
+  comment: The pension company sends reporters to a HackerOne program. The program page did not open for us, so its terms are not confirmed.
