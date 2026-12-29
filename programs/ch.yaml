@@ -1985,3 +1985,185 @@
   source: https://zvoove.ch/impressum
   source_name: zvoove Switzerland imprint, CHE-103.889.888
   comment: The staffing software company gives security@zvoove.com.
+
+- name: Actra
+  url: https://www.actra.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://actra.ch/.well-known/security.txt
+  source: https://www.actra.ch/kontakt.html
+  source_name: Actra contact page
+  comment: The web agency in Embrach gives security@actra.ch.
+
+- name: Migros Bank
+  url: https://www.migrosbank.ch
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.migrosbank.ch/fr/a-propos-de-nous/vulnerability-disclosure-policy.html
+  rewards: []
+  source: https://www.migrosbank.ch/fr/a-propos-de-nous/vulnerability-disclosure-policy.html
+  source_name: Migros Bank policy
+  comment: The bank asks for reports in English at securityresearch@migrosbank.ch. The date in its contact file has passed.
+
+- name: Swiss National Bank
+  url: https://www.snb.ch
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.snb.ch/en/particular/vdp
+  rewards: []
+  security_txt: https://www.snb.ch/.well-known/security.txt
+  source: https://www.snb.ch/en/particular/vdp
+  source_name: Swiss National Bank policy
+  comment: The central bank lists what is out of scope and how to report. The policy page gives the reporting address.
+
+- name: BERNMOBIL
+  url: https://www.bernmobil.ch
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.bernmobil.ch/en/headerfooterquicklinks/vulnerability-disclosure-policy
+  rewards: []
+  source: https://www.bernmobil.ch/en/headerfooterquicklinks/vulnerability-disclosure-policy
+  source_name: BERNMOBIL policy
+  comment: The public transport company of Bern welcomes reports from security researchers.
+
+- name: wservices
+  url: https://wservices.ch
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://wservices.ch/de/bug-bounty/
+  rewards: [money, hall-of-fame]
+  source: https://wservices.ch/de/impressum/
+  source_name: wservices imprint, CHE-116.051.771
+  comment: The web hosting company pays by PayPal or bank transfer. Read the page's change log for current amounts and test dates before testing.
+
+- name: XpertCenter
+  url: https://www.xpertcenter.ch
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.xpertcenter.ch/fr/vdp-fr/
+  rewards: []
+  source: https://www.xpertcenter.ch/fr/vdp-fr/
+  source_name: XpertCenter policy
+  comment: The vehicle claims assessor in Bern takes reports through a form on the Bug Bounty Switzerland platform.
+
+- name: Nexplore
+  url: https://www.nexplore.ch
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.nexplore.ch/security
+  rewards: []
+  source: https://www.nexplore.ch/security
+  source_name: Nexplore policy
+  comment: The software company in Thun confirms reports within 7 days and pays no compensation. Reports go to security@nexplore.ch.
+
+- name: EMU Electronic
+  url: https://www.emuag.ch
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.emuag.ch/support/vulnerability/
+  rewards: []
+  source: https://www.emuag.ch/support/vulnerability/
+  source_name: EMU Electronic reporting page
+  comment: The energy meter maker takes reports in English or German at secalert@emuag.ch.
+
+- name: Schmid Elektronik
+  url: https://schmid-elektronik.ch
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://schmid-elektronik.ch/vulnerability-disclosure-policy-en/
+  rewards: []
+  security_txt: https://schmid-elektronik.ch/.well-known/security.txt
+  source: https://schmid-elektronik.ch/vulnerability-disclosure-policy-en/
+  source_name: Schmid Elektronik policy
+  comment: The electronics company in Münchwilen takes product reports by form.
+
+- name: Schmidiger
+  url: https://www.schmidiger.ch
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.schmidiger.ch/unternehmen/schwachstellen-meldung
+  rewards: []
+  source: https://www.schmidiger.ch/unternehmen/schwachstellen-meldung
+  source_name: Schmidiger policy
+  comment: Schmidiger GmbH makes radio systems. The policy covers its hardware, software and services.
+
+- name: MicroContact
+  url: https://technosys.ch
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://technosys.ch/de/schwachstellenmeldung/
+  rewards: []
+  source: https://technosys.ch/de/impressum/
+  source_name: MicroContact imprint
+  comment: The maker of test adapters in Lostorf takes reports on its machines, products and systems by form.
+
+- name: JKS Engineering
+  url: https://www.jks.ch
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.jks.ch/en/security
+  rewards: []
+  security_txt: https://www.jks.ch/.well-known/security.txt
+  source: https://www.jks.ch/en/security
+  source_name: JKS Engineering security page
+  comment: The engineering company covers its websites, systems and products. Reports go to security@jks.ch.
+
+- name: Delta Labs
+  url: https://www.delta-labs.ch
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.delta-labs.ch/security
+  rewards: []
+  source: https://www.delta-labs.ch/privacy-policy
+  source_name: Delta Labs privacy policy
+  comment: The software company in Uetikon takes reports at security@delta-labs.ch.
+
+- name: Vademe
+  url: https://vademe.ch
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://vademe.ch/security
+  rewards: []
+  security_txt: https://vademe.ch/.well-known/security.txt
+  source: https://vademe.ch/impressum
+  source_name: Vademe imprint, CHE-350.756.202
+  comment: Gaiser Partners GmbH in Zug runs the service and promises safe harbor for reports in good faith.
+
+- name: Lexplorer
+  url: https://lexplorer.ch
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://lexplorer.ch/en/sicherheit/
+  rewards: []
+  security_txt: https://lexplorer.ch/.well-known/security.txt
+  source: https://lexplorer.ch/en/privacy/
+  source_name: Lexplorer site footer
+  comment: Byte Studio GmbH in Zurich runs the legal research service and confirms reports within 2 working days. Reports go to security@lexplorer.ch.
+
+- name: Qint
+  url: https://qint.ch
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://qint.ch/security
+  rewards: []
+  security_txt: https://qint.ch/.well-known/security.txt
+  source: https://qint.ch/legal
+  source_name: Qint legal page
+  comment: SwizzX GmbH runs the payment service. Reports go to info@qint.ch.

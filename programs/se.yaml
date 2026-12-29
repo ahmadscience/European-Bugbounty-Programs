@@ -1222,3 +1222,38 @@
   source: https://www.84grams.se/informationssakerhet
   source_name: 84 Grams security page
   comment: The internet provider promises no legal action for reports in good faith. Reports go to security@84grams.se.
+
+- name: ACRMI
+  url: https://acrmi.se
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://acrmi.se/security.html
+  rewards: []
+  security_txt: https://acrmi.se/.well-known/security.txt
+  source: https://acrmi.se/security.html
+  source_name: ACRMI disclosure page
+  comment: Friis of Sweden AB runs the service. Reports go to security@acrmi.se.
+
+- name: AmpliFlow
+  url: https://www.ampliflow.se
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.ampliflow.se/sakerhet/
+  rewards: []
+  security_txt: https://ampliflow.se/.well-known/security.txt
+  source: https://www.ampliflow.se/sakerhet/
+  source_name: AmpliFlow testing and reporting rules
+  comment: The management system software company sets rules for testing its service. Reports go to security@ampliflow.com.
+
+- name: hallon
+  url: https://www.hallon.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://hallon.se/.well-known/security.txt
+  source: https://hallon.se/.well-known/security.txt
+  source_name: hallon contact file
+  comment: The mobile operator gives security-hallon@hallon.se.

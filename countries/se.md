@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Sweden: 12 bug bounties, 53 disclosure policies and 43 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Sweden: 12 bug bounties, 55 disclosure policies and 44 security contacts, each with a link to its source.
 
-**120 named entries** · 108 active · 8 uncertain · 4 paused
+**123 named entries** · 111 active · 8 uncertain · 4 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (15) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (57) · [Contact only](#contact-only) (47) · [Hall of Fame](#hall-of-fame) (10)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (15) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (59) · [Contact only](#contact-only) (48) · [Hall of Fame](#hall-of-fame) (10)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -51,6 +51,8 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[84 Grams](https://www.84grams.se)|[Policy](https://www.84grams.se/informationssakerhet)|-|The internet provider promises no legal action for reports in good faith. Reports go to security@84grams.se.|
 |[84codes](https://www.84codes.com)|[Policy](https://www.84codes.com/security/)|-|Reports go to security@84codes.com. The company, which runs CloudAMQP, is based in Stockholm.<br>[84codes about page](https://www.84codes.com/about)|
 |[A-Electronix](https://a-electronix.se)|[Policy](https://a-electronix.se/security/)<br>[security.txt](https://a-electronix.se/.well-known/security.txt)|-|The electronics company covers all its products and software. Reports go to security@a-electronix.se.|
+|[ACRMI](https://acrmi.se)|[Policy](https://acrmi.se/security.html)<br>[security.txt](https://acrmi.se/.well-known/security.txt)|-|Friis of Sweden AB runs the service. Reports go to security@acrmi.se.|
+|[AmpliFlow](https://www.ampliflow.se)|[Policy](https://www.ampliflow.se/sakerhet/)<br>[security.txt](https://ampliflow.se/.well-known/security.txt)|-|The management system software company sets rules for testing its service. Reports go to security@ampliflow.com.|
 |[BankID](https://www.bankid.com)|[Policy](https://www.bankid.com/en/disclosure)<br>[security.txt](https://www.bankid.com/.well-known/security.txt)|-|Swedish BankID. The policy page is rendered client-side.|
 |[Batteriexperten](https://www.batteriexperten.com)|[Policy](https://www.batteriexperten.com/sv/rapportera-brist)<br>[security.txt](https://www.batteriexperten.com/.well-known/security.txt)|-|Spares Nordic AB in Malmö runs the shop. Reports go to disclosure@k-nets.se.<br>[Batteriexperten company page](https://www.batteriexperten.com/sv/om-oss)|
 |[Canon](https://global.canon) - [Axis Communications](https://www.axis.com)|[Policy](https://help.axis.com/en-us/axis-vulnerability-management-policy)<br>[security.txt](https://www.axis.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
@@ -125,6 +127,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Försvarsmakten](https://www.forsvarsmakten.se)|[security.txt](https://www.forsvarsmakten.se/.well-known/security.txt)|Swedish Armed Forces.|
 |[GigPort](https://gigport.se)|[security.txt](https://gigport.se/.well-known/security.txt)|The consultant marketplace in Ängelholm gives security@gigport.se.<br>[GigPort security page, org. no. 559321-3373](https://gigport.se/sv/sakerhet/)|
 |[Göteborgs Stad](https://goteborg.se)|[security.txt](https://goteborg.se/.well-known/security.txt)|-|
+|[hallon](https://www.hallon.se)|[security.txt](https://hallon.se/.well-known/security.txt)|The mobile operator gives security-hallon@hallon.se.|
 |[Handelsbanken](https://www.handelsbanken.se)|[security.txt](https://www.handelsbanken.se/.well-known/security.txt)|-|
 |[Inera](https://www.inera.se) - [1177](https://www.1177.se)|[security.txt](https://www.1177.se/.well-known/security.txt)|-|
 |[Kronofogden](https://www.kronofogden.se)|[security.txt](https://kronofogden.se/.well-known/security.txt)|-|

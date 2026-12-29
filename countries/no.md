@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Norway: 19 bug bounties, 70 disclosure policies and 32 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Norway: 19 bug bounties, 70 disclosure policies and 33 security contacts, each with a link to its source.
 
-**139 named entries** · 121 active · 15 uncertain · 3 paused
+**140 named entries** · 122 active · 15 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (9) · [Private bug bounties](#private-bug-bounties) (13) · [Disclosure policies](#disclosure-policies) (80) · [Contact only](#contact-only) (37) · [Hall of Fame](#hall-of-fame) (23)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (9) · [Private bug bounties](#private-bug-bounties) (13) · [Disclosure policies](#disclosure-policies) (80) · [Contact only](#contact-only) (38) · [Hall of Fame](#hall-of-fame) (23)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -165,6 +165,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Norsk Tele og Data](https://norskteleogdata.no)|[security.txt](https://norskteleogdata.no/.well-known/security.txt)|The IT and telecom company in Skedsmokorset gives soc@norskteleogdata.no.<br>[Norsk Tele og Data site footer, org. no. 985 619 271](https://norskteleogdata.no)|
 |[Norwegian Meteorological Institute](https://www.met.no)|[security.txt](https://met.no/.well-known/security.txt)|The institute behind Yr gives vulnerabilities@met.no.|
 |[NTNU](https://www.ntnu.no)|[security.txt](https://ntnu.no/.well-known/security.txt)|The university in Trondheim gives soc@ntnu.no.|
+|[OBOS](https://www.obos.no)|[security.txt](https://www.obos.no/.well-known/security.txt)|The housing cooperative gives security@obos.no for its Norwegian and Swedish sites.|
 |[Sbanken](https://www.sbanken.no)|[security.txt](https://sbanken.no/.well-known/security.txt)|Part of DNB, contact irt@dnb.no.|
 |[Secure Practice](https://securepractice.co)|[Contact](https://securepractice.co/support)<br>[security.txt](https://securepractice.co/.well-known/security.txt)|The support page gives security@securepractice.co for possible vulnerabilities. The security training company is registered in Norway.|
 |[Skatteetaten](https://www.skatteetaten.no)|[security.txt](https://www.skatteetaten.no/.well-known/security.txt)|Contact: csirt@skatteetaten.no.|

@@ -31,7 +31,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**3619 named entries** in 55 countries · 3457 active · 408 bug bounties · 1561 disclosure policies · 1488 contact only · Last updated 2026-12-29
+**3639 named entries** in 55 countries · 3477 active · 409 bug bounties · 1577 disclosure policies · 1491 contact only · Last updated 2026-12-29
 
 ## Countries
 
@@ -79,7 +79,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇲🇪 [Montenegro](countries/me.md) | - | 1 | 7 | 8 |
 | 🇳🇱 [Netherlands](countries/nl.md) | 30 | 153 | 53 | 236 |
 | 🇲🇰 [North Macedonia](countries/mk.md) | - | 3 | 13 | 16 |
-| 🇳🇴 [Norway](countries/no.md) | 19 | 70 | 32 | 121 |
+| 🇳🇴 [Norway](countries/no.md) | 19 | 70 | 33 | 122 |
 | 🇵🇱 [Poland](countries/pl.md) | 16 | 33 | 76 | 125 |
 | 🇵🇹 [Portugal](countries/pt.md) | 1 | 16 | 35 | 52 |
 | 🇷🇴 [Romania](countries/ro.md) | 3 | 46 | 61 | 110 |
@@ -89,19 +89,19 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇸🇰 [Slovakia](countries/sk.md) | 4 | 31 | 28 | 63 |
 | 🇸🇮 [Slovenia](countries/si.md) | - | 8 | 53 | 61 |
 | 🇪🇸 [Spain](countries/es.md) | 6 | 39 | 18 | 63 |
-| 🇸🇪 [Sweden](countries/se.md) | 12 | 53 | 43 | 108 |
-| 🇨🇭 [Switzerland](countries/ch.md) | 36 | 104 | 44 | 184 |
+| 🇸🇪 [Sweden](countries/se.md) | 12 | 55 | 44 | 111 |
+| 🇨🇭 [Switzerland](countries/ch.md) | 37 | 118 | 45 | 200 |
 | 🇹🇷 [Türkiye](countries/tr.md) | 1 | 34 | 22 | 57 |
 | 🇺🇦 [Ukraine](countries/ua.md) | 5 | 9 | 33 | 47 |
 | 🇬🇧 [United Kingdom](countries/gb.md) | 50 | 92 | 45 | 187 |
 | 🇻🇦 Vatican City | - | - | - | - |
 | 🇪🇺 [European Union institutions](countries/eu.md) | - | 4 | - | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 4 | 14 |
-| **Total** | **408** | **1561** | **1488** | **3457** |
+| **Total** | **409** | **1577** | **1491** | **3477** |
 
 ## Public bug bounties with cash rewards
 
-354 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
+355 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -450,6 +450,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Wise](https://wise.com)|🇬🇧 [United Kingdom](countries/gb.md)|[Bugcrowd](https://bugcrowd.com/engagements/wise)<br>[security.txt](https://wise.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|-|
 |[WithSecure](https://www.withsecure.com)|🇫🇮 [Finland](countries/fi.md)|[Policy](https://www.withsecure.com/en/about-us/vulnerability-reward-program/)|<span title="Money">💰</span>|-|
 |[Wolt](https://wolt.com)|🇫🇮 [Finland](countries/fi.md)|[HackerOne](https://hackerone.com/wolt)<br>[security.txt](https://wolt.com/.well-known/security.txt)|<span title="Money">💰</span>|The contact file points to HackerOne and expires on 2027-07-31. The delivery company is based in Helsinki.<br>[Finnish business register](https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=2646674-9)|
+|[wservices](https://wservices.ch)|🇨🇭 [Switzerland](countries/ch.md)|[Policy](https://wservices.ch/de/bug-bounty/)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|The web hosting company pays by PayPal or bank transfer. Read the page's change log for current amounts and test dates before testing.<br>[wservices imprint, CHE-116.051.771](https://wservices.ch/de/impressum/)|
 |[Xopero Software](https://xopero.com)|🇵🇱 [Poland](countries/pl.md)|[Bugcrowd](https://bugcrowd.com/engagements/xopero-software-marketplace)|<span title="Money">💰</span>|Atlassian Marketplace apps.|
 |[Xplora Technologies](https://xplora.no)|🇳🇴 [Norway](countries/no.md)|[Policy](https://static.myxplora.com/vdp/)|<span title="Money">💰</span>|Xplora reviews each report and may award a bounty in euros.|
 |[Yandex](https://yandex.com)|🇷🇺 [Russia](countries/ru.md)|[Policy](https://yandex.com/bugbounty/)|<span title="Money">💰</span>|-|

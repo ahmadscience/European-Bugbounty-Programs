@@ -1451,3 +1451,14 @@
   source: https://drdropin.no/.well-known/security.txt
   source_name: Dr.Dropin contact file
   comment: The chain of medical clinics gives security@drdropin.com.
+
+- name: OBOS
+  url: https://www.obos.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.obos.no/.well-known/security.txt
+  source: https://www.obos.no/.well-known/security.txt
+  source_name: OBOS contact file
+  comment: The housing cooperative gives security@obos.no for its Norwegian and Swedish sites.
