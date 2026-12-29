@@ -2560,3 +2560,14 @@
   source: https://www.integratiepartners.nl/security-en-privacy
   source_name: Integratiepartners security page
   comment: The software integration company takes reports at its general address with the subject Security-melding.
+
+- name: Ballast Nedam
+  url: https://www.ballast-nedam.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.ballast-nedam.nl/.well-known/security.txt
+  source: https://www.ballast-nedam.nl/.well-known/security.txt
+  source_name: Ballast Nedam contact file
+  comment: The construction company gives security@ballast-nedam.nl.

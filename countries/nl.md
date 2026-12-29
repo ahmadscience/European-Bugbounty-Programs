@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in the Netherlands: 30 bug bounties, 153 disclosure policies and 53 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in the Netherlands: 30 bug bounties, 153 disclosure policies and 54 security contacts, each with a link to its source.
 
-**248 named entries** · 236 active · 9 uncertain · 3 paused
+**249 named entries** · 237 active · 9 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (26) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (162) · [Contact only](#contact-only) (53) · [Hall of Fame](#hall-of-fame) (34)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (26) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (162) · [Contact only](#contact-only) (54) · [Hall of Fame](#hall-of-fame) (34)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -237,6 +237,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Air Miles](https://www.airmiles.nl)|[security.txt](https://www.airmiles.nl/.well-known/security.txt)|The policy page named in security.txt did not render without JavaScript.|
 |[Arnold & Siedsma](https://www.arnold-siedsma.com)|[security.txt](https://www.arnold-siedsma.com/.well-known/security.txt)|The patent and trademark firm gives security@arnold-siedsma.nl.<br>[Arnold & Siedsma privacy statement](https://www.arnold-siedsma.com/privacy-statement/)|
 |[ASML](https://www.asml.com)|[security.txt](https://www.asml.com/.well-known/security.txt)|-|
+|[Ballast Nedam](https://www.ballast-nedam.nl)|[security.txt](https://www.ballast-nedam.nl/.well-known/security.txt)|The construction company gives security@ballast-nedam.nl.|
 |[bol](https://www.bol.com)|[security.txt](https://bol.com/.well-known/security.txt)|The contact file gives rd@bol.com. The online shop is based in Utrecht.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/724500PI68UVLK7E3S11)|
 |[Booking Experts](https://www.bookingexperts.com)|[security.txt](https://www.bookingexperts.com/.well-known/security.txt)|The holiday park software company gives security@bookingexperts.com. Its trust center mentions a responsible disclosure program.<br>[Booking Experts trust center](https://www.bookingexperts.com/trust-center)|
 |[Canon](https://global.canon) - [Canon Europe](https://www.canon-europe.com)|[security.txt](https://www.canon.it/.well-known/security.txt)|The contact file on the group's local sites gives appsec@canon-europe.com, and product-security@canon-europe.com for products. The policy page blocks automated reading. The European head office is in Amstelveen.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/724500XYGKFSSGNW4611)|

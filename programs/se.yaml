@@ -275,6 +275,7 @@
   program_url: https://www.swedbank.se/bedrageri-och-sakerhet/report-a-security-flaw.html
   rewards: []
   security_txt: https://www.swedbank.se/.well-known/security.txt
+  comment: Seventeen Swedish savings banks, including Sparbanken Eken, Ölands Bank and Sörmlands Sparbank, publish the same page and send reports to responsible-disclosure@swedbank.com.
 
 - name: Telenor
   url: https://www.telenor.com
@@ -994,3 +995,1377 @@
   source: https://www.batteriexperten.com/sv/om-oss
   source_name: Batteriexperten company page
   comment: Spares Nordic AB in Malmö runs the shop. Reports go to disclosure@k-nets.se.
+
+- name: Xenit
+  url: https://xenit.se
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://xenit.se/vulnerability-disclosure-policy/
+  rewards: []
+  security_txt: https://xenit.se/.well-known/security.txt
+  source: https://xenit.se/vulnerability-disclosure-policy/
+  source_name: Xenit policy
+  comment: The Gothenburg IT services company pays no compensation. Reports go to security@xenit.se.
+
+- name: Kry
+  url: https://www.kry.se
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.kry.se/vulnerability-disclosure/
+  rewards: []
+  source: https://www.kry.se/vulnerability-disclosure/
+  source_name: Kry disclosure page
+  comment: The healthcare provider covers all its systems, apps and infrastructure. Encrypted reports go to security@kry.se.
+
+- name: Thermia
+  url: https://www.thermia.se
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.thermia.se/legal/vdppolicy/vdp-english/
+  rewards: []
+  source: https://www.thermia.se/legal/vdppolicy/vdp-english/
+  source_name: Thermia policy
+  comment: The heat pump maker confirms reports within 3 business days. Reports go to security@thermia.com.
+
+- name: Fluit
+  url: https://fluit.se
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://fluit.se/en/vulnerability-disclosure
+  rewards: []
+  security_txt: https://fluit.se/.well-known/security.txt
+  source: https://fluit.se/en/vulnerability-disclosure
+  source_name: Fluit policy
+  comment: The business software company takes reports at info@fluit.se.
+
+- name: Entit
+  url: https://www.entit.se
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.entit.se/trust
+  rewards: []
+  security_txt: https://www.entit.se/.well-known/security.txt
+  source: https://www.entit.se
+  source_name: Entit website
+  comment: The technology consultancy takes reports at info@entit.se.
+
+- name: PayAtt
+  url: https://payattclub.se
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://payattclub.se/en/about/security/
+  rewards: []
+  source: https://payattclub.se/en/about/security/
+  source_name: PayAtt security page
+  comment: The loyalty card company replies within one business day. Reports go to security@payatt.store.
+
+- name: Rimtell
+  url: https://www.rimtell.se
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.rimtell.se/en/security/
+  rewards: []
+  security_txt: https://www.rimtell.se/.well-known/security.txt
+  source: https://www.rimtell.se/en/security/
+  source_name: Rimtell security page
+  comment: The company pays no bounty. Reports go to info@rimtell.se.
+
+- name: Qollective
+  url: https://qollective.se
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://qollective.se/sakerhet
+  rewards: []
+  source: https://qollective.se/sakerhet
+  source_name: Qollective security page, org. no. 559058-1087
+  comment: The support network for women confirms reports within 3 business days. Reports go to security@qollective.se.
+
+- name: Jarel
+  url: https://jarel.se
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://jarel.se/en/security
+  rewards: []
+  security_txt: https://jarel.se/.well-known/security.txt
+  source: https://jarel.se/en/security
+  source_name: Jarel security page, org. no. 559264-7050
+  comment: Bizlution AB makes the legal software. Reports go to security@jarel.se.
+
+- name: HydX
+  url: https://www.hydx.se
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.hydx.se/en-us/product-cyber-security-incidents-or-vulnerability-reports/
+  rewards: []
+  source: https://www.hydx.se/en-us/product-cyber-security-incidents-or-vulnerability-reports/
+  source_name: HydX reporting page
+  comment: The hydraulics company takes product reports at PCIRT@hydx.se.
+
+- name: ETP Kraftelektronik
+  url: https://etpab.se
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://etpab.se/product-cyber-security-incidents-or-vulnerability-reports/
+  rewards: []
+  source: https://etpab.se/product-cyber-security-incidents-or-vulnerability-reports/
+  source_name: ETP reporting page
+  comment: The power electronics company, part of Volito Industri, has a product security team that takes reports by email.
+
+- name: Svenska PostkodLotteriet
+  url: https://www.postkodlotteriet.se
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.postkodlotteriet.se/om-oss/legalt/responsible-disclosure-en
+  rewards: []
+  security_txt: https://www.postkodlotteriet.se/.well-known/security.txt
+  source: https://www.postkodlotteriet.se/om-oss/legalt/responsible-disclosure-en
+  source_name: Swedish Postcode Lottery policy
+  comment: The Swedish Postcode Lottery takes reports through the Postcode Lottery Group program on Intigriti and pays no rewards.
+
+- name: SSP North
+  url: https://www.sspnorth.se
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.sspnorth.se/security/
+  rewards: []
+  source: https://www.sspnorth.se/security/
+  source_name: SSP North security page
+  comment: The maker of industrial safety products takes product reports at security@sspnorth.se.
+
+- name: E-Sharp
+  url: https://esharp.se
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://esharp.se/en/security/
+  rewards: []
+  security_txt: https://esharp.se/.well-known/security.txt
+  source: https://esharp.se/en/
+  source_name: E-Sharp site footer
+  comment: The software company in Kävlinge covers all its products. Reports go to security@esharp.se.
+
+- name: GigPort
+  url: https://gigport.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://gigport.se/.well-known/security.txt
+  source: https://gigport.se/sv/sakerhet/
+  source_name: GigPort security page, org. no. 559321-3373
+  comment: The consultant marketplace in Ängelholm gives security@gigport.se.
+
+- name: Tidvis
+  url: https://tidvis.se
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://tidvis.se/no/informasjonssikkerhet
+  rewards: []
+  source: https://tidvis.se/no/informasjonssikkerhet
+  source_name: Tidvis security page
+  comment: The scheduling software company for care providers takes reports at security@tidvis.se.
+
+- name: A-Electronix
+  url: https://a-electronix.se
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://a-electronix.se/security/
+  rewards: []
+  security_txt: https://a-electronix.se/.well-known/security.txt
+  source: https://a-electronix.se/security/
+  source_name: A-Electronix policy
+  comment: The electronics company covers all its products and software. Reports go to security@a-electronix.se.
+
+- name: Siteflow
+  url: https://siteflow.se
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://siteflow.se/sakerhet
+  rewards: []
+  source: https://siteflow.se/sakerhet
+  source_name: Siteflow security page, org. no. 559420-8752
+  comment: The Stockholm web agency covers the sites and services it runs. Reports go to support@siteflow.se.
+
+- name: Kundo
+  url: https://www.kundo.se
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://kb.kundo.se/guide/policy-for-inrapportering-for-sakerhetsbrister?category=driftstorningarochsakerhet
+  rewards: []
+  source: https://kb.kundo.se/guide/policy-for-inrapportering-for-sakerhetsbrister?category=driftstorningarochsakerhet
+  source_name: Kundo policy
+  comment: The customer service software company takes reports by form or at security@kundo.se.
+
+- name: "84 Grams"
+  url: https://www.84grams.se
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.84grams.se/informationssakerhet
+  rewards: []
+  source: https://www.84grams.se/informationssakerhet
+  source_name: 84 Grams security page
+  comment: The internet provider promises no legal action for reports in good faith. Reports go to security@84grams.se.
+
+- name: ACRMI
+  url: https://acrmi.se
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://acrmi.se/security.html
+  rewards: []
+  security_txt: https://acrmi.se/.well-known/security.txt
+  source: https://acrmi.se/security.html
+  source_name: ACRMI disclosure page
+  comment: Friis of Sweden AB runs the service. Reports go to security@acrmi.se.
+
+- name: AmpliFlow
+  url: https://www.ampliflow.se
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.ampliflow.se/sakerhet/
+  rewards: []
+  security_txt: https://ampliflow.se/.well-known/security.txt
+  source: https://www.ampliflow.se/sakerhet/
+  source_name: AmpliFlow testing and reporting rules
+  comment: The management system software company sets rules for testing its service. Reports go to security@ampliflow.com.
+
+- name: hallon
+  url: https://www.hallon.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://hallon.se/.well-known/security.txt
+  source: https://hallon.se/.well-known/security.txt
+  source_name: hallon contact file
+  comment: The mobile operator gives security-hallon@hallon.se.
+
+- name: Doris
+  url: https://doris.haarp.se
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://doris.haarp.se/security
+  rewards: []
+  source: https://doris.haarp.se
+  source_name: Doris site footer, org. no. 556805-1055
+  comment: HAARP AB makes the search visibility tool. Its security page tells how to report a problem.
+
+- name: "Älgamo Software"
+  url: https://algamo.se
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://algamo.se/security.html
+  rewards: []
+  source: https://algamo.se/security.html
+  source_name: Älgamo security page
+  comment: The company makes the Attestro invoice approval software. Reports go to support@algamo.se.
+
+- name: ProjAlpha
+  url: https://projalpha.se
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://projalpha.se/sakerhet-och-fortroende
+  rewards: []
+  security_txt: https://projalpha.se/.well-known/security.txt
+  source: https://projalpha.se/it-sakerhet
+  source_name: ProjAlpha site footer, org. no. 559093-8154
+  comment: The IT services company takes reports at info@projalpha.se.
+
+- name: eData Solutions
+  url: https://edata.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://edata.se/.well-known/security.txt
+  source: https://edata.se
+  source_name: eData website
+  comment: The HR, security and compliance company gives security@edata.se.
+
+- name: E-TRON
+  url: https://etron.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://etron.se/.well-known/security.txt
+  source: https://etron.se
+  source_name: E-TRON website
+  comment: The supplier of electric work vehicles gives security@etron.se.
+
+- name: Poise
+  url: https://poise.se
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://poise.se/trust
+  rewards: []
+  security_txt: https://poise.se/.well-known/security.txt
+  source: https://poise.se/trust
+  source_name: Poise trust page
+  comment: The company in Stockholm has a section for vulnerability reports. Reports go to security@poise.se.
+
+- name: Bliwa
+  url: https://www.bliwa.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://bliwa.se/.well-known/security.txt
+  source: https://bliwa.se/.well-known/security.txt
+  source_name: Bliwa contact file
+  comment: The insurer gives security@bliwa.se.
+
+- name: ChainSec
+  url: https://www.chainsec.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://chainsec.se/.well-known/security.txt
+  source: https://www.chainsec.se
+  source_name: ChainSec website
+  comment: The supplier risk and compliance software company in Gothenburg gives security@chainsec.se.
+
+- name: ICA
+  url: https://www.ica.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ica.se/.well-known/security.txt
+  source: https://ica.se/.well-known/security.txt
+  source_name: ICA contact file
+  comment: The grocery chain gives security@ica.se and opsec@ica.se. The site blocks some automated checks.
+
+- name: Karlskrona
+  url: https://www.karlskrona.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://karlskrona.se/.well-known/security.txt
+  source: https://karlskrona.se/.well-known/security.txt
+  source_name: Karlskrona contact file
+  comment: The municipality gives csirt@karlskrona.se.
+
+- name: Plikt- och prövningsverket
+  url: https://www.pliktverket.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.pliktverket.se/.well-known/security.txt
+  source: https://www.pliktverket.se/.well-known/security.txt
+  source_name: Pliktverket contact file
+  comment: The Swedish Defence Conscription and Assessment Agency gives security@pliktverket.se.
+
+- name: Region Västerbotten
+  url: https://www.regionvasterbotten.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.regionvasterbotten.se/.well-known/security.txt
+  source: https://www.regionvasterbotten.se/.well-known/security.txt
+  source_name: Region Västerbotten contact file
+  comment: The regional authority runs public health care and gives security@regionvasterbotten.se.
+
+- name: Xertified
+  url: https://xertified.se
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://xertified.se/foretag/sakerhet/
+  rewards: []
+  security_txt: https://xertified.se/.well-known/security.txt
+  source: https://xertified.se/foretag/sakerhet/
+  source_name: Xertified security page
+  comment: The security product company tells how to report a flaw. Reports go to security@xertified.com.
+
+- name: AFA Försäkring
+  url: https://www.afaforsakring.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.afaforsakring.se/security.txt
+  source: https://www.afaforsakring.se
+  source_name: AFA Försäkring website
+  comment: The work insurance company gives security@afaforsakring.se.
+
+- name: Höglandsförbundet
+  url: https://hoglandet.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://hoglandet.se/.well-known/security.txt
+  source: https://hoglandet.se/.well-known/security.txt
+  source_name: Höglandsförbundet contact file
+  comment: The joint IT and services body of municipalities in Småland gives soc@hoglandet.se.
+
+- name: Region Östergötland
+  url: https://www.regionostergotland.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.regionostergotland.se/.well-known/security.txt
+  source: https://www.regionostergotland.se/.well-known/security.txt
+  source_name: Region Östergötland contact file
+  comment: The regional authority runs public health care and gives security@regionostergotland.se.
+
+- name: Region Uppsala
+  url: https://regionuppsala.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://regionuppsala.se/.well-known/security.txt
+  source: https://regionuppsala.se/.well-known/security.txt
+  source_name: Region Uppsala contact file
+  comment: The regional authority runs public health care and gives itsakerhet@regionuppsala.se.
+
+- name: Region Sörmland
+  url: https://regionsormland.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://regionsormland.se/.well-known/security.txt
+  source: https://regionsormland.se/.well-known/security.txt
+  source_name: Region Sörmland contact file
+  comment: The regional authority runs public health care and gives security@regionsormland.se.
+
+- name: Region Kronoberg
+  url: https://regionkronoberg.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://regionkronoberg.se/.well-known/security.txt
+  source: https://regionkronoberg.se/.well-known/security.txt
+  source_name: Region Kronoberg contact file
+  comment: The regional authority runs public health care and gives security@regionkronoberg.se.
+
+- name: Precise Biometrics
+  url: https://www.precisebiometrics.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.precisebiometrics.com/.well-known/security.txt
+  source: https://www.precisebiometrics.com/.well-known/security.txt
+  source_name: Precise Biometrics contact file
+  comment: The fingerprint software company gives security@precisebiometrics.com and a trust center page.
+
+- name: Läkemedelsverket
+  url: https://www.lakemedelsverket.se
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.lakemedelsverket.se/en/security/responsible-disclosure
+  rewards: []
+  security_txt: https://www.lakemedelsverket.se/.well-known/security.txt
+  source: https://www.lakemedelsverket.se/en/security/responsible-disclosure
+  source_name: Läkemedelsverket policy
+  comment: The Swedish Medical Products Agency gives csirt@lakemedelsverket.se and links a responsible disclosure page.
+
+- name: Digitona
+  url: https://www.digitona.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://digitona.com/.well-known/security.txt
+  source: https://digitona.com/.well-known/security.txt
+  source_name: Digitona contact file
+  comment: The Stockholm company gives security@digitona.com.
+
+- name: Digg
+  url: https://www.digg.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.digg.se/download/18.129a4fef1939e2e1c1fbc96/1762869237353/security.txt
+  source: https://www.digg.se/download/18.129a4fef1939e2e1c1fbc96/1762869237353/security.txt
+  source_name: Digg contact file
+  comment: The Swedish Agency for Digital Government gives sakerhet@digg.se, also for the public mailbox Min myndighetspost.
+
+- name: Högre
+  url: https://www.hogre.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://hogre.se/.well-known/security.txt
+  source: https://www.hogre.se
+  source_name: Högre website
+  comment: The rental housing service gives security@hogre.se.
+
+- name: MedMera Bank
+  url: https://www.medmerabank.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://medmerabank.se/.well-known/security.txt
+  source: https://www.medmerabank.se
+  source_name: MedMera Bank website
+  comment: The bank gives security@medmerabank.se.
+
+- name: Standout
+  url: https://www.standout.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://standout.se/.well-known/security.txt
+  source: https://www.standout.se
+  source_name: Standout site footer, org. no. 556730-0073
+  comment: The web company in Växjö gives security@standout.se.
+
+- name: Farsight Tech Nordic
+  url: https://www.farsight.se
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.farsight.se/security-policy/
+  rewards: []
+  security_txt: https://farsight.se/.well-known/security.txt
+  source: https://www.farsight.se/security-policy/
+  source_name: Farsight policy
+  comment: The maker of the ProVide file server covers its products. Reports go to security@farsight.se.
+
+- name: Svenska Guldkorn
+  url: https://svenskaguldkorn.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://svenskaguldkorn.se/.well-known/security.txt
+  source: https://svenskaguldkorn.se
+  source_name: Svenska Guldkorn site footer, org. no. 559462-2135
+  comment: Dig That Groove AB in Gothenburg runs the site. The file gives security@svenskaguldkorn.se.
+
+- name: Svenska Fotbollförbundet
+  url: https://www.svenskfotboll.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.svenskfotboll.se/.well-known/security.txt
+  source: https://www.svenskfotboll.se/.well-known/security.txt
+  source_name: Swedish Football Association contact file
+  comment: The Swedish Football Association gives security@svenskfotboll.se.
+
+- name: Beijer Electronics
+  url: https://www.beijerelectronics.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.beijerelectronics.com/en/Support/Security___advisories
+  rewards: []
+  security_txt: https://beijerelectronics.no/.well-known/security.txt
+  source: https://www.beijerelectronics.com/en/Support/Security___advisories
+  source_name: Beijer Electronics advisories page
+  comment: The maker of industrial operator panels in Malmö takes product reports at cs@beijerelectronics.com.
+
+- name: CANEA
+  url: https://www.canea.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.canea.se/.well-known/security.txt
+  source: https://www.canea.se
+  source_name: CANEA site footer
+  comment: The management system software company in Gothenburg has a dedicated vulnerability mailbox in its contact file.
+
+- name: Sajn
+  url: https://www.sajn.se
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.sajn.se/trust
+  rewards: []
+  security_txt: https://sajn.se/.well-known/security.txt
+  source: https://www.sajn.se/trust
+  source_name: Sajn trust page
+  comment: RIBBAN AB runs the e-signature service. Reports go to security@sajn.se.
+
+- name: Arbetsförmedlingen
+  url: https://arbetsformedlingen.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://arbetsformedlingen.se/download/18.28feed2519e47aff4a520d6/1797349195980/security.txt
+  source: https://arbetsformedlingen.se/download/18.28feed2519e47aff4a520d6/1797349195980/security.txt
+  source_name: Arbetsförmedlingen contact file
+  comment: The Swedish Public Employment Service gives security@arbetsformedlingen.se.
+
+- name: Bravomedia
+  url: https://bravomedia.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.bravomedia.se/.well-known/security.txt
+  source: https://bravomedia.se
+  source_name: Bravomedia website
+  comment: The web agency gives security@bravomedia.se.
+
+- name: Edith Care
+  url: https://edithcare.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.edithcare.se/.well-known/security.txt
+  source: https://edithcare.se
+  source_name: Edith Care site footer
+  comment: The Stockholm care software company gives security@edithcare.se.
+
+- name: Evoma
+  url: https://evoma.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://evoma.se/.well-known/security.txt
+  source: https://evoma.se
+  source_name: Evoma website
+  comment: The company in Skövde gives security@evoma.se.
+
+- name: Expisoft
+  url: https://www.expisoft.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://expisoft.se/.well-known/security.txt
+  source: https://expisoft.se/.well-known/security.txt
+  source_name: Expisoft contact file
+  comment: The issuer of organization certificates gives security@expisoft.se.
+
+- name: Göteborg Energi
+  url: https://www.goteborgenergi.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.goteborgenergi.se/.well-known/security.txt
+  source: https://www.goteborgenergi.se/.well-known/security.txt
+  source_name: Göteborg Energi contact file
+  comment: The energy company owned by the city of Gothenburg gives security@goteborgenergi.se.
+
+- name: Karlshamn
+  url: https://www.karlshamn.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.karlshamn.se/.well-known/security.txt
+  source: https://www.karlshamn.se/.well-known/security.txt
+  source_name: Karlshamn contact file
+  comment: The municipality gives security@karlshamn.se.
+
+- name: Kepler Cloud
+  url: https://keplercloud.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://keplercloud.se/.well-known/security.txt
+  source: https://keplercloud.se/integritetspolicy/
+  source_name: Kepler Cloud privacy policy, org. no. 556858-3131
+  comment: Kepler Technologies AB runs the service. The file gives security@keplercloud.se.
+
+- name: Svenska Ledargruppen
+  url: https://www.ledargruppen.se
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.ledargruppen.se/sakerhet/sarbarhetsrapportering/
+  rewards: []
+  security_txt: https://ledargruppen.se/.well-known/security.txt
+  source: https://www.ledargruppen.se/sakerhet/sarbarhetsrapportering/
+  source_name: Svenska Ledargruppen reporting page
+  comment: The company makes the HELP24 work environment system. Reports go to security@ledargruppen.se.
+
+- name: Mälarenergi
+  url: https://www.malarenergi.se
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.malarenergi.se/om-webbplatsen/digital-security/
+  rewards: []
+  security_txt: https://www.malarenergi.se/.well-known/security.txt
+  source: https://www.malarenergi.se/om-webbplatsen/digital-security/
+  source_name: Mälarenergi reporting page
+  comment: The energy company in Västerås takes reports on its systems and services at security@malarenergi.se.
+
+- name: Nobox
+  url: https://nobox.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://nobox.se/.well-known/security.txt
+  source: https://nobox.se
+  source_name: Nobox site footer
+  comment: Noboxsolutions AB in Karlstad gives security@nobox.se.
+
+- name: Omegapoint
+  url: https://www.omegapoint.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.omegapoint.se/.well-known/security.txt
+  source: https://www.omegapoint.se
+  source_name: Omegapoint website
+  comment: The security and IT consultancy gives security@omegapoint.se.
+
+- name: Region Kalmar län
+  url: https://regionkalmar.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://regionkalmar.se/wallpaper/security.txt
+  source: https://regionkalmar.se/wallpaper/security.txt
+  source_name: Region Kalmar contact file
+  comment: The regional authority runs public health care and gives security@regionkalmar.se.
+
+- name: Institutet för Solenergikvalitet
+  url: https://solenergikvalitet.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.solenergikvalitet.se/.well-known/security.txt
+  source: https://solenergikvalitet.se
+  source_name: IFSEK site footer, org. no. 559270-1949
+  comment: The solar inspection institute gives security@solenergikvalitet.se.
+
+- name: Team8
+  url: https://www.team8.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://team8.se/.well-known/security.txt
+  source: https://www.team8.se
+  source_name: Team8 site footer
+  comment: Team Mate Communication AB gives security@team8.se.
+
+- name: Techquity
+  url: https://techquity.se
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://techquity.se/responsible-disclosure-policy/
+  rewards: []
+  security_txt: https://techquity.se/.well-known/security.txt
+  source: https://techquity.se/responsible-disclosure-policy/
+  source_name: Techquity policy
+  comment: The fund software company takes reports at security@techquity.se.
+
+- name: Tillitis
+  url: https://www.tillitis.se
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.tillitis.se/bounty-program/
+  rewards: [money,hall-of-fame]
+  security_txt: https://www.tillitis.se/.well-known/security.txt
+  source: https://bugbounty.tillitis.se
+  source_name: Tillitis bug bounty site
+  comment: The Gothenburg maker of the TKey security token decides each reward itself. It pays for flaws that leak secrets from the device, not for flaws in its websites.
+
+- name: Excedo
+  url: https://www.excedo.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.excedo.se/.well-known/security.txt
+  source: https://www.excedo.se/.well-known/security.txt
+  source_name: Excedo contact file
+  comment: The network and security company gives soc@excedo.se. Its security page needs a browser to read.
+
+- name: Konferensanläggningar
+  url: https://konferensanlaggningar.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://konferensanlaggningar.se/.well-known/security.txt
+  source: https://konferensanlaggningar.se
+  source_name: Site footer, org. no. 556442-0197
+  comment: Kontur Konferens AB runs the venue booking service. The file gives security@konferensanlaggningar.se.
+
+- name: Ledarna
+  url: https://www.ledarna.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.ledarna.se/security.txt
+  source: https://www.ledarna.se
+  source_name: Ledarna website
+  comment: The Swedish union for managers gives security@ledarna.se.
+
+- name: Ziklo Bank
+  url: https://www.ziklo.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.ziklo.com/om-oss/integritet-och-sakerhet/responsible-disclosure/
+  rewards: []
+  security_txt: https://www.ziklo.com/.well-known/security.txt
+  source: https://www.ziklo.com/om-oss/integritet-och-sakerhet/responsible-disclosure/
+  source_name: Ziklo Bank disclosure page
+  comment: The bank takes reports at responsible-disclosure@ziklo.com and does not accept demands for payment.
+
+- name: Whitespace
+  url: https://www.whitespace.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://whitespace.se/security.txt
+  source: https://www.whitespace.se
+  source_name: Whitespace website
+  comment: The web agency gives security@whitespace.se.
+
+- name: Webbhuset
+  url: https://webbhuset.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://webbhuset.se/.well-known/security.txt
+  source: https://webbhuset.se
+  source_name: Webbhuset website
+  comment: The e-commerce agency gives infosec@webbhuset.se.
+
+- name: CyberKlar
+  url: https://cyberklar.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://cyberklar.se/.well-known/security.txt
+  source: https://cyberklar.se/sakerhet
+  source_name: CyberKlar security page
+  comment: Mindverk AB makes the compliance software. The file gives security@cyberklar.se.
+
+- name: Sunne
+  url: https://www.sunne.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.sunne.se/.well-known/security.txt
+  source: https://www.sunne.se/
+  source_name: Sunne website
+  comment: The municipality gives cert@sunne.se.
+
+- name: Förvaltaren
+  url: https://www.forvaltaren.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.forvaltaren.se/.well-known/security.txt
+  source: https://www.forvaltaren.se/
+  source_name: Förvaltaren website
+  comment: The Sundbyberg housing company gives security@forvaltaren.se.
+
+- name: Botrygg
+  url: https://botrygg.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://botrygg.se/security.txt
+  source: https://botrygg.se/
+  source_name: Botrygg website
+  comment: The housing company gives security@botrygg.se.
+
+- name: Empir Industry
+  url: https://empirindustry.se
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://empirindustry.se/en/vulnerability-reporting-and-responsible-disclosure
+  rewards: []
+  security_txt: https://empirindustry.se/.well-known/security.txt
+  source: https://empirindustry.se/en/vulnerability-reporting-and-responsible-disclosure
+  source_name: Empir Industry policy
+  comment: The manufacturing software company takes reports at security@empirindustry.com.
+
+- name: Fysioterapeuterna
+  url: https://www.fysioterapeuterna.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.fysioterapeuterna.se/security.txt
+  source: https://www.fysioterapeuterna.se/
+  source_name: Fysioterapeuterna website
+  comment: The union for physiotherapists gives security@fysioterapeuterna.se.
+
+- name: Härnösand
+  url: https://www.harnosand.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://harnosand.se/.well-known/security.txt
+  source: https://www.harnosand.se/
+  source_name: Härnösand website
+  comment: The municipality gives soc@harnosand.se.
+
+- name: Kalender.se
+  url: https://kalender.se
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://kalender.se/security/
+  rewards: [hall-of-fame]
+  security_txt: https://kalender.se/.well-known/security.txt
+  source: https://kalender.se/security/
+  source_name: Kalender.se policy
+  comment: Kalender.se Online Sverige AB takes reports on its services and apps at support@kalender.se, in Swedish or English.
+
+- name: Mio
+  url: https://www.mio.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://mio.se/.well-known/security.txt
+  source: https://www.mio.se/
+  source_name: Mio website
+  comment: The furniture chain gives security@mio.se.
+
+- name: Reducero
+  url: https://reducero.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://reducero.se/.well-known/security.txt
+  source: https://reducero.se/personuppgiftspolicy
+  source_name: Reducero privacy policy, org. no. 556957-7728
+  comment: The company gives security@reducero.se.
+
+- name: Sitewatch
+  url: https://sitewatch.se
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://sitewatch.se/security
+  rewards: []
+  security_txt: https://sitewatch.se/.well-known/security.txt
+  source: https://sitewatch.se/security
+  source_name: Sitewatch reporting page
+  comment: The company takes reports on its products and services at security@sitewatch.se.
+
+- name: Täby
+  url: https://www.taby.se
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.taby.se/sakerhetsbrist
+  rewards: []
+  security_txt: https://www.taby.se/.well-known/security.txt
+  source: https://www.taby.se/sakerhetsbrist
+  source_name: Täby reporting page
+  comment: The municipality takes reports on its digital services at cyberincident@taby.se.
+
+- name: Twine
+  url: https://twine.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.twine.se/.well-known/security.txt
+  source: https://twine.se/
+  source_name: Twine site footer
+  comment: Entwine AB in Stockholm runs the service. The file gives security@twine.se.
+
+- name: "3bits"
+  url: https://3bits.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.3bits.se/.well-known/security.txt
+  source: https://3bits.se/
+  source_name: 3bits website
+  comment: The software development company gives security@3bits.se.
+
+- name: Amnesty International Sweden
+  url: https://www.amnesty.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.amnesty.se/media/security.txt
+  source: https://www.amnesty.se/media/security.txt
+  source_name: Amnesty Sweden contact file
+  comment: The Swedish section gives security@amnesty.se.
+
+- name: Billerud
+  url: https://www.billerud.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.billerud.se/.well-known/security.txt
+  source: https://www.billerud.com/
+  source_name: Billerud website
+  comment: The packaging paper company gives security@billerud.com.
+
+- name: Bygg och Teknik
+  url: https://www.byggoteknik.se
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.byggoteknik.se/security
+  rewards: []
+  security_txt: https://www.byggoteknik.se/security.txt
+  source: https://www.byggoteknik.se/security
+  source_name: Bygg och Teknik security page
+  comment: The construction trade site takes reports at security@byggoteknik.se.
+
+- name: DealGuru
+  url: https://dealguru.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.dealguru.se/.well-known/security.txt
+  source: https://dealguru.se/
+  source_name: DealGuru site footer, org. no. 559408-1761
+  comment: The discount site in Lund gives security@dealguru.se.
+
+- name: Finanskompetens
+  url: https://finanskompetens.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://finanskompetens.se/.well-known/security.txt
+  source: https://finanskompetens.se/
+  source_name: Finanskompetens website
+  comment: The training company for the finance industry gives security@finanskompetens.se.
+
+- name: Garagehjälpen
+  url: https://garagehjalpen.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://garagehjalpen.se/.well-known/security.txt
+  source: https://garagehjalpen.se/integritetspolicy
+  source_name: Garagehjälpen privacy policy, org. no. 559531-1126
+  comment: JL Media Group AB runs the site. The file gives security@garagehjalpen.se.
+
+- name: ITKoncept
+  url: https://itkoncept.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://itkoncept.se/.well-known/security.txt
+  source: https://itkoncept.se/
+  source_name: ITKoncept site footer, org. no. 556713-9901
+  comment: The Stockholm IT company also runs gateway.se. The file gives security@itkoncept.se.
+
+- name: Gislaved
+  url: https://www.gislaved.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://gislaved.se/.well-known/security.txt
+  source: https://www.gislaved.se/
+  source_name: Gislaved website
+  comment: The municipality gives security@gislaved.se.
+
+- name: Inet
+  url: https://www.inet.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.inet.se/.well-known/security.txt
+  source: https://www.inet.se/.well-known/security.txt
+  source_name: Inet contact file
+  comment: The computer retailer gives security@inet.se.
+
+- name: Swedish Institute of Space Physics
+  url: https://www.irfu.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://irfu.se/.well-known/security.txt
+  source: https://www.irfu.se/
+  source_name: IRF Uppsala website
+  comment: The institute's Uppsala office gives security@irfu.se.
+
+- name: Läkare Utan Gränser
+  url: https://lakareutangranser.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://lakareutangranser.se/.well-known/security.txt
+  source: https://lakareutangranser.se/
+  source_name: Läkare Utan Gränser website
+  comment: The Swedish section of Doctors Without Borders gives websecurity@lakareutangranser.se.
+
+- name: Lärarförsäkringar
+  url: https://www.lararforsakringar.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.lararforsakringar.se/.well-known/security.txt
+  source: https://www.lararforsakringar.se/
+  source_name: Lärarförsäkringar website
+  comment: The insurance company for teachers gives security@lararforsakringar.se.
+
+- name: Lumito
+  url: https://lumito.se
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://lumito.se/disclosure-policy
+  rewards: []
+  security_txt: https://lumito.se/.well-known/security.txt
+  source: https://lumito.se/disclosure-policy
+  source_name: Lumito policy
+  comment: The medical imaging company runs a coordinated disclosure process for its products. Reports go to security@lumito.se.
+
+- name: Meitner
+  url: https://meitner.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.meitner.se/.well-known/security.txt
+  source: https://meitner.se/
+  source_name: Meitner website
+  comment: The school platform gives security@meitner.se.
+
+- name: Migrationsverket
+  url: https://www.migrationsverket.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.migrationsverket.se/download/18.4e31eed3197084b8588dfd/1750924555266/security.txt
+  source: https://www.migrationsverket.se/download/18.4e31eed3197084b8588dfd/1750924555266/security.txt
+  source_name: Migrationsverket contact file
+  comment: The Swedish Migration Agency gives it-soc@migrationsverket.se.
+
+- name: Milleteknik
+  url: https://www.milleteknik.se
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.milleteknik.se/sakerhet
+  rewards: []
+  security_txt: https://milleteknik.se/.well-known/security.txt
+  source: https://www.milleteknik.se/sakerhet
+  source_name: Milleteknik reporting page
+  comment: The maker of battery backup units takes reports on its products and services at security@milleteknik.se.
+
+- name: Norrtälje Energi
+  url: https://www.norrtaljeenergi.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.norrtaljeenergi.se/.well-known/security.txt
+  source: https://www.norrtaljeenergi.se/
+  source_name: Norrtälje Energi website
+  comment: The energy company gives security@norrtaljeenergi.se.
+
+- name: Plick
+  url: https://plick.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://plick.se/.well-known/security.txt
+  source: https://plick.se/
+  source_name: Plick website
+  comment: Plick AB in Uppsala runs the second-hand fashion app. The file gives security@plick.se.
+
+- name: Rewell
+  url: https://rewell.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://rewell.se/.well-known/security.txt
+  source: https://rewell.se/
+  source_name: Rewell site footer
+  comment: Rewell Medical AB makes the medical record system. The file gives security@rewell.se.
+
+- name: Statistics Sweden
+  url: https://www.scb.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.scb.se/.well-known/security.txt
+  source: https://www.scb.se/.well-known/security.txt
+  source_name: Statistics Sweden contact file
+  comment: The statistics agency SCB gives security@scb.se.
+
+- name: XPD
+  url: https://xpd.se
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://xpd.se/security/vulnerability-disclosure-policy/
+  rewards: []
+  security_txt: https://xpd.se/.well-known/security.txt
+  source: https://xpd.se/security/vulnerability-disclosure-policy/
+  source_name: XPD policy
+  comment: XPD AB covers its systems and services. Reports go to sirt@xpd.se.
+
+- name: SimpleSecurity
+  url: https://www.simplesecurity.se
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.simplesecurity.se/securing-with-community.html
+  rewards: [swag,hall-of-fame]
+  security_txt: https://simplesecurity.se/.well-known/security.txt
+  source: https://www.simplesecurity.se/privacy.html
+  source_name: SimpleSecurity privacy notice, org. no. 559601-2756
+  comment: Simplesecurity Nordic AB gives a free six-month account for a serious finding and public credit on request. Reports go to security@simplesecurity.se.
+
+- name: Fastighetsvärlden
+  url: https://www.fastighetsvarlden.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.fastighetsvarlden.se/.well-known/security.txt
+  source: https://www.fastighetsvarlden.se/
+  source_name: Fastighetsvärlden website
+  comment: The property trade magazine gives security@fastighetsvarlden.se.
+
+- name: Orbital Systems
+  url: https://www.orbital-systems.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.orbital-systems.com/vulnerability-disclosure-policy
+  rewards: []
+  security_txt: https://www.orbital-systems.com/.well-known/security.txt
+  source: https://www.orbital-systems.com/vulnerability-disclosure-policy
+  source_name: Orbital Systems policy
+  comment: The maker of water-saving showers takes reports at security@orbital-systems.com.
+
+- name: Vetlanda
+  url: https://vetlanda.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://vetlanda.se/.well-known/security.txt
+  source: https://vetlanda.se/
+  source_name: Vetlanda website
+  comment: The municipality uses the joint security team of the Höglandet municipalities, soc@hoglandet.se.
+
+- name: Sävsjö
+  url: https://www.savsjo.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://savsjo.se/.well-known/security.txt
+  source: https://www.savsjo.se/
+  source_name: Sävsjö website
+  comment: The municipality uses the joint security team of the Höglandet municipalities, soc@hoglandet.se.
+
+- name: Köping
+  url: https://www.koping.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://koping.se/.well-known/security.txt
+  source: https://www.koping.se/
+  source_name: Köping website
+  comment: The municipality gives its security department, sakerhetsavdelningen@koping.se.
+
+- name: Västtrafik
+  url: https://www.vasttrafik.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.vasttrafik.se/.well-known/security.txt
+  source: https://www.vasttrafik.se/
+  source_name: Västtrafik website
+  comment: The public transport company of western Sweden gives itsak@vasttrafik.se.
+
+- name: Swedish Defence University
+  url: https://www.fhs.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.fhs.se/download/18.7c7dc22718a9c7a3a771a4f/1773136751447/security.txt
+  source: https://www.fhs.se/
+  source_name: Swedish Defence University website
+  comment: The university gives its incident response team, irt@fhs.se.
+
+- name: Nikka Systems
+  url: https://nikkasystems.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://nikkasystems.com/.well-known/security.txt
+  source: https://nikkasystems.com/
+  source_name: Nikka Systems site footer, org. no. 559132-8116
+  comment: The Malmö security company gives security@nikkasystems.com.

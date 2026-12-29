@@ -1000,3 +1000,55 @@ About 18,800 pages with a policy-like address were read: 5,383 Danish, 5,622 Aus
 - DSN, Lolland Kommune, Secret Escapes, HomeServe France, Nexxwave, PS Cloud Services, Wemolo, DKNYT, the Interior Ministry and migration.gv.at end on 2026-12-31. Digitaal Vlaanderen and BizzAssist end on 2027-01-01, karriere.at and Schwarz Informatik in mid-January, and Tensor, Viborg, Wiener Städtische and myID.be at the end of January.
 
 **Link check.** On 2026-12-29 a full check of 9,947 URLs, run before the last 27 entries, returned 9,401 ok, 538 blocked and 8 dead. All eight are the older entries already known: SNYFT, Verify.ge and the Canton of Jura. The addresses added after that were opened separately and none returned 404.
+
+## Host-inventory pass · Switzerland, Norway and Sweden · 2026-12-29
+
+**Method.** Same as the pass over [Denmark, Austria and Belgium](#host-inventory-pass--denmark-austria-and-belgium--2026-12-29). The December Common Crawl index and the top-site lists gave 425,184 Swiss, 143,958 Norwegian and 301,370 Swedish domains. Each country was capped at 100,000 domains, so about 325,000 Swiss, 44,000 Norwegian and 201,000 Swedish domains have not been asked. Policy pages were read with a generic link-checker user agent.
+
+| Country domain | Domains asked | Contact files found | Refused (403) | TLS, connection or timeout failures |
+|---|---|---|---|---|
+| .ch | 100,000 | 3,307 | 3,717 | 3,578 |
+| .no | 100,000 | 2,382 | 3,484 | 3,861 |
+| .se | 100,000 | 2,446 | 3,284 | 13,296 |
+
+About 26,600 pages with a policy-like address were read: 12,539 Swiss, 5,227 Norwegian and 8,831 Swedish. Parent and contact domains named in the files were asked for their own file.
+
+**Operators.** Each new entry rests on the site's imprint, terms, privacy page or footer, or on the contact file itself where the organization is plainly the owner.
+
+**Programs with published rewards**
+
+- Flenio gives CHF 100 or a year of its Team plan. wservices, Liip and Bare Bitcoin pay without a fixed table. Republik lists CHF 200 to 3,000, and its program is paused.
+- Tillitis decides each reward itself and pays for flaws that leak secrets from its TKey device. scip may pay money for highly critical flaws and gives VulDB accounts and books for others. SimpleSecurity gives a free six-month account.
+- Coop takes reports through YesWeHack and has private bounty programs that researchers can apply to join.
+- Aivie mentions voluntary rewards but says it is not a bug bounty. It is listed without a reward.
+- Kantonsspital Aarau names an address for bug bounty reports. No terms were found, so it is contact-only.
+- Norwegian takes reports through Bugcrowd. Its page blocks automated reading and its contact file has expired, so it is marked unknown.
+
+**What was added.** 415 entries: Switzerland 195, Sweden 122, Norway 91, Germany 4, the United Kingdom 2 and the Netherlands 1.
+
+**One mailbox for many banks.** Seventeen Swedish savings banks publish a contact file that names Swedbank's responsible-disclosure mailbox. They are noted in the Swedbank entry and not listed one by one. Svenska Ledargruppen, Vontobel and Ärztekasse also use one mailbox or form for several sites and are listed once.
+
+**Rejected**
+
+- Web agencies' template policies on customer sites that name the agency's mailbox, and files that still hold the placeholder user@example.com.
+- Operator outside Europe: Getty Images, Autodesk, Solplanet, ResMed, Ancestry, Equipoi, Matthews and omarchy.
+- Local sites of German, French and other European groups whose own country file is the right place, such as Prominent, Keller, Bürkert, Acatis, Thermokon, dashcloud, Aubi-plus, Bildkontakte, Yoopies, Vilgain and Paissan.
+- Already listed under the parent or owner: KONE, vidaXL, Baloise and Swisscanto, which is Zürcher Kantonalbank.
+- Sole traders, private individuals and hobby sites.
+- A general or personal mailbox only and no policy found: Weared, minutvikling, curiosa, kapy, PocketPC and similar.
+- Expired files with no policy: olavthon.no, strawberry.no, bdo.no, kid.no, sola.kommune.no, blick.ch, finstar.ch, sig-ge.ch, assura.ch, ubique.ch, bestsecret.ch and similar.
+
+**Leads left for later**
+
+- sbis.ch. Its reporting page returned 404.
+- botwork.se could not be reached, and cloudoffice.se returns 403.
+- Karolinska Institutet, the University of St. Gallen, Malmö University, Region Stockholm and Södertälje name only a general, web or abuse mailbox.
+- Expired files at organizations worth a second look: LKAB, Avarn Security, Nokas, Strawberry, the Parliamentary Ombudsmen (jo.se), Nordiska museet, Jönköping, Luleå, Konsumentverket and ZHAW.
+- Operator country not shown: cablesacier24.ch, fundraiso.ch and dmarketplace.ch.
+- Operator not named or not confirmed: dosign.ch, churz.ch, epalero.ch, justement.ch, vivento.ch, discordia.ch, campone.ch, erplight.ch, iomedia.ch, arzneimittelinfo.ch, estada.ch, metikular.ch, oddte.ch, produktiv.ch, wowoni.ch, webforge.ch, deinlokal.ch, mawt.ch, sysinfra.ch, tokentimer.ch, webeo.ch, sweatstack.no, teoria.no, skjernoyposten.no, slconsultancy.no, smartok.no, heyroes.se, notely.se, fixco.se, mobill.se, addel.se, allavisum.se, docucommit.se, enit.se, hpi.se, senzai.se, dansresa.se, webperf.se and lizensa.se.
+
+**Recheck soon**
+
+- BVK, Spital Uster, BRACK.CH, Energie 360°, CHUV, Unisanté, the Canton of Zug, the Canton of Schwyz, BitHawk, the University of Lausanne, RomandIX, NTNU, Midlaier, CalWin, YourStore, Berg-Hansen, Centriq, Kommunalbanken, instride, AFA Försäkring, Solnet, Dinotronic, Kantonsspital Baselland, Vontobel, EKZ, RBS, Zünd, Riverty, Vogel and Förvaltaren end on 2026-12-30 or 2026-12-31. Bare Bitcoin, DealGuru and Garagehjälpen end on 2027-01-01. Vetlanda and Sävsjö end on 2027-01-22, and Fremtind, scip, Billerud and ewl by the end of January.
+
+**Link check.** On 2026-12-29 a full check of 11,028 URLs, run before the last 44 entries, returned 10,491 ok, 529 blocked and 8 dead. All eight are the older entries already known: SNYFT, Verify.ge and the Canton of Jura. The addresses added after that were opened separately and none returned 404.

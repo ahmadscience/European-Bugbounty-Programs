@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Germany: 39 bug bounties, 117 disclosure policies and 117 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Germany: 39 bug bounties, 118 disclosure policies and 120 security contacts, each with a link to its source.
 
-**279 named entries** · 273 active · 3 uncertain · 3 paused
+**283 named entries** · 277 active · 3 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (35) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (119) · [Contact only](#contact-only) (118) · [Hall of Fame](#hall-of-fame) (22)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (35) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (120) · [Contact only](#contact-only) (121) · [Hall of Fame](#hall-of-fame) (22)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -162,6 +162,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[pretix](https://pretix.eu)|[Policy](https://docs.pretix.eu/trust/security/disclosure/)|-|The ticketing software maker takes reports at security@pretix.eu. It has no formal bounty and only considers paying for critical findings.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/pretix)|
 |[R+V Versicherung](https://www.ruv.de)|[Intigriti](https://app.intigriti.com/researcher/programs/ruv/rvversicherungresponsibledisclosure)<br>[security.txt](https://www.ruv.de/.well-known/security.txt)|-|The Wiesbaden insurer prefers reports through Intigriti and also accepts them at security-contact@ruv.de.<br>[R+V imprint](https://www.ruv.de/impressum)|
 |[Raidboxes](https://raidboxes.io)|[Policy](https://raidboxes.io/vulnerability-disclosure-program/)|<span title="Hall of Fame">🏆</span>|No money. Reports go to security@raidboxes.io. The WordPress host is based in Münster.<br>[Raidboxes imprint](https://raidboxes.io/legal/legal-notice/)|
+|[Riverty](https://riverty.com)|[Policy](https://riverty.com/security-policy/)<br>[security.txt](https://www.riverty.com/.well-known/security.txt)|-|Riverty Group GmbH in Baden-Baden runs the payment service. Reports go to vuln-disclosure@riverty.com.<br>[Riverty imprint](https://riverty.com/en/imprint/)|
 |[SECaaS.IT](https://secaas.it)|[Policy](https://secaas.it/en/security/)|-|The security page of the Frankfurt compliance software company takes reports at hello@secaas.it.|
 |[Securepoint](https://www.securepoint.de)|[Policy](https://www.securepoint.de/disclosure-policy)|-|The firewall maker takes reports at security@securepoint.de.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/securepoint)|
 |[SICK](https://www.sick.com)|[Policy](https://www.sick.com/de/de/product-security-incident-response-team-psirt/vulnerability-disclosure-policy/s/psirt-policy)|<span title="Hall of Fame">🏆</span>|The sensor maker takes product reports at psirt@sick.de. It states that it has no bug bounty, and names reporters in its hall of fame on request.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/SICK_AG)|
@@ -209,6 +210,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Allianz](https://www.allianz.com)|[security.txt](https://www.allianz.com/security.txt)|The contact file gives security@allianz.com; the disclosure policy page blocks automated checks.|
 |[Allianz](https://www.allianz.com) - [Allianz Direct](https://www.allianzdirect.de)|[security.txt](https://www.allianzdirect.de/.well-known/security.txt)|The contact file of the online insurer in Munich gives informationsecurity@allianzdirect.de. The file expired on 2025-12-31.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/5299008FXA9QQZ79GM59)|
 |[Amazone](https://amazone.de)|[security.txt](https://amazone.de/.well-known/security.txt)|The contact file of the farm machinery maker in Hasbergen gives psirt@amazone.de and csirt@amazone.de.<br>[Amazone imprint](https://amazone.de/de-de/impressum/impressum-86256)|
+|[ANWR Group](https://www.anwr-group.com)|[security.txt](https://anwr-group.com/.well-known/security.txt)|The retail cooperative group gives the mailbox of its information security officer, isb@anwr-group.com.|
 |[Aroundhome](https://www.aroundhome.de)|[security.txt](https://www.aroundhome.de/.well-known/security.txt)|The home improvement marketplace gives security@aroundhome.de.|
 |[ATOSS Software](https://www.atoss.com)|[security.txt](https://www.atoss.com/.well-known/security.txt)|The workforce management software company gives security@atoss.com.|
 |[Atruvia](https://atruvia.de)|[security.txt](https://atruvia.de/.well-known/security.txt)|The contact file of the IT provider of the German cooperative banks gives security-contact@atruvia.de.<br>[Atruvia imprint](https://atruvia.de/impressum)|
@@ -309,11 +311,13 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[University of Bonn](https://www.uni-bonn.de)|[security.txt](https://www.uni-bonn.de/.well-known/security.txt)|-|
 |[University of Cologne](https://uni-koeln.de)|[security.txt](https://uni-koeln.de/.well-known/security.txt)|The contact file of the university in Cologne gives it-sicherheit@uni-koeln.de.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/967600SM3NI6MOZ33N89)|
 |[University of Stuttgart](https://www.uni-stuttgart.de)|[security.txt](https://uni-stuttgart.de/.well-known/security.txt)|-|
+|[Vogel Communications Group](https://www.vogel.de)|[security.txt](https://www.vogel.de/.well-known/security.txt)|The trade publisher gives security@vogel.de.|
 |[Vorwerk](https://www.vorwerk.com)|[security.txt](https://www.vorwerk.com/.well-known/security.txt)|The contact file gives security@vorwerk.com.|
 |[WashTec](https://washtec.com)|[security.txt](https://www.washtec.com/.well-known/security.txt)|The contact file of the car wash maker in Augsburg gives cyber-security@washtec.com.<br>[WashTec imprint](https://www.washtec.com/imprint)|
 |[wbv Media](https://www.wbv.de)|[security.txt](https://wbv.de/.well-known/security.txt)|The Bielefeld publisher gives security@wbv.de.<br>[wbv Media imprint](https://www.wbv.de/impressum)|
 |[WEBSALE](https://websale.de)|[security.txt](https://websale.de/.well-known/security.txt)|The contact file of the online store platform in Nuremberg gives security@websale.de.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/391200EKPNQ0UV032502)|
 |[Weidmüller](https://www.weidmueller.com)|[security.txt](https://www.weidmueller.cz/.well-known/security.txt)|The contact file of the industrial connector maker in Detmold gives psirt@weidmueller.com. The linked policy page blocks automated reading.<br>[GLEIF LEI record](https://api.gleif.org/api/v1/lei-records/529900M91S6LTVNOPO98)|
+|[WIRmachenDRUCK](https://www.wir-machen-druck.de)|[security.txt](https://www.wir-machen-druck.de/.well-known/security.txt)|The online printer gives bugbounty@wir-machen-druck.de. Despite the address name, no bounty terms were found.|
 |[XING](https://www.xing.com)|[Contact](https://www.xing.com/.well-known/rfc-2350.txt)<br>[security.txt](https://xing.com/.well-known/security.txt)|The security team takes reports at security-reports@xing.com. The careers network is registered in Hamburg.<br>[XING legal notice](https://www.xing.com/legalnotice)|
 |[ZDF](https://www.zdf.de)|[security.txt](https://www.zdf.de/.well-known/security.txt)|The contact file gives security@zdf.de.|
 |[ZF](https://www.zf.com)|[security.txt](https://www.zf.com/.well-known/security.txt)|The contact file gives psirt@zf.com for product security and information-security@zf.com for IT; the policy page blocks automated checks.|

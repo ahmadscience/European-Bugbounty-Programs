@@ -1945,3 +1945,26 @@
   source: https://www.secretescapes.com/terms-and-conditions
   source_name: Secret Escapes terms
   comment: The travel club gives bugbounty@secretescapes.com but publishes no bounty terms.
+
+- name: HoyCall
+  url: https://hoycall.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://hoycall.co.uk/security
+  rewards: []
+  security_txt: https://hoycall.no/.well-known/security.txt
+  source: https://hoycall.no/privacy
+  source_name: HoyCall privacy policy
+  comment: The phone assistant company confirms reports within 5 working days. Reports go to security@hoycall.com.
+
+- name: Bagdock
+  url: https://bagdock.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://bagdock.ch/.well-known/security.txt
+  source: https://bagdock.com
+  source_name: Bagdock site footer, company number 16878626
+  comment: The company gives security@bagdock.com.
