@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in the Netherlands: 30 bug bounties, 151 disclosure policies and 52 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in the Netherlands: 30 bug bounties, 152 disclosure policies and 53 security contacts, each with a link to its source.
 
-**245 named entries** · 233 active · 9 uncertain · 3 paused
+**247 named entries** · 235 active · 9 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (26) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (160) · [Contact only](#contact-only) (52) · [Hall of Fame](#hall-of-fame) (34)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (26) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (161) · [Contact only](#contact-only) (53) · [Hall of Fame](#hall-of-fame) (34)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -128,6 +128,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[IQSIGHT](https://www.iqsight.com)|[Policy](https://www.iqsight.com/en/support/product-security/)|-|The video security maker, formerly part of Bosch Building Technologies, takes product reports at psirt@iqsight.com.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/IQSIGHT)|
 |[ISPWeb](https://ispweb.nl)|[Policy](https://security.ispweb.nl/)<br>[security.txt](https://security.ispweb.nl/.well-known/security.txt)|-|The internet provider's response team answers reports within three working days.<br>[ISPWeb contact page](https://www.ispweb.nl/contact)|
 |[Jumbo](https://www.jumbo.com)|[Zerocopter](https://www.jumbo.com/service/responsible-disclosure)<br>[security.txt](https://www.jumbo.com/.well-known/security.txt)|-|-|
+|[Kaartje2go](https://www.kaartje2go.nl)|[Policy](https://www.kaartje2go.nl/responsible-disclosure)<br>[security.txt](https://www.kaartje2go.nl/.well-known/security.txt)|<span title="Swag">👕</span>|The greeting card shop gives a voucher worth at least EUR 50 for each unknown problem. Reports go to security@kaartje2go.nl.|
 |[Kiwa](https://www.kiwa.com)|[Intigriti](https://www.intigriti.com/programs/kiwa/kiwavdp/detail)|-|[Kiwa](https://www.kiwa.com/en/responsible-disclosure-policy/)|
 |[Knab](https://www.knab.nl)|[Policy](https://www.knab.nl/veiligheid/beveiligingslek-melden)|-|Its security.txt expired in December 2025.|
 |[KNB](https://www.knb.nl)|[Policy](https://www.knb.nl/kwetsbaarheid-melden)<br>[security.txt](https://knb.nl/.well-known/security.txt)|-|The Dutch association of notaries takes reports at responsible-disclosure@knb.nl. It is based in The Hague.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/724500NCWBGY23ZDTX78)|
@@ -236,6 +237,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Arnold & Siedsma](https://www.arnold-siedsma.com)|[security.txt](https://www.arnold-siedsma.com/.well-known/security.txt)|The patent and trademark firm gives security@arnold-siedsma.nl.<br>[Arnold & Siedsma privacy statement](https://www.arnold-siedsma.com/privacy-statement/)|
 |[ASML](https://www.asml.com)|[security.txt](https://www.asml.com/.well-known/security.txt)|-|
 |[bol](https://www.bol.com)|[security.txt](https://bol.com/.well-known/security.txt)|The contact file gives rd@bol.com. The online shop is based in Utrecht.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/724500PI68UVLK7E3S11)|
+|[Booking Experts](https://www.bookingexperts.com)|[security.txt](https://www.bookingexperts.com/.well-known/security.txt)|The holiday park software company gives security@bookingexperts.com. Its trust center mentions a responsible disclosure program.<br>[Booking Experts trust center](https://www.bookingexperts.com/trust-center)|
 |[Canon](https://global.canon) - [Canon Europe](https://www.canon-europe.com)|[security.txt](https://www.canon.it/.well-known/security.txt)|The contact file on the group's local sites gives appsec@canon-europe.com, and product-security@canon-europe.com for products. The policy page blocks automated reading. The European head office is in Amstelveen.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/724500XYGKFSSGNW4611)|
 |[Conclusion](https://www.conclusion.nl)|[security.txt](https://conclusion.nl/.well-known/security.txt)|The IT group is based in Utrecht. Its contact file gives security@conclusion.nl.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/724500H79E2CYR4J1176)|
 |[Coolblue](https://www.coolblue.nl)|[security.txt](https://www.coolblue.nl/.well-known/security.txt)|-|

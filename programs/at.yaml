@@ -1151,3 +1151,48 @@
   source: https://innohd.at/.well-known/security-policy.txt
   source_name: innoHD policy
   comment: The hosting company covers DNS, web hosting, innoCloud and managed services. It pays no rewards. Reports go to security@innohd.at.
+
+- name: KINN
+  url: https://kinn.at
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://kinn.at/.well-known/security.txt
+  source: https://kinn.at/impressum
+  source_name: KINN imprint, FN 503145w
+  comment: The Tyrolean company behind the AI network gives security@kinn.at.
+
+- name: Multi Cash Automation
+  url: https://www.multi-cash.at
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://multi-cash.at/.well-known/security.txt
+  source: https://www.multi-cash.at/impressum
+  source_name: Multi Cash imprint
+  comment: The payment terminal company in Neuhofen gives security@multi-cash.at for software and hardware flaws.
+
+- name: PROMAN Software
+  url: https://www.promansoftware.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.promansoftware.com/security-policy/
+  rewards: []
+  security_txt: https://www.promansoftware.com/security.txt
+  source: https://www.promansoftware.com/security-policy/
+  source_name: PROMAN policy
+  comment: The Vienna software company thanks reporters on its acknowledgements page. Reports go to security@proman.at.
+
+- name: Savity
+  url: https://savity.at
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://savity.at/.well-known/security.txt
+  source: https://savity.at/impressum
+  source_name: Savity imprint
+  comment: The Vienna asset manager gives security@savity.com.

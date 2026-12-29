@@ -2525,3 +2525,26 @@
   source: https://www.wortell.nl
   source_name: Wortell site footer
   comment: The Microsoft cloud services company in Lijnden gives security@wortell.com.
+
+- name: Kaartje2go
+  url: https://www.kaartje2go.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.kaartje2go.nl/responsible-disclosure
+  rewards: [swag]
+  security_txt: https://www.kaartje2go.nl/.well-known/security.txt
+  source: https://www.kaartje2go.nl/responsible-disclosure
+  source_name: Kaartje2go disclosure page
+  comment: The greeting card shop gives a voucher worth at least EUR 50 for each unknown problem. Reports go to security@kaartje2go.nl.
+
+- name: Booking Experts
+  url: https://www.bookingexperts.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.bookingexperts.com/.well-known/security.txt
+  source: https://www.bookingexperts.com/trust-center
+  source_name: Booking Experts trust center
+  comment: The holiday park software company gives security@bookingexperts.com. Its trust center mentions a responsible disclosure program.

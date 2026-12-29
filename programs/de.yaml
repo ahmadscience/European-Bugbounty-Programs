@@ -3035,3 +3035,14 @@
   source: https://www.ruv.de/impressum
   source_name: R+V imprint
   comment: The Wiesbaden insurer prefers reports through Intigriti and also accepts them at security-contact@ruv.de.
+
+- name: Mister Spex
+  url: https://www.misterspex.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.misterspex.de/.well-known/security.txt
+  source: https://www.misterspex.de/.well-known/security.txt
+  source_name: Mister Spex contact file
+  comment: The eyewear retailer gives security@misterspex.de.

@@ -1745,3 +1745,84 @@
   source: https://wubloo.com
   source_name: Wubloo website
   comment: Hoofdvogel BV in Zoersel runs the website builder. The file gives security@wubloo.com.
+
+- name: ALT-F1
+  url: https://www.alt-f1.be
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.alt-f1.be/en/security-policy/
+  rewards: []
+  security_txt: https://alt-f1.be/.well-known/security.txt
+  source: https://www.alt-f1.be/en/security-policy/
+  source_name: ALT-F1 policy, BE 0830.560.718
+  comment: The Brussels software company confirms reports within three working days and pays no bounty.
+
+- name: Cut 'N' Paste
+  url: https://cutnpaste.be
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://cutnpaste.be/.well-known/security.txt
+  source: https://cutnpaste.be/trust/
+  source_name: Cut 'N' Paste trust page
+  comment: The company near Ghent answers reports within two working days. The file gives security@cutnpaste.be.
+
+- name: Cyberwise
+  url: https://www.cyberwise.be
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.cyberwise.be/responsibledisclosure/
+  rewards: []
+  security_txt: https://cyberwise.be/.well-known/security.txt
+  source: https://www.cyberwise.be/responsibledisclosure/
+  source_name: Cyberwise disclosure page, BE 1004.385.510
+  comment: The compliance company in Sint-Denijs-Westrem takes reports at security@cyberwise.be.
+
+- name: Immoweb
+  url: https://www.immoweb.be
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.immoweb.be/.well-known/security.txt
+  source: https://www.immoweb.be/.well-known/security.txt
+  source_name: Immoweb contact file
+  comment: The Belgian property site gives security@immoweb.be.
+
+- name: Netaxis
+  url: https://www.netaxis.be
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://netaxis.be/.well-known/security.txt
+  source: https://www.netaxis.be
+  source_name: Netaxis site footer, BE 0828.790.071
+  comment: The Brussels telecom software company gives security@netaxis.be.
+
+- name: Nexxwave
+  url: https://www.nexxwave.be
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.nexxwave.be/legal/responsible-disclosure
+  rewards: [hall-of-fame]
+  security_txt: https://nexxwave.be/.well-known/security.txt
+  source: https://www.nexxwave.be/legal/responsible-disclosure
+  source_name: Nexxwave disclosure page
+  comment: The IT company lists reporters in a hall of fame. Reports go to security@nexxwave.be.
+
+- name: BEMAC
+  url: https://www.bemac.be
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.bemac.be/security/vulnerability-disclosure-policy
+  rewards: []
+  security_txt: https://bemac.be/.well-known/security.txt
+  source: https://www.bemac.be/security/vulnerability-disclosure-policy
+  source_name: BEMAC policy page
+  comment: The fire safety company has a reporting form for the Cyber Resilience Act. The file gives cybersecurity@bemac.be.

@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Austria: 7 bug bounties, 50 disclosure policies and 50 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Austria: 7 bug bounties, 51 disclosure policies and 53 security contacts, each with a link to its source.
 
-**107 named entries** · 107 active · 0 uncertain · 0 paused
+**111 named entries** · 111 active · 0 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (50) · [Contact only](#contact-only) (50) · [Hall of Fame](#hall-of-fame) (2)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (51) · [Contact only](#contact-only) (53) · [Hall of Fame](#hall-of-fame) (2)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -67,6 +67,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[ORF](https://orf.at)|[Policy](https://der.orf.at/vdp100.html)<br>[security.txt](https://orf.at/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The policy states that ORF cannot pay a bounty because of its funding structure, but thanks reporters in a Hall of Fame and offers a token of appreciation.|
 |[Österreichische Staatsdruckerei](https://www.staatsdruckerei.at)|[Policy](https://www.staatsdruckerei.at/responsible-vulnerability/)|-|The Austrian state printing house pays no bug bounty. Reports go to csirt@staatsdruckerei.at.<br>[Staatsdruckerei imprint](https://www.staatsdruckerei.at/impressum/)|
 |[Porsche Informatik](https://porscheinformatik.com)|[Policy](https://security-report.porscheinformatik.com/security-reporting-policy/)<br>[security.txt](https://security-report.porscheinformatik.com/security.txt)|-|The policy covers the software and digital services of the car trade IT company in Salzburg. The contact file expires on 2026-12-31.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900I6GX6MT28MJA80)|
+|[PROMAN Software](https://www.promansoftware.com)|[Policy](https://www.promansoftware.com/security-policy/)<br>[security.txt](https://www.promansoftware.com/security.txt)|-|The Vienna software company thanks reporters on its acknowledgements page. Reports go to security@proman.at.|
 |[Proxmox](https://www.proxmox.com)|[Policy](https://pve.proxmox.com/wiki/Security_Reporting)<br>[security.txt](https://proxmox.com/.well-known/security.txt)|-|No bounties. Reports go to security@proxmox.com. The maker of the virtualization software is based in Vienna.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/984500A5EF393ADD6C85)|
 |[psido](https://www.psido.at)|[Policy](https://www.psido.at/services/security/)|-|The practice software company in Luftenberg takes reports at security@psido.at.<br>[psido imprint](https://www.psido.at/impressum/)|
 |[Ramser Elektrotechnik](https://www.ramser-elektro.at)|[Policy](https://www.ramser-elektro.at/ueber-uns/security-policy/)<br>[security.txt](https://ramser-elektro.at/.well-known/security.txt)|-|The policy covers products it makes and its website. Reports go to security@ramser-elektro.at.<br>[Ramser Elektrotechnik imprint](https://www.ramser-elektro.at/impressum/)|
@@ -114,11 +115,13 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[JKU Linz](https://www.jku.at)|[security.txt](https://www.jku.at/.well-known/security.txt)|-|
 |[jobs.at](https://www.jobs.at)|[security.txt](https://www.jobs.at/.well-known/security.txt)|The Linz job site gives security@jobs.at.<br>[jobs.at imprint](https://www.jobs.at/impressum)|
 |[karriere.at](https://www.karriere.at)|[security.txt](https://www.karriere.at/.well-known/security.txt)|The Linz job site gives security@karriere.at.<br>[karriere.at imprint](https://www.karriere.at/impressum)|
+|[KINN](https://kinn.at)|[security.txt](https://kinn.at/.well-known/security.txt)|The Tyrolean company behind the AI network gives security@kinn.at.<br>[KINN imprint, FN 503145w](https://kinn.at/impressum)|
 |[Kraftwerk](https://kraftwerk.co.at)|[security.txt](https://kraftwerk.co.at/.well-known/security.txt)|The Vienna digital agency gives security@kraftwerk.co.at.<br>[Kraftwerk imprint](https://www.kraftwerk.co.at/impressum)|
 |[Land Niederösterreich](https://www.noe.gv.at)|[security.txt](https://noe.gv.at/.well-known/security.txt)|The provincial government gives post.lad1itsicherheit@noel.gv.at.<br>[Land Niederösterreich imprint](https://www.noe.gv.at/noe/Impressum.html)|
 |[Land Oberösterreich](https://www.land-oberoesterreich.gv.at)|[security.txt](https://www.land-oberoesterreich.gv.at/security.txt)|The provincial government publishes its contact file at a non-standard path and gives Security@ooe.gv.at.|
 |[Land Tirol](https://www.tirol.gv.at)|[security.txt](https://tirol.gv.at/.well-known/security.txt)|The contact file points to the IT service centre of the province for security reports.|
 |[Montanuniversität Leoben](https://www.unileoben.ac.at)|[security.txt](https://unileoben.ac.at/.well-known/security.txt)|-|
+|[Multi Cash Automation](https://www.multi-cash.at)|[security.txt](https://multi-cash.at/.well-known/security.txt)|The payment terminal company in Neuhofen gives security@multi-cash.at for software and hardware flaws.<br>[Multi Cash imprint](https://www.multi-cash.at/impressum)|
 |[NÖ Landesgesundheitsagentur](https://www.landesgesundheitsagentur.at)|[security.txt](https://www.noe-lga.at/.well-known/security.txt)|Lower Austria's health agency runs the state's hospitals. The file gives cybersecurity@noe-lga.at and describes its security team.<br>[NÖ LGA imprint](https://www.landesgesundheitsagentur.at/impressum/)|
 |[ÖBB](https://www.oebb.at)|[security.txt](https://www.oebb.at/.well-known/security.txt)|The contact file of the Austrian Federal Railways in Vienna gives security@oebb.at.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900Q4SDRO8QNBBJ33)|
 |[OMV](https://www.omv.com)|[security.txt](https://www.omv.com/.well-known/security.txt)|The contact file gives security@omv.com.|
@@ -127,6 +130,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[PÖTTINGER](https://www.poettinger.at)|[security.txt](https://www.poettinger.at/.well-known/security.txt)|The farm machinery maker in Grieskirchen gives secure@poettinger.at.<br>[PÖTTINGER imprint](https://www.poettinger.at/de_at/impressum)|
 |[Raiffeisen Informatik](https://www.r-it.at)|[security.txt](https://r-it.at/.well-known/security.txt)|The Vienna IT services company gives cert@r-it.at.<br>[Raiffeisen Informatik imprint](https://www.r-it.at/impressum)|
 |[Samariterbund Linz](https://www.asb.or.at)|[security.txt](https://www.asb.or.at/.well-known/security.txt)|The Linz group of the Austrian ambulance and aid organization gives security@asb.or.at.<br>[Samariterbund Linz imprint](https://www.asb.or.at/impressum)|
+|[Savity](https://savity.at)|[security.txt](https://savity.at/.well-known/security.txt)|The Vienna asset manager gives security@savity.com.<br>[Savity imprint](https://savity.at/impressum)|
 |[Simma Electronic](https://simma.co.at)|[security.txt](https://simma.co.at/.well-known/security.txt)|The control systems company in Egg gives security@simma.co.at.<br>[Simma Electronic imprint](https://simma.co.at/impressum)|
 |[Stadt Wels](https://www.wels.gv.at)|[security.txt](https://www.wels.gv.at/.well-known/security.txt)|The city gives security@wels.gv.at.|
 |[SWARCO](https://www.swarco.com)|[security.txt](https://www.swarco.com/.well-known/security.txt)|The contact file of the traffic technology group in Wattens gives Security-Meldungen@swarco.de and has no expiry date.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900BTWJ6SISLJ5854)|

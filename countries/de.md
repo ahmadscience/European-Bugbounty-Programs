@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Germany: 39 bug bounties, 117 disclosure policies and 116 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Germany: 39 bug bounties, 117 disclosure policies and 117 security contacts, each with a link to its source.
 
-**278 named entries** · 272 active · 3 uncertain · 3 paused
+**279 named entries** · 273 active · 3 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (35) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (119) · [Contact only](#contact-only) (117) · [Hall of Fame](#hall-of-fame) (22)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (35) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (119) · [Contact only](#contact-only) (118) · [Hall of Fame](#hall-of-fame) (22)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -270,6 +270,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[m3connect](https://m3connect.de)|[security.txt](https://m3connect.de/.well-known/security.txt)|The contact file of the network provider in Aachen gives security@m3connect.de.<br>[m3connect imprint](https://www.m3connect.de/imprint/)|
 |[Mensch und Maschine](https://www.mum.de)|[security.txt](https://www.mum.de/.well-known/security.txt)|The engineering software company gives psirt@mum.de for its products and compliance@mum.de for everything else.<br>[Mensch und Maschine website](https://www.mum.de)|
 |[Micro-Epsilon](https://www.micro-epsilon.de)|[security.txt](https://www.micro-epsilon.de/.well-known/security.txt)|The contact file of the sensor maker in Ortenburg gives security@micro-epsilon.de.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900X1VBB3AKCGGM10)|
+|[Mister Spex](https://www.misterspex.de)|[security.txt](https://www.misterspex.de/.well-known/security.txt)|The eyewear retailer gives security@misterspex.de.|
 |[Munich Re](https://www.munichre.com)|[security.txt](https://www.munichre.com/.well-known/security.txt)|The contact file gives sirt@munichre.com and expires on 2026-12-31.|
 |[Neckar IT](https://www.neckar.it)|[security.txt](https://www.neckar.it/.well-known/security.txt)|The contact file of the software company in Mössingen gives security@neckar.it.<br>[Neckar IT imprint](https://neckar.it/impressum)|
 |[Next Kraftwerke](https://www.next-kraftwerke.com)|[security.txt](https://www.next-kraftwerke.com/.well-known/security.txt)|The contact file of the virtual power plant operator in Cologne gives it-security@next-kraftwerke.de.<br>[Next Kraftwerke legal notice](https://www.next-kraftwerke.com/legal-notice)|
