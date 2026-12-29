@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Austria: 7 bug bounties, 47 disclosure policies and 43 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Austria: 7 bug bounties, 50 disclosure policies and 50 security contacts, each with a link to its source.
 
-**97 named entries** · 97 active · 0 uncertain · 0 paused
+**107 named entries** · 107 active · 0 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (47) · [Contact only](#contact-only) (43) · [Hall of Fame](#hall-of-fame) (1)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (50) · [Contact only](#contact-only) (50) · [Hall of Fame](#hall-of-fame) (2)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -54,7 +54,9 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[GTech](https://www.gtech.at)|[Policy](https://www.gtech.at/en/cybersecurity)|-|The policy covers the machine builder's products, control software, web applications and cloud services.|
 |[HEAP Engineering](https://hopit.at)|[Policy](https://hopit.at/en/security.html)<br>[security.txt](https://hopit.at/.well-known/security.txt)|-|The Vienna maker of hopit Edge takes reports at security@heap-engineering.at.|
 |[HEXLE](https://hexle.at)|[Policy](https://hexle.at/en/security/)<br>[security.txt](https://hexle.at/.well-known/security.txt)|-|The hosting company pays no rewards but credits reporters on request. Reports go to security@hexle.at.<br>[HEXLE imprint](https://hexle.at/en/imprint/)|
+|[HLW St. Veit an der Glan](https://www.hlw.at)|[Policy](https://www.hlw.at/hlw-sicherheitsluecke-melden/)<br>[security.txt](https://hlw.at/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The Carinthian vocational school thanks helpers in a hall of fame. Reports go to bugs@hlw.at.<br>[HLW St. Veit imprint](https://www.hlw.at/impressum/)|
 |[IBF Solutions](https://www.ibf-solutions.com)|[Policy](https://www.ibf-solutions.com/security/cvd-policy)<br>[security.txt](https://www.ibf-solutions.com/.well-known/security.txt)|-|The policy of the machine safety software maker in Vils covers its products and online services. It pays no rewards. Reports go to security@ibf-solutions.com.<br>[IBF Solutions imprint](https://www.ibf-solutions.com/impressum)|
+|[innoHD](https://innohd.at)|[Policy](https://innohd.at/.well-known/security-policy.txt)<br>[security.txt](https://innohd.at/.well-known/security.txt)|-|The hosting company covers DNS, web hosting, innoCloud and managed services. It pays no rewards. Reports go to security@innohd.at.|
 |[it20one](https://it20one.at)|[Policy](https://it20one.at/sicherheitsrichtlinie-security-disclosure-policy/)|-|The policy covers its on-premise conversion tool and its own systems. Reports go to security@it20one.com.<br>[it20one imprint](https://it20one.at/impressum/)|
 |[loupe](https://loupe.at)|[Policy](https://loupe.at/trust-center/)|-|The software company takes reports of flaws and incidents through a form that needs no login.<br>[loupe imprint](https://loupe.at/impressum/)|
 |[medcom](https://www.medcom.at)|[Policy](https://www.medcom.at/security)<br>[security.txt](https://www.medcom.at/.well-known/security.txt)|-|The Vienna laboratory software company takes reports about labcomplete and its websites at security@medcom.at.<br>[medcom imprint](https://www.medcom.at/impressum)|
@@ -76,6 +78,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[trisoft](https://www.trisoft.at)|[Policy](https://www.trisoft.at/sicherheit)<br>[security.txt](https://trisoft.at/.well-known/security.txt)|-|The Graz software company takes reports on all its products and services at security@trisoft.at.<br>[trisoft imprint](https://www.trisoft.at/impressum)|
 |[University of Applied Sciences St. Pölten](https://www.ustp.at)|[Policy](https://www.ustp.at/de/security-disclosure-policy)<br>[security.txt](https://ustp.at/.well-known/security.txt)|-|The university runs no bug bounty and pays no rewards. Reports go to support+disclosure@ustp.at.|
 |[Unwired Networks](https://unwirednetworks.com)|[Policy](https://unwirednetworks.com/en/report-a-vulnerability/)<br>[security.txt](https://unwirednetworks.com/.well-known/security.txt)|-|The public Wi-Fi company takes reports by form or at security@unwirednetworks.com.|
+|[Wiener Städtische](https://www.wienerstaedtische.at)|[Policy](https://www.wienerstaedtische.at/online-sicherheit/responsible-disclosure.html)<br>[security.txt](https://www.wienerstaedtische.at/.well-known/security.txt)|-|The Vienna insurer pays no rewards for reports.<br>[Wiener Städtische imprint](https://www.wienerstaedtische.at/impressum.html)|
 |[willhaben](https://www.willhaben.at)|[YesWeHack](https://vdp.willhaben.at)<br>[security.txt](https://www.willhaben.at/.well-known/security.txt)|-|The policy page is a JavaScript form on a VDP portal hosted by YesWeHack; the contact file lists it as the policy.|
 |[World4You](https://www.world4you.com)|[Policy](https://www.world4you.com/unternehmen/it-sicherheit)<br>[security.txt](https://www.world4you.com/.well-known/security.txt)|-|The web host is based in Linz. Its contact file gives security@world4you.com and expires on 2026-12-31.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900AKSYAL7T9CHM52)|
 |[X-Net](https://www.x-net.at)|[Policy](https://technologies.x-net.at/de/vdp)|-|The policy covers X-Net Services and X-Net Technologies in Linz. Reports go to security@x-net.at.<br>[X-Net imprint](https://technologies.x-net.at/de/impressum)|
@@ -87,12 +90,14 @@ Only a reporting channel is documented, such as a `security.txt`.
 |Organization|Reporting|Notes and source|
 |---|---|---|
 |[AdSimple](https://www.adsimple.at)|[security.txt](https://adsimple.at/.well-known/security.txt)|The contact file gives office@adsimple.at for the Austrian agency.|
+|[AIT Austrian Institute of Technology](https://www.ait.ac.at)|[security.txt](https://www.ait.ac.at/.well-known/security.txt)|Austria's largest applied research institute gives soc@ait.ac.at.|
 |[Anton Bruckner Privatuniversität](https://www.bruckneruni.at)|[security.txt](https://www.bruckneruni.at/.well-known/security.txt)|The Linz music university gives its own CERT mailbox, cert@bruckneruni.at.|
 |[Austrian Post](https://www.post.at)|[security.txt](https://www.post.at/.well-known/security.txt)|The contact file points to the Post CSIRT RFC 2350 page, which gives csirt@post.at.|
 |[Austrian Power Grid](https://www.apg.at)|[security.txt](https://www.apg.at/.well-known/security.txt)|The Austrian electricity grid operator gives securitytxt-atri@apg.at.<br>[APG imprint](https://www.apg.at/impressum)|
 |[BDO Austria](https://www.bdo.at)|[security.txt](https://www.bdo.at/.well-known/security.txt)|The Austrian audit and advisory firm gives security@bdo.at.<br>[BDO Austria imprint](https://www.bdo.at/de-at/impressum)|
 |[Bundeskanzleramt](https://www.bundeskanzleramt.gv.at)|[security.txt](https://www.bundeskanzleramt.gv.at/.well-known/security.txt)|The contact file gives cybersicherheit@bka.gv.at.|
 |[Bundesministerium für Inneres](https://www.bmi.gv.at)|[security.txt](https://www.bmi.gv.at/.well-known/security.txt)|The contact file gives cert@dsn.gv.at and says there is no commercial bug bounty and no payment. The policy page it links to was missing on 29 December 2026.|
+|[Direktion Staatsschutz und Nachrichtendienst](https://www.dsn.gv.at)|[security.txt](https://www.dsn.gv.at/.well-known/security.txt)|Austria's domestic intelligence agency gives cert@dsn.gv.at and pays no rewards. The policy page it links to was missing in December 2026.|
 |[dm drogerie markt](https://www.dm.at)|[security.txt](https://www.dm.at/.well-known/security.txt)|The contact file gives disclosure@dm.de for the Austrian drugstore chain.|
 |[Doka](https://www.doka.com)|[security.txt](https://www.doka.com/.well-known/security.txt)|The contact file routes reports about Doka systems to security@umdaschgroup.com.|
 |[Donau Versicherung](https://www.donauversicherung.at)|[security.txt](https://www.donauversicherung.at/.well-known/security.txt)|The contact file gives security2027@donauversicherung.at; the policy page in the file returned HTTP 404 on recheck.|
@@ -100,13 +105,17 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Europapier](https://europapier.at)|[security.txt](https://europapier.at/.well-known/security.txt)|The contact file of the paper wholesaler in Vienna gives security@europapier.at.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900H8060UQ48NXW62)|
 |[Eversports](https://eversports.com)|[security.txt](https://eversports.com/.well-known/security.txt)|The contact file of the sports booking platform in Vienna gives security@eversports.com.<br>[Eversports imprint](https://www.eversportsmanager.com/imprint/)|
 |[FHV Vorarlberg University of Applied Sciences](https://www.fhv.at)|[security.txt](https://www.fhv.at/security.txt)|The university in Dornbirn gives security@fhv.at.<br>[FHV imprint](https://www.fhv.at/impressum)|
+|[FunkFeuer Wien](https://www.funkfeuer.at)|[security.txt](https://funkfeuer.at/.well-known/security.txt)|The nonprofit community network gives security@funkfeuer.at.<br>[FunkFeuer imprint](https://www.funkfeuer.at/impressum)|
 |[GGEZ.GG](https://ggez.gg)|[security.txt](https://ggez.gg/.well-known/security.txt)|The contact file gives security@ggez.gg and expires on 2027-03-31. A registered sole trader in Vienna runs the game statistics site.<br>[GGEZ.GG imprint](https://ggez.gg/impressum)|
 |[Hargassner](https://www.hargassner.com)|[security.txt](https://www.hargassner.com/.well-known/security.txt)|The contact file of the boiler maker in Weng gives product_security@hargassner.at. The Polish sites of Heiztechnik and Rakoczy use the same address.<br>[Hargassner imprint](https://www.hargassner.com/at-de/impressum)|
 |[Heute](https://www.heute.at)|[security.txt](https://heute.at/.well-known/security.txt)|DJ Digitale Medien GmbH runs the news site. The file gives security@heute.at.<br>[Heute imprint](https://www.heute.at/impressum)|
 |[INFOTECH](https://www.infotech.at)|[security.txt](https://www.infotech.at/.well-known/security.txt)|The IT and internet company in Ried im Innkreis gives security@infotech.at.<br>[INFOTECH imprint](https://www.infotech.at/impressum)|
+|[IQOQI Innsbruck](https://www.iqoqi.at)|[security.txt](https://iqoqi.at/.well-known/security.txt)|The quantum research institute gives security@iqoqi.at.<br>[IQOQI imprint](https://www.iqoqi.at/en/imprint)|
 |[JKU Linz](https://www.jku.at)|[security.txt](https://www.jku.at/.well-known/security.txt)|-|
 |[jobs.at](https://www.jobs.at)|[security.txt](https://www.jobs.at/.well-known/security.txt)|The Linz job site gives security@jobs.at.<br>[jobs.at imprint](https://www.jobs.at/impressum)|
 |[karriere.at](https://www.karriere.at)|[security.txt](https://www.karriere.at/.well-known/security.txt)|The Linz job site gives security@karriere.at.<br>[karriere.at imprint](https://www.karriere.at/impressum)|
+|[Kraftwerk](https://kraftwerk.co.at)|[security.txt](https://kraftwerk.co.at/.well-known/security.txt)|The Vienna digital agency gives security@kraftwerk.co.at.<br>[Kraftwerk imprint](https://www.kraftwerk.co.at/impressum)|
+|[Land Niederösterreich](https://www.noe.gv.at)|[security.txt](https://noe.gv.at/.well-known/security.txt)|The provincial government gives post.lad1itsicherheit@noel.gv.at.<br>[Land Niederösterreich imprint](https://www.noe.gv.at/noe/Impressum.html)|
 |[Land Oberösterreich](https://www.land-oberoesterreich.gv.at)|[security.txt](https://www.land-oberoesterreich.gv.at/security.txt)|The provincial government publishes its contact file at a non-standard path and gives Security@ooe.gv.at.|
 |[Land Tirol](https://www.tirol.gv.at)|[security.txt](https://tirol.gv.at/.well-known/security.txt)|The contact file points to the IT service centre of the province for security reports.|
 |[Montanuniversität Leoben](https://www.unileoben.ac.at)|[security.txt](https://unileoben.ac.at/.well-known/security.txt)|-|
@@ -116,6 +125,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Österreichische Sozialversicherung](https://www.sozialversicherung.at)|[security.txt](https://www.sozialversicherung.at/.well-known/security.txt)|The Austrian social insurance system gives its own CERT mailbox, reports-svcert@sozialversicherung.at.<br>[Social insurance site footer](https://www.sozialversicherung.at/cdscontent/?contentid=10007.821628)|
 |[Pädagogische Hochschule Steiermark](https://www.phst.at)|[security.txt](https://www.phst.at/.well-known/security.txt)|The teacher training college in Styria gives security@phst.at.|
 |[PÖTTINGER](https://www.poettinger.at)|[security.txt](https://www.poettinger.at/.well-known/security.txt)|The farm machinery maker in Grieskirchen gives secure@poettinger.at.<br>[PÖTTINGER imprint](https://www.poettinger.at/de_at/impressum)|
+|[Raiffeisen Informatik](https://www.r-it.at)|[security.txt](https://r-it.at/.well-known/security.txt)|The Vienna IT services company gives cert@r-it.at.<br>[Raiffeisen Informatik imprint](https://www.r-it.at/impressum)|
 |[Samariterbund Linz](https://www.asb.or.at)|[security.txt](https://www.asb.or.at/.well-known/security.txt)|The Linz group of the Austrian ambulance and aid organization gives security@asb.or.at.<br>[Samariterbund Linz imprint](https://www.asb.or.at/impressum)|
 |[Simma Electronic](https://simma.co.at)|[security.txt](https://simma.co.at/.well-known/security.txt)|The control systems company in Egg gives security@simma.co.at.<br>[Simma Electronic imprint](https://simma.co.at/impressum)|
 |[Stadt Wels](https://www.wels.gv.at)|[security.txt](https://www.wels.gv.at/.well-known/security.txt)|The city gives security@wels.gv.at.|
@@ -134,6 +144,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 
 These programs may credit researchers publicly. Terms vary.
 
+- [HLW St. Veit an der Glan](https://www.hlw.at/hlw-sicherheitsluecke-melden/)
 - [ORF](https://der.orf.at/vdp100.html)
 
 Generated from [`programs/at.yaml`](../programs/at.yaml). Do not edit this page by hand.

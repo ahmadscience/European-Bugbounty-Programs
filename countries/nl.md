@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in the Netherlands: 30 bug bounties, 142 disclosure policies and 49 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in the Netherlands: 30 bug bounties, 151 disclosure policies and 52 security contacts, each with a link to its source.
 
-**233 named entries** · 221 active · 9 uncertain · 3 paused
+**245 named entries** · 233 active · 9 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (26) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (151) · [Contact only](#contact-only) (49) · [Hall of Fame](#hall-of-fame) (34)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (26) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (160) · [Contact only](#contact-only) (52) · [Hall of Fame](#hall-of-fame) (34)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -91,6 +91,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Centric](https://centric.eu)|[Policy](https://centric.eu/nl/over-centric/trust-center/responsible-disclosure-policy/)<br>[security.txt](https://centric.eu/.well-known/security.txt)|-|The Dutch IT company takes reports at security.disclosures@centric.eu.<br>[Centric contact page](https://centric.eu/nl/contact/)|
 |[ChipSoft](https://www.chipsoft.com)|[Policy](https://www.chipsoft.com/nl-NL/responsibledisclosure)<br>[security.txt](https://www.chipsoft.com/.well-known/security.txt)|<span title="Swag">👕</span> <span title="Hall of Fame">🏆</span>|-|
 |[ClubCollect](https://www.clubcollect.com)|[Policy](https://www.clubcollect.com/en/responsible-disclosure/)|-|Reports go to rd@clubcollect.com. The membership payment service is run by NLCollect B.V. in Assen.<br>[ClubCollect contact page](https://www.clubcollect.com/en/contact/)|
+|[CycleSoftware](https://cyclesoftware.nl)|[Policy](https://cyclesoftware.nl/responsible-disclosure/)<br>[security.txt](https://cyclesoftware.nl/.well-known/security.txt)|-|The company makes software for bicycle shops. The contact file gives security@cyclesoftware.nl.|
 |[Cyso](https://cyso.com)|[Policy](https://cyso.com/responsible-disclosure-policy)|<span title="Swag">👕</span>|Rewards vary but are never cash. The hosting company, which also runs Fuga Cloud, is based in Alkmaar.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/724500TUH2GUUXZ23U78)|
 |[CZ](https://www.cz.nl)|[Policy](https://www.cz.nl/over-cz/beveiligingsprobleem-melden)<br>[security.txt](https://www.cz.nl/.well-known/security.txt)|-|-|
 |[D66](https://d66.nl)|[Policy](https://d66.nl/responsible-disclosure/)<br>[security.txt](https://d66.nl/.well-known/security.txt)|<span title="Swag">👕</span>|Each new report earns a voucher of at least 25 EUR. The political party takes reports at security@d66.nl.<br>[D66 contact page](https://d66.nl/contact/)|
@@ -130,21 +131,26 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Kiwa](https://www.kiwa.com)|[Intigriti](https://www.intigriti.com/programs/kiwa/kiwavdp/detail)|-|[Kiwa](https://www.kiwa.com/en/responsible-disclosure-policy/)|
 |[Knab](https://www.knab.nl)|[Policy](https://www.knab.nl/veiligheid/beveiligingslek-melden)|-|Its security.txt expired in December 2025.|
 |[KNB](https://www.knb.nl)|[Policy](https://www.knb.nl/kwetsbaarheid-melden)<br>[security.txt](https://knb.nl/.well-known/security.txt)|-|The Dutch association of notaries takes reports at responsible-disclosure@knb.nl. It is based in The Hague.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/724500NCWBGY23ZDTX78)|
+|[KovoKs](https://www.kovoks.nl)|[Policy](https://www.kovoks.nl/responsible-disclosure/)<br>[security.txt](https://kovoks.nl/.well-known/security.txt)|-|The hosting and software company in Culemborg takes reports at security@kovoks.nl.|
 |[KPN](https://www.kpn.com)|[Policy](https://www.kpn.com/algemeen/missie-en-privacy-statement/security-vulnerability/report-security-vulnerability.htm)<br>[security.txt](https://www.kpn.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
 |[Lameco](https://www.lameco.nl)|[Policy](https://www.lameco.nl/responsible-disclosure)<br>[security.txt](https://www.lameco.nl/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The Eindhoven software company replies within six business days and names reporters. Reports go to security@lameco.nl. The contact file expires on 2027-01-04.<br>[Lameco contact page](https://www.lameco.nl/contact)|
 |[Leiden University](https://www.universiteitleiden.nl)|[Policy](https://www.staff.universiteitleiden.nl/binaries/content/assets/ul2staff/ict/responsible-disclosure-eng.pdf)|-|Its security.txt expired in November 2026.|
 |[LUMC](https://www.lumc.nl)|[Policy](https://www.lumc.nl/coordinated-vulnerability-disclosure-cvd/)|<span title="Hall of Fame">🏆</span>|Leiden University Medical Center.|
 |[Menzis](https://www.menzis.nl)|[Policy](https://www.menzis.nl/klantenservice/responsible-disclosure)<br>[security.txt](https://www.menzis.nl/.well-known/security.txt)|-|-|
+|[Mijn Partnergroep](https://www.mijnpartnergroep.nl)|[Policy](https://www.mijnpartnergroep.nl/security-policy/)<br>[security.txt](https://mijnpartnergroep.nl/.well-known/security.txt)|-|The company promises a reward for each unknown problem, depending on severity and report quality. It names no amounts.|
 |[Mijndomein](https://www.mijndomein.nl)|[Policy](https://www.mijndomein.nl/over-mijndomein/ethisch-hacken)<br>[security.txt](https://www.mijndomein.nl/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
+|[MisterDot](https://www.misterdot.nl)|[Policy](https://www.misterdot.nl/.well-known/responsible_disclosure.txt)<br>[security.txt](https://misterdot.nl/.well-known/security.txt)|-|Encrypted reports go to security@misterdot.nl.|
 |[Myndr](https://www.myndr.nl)|[HackerOne](https://hackerone.com/myndr)|-|-|
 |[NautaDutilh](https://www.nautadutilh.com)|[Policy](https://www.nautadutilh.com/en/general-information/responsible-disclosure/)|-|The law firm is based in Rotterdam. Its contact file, which sent reports to a Zerocopter form, expired on 2026-12-18.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/724500ZOI5BPCRCB1K65)|
 |[Nebius](https://nebius.com)|[HackerOne](https://hackerone.com/nebius_ai_vdp)<br>[security.txt](https://nebius.com/.well-known/security.txt)|-|-|
 |[Nedap](https://www.nedap.com)|[Policy](https://www.nedap.com/en/coordinated-vulnerability-disclosure-policy)<br>[security.txt](https://nedap.com/.well-known/security.txt)|-|No formal bug bounty. Reports go to cvd@nedap.com. The technology company is based in Groenlo.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/724500X4WAS3V33MVX37)|
 |[NedBase](https://www.nedbase.nl)|[Policy](https://www.nedbase.nl/responsible-disclosure/)<br>[security.txt](https://www.nedbase.nl/.well-known/security.txt)|-|The web agency in Middelburg publishes its policy in Dutch and English. Reports go to security@nedbase.nl.<br>[NedBase contact page](https://www.nedbase.nl/contact/)|
+|[NederHost](https://www.nederhost.nl)|[Policy](https://www.nederhost.nl/security)<br>[security.txt](https://nederhost.nl/.well-known/security.txt)|-|The hosting company takes reports by form or at cert@nederhost.nl.|
 |[Nederlandse Loterij](https://www.nederlandseloterij.nl)|[Intigriti](https://www.intigriti.com/programs/nederlandseloterij/dutchlotteryvdp/detail)<br>[security.txt](https://www.nederlandseloterij.nl/.well-known/security.txt)|-|-|
 |[NLnet Labs](https://www.nlnetlabs.nl)|[Policy](https://www.nlnetlabs.nl/security-report/)<br>[security.txt](https://www.nlnetlabs.nl/.well-known/security.txt)|-|-|
 |[NN Group](https://www.nn-group.com)|[Policy](https://www.nn-group.com/ethical-hacking-nn-groups-responsible-disclosure-policy.htm)<br>[security.txt](https://www.nn-group.com/.well-known/security.txt)|-|-|
 |[North Sea Port](https://www.northseaport.com)|[Policy](https://www.northseaport.com/nl/responsible-disclosure)<br>[security.txt](https://northseaport.com/.well-known/security.txt)|-|Reports go to security@northseaport.com. The port covers Vlissingen, Terneuzen and Ghent. Its contact file expires on 2027-02-02.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/724500Q2L2VEYFJCFA83)|
+|[NORVATO](https://norvato.com)|[Policy](https://norvato.com/responsible-disclosure)<br>[security.txt](https://norvato.com/.well-known/security.txt)|-|The company in Amersfoort pays no rewards. Reports go to responsible.disclosure@norvato.com.|
 |[NOS](https://nos.nl)|[Policy](https://over.nos.nl/organisatie/melden-zwakke-ict-plekken/)<br>[security.txt](https://nos.nl/.well-known/security.txt)|<span title="Swag">👕</span> <span title="Hall of Fame">🏆</span>|Rewards include a collector's item T-shirt.|
 |[NPO](https://www.npo.nl)|[Policy](https://npo.nl/overnpo/privacy-en-security/responsible-disclosure)<br>[security.txt](https://npo.nl/.well-known/security.txt)|<span title="Swag">👕</span> <span title="Hall of Fame">🏆</span>|-|
 |[NS](https://www.ns.nl)|[Policy](https://ocp.ns.nl/caas/v1/media/stable/24134/data/statement-responsible-disclosure-engels.pdf)<br>[security.txt](https://www.ns.nl/.well-known/security.txt)|-|Dutch Railways.|
@@ -160,6 +166,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Pon](https://pon.com)|[Policy](https://pon.com/en/responsible-disclosures/)|-|May give a reward set by severity, form not stated.|
 |[Port of Rotterdam](https://www.portofrotterdam.com)|[Policy](https://www.portofrotterdam.com/en/responsible-disclosure)<br>[security.txt](https://portofrotterdam.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The port authority is based in Rotterdam.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/724500JSY5LM1CGP1114)|
 |[PQR](https://pqr.com)|[Policy](https://pqr.com/en/vulnerability-disclosure/)<br>[security.txt](https://pqr.com/.well-known/security.txt)|-|-|
+|[Prepr](https://prepr.io)|[Policy](https://prepr.io/responsible-disclosure)<br>[security.txt](https://prepr.io/.well-known/security.txt)|-|The content management software company in Utrecht pays no rewards. Reports go to security@prepr.io.|
 |[ProRail](https://www.prorail.nl)|[Policy](https://www.prorail.nl/responsible-disclosure)<br>[security.txt](https://www.prorail.nl/.well-known/security.txt)|-|-|
 |[Radboud University](https://www.ru.nl)|[Policy](https://www.ru.nl/over-ons/beleid-en-regelingen/privacy-en-informatieveiligheid/kwetsbaarheid-melden)<br>[security.txt](https://www.ru.nl/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
 |[Radboudumc](https://www.radboudumc.nl)|[Policy](https://www.radboudumc.nl/security/responsible-disclosure)<br>[security.txt](https://www.radboudumc.nl/.well-known/security.txt)|-|May give a reward whose form is decided case by case.|
@@ -169,12 +176,14 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Rotterdam University of Applied Sciences](https://www.rotterdamuas.com)|[Policy](https://www.rotterdamuas.com/footer/security/)|-|A reward is possible. Reports go to cert@hr.nl.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/7245002NUKN13E27G355)|
 |[Royal BAM Group](https://www.bam.com)|[Policy](https://www.bam.com/en/responsible-disclosure-policy)<br>[security.txt](https://www.bam.com/.well-known/security.txt)|-|-|
 |[Saxion](https://www.saxion.nl)|[Policy](https://www.saxion.nl/over-saxion/organisatie/coordinated-vulnerability-disclosure)<br>[security.txt](https://www.saxion.nl/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
+|[Second Love](https://www.secondlove.nl)|[Policy](https://www.secondlove.nl/responsible-disclosure.html)<br>[security.txt](https://secondlove.nl/.well-known/security.txt)|-|The dating site may give a reward for an unknown problem. It decides whether and how much, and names no amounts.|
 |[SecuDoc](https://www.secudoc.nl)|[Policy](https://www.secudoc.nl/security-policy-for-secudoc)<br>[security.txt](https://www.secudoc.nl/.well-known/security.txt)|-|The document security company in Arnhem takes reports at security@secudoc.nl.<br>[SecuDoc contact page](https://www.secudoc.nl/contact)|
 |[Security Delta](https://securitydelta.nl)|[Policy](https://securitydelta.nl/responsible-disclosure)|-|No money, but reporters may be offered a stage for their work. The Dutch security cluster is based in The Hague.|
 |[SIDN](https://www.sidn.nl)|[Policy](https://www.sidn.nl/en/cybersecurity/reporting-a-security-breach)<br>[security.txt](https://www.sidn.nl/.well-known/security.txt)|-|Registry for the .nl domain.|
 |[Siemens](https://www.siemens.com) - [Mendix](https://www.mendix.com)|[HackerOne](https://hackerone.com/mendix)<br>[security.txt](https://www.mendix.com/.well-known/security.txt)|-|Mendix was founded in Rotterdam and runs its own program within the Siemens group.|
 |[Sigmax](https://www.sigmax.nl)|[Policy](https://www.sigmax.nl/responsible-disclosure)|-|The enforcement and field service software company in Enschede takes reports at SecurityOfficer@sigmax.nl.|
 |[Signify](https://www.signify.com)|[Policy](https://www.signify.com/global/product-security/coordinated-vulnerability-disclosure)<br>[security.txt](https://www.signify.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
+|[SitePack](https://sitepack.eu)|[Policy](https://sitepack.eu/european-website-platform/report-a-vulnerability)<br>[security.txt](https://sitepack.eu/.well-known/security.txt)|-|The website platform pays no bounty but thanks reporters by name. Reports go to support@sitepack.eu.|
 |[Sketch](https://www.sketch.com)|[Policy](https://www.sketch.com/disclosure/)|-|No monetary rewards at the moment. The design tool is made by the Dutch company Sketch B.V.|
 |[Snappet](https://snappet.org)|[Policy](https://snappet.org/incl/Reporting-security-issues.pdf)<br>[security.txt](https://snappet.org/.well-known/security.txt)|-|The Utrecht maker of school learning software publishes its reporting rules as a PDF. Reports go to cvd@snappet.org.<br>[GLEIF LEI record](https://api.gleif.org/api/v1/lei-records/724500B4V5YF7VDHYC29)|
 |[Solvinity](https://www.solvinity.com)|[Policy](https://www.solvinity.com/coordinated-vulnerability-disclosure/)<br>[security.txt](https://www.solvinity.com/.well-known/security.txt)|-|-|
@@ -231,6 +240,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Conclusion](https://www.conclusion.nl)|[security.txt](https://conclusion.nl/.well-known/security.txt)|The IT group is based in Utrecht. Its contact file gives security@conclusion.nl.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/724500H79E2CYR4J1176)|
 |[Coolblue](https://www.coolblue.nl)|[security.txt](https://www.coolblue.nl/.well-known/security.txt)|-|
 |[Corendon](https://www.corendon.nl)|[security.txt](https://www.corendon.nl/.well-known/security.txt)|The contact file of the Badhoevedorp travel company gives vulnerability@corendon.nl.<br>[Corendon contact page](https://www.corendon.nl/contact)|
+|[DiscountOffice](https://www.discountoffice.nl)|[security.txt](https://www.discountoffice.nl/.well-known/security.txt)|The office supplies shop gives security@discountoffice.nl.|
 |[DSW Zorgverzekeraar](https://www.dsw.nl)|[security.txt](https://www.dsw.nl/.well-known/security.txt)|-|
 |[Eerste Kamer](https://www.eerstekamer.nl)|[security.txt](https://eerstekamer.nl/.well-known/security.txt)|The contact file of the upper house of the Dutch parliament sends reports to the national cyber security centre. It expires on 2027-01-31.|
 |[enflow](https://enflow.nl)|[security.txt](https://enflow.nl/.well-known/security.txt)|The contact file of the web agency in Alphen aan den Rijn gives security@enflow.nl.<br>[enflow contact page](https://enflow.nl/contact)|
@@ -260,6 +270,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Stedin](https://www.stedin.net)|[security.txt](https://www.stedin.net/.well-known/security.txt)|-|
 |[Sunweb Group](https://www.sunweb.nl)|[security.txt](https://www.sunweb.nl/.well-known/security.txt)|-|
 |[TenneT](https://www.tennet.eu)|[security.txt](https://www.tennet.eu/.well-known/security.txt)|-|
+|[The DJ Company](https://www.thedjcompany.nl)|[security.txt](https://thedjcompany.nl/security.txt)|The Groningen company gives security@thedjcompany.nl.<br>[The DJ Company site footer, KvK 73421413](https://www.thedjcompany.nl)|
 |[Tilburg University](https://www.tilburguniversity.edu)|[security.txt](https://www.tilburguniversity.edu/.well-known/security.txt)|-|
 |[Triple](https://triple.nl)|[security.txt](https://triple.nl/.well-known/security.txt)|The contact file of the digital agency in Alkmaar gives security@triple.nl. The file expired on 2026-05-10.<br>[GLEIF LEI record](https://api.gleif.org/api/v1/lei-records/7245005AWQF0D9EN7S35)|
 |[UX](https://ux.nl)|[security.txt](https://ux.nl/.well-known/security.txt)|The digital agency in Nijmegen takes reports at security@ux.nl and gives an encryption key.<br>[UX contacts and operator](https://ux.nl/contact/)|
@@ -271,6 +282,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[VodafoneZiggo](https://www.vodafoneziggo.nl)|[security.txt](https://www.vodafone.nl/.well-known/security.txt)|security.txt links to a reporting page that no longer shows a policy.|
 |[Wageningen University & Research](https://www.wur.nl)|[security.txt](https://www.wur.nl/.well-known/security.txt)|-|
 |[WebOké](https://www.weboke.nl)|[security.txt](https://www.weboke.nl/.well-known/security.txt)|The contact file gives security@weboke.nl and expires on 2027-11-12. WebaWere Internet Solutions BV runs the web host from Abcoude.<br>[WebOké about page](https://www.weboke.nl/en/about-us)|
+|[Wortell](https://www.wortell.nl)|[security.txt](https://wortell.nl/.well-known/security.txt)|The Microsoft cloud services company in Lijnden gives security@wortell.com.<br>[Wortell site footer](https://www.wortell.nl)|
 |[WP Provider](https://wpprovider.nl)|[security.txt](https://wpprovider.es/.well-known/security.txt)|The contact file of the WordPress host gives security@wpprovider.nl.<br>[WP Provider contact page](https://wpprovider.nl/contact/)|
 
 ## Hall of Fame

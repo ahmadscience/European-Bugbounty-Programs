@@ -1689,3 +1689,59 @@
   source: https://engiflex.be
   source_name: EngiFlex site footer, BE 0792.584.030
   comment: The engineering and IT staffing company gives security@engiflex.be.
+
+- name: Province of West Flanders
+  url: https://www.west-vlaanderen.be
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.west-vlaanderen.be/.well-known/security.txt
+  source: https://www.west-vlaanderen.be/.well-known/security.txt
+  source_name: West Flanders contact file
+  comment: The provincial government gives security@west-vlaanderen.be.
+
+- name: Valtech Group
+  url: https://www.valtechgroup.eu
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.valtechgroup.eu/en/responsible-disclosure-policy
+  rewards: []
+  security_txt: https://valtechgroup.eu/.well-known/security.txt
+  source: https://www.valtechgroup.eu/en/
+  source_name: Valtech Group site footer, BE 0466.148.445
+  comment: The machine builder in Menen pays no rewards. Machines must not be tested on site.
+
+- name: IGRETEC
+  url: https://www.igretec.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://igretec.com/.well-known/security.txt
+  source: https://www.igretec.com
+  source_name: IGRETEC website
+  comment: The public development agency for Charleroi gives websecurity@igretec.com.
+
+- name: H&B Group
+  url: https://hnbgroup.be
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://hnbgroup.be/.well-known/security.txt
+  source: https://hnbgroup.be
+  source_name: H&B Group website
+  comment: The company in Mechelen gives security@hnbgroup.be.
+
+- name: Wubloo
+  url: https://wubloo.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://wubloo.com/.well-known/security.txt
+  source: https://wubloo.com
+  source_name: Wubloo website
+  comment: Hoofdvogel BV in Zoersel runs the website builder. The file gives security@wubloo.com.

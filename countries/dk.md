@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Denmark: 3 bug bounties, 40 disclosure policies and 44 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Denmark: 3 bug bounties, 44 disclosure policies and 49 security contacts, each with a link to its source.
 
-**92 named entries** · 87 active · 5 uncertain · 0 paused
+**101 named entries** · 96 active · 5 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (3) · [Disclosure policies](#disclosure-policies) (42) · [Contact only](#contact-only) (47) · [Hall of Fame](#hall-of-fame) (3)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (3) · [Disclosure policies](#disclosure-policies) (46) · [Contact only](#contact-only) (52) · [Hall of Fame](#hall-of-fame) (3)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -28,7 +28,10 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
+|[Apoteka](https://apoteka.dk)|[Policy](https://apoteka.dk/security/vulnerability-disclosure)<br>[security.txt](https://apoteka.dk/.well-known/security.txt)|-|The pharmacy software company also covers apopro.dk. Reports go to security@apoteka.dk.|
+|[BCS](https://bcs.dk)|[Policy](https://bcs.dk/responsible-disclosure)<br>[security.txt](https://bcs.dk/.well-known/security.txt)|-|The Danish company takes reports at security@bcs.dk and answers in Danish or English.|
 |[Broberg.ai](https://broberg.ai)|[Policy](https://broberg.ai/trust)<br>[security.txt](https://broberg.ai/.well-known/security.txt)|-|Web House ApS in Blokhus answers reports within one working day at security@broberg.ai.|
+|[Budtz Innovation](https://budtzi.dk)|[Policy](https://budtzi.dk/sikkerhed/?domaene=budtzi.dk)<br>[security.txt](https://budtzi.dk/.well-known/security.txt)|-|The Copenhagen consultancy takes reports by form on its own site and the sites it runs.|
 |[Canon](https://global.canon) - [Milestone Systems](https://www.milestonesys.com)|[Policy](https://doc.milestonesys.com/latest/en-US/portal/htm/chapter-page-cve-vulnerabilitymanagementpolicy.htm)|-|The video software maker's policy covers supported XProtect products. Reports go to psirt@milestonesys.com.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/milestonesys)|
 |[Dagrofa](https://dagrofa.dk)|[Policy](https://dagrofa.dk/.well-known/responsible_disclosure.pdf)<br>[security.txt](https://dagrofa.dk/.well-known/security.txt)|-|The food retail and wholesale group in Ringsted runs no bug bounty. Reports go to sikkerhed@dagrofa.dk, and scanner-only findings are out of scope.<br>[Dagrofa contact page](https://dagrofa.dk/kontakt)|
 |[Danadresse.dk](https://danadresse.dk)|[Policy](https://danadresse.dk/aabenhed)<br>[security.txt](https://danadresse.dk/.well-known/security.txt)|-|LynBro ApS runs the address service. Its openness page promises a reply within 48 hours at security@lynbro.dk.|
@@ -46,6 +49,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[IT University of Copenhagen](https://www.itu.dk)|[Policy](https://www.itu.dk/.well-known/security-policy.txt)|-|No bug bounty.|
 |[it's ai](https://www.itsai.dk)|[Policy](https://www.itsai.dk/trust)|-|The Aalborg company confirms vulnerability reports within one business day at privacy@itsai.dk.|
 |[KinTact](https://kintact.dk)|[Policy](https://kintact.dk/security.html)<br>[security.txt](https://kintact.dk/.well-known/security.txt)|-|Digital Assist ApS takes reports at support@kintact.dk with the word Sikkerhed in the subject.|
+|[Levano](https://levano.dk)|[Policy](https://levano.dk/sikkerhed)<br>[security.txt](https://levano.io/.well-known/security.txt)|-|The legal software company sends reports to its developers. The address is security@levano.io.|
 |[Lunar](https://www.lunar.app)|[Policy](https://www.lunar.app/.well-known/vulnerability-disclosure-policy.txt)|-|Reports go to security@lunar.app. The online bank is based in Aarhus.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/98450084D5AL4091AA36)|
 |[METRO THERM](https://www.metrotherm.dk)|[Policy](https://www.metrotherm.dk/om-metro-therm/cybersikkerhed)|-|The Danish heating equipment provider publishes a confidential reporting channel.|
 |[MyJournal](https://www.myjournal.dk)|[Policy](https://www.myjournal.dk/trust)|-|MyHealth Platforms ApS runs the health record service. Reports go to kontakt@myjournal.dk.|
@@ -83,8 +87,10 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Bang & Olufsen](https://www.bang-olufsen.com)|[security.txt](https://www.bang-olufsen.com/.well-known/security.txt)|security.txt has no Expires field.|
 |[Bankdata](https://www.bankdata.dk)|[security.txt](https://www.bankdata.dk/.well-known/security.txt)|-|
 |[BilligKanel](https://billigkanel.dk)|[security.txt](https://billigkanel.dk/.well-known/security.txt)|TZTrade ApS in Vejle runs the cinnamon webshop. The file gives security@billigkanel.dk.<br>[BilligKanel contact page, CVR 41759836](https://billigkanel.dk/kontakt/)|
+|[BitTech IT](https://bittech.dk)|[security.txt](https://bittech.dk/.well-known/security.txt)|The IT support company in Hvidovre gives security@bittech.dk.<br>[BitTech site footer, CVR 37576352](https://bittech.dk)|
 |[BizzAssist](https://bizzassist.dk)|[security.txt](https://bizzassist.dk/.well-known/security.txt)|Pecunia IT ApS runs the company data service. The file gives security@bizzassist.dk.<br>[BizzAssist site footer](https://bizzassist.dk)|
 |[Campfire Security](https://campfiresecurity.dk)|[security.txt](https://campfiresecurity.dk/.well-known/security.txt)|The Danish security training company gives security@campfiresecurity.dk.<br>[Campfire Security site footer, CVR 44318563](https://campfiresecurity.dk)|
+|[Class Booking](https://class-booking.com)|[security.txt](https://class-booking.com/.well-known/security.txt)|Nahbo ApS makes the booking software. The file gives security@class-booking.com.<br>[Class Booking site footer, CVR 45880583](https://class-booking.com)|
 |[ClearContract](https://clearcontract.dk)|[security.txt](https://clearcontract.dk/.well-known/security.txt)|The contract software company in Aarhus gives security@clearcontract.dk.<br>[ClearContract site footer, CVR 44331969](https://clearcontract.dk)|
 |[Danish Agro](https://danishagro.com)|[security.txt](https://danishagro.com/.well-known/security.txt)|The contact file of the farm supply group in Karise gives security@danishagro.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/5299004SF5LN10PLR080)|
 |[Danish Meteorological Institute](https://www.dmi.dk)|[security.txt](https://dmi.dk/.well-known/security.txt)|The Danish weather service gives security@dmi.dk.<br>[DMI contact page](https://www.dmi.dk/kontakt)|
@@ -93,6 +99,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[DR](https://www.dr.dk)|[security.txt](https://www.dr.dk/.well-known/security.txt)|Danish public broadcaster.|
 |[DSB](https://www.dsb.dk)|[security.txt](https://www.dsb.dk/.well-known/security.txt)|The policy page linked from security.txt returned 404 in December 2026.|
 |[FanDays](https://fodboldpakker.dk)|[security.txt](https://fodboldpakker.dk/.well-known/security.txt)|FanDays ApS in Søborg sells football trips. The file gives security@fodboldpakker.dk.<br>[FanDays site footer, CVR 41967218](https://fodboldpakker.dk)|
+|[Fionia IT](https://fioniait.dk)|[security.txt](https://fioniait.dk/.well-known/security.txt)|The hosting company behind cHosting and Enavn gives security@fioniait.dk.<br>[Fionia IT website](https://fioniait.dk)|
 |[Fjernvarme Fyn](https://www.fjernvarmefyn.dk)|[security.txt](https://www.fjernvarmefyn.dk/.well-known/security.txt)|The district heating company on Funen gives cybersikkerhed@fjernvarmefyn.dk and an encryption key.|
 |[Flatpay](https://flatpay.com)|[security.txt](https://flatpay.com/.well-known/security.txt)|The Danish card terminal company's contact file gives security@flatpay.com and expires on 2026-12-31.<br>[Flatpay privacy policy](https://flatpay.com/privacy-policy)|
 |[Grundejernes Investeringsfond](https://gi.dk)|[security.txt](https://gi.dk/.well-known/security.txt)|The Copenhagen fund for rental property owners gives security@gi.dk.<br>[GI site footer, CVR 26092515](https://gi.dk)|
@@ -102,6 +109,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Københavns Kommune](https://www.kk.dk)|[security.txt](https://www.kk.dk/.well-known/security.txt)|City of Copenhagen.|
 |[Købersmægler](https://koebersmaegler.dk)|[security.txt](https://koebersmaegler.dk/.well-known/security.txt)|The home buyer advisory company in Copenhagen gives security@koebersmaegler.dk.<br>[Købersmægler site footer, CVR 36391030](https://koebersmaegler.dk)|
 |[Leaf](https://leaf.dk)|[security.txt](https://leaf.dk/.well-known/security.txt)|The insurance and pension platform in Copenhagen gives security@leaf.dk.<br>[Leaf site footer](https://leaf.dk)|
+|[Lolland Kommune](https://www.lolland.dk)|[security.txt](https://www.lolland.dk/.well-known/security.txt)|The municipality gives it-sikkerhed@lolland.dk.<br>[Lolland Kommune website](https://www.lolland.dk)|
 |[Magenta](https://www.magenta.dk)|[security.txt](https://magenta.dk/.well-known/security.txt)|The open source software company in Åbyhøj gives security@magenta.dk. It is not related to Magenta Telekom.<br>[Magenta contact page](https://magenta.dk/kontakt/)|
 |[MASCOT](https://mascot.dk)|[security.txt](https://mascot.dk/.well-known/security.txt)|The contact file of the workwear maker in Silkeborg gives security@mascot.dk.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900A9P08YHGD01P46)|
 |[MCB](https://www.mcb.dk)|[security.txt](https://mcb.dk/.well-known/security.txt)|The web agency in Holstebro gives security@mcb.dk.<br>[MCB contact page](https://www.mcb.dk/kontakt)|
@@ -121,6 +129,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Vestas](https://www.vestas.com)|[security.txt](https://www.vestas.com/.well-known/security.txt)|security.txt has no Expires field.|
 |[Viborg Kommune](https://viborg.dk)|[security.txt](https://viborg.dk/.well-known/security.txt)|The municipality gives security_txt1@viborg.dk.|
 |[Wannafind](https://www.wannafind.dk)|[security.txt](https://wannafind.dk/.well-known/security.txt)|The web host in Skanderborg gives security@wannafind.dk.<br>[Wannafind site footer, CVR 29412006](https://www.wannafind.dk)|
+|[WhiteAway](https://www.whiteaway.com)|[security.txt](https://www.whiteaway.com/.well-known/security.txt)|The appliance retail group in Aarhus also runs Skousen and Tretti. The file gives security-advisories@whiteawaygroup.com.<br>[WhiteAway site footer](https://www.whiteaway.com)|
 |[A.P. Moller - Maersk](https://www.maersk.com) <span title="Uncertain status">⚠️</span>|-|security.txt expired in June 2026.<br>[Expired security.txt](https://www.maersk.com/.well-known/security.txt)|
 |[Arbejdernes Landsbank](https://www.al-bank.dk) <span title="Uncertain status">⚠️</span>|-|security.txt expired in December 2025 and its policy link redirects to the home page.<br>[Expired security.txt](https://www.al-bank.dk/.well-known/security.txt)|
 |[Danske Spil](https://danskespil.dk) <span title="Uncertain status">⚠️</span>|-|security.txt expired on 1 December 2026.<br>[Expired security.txt](https://danskespil.dk/.well-known/security.txt)|

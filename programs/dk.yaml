@@ -973,3 +973,106 @@
   source: https://prochimp.dk
   source_name: Prochimp site footer, CVR 41661631
   comment: The company in Vedbæk gives security@prochimp.dk.
+
+- name: BCS
+  url: https://bcs.dk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://bcs.dk/responsible-disclosure
+  rewards: []
+  security_txt: https://bcs.dk/.well-known/security.txt
+  source: https://bcs.dk/responsible-disclosure
+  source_name: BCS disclosure page
+  comment: The Danish company takes reports at security@bcs.dk and answers in Danish or English.
+
+- name: Lolland Kommune
+  url: https://www.lolland.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.lolland.dk/.well-known/security.txt
+  source: https://www.lolland.dk
+  source_name: Lolland Kommune website
+  comment: The municipality gives it-sikkerhed@lolland.dk.
+
+- name: WhiteAway
+  url: https://www.whiteaway.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.whiteaway.com/.well-known/security.txt
+  source: https://www.whiteaway.com
+  source_name: WhiteAway site footer
+  comment: The appliance retail group in Aarhus also runs Skousen and Tretti. The file gives security-advisories@whiteawaygroup.com.
+
+- name: Apoteka
+  url: https://apoteka.dk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://apoteka.dk/security/vulnerability-disclosure
+  rewards: []
+  security_txt: https://apoteka.dk/.well-known/security.txt
+  source: https://apoteka.dk/security/vulnerability-disclosure
+  source_name: Apoteka policy, CVR 36905549
+  comment: The pharmacy software company also covers apopro.dk. Reports go to security@apoteka.dk.
+
+- name: Levano
+  url: https://levano.dk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://levano.dk/sikkerhed
+  rewards: []
+  security_txt: https://levano.io/.well-known/security.txt
+  source: https://levano.dk/sikkerhed
+  source_name: Levano security page
+  comment: The legal software company sends reports to its developers. The address is security@levano.io.
+
+- name: Budtz Innovation
+  url: https://budtzi.dk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://budtzi.dk/sikkerhed/?domaene=budtzi.dk
+  rewards: []
+  security_txt: https://budtzi.dk/.well-known/security.txt
+  source: https://budtzi.dk/sikkerhed/?domaene=budtzi.dk
+  source_name: Budtz Innovation report form, CVR 44574349
+  comment: The Copenhagen consultancy takes reports by form on its own site and the sites it runs.
+
+- name: Fionia IT
+  url: https://fioniait.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://fioniait.dk/.well-known/security.txt
+  source: https://fioniait.dk
+  source_name: Fionia IT website
+  comment: The hosting company behind cHosting and Enavn gives security@fioniait.dk.
+
+- name: BitTech IT
+  url: https://bittech.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://bittech.dk/.well-known/security.txt
+  source: https://bittech.dk
+  source_name: BitTech site footer, CVR 37576352
+  comment: The IT support company in Hvidovre gives security@bittech.dk.
+
+- name: Class Booking
+  url: https://class-booking.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://class-booking.com/.well-known/security.txt
+  source: https://class-booking.com
+  source_name: Class Booking site footer, CVR 45880583
+  comment: Nahbo ApS makes the booking software. The file gives security@class-booking.com.

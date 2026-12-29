@@ -1038,3 +1038,116 @@
   source: https://www.fhv.at/impressum
   source_name: FHV imprint
   comment: The university in Dornbirn gives security@fhv.at.
+
+- name: AIT Austrian Institute of Technology
+  url: https://www.ait.ac.at
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.ait.ac.at/.well-known/security.txt
+  source: https://www.ait.ac.at/.well-known/security.txt
+  source_name: AIT contact file
+  comment: Austria's largest applied research institute gives soc@ait.ac.at.
+
+- name: FunkFeuer Wien
+  url: https://www.funkfeuer.at
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://funkfeuer.at/.well-known/security.txt
+  source: https://www.funkfeuer.at/impressum
+  source_name: FunkFeuer imprint
+  comment: The nonprofit community network gives security@funkfeuer.at.
+
+- name: HLW St. Veit an der Glan
+  url: https://www.hlw.at
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.hlw.at/hlw-sicherheitsluecke-melden/
+  rewards: [hall-of-fame]
+  security_txt: https://hlw.at/.well-known/security.txt
+  source: https://www.hlw.at/impressum/
+  source_name: HLW St. Veit imprint
+  comment: The Carinthian vocational school thanks helpers in a hall of fame. Reports go to bugs@hlw.at.
+
+- name: Kraftwerk
+  url: https://kraftwerk.co.at
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://kraftwerk.co.at/.well-known/security.txt
+  source: https://www.kraftwerk.co.at/impressum
+  source_name: Kraftwerk imprint
+  comment: The Vienna digital agency gives security@kraftwerk.co.at.
+
+- name: Wiener Städtische
+  url: https://www.wienerstaedtische.at
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.wienerstaedtische.at/online-sicherheit/responsible-disclosure.html
+  rewards: []
+  security_txt: https://www.wienerstaedtische.at/.well-known/security.txt
+  source: https://www.wienerstaedtische.at/impressum.html
+  source_name: Wiener Städtische imprint
+  comment: The Vienna insurer pays no rewards for reports.
+
+- name: Direktion Staatsschutz und Nachrichtendienst
+  url: https://www.dsn.gv.at
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.dsn.gv.at/.well-known/security.txt
+  source: https://www.dsn.gv.at/.well-known/security.txt
+  source_name: DSN contact file
+  comment: Austria's domestic intelligence agency gives cert@dsn.gv.at and pays no rewards. The policy page it links to was missing in December 2026.
+
+- name: Land Niederösterreich
+  url: https://www.noe.gv.at
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://noe.gv.at/.well-known/security.txt
+  source: https://www.noe.gv.at/noe/Impressum.html
+  source_name: Land Niederösterreich imprint
+  comment: The provincial government gives post.lad1itsicherheit@noel.gv.at.
+
+- name: Raiffeisen Informatik
+  url: https://www.r-it.at
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://r-it.at/.well-known/security.txt
+  source: https://www.r-it.at/impressum
+  source_name: Raiffeisen Informatik imprint
+  comment: The Vienna IT services company gives cert@r-it.at.
+
+- name: IQOQI Innsbruck
+  url: https://www.iqoqi.at
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://iqoqi.at/.well-known/security.txt
+  source: https://www.iqoqi.at/en/imprint
+  source_name: IQOQI imprint
+  comment: The quantum research institute gives security@iqoqi.at.
+
+- name: innoHD
+  url: https://innohd.at
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://innohd.at/.well-known/security-policy.txt
+  rewards: []
+  security_txt: https://innohd.at/.well-known/security.txt
+  source: https://innohd.at/.well-known/security-policy.txt
+  source_name: innoHD policy
+  comment: The hosting company covers DNS, web hosting, innoCloud and managed services. It pays no rewards. Reports go to security@innohd.at.

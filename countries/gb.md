@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in the United Kingdom: 50 bug bounties, 91 disclosure policies and 43 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in the United Kingdom: 50 bug bounties, 91 disclosure policies and 44 security contacts, each with a link to its source.
 
-**192 named entries** · 184 active · 5 uncertain · 3 paused
+**193 named entries** · 185 active · 5 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (47) · [Private bug bounties](#private-bug-bounties) (6) · [Disclosure policies](#disclosure-policies) (96) · [Contact only](#contact-only) (43) · [Hall of Fame](#hall-of-fame) (25)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (47) · [Private bug bounties](#private-bug-bounties) (6) · [Disclosure policies](#disclosure-policies) (96) · [Contact only](#contact-only) (44) · [Hall of Fame](#hall-of-fame) (25)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -220,6 +220,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Redgate](https://www.red-gate.com)|[Contact](https://www.red-gate.com/trust/privacy-notice/)|The privacy notice has a section on reporting security issues that gives security@red-gate.com. The database tools company is based in Cambridge.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/213800XRXWC8783DCA24)|
 |[Sage](https://www.sage.com)|[security.txt](https://www.sage.com/.well-known/security.txt)|-|
 |[Schroders](https://www.schroders.com)|[security.txt](https://www.schroders.com/.well-known/security.txt)|-|
+|[Secret Escapes](https://www.secretescapes.com)|[security.txt](https://www.secretescapes.com/.well-known/security.txt)|The travel club gives bugbounty@secretescapes.com but publishes no bounty terms.<br>[Secret Escapes terms](https://www.secretescapes.com/terms-and-conditions)|
 |[SecureFlag](https://www.secureflag.com)|[security.txt](https://www.secureflag.com/.well-known/security.txt)|-|
 |[Softcat](https://www.softcat.com)|[security.txt](https://www.softcat.com/.well-known/security.txt)|-|
 |[TalkTalk](https://www.talktalk.co.uk)|[security.txt](https://www.talktalk.co.uk/.well-known/security.txt)|-|

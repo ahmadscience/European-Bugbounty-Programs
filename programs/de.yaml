@@ -2954,3 +2954,84 @@
   source: https://www.loco-soft.de/impressum
   source_name: Loco-Soft imprint
   comment: The car dealership software company in Lindlar gives security@loco-soft.de.
+
+- name: Zeppelin
+  url: https://www.zeppelin.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.zeppelin.com/de/en/security-disclosure/
+  rewards: []
+  security_txt: https://www.zeppelin.com/.well-known/security.txt
+  source: https://www.zeppelin.com/de/en/security-disclosure/
+  source_name: Zeppelin disclosure page
+  comment: The construction machinery and engineering group takes reports at security-disclosure@zeppelin.com.
+
+- name: sevDesk
+  url: https://sevdesk.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://sevdesk.de/.well-known/security.txt
+  source: https://sevdesk.de/impressum
+  source_name: sevDesk imprint
+  comment: The accounting software company in Offenburg gives security@sevdesk.de.
+
+- name: wbv Media
+  url: https://www.wbv.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://wbv.de/.well-known/security.txt
+  source: https://www.wbv.de/impressum
+  source_name: wbv Media imprint
+  comment: The Bielefeld publisher gives security@wbv.de.
+
+- name: Saverto
+  url: https://www.saverto.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://saverto.com/.well-known/security.txt
+  source: https://www.saverto.com/impressum
+  source_name: Saverto imprint
+  comment: The company near Hamburg gives it-security@saverto.com.
+
+- name: mindtwo
+  url: https://www.mindtwo.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.mindtwo.com/security-policy
+  rewards: [hall-of-fame]
+  security_txt: https://mindtwo.com/.well-known/security.txt
+  source: https://www.mindtwo.com/security-policy
+  source_name: mindtwo policy
+  comment: The digital agency runs no bug bounty but may reward very valuable reports.
+
+- name: NET-LINE Online-Dienste
+  url: https://netline-services.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://netline-services.de/security.html
+  rewards: []
+  security_txt: https://netline-services.de/.well-known/security.txt
+  source: https://netline-services.de/security.html
+  source_name: NET-LINE policy
+  comment: The policy covers hosts whose contact file links to it. Reports go to security@netline-services.de.
+
+- name: R+V Versicherung
+  url: https://www.ruv.de
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://app.intigriti.com/researcher/programs/ruv/rvversicherungresponsibledisclosure
+  rewards: []
+  security_txt: https://www.ruv.de/.well-known/security.txt
+  source: https://www.ruv.de/impressum
+  source_name: R+V imprint
+  comment: The Wiesbaden insurer prefers reports through Intigriti and also accepts them at security-contact@ruv.de.

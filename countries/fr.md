@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in France: 33 bug bounties, 63 disclosure policies and 49 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in France: 33 bug bounties, 64 disclosure policies and 49 security contacts, each with a link to its source.
 
-**152 named entries** · 145 active · 7 uncertain · 0 paused
+**153 named entries** · 146 active · 7 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (31) · [Private bug bounties](#private-bug-bounties) (5) · [Disclosure policies](#disclosure-policies) (65) · [Contact only](#contact-only) (51) · [Hall of Fame](#hall-of-fame) (23)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (31) · [Private bug bounties](#private-bug-bounties) (5) · [Disclosure policies](#disclosure-policies) (66) · [Contact only](#contact-only) (51) · [Hall of Fame](#hall-of-fame) (23)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -104,6 +104,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[IDEMIA Public Security](https://www.idemia.com)|[Policy](https://www.idemia.com/idemia-product-security-incident-response-team-psirt)|-|Product reports go to psirt@ps-idemia.com.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/IDEMIA)|
 |[Iliad](https://www.iliad.fr) - [Free](https://www.free.fr)|[YesWeHack](https://vdp.iliad-free.fr/p/Policy)<br>[security.txt](https://free.fr/.well-known/security.txt)|-|-|
 |[Kering](https://www.kering.com)|[YesWeHack](https://vdp.kering.com)|-|Covers Kering and all brands of the group.|
+|[Kreezalid](https://www.kreezalid.com)|[Policy](https://www.kreezalid.com/trust/responsible-disclosure)<br>[security.txt](https://kreezalid.com/.well-known/security.txt)|-|The marketplace software company in Montmorency thanks reporters but pays no bounty.|
 |[L'Oréal](https://www.loreal.com)|[YesWeHack](https://vdp.loreal.com)<br>[security.txt](https://loreal.com/.well-known/security.txt)|-|-|
 |[La Poste](https://www.lapostegroupe.com)|[YesWeHack](https://vdp.laposte.fr/p/Security-Information)<br>[security.txt](https://laposte.fr/.well-known/security.txt)|-|Covers La Poste S.A. and its subsidiaries, incl. La Banque Postale.|
 |[lemlist](https://www.lemlist.com)|[HackerOne](https://hackerone.com/lemlist)<br>[security.txt](https://www.lemlist.com/.well-known/security.txt)|-|-|

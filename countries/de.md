@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Germany: 39 bug bounties, 113 disclosure policies and 113 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Germany: 39 bug bounties, 117 disclosure policies and 116 security contacts, each with a link to its source.
 
-**271 named entries** · 265 active · 3 uncertain · 3 paused
+**278 named entries** · 272 active · 3 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (35) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (115) · [Contact only](#contact-only) (114) · [Hall of Fame](#hall-of-fame) (21)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (35) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (119) · [Contact only](#contact-only) (117) · [Hall of Fame](#hall-of-fame) (22)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -143,11 +143,13 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[MENNEKES](https://www.mennekes.org)|[Policy](https://www.mennekes.org/company/security/disclosure-of-vulnerabilities)<br>[security.txt](https://www.mennekes.org/.well-known/security.txt)|-|The coordinated disclosure policy covers charging products and plugs. Product reports go to psirt@mennekes.org and infrastructure reports to csirt@mennekes.org. MENNEKES is based in Kirchhundem.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900TD6ATYNBROLZ98)|
 |[Mercedes-Benz](https://www.mercedes-benz.com)|[Policy](https://www.mercedes-benz.com/en/whitehat/)<br>[security.txt](https://mercedes-benz.com/.well-known/security.txt)|-|The vulnerability reporting programme covers Mercedes-Benz products and services; no reward is listed.|
 |[Mesalvo](https://mesalvo.com)|[Policy](https://mesalvo.com/de/vdp)|-|The healthcare software maker takes reports at isb@mesalvo.com.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/Mesalvo)|
+|[mindtwo](https://www.mindtwo.com)|[Policy](https://www.mindtwo.com/security-policy)<br>[security.txt](https://mindtwo.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The digital agency runs no bug bounty but may reward very valuable reports.|
 |[Murrelektronik](https://murrelektronik.com)|[Policy](https://www.murrelektronik.com/home/en/services-support/support/vulnerability-disclosure-policy)<br>[security.txt](https://my.murrelektronik.com/.well-known/security.txt)|-|The page describes how the product security team of the automation technology maker handles reports. Reports go to psirt@murrelektronik.de.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900J3OOQZY4CQNQ96)|
 |[n8n](https://n8n.io)|[Policy](https://n8n.io/report-a-vulnerability/)<br>[security.txt](https://n8n.io/.well-known/security.txt)|-|The workflow automation company is registered in Berlin.<br>[n8n imprint](https://n8n.io/imprint/)|
 |[NDR](https://www.ndr.de)|[Policy](https://www.ndr.de/vulnerability-disclosure-policy)<br>[security.txt](https://www.ndr.de/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The policy covers MDR, Tagesschau, Sportschau and other ARD domains; it offers no payment, only an appreciation list.|
 |[Nema](https://nema.im)|[Policy](https://nema.im/security)<br>[security.txt](https://nema.im/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The contact file gives support@nema.im and expires on 2027-11-06. A registered sole proprietor in Cologne makes the AI products. The policy offers safe harbour and optional credit.<br>[Nema imprint](https://nema.im/legal/imprint)|
 |[Net at Work](https://www.netatwork.de) - [NoSpamProxy](https://www.nospamproxy.de)|[Policy](https://www.nospamproxy.de/en/cybersecurity-product-security-incident-response-team-psirt/)<br>[security.txt](https://nospamproxy.de/.well-known/security.txt)|-|NoSpamProxy is the email security product of Net at Work in Paderborn; the PSIRT accepts reports at psirt@nospamproxy.com.|
+|[NET-LINE Online-Dienste](https://netline-services.de)|[Policy](https://netline-services.de/security.html)<br>[security.txt](https://netline-services.de/.well-known/security.txt)|-|The policy covers hosts whose contact file links to it. Reports go to security@netline-services.de.|
 |[Ona](https://ona.com)|[Policy](https://ona.com/docs/ona/security/report)|-|No bug bounty. Reports go to security@ona.com. Ona was called Gitpod and is run by Gitpod GmbH in Kiel.<br>[Ona imprint](https://ona.com/legal/imprint)|
 |[ONEKEY](https://www.onekey.com)|[Policy](https://www.onekey.com/responsible-disclosure-policy)|-|The product security company's policy covers its research and its own products. Reports go to research@onekey.com.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/ONEKEY)|
 |[Open-Xchange](https://www.open-xchange.com)|[Policy](https://vdp.open-xchange.com/)|-|The disclosure portal covers Open-Xchange, PowerDNS and Dovecot. Reports can also go to security@open-xchange.com.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/OX)|
@@ -158,6 +160,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Pitch](https://pitch.com)|[Policy](https://pitch.com/security-disclosure-policy)<br>[security.txt](https://pitch.com/.well-known/security.txt)|-|No paid bug bounty. Reports go to security@pitch.com. The presentation software company is registered in Berlin.<br>[Pitch legal notice](https://pitch.com/legal-notice)|
 |[Possehl Secure](https://possehl-secure.de)|[Policy](https://www.possehl-secure.de/cvd)<br>[security.txt](https://www.possehl-secure.de/security.txt)|-|The security electronics maker in Cologne supports encrypted reports. Reports go to psirt@support.possehl-secure.de.<br>[Possehl Secure imprint](https://www.possehl-secure.de/impressum)|
 |[pretix](https://pretix.eu)|[Policy](https://docs.pretix.eu/trust/security/disclosure/)|-|The ticketing software maker takes reports at security@pretix.eu. It has no formal bounty and only considers paying for critical findings.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/pretix)|
+|[R+V Versicherung](https://www.ruv.de)|[Intigriti](https://app.intigriti.com/researcher/programs/ruv/rvversicherungresponsibledisclosure)<br>[security.txt](https://www.ruv.de/.well-known/security.txt)|-|The Wiesbaden insurer prefers reports through Intigriti and also accepts them at security-contact@ruv.de.<br>[R+V imprint](https://www.ruv.de/impressum)|
 |[Raidboxes](https://raidboxes.io)|[Policy](https://raidboxes.io/vulnerability-disclosure-program/)|<span title="Hall of Fame">🏆</span>|No money. Reports go to security@raidboxes.io. The WordPress host is based in Münster.<br>[Raidboxes imprint](https://raidboxes.io/legal/legal-notice/)|
 |[SECaaS.IT](https://secaas.it)|[Policy](https://secaas.it/en/security/)|-|The security page of the Frankfurt compliance software company takes reports at hello@secaas.it.|
 |[Securepoint](https://www.securepoint.de)|[Policy](https://www.securepoint.de/disclosure-policy)|-|The firewall maker takes reports at security@securepoint.de.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/securepoint)|
@@ -187,6 +190,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[WILKA](https://www.wilka.de)|[Policy](https://www.wilka.de/security)<br>[security.txt](https://www.wilka.pl/.well-known/security.txt)|-|The lock maker in Velbert takes reports through this form and pays no bounty. Reports go to psirt@wilka.de.<br>[WILKA imprint](https://www.wilka.de/impressum)|
 |[Winkhaus](https://www.winkhaus.de)|[Policy](https://www.winkhaus.pl/informacje-prawne/vulnerabity-disclosure-policy)|-|The lock and window hardware maker takes reports through its reporting portal and answers in five days.<br>[Winkhaus imprint](https://www.winkhaus.de/impressum)|
 |[Zalando](https://www.zalando.com)|[Intigriti](https://corporate.zalando.com/en/about-us/report-vulnerability)|-|The fashion shop in Berlin links from this page to its disclosure program on Intigriti.<br>[GLEIF record](https://api.gleif.org/api/v1/lei-records/529900YRFFGH5AXU4S86)|
+|[Zeppelin](https://www.zeppelin.com)|[Policy](https://www.zeppelin.com/de/en/security-disclosure/)<br>[security.txt](https://www.zeppelin.com/.well-known/security.txt)|-|The construction machinery and engineering group takes reports at security-disclosure@zeppelin.com.|
 |[Porsche](https://www.porsche.com) <span title="Uncertain status">⚠️</span>|[Policy](https://www.porsche.com/international/information-security/)|-|The policy was readable through web search, but the direct automated check returned 403.|
 |[SAP](https://www.sap.com) <span title="Uncertain status">⚠️</span>|[Policy](https://www.sap.com/about/trust-center/security/incident-management.html)<br>[security.txt](https://www.sap.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span> ?|The policy was readable through web search, but the direct automated check returned 403.|
 
@@ -282,8 +286,10 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[RWTH Aachen University](https://www.rwth-aachen.de)|[security.txt](https://rwth-aachen.de/.well-known/security.txt)|-|
 |[S-Communication Services](https://www.s-communication.de)|[Contact](https://www.s-communication.de/BugBounty.html)|The company runs communication services for the German savings banks from Berlin. Its bug bounty page gives bugbounty@s-communication.de.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/391200PNFCORNF5NP527)|
 |[Sario Marketing](https://www.textbroker.de) - [Textbroker](https://www.textbroker.de)|[security.txt](https://www.textbroker.es/security.txt)|The contact file of the content service Textbroker in Mainz gives security@textbroker.com and has no expiry date.<br>[Textbroker imprint](https://www.textbroker.de/impressum)|
+|[Saverto](https://www.saverto.com)|[security.txt](https://saverto.com/.well-known/security.txt)|The company near Hamburg gives it-security@saverto.com.<br>[Saverto imprint](https://www.saverto.com/impressum)|
 |[Scalable Capital](https://www.scalable.capital)|[security.txt](https://de.scalable.capital/.well-known/security.txt)|The contact file gives security@scalable.capital.|
 |[Schäfer Shop](https://www.schaefer-shop.de)|[security.txt](https://www.schaefer-shop.es/.well-known/security.txt)|The contact file of the office equipment seller in Betzdorf gives security@schaefer-shop.digital.<br>[Schäfer Shop imprint](https://www.schaefer-shop.de/impressum)|
+|[sevDesk](https://sevdesk.de)|[security.txt](https://sevdesk.de/.well-known/security.txt)|The accounting software company in Offenburg gives security@sevdesk.de.<br>[sevDesk imprint](https://sevdesk.de/impressum)|
 |[SIMON PROtec](https://simon-protec.com)|[security.txt](https://simon-protec.com/.well-known/security.txt)|The contact file of the building technology maker in Passau gives security@simon-protec.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/391200UQVNCYV3S70A84)|
 |[Storck](https://www.storck.com)|[security.txt](https://www.storck.com/.well-known/security.txt)|The contact file of the confectionery maker in Halle gives it-security@de.storck.com and expires on 2026-12-31.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900YNBT62HCUPRG10)|
 |[STREICHER Group](https://streicher.de)|[security.txt](https://www.streicher.de/.well-known/security.txt)|The contact file of the construction and engineering group in Deggendorf gives it-security@streicher.de. The file expires on 2026-12-31.<br>[STREICHER imprint](https://www.streicher.de/impressum)|
@@ -304,6 +310,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[University of Stuttgart](https://www.uni-stuttgart.de)|[security.txt](https://uni-stuttgart.de/.well-known/security.txt)|-|
 |[Vorwerk](https://www.vorwerk.com)|[security.txt](https://www.vorwerk.com/.well-known/security.txt)|The contact file gives security@vorwerk.com.|
 |[WashTec](https://washtec.com)|[security.txt](https://www.washtec.com/.well-known/security.txt)|The contact file of the car wash maker in Augsburg gives cyber-security@washtec.com.<br>[WashTec imprint](https://www.washtec.com/imprint)|
+|[wbv Media](https://www.wbv.de)|[security.txt](https://wbv.de/.well-known/security.txt)|The Bielefeld publisher gives security@wbv.de.<br>[wbv Media imprint](https://www.wbv.de/impressum)|
 |[WEBSALE](https://websale.de)|[security.txt](https://websale.de/.well-known/security.txt)|The contact file of the online store platform in Nuremberg gives security@websale.de.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/391200EKPNQ0UV032502)|
 |[Weidmüller](https://www.weidmueller.com)|[security.txt](https://www.weidmueller.cz/.well-known/security.txt)|The contact file of the industrial connector maker in Detmold gives psirt@weidmueller.com. The linked policy page blocks automated reading.<br>[GLEIF LEI record](https://api.gleif.org/api/v1/lei-records/529900M91S6LTVNOPO98)|
 |[XING](https://www.xing.com)|[Contact](https://www.xing.com/.well-known/rfc-2350.txt)<br>[security.txt](https://xing.com/.well-known/security.txt)|The security team takes reports at security-reports@xing.com. The careers network is registered in Hamburg.<br>[XING legal notice](https://www.xing.com/legalnotice)|
@@ -325,6 +332,7 @@ These programs may credit researchers publicly. Terms vary.
 - [GMX](https://bugbounty.gmx.net/)
 - [Heise](https://heise.de/-7513540)
 - [Infineon Technologies](https://www.infineon.com/quality/security/psirt)
+- [mindtwo](https://www.mindtwo.com/security-policy)
 - [NDR](https://www.ndr.de/vulnerability-disclosure-policy)
 - [Nema](https://nema.im/security)
 - [OTRS](https://otrs.com/vulnerability-disclosure-policy/)
