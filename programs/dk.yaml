@@ -735,3 +735,37 @@
   source: https://www.aalborg.dk/kontakt
   source_name: Aalborg contact page
   comment: The municipality gives sikkerhed@aalborg.dk and security@aalborg.dk.
+
+- name: Magenta
+  url: https://www.magenta.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://magenta.dk/.well-known/security.txt
+  source: https://magenta.dk/kontakt/
+  source_name: Magenta contact page
+  comment: The open source software company in Åbyhøj gives security@magenta.dk. It is not related to Magenta Telekom.
+
+- name: SOUNDBOKS
+  url: https://soundboks.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://soundboks.com/policies/vulnerability-disclosure-policy
+  rewards: []
+  security_txt: https://soundboks.com/.well-known/security.txt
+  source: https://soundboks.com/policies/legal-notice
+  source_name: SOUNDBOKS legal notice
+  comment: The Copenhagen speaker maker takes reports at security@soundboks.com.
+
+- name: Købersmægler
+  url: https://koebersmaegler.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://koebersmaegler.dk/.well-known/security.txt
+  source: https://koebersmaegler.dk
+  source_name: Købersmægler site footer, CVR 36391030
+  comment: The home buyer advisory company in Copenhagen gives security@koebersmaegler.dk.

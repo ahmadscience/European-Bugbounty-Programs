@@ -1086,3 +1086,235 @@
   source: https://swisio.be/security
   source_name: Swisio policy, BE 1030.993.204
   comment: The staff scheduling software company in Hasselt sends reports to security@intus.nl.
+
+- name: EventPay
+  url: https://eventpay.be
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://eventpay.be/en/responsible-disclosure/
+  rewards: [hall-of-fame]
+  source: https://eventpay.be/en/responsible-disclosure/
+  source_name: EventPay policy, BE 0752.643.289
+  comment: The event payment company in Merchtem runs no paid bug bounty but names reporters in its hall of fame.
+
+- name: Automation & Robotics
+  url: https://ar.be
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://ar.be/en/contact/report-a-vulnerability.html
+  rewards: []
+  source: https://ar.be/en/contact/report-a-vulnerability.html
+  source_name: Automation & Robotics reporting page, BE 0423.637.107
+  comment: The automation company in Verviers has a page for reporting vulnerabilities.
+
+- name: Sparklink
+  url: https://sparklink.be
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://sparklink.be/en/security
+  rewards: []
+  source: https://sparklink.be/en/security
+  source_name: Sparklink security page
+  comment: The Antwerp data analytics company takes reports about its own and its managed systems at security@sparklink.be.
+
+- name: Gemeente Waasmunster
+  url: https://www.waasmunster.be
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.waasmunster.be/responsible-disclosure
+  rewards: [hall-of-fame]
+  source: https://www.waasmunster.be/responsible-disclosure
+  source_name: Waasmunster policy
+  comment: The municipality has a hall of fame section. Reports go to info.website@waasmunster.be.
+
+- name: Merlin Software
+  url: https://merlinsoftware.be
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://merlinsoftware.be/en/securite
+  rewards: []
+  source: https://merlinsoftware.be/en/securite
+  source_name: Merlin Software security page
+  comment: The software company in Embourg near Liège promises no legal action over good-faith research. Reports go to security@merlinsoftware.be.
+
+- name: Moje
+  url: https://www.moje.be
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.moje.be/en/responsible-disclosure
+  rewards: []
+  source: https://www.moje.be/en/responsible-disclosure
+  source_name: Moje disclosure page, BE 0824.760.514
+  comment: The homeware brand of Gekiere.com BV may give a reward, depending on severity and report quality. Reports go to info@moje.be.
+
+- name: LCP
+  url: https://www.lcp.be
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.lcp.be/responsible-disclosure
+  rewards: [hall-of-fame]
+  source: https://www.lcp.be/responsible-disclosure
+  source_name: LCP policy
+  comment: LCP nv covers all its own systems and lists reporters in a hall of fame.
+
+- name: BCS Epowerhr
+  url: https://epowerhr.be
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://epowerhr.be/responsible-disclosure/
+  rewards: []
+  source: https://epowerhr.be/responsible-disclosure/
+  source_name: Epowerhr disclosure page
+  comment: The HR software company in Wommelgem pays no rewards. Reports go to info@epowerhr.be.
+
+- name: Fixsus
+  url: https://fixsus.be
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://fixsus.be/en/contact/vulnerability-report/
+  rewards: []
+  source: https://fixsus.be/en/contact/vulnerability-report/
+  source_name: Fixsus reporting page, BE 0810.913.961
+  comment: The building management system maker in Evergem has a step-by-step reporting form.
+
+- name: Dodona
+  url: https://dodona.be
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://dodona.be/en/security/
+  rewards: []
+  source: https://dodona.be/en/security/
+  source_name: Dodona policy
+  comment: The programming education platform pays no rewards. The scope covers the website, the API and the code sandbox.
+
+- name: Constitutional Court
+  url: https://www.const-court.be
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.const-court.be/en/security
+  rewards: []
+  source: https://www.const-court.be/en/security
+  source_name: Constitutional Court security page
+  comment: The Belgian court takes reports at ict@const-court.be and names the Centre for Cybersecurity Belgium as another route.
+
+- name: GBS De Plataan
+  url: https://www.gbsdestelbergen.be
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.gbsdestelbergen.be/responsible-disclosure-ethische-veiligheidsmelding/
+  rewards: [hall-of-fame]
+  source: https://www.gbsdestelbergen.be/responsible-disclosure-ethische-veiligheidsmelding/
+  source_name: GBS De Plataan policy
+  comment: The municipal primary school in Destelbergen offers a hall of fame mention. Reports go to ictco@gbsdestelbergen.be.
+
+- name: Institute of Tropical Medicine
+  url: https://www.itg.be
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.itg.be/index.php/nl/gecoordineerde-bekendmaking-van-kwetsbaarheden
+  rewards: []
+  source: https://www.itg.be/index.php/nl/gecoordineerde-bekendmaking-van-kwetsbaarheden
+  source_name: ITG policy, BE 0410.057.701
+  comment: The Antwerp institute takes encrypted reports at cybersecurity@itg.be.
+
+- name: Crédit Mutuel
+  url: https://www.creditmutuel.com
+  unit: Banque Transatlantique Belgium
+  unit_url: https://www.banquetransatlantique.be
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.banquetransatlantique.be/fr/politique-de-divulgation-des-vulnerabilites.html
+  rewards: []
+  source: https://www.banquetransatlantique.be/fr/politique-de-divulgation-des-vulnerabilites.html
+  source_name: Banque Transatlantique Belgium policy
+  comment: The private bank takes vulnerability reports through the form on its policy page.
+
+- name: Bluestar
+  url: https://bluestar.be
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://bluestar.be/nl/trust
+  rewards: []
+  source: https://bluestar.be/nl/trust
+  source_name: Bluestar trust page
+  comment: The leather goods maker near Ghent confirms reports within 5 working days at sales@bluestar.be.
+
+- name: Bekina
+  url: https://www.bekina-corporate.be
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.bekina-corporate.be/es/responsible-disclosure-policy-es
+  rewards: []
+  source: https://www.bekina-corporate.be/es/responsible-disclosure-policy-es
+  source_name: Bekina policy
+  comment: The boot maker in Kluisbergen takes reports at security@bekina.com. The linked policy is in Spanish.
+
+- name: MLS
+  url: https://www.mls.be
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://mls.be/.well-known/security.txt
+  source: https://www.mls.be/disclaimer
+  source_name: MLS disclaimer
+  comment: The laboratory supplier in Menen gives security@mls.be.
+
+- name: Moonbase
+  url: https://moonbase.be
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://moonbase.be/.well-known/security.txt
+  source: https://moonbase.be/privacy
+  source_name: Moonbase privacy policy, BE 1039.343.221
+  comment: The Antwerp software platform company gives security@moonbase.be.
+
+- name: Zorion
+  url: https://zorion.be
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://zorion.be/.well-known/security.txt
+  source: https://zorion.be
+  source_name: Zorion site footer, BE 1009.162.363
+  comment: The company in Lier gives security@zorion.be.
+
+- name: Ghent University
+  url: https://www.ugent.be
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://helpdesk.ugent.be/security/en/cvdp.php
+  rewards: []
+  source: https://helpdesk.ugent.be/security/en/cvdp.php
+  source_name: Ghent University disclosure page
+  comment: Outside researchers may look for and report flaws under the vulnerability disclosure program. These reports earn no reward.
+
+- name: Ghent University
+  url: https://www.ugent.be
+  platform: yeswehack
+  visibility: private-known
+  type: bug-bounty
+  rewards: [money]
+  source: https://helpdesk.ugent.be/security/en/cvdp.php
+  source_name: Ghent University disclosure page
+  comment: A small group of invited hackers has tested the university's web applications for rewards since October 2025.

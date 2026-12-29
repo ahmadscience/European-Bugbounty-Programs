@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Denmark: 3 bug bounties, 35 disclosure policies and 28 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Denmark: 3 bug bounties, 36 disclosure policies and 30 security contacts, each with a link to its source.
 
-**71 named entries** · 66 active · 5 uncertain · 0 paused
+**74 named entries** · 69 active · 5 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (3) · [Disclosure policies](#disclosure-policies) (37) · [Contact only](#contact-only) (31) · [Hall of Fame](#hall-of-fame) (3)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (3) · [Disclosure policies](#disclosure-policies) (38) · [Contact only](#contact-only) (33) · [Hall of Fame](#hall-of-fame) (3)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -55,6 +55,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Saxo Bank](https://www.home.saxo)|[Policy](https://www.home.saxo/legal/vulnerability-disclosure-policy/vulnerability-disclosure-policy)|<span title="Hall of Fame">🏆</span>|-|
 |[Secomea](https://www.secomea.com)|[Policy](https://www.secomea.com/cybersecurity-advisory/)|-|The industrial remote access company takes reports about its products and services at vulnerabilityreporting@secomea.com.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/Secomea)|
 |[SnapKey](https://www.snapkey.dk)|[Policy](https://www.snapkey.dk/sv/trust)|-|The digital key company takes vulnerability reports at security@snapkey.dk.|
+|[SOUNDBOKS](https://soundboks.com)|[Policy](https://soundboks.com/policies/vulnerability-disclosure-policy)<br>[security.txt](https://soundboks.com/.well-known/security.txt)|-|The Copenhagen speaker maker takes reports at security@soundboks.com.<br>[SOUNDBOKS legal notice](https://soundboks.com/policies/legal-notice)|
 |[SoundEar](https://soundear.com)|[Policy](https://cloud.soundear.dk/security/)<br>[security.txt](https://www.soundear.com/.well-known/security.txt)|-|The noise meter maker fixes confirmed flaws free of charge and publishes what it fixed. Reports go to security@soundear.com.<br>[SoundEar website](https://soundear.com/)|
 |[Teradyne](https://www.teradyne.com) - [Teradyne Robotics](https://www.universal-robots.com)|[Policy](https://www.universal-robots.com/articles/coordinated-disclosure/)|-|The policy covers Universal Robots and MiR products. It gives full attribution but no reward. Reports go to productsecurity@teradyne-robotics.com.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/TRO)|
 |[Tryg](https://tryg.com)|[Policy](https://tryg.com/en/responsible-disclosure/)|-|-|
@@ -85,7 +86,9 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[iMusic](https://imusic.dk)|[security.txt](https://imusic.es/security.txt)|The contact file of the music shop near Aarhus gives security@imusic.dk and has no expiry date.<br>[iMusic contact page](https://imusic.dk/page/contact)|
 |[JYSK](https://www.jysk.com)|[security.txt](https://www.jysk.com/.well-known/security.txt)|-|
 |[Københavns Kommune](https://www.kk.dk)|[security.txt](https://www.kk.dk/.well-known/security.txt)|City of Copenhagen.|
+|[Købersmægler](https://koebersmaegler.dk)|[security.txt](https://koebersmaegler.dk/.well-known/security.txt)|The home buyer advisory company in Copenhagen gives security@koebersmaegler.dk.<br>[Købersmægler site footer, CVR 36391030](https://koebersmaegler.dk)|
 |[Leaf](https://leaf.dk)|[security.txt](https://leaf.dk/.well-known/security.txt)|The insurance and pension platform in Copenhagen gives security@leaf.dk.<br>[Leaf site footer](https://leaf.dk)|
+|[Magenta](https://www.magenta.dk)|[security.txt](https://magenta.dk/.well-known/security.txt)|The open source software company in Åbyhøj gives security@magenta.dk. It is not related to Magenta Telekom.<br>[Magenta contact page](https://magenta.dk/kontakt/)|
 |[MASCOT](https://mascot.dk)|[security.txt](https://mascot.dk/.well-known/security.txt)|The contact file of the workwear maker in Silkeborg gives security@mascot.dk.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900A9P08YHGD01P46)|
 |[Naviair](https://www.naviair.dk)|[security.txt](https://naviair.dk/.well-known/security.txt)|The Danish air traffic control company gives security@naviair.dk.<br>[Naviair contact page](https://www.naviair.dk/kontakt)|
 |[Norlys](https://norlys.dk)|[security.txt](https://norlys.dk/.well-known/security.txt)|-|

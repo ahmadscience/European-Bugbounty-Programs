@@ -2328,3 +2328,15 @@
   source: https://www.sigmax.nl/responsible-disclosure
   source_name: Sigmax disclosure page
   comment: The enforcement and field service software company in Enschede takes reports at SecurityOfficer@sigmax.nl.
+
+- name: SecuDoc
+  url: https://www.secudoc.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.secudoc.nl/security-policy-for-secudoc
+  rewards: []
+  security_txt: https://www.secudoc.nl/.well-known/security.txt
+  source: https://www.secudoc.nl/contact
+  source_name: SecuDoc contact page
+  comment: The document security company in Arnhem takes reports at security@secudoc.nl.

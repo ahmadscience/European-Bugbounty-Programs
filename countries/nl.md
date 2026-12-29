@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in the Netherlands: 30 bug bounties, 140 disclosure policies and 46 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in the Netherlands: 30 bug bounties, 141 disclosure policies and 46 security contacts, each with a link to its source.
 
-**228 named entries** · 216 active · 9 uncertain · 3 paused
+**229 named entries** · 217 active · 9 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (26) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (149) · [Contact only](#contact-only) (46) · [Hall of Fame](#hall-of-fame) (34)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (26) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (150) · [Contact only](#contact-only) (46) · [Hall of Fame](#hall-of-fame) (34)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -168,6 +168,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Rotterdam University of Applied Sciences](https://www.rotterdamuas.com)|[Policy](https://www.rotterdamuas.com/footer/security/)|-|A reward is possible. Reports go to cert@hr.nl.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/7245002NUKN13E27G355)|
 |[Royal BAM Group](https://www.bam.com)|[Policy](https://www.bam.com/en/responsible-disclosure-policy)<br>[security.txt](https://www.bam.com/.well-known/security.txt)|-|-|
 |[Saxion](https://www.saxion.nl)|[Policy](https://www.saxion.nl/over-saxion/organisatie/coordinated-vulnerability-disclosure)<br>[security.txt](https://www.saxion.nl/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
+|[SecuDoc](https://www.secudoc.nl)|[Policy](https://www.secudoc.nl/security-policy-for-secudoc)<br>[security.txt](https://www.secudoc.nl/.well-known/security.txt)|-|The document security company in Arnhem takes reports at security@secudoc.nl.<br>[SecuDoc contact page](https://www.secudoc.nl/contact)|
 |[Security Delta](https://securitydelta.nl)|[Policy](https://securitydelta.nl/responsible-disclosure)|-|No money, but reporters may be offered a stage for their work. The Dutch security cluster is based in The Hague.|
 |[SIDN](https://www.sidn.nl)|[Policy](https://www.sidn.nl/en/cybersecurity/reporting-a-security-breach)<br>[security.txt](https://www.sidn.nl/.well-known/security.txt)|-|Registry for the .nl domain.|
 |[Siemens](https://www.siemens.com) - [Mendix](https://www.mendix.com)|[HackerOne](https://hackerone.com/mendix)<br>[security.txt](https://www.mendix.com/.well-known/security.txt)|-|Mendix was founded in Rotterdam and runs its own program within the Siemens group.|
