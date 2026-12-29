@@ -262,11 +262,10 @@
   url: https://www.bmi.gv.at
   platform: none
   visibility: public
-  type: vdp
-  program_url: https://www.bmi.gv.at/security-policy/
+  type: contact-only
   rewards: []
   security_txt: https://www.bmi.gv.at/.well-known/security.txt
-  comment: The ministry's CVD policy covers its systems and states that it runs no commercial bug bounty and pays no compensation.
+  comment: The contact file gives cert@dsn.gv.at and says there is no commercial bug bounty and no payment. The policy page it links to was missing on 29 December 2026.
 
 - name: TU Wien
   url: https://www.tuwien.ac.at
@@ -530,3 +529,147 @@
   source: https://www.ibf-solutions.com/impressum
   source_name: IBF Solutions imprint
   comment: The policy of the machine safety software maker in Vils covers its products and online services. It pays no rewards. Reports go to security@ibf-solutions.com.
+
+- name: FIDELA
+  url: https://fidela.at
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://fidela.at/vulnerability-disclosure-policy/
+  rewards: [swag]
+  source: https://fidela.at/impressum/
+  source_name: FIDELA imprint
+  comment: The Linz security consultancy gives a YubiKey for high or critical findings, one per person per year. Reports go to security@fidela.at.
+
+- name: "Österreichische Staatsdruckerei"
+  url: https://www.staatsdruckerei.at
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.staatsdruckerei.at/responsible-vulnerability/
+  rewards: []
+  source: https://www.staatsdruckerei.at/impressum/
+  source_name: Staatsdruckerei imprint
+  comment: The Austrian state printing house pays no bug bounty. Reports go to csirt@staatsdruckerei.at.
+
+- name: Casinos Austria
+  url: https://www.casinos.at
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.casinos.at/responsible-disclosure
+  rewards: []
+  source: https://www.casinos.at/responsible-disclosure
+  source_name: Casinos Austria disclosure page
+  comment: The casino and lottery group asks for flaw reports at disclosure@cal.at.
+
+- name: ADMIRAL Sportwetten
+  url: https://www.admiral-technologies.at
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.admiral-technologies.at/responsible-disclosure/
+  rewards: []
+  source: https://www.admiral-technologies.at/imprint/
+  source_name: ADMIRAL Technologies imprint
+  comment: The betting company in Gumpoldskirchen takes reports at disclosure@admiral.at.
+
+- name: X-Net
+  url: https://www.x-net.at
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://technologies.x-net.at/de/vdp
+  rewards: []
+  source: https://technologies.x-net.at/de/impressum
+  source_name: X-Net imprint
+  comment: The policy covers X-Net Services and X-Net Technologies in Linz. Reports go to security@x-net.at.
+
+- name: HEXLE
+  url: https://hexle.at
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://hexle.at/en/security/
+  rewards: []
+  security_txt: https://hexle.at/.well-known/security.txt
+  source: https://hexle.at/en/imprint/
+  source_name: HEXLE imprint
+  comment: The hosting company pays no rewards but credits reporters on request. Reports go to security@hexle.at.
+
+- name: Green Builds Software
+  url: https://www.cyclops.at
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.cyclops.at/trust/
+  rewards: []
+  source: https://www.cyclops.at/imprint/
+  source_name: Cyclops imprint
+  comment: The Vienna maker of Atlassian apps confirms reports within 2 business days, by form or at support@green-builds.com.
+
+- name: Advanced Engineering
+  url: https://www.advanced-engineering.at
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.advanced-engineering.at/security
+  rewards: []
+  source: https://www.advanced-engineering.at/security
+  source_name: Advanced Engineering policy
+  comment: The automation company in Hallein pays no rewards. Reports go to security@advanced-engineering.at.
+
+- name: GTech
+  url: https://www.gtech.at
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.gtech.at/en/cybersecurity
+  rewards: []
+  source: https://www.gtech.at/en/cybersecurity
+  source_name: GTech cybersecurity page
+  comment: The policy covers the machine builder's products, control software, web applications and cloud services.
+
+- name: RELISTE
+  url: https://www.reliste.at
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.reliste.at/security/
+  rewards: []
+  source: https://www.reliste.at/impressum/
+  source_name: RELISTE imprint
+  comment: The automation and vision systems company takes product flaw reports at security@reliste.at.
+
+- name: Compact Electric
+  url: https://www.compactelectric.at
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.compactelectric.at/en/report-a-vulnerability
+  rewards: []
+  source: https://www.compactelectric.at/en/report-a-vulnerability
+  source_name: Compact Electric reporting page
+  comment: The Vienna electrical manufacturer has a form for reporting flaws in its products.
+
+- name: Heute
+  url: https://www.heute.at
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://heute.at/.well-known/security.txt
+  source: https://www.heute.at/impressum
+  source_name: Heute imprint
+  comment: DJ Digitale Medien GmbH runs the news site. The file gives security@heute.at.
+
+- name: "Österreichische Sozialversicherung"
+  url: https://www.sozialversicherung.at
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.sozialversicherung.at/.well-known/security.txt
+  source: https://www.sozialversicherung.at/cdscontent/?contentid=10007.821628
+  source_name: Social insurance site footer
+  comment: The Austrian social insurance system gives its own CERT mailbox, reports-svcert@sozialversicherung.at.

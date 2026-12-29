@@ -31,7 +31,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**3290 named entries** in 55 countries · 3128 active · 400 bug bounties · 1377 disclosure policies · 1351 contact only · Last updated 2026-12-28
+**3320 named entries** in 55 countries · 3158 active · 401 bug bounties · 1396 disclosure policies · 1361 contact only · Last updated 2026-12-29
 
 ## Countries
 
@@ -42,7 +42,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇦🇱 [Albania](countries/al.md) | - | 6 | 9 | 15 |
 | 🇦🇩 [Andorra](countries/ad.md) | - | 2 | 8 | 10 |
 | 🇦🇲 [Armenia](countries/am.md) | - | 8 | 10 | 18 |
-| 🇦🇹 [Austria](countries/at.md) | 6 | 21 | 25 | 52 |
+| 🇦🇹 [Austria](countries/at.md) | 6 | 31 | 28 | 65 |
 | 🇦🇿 [Azerbaijan](countries/az.md) | 2 | 3 | 21 | 26 |
 | 🇧🇾 [Belarus](countries/by.md) | - | 3 | 36 | 39 |
 | 🇧🇪 [Belgium](countries/be.md) | 29 | 30 | 7 | 66 |
@@ -51,7 +51,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇭🇷 [Croatia](countries/hr.md) | 1 | 11 | 23 | 35 |
 | 🇨🇾 [Cyprus](countries/cy.md) | 8 | 13 | 4 | 25 |
 | 🇨🇿 [Czechia](countries/cz.md) | 10 | 41 | 111 | 162 |
-| 🇩🇰 [Denmark](countries/dk.md) | 2 | 22 | 20 | 44 |
+| 🇩🇰 [Denmark](countries/dk.md) | 3 | 31 | 27 | 61 |
 | 🇪🇪 [Estonia](countries/ee.md) | 8 | 27 | 52 | 87 |
 | 🇫🇴 [Faroe Islands](countries/fo.md) | - | 1 | 23 | 24 |
 | 🇫🇮 [Finland](countries/fi.md) | 10 | 58 | 78 | 146 |
@@ -97,11 +97,11 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇻🇦 Vatican City | - | - | - | - |
 | 🇪🇺 [European Union institutions](countries/eu.md) | - | 4 | - | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 4 | 14 |
-| **Total** | **400** | **1377** | **1351** | **3128** |
+| **Total** | **401** | **1396** | **1361** | **3158** |
 
 ## Public bug bounties with cash rewards
 
-347 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
+348 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -374,6 +374,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[SecureFlag](https://www.secureflag.com/index.html)|🇬🇧 [United Kingdom](countries/gb.md)|[Bugcrowd](https://bugcrowd.com/engagements/secureflag-mbb-market)|<span title="Money">💰</span>|Atlassian Marketplace app vendor in London. Rewards of up to 1,500 USD on the roster.<br>[Atlassian Marketplace vendor address](https://marketplace.atlassian.com/vendors/1220664)|
 |[Securitas](https://www.securitas.com)|🇸🇪 [Sweden](countries/se.md)|[Policy](https://www.securitas.com/sv/om-oss/ansvarsfull-redovisning/)|<span title="Money">💰</span>|Responsible disclosure program whose terms provide for possible rewards.|
 |[SelSup](https://selsup.ru)|🇷🇺 [Russia](countries/ru.md)|[Policy](https://selsup.ru/bug-bounty/)|<span title="Money">💰</span>|The published policy describes monetary rewards, and the company lists a Moscow registered address.|
+|[Sentiq](https://www.sentiq.dk)|🇩🇰 [Denmark](countries/dk.md)|[Policy](https://www.sentiq.dk/responsible-disclosure/)|<span title="Money">💰</span>|The Aarhus security company pays EUR 200 to 1,000 for unknown flaws that can be exploited from outside without a login. Reports go to security@sentiq.dk.<br>[Sentiq contact page](https://www.sentiq.dk/kontakt/)|
 |[Seznam.cz](https://www.seznam.cz)|🇨🇿 [Czechia](countries/cz.md)|[Policy](https://www.seznam.cz/.well-known/security-policy.html)<br>[security.txt](https://seznam.cz/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Rewards for high or critical issues. The hall of fame lists rewards paid in CZK.|
 |[Site.pro](https://site.pro)|🇨🇾 [Cyprus](countries/cy.md)|[Policy](https://site.pro/bounty/)|<span title="Money">💰</span>|The bounty page pays for verified reports. It identifies Site.pro Ltd in Limassol.|
 |[SIX Group](https://www.six-group.com)|🇨🇭 [Switzerland](countries/ch.md)|[HackerOne](https://hackerone.com/six-group)|<span title="Money">💰</span>|security.txt expired on 2025-12-31.|

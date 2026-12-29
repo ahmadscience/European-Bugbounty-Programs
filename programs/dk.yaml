@@ -486,3 +486,196 @@
   source: https://www.biografenvue.dk/security/
   source_name: Vue Denmark security page
   comment: The cinema chain runs no bug bounty but may give a nonfinancial reward, depending on risk.
+
+- name: Sentiq
+  url: https://www.sentiq.dk
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.sentiq.dk/responsible-disclosure/
+  rewards: [money]
+  source: https://www.sentiq.dk/kontakt/
+  source_name: Sentiq contact page
+  comment: The Aarhus security company pays EUR 200 to 1,000 for unknown flaws that can be exploited from outside without a login. Reports go to security@sentiq.dk.
+
+- name: Danish Defence Intelligence Service
+  url: https://www.fe-ddis.dk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://fe-ddis.dk/vulnerability-disclosure.txt
+  rewards: [hall-of-fame]
+  security_txt: https://fe-ddis.dk/.well-known/security.txt
+  source: https://fe-ddis.dk/.well-known/security.txt
+  source_name: DDIS contact file
+  comment: The service, called FE in Danish, pays no rewards but may send a token of appreciation. Start the subject line with Att. SOC.
+
+- name: Veridata
+  url: https://www.veridata.dk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.veridata.dk/ansvarlig-offentliggorelse
+  rewards: []
+  security_txt: https://www.veridata.dk/.well-known/security.txt
+  source: https://www.veridata.dk/ansvarlig-offentliggorelse
+  source_name: Veridata policy, CVR 41817690
+  comment: The IT company in Værløse states that it pays no rewards. Reports go to secops@veridata.dk.
+
+- name: RiskFinder
+  url: https://www.riskfinder.dk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.riskfinder.dk/security/
+  rewards: []
+  security_txt: https://www.riskfinder.dk/.well-known/security.txt
+  source: https://www.riskfinder.dk/security/
+  source_name: RiskFinder policy, CVR 44911760
+  comment: The policy gives safe harbor and a first reply within 3 business days. There is no bounty, but serious findings get public credit.
+
+- name: Teknologiens Mediehus
+  url: https://ing.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ing.dk/.well-known/security.txt
+  source: https://ing.dk/kontakt
+  source_name: Ingeniøren contact page
+  comment: The publisher of Ingeniøren gives security@ing.dk. It states that it runs no paid bug bounty.
+
+- name: Naviair
+  url: https://www.naviair.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://naviair.dk/.well-known/security.txt
+  source: https://www.naviair.dk/kontakt
+  source_name: Naviair contact page
+  comment: The Danish air traffic control company gives security@naviair.dk.
+
+- name: RTX
+  url: https://www.rtx.dk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.rtx.dk/support/non-disclosure-reporting/
+  rewards: []
+  security_txt: https://rtx.dk/.well-known/security.txt
+  source: https://www.rtx.dk/contact/
+  source_name: RTX contact page
+  comment: The wireless product maker in Nørresundby handles product flaws through its own security response team. Reports go to security@rtx.dk.
+
+- name: Vertica
+  url: https://www.vertica.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://vertica.dk/.well-known/security.txt
+  source: https://vertica.dk/kontakt
+  source_name: Vertica contact page
+  comment: The Aarhus e-commerce developer gives verticaProductSecurity@vertica.dk.
+
+- name: Wannafind
+  url: https://www.wannafind.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://wannafind.dk/.well-known/security.txt
+  source: https://www.wannafind.dk
+  source_name: Wannafind site footer, CVR 29412006
+  comment: The web host in Skanderborg gives security@wannafind.dk.
+
+- name: Senbee
+  url: https://senbee.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://senbee.com/.well-known/security.txt
+  source: https://senbee.com/legal/abuse/
+  source_name: Senbee abuse page
+  comment: The room booking software company in Aarhus gives security@senbee.com.
+
+- name: BizzAssist
+  url: https://bizzassist.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://bizzassist.dk/.well-known/security.txt
+  source: https://bizzassist.dk
+  source_name: BizzAssist site footer
+  comment: Pecunia IT ApS runs the company data service. The file gives security@bizzassist.dk.
+
+- name: Leaf
+  url: https://leaf.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://leaf.dk/.well-known/security.txt
+  source: https://leaf.dk
+  source_name: Leaf site footer
+  comment: The insurance and pension platform in Copenhagen gives security@leaf.dk.
+
+- name: Whistleblow.dk
+  url: https://whistleblow.dk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://whistleblow.dk/security
+  rewards: []
+  security_txt: https://whistleblow.dk/.well-known/security.txt
+  source: https://whistleblow.dk/security
+  source_name: Whistleblow security page, CVR 46316576
+  comment: Xigmatic ApS runs the whistleblower service. Reports go to support@xigmatic.com, in Danish or English.
+
+- name: GrantOne
+  url: https://web.grantone.dk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://web.grantone.dk/sikkerhed/
+  rewards: []
+  source: https://web.grantone.dk/sikkerhed/
+  source_name: GrantOne security page, CVR 38683276
+  comment: The grant management software company asks for flaw reports at security@grantone.dk.
+
+- name: SnapKey
+  url: https://www.snapkey.dk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.snapkey.dk/sv/trust
+  rewards: []
+  source: https://www.snapkey.dk/sv/trust
+  source_name: SnapKey trust page
+  comment: The digital key company takes vulnerability reports at security@snapkey.dk.
+
+- name: FLC Danmark
+  url: https://www.flc.dk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.flc.dk/anmeld-sikkerhedsbrist
+  rewards: []
+  source: https://www.flc.dk/anmeld-sikkerhedsbrist
+  source_name: FLC reporting page, CVR 14708979
+  comment: The IT company in Aarhus has a page for reporting security flaws and explains what to include.
+
+- name: Danadresse.dk
+  url: https://danadresse.dk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://danadresse.dk/aabenhed
+  rewards: []
+  security_txt: https://danadresse.dk/.well-known/security.txt
+  source: https://danadresse.dk/aabenhed
+  source_name: Danadresse openness page, CVR 46321499
+  comment: LynBro ApS runs the address service. Its openness page promises a reply within 48 hours at security@lynbro.dk.
