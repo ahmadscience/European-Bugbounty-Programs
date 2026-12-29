@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Switzerland: 37 bug bounties, 123 disclosure policies and 71 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Switzerland: 37 bug bounties, 123 disclosure policies and 72 security contacts, each with a link to its source.
 
-**241 named entries** · 231 active · 8 uncertain · 2 paused
+**243 named entries** · 232 active · 8 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (39) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (126) · [Contact only](#contact-only) (75) · [Hall of Fame](#hall-of-fame) (6)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (40) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (126) · [Contact only](#contact-only) (76) · [Hall of Fame](#hall-of-fame) (6)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -55,6 +55,7 @@ Active programs with cash rewards · **36**
 |[wservices](https://wservices.ch)|[Policy](https://wservices.ch/de/bug-bounty/)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|The web hosting company pays by PayPal or bank transfer. Read the page's change log for current amounts and test dates before testing.<br>[wservices imprint, CHE-116.051.771](https://wservices.ch/de/impressum/)|
 |[Zürcher Kantonalbank](https://www.zkb.ch)|[Policy](https://www.zkb.ch/reporting-security-vulnerabilities)<br>[security.txt](https://www.zkb.ch/.well-known/security.txt)|<span title="Money">💰</span>|-|
 |[advact](https://www.advact.ch) <span title="Paused">⏸️</span>|[Policy](https://app.gobugfree.com/public/engagements/advact-ch-ml8nua/advact-ag-bug-bounty)<br>[security.txt](https://www.advact.ch/.well-known/security.txt)|<span title="Money">💰</span>|Suspended since 2 September 2026 per the policy page. Hosted on GObugfree.|
+|[Republik](https://www.republik.ch) <span title="Paused">⏸️</span>|[Policy](https://app.gobugfree.com/public/engagements/republik-ag-org/republik)|<span title="Money">💰</span>|The digital magazine's program on GObugfree is paused. It lists rewards from CHF 200 for medium flaws up to CHF 3,000 for critical ones.<br>[Republik security page](https://www.republik.ch/security)|
 |[Shift Crypto](https://bitbox.swiss) <span title="Uncertain status">⚠️</span>|[Policy](https://bitbox.swiss/policies/bug-bounty-policy/)<br>[security.txt](https://bitbox.swiss/.well-known/security.txt)|Unspecified|Maker of the BitBox wallet. The policy page returned 403 when checked.|
 |[VIACAR](https://viacar-ag.ch) <span title="Uncertain status">⚠️</span>|[Policy](https://app.gobugfree.com/public/engagements/viacar-org/viacar)|<span title="Money">💰</span> ?|Hosted on GObugfree. The current program status could not be independently confirmed.|
 
@@ -265,6 +266,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[SZU](https://www.szu.ch)|[security.txt](https://www.szu.ch/.well-known/security.txt)|The Sihltal Zürich Uetliberg railway asks for vulnerability reports at security@szu.ch.|
 |[TCS](https://www.tcs.ch)|[security.txt](https://tcs.ch/.well-known/security.txt)|The Touring Club Switzerland has a form for security incidents.<br>[TCS security report form](https://www.tcs.ch/en/security-form.php)|
 |[Tetra Pak](https://www.tetrapak.com)|[security.txt](https://www.tetrapak.com/.well-known/security.txt)|The signed contact file gives psirt@tetrapak.com for product security. Tetra Pak International SA is based in Pully.<br>[Tetra Pak legal information](https://www.tetrapak.com/about-tetra-pak/legal-information)|
+|[Tocco](https://www.tocco.ch)|[security.txt](https://tocco.ch/.well-known/security.txt)|The software company for schools and associations gives security@tocco.ch.<br>[Tocco website](https://www.tocco.ch)|
 |[Unisanté](https://www.unisante.ch)|[security.txt](https://www.unisante.ch/.well-known/security.txt)|The university center for primary care and public health in Lausanne gives securite@unisante.ch.|
 |[University of Bern](https://www.unibe.ch)|-|[University of Bern vulnerability reporting](https://www.unibesecure.unibe.ch/reporting_incidents/index_eng.html)|
 |[University of Zurich](https://www.uzh.ch)|[security.txt](https://www.uzh.ch/.well-known/security.txt)|-|

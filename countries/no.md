@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Norway: 20 bug bounties, 70 disclosure policies and 44 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Norway: 20 bug bounties, 71 disclosure policies and 46 security contacts, each with a link to its source.
 
-**152 named entries** · 134 active · 15 uncertain · 3 paused
+**155 named entries** · 137 active · 15 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (10) · [Private bug bounties](#private-bug-bounties) (13) · [Disclosure policies](#disclosure-policies) (80) · [Contact only](#contact-only) (49) · [Hall of Fame](#hall-of-fame) (23)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (10) · [Private bug bounties](#private-bug-bounties) (13) · [Disclosure policies](#disclosure-policies) (81) · [Contact only](#contact-only) (51) · [Hall of Fame](#hall-of-fame) (23)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -69,6 +69,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Cognite](https://www.cognite.com)|[Policy](https://docs.cognite.com/cdf/trust/vulnerability-disclosure-policy)<br>[security.txt](https://www.cognite.com/.well-known/security.txt)|-|-|
 |[Dolphin Interconnect Solutions](https://dolphinics.no)|[Policy](https://dolphinics.no/company/product_security.html)|-|The maker of PCI Express network hardware takes product reports at security@dolphinics.com.|
 |[Eirskrift](https://skrift.md) - [Skrift](https://skrift.md)|[Policy](https://skrift.md/security)<br>[security.txt](https://skrift.md/.well-known/security.txt)|-|The security page explains how to report and promises an answer when the flaw is fixed. The Norwegian company makes the medical notes service.<br>[Skrift site](https://skrift.md/)|
+|[enkeltas](https://www.enkeltas.no)|[Policy](https://www.enkeltas.no/security)<br>[security.txt](https://enkeltas.no/.well-known/security.txt)|-|HODLON AS runs the accounting service. The policy covers all its products. Reports go to security@enkeltas.no.|
 |[Equinor](https://www.equinor.com)|[Policy](https://www.equinor.com/about-us/csirt)|-|-|
 |[Euronext Securities Oslo](https://www.euronext.com)|[Policy](https://www.euronext.com/en/post-trade/euronext-securities/oslo/about-us/vulnerability-reporting)|-|Formerly Verdipapirsentralen, abbreviated VPS.|
 |[Finago](https://finago.no)|[Policy](https://finago.no/trust-center/sikkerhet)|-|See the vulnerability reporting section.|
@@ -155,6 +156,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Diett.no](https://www.diett.no)|[security.txt](https://diett.no/.well-known/security.txt)|Dietika AS runs the diet service. The file gives security@diett.no.<br>[Diett.no site footer, org. no. 997 110 420](https://diett.no)|
 |[DNB](https://www.dnb.no)|[security.txt](https://www.dnb.no/.well-known/security.txt)|Norway's largest bank names its incident response team at irt@dnb.no. Sbanken uses the same contact.<br>[DNB about page](https://www.dnb.no/en/about-us)|
 |[Dr.Dropin](https://www.drdropin.no)|[security.txt](https://drdropin.no/.well-known/security.txt)|The chain of medical clinics gives security@drdropin.com.|
+|[Epinova](https://www.epinova.no)|[security.txt](https://epinova.no/.well-known/security.txt)|The web development company gives security@epinova.no.|
 |[Fastpath](https://fastpath.no)|[security.txt](https://fastpath.no/.well-known/security.txt)|The software company gives security@fastpath.no.<br>[Fastpath website](https://fastpath.no)|
 |[Fiken](https://fiken.no)|[security.txt](https://fiken.no/.well-known/security.txt)|The accounting software company gives security@fiken.no.|
 |[Forsvaret](https://www.forsvaret.no)|[security.txt](https://www.forsvaret.no/.well-known/security.txt)|-|
@@ -175,6 +177,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[NTNU](https://www.ntnu.no)|[security.txt](https://ntnu.no/.well-known/security.txt)|The university in Trondheim gives soc@ntnu.no.|
 |[OBOS](https://www.obos.no)|[security.txt](https://www.obos.no/.well-known/security.txt)|The housing cooperative gives security@obos.no for its Norwegian and Swedish sites.|
 |[Offcenit](https://offcenit.no)|[security.txt](https://offcenit.no/.well-known/security.txt)|The cloud and development company gives security@offcenit.no.<br>[Offcenit site footer, org. no. 918 988 785](https://offcenit.no)|
+|[PowerOffice](https://www.poweroffice.no)|[security.txt](https://poweroffice.no/.well-known/security.txt)|The accounting software company gives security@poweroffice.no.|
 |[Sbanken](https://www.sbanken.no)|[security.txt](https://sbanken.no/.well-known/security.txt)|Part of DNB, contact irt@dnb.no.|
 |[Secure Practice](https://securepractice.co)|[Contact](https://securepractice.co/support)<br>[security.txt](https://securepractice.co/.well-known/security.txt)|The support page gives security@securepractice.co for possible vulnerabilities. The security training company is registered in Norway.|
 |[Skatteetaten](https://www.skatteetaten.no)|[security.txt](https://www.skatteetaten.no/.well-known/security.txt)|Contact: csirt@skatteetaten.no.|

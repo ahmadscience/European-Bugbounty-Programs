@@ -2517,3 +2517,26 @@
   source: https://swisscard.ch/.well-known/security.txt
   source_name: Swisscard contact file
   comment: The credit card company gives security@swisscard.ch.
+
+- name: Republik
+  url: https://www.republik.ch
+  platform: none
+  visibility: public
+  type: bug-bounty
+  status: paused
+  program_url: https://app.gobugfree.com/public/engagements/republik-ag-org/republik
+  rewards: [money]
+  source: https://www.republik.ch/security
+  source_name: Republik security page
+  comment: The digital magazine's program on GObugfree is paused. It lists rewards from CHF 200 for medium flaws up to CHF 3,000 for critical ones.
+
+- name: Tocco
+  url: https://www.tocco.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://tocco.ch/.well-known/security.txt
+  source: https://www.tocco.ch
+  source_name: Tocco website
+  comment: The software company for schools and associations gives security@tocco.ch.

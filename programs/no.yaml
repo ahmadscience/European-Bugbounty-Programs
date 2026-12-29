@@ -1595,3 +1595,37 @@
   source: https://klvr.no/.well-known/security.txt
   source_name: KLVR contact file
   comment: Klvr AS asks researchers to write to security@klvr.no before publishing.
+
+- name: enkeltas
+  url: https://www.enkeltas.no
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.enkeltas.no/security
+  rewards: []
+  security_txt: https://enkeltas.no/.well-known/security.txt
+  source: https://www.enkeltas.no/security
+  source_name: enkeltas policy, org. no. 931 046 292
+  comment: HODLON AS runs the accounting service. The policy covers all its products. Reports go to security@enkeltas.no.
+
+- name: Epinova
+  url: https://www.epinova.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://epinova.no/.well-known/security.txt
+  source: https://epinova.no/.well-known/security.txt
+  source_name: Epinova contact file
+  comment: The web development company gives security@epinova.no.
+
+- name: PowerOffice
+  url: https://www.poweroffice.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://poweroffice.no/.well-known/security.txt
+  source: https://poweroffice.no/.well-known/security.txt
+  source_name: PowerOffice contact file
+  comment: The accounting software company gives security@poweroffice.no.
