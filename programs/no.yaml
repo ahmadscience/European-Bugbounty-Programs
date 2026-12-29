@@ -1495,3 +1495,92 @@
   source: https://trall.no
   source_name: Trall website
   comment: The song library for kindergartens, schools and elderly care gives security@trall.no.
+
+- name: Bare Bitcoin
+  url: https://barebitcoin.no
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://barebitcoin.no/security
+  rewards: [money]
+  security_txt: https://barebitcoin.no/.well-known/security.txt
+  source: https://barebitcoin.no/security
+  source_name: Bare Bitcoin policy
+  comment: The bitcoin exchange may pay for confirmed reports, case by case. Reports go to security@bb.no.
+
+- name: Berg-Hansen
+  url: https://www.berg-hansen.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://berg-hansen.no/.well-known/security.txt
+  source: https://berg-hansen.no/.well-known/security.txt
+  source_name: Berg-Hansen contact file
+  comment: The business travel agency gives security@berg-hansen.no and a page about information security.
+
+- name: BN Bank
+  url: https://www.bnbank.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://bnbank.no/.well-known/security.txt
+  source: https://bnbank.no/.well-known/security.txt
+  source_name: BN Bank contact file
+  comment: The bank gives security@bnbank.no.
+
+- name: Buypass
+  url: https://www.buypass.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://buypass.no/.well-known/security.txt
+  source: https://www.buypass.no
+  source_name: Buypass website
+  comment: The company behind Buypass ID gives it-security@buypass.no.
+
+- name: Calmocean
+  url: https://calmocean.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://calmocean.no/.well-known/security.txt
+  source: https://calmocean.no/privacy/
+  source_name: Calmocean privacy policy, org. no. 929 932 951
+  comment: The maritime company gives security@calmocean.no.
+
+- name: Fastpath
+  url: https://fastpath.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://fastpath.no/.well-known/security.txt
+  source: https://fastpath.no
+  source_name: Fastpath website
+  comment: The software company gives security@fastpath.no.
+
+- name: Offcenit
+  url: https://offcenit.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://offcenit.no/.well-known/security.txt
+  source: https://offcenit.no
+  source_name: Offcenit site footer, org. no. 918 988 785
+  comment: The cloud and development company gives security@offcenit.no.
+
+- name: Teste.no
+  url: https://teste.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://teste.no/.well-known/security.txt
+  source: https://teste.no
+  source_name: Teste.no site footer, org. no. 996 706 354
+  comment: Kloner AS runs the website testing service. The file gives security@kloner.no.

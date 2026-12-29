@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Sweden: 12 bug bounties, 59 disclosure policies and 46 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Sweden: 12 bug bounties, 60 disclosure policies and 52 security contacts, each with a link to its source.
 
-**129 named entries** · 117 active · 8 uncertain · 4 paused
+**136 named entries** · 124 active · 8 uncertain · 4 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (15) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (63) · [Contact only](#contact-only) (50) · [Hall of Fame](#hall-of-fame) (10)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (15) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (64) · [Contact only](#contact-only) (56) · [Hall of Fame](#hall-of-fame) (10)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -106,6 +106,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Viskan](https://www.viskan.com)|[Policy](https://www.viskan.com/en-eu/responsible-disclosure/)<br>[security.txt](https://www.viskan.com/.well-known/security.txt)|-|The e-commerce system maker in Borås gives safe harbour and a first reply within 48 hours. Reports go to security@viskan.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/549300OCMSWD0LFW9N66)|
 |[Voi](https://www.voi.com)|[Intigriti](https://www.intigriti.com/programs/voi/voivulnerabilitydisclosureprogram/detail)|-|-|
 |[Xenit](https://xenit.se)|[Policy](https://xenit.se/vulnerability-disclosure-policy/)<br>[security.txt](https://xenit.se/.well-known/security.txt)|-|The Gothenburg IT services company pays no compensation. Reports go to security@xenit.se.|
+|[Xertified](https://xertified.se)|[Policy](https://xertified.se/foretag/sakerhet/)<br>[security.txt](https://xertified.se/.well-known/security.txt)|-|The security product company tells how to report a flaw. Reports go to security@xertified.com.|
 |[Yubico](https://www.yubico.com)|[Policy](https://www.yubico.com/support/issue-rating-system/)<br>[security.txt](https://www.yubico.com/.well-known/security.txt)|-|-|
 |[Ericsson](https://www.ericsson.com) - Enterprise IT <span title="Uncertain status">⚠️</span>|[Policy](https://www.ericsson.com/en/about-us/security/enterprise-it-vulnerability-disclosure-program)|-|Enterprise IT program. Found via search on ericsson.com; the page blocked automated access in December 2026.|
 |[Ericsson](https://www.ericsson.com) - Product security <span title="Uncertain status">⚠️</span>|[Policy](https://www.ericsson.com/en/about-us/security/ericsson-product-security-and-vulnerability-disclosure-policy)|<span title="Hall of Fame">🏆</span> ?|Product PSIRT policy. Found via search on ericsson.com; the page blocked automated access in December 2026.<br>[Ericsson acknowledgements](https://www.ericsson.com/en/about-us/security/vulnerability-reporting-form/acknowledgements)|
@@ -121,8 +122,10 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Apoteket](https://www.apoteket.se)|[security.txt](https://www.apoteket.se/.well-known/security.txt)|-|
 |[Avanza](https://www.avanza.se)|[security.txt](https://www.avanza.se/.well-known/security.txt)|The security page linked as policy is rendered client-side; security.txt has no Expires field.|
 |[Blekinge Institute of Technology](https://www.bth.se)|[security.txt](https://www.bth.se/.well-known/security.txt)|-|
+|[Bliwa](https://www.bliwa.se)|[security.txt](https://bliwa.se/.well-known/security.txt)|The insurer gives security@bliwa.se.|
 |[Bonnier News](https://www.bonniernews.se)|[security.txt](https://www.dn.se/.well-known/security.txt)|Same contact for Dagens Nyheter and Expressen.|
 |[CERT-SE](https://www.cert.se)|[security.txt](https://www.cert.se/.well-known/security.txt)|Swedish national CSIRT.|
+|[ChainSec](https://www.chainsec.se)|[security.txt](https://chainsec.se/.well-known/security.txt)|The supplier risk and compliance software company in Gothenburg gives security@chainsec.se.<br>[ChainSec website](https://www.chainsec.se)|
 |[Detectify](https://detectify.com)|[security.txt](https://detectify.com/.well-known/security.txt)|security.txt has no Expires field.|
 |[Domstolsverket](https://www.domstol.se)|[security.txt](https://www.domstol.se/.well-known/security.txt)|Swedish National Courts Administration.|
 |[Dustin](https://dustin.com)|[security.txt](https://dustin.com/.well-known/security.txt)|The contact file of the IT reseller in Nacka Strand gives security@dustin.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/549300C3IRYAOWOT0783)|
@@ -135,7 +138,9 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Göteborgs Stad](https://goteborg.se)|[security.txt](https://goteborg.se/.well-known/security.txt)|-|
 |[hallon](https://www.hallon.se)|[security.txt](https://hallon.se/.well-known/security.txt)|The mobile operator gives security-hallon@hallon.se.|
 |[Handelsbanken](https://www.handelsbanken.se)|[security.txt](https://www.handelsbanken.se/.well-known/security.txt)|-|
+|[ICA](https://www.ica.se)|[security.txt](https://ica.se/.well-known/security.txt)|The grocery chain gives security@ica.se and opsec@ica.se. The site blocks some automated checks.|
 |[Inera](https://www.inera.se) - [1177](https://www.1177.se)|[security.txt](https://www.1177.se/.well-known/security.txt)|-|
+|[Karlskrona](https://www.karlskrona.se)|[security.txt](https://karlskrona.se/.well-known/security.txt)|The municipality gives csirt@karlskrona.se.|
 |[Kronofogden](https://www.kronofogden.se)|[security.txt](https://kronofogden.se/.well-known/security.txt)|-|
 |[KTH Royal Institute of Technology](https://www.kth.se)|[security.txt](https://www.kth.se/.well-known/security.txt)|-|
 |[Lantmäteriet](https://www.lantmateriet.se)|[security.txt](https://www.lantmateriet.se/.well-known/security.txt)|Reports via a vulnerability form.|
@@ -145,8 +150,10 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Myndigheten för civilt försvar](https://www.mcf.se)|[security.txt](https://www.mcf.se/.well-known/security.txt)|Formerly MSB. Its NCSC site ncsc.se serves a security.txt with the same expiry.|
 |[Nordnet](https://www.nordnet.se)|[security.txt](https://www.nordnet.se/.well-known/security.txt)|-|
 |[Pensionsmyndigheten](https://www.pensionsmyndigheten.se)|[security.txt](https://www.pensionsmyndigheten.se/.well-known/security.txt)|-|
+|[Plikt- och prövningsverket](https://www.pliktverket.se)|[security.txt](https://www.pliktverket.se/.well-known/security.txt)|The Swedish Defence Conscription and Assessment Agency gives security@pliktverket.se.|
 |[Polisen](https://polisen.se)|[security.txt](https://polisen.se/.well-known/security.txt)|Swedish Police Authority.|
 |[PostNord Strålfors](https://www.stralfors.com)|[security.txt](https://www.stralfors.com/security.txt)|The contact file of the business communication company in Malmö gives itsecurity@Stralfors.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/549300EZLNCCCLB4JC60)|
+|[Region Västerbotten](https://www.regionvasterbotten.se)|[security.txt](https://www.regionvasterbotten.se/.well-known/security.txt)|The regional authority runs public health care and gives security@regionvasterbotten.se.|
 |[Sandvik](https://www.home.sandvik)|[security.txt](https://www.home.sandvik/.well-known/security.txt)|-|
 |[Sitevision](https://sitevision.se)|[security.txt](https://sitevision.net/.well-known/security.txt)|The contact file of the publishing system in Örebro gives soc@sitevision.se.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900DFOEU1FU7XZ998)|
 |[Skatteverket](https://www.skatteverket.se)|[security.txt](https://www.skatteverket.se/.well-known/security.txt)|Swedish Tax Agency.|

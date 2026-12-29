@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Norway: 19 bug bounties, 70 disclosure policies and 36 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Norway: 20 bug bounties, 70 disclosure policies and 43 security contacts, each with a link to its source.
 
-**143 named entries** · 125 active · 15 uncertain · 3 paused
+**151 named entries** · 133 active · 15 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (9) · [Private bug bounties](#private-bug-bounties) (13) · [Disclosure policies](#disclosure-policies) (80) · [Contact only](#contact-only) (41) · [Hall of Fame](#hall-of-fame) (23)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (10) · [Private bug bounties](#private-bug-bounties) (13) · [Disclosure policies](#disclosure-policies) (80) · [Contact only](#contact-only) (48) · [Hall of Fame](#hall-of-fame) (23)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -14,10 +14,11 @@ Read the organization's current terms before testing. Neither this list nor a `s
 
 ## Public bug bounties
 
-Active programs with cash rewards · **6**
+Active programs with cash rewards · **7**
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
+|[Bare Bitcoin](https://barebitcoin.no)|[Policy](https://barebitcoin.no/security)<br>[security.txt](https://barebitcoin.no/.well-known/security.txt)|<span title="Money">💰</span>|The bitcoin exchange may pay for confirmed reports, case by case. Reports go to security@bb.no.|
 |[DN](https://www.dn.no)|[Policy](https://www.dn.no/kundeservice/faq/vilkar-og-personvern/bug-bounty)|<span title="Money">💰</span>|Dagens Næringsliv. Reward based on severity, report to sikkerhet@dn.no.|
 |[Dune Analytics](https://dune.com)|[Policy](https://docs.dune.com/web-app/bug-bounty)|<span title="Money">💰</span>|Norwegian-founded, now an international company.|
 |[Kantega](https://www.kantega.no) - Kantega SSO|[Bugcrowd](https://bugcrowd.com/engagements/kantega)<br>[security.txt](https://www.kantega.no/.well-known/security.txt)|<span title="Money">💰</span>|Covers the SSO product, not necessarily all of kantega.no.<br>Launched Sep 2020|
@@ -145,11 +146,16 @@ Only a reporting channel is documented, such as a `security.txt`.
 |---|---|---|
 |[AGS IT-partner](https://ags.no)|[security.txt](https://ags.no/.well-known/security.txt)|The IT company in Horten gives security@ags.no.<br>[AGS site footer, org. no. 952 169 483](https://ags.no)|
 |[BankID Norge](https://www.bankid.no)|[security.txt](https://bankid.no/.well-known/security.txt)|No dedicated policy page found, only security.txt.|
+|[Berg-Hansen](https://www.berg-hansen.no)|[security.txt](https://berg-hansen.no/.well-known/security.txt)|The business travel agency gives security@berg-hansen.no and a page about information security.|
+|[BN Bank](https://www.bnbank.no)|[security.txt](https://bnbank.no/.well-known/security.txt)|The bank gives security@bnbank.no.|
 |[Brønnøysundregistrene](https://www.brreg.no)|[security.txt](https://www.brreg.no/.well-known/security.txt)|Norway's national company registers give cybersikkerhet@brreg.no.|
 |[Bryn Byggklima](https://brynbk.no)|[security.txt](https://brynbk.no/.well-known/security.txt)|The ventilation company gives security@brynbk.no and sikkerhet@brynbk.no.<br>[Bryn Byggklima website](https://brynbk.no)|
+|[Buypass](https://www.buypass.no)|[security.txt](https://buypass.no/.well-known/security.txt)|The company behind Buypass ID gives it-security@buypass.no.<br>[Buypass website](https://www.buypass.no)|
+|[Calmocean](https://calmocean.no)|[security.txt](https://calmocean.no/.well-known/security.txt)|The maritime company gives security@calmocean.no.<br>[Calmocean privacy policy, org. no. 929 932 951](https://calmocean.no/privacy/)|
 |[Diett.no](https://www.diett.no)|[security.txt](https://diett.no/.well-known/security.txt)|Dietika AS runs the diet service. The file gives security@diett.no.<br>[Diett.no site footer, org. no. 997 110 420](https://diett.no)|
 |[DNB](https://www.dnb.no)|[security.txt](https://www.dnb.no/.well-known/security.txt)|Norway's largest bank names its incident response team at irt@dnb.no. Sbanken uses the same contact.<br>[DNB about page](https://www.dnb.no/en/about-us)|
 |[Dr.Dropin](https://www.drdropin.no)|[security.txt](https://drdropin.no/.well-known/security.txt)|The chain of medical clinics gives security@drdropin.com.|
+|[Fastpath](https://fastpath.no)|[security.txt](https://fastpath.no/.well-known/security.txt)|The software company gives security@fastpath.no.<br>[Fastpath website](https://fastpath.no)|
 |[Fiken](https://fiken.no)|[security.txt](https://fiken.no/.well-known/security.txt)|The accounting software company gives security@fiken.no.|
 |[Forsvaret](https://www.forsvaret.no)|[security.txt](https://www.forsvaret.no/.well-known/security.txt)|-|
 |[Gelato](https://www.gelato.com)|[security.txt](https://www.gelato.com/.well-known/security.txt)|Report vulnerabilities to responsible.disclosure@gelato.com.<br>[Gelato Trust Centre](https://www.gelato.com/trust)|
@@ -167,6 +173,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Norwegian Meteorological Institute](https://www.met.no)|[security.txt](https://met.no/.well-known/security.txt)|The institute behind Yr gives vulnerabilities@met.no.|
 |[NTNU](https://www.ntnu.no)|[security.txt](https://ntnu.no/.well-known/security.txt)|The university in Trondheim gives soc@ntnu.no.|
 |[OBOS](https://www.obos.no)|[security.txt](https://www.obos.no/.well-known/security.txt)|The housing cooperative gives security@obos.no for its Norwegian and Swedish sites.|
+|[Offcenit](https://offcenit.no)|[security.txt](https://offcenit.no/.well-known/security.txt)|The cloud and development company gives security@offcenit.no.<br>[Offcenit site footer, org. no. 918 988 785](https://offcenit.no)|
 |[Sbanken](https://www.sbanken.no)|[security.txt](https://sbanken.no/.well-known/security.txt)|Part of DNB, contact irt@dnb.no.|
 |[Secure Practice](https://securepractice.co)|[Contact](https://securepractice.co/support)<br>[security.txt](https://securepractice.co/.well-known/security.txt)|The support page gives security@securepractice.co for possible vulnerabilities. The security training company is registered in Norway.|
 |[Skatteetaten](https://www.skatteetaten.no)|[security.txt](https://www.skatteetaten.no/.well-known/security.txt)|Contact: csirt@skatteetaten.no.|
@@ -175,6 +182,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Statkraft](https://www.statkraft.com)|[Contact](https://www.statkraft.com/about-statkraft/irt/)<br>[security.txt](https://www.statkraft.com/.well-known/security.txt)|IRT contact: csirt@statkraft.com, no dedicated policy page.|
 |[Statnett](https://www.statnett.no)|[security.txt](https://statnett.no/.well-known/security.txt)|Norway's power grid operator gives CSOC@statnett.no.|
 |[Telenor](https://www.telenor.no) - Telenor Norge|[security.txt](https://www.telenor.no/.well-known/security.txt)|-|
+|[Teste.no](https://teste.no)|[security.txt](https://teste.no/.well-known/security.txt)|Kloner AS runs the website testing service. The file gives security@kloner.no.<br>[Teste.no site footer, org. no. 996 706 354](https://teste.no)|
 |[Tolletaten](https://www.toll.no)|[security.txt](https://toll.no/.well-known/security.txt)|Norwegian Customs gives security@toll.no.|
 |[Trall](https://trall.no)|[security.txt](https://trall.no/.well-known/security.txt)|The song library for kindergartens, schools and elderly care gives security@trall.no.<br>[Trall website](https://trall.no)|
 |[Valgdirektoratet](https://www.valg.no)|[security.txt](https://www.valg.no/.well-known/security.txt)|Contact: sikkerhet@valg.no.|

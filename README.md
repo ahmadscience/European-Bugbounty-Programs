@@ -31,7 +31,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**3654 named entries** in 55 countries · 3492 active · 409 bug bounties · 1583 disclosure policies · 1500 contact only · Last updated 2026-12-29
+**3690 named entries** in 55 countries · 3528 active · 410 bug bounties · 1587 disclosure policies · 1531 contact only · Last updated 2026-12-29
 
 ## Countries
 
@@ -79,7 +79,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇲🇪 [Montenegro](countries/me.md) | - | 1 | 7 | 8 |
 | 🇳🇱 [Netherlands](countries/nl.md) | 30 | 153 | 53 | 236 |
 | 🇲🇰 [North Macedonia](countries/mk.md) | - | 3 | 13 | 16 |
-| 🇳🇴 [Norway](countries/no.md) | 19 | 70 | 36 | 125 |
+| 🇳🇴 [Norway](countries/no.md) | 20 | 70 | 43 | 133 |
 | 🇵🇱 [Poland](countries/pl.md) | 16 | 33 | 76 | 125 |
 | 🇵🇹 [Portugal](countries/pt.md) | 1 | 16 | 35 | 52 |
 | 🇷🇴 [Romania](countries/ro.md) | 3 | 46 | 61 | 110 |
@@ -89,19 +89,19 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇸🇰 [Slovakia](countries/sk.md) | 4 | 31 | 28 | 63 |
 | 🇸🇮 [Slovenia](countries/si.md) | - | 8 | 53 | 61 |
 | 🇪🇸 [Spain](countries/es.md) | 6 | 39 | 18 | 63 |
-| 🇸🇪 [Sweden](countries/se.md) | 12 | 59 | 46 | 117 |
-| 🇨🇭 [Switzerland](countries/ch.md) | 37 | 120 | 49 | 206 |
+| 🇸🇪 [Sweden](countries/se.md) | 12 | 60 | 52 | 124 |
+| 🇨🇭 [Switzerland](countries/ch.md) | 37 | 123 | 67 | 227 |
 | 🇹🇷 [Türkiye](countries/tr.md) | 1 | 34 | 22 | 57 |
 | 🇺🇦 [Ukraine](countries/ua.md) | 5 | 9 | 33 | 47 |
 | 🇬🇧 [United Kingdom](countries/gb.md) | 50 | 92 | 45 | 187 |
 | 🇻🇦 Vatican City | - | - | - | - |
 | 🇪🇺 [European Union institutions](countries/eu.md) | - | 4 | - | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 4 | 14 |
-| **Total** | **409** | **1583** | **1500** | **3492** |
+| **Total** | **410** | **1587** | **1531** | **3528** |
 
 ## Public bug bounties with cash rewards
 
-355 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
+356 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -141,6 +141,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Avito](https://www.avito.ru)|🇷🇺 [Russia](countries/ru.md)|[BI.ZONE Bug Bounty](https://bugbounty.bi.zone/companies/avito/main)|<span title="Money">💰</span>|The public BI.ZONE programme pays up to RUB 1,000,000. The legal contacts place OOO KEH Ecommerce in Moscow.<br>[Avito legal contacts](https://www.avito.ru/legal/contacts)|
 |[Axel Springer](https://www.axelspringer.com) - [National Media and Tech](https://www.axelspringer.com)|🇩🇪 [Germany](countries/de.md)|[Intigriti](https://www.intigriti.com/programs/axelspringerse/nmt/detail)|<span title="Money">💰</span>|Rewards from 15 to 2,500 EUR.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900PXZU3YHO6HMD80)|
 |[Bankera](https://bankera.com)|🇲🇹 [Malta](countries/mt.md)|[Policy](https://bankera.com/bug-bounty/)<br>[security.txt](https://bankera.com/.well-known/security.txt)|<span title="Money">💰</span>|The programme pays up to USD 15,000. The Trust Center says Era Finance Ltd manages Bankera services as a registered agent of Pervesk UAB and points to the bug bounty programme; the terms place Era Finance Ltd in Gzira, Malta.<br>[Bankera Trust Center and operator](https://bankera.com/trust-center)|
+|[Bare Bitcoin](https://barebitcoin.no)|🇳🇴 [Norway](countries/no.md)|[Policy](https://barebitcoin.no/security)<br>[security.txt](https://barebitcoin.no/.well-known/security.txt)|<span title="Money">💰</span>|The bitcoin exchange may pay for confirmed reports, case by case. Reports go to security@bb.no.|
 |[BCS Bank](https://bcs-bank.ru)|🇷🇺 [Russia](countries/ru.md)|[Standoff 365](https://bugbounty.standoff365.com/en-US/programs/bcs-bank)|<span title="Money">💰</span>|The public programme pays up to RUB 250,000. The company details place AO BCS Bank in Moscow.<br>[BCS Bank company details](https://bcs-bank.ru/about-requisites)|
 |[BDO Switzerland](https://www.bdo.ch)|🇨🇭 [Switzerland](countries/ch.md)|[Policy](https://app.gobugfree.com/public/engagements/bdo/bdo)<br>[security.txt](https://www.bdo.ch/.well-known/security.txt)|<span title="Money">💰</span>|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[Beget](https://beget.com)|🇷🇺 [Russia](countries/ru.md)|[BI.ZONE Bug Bounty](https://bugbounty.bi.zone/companies/beget/main)|<span title="Money">💰</span>|The public programme pays up to RUB 400,000. The company details place OOO Beget in Saint Petersburg.<br>[Beget company details](https://beget.com/ru/details)|

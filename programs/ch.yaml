@@ -2235,3 +2235,241 @@
   source: https://www.qualivision.ch/product-security/
   source_name: QualiVision product security page
   comment: The company confirms reports on its products within 5 business days. Reports go to psirt@qualivision.ch.
+
+- name: Association des communes genevoises
+  url: https://www.acg.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://acg.ch/.well-known/security.txt
+  source: https://acg.ch/.well-known/security.txt
+  source_name: ACG contact file
+  comment: The association of Geneva municipalities gives securite@acg.ch.
+
+- name: Bachtelen
+  url: https://www.bachtelen.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://bachtelen.ch/.well-known/security.txt
+  source: https://www.bachtelen.ch
+  source_name: Bachtelen website
+  comment: The education and childcare institution in Grenchen gives security@bachtelen.ch.
+
+- name: BLKB
+  url: https://www.blkb.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.blkb.ch/.well-known/security.txt
+  source: https://www.blkb.ch/.well-known/security.txt
+  source_name: BLKB contact file
+  comment: The cantonal bank of Basel-Landschaft asks for vulnerability reports at vulnerability@blkb.ch.
+
+- name: BlueCare
+  url: https://www.bluecare.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://bluecare.ch/.well-known/security.txt
+  source: https://www.bluecare.ch/cyber-security
+  source_name: BlueCare security page
+  comment: The health software company gives security@bluecare.ch.
+
+- name: Axpo
+  url: https://www.axpo.com
+  unit: CKW
+  unit_url: https://www.ckw.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ckw.ch/.well-known/security.txt
+  source: https://ckw.ch/.well-known/security.txt
+  source_name: CKW contact file
+  comment: The energy company in central Switzerland gives itsecurity@ckw.ch.
+
+- name: Crans-Montana Tourisme
+  url: https://www.crans-montana.ch
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.crans-montana.ch/securitypolicy
+  rewards: []
+  security_txt: https://crans-montana.ch/.well-known/security.txt
+  source: https://www.crans-montana.ch/securitypolicy
+  source_name: Crans-Montana policy
+  comment: The resort promises no legal action if its testing rules are followed. The contact file gives OpenBugBounty@crans-montana.ch.
+
+- name: ENSI
+  url: https://www.ensi.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.ensi.ch/.well-known/security.txt
+  source: https://www.ensi.ch/.well-known/security.txt
+  source_name: ENSI contact file
+  comment: The Swiss nuclear safety regulator gives cybersecurity@ensi.ch.
+
+- name: FromDual
+  url: https://www.fromdual.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://fromdual.ch/.well-known/security.txt
+  source: https://www.fromdual.com/
+  source_name: FromDual website
+  comment: The MySQL and MariaDB services company gives security@fromdual.com.
+
+- name: Von Graffenried
+  url: https://www.graffenried-liegenschaften.ch
+  unit: Von Graffenried AG Liegenschaften
+  unit_url: https://www.graffenried-liegenschaften.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://graffenried-liegenschaften.ch/.well-known/security.txt
+  source: https://www.graffenried-liegenschaften.ch/
+  source_name: Von Graffenried property website
+  comment: The property company of the Bern group gives esecurity@graffenried-liegenschaften.ch.
+
+- name: Inventx
+  url: https://www.inventx.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://inventx.ch/.well-known/security.txt
+  source: https://inventx.ch/.well-known/security.txt
+  source_name: Inventx contact file
+  comment: The IT company for banks and insurers gives cert@inventx.ch.
+
+- name: Meeting.com
+  url: https://meeting-com.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://meeting-com.ch/.well-known/security.txt
+  source: https://meeting-com.ch/
+  source_name: Meeting.com site footer
+  comment: The company in Cheseaux gives securite@meeting-com.ch.
+
+- name: Presinge
+  url: https://www.presinge.ch
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.presinge.ch/security-report.php
+  rewards: []
+  security_txt: https://presinge.ch/.well-known/security.txt
+  source: https://www.presinge.ch/security-report.php
+  source_name: Presinge report form
+  comment: The municipality near Geneva has a form for vulnerabilities on its website.
+
+- name: Redguard
+  url: https://www.redguard.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://redguard.ch/.well-known/security.txt
+  source: https://www.redguard.ch/
+  source_name: Redguard website
+  comment: The security company gives security@redguard.ch.
+
+- name: Sidarion
+  url: https://sidarion.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://sidarion.ch/.well-known/security.txt
+  source: https://sidarion.ch/
+  source_name: Sidarion website
+  comment: The security and network company gives security@sidarion.ch.
+
+- name: Swiss TPH
+  url: https://www.swisstph.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.swisstph.ch/.well-known/security.txt
+  source: https://www.swisstph.ch/.well-known/security.txt
+  source_name: Swiss TPH contact file
+  comment: The Swiss Tropical and Public Health Institute gives security@swisstph.ch.
+
+- name: SZU
+  url: https://www.szu.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.szu.ch/.well-known/security.txt
+  source: https://www.szu.ch/.well-known/security.txt
+  source_name: SZU contact file
+  comment: The Sihltal Zürich Uetliberg railway asks for vulnerability reports at security@szu.ch.
+
+- name: TCS
+  url: https://www.tcs.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://tcs.ch/.well-known/security.txt
+  source: https://www.tcs.ch/en/security-form.php
+  source_name: TCS security report form
+  comment: The Touring Club Switzerland has a form for security incidents.
+
+- name: Unisanté
+  url: https://www.unisante.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.unisante.ch/.well-known/security.txt
+  source: https://www.unisante.ch/.well-known/security.txt
+  source_name: Unisanté contact file
+  comment: The university center for primary care and public health in Lausanne gives securite@unisante.ch.
+
+- name: Viseca
+  url: https://www.viseca-payment.ch
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.viseca-payment.ch/vulnerability-disclosure
+  rewards: []
+  security_txt: https://viseca-payment.ch/.well-known/security.txt
+  source: https://www.viseca-payment.ch/vulnerability-disclosure
+  source_name: Viseca policy
+  comment: The credit card company takes reports by form, promises safe harbor and pays no rewards.
+
+- name: Stiftung Wendepunkt
+  url: https://wende.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://wende.ch/.well-known/security.txt
+  source: https://wende.ch/
+  source_name: Stiftung Wendepunkt site footer
+  comment: The foundation gives web.security@wende.ch.
+
+- name: Yeees!
+  url: https://yeees.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://yeees.ch/.well-known/security.txt
+  source: https://yeees.ch/
+  source_name: Yeees! site footer
+  comment: The shop in Sainte-Croix gives security@yeees.ch.

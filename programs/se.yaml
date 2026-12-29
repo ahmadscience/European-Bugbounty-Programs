@@ -1326,3 +1326,81 @@
   source: https://poise.se/trust
   source_name: Poise trust page
   comment: The company in Stockholm has a section for vulnerability reports. Reports go to security@poise.se.
+
+- name: Bliwa
+  url: https://www.bliwa.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://bliwa.se/.well-known/security.txt
+  source: https://bliwa.se/.well-known/security.txt
+  source_name: Bliwa contact file
+  comment: The insurer gives security@bliwa.se.
+
+- name: ChainSec
+  url: https://www.chainsec.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://chainsec.se/.well-known/security.txt
+  source: https://www.chainsec.se
+  source_name: ChainSec website
+  comment: The supplier risk and compliance software company in Gothenburg gives security@chainsec.se.
+
+- name: ICA
+  url: https://www.ica.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ica.se/.well-known/security.txt
+  source: https://ica.se/.well-known/security.txt
+  source_name: ICA contact file
+  comment: The grocery chain gives security@ica.se and opsec@ica.se. The site blocks some automated checks.
+
+- name: Karlskrona
+  url: https://www.karlskrona.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://karlskrona.se/.well-known/security.txt
+  source: https://karlskrona.se/.well-known/security.txt
+  source_name: Karlskrona contact file
+  comment: The municipality gives csirt@karlskrona.se.
+
+- name: Plikt- och prövningsverket
+  url: https://www.pliktverket.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.pliktverket.se/.well-known/security.txt
+  source: https://www.pliktverket.se/.well-known/security.txt
+  source_name: Pliktverket contact file
+  comment: The Swedish Defence Conscription and Assessment Agency gives security@pliktverket.se.
+
+- name: Region Västerbotten
+  url: https://www.regionvasterbotten.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.regionvasterbotten.se/.well-known/security.txt
+  source: https://www.regionvasterbotten.se/.well-known/security.txt
+  source_name: Region Västerbotten contact file
+  comment: The regional authority runs public health care and gives security@regionvasterbotten.se.
+
+- name: Xertified
+  url: https://xertified.se
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://xertified.se/foretag/sakerhet/
+  rewards: []
+  security_txt: https://xertified.se/.well-known/security.txt
+  source: https://xertified.se/foretag/sakerhet/
+  source_name: Xertified security page
+  comment: The security product company tells how to report a flaw. Reports go to security@xertified.com.
