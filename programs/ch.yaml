@@ -2167,3 +2167,71 @@
   source: https://qint.ch/legal
   source_name: Qint legal page
   comment: SwizzX GmbH runs the payment service. Reports go to info@qint.ch.
+
+- name: futureLAB
+  url: https://www.futurelab.ch
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.futurelab.ch/security
+  rewards: []
+  security_txt: https://futurelab.ch/.well-known/security.txt
+  source: https://www.futurelab.ch/security
+  source_name: futureLAB policy
+  comment: The company promises safe harbor to researchers. Reports go to security@futurelab.ch.
+
+- name: Gietz
+  url: https://www.gietz.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://gietz.ch/.well-known/security.txt
+  source: https://www.gietz.ch
+  source_name: Gietz website
+  comment: The maker of foil stamping machines gives security@gietz.ch.
+
+- name: JobCloud
+  url: https://www.jobcloud.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://jobcloud.ch/.well-known/security.txt
+  source: https://jobcloud.ch/.well-known/security.txt
+  source_name: JobCloud contact file
+  comment: The company behind jobs.ch gives security@jobcloud.ch.
+
+- name: MilesGuard
+  url: https://milesguard.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://milesguard.ch/.well-known/security.txt
+  source: https://milesguard.ch
+  source_name: MilesGuard site footer
+  comment: The security company in St. Gallen gives security@milesguard.ch and a Signal contact.
+
+- name: Pragmatica
+  url: https://pragmatica.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://pragmatica.ch/.well-known/security.txt
+  source: https://pragmatica.ch/security
+  source_name: Pragmatica website
+  comment: The consultancy in Zug gives security@pragmatica.ch.
+
+- name: QualiVision
+  url: https://www.qualivision.ch
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.qualivision.ch/product-security/
+  rewards: []
+  security_txt: https://www.qualivision.ch/.well-known/security.txt
+  source: https://www.qualivision.ch/product-security/
+  source_name: QualiVision product security page
+  comment: The company confirms reports on its products within 5 business days. Reports go to psirt@qualivision.ch.

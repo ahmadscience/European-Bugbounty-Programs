@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Norway: 19 bug bounties, 70 disclosure policies and 33 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Norway: 19 bug bounties, 70 disclosure policies and 36 security contacts, each with a link to its source.
 
-**140 named entries** · 122 active · 15 uncertain · 3 paused
+**143 named entries** · 125 active · 15 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (9) · [Private bug bounties](#private-bug-bounties) (13) · [Disclosure policies](#disclosure-policies) (80) · [Contact only](#contact-only) (38) · [Hall of Fame](#hall-of-fame) (23)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (9) · [Private bug bounties](#private-bug-bounties) (13) · [Disclosure policies](#disclosure-policies) (80) · [Contact only](#contact-only) (41) · [Hall of Fame](#hall-of-fame) (23)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -146,6 +146,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[AGS IT-partner](https://ags.no)|[security.txt](https://ags.no/.well-known/security.txt)|The IT company in Horten gives security@ags.no.<br>[AGS site footer, org. no. 952 169 483](https://ags.no)|
 |[BankID Norge](https://www.bankid.no)|[security.txt](https://bankid.no/.well-known/security.txt)|No dedicated policy page found, only security.txt.|
 |[Brønnøysundregistrene](https://www.brreg.no)|[security.txt](https://www.brreg.no/.well-known/security.txt)|Norway's national company registers give cybersikkerhet@brreg.no.|
+|[Bryn Byggklima](https://brynbk.no)|[security.txt](https://brynbk.no/.well-known/security.txt)|The ventilation company gives security@brynbk.no and sikkerhet@brynbk.no.<br>[Bryn Byggklima website](https://brynbk.no)|
 |[Diett.no](https://www.diett.no)|[security.txt](https://diett.no/.well-known/security.txt)|Dietika AS runs the diet service. The file gives security@diett.no.<br>[Diett.no site footer, org. no. 997 110 420](https://diett.no)|
 |[DNB](https://www.dnb.no)|[security.txt](https://www.dnb.no/.well-known/security.txt)|Norway's largest bank names its incident response team at irt@dnb.no. Sbanken uses the same contact.<br>[DNB about page](https://www.dnb.no/en/about-us)|
 |[Dr.Dropin](https://www.drdropin.no)|[security.txt](https://drdropin.no/.well-known/security.txt)|The chain of medical clinics gives security@drdropin.com.|
@@ -172,8 +173,10 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Stange kommune](https://www.stange.kommune.no)|[security.txt](https://www.stange.kommune.no/.well-known/security.txt)|-|
 |[Statens vegvesen](https://www.vegvesen.no)|[security.txt](https://www.vegvesen.no/.well-known/security.txt)|-|
 |[Statkraft](https://www.statkraft.com)|[Contact](https://www.statkraft.com/about-statkraft/irt/)<br>[security.txt](https://www.statkraft.com/.well-known/security.txt)|IRT contact: csirt@statkraft.com, no dedicated policy page.|
+|[Statnett](https://www.statnett.no)|[security.txt](https://statnett.no/.well-known/security.txt)|Norway's power grid operator gives CSOC@statnett.no.|
 |[Telenor](https://www.telenor.no) - Telenor Norge|[security.txt](https://www.telenor.no/.well-known/security.txt)|-|
 |[Tolletaten](https://www.toll.no)|[security.txt](https://toll.no/.well-known/security.txt)|Norwegian Customs gives security@toll.no.|
+|[Trall](https://trall.no)|[security.txt](https://trall.no/.well-known/security.txt)|The song library for kindergartens, schools and elderly care gives security@trall.no.<br>[Trall website](https://trall.no)|
 |[Valgdirektoratet](https://www.valg.no)|[security.txt](https://www.valg.no/.well-known/security.txt)|Contact: sikkerhet@valg.no.|
 |[WAYSCloud](https://wayscloud.net)|[security.txt](https://wayscloud.eu/.well-known/security.txt)|The contact file of the Norwegian cloud platform gives security@wayscloud.net.<br>[WAYSCloud security page](https://wayscloud.eu/security/)|
 |[Bane NOR](https://www.banenor.no) <span title="Uncertain status">⚠️</span>|[security.txt](https://www.banenor.no/.well-known/security.txt)|No contact details returned in December 2026.|

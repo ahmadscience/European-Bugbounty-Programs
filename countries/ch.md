@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Switzerland: 37 bug bounties, 118 disclosure policies and 45 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Switzerland: 37 bug bounties, 120 disclosure policies and 49 security contacts, each with a link to its source.
 
-**210 named entries** · 200 active · 8 uncertain · 2 paused
+**216 named entries** · 206 active · 8 uncertain · 2 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (39) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (121) · [Contact only](#contact-only) (49) · [Hall of Fame](#hall-of-fame) (6)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (39) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (123) · [Contact only](#contact-only) (53) · [Hall of Fame](#hall-of-fame) (6)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -110,6 +110,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[FHNW University of Applied Sciences and Arts Northwestern Switzerland](https://www.fhnw.ch)|[Policy](https://app.gobugfree.com/public/engagements/fhnw-org/fhnw-vdp)|-|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[FlexDSL Telecommunications](https://www.flexdsl.ch)|[Policy](https://www.flexdsl.ch/vulnerability-disclosure-policy.php)<br>[security.txt](https://flexdsl.ch/.well-known/security.txt)|-|The maker of network equipment in Urdorf takes reports by form or at security@flexdsl.ch.<br>[FlexDSL report form](https://www.flexdsl.ch/report-security-vulnerabilities.php)|
 |[fortControl](https://www.fortcontrol.ch)|[Policy](https://app.gobugfree.com/public/engagements/fortit-org/fortcontrol-vdp)|-|Hosted on GObugfree, a Swiss bug bounty platform.|
+|[futureLAB](https://www.futurelab.ch)|[Policy](https://www.futurelab.ch/security)<br>[security.txt](https://futurelab.ch/.well-known/security.txt)|-|The company promises safe harbor to researchers. Reports go to security@futurelab.ch.|
 |[gibb Berufsfachschule Bern](https://www.gibb.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/62a21a99-6a44-4569-bbc7-dea6cfa9e3e0)<br>[security.txt](https://www.gibb.ch/.well-known/security.txt)|-|Launched May 2025|
 |[Glencore](https://glencore.com)|[Policy](https://www.glencore.com/service/report-vulnerability)<br>[security.txt](https://www.glencore.com/.well-known/security.txt)|-|The mining and trading group in Baar runs a disclosure program with a report form.|
 |[Gmelius](https://gmelius.com)|[HackerOne](https://hackerone.com/gmelius)|-|-|
@@ -150,6 +151,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Punkt](https://www.punkt.ch)|[Policy](https://support.punkt.ch/it-IT/segnalazione-di-vulnerabilita-di-sicurezza-2041927)|-|The mobile phone maker confirms reports on its products and software within 48 hours.|
 |[Puzzle ITC](https://www.puzzle.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/2d63f8dd-fc5f-482a-bc3e-c4c4ee60f624)<br>[security.txt](https://www.puzzle.ch/.well-known/security.txt)|-|Launched Jan 2024|
 |[Qint](https://qint.ch)|[Policy](https://qint.ch/security)<br>[security.txt](https://qint.ch/.well-known/security.txt)|-|SwizzX GmbH runs the payment service. Reports go to info@qint.ch.<br>[Qint legal page](https://qint.ch/legal)|
+|[QualiVision](https://www.qualivision.ch)|[Policy](https://www.qualivision.ch/product-security/)<br>[security.txt](https://www.qualivision.ch/.well-known/security.txt)|-|The company confirms reports on its products within 5 business days. Reports go to psirt@qualivision.ch.|
 |[Quevita](https://runningcoach.me) - [running.COACH](https://runningcoach.me)|[Policy](https://runningcoach.me/.well-known/security-policy.txt)<br>[security.txt](https://runningcoach.me/.well-known/security.txt)|-|The policy promises confirmation within 5 business days and no legal action for good-faith reports. It pays nothing by default. Quevita AG is based in Olten.<br>[running.COACH imprint](https://runningcoach.me/en/pages/imprint)|
 |[Raiffeisen Switzerland](https://www.raiffeisen.ch)|[Policy](https://www.raiffeisen.ch/vdp)<br>[security.txt](https://www.raiffeisen.ch/.well-known/security.txt)|-|A VDP is also hosted on GObugfree.|
 |[RaiseNow](https://www.raisenow.com)|[Policy](https://app.gobugfree.com/public/engagements/raisenow/raise-now-vdp-agardpstze8uiq)|-|Hosted on GObugfree, a Swiss bug bounty platform.|
@@ -220,15 +222,19 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Digitec Galaxus](https://www.galaxus.ch)|[security.txt](https://digitecgalaxus.ch/.well-known/security.txt)|The online shop gives vulnerability@digitecgalaxus.ch. The file links a policy at galaxus.ch/security, which blocked our automated check.|
 |[Galliker](https://galliker.com)|[security.txt](https://galliker.com/.well-known/security.txt)|The contact file of the logistics company in Altishofen gives security@galliker.com and expires on 2026-12-31.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/8945006DVBYGATMTTH53)|
 |[GenTwo](https://gentwo.com)|[security.txt](https://gentwo.com/.well-known/security.txt)|The contact file gives security@gentwo.com and expires on 2027-12-31. GenTwo in Zurich runs a platform for investment products.<br>[GenTwo site](https://gentwo.com/)|
+|[Gietz](https://www.gietz.ch)|[security.txt](https://gietz.ch/.well-known/security.txt)|The maker of foil stamping machines gives security@gietz.ch.<br>[Gietz website](https://www.gietz.ch)|
 |[green.ch](https://www.green.ch)|[security.txt](https://www.green.ch/.well-known/security.txt)|-|
 |[HES-SO Fribourg](https://www.hefr.ch)|[security.txt](https://www.hefr.ch/.well-known/security.txt)|The university of applied sciences asks for reports at cybersec-incident@hefr.ch. The rules page linked in the file did not open for us.|
 |[HYDRO Exploitation](https://hydro.ch)|[security.txt](https://hydro.ch/.well-known/security.txt)|The company in Sion runs hydropower plants and gives cyber@hydro.ch.<br>[HYDRO Exploitation website](https://hydro.ch)|
 |[Hypothekarbank Lenzburg](https://www.hbl.ch)|[security.txt](https://hbl.ch/.well-known/security.txt)|The bank gives security@hbl.ch.<br>[Hypothekarbank Lenzburg website](https://www.hbl.ch)|
+|[JobCloud](https://www.jobcloud.ch)|[security.txt](https://jobcloud.ch/.well-known/security.txt)|The company behind jobs.ch gives security@jobcloud.ch.|
 |[Julius Baer](https://www.juliusbaer.com)|[security.txt](https://www.juliusbaer.com/.well-known/security.txt)|-|
 |[Migros](https://www.migros.ch)|[security.txt](https://www.migros.ch/.well-known/security.txt)|-|
+|[MilesGuard](https://milesguard.ch)|[security.txt](https://milesguard.ch/.well-known/security.txt)|The security company in St. Gallen gives security@milesguard.ch and a Signal contact.<br>[MilesGuard site footer](https://milesguard.ch)|
 |[NeoVac](https://neovac.ch)|[security.txt](https://neovac.ch/.well-known/security.txt)|The metering and heating company gives securityissues@neovac.ch.<br>[NeoVac website](https://neovac.ch)|
 |[Oviva](https://oviva.com)|[security.txt](https://oviva.com/.well-known/security.txt)|The digital health company is Swiss. Its contact file gives security@oviva.com and links to a security page that blocks automated reading.<br>[Oviva about page](https://oviva.com/global/en/about-us/)|
 |[PostFinance](https://www.postfinance.ch)|[security.txt](https://www.postfinance.ch/.well-known/security.txt)|-|
+|[Pragmatica](https://pragmatica.ch)|[security.txt](https://pragmatica.ch/.well-known/security.txt)|The consultancy in Zug gives security@pragmatica.ch.<br>[Pragmatica website](https://pragmatica.ch/security)|
 |[RealAdvisor](https://realadvisor.ch)|[security.txt](https://realadvisor.ch/.well-known/security.txt)|The contact file of the property portal in Plan-les-Ouates gives security@realadvisor.com.<br>[RealAdvisor contact page](https://realadvisor.ch/en/contact)|
 |[Renuo](https://www.renuo.ch)|[security.txt](https://renuo.ch/.well-known/security.txt)|The software company in Wallisellen gives security@renuo.ch.<br>[Renuo website](https://www.renuo.ch)|
 |[Resilience Guard](https://resilienceguard.ch)|[security.txt](https://resilienceguard.ch/.well-known/security.txt)|The business continuity consultancy in Steinhausen gives security@resilienceguard.ch.<br>[Resilience Guard site footer](https://resilienceguard.ch)|

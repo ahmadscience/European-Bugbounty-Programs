@@ -1462,3 +1462,36 @@
   source: https://www.obos.no/.well-known/security.txt
   source_name: OBOS contact file
   comment: The housing cooperative gives security@obos.no for its Norwegian and Swedish sites.
+
+- name: Bryn Byggklima
+  url: https://brynbk.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://brynbk.no/.well-known/security.txt
+  source: https://brynbk.no
+  source_name: Bryn Byggklima website
+  comment: The ventilation company gives security@brynbk.no and sikkerhet@brynbk.no.
+
+- name: Statnett
+  url: https://www.statnett.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://statnett.no/.well-known/security.txt
+  source: https://statnett.no/.well-known/security.txt
+  source_name: Statnett contact file
+  comment: Norway's power grid operator gives CSOC@statnett.no.
+
+- name: Trall
+  url: https://trall.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://trall.no/.well-known/security.txt
+  source: https://trall.no
+  source_name: Trall website
+  comment: The song library for kindergartens, schools and elderly care gives security@trall.no.

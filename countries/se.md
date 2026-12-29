@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Sweden: 12 bug bounties, 55 disclosure policies and 44 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Sweden: 12 bug bounties, 59 disclosure policies and 46 security contacts, each with a link to its source.
 
-**123 named entries** · 111 active · 8 uncertain · 4 paused
+**129 named entries** · 117 active · 8 uncertain · 4 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (15) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (59) · [Contact only](#contact-only) (48) · [Hall of Fame](#hall-of-fame) (10)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (15) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (63) · [Contact only](#contact-only) (50) · [Hall of Fame](#hall-of-fame) (10)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -52,6 +52,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[84codes](https://www.84codes.com)|[Policy](https://www.84codes.com/security/)|-|Reports go to security@84codes.com. The company, which runs CloudAMQP, is based in Stockholm.<br>[84codes about page](https://www.84codes.com/about)|
 |[A-Electronix](https://a-electronix.se)|[Policy](https://a-electronix.se/security/)<br>[security.txt](https://a-electronix.se/.well-known/security.txt)|-|The electronics company covers all its products and software. Reports go to security@a-electronix.se.|
 |[ACRMI](https://acrmi.se)|[Policy](https://acrmi.se/security.html)<br>[security.txt](https://acrmi.se/.well-known/security.txt)|-|Friis of Sweden AB runs the service. Reports go to security@acrmi.se.|
+|[Älgamo Software](https://algamo.se)|[Policy](https://algamo.se/security.html)|-|The company makes the Attestro invoice approval software. Reports go to support@algamo.se.|
 |[AmpliFlow](https://www.ampliflow.se)|[Policy](https://www.ampliflow.se/sakerhet/)<br>[security.txt](https://ampliflow.se/.well-known/security.txt)|-|The management system software company sets rules for testing its service. Reports go to security@ampliflow.com.|
 |[BankID](https://www.bankid.com)|[Policy](https://www.bankid.com/en/disclosure)<br>[security.txt](https://www.bankid.com/.well-known/security.txt)|-|Swedish BankID. The policy page is rendered client-side.|
 |[Batteriexperten](https://www.batteriexperten.com)|[Policy](https://www.batteriexperten.com/sv/rapportera-brist)<br>[security.txt](https://www.batteriexperten.com/.well-known/security.txt)|-|Spares Nordic AB in Malmö runs the shop. Reports go to disclosure@k-nets.se.<br>[Batteriexperten company page](https://www.batteriexperten.com/sv/om-oss)|
@@ -61,6 +62,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[curl](https://curl.se)|[HackerOne](https://hackerone.com/curl)<br>[security.txt](https://curl.se/.well-known/security.txt)|-|Open-source project led from Sweden. The project states it offers no bug bounty.<br>[curl](https://curl.se/dev/vuln-disclosure.html)|
 |[Custellence](https://www.custellence.com)|[Policy](https://www.custellence.com/responsible-disclosure-policy/)|<span title="Hall of Fame">🏆</span>|Reports go to security@custellence.com. The customer journey software is made in Stockholm.<br>[Custellence contact page](https://www.custellence.com/contact-us/)|
 |[Danaher](https://www.danaher.com) - [HemoCue](https://global.hemocue.com)|[Policy](https://global.hemocue.com/product-security/)|-|The blood testing device maker takes product reports at productsecurity@hemocue.se.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/HemoCue)|
+|[Doris](https://doris.haarp.se)|[Policy](https://doris.haarp.se/security)|-|HAARP AB makes the search visibility tool. Its security page tells how to report a problem.<br>[Doris site footer, org. no. 556805-1055](https://doris.haarp.se)|
 |[E-Sharp](https://esharp.se)|[Policy](https://esharp.se/en/security/)<br>[security.txt](https://esharp.se/.well-known/security.txt)|-|The software company in Kävlinge covers all its products. Reports go to security@esharp.se.<br>[E-Sharp site footer](https://esharp.se/en/)|
 |[Ebeco](https://www.ebeco.com)|[Policy](https://www.ebeco.com/sv/sakerhet/sarbarhetspolicy)<br>[security.txt](https://www.ebeco.com/.well-known/security.txt)|-|The policy, in Swedish, covers the connected products, app and services of the underfloor heating maker. Reports go to security@ebeco.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/549300D7XGC8FBTY1B61)|
 |[eclean Labs](https://eclean.gg)|[Policy](https://eclean.gg/legal/security/)<br>[security.txt](https://eclean.gg/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The contact file gives security@eclean.gg and expires on 2028-10-01. eclean Labs AB in Skellefteå makes a Windows cleaning app. Its policy offers safe harbour and optional credit.<br>[eclean imprint](https://eclean.gg/legal/impressum/)|
@@ -83,7 +85,9 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[NIBE](https://www.nibegroup.com)|[Policy](https://vdp.nibegroup.com)<br>[security.txt](https://www.nibegroup.com/.well-known/security.txt)|-|A web form takes confidential reports on the products and services of every NIBE Group company.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/549300ZQH0FIF1P0MX67)|
 |[PayAtt](https://payattclub.se)|[Policy](https://payattclub.se/en/about/security/)|-|The loyalty card company replies within one business day. Reports go to security@payatt.store.|
 |[Pointsharp](https://www.pointsharp.com)|[Policy](https://www.pointsharp.com/en/security-pointsharp-vulnerability-disclosure-policy)|-|The identity software maker takes reports at security@pointsharp.com.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/Pointsharp)|
+|[Poise](https://poise.se)|[Policy](https://poise.se/trust)<br>[security.txt](https://poise.se/.well-known/security.txt)|-|The company in Stockholm has a section for vulnerability reports. Reports go to security@poise.se.|
 |[Polestar](https://www.polestar.com)|[Policy](https://www.polestar.com/global/vulnerability-disclosure/)<br>[security.txt](https://polestar.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|Reports go to vdp@polestar.com, or psirt@polestar.com for cars. The car maker is based in Gothenburg.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900B82PQQIJYYGY91)|
+|[ProjAlpha](https://projalpha.se)|[Policy](https://projalpha.se/sakerhet-och-fortroende)<br>[security.txt](https://projalpha.se/.well-known/security.txt)|-|The IT services company takes reports at info@projalpha.se.<br>[ProjAlpha site footer, org. no. 559093-8154](https://projalpha.se/it-sakerhet)|
 |[Qollective](https://qollective.se)|[Policy](https://qollective.se/sakerhet)|-|The support network for women confirms reports within 3 business days. Reports go to security@qollective.se.|
 |[Rimtell](https://www.rimtell.se)|[Policy](https://www.rimtell.se/en/security/)<br>[security.txt](https://www.rimtell.se/.well-known/security.txt)|-|The company pays no bounty. Reports go to info@rimtell.se.|
 |[RT-Labs](https://rt-labs.com)|[Policy](https://rt-labs.com/about-rt-labs/our-policies/#vulnerability_disclosure_policy)|-|The industrial communication software maker takes reports at security@rt-labs.com and aims to confirm them within five business days.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/rt-labs)|
@@ -93,7 +97,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[SSP North](https://www.sspnorth.se)|[Policy](https://www.sspnorth.se/security/)|-|The maker of industrial safety products takes product reports at security@sspnorth.se.|
 |[Storytel](https://www.storytel.com)|[Policy](https://security.storytel.com/)|-|Generally no cash rewards. The site's security.txt expired in August 2025.|
 |[Svenska PostkodLotteriet](https://www.postkodlotteriet.se)|[Policy](https://www.postkodlotteriet.se/om-oss/legalt/responsible-disclosure-en)<br>[security.txt](https://www.postkodlotteriet.se/.well-known/security.txt)|-|The Swedish Postcode Lottery takes reports through the Postcode Lottery Group program on Intigriti and pays no rewards.|
-|[Swedbank](https://www.swedbank.se)|[Policy](https://www.swedbank.se/bedrageri-och-sakerhet/report-a-security-flaw.html)<br>[security.txt](https://www.swedbank.se/.well-known/security.txt)|-|-|
+|[Swedbank](https://www.swedbank.se)|[Policy](https://www.swedbank.se/bedrageri-och-sakerhet/report-a-security-flaw.html)<br>[security.txt](https://www.swedbank.se/.well-known/security.txt)|-|Seventeen Swedish savings banks, including Sparbanken Eken, Ölands Bank and Sörmlands Sparbank, publish the same page and send reports to responsible-disclosure@swedbank.com.|
 |[Syncthing](https://syncthing.net)|[Policy](https://syncthing.net/security/)<br>[security.txt](https://syncthing.net/.well-known/security.txt)|-|Reports go to security@syncthing.net. The file sync software is backed by a Swedish foundation.<br>[Syncthing Foundation page](https://syncthing.net/foundation/)|
 |[Telenor](https://www.telenor.com) - [Telenor Sweden](https://www.telenor.se)|[YesWeHack](https://vdp.telenor.se/)<br>[security.txt](https://www.telenor.se/.well-known/security.txt)|-|-|
 |[Thermia](https://www.thermia.se)|[Policy](https://www.thermia.se/legal/vdppolicy/vdp-english/)|-|The heat pump maker confirms reports within 3 business days. Reports go to security@thermia.com.|
@@ -122,6 +126,8 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Detectify](https://detectify.com)|[security.txt](https://detectify.com/.well-known/security.txt)|security.txt has no Expires field.|
 |[Domstolsverket](https://www.domstol.se)|[security.txt](https://www.domstol.se/.well-known/security.txt)|Swedish National Courts Administration.|
 |[Dustin](https://dustin.com)|[security.txt](https://dustin.com/.well-known/security.txt)|The contact file of the IT reseller in Nacka Strand gives security@dustin.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/549300C3IRYAOWOT0783)|
+|[E-TRON](https://etron.se)|[security.txt](https://etron.se/.well-known/security.txt)|The supplier of electric work vehicles gives security@etron.se.<br>[E-TRON website](https://etron.se)|
+|[eData Solutions](https://edata.se)|[security.txt](https://edata.se/.well-known/security.txt)|The HR, security and compliance company gives security@edata.se.<br>[eData website](https://edata.se)|
 |[Finansinspektionen](https://www.fi.se)|[security.txt](https://fi.se/.well-known/security.txt)|-|
 |[Forex](https://www.forex.se)|[security.txt](https://www.forex.se/.well-known/security.txt)|The contact file of the currency exchange in Stockholm gives it.security@forex.se and expires on 2026-12-31.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/894500BGXZUABOZAT148)|
 |[Försvarsmakten](https://www.forsvarsmakten.se)|[security.txt](https://www.forsvarsmakten.se/.well-known/security.txt)|Swedish Armed Forces.|

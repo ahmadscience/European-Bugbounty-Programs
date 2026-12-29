@@ -275,6 +275,7 @@
   program_url: https://www.swedbank.se/bedrageri-och-sakerhet/report-a-security-flaw.html
   rewards: []
   security_txt: https://www.swedbank.se/.well-known/security.txt
+  comment: Seventeen Swedish savings banks, including Sparbanken Eken, Ölands Bank and Sörmlands Sparbank, publish the same page and send reports to responsible-disclosure@swedbank.com.
 
 - name: Telenor
   url: https://www.telenor.com
@@ -1257,3 +1258,71 @@
   source: https://hallon.se/.well-known/security.txt
   source_name: hallon contact file
   comment: The mobile operator gives security-hallon@hallon.se.
+
+- name: Doris
+  url: https://doris.haarp.se
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://doris.haarp.se/security
+  rewards: []
+  source: https://doris.haarp.se
+  source_name: Doris site footer, org. no. 556805-1055
+  comment: HAARP AB makes the search visibility tool. Its security page tells how to report a problem.
+
+- name: "Älgamo Software"
+  url: https://algamo.se
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://algamo.se/security.html
+  rewards: []
+  source: https://algamo.se/security.html
+  source_name: Älgamo security page
+  comment: The company makes the Attestro invoice approval software. Reports go to support@algamo.se.
+
+- name: ProjAlpha
+  url: https://projalpha.se
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://projalpha.se/sakerhet-och-fortroende
+  rewards: []
+  security_txt: https://projalpha.se/.well-known/security.txt
+  source: https://projalpha.se/it-sakerhet
+  source_name: ProjAlpha site footer, org. no. 559093-8154
+  comment: The IT services company takes reports at info@projalpha.se.
+
+- name: eData Solutions
+  url: https://edata.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://edata.se/.well-known/security.txt
+  source: https://edata.se
+  source_name: eData website
+  comment: The HR, security and compliance company gives security@edata.se.
+
+- name: E-TRON
+  url: https://etron.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://etron.se/.well-known/security.txt
+  source: https://etron.se
+  source_name: E-TRON website
+  comment: The supplier of electric work vehicles gives security@etron.se.
+
+- name: Poise
+  url: https://poise.se
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://poise.se/trust
+  rewards: []
+  security_txt: https://poise.se/.well-known/security.txt
+  source: https://poise.se/trust
+  source_name: Poise trust page
+  comment: The company in Stockholm has a section for vulnerability reports. Reports go to security@poise.se.
