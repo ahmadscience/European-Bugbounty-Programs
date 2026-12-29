@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Germany: 39 bug bounties, 111 disclosure policies and 108 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Germany: 39 bug bounties, 113 disclosure policies and 112 security contacts, each with a link to its source.
 
-**264 named entries** · 258 active · 3 uncertain · 3 paused
+**270 named entries** · 264 active · 3 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (35) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (113) · [Contact only](#contact-only) (109) · [Hall of Fame](#hall-of-fame) (21)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (35) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (115) · [Contact only](#contact-only) (113) · [Hall of Fame](#hall-of-fame) (21)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -163,6 +163,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Securepoint](https://www.securepoint.de)|[Policy](https://www.securepoint.de/disclosure-policy)|-|The firewall maker takes reports at security@securepoint.de.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/securepoint)|
 |[SICK](https://www.sick.com)|[Policy](https://www.sick.com/de/de/product-security-incident-response-team-psirt/vulnerability-disclosure-policy/s/psirt-policy)|<span title="Hall of Fame">🏆</span>|The sensor maker takes product reports at psirt@sick.de. It states that it has no bug bounty, and names reporters in its hall of fame on request.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/SICK_AG)|
 |[Siemens](https://www.siemens.com)|[Policy](https://cert-portal.siemens.com/vulnerability-handling-and-disclosure-process/)<br>[security.txt](https://www.siemens.com/.well-known/security.txt)|-|-|
+|[SIKA Dr. Siebert & Kühn](https://www.sika.net)|[Policy](https://www.sika.net/sicherheitsluecke-melden/)<br>[security.txt](https://www.sika.net/.well-known/security.txt)|-|The measuring instrument maker in Kaufungen runs no bug bounty. Reports go to psirt@sika.net for products and csirt@sika.net for its systems.<br>[SIKA imprint](https://www.sika.net/impressum/)|
 |[SMA Solar Technology](https://www.sma.de)|[Policy](https://www.sma.de/en/cybersecurity/responsible-disclosure)<br>[security.txt](https://www.sma.de/.well-known/security.txt)|-|The coordinated disclosure process covers the products of the solar inverter maker in Niestetal.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900Q6JQHI8X451Q21)|
 |[SMS group](https://www.sms-group.com)|[Policy](https://www.sms-group.com/cert-services-vulnerability-process)<br>[security.txt](https://www.sms-group.com/.well-known/security.txt)|-|The metals plant maker in Mönchengladbach has a report form and takes product flaws at productsecurity@sms-group.com. The policy page blocks automated reading.<br>[GLEIF company record](https://search.gleif.org/#/record/5299004MA4IQUPEWN638)|
 |[Softing](https://company.softing.com)|[Policy](https://company.softing.com/psirt.html)|-|The industrial technology group takes product reports at psirt@softing.com.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/Softing)|
@@ -181,6 +182,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Volkswagen Group](https://www.volkswagen-group.com) - [Volkswagen Passenger Cars and Commercial Vehicles](https://www.volkswagen.de)|[Policy](https://www.volkswagen.de/de/mehr/rechtliches/kontakt-cyber-security.html)|-|-|
 |[WALDNER](https://www.waldner.de)|[Policy](https://www.waldner.de/de/schwachstelle-melden-product-security/)<br>[security.txt](https://www.waldner.es/.well-known/security.txt)|-|The maker of laboratories and packaging machines in Wangen takes product reports by form or email. Reports go to psirt@waldner.de.<br>[WALDNER imprint](https://www.waldner.de/de/impressum/)|
 |[Wemolo](https://www.wemolo.com)|[Policy](https://www.wemolo.com/responsible-disclosure)<br>[security.txt](https://wemolo.at/.well-known/security.txt)|-|The Munich parking company has no reward program but decides case by case. Reports go to security@wemolo.com.<br>[Wemolo imprint](https://www.wemolo.com/impressum)|
+|[WERTGARANTIE](https://www.wertgarantie.de)|[Policy](https://www.wertgarantie.de/.well-known/security-policy.txt)<br>[security.txt](https://wertgarantie.at/.well-known/security.txt)|-|The device insurer publishes its program rules as a text file. Reports go to security@wertgarantie-group.com.|
 |[WIBU-SYSTEMS](https://www.wibu.com)|[Policy](https://www.wibu.com/.well-known/WIBU-SYSTEMS_Vulnerability_Disclosure_Policy.pdf)|-|The software licensing company takes product reports at cert@wibu.com. The policy is a PDF.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/wibu)|
 |[WILKA](https://www.wilka.de)|[Policy](https://www.wilka.de/security)<br>[security.txt](https://www.wilka.pl/.well-known/security.txt)|-|The lock maker in Velbert takes reports through this form and pays no bounty. Reports go to psirt@wilka.de.<br>[WILKA imprint](https://www.wilka.de/impressum)|
 |[Winkhaus](https://www.winkhaus.de)|[Policy](https://www.winkhaus.pl/informacje-prawne/vulnerabity-disclosure-policy)|-|The lock and window hardware maker takes reports through its reporting portal and answers in five days.<br>[Winkhaus imprint](https://www.winkhaus.de/impressum)|
@@ -203,6 +205,8 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Allianz](https://www.allianz.com)|[security.txt](https://www.allianz.com/security.txt)|The contact file gives security@allianz.com; the disclosure policy page blocks automated checks.|
 |[Allianz](https://www.allianz.com) - [Allianz Direct](https://www.allianzdirect.de)|[security.txt](https://www.allianzdirect.de/.well-known/security.txt)|The contact file of the online insurer in Munich gives informationsecurity@allianzdirect.de. The file expired on 2025-12-31.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/5299008FXA9QQZ79GM59)|
 |[Amazone](https://amazone.de)|[security.txt](https://amazone.de/.well-known/security.txt)|The contact file of the farm machinery maker in Hasbergen gives psirt@amazone.de and csirt@amazone.de.<br>[Amazone imprint](https://amazone.de/de-de/impressum/impressum-86256)|
+|[Aroundhome](https://www.aroundhome.de)|[security.txt](https://www.aroundhome.de/.well-known/security.txt)|The home improvement marketplace gives security@aroundhome.de.|
+|[ATOSS Software](https://www.atoss.com)|[security.txt](https://www.atoss.com/.well-known/security.txt)|The workforce management software company gives security@atoss.com.|
 |[Atruvia](https://atruvia.de)|[security.txt](https://atruvia.de/.well-known/security.txt)|The contact file of the IT provider of the German cooperative banks gives security-contact@atruvia.de.<br>[Atruvia imprint](https://atruvia.de/impressum)|
 |[Axel Springer](https://www.axelspringer.com)|[security.txt](https://www.axelspringer.com/.well-known/security.txt)|The contact file gives security-incident@axelspringer.de.|
 |[Beckhoff](https://www.beckhoff.com)|[security.txt](https://beckhoff.com/.well-known/security.txt)|The automation company is based in Verl. Its contact file gives security@beckhoff.com and expires on 2027-02-02. The policy page blocks automated reading.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/391200Q447PVKNMP5R36)|
@@ -231,6 +235,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Förch](https://foerch.com)|[security.txt](https://foerch.com/.well-known/security.txt)|The contact file of the tools and workshop supplier in Neuenstadt am Kocher gives security-disclosure@foerch.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900B8K9L5F1OKC848)|
 |[Forgejo](https://forgejo.org)|[security.txt](https://forgejo.org/.well-known/security.txt)|The contact file of the open source code hosting software gives security@forgejo.org. The Codeberg association in Berlin backs the project.<br>[Forgejo website](https://forgejo.org/)|
 |[FORUM MEDIA GROUP](https://www.forum-media.com)|[security.txt](https://forum-media.com/.well-known/security.txt)|The contact file of the media group in Merching, Bavaria gives websecurity@forum-media.com.<br>[FORUM MEDIA GROUP imprint](https://www.forum-media.com/en/imprint)|
+|[freelancermap](https://www.freelancermap.de)|[security.txt](https://www.freelancermap.de/.well-known/security.txt)|The freelance job marketplace in Nuremberg gives security@freelancermap.de.|
 |[freenet](https://freenet.ag)|[security.txt](https://freenet.ag/.well-known/security.txt)|The contact file gives security@freenet.ag.|
 |[Friedrich Schiller University Jena](https://www.uni-jena.de)|[security.txt](https://www.uni-jena.de/.well-known/security.txt)|-|
 |[Friedrich-Alexander-Universität Erlangen-Nürnberg](https://www.fau.de)|[security.txt](https://www.fau.de/.well-known/security.txt)|-|
@@ -258,6 +263,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Lidl](https://www.lidl.com)|[security.txt](https://www.lidl.com/security.txt)|The contact file of the supermarket chain in Neckarsulm gives bugbounty@lidl.com. No public program page was found.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900EW0ZH7KAZ11H71)|
 |[Lufthansa Group](https://www.lufthansagroup.com)|[security.txt](https://www.lufthansa.com/.well-known/security.txt)|The contact file gives cert@dlh.de for the Lufthansa Group.|
 |[m3connect](https://m3connect.de)|[security.txt](https://m3connect.de/.well-known/security.txt)|The contact file of the network provider in Aachen gives security@m3connect.de.<br>[m3connect imprint](https://www.m3connect.de/imprint/)|
+|[Mensch und Maschine](https://www.mum.de)|[security.txt](https://www.mum.de/.well-known/security.txt)|The engineering software company gives psirt@mum.de for its products and compliance@mum.de for everything else.<br>[Mensch und Maschine website](https://www.mum.de)|
 |[Micro-Epsilon](https://www.micro-epsilon.de)|[security.txt](https://www.micro-epsilon.de/.well-known/security.txt)|The contact file of the sensor maker in Ortenburg gives security@micro-epsilon.de.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900X1VBB3AKCGGM10)|
 |[Munich Re](https://www.munichre.com)|[security.txt](https://www.munichre.com/.well-known/security.txt)|The contact file gives sirt@munichre.com and expires on 2026-12-31.|
 |[Neckar IT](https://www.neckar.it)|[security.txt](https://www.neckar.it/.well-known/security.txt)|The contact file of the software company in Mössingen gives security@neckar.it.<br>[Neckar IT imprint](https://neckar.it/impressum)|

@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Denmark: 3 bug bounties, 37 disclosure policies and 33 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Denmark: 3 bug bounties, 40 disclosure policies and 44 security contacts, each with a link to its source.
 
-**78 named entries** · 73 active · 5 uncertain · 0 paused
+**92 named entries** · 87 active · 5 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (3) · [Disclosure policies](#disclosure-policies) (39) · [Contact only](#contact-only) (36) · [Hall of Fame](#hall-of-fame) (3)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (3) · [Disclosure policies](#disclosure-policies) (42) · [Contact only](#contact-only) (47) · [Hall of Fame](#hall-of-fame) (3)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -40,10 +40,12 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[DFDS](https://www.dfds.com)|[Policy](https://www.dfds.com/en/legal/responsible-disclosure-policy)|-|No monetary rewards.|
 |[Enkl Sound](https://enklsound.dk)|[Policy](https://enklsound.dk/pages/product-security)|-|The Copenhagen manufacturer accepts reports for its connected products and online services.|
 |[FLC Danmark](https://www.flc.dk)|[Policy](https://www.flc.dk/anmeld-sikkerhedsbrist)|-|The IT company in Aarhus has a page for reporting security flaws and explains what to include.|
+|[Gladsaxe Kommune](https://gladsaxe.dk)|[Policy](https://gladsaxe.dk/sikkerhedsproblem)<br>[security.txt](https://gladsaxe.dk/.well-known/security.txt)|-|The municipality replies within 15 working days. Reports go to security@gladsaxe.dk.|
 |[GrantOne](https://web.grantone.dk)|[Policy](https://web.grantone.dk/sikkerhed/)|-|The grant management software company asks for flaw reports at security@grantone.dk.|
 |[Idura](https://idura.eu)|[Policy](https://idura.eu/legal/vulnerability-disclosure-policy)<br>[security.txt](https://idura.eu/.well-known/security.txt)|-|Rewards have been paused since 2026-10-26, but reports are still welcome at cvd@idura.eu. The digital identity company is based in Copenhagen.|
 |[IT University of Copenhagen](https://www.itu.dk)|[Policy](https://www.itu.dk/.well-known/security-policy.txt)|-|No bug bounty.|
 |[it's ai](https://www.itsai.dk)|[Policy](https://www.itsai.dk/trust)|-|The Aalborg company confirms vulnerability reports within one business day at privacy@itsai.dk.|
+|[KinTact](https://kintact.dk)|[Policy](https://kintact.dk/security.html)<br>[security.txt](https://kintact.dk/.well-known/security.txt)|-|Digital Assist ApS takes reports at support@kintact.dk with the word Sikkerhed in the subject.|
 |[Lunar](https://www.lunar.app)|[Policy](https://www.lunar.app/.well-known/vulnerability-disclosure-policy.txt)|-|Reports go to security@lunar.app. The online bank is based in Aarhus.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/98450084D5AL4091AA36)|
 |[METRO THERM](https://www.metrotherm.dk)|[Policy](https://www.metrotherm.dk/om-metro-therm/cybersikkerhed)|-|The Danish heating equipment provider publishes a confidential reporting channel.|
 |[MyJournal](https://www.myjournal.dk)|[Policy](https://www.myjournal.dk/trust)|-|MyHealth Platforms ApS runs the health record service. Reports go to kontakt@myjournal.dk.|
@@ -62,6 +64,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Tryg](https://tryg.com)|[Policy](https://tryg.com/en/responsible-disclosure/)|-|-|
 |[Umbraco](https://umbraco.com)|[Policy](https://umbraco.com/trust-center/security-and-umbraco/how-to-report-a-vulnerability-in-umbraco/)<br>[security.txt](https://umbraco.com/.well-known/security.txt)|-|Reports go to security@umbraco.com. The content management company is based in Odense.<br>[Umbraco contact page](https://umbraco.com/contact-us/)|
 |[Veridata](https://www.veridata.dk)|[Policy](https://www.veridata.dk/ansvarlig-offentliggorelse)<br>[security.txt](https://www.veridata.dk/.well-known/security.txt)|-|The IT company in Værløse states that it pays no rewards. Reports go to secops@veridata.dk.|
+|[VS Automatic](https://vs-automatic.dk)|[Policy](https://vs-automatic.dk/vulnerability-disclosure-policy-vdp/)<br>[security.txt](https://vs-automatic.dk/.well-known/security.txt)|-|The company in Horsens runs no bounty but may donate to charity on the reporter's behalf for very valuable findings.|
 |[Vue](https://www.myvue.com) - [Vue Denmark](https://www.biografenvue.dk)|[Policy](https://www.biografenvue.dk/security/)|-|The cinema chain runs no bug bounty but may give a nonfinancial reward, depending on risk.|
 |[Whistleblow.dk](https://whistleblow.dk)|[Policy](https://whistleblow.dk/security)<br>[security.txt](https://whistleblow.dk/.well-known/security.txt)|-|Xigmatic ApS runs the whistleblower service. Reports go to support@xigmatic.com, in Danish or English.|
 |[WhistleSafe](https://whistlesafe.dk)|[Policy](https://whistlesafe.dk/sikkerhed)|-|The page names the website, app and API as in scope. Reports go to kontakt@whistlesafe.dk, in Danish or English.|
@@ -82,11 +85,18 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[BilligKanel](https://billigkanel.dk)|[security.txt](https://billigkanel.dk/.well-known/security.txt)|TZTrade ApS in Vejle runs the cinnamon webshop. The file gives security@billigkanel.dk.<br>[BilligKanel contact page, CVR 41759836](https://billigkanel.dk/kontakt/)|
 |[BizzAssist](https://bizzassist.dk)|[security.txt](https://bizzassist.dk/.well-known/security.txt)|Pecunia IT ApS runs the company data service. The file gives security@bizzassist.dk.<br>[BizzAssist site footer](https://bizzassist.dk)|
 |[Campfire Security](https://campfiresecurity.dk)|[security.txt](https://campfiresecurity.dk/.well-known/security.txt)|The Danish security training company gives security@campfiresecurity.dk.<br>[Campfire Security site footer, CVR 44318563](https://campfiresecurity.dk)|
+|[ClearContract](https://clearcontract.dk)|[security.txt](https://clearcontract.dk/.well-known/security.txt)|The contract software company in Aarhus gives security@clearcontract.dk.<br>[ClearContract site footer, CVR 44331969](https://clearcontract.dk)|
 |[Danish Agro](https://danishagro.com)|[security.txt](https://danishagro.com/.well-known/security.txt)|The contact file of the farm supply group in Karise gives security@danishagro.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/5299004SF5LN10PLR080)|
+|[Danish Meteorological Institute](https://www.dmi.dk)|[security.txt](https://dmi.dk/.well-known/security.txt)|The Danish weather service gives security@dmi.dk.<br>[DMI contact page](https://www.dmi.dk/kontakt)|
+|[DigiRehab](https://digirehab.dk)|[security.txt](https://digirehab.dk/.well-known/security.txt)|The digital rehabilitation company in Viborg gives security@digirehab.dk.<br>[DigiRehab contact page](https://digirehab.dk/kontakt)|
 |[DK Medier](https://www.dkmedier.dk) - [DKNYT](https://dknyt.dk)|[security.txt](https://dknyt.dk/.well-known/security.txt)|DK Medier runs the public sector news site. The file gives security@dknyt.dk.<br>[DKNYT site footer, CVR 31598559](https://dknyt.dk)|
 |[DR](https://www.dr.dk)|[security.txt](https://www.dr.dk/.well-known/security.txt)|Danish public broadcaster.|
 |[DSB](https://www.dsb.dk)|[security.txt](https://www.dsb.dk/.well-known/security.txt)|The policy page linked from security.txt returned 404 in December 2026.|
+|[FanDays](https://fodboldpakker.dk)|[security.txt](https://fodboldpakker.dk/.well-known/security.txt)|FanDays ApS in Søborg sells football trips. The file gives security@fodboldpakker.dk.<br>[FanDays site footer, CVR 41967218](https://fodboldpakker.dk)|
+|[Fjernvarme Fyn](https://www.fjernvarmefyn.dk)|[security.txt](https://www.fjernvarmefyn.dk/.well-known/security.txt)|The district heating company on Funen gives cybersikkerhed@fjernvarmefyn.dk and an encryption key.|
 |[Flatpay](https://flatpay.com)|[security.txt](https://flatpay.com/.well-known/security.txt)|The Danish card terminal company's contact file gives security@flatpay.com and expires on 2026-12-31.<br>[Flatpay privacy policy](https://flatpay.com/privacy-policy)|
+|[Grundejernes Investeringsfond](https://gi.dk)|[security.txt](https://gi.dk/.well-known/security.txt)|The Copenhagen fund for rental property owners gives security@gi.dk.<br>[GI site footer, CVR 26092515](https://gi.dk)|
+|[HOODI](https://hoodi.dk)|[security.txt](https://hoodi.dk/.well-known/security.txt)|The software company for homeowners' associations in Hillerød gives security@hoodi.dk.<br>[HOODI site footer, CVR 43993283](https://hoodi.dk)|
 |[iMusic](https://imusic.dk)|[security.txt](https://imusic.es/security.txt)|The contact file of the music shop near Aarhus gives security@imusic.dk and has no expiry date.<br>[iMusic contact page](https://imusic.dk/page/contact)|
 |[JYSK](https://www.jysk.com)|[security.txt](https://www.jysk.com/.well-known/security.txt)|-|
 |[Københavns Kommune](https://www.kk.dk)|[security.txt](https://www.kk.dk/.well-known/security.txt)|City of Copenhagen.|
@@ -94,10 +104,13 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Leaf](https://leaf.dk)|[security.txt](https://leaf.dk/.well-known/security.txt)|The insurance and pension platform in Copenhagen gives security@leaf.dk.<br>[Leaf site footer](https://leaf.dk)|
 |[Magenta](https://www.magenta.dk)|[security.txt](https://magenta.dk/.well-known/security.txt)|The open source software company in Åbyhøj gives security@magenta.dk. It is not related to Magenta Telekom.<br>[Magenta contact page](https://magenta.dk/kontakt/)|
 |[MASCOT](https://mascot.dk)|[security.txt](https://mascot.dk/.well-known/security.txt)|The contact file of the workwear maker in Silkeborg gives security@mascot.dk.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900A9P08YHGD01P46)|
+|[MCB](https://www.mcb.dk)|[security.txt](https://mcb.dk/.well-known/security.txt)|The web agency in Holstebro gives security@mcb.dk.<br>[MCB contact page](https://www.mcb.dk/kontakt)|
 |[Naviair](https://www.naviair.dk)|[security.txt](https://naviair.dk/.well-known/security.txt)|The Danish air traffic control company gives security@naviair.dk.<br>[Naviair contact page](https://www.naviair.dk/kontakt)|
 |[Norlys](https://norlys.dk)|[security.txt](https://norlys.dk/.well-known/security.txt)|-|
 |[Nykredit](https://www.nykredit.dk)|[security.txt](https://www.nykredit.dk/.well-known/security.txt)|-|
 |[one.com](https://www.one.com)|[security.txt](https://www.one.com/.well-known/security.txt)|-|
+|[Prochimp](https://prochimp.dk)|[security.txt](https://prochimp.dk/.well-known/security.txt)|The company in Vedbæk gives security@prochimp.dk.<br>[Prochimp site footer, CVR 41661631](https://prochimp.dk)|
+|[ScanNet](https://www.scannet.dk)|[security.txt](https://scannet.dk/.well-known/security.txt)|The web host gives security@scannet.dk. It shares a company number with Wannafind.<br>[ScanNet site footer, CVR 29412006](https://www.scannet.dk)|
 |[Senbee](https://senbee.com)|[security.txt](https://senbee.com/.well-known/security.txt)|The room booking software company in Aarhus gives security@senbee.com.<br>[Senbee abuse page](https://senbee.com/legal/abuse/)|
 |[Simply.com](https://www.simply.com)|[security.txt](https://www.simply.com/.well-known/security.txt)|-|
 |[Teknologiens Mediehus](https://ing.dk)|[security.txt](https://ing.dk/.well-known/security.txt)|The publisher of Ingeniøren gives security@ing.dk. It states that it runs no paid bug bounty.<br>[Ingeniøren contact page](https://ing.dk/kontakt)|
@@ -106,6 +119,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[TV 2 Danmark](https://tv2.dk)|[security.txt](https://tv2.dk/.well-known/security.txt)|The policy PDF linked from security.txt now redirects to the corporate home page.|
 |[Vertica](https://www.vertica.dk)|[security.txt](https://vertica.dk/.well-known/security.txt)|The Aarhus e-commerce developer gives verticaProductSecurity@vertica.dk.<br>[Vertica contact page](https://vertica.dk/kontakt)|
 |[Vestas](https://www.vestas.com)|[security.txt](https://www.vestas.com/.well-known/security.txt)|security.txt has no Expires field.|
+|[Viborg Kommune](https://viborg.dk)|[security.txt](https://viborg.dk/.well-known/security.txt)|The municipality gives security_txt1@viborg.dk.|
 |[Wannafind](https://www.wannafind.dk)|[security.txt](https://wannafind.dk/.well-known/security.txt)|The web host in Skanderborg gives security@wannafind.dk.<br>[Wannafind site footer, CVR 29412006](https://www.wannafind.dk)|
 |[A.P. Moller - Maersk](https://www.maersk.com) <span title="Uncertain status">⚠️</span>|-|security.txt expired in June 2026.<br>[Expired security.txt](https://www.maersk.com/.well-known/security.txt)|
 |[Arbejdernes Landsbank](https://www.al-bank.dk) <span title="Uncertain status">⚠️</span>|-|security.txt expired in December 2025 and its policy link redirects to the home page.<br>[Expired security.txt](https://www.al-bank.dk/.well-known/security.txt)|

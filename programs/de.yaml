@@ -2875,3 +2875,71 @@
   source: https://www.wemolo.com/impressum
   source_name: Wemolo imprint
   comment: The Munich parking company has no reward program but decides case by case. Reports go to security@wemolo.com.
+
+- name: freelancermap
+  url: https://www.freelancermap.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.freelancermap.de/.well-known/security.txt
+  source: https://www.freelancermap.de/.well-known/security.txt
+  source_name: freelancermap contact file
+  comment: The freelance job marketplace in Nuremberg gives security@freelancermap.de.
+
+- name: SIKA Dr. Siebert & Kühn
+  url: https://www.sika.net
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.sika.net/sicherheitsluecke-melden/
+  rewards: []
+  security_txt: https://www.sika.net/.well-known/security.txt
+  source: https://www.sika.net/impressum/
+  source_name: SIKA imprint
+  comment: The measuring instrument maker in Kaufungen runs no bug bounty. Reports go to psirt@sika.net for products and csirt@sika.net for its systems.
+
+- name: Mensch und Maschine
+  url: https://www.mum.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.mum.de/.well-known/security.txt
+  source: https://www.mum.de
+  source_name: Mensch und Maschine website
+  comment: The engineering software company gives psirt@mum.de for its products and compliance@mum.de for everything else.
+
+- name: ATOSS Software
+  url: https://www.atoss.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.atoss.com/.well-known/security.txt
+  source: https://www.atoss.com/.well-known/security.txt
+  source_name: ATOSS contact file
+  comment: The workforce management software company gives security@atoss.com.
+
+- name: Aroundhome
+  url: https://www.aroundhome.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.aroundhome.de/.well-known/security.txt
+  source: https://www.aroundhome.de/.well-known/security.txt
+  source_name: Aroundhome contact file
+  comment: The home improvement marketplace gives security@aroundhome.de.
+
+- name: WERTGARANTIE
+  url: https://www.wertgarantie.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.wertgarantie.de/.well-known/security-policy.txt
+  rewards: []
+  security_txt: https://wertgarantie.at/.well-known/security.txt
+  source: https://www.wertgarantie.de/.well-known/security-policy.txt
+  source_name: WERTGARANTIE policy
+  comment: The device insurer publishes its program rules as a text file. Reports go to security@wertgarantie-group.com.

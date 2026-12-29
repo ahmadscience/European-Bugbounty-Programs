@@ -31,7 +31,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**3398 named entries** in 55 countries · 3236 active · 405 bug bounties · 1447 disclosure policies · 1384 contact only · Last updated 2026-12-29
+**3438 named entries** in 55 countries · 3276 active · 407 bug bounties · 1466 disclosure policies · 1403 contact only · Last updated 2026-12-29
 
 ## Countries
 
@@ -42,22 +42,22 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇦🇱 [Albania](countries/al.md) | - | 6 | 9 | 15 |
 | 🇦🇩 [Andorra](countries/ad.md) | - | 2 | 8 | 10 |
 | 🇦🇲 [Armenia](countries/am.md) | - | 8 | 10 | 18 |
-| 🇦🇹 [Austria](countries/at.md) | 6 | 36 | 35 | 77 |
+| 🇦🇹 [Austria](countries/at.md) | 7 | 42 | 36 | 85 |
 | 🇦🇿 [Azerbaijan](countries/az.md) | 2 | 3 | 21 | 26 |
 | 🇧🇾 [Belarus](countries/by.md) | - | 3 | 36 | 39 |
-| 🇧🇪 [Belgium](countries/be.md) | 31 | 67 | 17 | 115 |
+| 🇧🇪 [Belgium](countries/be.md) | 32 | 74 | 20 | 126 |
 | 🇧🇦 [Bosnia and Herzegovina](countries/ba.md) | - | 3 | 17 | 20 |
 | 🇧🇬 [Bulgaria](countries/bg.md) | 5 | 15 | 9 | 29 |
 | 🇭🇷 [Croatia](countries/hr.md) | 1 | 11 | 23 | 35 |
 | 🇨🇾 [Cyprus](countries/cy.md) | 8 | 13 | 4 | 25 |
 | 🇨🇿 [Czechia](countries/cz.md) | 10 | 41 | 111 | 162 |
-| 🇩🇰 [Denmark](countries/dk.md) | 3 | 37 | 33 | 73 |
+| 🇩🇰 [Denmark](countries/dk.md) | 3 | 40 | 44 | 87 |
 | 🇪🇪 [Estonia](countries/ee.md) | 8 | 27 | 52 | 87 |
 | 🇫🇴 [Faroe Islands](countries/fo.md) | - | 1 | 23 | 24 |
 | 🇫🇮 [Finland](countries/fi.md) | 10 | 58 | 78 | 146 |
 | 🇫🇷 [France](countries/fr.md) | 33 | 63 | 49 | 145 |
 | 🇬🇪 [Georgia](countries/ge.md) | - | 9 | 6 | 15 |
-| 🇩🇪 [Germany](countries/de.md) | 39 | 111 | 108 | 258 |
+| 🇩🇪 [Germany](countries/de.md) | 39 | 113 | 112 | 264 |
 | 🇬🇮 [Gibraltar](countries/gi.md) | - | 4 | 9 | 13 |
 | 🇬🇷 [Greece](countries/gr.md) | 1 | 12 | 11 | 24 |
 | 🇬🇬 [Guernsey](countries/gg.md) | - | 5 | 2 | 7 |
@@ -77,7 +77,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇲🇩 [Moldova](countries/md.md) | - | 9 | 19 | 28 |
 | 🇲🇨 [Monaco](countries/mc.md) | - | - | 2 | 2 |
 | 🇲🇪 [Montenegro](countries/me.md) | - | 1 | 7 | 8 |
-| 🇳🇱 [Netherlands](countries/nl.md) | 30 | 141 | 46 | 217 |
+| 🇳🇱 [Netherlands](countries/nl.md) | 30 | 142 | 46 | 218 |
 | 🇲🇰 [North Macedonia](countries/mk.md) | - | 3 | 13 | 16 |
 | 🇳🇴 [Norway](countries/no.md) | 19 | 57 | 20 | 96 |
 | 🇵🇱 [Poland](countries/pl.md) | 16 | 33 | 76 | 125 |
@@ -97,11 +97,11 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇻🇦 Vatican City | - | - | - | - |
 | 🇪🇺 [European Union institutions](countries/eu.md) | - | 4 | - | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 4 | 14 |
-| **Total** | **405** | **1447** | **1384** | **3236** |
+| **Total** | **407** | **1466** | **1403** | **3276** |
 
 ## Public bug bounties with cash rewards
 
-351 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
+353 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -292,6 +292,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Kaspi.kz](https://kaspi.kz)|🇰🇿 [Kazakhstan](countries/kz.md)|[Tumar.One](https://tumar.one/programs/18)|<span title="Money">💰</span>|The Tumar.One programme pays up to 500,000 KZT at high severity and lists a maximum payout of USD 400.<br>Launched 2022|
 |[Kcell](https://kcell.kz)|🇰🇿 [Kazakhstan](countries/kz.md)|[Tumar.One](https://tumar.one/programs/30)|<span title="Money">💰</span>|The Tumar.One programme pays up to 500,000 KZT at high severity and lists a maximum payout of USD 1,000.<br>Launched 2023|
 |[Kiwi.com](https://www.kiwi.com)|🇨🇿 [Czechia](countries/cz.md)|[HackerOne](https://hackerone.com/kiwicom)|<span title="Money">💰</span> <span title="Swag">👕</span>|[Kiwi.com](https://www.kiwi.com/us/pages/security)|
+|[KNAPP](https://www.knapp.com)|🇦🇹 [Austria](countries/at.md)|[Policy](https://www.knapp.com/en/bug-bounty/)<br>[security.txt](https://www.knapp.com/.well-known/security.txt)|<span title="Money">💰</span>|The warehouse automation company pays up to EUR 100 for low, 250 for medium, 500 for high and 1,000 for critical flaws on knapp.com and its subdomains.|
 |[Komerza](https://komerza.com)|🇱🇹 [Lithuania](countries/lt.md)|[Policy](https://komerza.com/legal/security)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|The Vilnius company offers discretionary bounties and optional public credit. Its contact file expired on 2026-08-29.<br>[Komerza legal information](https://komerza.com/legal)|
 |[KU Leuven](https://www.kuleuven.be) - Housing application|🇧🇪 [Belgium](countries/be.md)|[Intigriti](https://www.intigriti.com/programs/kuleuven/huisvesting/detail)|<span title="Money">💰</span>|-|
 |[KU Leuven](https://www.kuleuven.be) - Online enrollment application|🇧🇪 [Belgium](countries/be.md)|[Intigriti](https://www.intigriti.com/programs/kuleuven/onlineinschrijvingenbetalingstoepassing/detail)|<span title="Money">💰</span>|-|
@@ -345,6 +346,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Patchstack](https://patchstack.com) - [WordPress and npm bounty](https://patchstack.com/bug-bounty/)|🇪🇪 [Estonia](countries/ee.md)|[Policy](https://patchstack.com/bug-bounty/)|<span title="Money">💰</span>|Pays for vulnerabilities in third-party WordPress and npm software and handles disclosure with the vendor. Payouts reach 33,000 USD.<br>[Patchstack privacy policy](https://patchstack.com/privacy-policy/)|
 |[Paysera](https://www.paysera.com)|🇱🇹 [Lithuania](countries/lt.md)|[Policy](https://www.paysera.com/v2/en/safety/bug-bounty-program)|<span title="Money">💰</span>|The Lithuanian payment institution publishes the programme and sets reward amounts by the harm a vulnerability could cause; reports go to security@paysera.com.|
 |[Payt](https://www.payt.nl)|🇳🇱 [Netherlands](countries/nl.md)|[Policy](https://www.payt.nl/beveiliging/)|<span title="Money">💰</span>|The billing software company pays a bounty that depends on the impact of the flaw. Reports go to security@paytsoftware.com.<br>[Payt security page, KvK 08155915](https://paytsoftware.com/security/)|
+|[Poppy](https://poppy.be)|🇧🇪 [Belgium](countries/be.md)|[Policy](https://poppy.be/vulnerability-disclosure-policy)<br>[security.txt](https://poppy.be/.well-known/security.txt)|<span title="Money">💰</span>|The car sharing company pays EUR 500 for critical and EUR 1,000 for exceptional flaws. Lower severities earn Poppy credits. Reports must be encrypted.|
 |[Port of Antwerp-Bruges](https://www.portofantwerpbruges.com)|🇧🇪 [Belgium](countries/be.md)|[Intigriti](https://www.intigriti.com/programs/portofantwerp/portofantwerp/detail)<br>[security.txt](https://portofantwerpbruges.com/.well-known/security.txt)|<span title="Money">💰</span>|-|
 |[PortSwigger](https://portswigger.net)|🇬🇧 [United Kingdom](countries/gb.md)|[HackerOne](https://hackerone.com/portswigger)|<span title="Money">💰</span>|-|
 |[Posti](https://posti.fi)|🇫🇮 [Finland](countries/fi.md)|[Intigriti](https://www.intigriti.com/programs/posti/postibugbounty/detail)|<span title="Money">💰</span>|Rewards run from 100 to 2,000 EUR. The postal company is based in Helsinki.<br>[Finnish business register](https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=1531864-4)|

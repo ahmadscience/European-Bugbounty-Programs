@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in the Netherlands: 30 bug bounties, 141 disclosure policies and 46 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in the Netherlands: 30 bug bounties, 142 disclosure policies and 46 security contacts, each with a link to its source.
 
-**229 named entries** · 217 active · 9 uncertain · 3 paused
+**230 named entries** · 218 active · 9 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (26) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (150) · [Contact only](#contact-only) (46) · [Hall of Fame](#hall-of-fame) (34)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (26) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (151) · [Contact only](#contact-only) (46) · [Hall of Fame](#hall-of-fame) (34)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -76,6 +76,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Avans Hogeschool](https://www.avans.nl)|[Policy](https://www.avans.nl/over-avans/responsible-disclosure)<br>[security.txt](https://www.avans.nl/.well-known/security.txt)|-|-|
 |[AVROTROS](https://www.avrotros.nl)|[Policy](https://www.avrotros.nl/privacy/responsible-disclosure/)|-|The Dutch public broadcaster offers a reward that depends on severity. Reports go to security@avrotros.nl. Its contact file expired in January 2026.|
 |[Belastingdienst](https://www.belastingdienst.nl)|[Policy](https://www.belastingdienst.nl/wps/wcm/connect/bldcontenten/standaard_functies/individuals/contact/data-leak-vulnerability-abuse-computer-systems/coordinated-vulnerability-disclosure)<br>[security.txt](https://www.belastingdienst.nl/.well-known/security.txt)|<span title="Swag">👕</span> <span title="Hall of Fame">🏆</span>|Dutch Tax and Customs Administration, also covers Douane and FIOD. Rewards include a letter or the Tax Administration Trophy.|
+|[Berenschot](https://www.berenschot.nl)|[Policy](https://www.berenschot.nl/contact/cvd-melding)|-|The consultancy promises a reward for each unknown problem, depending on severity and report quality. It names no amounts.|
 |[Bird](https://bird.com)|HackerOne<br>[security.txt](https://bird.com/.well-known/security.txt)|-|Formerly MessageBird. Program type and reward terms are not public.|
 |[BIT](https://www.bit.nl)|[Policy](https://www.bit.nl/en/about-bit/terms-and-policies/responsible-disclosure-en)<br>[security.txt](https://www.bit.nl/.well-known/security.txt)|-|The data centre and internet provider in Ede publishes a full policy and an encryption key. Reports go to cert@bit.nl.<br>[BIT contacts](https://www.bit.nl/contact)|
 |[Bits of Freedom](https://www.bitsoffreedom.nl)|[Policy](https://www.bitsoffreedom.nl/coordinated-vulnerability-disclosure/)|-|-|

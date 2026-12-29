@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Austria: 6 bug bounties, 36 disclosure policies and 35 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Austria: 7 bug bounties, 42 disclosure policies and 36 security contacts, each with a link to its source.
 
-**77 named entries** · 77 active · 0 uncertain · 0 paused
+**85 named entries** · 85 active · 0 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (6) · [Disclosure policies](#disclosure-policies) (36) · [Contact only](#contact-only) (35) · [Hall of Fame](#hall-of-fame) (1)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (42) · [Contact only](#contact-only) (36) · [Hall of Fame](#hall-of-fame) (1)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -14,7 +14,7 @@ Read the organization's current terms before testing. Neither this list nor a `s
 
 ## Public bug bounties
 
-Active programs with cash rewards · **5**
+Active programs with cash rewards · **6**
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
@@ -23,6 +23,7 @@ Active programs with cash rewards · **5**
 |[celix Solutions](https://www.celix.at)|[Bugcrowd](https://bugcrowd.com/engagements/celix-solutions-market)|<span title="Money">💰</span>|Atlassian Marketplace app vendor in Wien. Rewards of up to 1,500 USD on the roster.<br>[Atlassian Marketplace vendor address](https://marketplace.atlassian.com/vendors/37642)|
 |[City of Vienna](https://www.wien.gv.at)|[Bugcrowd](https://bugcrowd.com/engagements/city-of-vienna-mbb-og)<br>[security.txt](https://www.wien.gv.at/.well-known/security.txt)|<span title="Money">💰</span>|The public managed bug bounty pays USD 200 to USD 3,500 by priority and covers wien.gv.at, the city health group and city apps.|
 |[Deutsche Telekom](https://www.telekom.com) - [Magenta Telekom](https://www.magenta.at)|[Policy](https://www.magenta.at/unternehmen/rechtliches/datenschutz/bug-bounty-program)|<span title="Money">💰</span>|Magenta pays a finder's fee for flaws that work without user interaction and lead to a compromised system. Tool-only findings do not count. Reports go to bugbounty-AT@t-mobile.cz.<br>[Magenta imprint](https://www.magenta.at/impressum)|
+|[KNAPP](https://www.knapp.com)|[Policy](https://www.knapp.com/en/bug-bounty/)<br>[security.txt](https://www.knapp.com/.well-known/security.txt)|<span title="Money">💰</span>|The warehouse automation company pays up to EUR 100 for low, 250 for medium, 500 for high and 1,000 for critical flaws on knapp.com and its subdomains.|
 |[Red Bull](https://www.redbull.com)|[Intigriti](https://www.intigriti.com/programs/redbull/redbull/detail)|<span title="Swag">👕</span>|Reports are rewarded with Red Bull products, not money. The company is based in Fuschl am See.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/5299000HTNHA5ACH9N32)|
 
 ## Disclosure policies
@@ -48,22 +49,28 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Green Builds Software](https://www.cyclops.at)|[Policy](https://www.cyclops.at/trust/)|-|The Vienna maker of Atlassian apps confirms reports within 2 business days, by form or at support@green-builds.com.<br>[Cyclops imprint](https://www.cyclops.at/imprint/)|
 |[Greiner](https://www.greiner.com)|[Policy](https://www.greiner.com/information-security.txt)<br>[security.txt](https://www.greiner.com/security.txt)|-|The Austrian plastics and foam group's policy covers all its systems and services. Reports go to information-security@greiner.com. It names no reward.<br>[Greiner imprint](https://www.greiner.com/en/imprint/)|
 |[GTech](https://www.gtech.at)|[Policy](https://www.gtech.at/en/cybersecurity)|-|The policy covers the machine builder's products, control software, web applications and cloud services.|
+|[HEAP Engineering](https://hopit.at)|[Policy](https://hopit.at/en/security.html)<br>[security.txt](https://hopit.at/.well-known/security.txt)|-|The Vienna maker of hopit Edge takes reports at security@heap-engineering.at.|
 |[HEXLE](https://hexle.at)|[Policy](https://hexle.at/en/security/)<br>[security.txt](https://hexle.at/.well-known/security.txt)|-|The hosting company pays no rewards but credits reporters on request. Reports go to security@hexle.at.<br>[HEXLE imprint](https://hexle.at/en/imprint/)|
 |[IBF Solutions](https://www.ibf-solutions.com)|[Policy](https://www.ibf-solutions.com/security/cvd-policy)<br>[security.txt](https://www.ibf-solutions.com/.well-known/security.txt)|-|The policy of the machine safety software maker in Vils covers its products and online services. It pays no rewards. Reports go to security@ibf-solutions.com.<br>[IBF Solutions imprint](https://www.ibf-solutions.com/impressum)|
 |[it20one](https://it20one.at)|[Policy](https://it20one.at/sicherheitsrichtlinie-security-disclosure-policy/)|-|The policy covers its on-premise conversion tool and its own systems. Reports go to security@it20one.com.<br>[it20one imprint](https://it20one.at/impressum/)|
 |[loupe](https://loupe.at)|[Policy](https://loupe.at/trust-center/)|-|The software company takes reports of flaws and incidents through a form that needs no login.<br>[loupe imprint](https://loupe.at/impressum/)|
 |[medcom](https://www.medcom.at)|[Policy](https://www.medcom.at/security)<br>[security.txt](https://www.medcom.at/.well-known/security.txt)|-|The Vienna laboratory software company takes reports about labcomplete and its websites at security@medcom.at.<br>[medcom imprint](https://www.medcom.at/impressum)|
+|[NiLAB](https://www.nilab.at)|[Policy](https://www.nilab.at/dokuwiki/doku.php?id=cyber_security_start)<br>[security.txt](https://nilab.at/.well-known/security.txt)|-|NiLAB GmbH publishes its security and vulnerability disclosure policy in its knowledge base.|
 |[Objective Development](https://obdev.at)|[Policy](https://obdev.at/cve/vulnerability-disclosure-policy.html)<br>[security.txt](https://obdev.at/.well-known/security.txt)|-|The Vienna maker of Little Snitch publishes a vulnerability disclosure policy for its products.|
 |[Oesterreichische Nationalbank](https://www.oenb.at)|[Policy](https://www.oenb.at/serviceportal/responsible-disclosure)<br>[security.txt](https://www.oenb.at/.well-known/security.txt)|-|The bank's signed contact file links its current disclosure policy.|
+|[Offisy](https://offisy.at)|[Policy](https://offisy.at/security)<br>[security.txt](https://offisy.at/.well-known/security.txt)|-|The practice and booking software company in Leonding pays no rewards. Reports go to security@offisy.at.<br>[Offisy imprint](https://offisy.at/impressum)|
 |[ORF](https://orf.at)|[Policy](https://der.orf.at/vdp100.html)<br>[security.txt](https://orf.at/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The policy states that ORF cannot pay a bounty because of its funding structure, but thanks reporters in a Hall of Fame and offers a token of appreciation.|
 |[Österreichische Staatsdruckerei](https://www.staatsdruckerei.at)|[Policy](https://www.staatsdruckerei.at/responsible-vulnerability/)|-|The Austrian state printing house pays no bug bounty. Reports go to csirt@staatsdruckerei.at.<br>[Staatsdruckerei imprint](https://www.staatsdruckerei.at/impressum/)|
 |[Porsche Informatik](https://porscheinformatik.com)|[Policy](https://security-report.porscheinformatik.com/security-reporting-policy/)<br>[security.txt](https://security-report.porscheinformatik.com/security.txt)|-|The policy covers the software and digital services of the car trade IT company in Salzburg. The contact file expires on 2026-12-31.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900I6GX6MT28MJA80)|
 |[Proxmox](https://www.proxmox.com)|[Policy](https://pve.proxmox.com/wiki/Security_Reporting)<br>[security.txt](https://proxmox.com/.well-known/security.txt)|-|No bounties. Reports go to security@proxmox.com. The maker of the virtualization software is based in Vienna.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/984500A5EF393ADD6C85)|
 |[psido](https://www.psido.at)|[Policy](https://www.psido.at/services/security/)|-|The practice software company in Luftenberg takes reports at security@psido.at.<br>[psido imprint](https://www.psido.at/impressum/)|
+|[Ramser Elektrotechnik](https://www.ramser-elektro.at)|[Policy](https://www.ramser-elektro.at/ueber-uns/security-policy/)<br>[security.txt](https://ramser-elektro.at/.well-known/security.txt)|-|The policy covers products it makes and its website. Reports go to security@ramser-elektro.at.<br>[Ramser Elektrotechnik imprint](https://www.ramser-elektro.at/impressum/)|
 |[RELISTE](https://www.reliste.at)|[Policy](https://www.reliste.at/security/)|-|The automation and vision systems company takes product flaw reports at security@reliste.at.<br>[RELISTE imprint](https://www.reliste.at/impressum/)|
 |[Schrack Technik](https://www.schrack.com)|[Policy](https://www.schrack.com/schrack-technik/product-safety-risk-reporting)|-|[Serbian version of the group policy](https://www.schrack.rs/footer-navigation/prijava-rizika-po-sajber-bezbednost-proizvoda)|
 |[SMARTFOX](https://smartfox.at)|[Policy](https://smartfox.at/security/)|-|DAfi GmbH makes the energy managers. The policy covers firmware, apps and the portal. Reports go to security@smartfox.at or through CERT.at.<br>[SMARTFOX imprint](https://smartfox.at/impressum/)|
 |[Studo](https://studo.com)|[Policy](https://studo.com/security)<br>[security.txt](https://studo.com/.well-known/security.txt)|-|Reports go to security@studo.com. The page also mentions a bug bounty program but gives no reward terms. The student app is run from Graz.<br>[Studo imprint](https://studo.com/de/imprint)|
+|[trisoft](https://www.trisoft.at)|[Policy](https://www.trisoft.at/sicherheit)<br>[security.txt](https://trisoft.at/.well-known/security.txt)|-|The Graz software company takes reports on all its products and services at security@trisoft.at.<br>[trisoft imprint](https://www.trisoft.at/impressum)|
+|[University of Applied Sciences St. Pölten](https://www.ustp.at)|[Policy](https://www.ustp.at/de/security-disclosure-policy)<br>[security.txt](https://ustp.at/.well-known/security.txt)|-|The university runs no bug bounty and pays no rewards. Reports go to support+disclosure@ustp.at.|
 |[willhaben](https://www.willhaben.at)|[YesWeHack](https://vdp.willhaben.at)<br>[security.txt](https://www.willhaben.at/.well-known/security.txt)|-|The policy page is a JavaScript form on a VDP portal hosted by YesWeHack; the contact file lists it as the policy.|
 |[World4You](https://www.world4you.com)|[Policy](https://www.world4you.com/unternehmen/it-sicherheit)<br>[security.txt](https://www.world4you.com/.well-known/security.txt)|-|The web host is based in Linz. Its contact file gives security@world4you.com and expires on 2026-12-31.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900AKSYAL7T9CHM52)|
 |[X-Net](https://www.x-net.at)|[Policy](https://technologies.x-net.at/de/vdp)|-|The policy covers X-Net Services and X-Net Technologies in Linz. Reports go to security@x-net.at.<br>[X-Net imprint](https://technologies.x-net.at/de/impressum)|
@@ -109,6 +116,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[University of Vienna](https://www.univie.ac.at)|[security.txt](https://univie.ac.at/.well-known/security.txt)|-|
 |[Wien Energie](https://www.wienenergie.at)|[security.txt](https://www.wienenergie.at/.well-known/security.txt)|The contact file gives IT.Security@wienenergie.at.|
 |[Wiener Stadtwerke](https://www.wienerstadtwerke.at)|[security.txt](https://www.wienerstadtwerke.at/.well-known/security.txt)|The contact file gives it-security@wienerstadtwerke.at.|
+|[Wodoil](https://www.wodoil.at)|[security.txt](https://wodoil.at/.well-known/security.txt)|The Vienna lubricants company gives security@wodoil.at.<br>[Wodoil imprint](https://www.wodoil.at/impressum)|
 
 ## Hall of Fame
 

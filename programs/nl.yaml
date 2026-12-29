@@ -2340,3 +2340,14 @@
   source: https://www.secudoc.nl/contact
   source_name: SecuDoc contact page
   comment: The document security company in Arnhem takes reports at security@secudoc.nl.
+
+- name: Berenschot
+  url: https://www.berenschot.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.berenschot.nl/contact/cvd-melding
+  rewards: []
+  source: https://www.berenschot.nl/contact/cvd-melding
+  source_name: Berenschot disclosure page
+  comment: The consultancy promises a reward for each unknown problem, depending on severity and report quality. It names no amounts.

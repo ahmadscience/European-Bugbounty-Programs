@@ -806,3 +806,98 @@
   source: https://simma.co.at/impressum
   source_name: Simma Electronic imprint
   comment: The control systems company in Egg gives security@simma.co.at.
+
+- name: NiLAB
+  url: https://www.nilab.at
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.nilab.at/dokuwiki/doku.php?id=cyber_security_start
+  rewards: []
+  security_txt: https://nilab.at/.well-known/security.txt
+  source: https://www.nilab.at/dokuwiki/doku.php?id=cyber_security_start
+  source_name: NiLAB policy
+  comment: NiLAB GmbH publishes its security and vulnerability disclosure policy in its knowledge base.
+
+- name: Ramser Elektrotechnik
+  url: https://www.ramser-elektro.at
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.ramser-elektro.at/ueber-uns/security-policy/
+  rewards: []
+  security_txt: https://ramser-elektro.at/.well-known/security.txt
+  source: https://www.ramser-elektro.at/impressum/
+  source_name: Ramser Elektrotechnik imprint
+  comment: The policy covers products it makes and its website. Reports go to security@ramser-elektro.at.
+
+- name: KNAPP
+  url: https://www.knapp.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.knapp.com/en/bug-bounty/
+  rewards: [money]
+  security_txt: https://www.knapp.com/.well-known/security.txt
+  source: https://www.knapp.com/en/bug-bounty/
+  source_name: KNAPP bug bounty page
+  comment: The warehouse automation company pays up to EUR 100 for low, 250 for medium, 500 for high and 1,000 for critical flaws on knapp.com and its subdomains.
+
+- name: HEAP Engineering
+  url: https://hopit.at
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://hopit.at/en/security.html
+  rewards: []
+  security_txt: https://hopit.at/.well-known/security.txt
+  source: https://hopit.at/en/security.html
+  source_name: hopit Edge security page
+  comment: The Vienna maker of hopit Edge takes reports at security@heap-engineering.at.
+
+- name: Offisy
+  url: https://offisy.at
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://offisy.at/security
+  rewards: []
+  security_txt: https://offisy.at/.well-known/security.txt
+  source: https://offisy.at/impressum
+  source_name: Offisy imprint
+  comment: The practice and booking software company in Leonding pays no rewards. Reports go to security@offisy.at.
+
+- name: trisoft
+  url: https://www.trisoft.at
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.trisoft.at/sicherheit
+  rewards: []
+  security_txt: https://trisoft.at/.well-known/security.txt
+  source: https://www.trisoft.at/impressum
+  source_name: trisoft imprint
+  comment: The Graz software company takes reports on all its products and services at security@trisoft.at.
+
+- name: University of Applied Sciences St. Pölten
+  url: https://www.ustp.at
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.ustp.at/de/security-disclosure-policy
+  rewards: []
+  security_txt: https://ustp.at/.well-known/security.txt
+  source: https://www.ustp.at/de/security-disclosure-policy
+  source_name: USTP policy
+  comment: The university runs no bug bounty and pays no rewards. Reports go to support+disclosure@ustp.at.
+
+- name: Wodoil
+  url: https://www.wodoil.at
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://wodoil.at/.well-known/security.txt
+  source: https://www.wodoil.at/impressum
+  source_name: Wodoil imprint
+  comment: The Vienna lubricants company gives security@wodoil.at.

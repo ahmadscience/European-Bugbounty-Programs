@@ -1457,3 +1457,131 @@
   source: https://getyourway.be
   source_name: Get Your Way site footer
   comment: The company in Awans gives security@getyourway.be.
+
+- name: Encode Labs
+  url: https://encodelabs.be
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://encodelabs.be/security
+  rewards: []
+  security_txt: https://encodelabs.be/.well-known/security.txt
+  source: https://encodelabs.be/security
+  source_name: Encode Labs policy
+  comment: The policy gives safe harbor and 90 days for coordinated disclosure. There is no paid bounty. Reports go to security@encodelabs.be.
+
+- name: Unix-Solutions
+  url: https://unix-solutions.be
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://datacenters.unix-solutions.be/responsibledisclosure
+  rewards: []
+  security_txt: https://unix-solutions.be/.well-known/security.txt
+  source: https://datacenters.unix-solutions.be/responsibledisclosure
+  source_name: Unix-Solutions policy, BE 0894.307.633
+  comment: The data center company in Zaventem and Leuven takes reports at security@unix-solutions.be.
+
+- name: Poppy
+  url: https://poppy.be
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://poppy.be/vulnerability-disclosure-policy
+  rewards: [money]
+  security_txt: https://poppy.be/.well-known/security.txt
+  source: https://poppy.be/vulnerability-disclosure-policy
+  source_name: Poppy policy
+  comment: The car sharing company pays EUR 500 for critical and EUR 1,000 for exceptional flaws. Lower severities earn Poppy credits. Reports must be encrypted.
+
+- name: Dynamate
+  url: https://www.dynamate.be
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.dynamate.be/responsible-disclosure
+  rewards: [swag]
+  security_txt: https://dynamate.be/.well-known/security.txt
+  source: https://www.dynamate.be/responsible-disclosure
+  source_name: Dynamate disclosure page
+  comment: The IT company gives a gift voucher worth at least EUR 25 for each unknown security problem. Reports go to dpo@dynamate.be.
+
+- name: VDAB
+  url: https://www.vdab.be
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.vdab.be/responsible-disclosure
+  rewards: [hall-of-fame]
+  source: https://www.vdab.be/responsible-disclosure
+  source_name: VDAB disclosure page
+  comment: The Flemish employment service lists reporters in a hall of fame. Reports go to security.operations@vdab.be.
+
+- name: Belgian Pharmacists Association
+  url: https://www.apb.be
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.apb.be/nl-BE/Artikel/coordinated-vulnerability-disclosure-policy~3199NL
+  rewards: []
+  security_txt: https://www.apb.be/.well-known/security.txt
+  source: https://www.apb.be/.well-known/security.txt
+  source_name: APB contact file
+  comment: The association, known as APB, takes reports at security@apb.be.
+
+- name: Hôpital de la Citadelle
+  url: https://www.citadelle.be
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.citadelle.be/politique-de-divulgation-coordonnee-des-vulnerabilites-cvdp
+  rewards: []
+  security_txt: https://www.citadelle.be/.well-known/security.txt
+  source: https://www.citadelle.be/securite
+  source_name: Citadelle security page
+  comment: The Liège hospital publishes its policy in French and takes reports through its security page.
+
+- name: Bitsaga
+  url: https://bitsaga.be
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://bitsaga.be/security
+  rewards: []
+  security_txt: https://bitsaga.be/.well-known/security.txt
+  source: https://bitsaga.be/security
+  source_name: Bitsaga security page, BE 0738.459.119
+  comment: The Bitcoin hardware shop in Turnhout confirms reports within 7 days and gives its plan within 30.
+
+- name: FIDEX
+  url: https://fidexbru.be
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://fidexbru.be/.well-known/security.txt
+  source: https://fidexbru.be
+  source_name: FIDEX website
+  comment: The Brussels nonprofit federation gives security@fidexbru.be.
+
+- name: Klantendienst.be
+  url: https://klantendienst.be
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://klantendienst.be/.well-known/security.txt
+  source: https://klantendienst.be/contact
+  source_name: Klantendienst.be contact page
+  comment: Monto bleu BV runs the customer service directory. The file gives security@klantendienst.be.
+
+- name: Busibee
+  url: https://busibee.be
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://busibee.be/.well-known/security.txt
+  source: https://busibee.be/privacy
+  source_name: Busibee privacy page
+  comment: Evix BV in Ghent runs the company data service. The file gives security@busibee.be.

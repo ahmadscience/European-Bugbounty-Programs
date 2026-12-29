@@ -816,3 +816,160 @@
   source: https://billigkanel.dk/kontakt/
   source_name: BilligKanel contact page, CVR 41759836
   comment: TZTrade ApS in Vejle runs the cinnamon webshop. The file gives security@billigkanel.dk.
+
+- name: DigiRehab
+  url: https://digirehab.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://digirehab.dk/.well-known/security.txt
+  source: https://digirehab.dk/kontakt
+  source_name: DigiRehab contact page
+  comment: The digital rehabilitation company in Viborg gives security@digirehab.dk.
+
+- name: Fjernvarme Fyn
+  url: https://www.fjernvarmefyn.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.fjernvarmefyn.dk/.well-known/security.txt
+  source: https://www.fjernvarmefyn.dk/.well-known/security.txt
+  source_name: Fjernvarme Fyn contact file
+  comment: The district heating company on Funen gives cybersikkerhed@fjernvarmefyn.dk and an encryption key.
+
+- name: Grundejernes Investeringsfond
+  url: https://gi.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://gi.dk/.well-known/security.txt
+  source: https://gi.dk
+  source_name: GI site footer, CVR 26092515
+  comment: The Copenhagen fund for rental property owners gives security@gi.dk.
+
+- name: Gladsaxe Kommune
+  url: https://gladsaxe.dk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://gladsaxe.dk/sikkerhedsproblem
+  rewards: []
+  security_txt: https://gladsaxe.dk/.well-known/security.txt
+  source: https://gladsaxe.dk/sikkerhedsproblem
+  source_name: Gladsaxe reporting page
+  comment: The municipality replies within 15 working days. Reports go to security@gladsaxe.dk.
+
+- name: ScanNet
+  url: https://www.scannet.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://scannet.dk/.well-known/security.txt
+  source: https://www.scannet.dk
+  source_name: ScanNet site footer, CVR 29412006
+  comment: The web host gives security@scannet.dk. It shares a company number with Wannafind.
+
+- name: VS Automatic
+  url: https://vs-automatic.dk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://vs-automatic.dk/vulnerability-disclosure-policy-vdp/
+  rewards: []
+  security_txt: https://vs-automatic.dk/.well-known/security.txt
+  source: https://vs-automatic.dk/vulnerability-disclosure-policy-vdp/
+  source_name: VS Automatic policy, CVR 21381802
+  comment: The company in Horsens runs no bounty but may donate to charity on the reporter's behalf for very valuable findings.
+
+- name: MCB
+  url: https://www.mcb.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://mcb.dk/.well-known/security.txt
+  source: https://www.mcb.dk/kontakt
+  source_name: MCB contact page
+  comment: The web agency in Holstebro gives security@mcb.dk.
+
+- name: Danish Meteorological Institute
+  url: https://www.dmi.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://dmi.dk/.well-known/security.txt
+  source: https://www.dmi.dk/kontakt
+  source_name: DMI contact page
+  comment: The Danish weather service gives security@dmi.dk.
+
+- name: Viborg Kommune
+  url: https://viborg.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://viborg.dk/.well-known/security.txt
+  source: https://viborg.dk/.well-known/security.txt
+  source_name: Viborg contact file
+  comment: The municipality gives security_txt1@viborg.dk.
+
+- name: ClearContract
+  url: https://clearcontract.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://clearcontract.dk/.well-known/security.txt
+  source: https://clearcontract.dk
+  source_name: ClearContract site footer, CVR 44331969
+  comment: The contract software company in Aarhus gives security@clearcontract.dk.
+
+- name: FanDays
+  url: https://fodboldpakker.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://fodboldpakker.dk/.well-known/security.txt
+  source: https://fodboldpakker.dk
+  source_name: FanDays site footer, CVR 41967218
+  comment: FanDays ApS in Søborg sells football trips. The file gives security@fodboldpakker.dk.
+
+- name: HOODI
+  url: https://hoodi.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://hoodi.dk/.well-known/security.txt
+  source: https://hoodi.dk
+  source_name: HOODI site footer, CVR 43993283
+  comment: The software company for homeowners' associations in Hillerød gives security@hoodi.dk.
+
+- name: KinTact
+  url: https://kintact.dk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://kintact.dk/security.html
+  rewards: []
+  security_txt: https://kintact.dk/.well-known/security.txt
+  source: https://kintact.dk/security.html
+  source_name: KinTact security page
+  comment: Digital Assist ApS takes reports at support@kintact.dk with the word Sikkerhed in the subject.
+
+- name: Prochimp
+  url: https://prochimp.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://prochimp.dk/.well-known/security.txt
+  source: https://prochimp.dk
+  source_name: Prochimp site footer, CVR 41661631
+  comment: The company in Vedbæk gives security@prochimp.dk.
