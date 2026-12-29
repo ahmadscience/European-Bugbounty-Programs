@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Belgium: 32 bug bounties, 84 disclosure policies and 31 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Belgium: 32 bug bounties, 89 disclosure policies and 35 security contacts, each with a link to its source.
 
-**173 named entries** · 147 active · 9 uncertain · 17 paused
+**182 named entries** · 156 active · 9 uncertain · 17 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (40) · [Private bug bounties](#private-bug-bounties) (6) · [Disclosure policies](#disclosure-policies) (95) · [Contact only](#contact-only) (32) · [Hall of Fame](#hall-of-fame) (12)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (40) · [Private bug bounties](#private-bug-bounties) (6) · [Disclosure policies](#disclosure-policies) (100) · [Contact only](#contact-only) (36) · [Hall of Fame](#hall-of-fame) (12)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -78,6 +78,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
+|[ACEN](https://www.acen.eu)|[Policy](https://www.acen.eu/ACEN_vulnerability_disclosure_policy)<br>[security.txt](https://acen.eu/.well-known/security.txt)|-|The cybersecurity company in Kontich covers its own websites. The file gives soc@acen.eu.|
 |[AddSecure](https://www.addsecure.com) - [Traxgo](https://www.traxgo.be)|[Policy](https://www.traxgo.be/security/)|-|The track-and-trace company takes reports at privacy-smartmobility@addsecure.com.|
 |[ALT-F1](https://www.alt-f1.be)|[Policy](https://www.alt-f1.be/en/security-policy/)<br>[security.txt](https://alt-f1.be/.well-known/security.txt)|-|The Brussels software company confirms reports within three working days and pays no bounty.|
 |[Areb Techniek](https://www.areb-techniek.be)|[Policy](https://www.areb-techniek.be/beveiliging)|-|The Antwerp company asks for confidential flaw reports at info@areb-techniek.be.|
@@ -90,6 +91,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[BCS Epowerhr](https://epowerhr.be)|[Policy](https://epowerhr.be/responsible-disclosure/)|-|The HR software company in Wommelgem pays no rewards. Reports go to info@epowerhr.be.|
 |[Bekina](https://www.bekina-corporate.be)|[Policy](https://www.bekina-corporate.be/es/responsible-disclosure-policy-es)|-|The boot maker in Kluisbergen takes reports at security@bekina.com. The linked policy is in Spanish.|
 |[Belgian Pharmacists Association](https://www.apb.be)|[Policy](https://www.apb.be/nl-BE/Artikel/coordinated-vulnerability-disclosure-policy~3199NL)<br>[security.txt](https://www.apb.be/.well-known/security.txt)|-|The association, known as APB, takes reports at security@apb.be.|
+|[Beloplan](https://www.beloplan.be)|[Policy](https://www.beloplan.be/security)<br>[security.txt](https://beloplan.be/.well-known/security.txt)|-|The company confirms reports within one working day. It pays no rewards but can thank reporters by name. Reports go to security@beloplan.be.<br>[Beloplan site footer, BE 1041.894.519](https://www.beloplan.be)|
 |[BEMAC](https://www.bemac.be)|[Policy](https://www.bemac.be/security/vulnerability-disclosure-policy)<br>[security.txt](https://bemac.be/.well-known/security.txt)|-|The fire safety company has a reporting form for the Cyber Resilience Act. The file gives cybersecurity@bemac.be.|
 |[Bitsaga](https://bitsaga.be)|[Policy](https://bitsaga.be/security)<br>[security.txt](https://bitsaga.be/.well-known/security.txt)|-|The Bitcoin hardware shop in Turnhout confirms reports within 7 days and gives its plan within 30.|
 |[Bluestar](https://bluestar.be)|[Policy](https://bluestar.be/nl/trust)|-|The leather goods maker near Ghent confirms reports within 5 working days at sales@bluestar.be.|
@@ -121,6 +123,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Ghent University](https://www.ugent.be)|[Policy](https://helpdesk.ugent.be/security/en/cvdp.php)|-|Outside researchers may look for and report flaws under the vulnerability disclosure program. These reports earn no reward.|
 |[Goed](https://www.goed.be)|[Policy](https://www.goed.be/nl/algemene-voorwaarden/security)<br>[security.txt](https://www.goed.be/.well-known/security.txt)|-|The pharmacy and home care shop group runs no bug bounty and pays no rewards. Reports go to ict@goed.be.|
 |[GPS Time & Security](https://gps-time.be)|[Policy](https://gps-time.be/fr/resposible-disclosure)|-|The time registration company takes reports at security@admin.gps-time.be.<br>[GPS Time contact page](https://gps-time.be/fr/contact)|
+|[Group S](https://www.groups.be)|[Policy](https://www.groups.be/en/responsible-disclosure-policy)<br>[security.txt](https://www.groups.be/.well-known/security.txt)|-|The payroll and HR services group gives cellulesecurity@groups.be. Its policy page blocks automated reading.|
 |[Guardsquare](https://www.guardsquare.com)|[Policy](https://www.guardsquare.com/disclosure-policy)<br>[security.txt](https://www.guardsquare.com/.well-known/security.txt)|-|-|
 |[Hôpital de la Citadelle](https://www.citadelle.be)|[Policy](https://www.citadelle.be/politique-de-divulgation-coordonnee-des-vulnerabilites-cvdp)<br>[security.txt](https://www.citadelle.be/.well-known/security.txt)|-|The Liège hospital publishes its policy in French and takes reports through its security page.<br>[Citadelle security page](https://www.citadelle.be/securite)|
 |[House of HR](https://houseofhr.com)|[Intigriti](https://www.intigriti.com/programs/houseofhr/houseofhrvulnerabilitydisclosureprogram/detail)|-|-|
@@ -155,6 +158,8 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Sparklink](https://sparklink.be)|[Policy](https://sparklink.be/en/security)|-|The Antwerp data analytics company takes reports about its own and its managed systems at security@sparklink.be.|
 |[Telemis](https://www.telemis.com)|[Policy](https://www.telemis.com/contact-us/)<br>[security.txt](https://www.telemis.com/.well-known/security.txt)|-|The medical imaging software maker in Louvain-la-Neuve replies within 5 working days. Leave out patient data. Reports go to security@telemis.com.<br>[Telemis legal details](https://www.telemis.com/disclaimer/)|
 |[Telenet](https://www.telenet.be)|[Policy](https://www2.telenet.be/content/dam/www-telenet-be/assets/Pdf/responsible_disclosure_policy_en.pdf)|-|Telenet may grant a reward at its discretion. See also its Intigriti program.|
+|[Thomas More](https://thomasmore.be)|[Policy](https://security.thomasmore.be)<br>[security.txt](https://thomasmore.be/.well-known/security.txt)|-|The university of applied sciences takes reports at security@thomasmore.be.|
+|[Trikker](https://www.trikker.be)|[Policy](https://www.trikker.be/security)<br>[security.txt](https://www.trikker.be/.well-known/security.txt)|-|Bluebits BV in Mechelen makes the quoting and planning software. The policy covers its apps, services and websites.<br>[Trikker terms](https://www.trikker.be/terms)|
 |[Unix-Solutions](https://unix-solutions.be)|[Policy](https://datacenters.unix-solutions.be/responsibledisclosure)<br>[security.txt](https://unix-solutions.be/.well-known/security.txt)|-|The data center company in Zaventem and Leuven takes reports at security@unix-solutions.be.|
 |[Valtech Group](https://www.valtechgroup.eu)|[Policy](https://www.valtechgroup.eu/en/responsible-disclosure-policy)<br>[security.txt](https://valtechgroup.eu/.well-known/security.txt)|-|The machine builder in Menen pays no rewards. Machines must not be tested on site.<br>[Valtech Group site footer, BE 0466.148.445](https://www.valtechgroup.eu/en/)|
 |[VDAB](https://www.vdab.be)|[Policy](https://www.vdab.be/responsible-disclosure)|<span title="Hall of Fame">🏆</span>|The Flemish employment service lists reporters in a hall of fame. Reports go to security.operations@vdab.be.|
@@ -186,6 +191,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Clear IT](https://clearit.be)|[security.txt](https://clearit.be/.well-known/security.txt)|The IT company in Aarschot gives security@clearit.be.<br>[Clear IT site footer, BE 0771.725.763](https://clearit.be)|
 |[CrazyGames](https://www.crazygames.com)|[security.txt](https://www.crazygames.com/security.txt)|The contact file of the browser game site in Leuven gives security@crazygames.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/648800GQ9R0FJUMCZR72)|
 |[Cut 'N' Paste](https://cutnpaste.be)|[security.txt](https://cutnpaste.be/.well-known/security.txt)|The company near Ghent answers reports within two working days. The file gives security@cutnpaste.be.<br>[Cut 'N' Paste trust page](https://cutnpaste.be/trust/)|
+|[Digitaal Vlaanderen](https://www.vlaanderen.be/digitaal-vlaanderen)|[security.txt](https://datavindplaats.api.vlaanderen.be/.well-known/security.txt)|The Flemish digital agency gives ciso.digitaal@vlaanderen.be on its open data service. No file was found on the main vlaanderen.be site.|
 |[Easyfairs](https://www.easyfairs.com)|[security.txt](https://www.easyfairs.com/.well-known/security.txt)|The contact file of the trade fair organizer near Brussels gives security@easyfairs.com and has no expiry date.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/699400A4JGZ5QAH02X75)|
 |[EngiFlex](https://engiflex.be)|[security.txt](https://engiflex.be/.well-known/security.txt)|The engineering and IT staffing company gives security@engiflex.be.<br>[EngiFlex site footer, BE 0792.584.030](https://engiflex.be)|
 |[Federal Planning Bureau](https://www.plan.be)|[security.txt](https://www.plan.be/.well-known/security.txt)|The Belgian government's economic forecasting agency gives security@plan.be and an encryption key.|
@@ -195,6 +201,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[IGRETEC](https://www.igretec.com)|[security.txt](https://igretec.com/.well-known/security.txt)|The public development agency for Charleroi gives websecurity@igretec.com.<br>[IGRETEC website](https://www.igretec.com)|
 |[iMio](https://www.imio.be)|[security.txt](https://www.imio.be/.well-known/security.txt)|The IT organization for Walloon local authorities gives security@imio.be.<br>[iMio contact page](https://www.imio.be/contact)|
 |[Immoweb](https://www.immoweb.be)|[security.txt](https://www.immoweb.be/.well-known/security.txt)|The Belgian property site gives security@immoweb.be.|
+|[INUITS](https://inuits.eu)|[security.txt](https://inuits.eu/.well-known/security.txt)|The open source services company in Brasschaat gives security@inuits.eu.<br>[INUITS site footer](https://inuits.eu)|
 |[Isabel Group](https://www.isabel.eu)|[security.txt](https://www.isabel.eu/.well-known/security.txt)|The security.txt has no Expires field.|
 |[itsme](https://www.itsme-id.com)|[security.txt](https://www.itsme-id.com/.well-known/security.txt)|Belgian Mobile ID. The security.txt has no Expires field.|
 |[Klantendienst.be](https://klantendienst.be)|[security.txt](https://klantendienst.be/.well-known/security.txt)|Monto bleu BV runs the customer service directory. The file gives security@klantendienst.be.<br>[Klantendienst.be contact page](https://klantendienst.be/contact)|
@@ -202,6 +209,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Luminex](https://luminex.be)|[security.txt](https://luminex.be/.well-known/security.txt)|The maker of network equipment for lighting and events in Genk gives security@luminex.be.<br>[Luminex contact page](https://luminex.be/contact)|
 |[MLS](https://www.mls.be)|[security.txt](https://mls.be/.well-known/security.txt)|The laboratory supplier in Menen gives security@mls.be.<br>[MLS disclaimer](https://www.mls.be/disclaimer)|
 |[Moonbase](https://moonbase.be)|[security.txt](https://moonbase.be/.well-known/security.txt)|The Antwerp software platform company gives security@moonbase.be.<br>[Moonbase privacy policy, BE 1039.343.221](https://moonbase.be/privacy)|
+|[myID.be](https://myid.be)|[security.txt](https://myid.be/.well-known/security.txt)|The Belgian login service, based in Oostkamp, takes security reports through its own form.<br>[myID.be privacy statement, BE 0505.688.120](https://myid.be/privacy)|
 |[Netaxis](https://www.netaxis.be)|[security.txt](https://netaxis.be/.well-known/security.txt)|The Brussels telecom software company gives security@netaxis.be.<br>[Netaxis site footer, BE 0828.790.071](https://www.netaxis.be)|
 |[Province of West Flanders](https://www.west-vlaanderen.be)|[security.txt](https://www.west-vlaanderen.be/.well-known/security.txt)|The provincial government gives security@west-vlaanderen.be.|
 |[Quare](https://maki.gg) - [Maki](https://maki.gg)|[security.txt](https://maki.gg/.well-known/security.txt)|The contact file gives a contact page and expires on 2099-12-31. Quare CommV in Gentbrugge runs the Discord bot.<br>[Maki contact page](https://maki.gg/contact)|
@@ -209,6 +217,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Stamhoofd](https://www.stamhoofd.be)|[security.txt](https://stamhoofd.be/.well-known/security.txt)|Codawood BV in Wetteren runs the membership platform for associations. The file gives security@stamhoofd.be.<br>[Stamhoofd privacy policy](https://www.stamhoofd.be/privacy)|
 |[Streetbrewers](https://streetbrewers.be)|[security.txt](https://streetbrewers.be/.well-known/security.txt)|The company in Louvain-la-Neuve gives security@streetbrewers.be.<br>[Streetbrewers contact page](https://streetbrewers.be/contact)|
 |[Van Havermaet](https://www.vanhavermaet.be)|[security.txt](https://vanhavermaet.be/.well-known/security.txt)|The accountancy firm in Hasselt gives security@vanhavermaet.be.<br>[Van Havermaet site footer, BE 0428.179.774](https://www.vanhavermaet.be)|
+|[Verus One](https://verus-one.com)|[security.txt](https://verus-one.com/.well-known/security.txt)|The software company for restaurants in Holsbeek gives security@verus-one.com.<br>[Verus One privacy statement, BE 1041.420.605](https://verus-one.com/privacy)|
 |[Wubloo](https://wubloo.com)|[security.txt](https://wubloo.com/.well-known/security.txt)|Hoofdvogel BV in Zoersel runs the website builder. The file gives security@wubloo.com.<br>[Wubloo website](https://wubloo.com)|
 |[Zorion](https://zorion.be)|[security.txt](https://zorion.be/.well-known/security.txt)|The company in Lier gives security@zorion.be.<br>[Zorion site footer, BE 1009.162.363](https://zorion.be)|
 |[Roularta Media Group](https://www.roularta.be) <span title="Uncertain status">⚠️</span>|-|The security.txt expired in July 2024.<br>[Expired security.txt](https://www.roularta.com/.well-known/security.txt)|

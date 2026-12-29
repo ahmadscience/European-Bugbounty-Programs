@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Austria: 7 bug bounties, 51 disclosure policies and 53 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Austria: 7 bug bounties, 51 disclosure policies and 55 security contacts, each with a link to its source.
 
-**111 named entries** · 111 active · 0 uncertain · 0 paused
+**113 named entries** · 113 active · 0 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (51) · [Contact only](#contact-only) (53) · [Hall of Fame](#hall-of-fame) (2)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (51) · [Contact only](#contact-only) (55) · [Hall of Fame](#hall-of-fame) (2)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -110,12 +110,14 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[GGEZ.GG](https://ggez.gg)|[security.txt](https://ggez.gg/.well-known/security.txt)|The contact file gives security@ggez.gg and expires on 2027-03-31. A registered sole trader in Vienna runs the game statistics site.<br>[GGEZ.GG imprint](https://ggez.gg/impressum)|
 |[Hargassner](https://www.hargassner.com)|[security.txt](https://www.hargassner.com/.well-known/security.txt)|The contact file of the boiler maker in Weng gives product_security@hargassner.at. The Polish sites of Heiztechnik and Rakoczy use the same address.<br>[Hargassner imprint](https://www.hargassner.com/at-de/impressum)|
 |[Heute](https://www.heute.at)|[security.txt](https://heute.at/.well-known/security.txt)|DJ Digitale Medien GmbH runs the news site. The file gives security@heute.at.<br>[Heute imprint](https://www.heute.at/impressum)|
+|[hpc one](https://hpc.at)|[security.txt](https://hpc.at/.well-known/security.txt)|The Vienna IT consultancy gives security@hpc.at.<br>[hpc one imprint, FN 584015x](https://hpc.at/impressum)|
 |[INFOTECH](https://www.infotech.at)|[security.txt](https://www.infotech.at/.well-known/security.txt)|The IT and internet company in Ried im Innkreis gives security@infotech.at.<br>[INFOTECH imprint](https://www.infotech.at/impressum)|
 |[IQOQI Innsbruck](https://www.iqoqi.at)|[security.txt](https://iqoqi.at/.well-known/security.txt)|The quantum research institute gives security@iqoqi.at.<br>[IQOQI imprint](https://www.iqoqi.at/en/imprint)|
 |[JKU Linz](https://www.jku.at)|[security.txt](https://www.jku.at/.well-known/security.txt)|-|
 |[jobs.at](https://www.jobs.at)|[security.txt](https://www.jobs.at/.well-known/security.txt)|The Linz job site gives security@jobs.at.<br>[jobs.at imprint](https://www.jobs.at/impressum)|
 |[karriere.at](https://www.karriere.at)|[security.txt](https://www.karriere.at/.well-known/security.txt)|The Linz job site gives security@karriere.at.<br>[karriere.at imprint](https://www.karriere.at/impressum)|
 |[KINN](https://kinn.at)|[security.txt](https://kinn.at/.well-known/security.txt)|The Tyrolean company behind the AI network gives security@kinn.at.<br>[KINN imprint, FN 503145w](https://kinn.at/impressum)|
+|[Klimabonus](https://www.klimabonus.gv.at)|[security.txt](https://www.klimabonus.gv.at/.well-known/security.txt)|The climate ministry's website for the climate bonus gives klimabonus-security@bmluk.gv.at.|
 |[Kraftwerk](https://kraftwerk.co.at)|[security.txt](https://kraftwerk.co.at/.well-known/security.txt)|The Vienna digital agency gives security@kraftwerk.co.at.<br>[Kraftwerk imprint](https://www.kraftwerk.co.at/impressum)|
 |[Land Niederösterreich](https://www.noe.gv.at)|[security.txt](https://noe.gv.at/.well-known/security.txt)|The provincial government gives post.lad1itsicherheit@noel.gv.at.<br>[Land Niederösterreich imprint](https://www.noe.gv.at/noe/Impressum.html)|
 |[Land Oberösterreich](https://www.land-oberoesterreich.gv.at)|[security.txt](https://www.land-oberoesterreich.gv.at/security.txt)|The provincial government publishes its contact file at a non-standard path and gives Security@ooe.gv.at.|

@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in France: 33 bug bounties, 64 disclosure policies and 49 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in France: 33 bug bounties, 64 disclosure policies and 50 security contacts, each with a link to its source.
 
-**153 named entries** · 146 active · 7 uncertain · 0 paused
+**154 named entries** · 147 active · 7 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (31) · [Private bug bounties](#private-bug-bounties) (5) · [Disclosure policies](#disclosure-policies) (66) · [Contact only](#contact-only) (51) · [Hall of Fame](#hall-of-fame) (23)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (31) · [Private bug bounties](#private-bug-bounties) (5) · [Disclosure policies](#disclosure-policies) (66) · [Contact only](#contact-only) (52) · [Hall of Fame](#hall-of-fame) (23)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -163,6 +163,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Grasp](https://grasp.gg)|[security.txt](https://grasp.gg/.well-known/security.txt)|The contact file gives support@grasp.gg and expires on 2027-12-15. Grasp SAS in Tours makes media buying software.<br>[Grasp privacy statement](https://grasp.gg/privacy)|
 |[Groupe Cyllene](https://groupe-cyllene.com)|[security.txt](https://groupe-cyllene.com/.well-known/security.txt)|The contact file of the hosting company in Nanterre gives website-security@groupe-cyllene.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/9695001FXZ7WL4QZFG81)|
 |[HiPay](https://www.hipay.com)|[security.txt](https://www.hipay.com/.well-known/security.txt)|-|
+|[HomeServe France](https://www.homeserve.fr)|[security.txt](https://www.homeserve.fr/.well-known/security.txt)|The home repair company in Lyon gives vulnerability@homeserve.fr.<br>[HomeServe legal notice](https://www.homeserve.fr/mentions-legales)|
 |[La Redoute](https://www.laredoute.fr)|[security.txt](https://www.laredoute.fr/.well-known/security.txt)|The contact file of the Roubaix fashion and home shop links to a report form on Yogosha. The file expired on 2025-12-31 and its policy page blocks automated reading.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/969500N8478XR49SLX54)|
 |[Leroy Merlin](https://www.leroymerlin.fr)|[security.txt](https://www.leroymerlin.it/.well-known/security.txt)|The contact file on the Italian site gives the French company's address, csirt@leroymerlin.fr. The home improvement chain is based in Ronchin.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/549300MIFJ37MRBXG431)|
 |[Lydia Solutions](https://lydia-app.com) - [Sumeria](https://sumeria.eu)|[security.txt](https://lydia-app.com/.well-known/security.txt)|-|

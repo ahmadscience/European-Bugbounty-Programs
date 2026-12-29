@@ -1196,3 +1196,25 @@
   source: https://savity.at/impressum
   source_name: Savity imprint
   comment: The Vienna asset manager gives security@savity.com.
+
+- name: hpc one
+  url: https://hpc.at
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://hpc.at/.well-known/security.txt
+  source: https://hpc.at/impressum
+  source_name: hpc one imprint, FN 584015x
+  comment: The Vienna IT consultancy gives security@hpc.at.
+
+- name: Klimabonus
+  url: https://www.klimabonus.gv.at
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.klimabonus.gv.at/.well-known/security.txt
+  source: https://www.klimabonus.gv.at/.well-known/security.txt
+  source_name: Klimabonus contact file
+  comment: The climate ministry's website for the climate bonus gives klimabonus-security@bmluk.gv.at.

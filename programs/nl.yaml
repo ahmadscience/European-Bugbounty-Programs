@@ -2548,3 +2548,15 @@
   source: https://www.bookingexperts.com/trust-center
   source_name: Booking Experts trust center
   comment: The holiday park software company gives security@bookingexperts.com. Its trust center mentions a responsible disclosure program.
+
+- name: Integratiepartners
+  url: https://www.integratiepartners.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.integratiepartners.nl/security-en-privacy
+  rewards: []
+  security_txt: https://www.integratiepartners.nl/.well-known/security.txt
+  source: https://www.integratiepartners.nl/security-en-privacy
+  source_name: Integratiepartners security page
+  comment: The software integration company takes reports at its general address with the subject Security-melding.

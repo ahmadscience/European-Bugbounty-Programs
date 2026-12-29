@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in the Netherlands: 30 bug bounties, 152 disclosure policies and 53 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in the Netherlands: 30 bug bounties, 153 disclosure policies and 53 security contacts, each with a link to its source.
 
-**247 named entries** · 235 active · 9 uncertain · 3 paused
+**248 named entries** · 236 active · 9 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (26) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (161) · [Contact only](#contact-only) (53) · [Hall of Fame](#hall-of-fame) (34)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (26) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (162) · [Contact only](#contact-only) (53) · [Hall of Fame](#hall-of-fame) (34)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -124,6 +124,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[IMCD](https://www.imcdgroup.com)|[Policy](https://www.imcdgroup.com/security-policy)<br>[security.txt](https://www.imcdgroup.com/vforcesite/apex/Web2p_WellKnownSecurity)|-|The Rotterdam chemicals distributor pays no rewards. Reports go to cybersecurity@imcdgroup.com. The contact file expires on 2026-12-31.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/724500NSJPNFJPDAUP02)|
 |[ING](https://www.ing.com)|[Intigriti](https://www.intigriti.com/programs/ing/ing-responsible-disclosure/detail)|-|-|
 |[Inholland](https://www.inholland.nl)|[Policy](https://www.inholland.nl/inhollandcom/responsible-disclosure)<br>[security.txt](https://www.inholland.nl/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
+|[Integratiepartners](https://www.integratiepartners.nl)|[Policy](https://www.integratiepartners.nl/security-en-privacy)<br>[security.txt](https://www.integratiepartners.nl/.well-known/security.txt)|-|The software integration company takes reports at its general address with the subject Security-melding.|
 |[Internet.nl](https://internet.nl)|[Policy](https://internet.nl/disclosure/)<br>[security.txt](https://internet.nl/.well-known/security.txt)|<span title="Hall of Fame">🏆</span> <span title="Swag">👕</span>|Each new report earns a T-shirt. The website testing tool is run from The Hague.|
 |[IQSIGHT](https://www.iqsight.com)|[Policy](https://www.iqsight.com/en/support/product-security/)|-|The video security maker, formerly part of Bosch Building Technologies, takes product reports at psirt@iqsight.com.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/IQSIGHT)|
 |[ISPWeb](https://ispweb.nl)|[Policy](https://security.ispweb.nl/)<br>[security.txt](https://security.ispweb.nl/.well-known/security.txt)|-|The internet provider's response team answers reports within three working days.<br>[ISPWeb contact page](https://www.ispweb.nl/contact)|

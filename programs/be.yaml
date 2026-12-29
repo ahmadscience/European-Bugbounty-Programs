@@ -1826,3 +1826,107 @@
   source: https://www.bemac.be/security/vulnerability-disclosure-policy
   source_name: BEMAC policy page
   comment: The fire safety company has a reporting form for the Cyber Resilience Act. The file gives cybersecurity@bemac.be.
+
+- name: Trikker
+  url: https://www.trikker.be
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.trikker.be/security
+  rewards: []
+  security_txt: https://www.trikker.be/.well-known/security.txt
+  source: https://www.trikker.be/terms
+  source_name: Trikker terms
+  comment: Bluebits BV in Mechelen makes the quoting and planning software. The policy covers its apps, services and websites.
+
+- name: Digitaal Vlaanderen
+  url: https://www.vlaanderen.be/digitaal-vlaanderen
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://datavindplaats.api.vlaanderen.be/.well-known/security.txt
+  source: https://datavindplaats.api.vlaanderen.be/.well-known/security.txt
+  source_name: Digitaal Vlaanderen contact file
+  comment: The Flemish digital agency gives ciso.digitaal@vlaanderen.be on its open data service. No file was found on the main vlaanderen.be site.
+
+- name: Beloplan
+  url: https://www.beloplan.be
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.beloplan.be/security
+  rewards: []
+  security_txt: https://beloplan.be/.well-known/security.txt
+  source: https://www.beloplan.be
+  source_name: Beloplan site footer, BE 1041.894.519
+  comment: The company confirms reports within one working day. It pays no rewards but can thank reporters by name. Reports go to security@beloplan.be.
+
+- name: Thomas More
+  url: https://thomasmore.be
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://security.thomasmore.be
+  rewards: []
+  security_txt: https://thomasmore.be/.well-known/security.txt
+  source: https://security.thomasmore.be
+  source_name: Thomas More disclosure page
+  comment: The university of applied sciences takes reports at security@thomasmore.be.
+
+- name: INUITS
+  url: https://inuits.eu
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://inuits.eu/.well-known/security.txt
+  source: https://inuits.eu
+  source_name: INUITS site footer
+  comment: The open source services company in Brasschaat gives security@inuits.eu.
+
+- name: ACEN
+  url: https://www.acen.eu
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.acen.eu/ACEN_vulnerability_disclosure_policy
+  rewards: []
+  security_txt: https://acen.eu/.well-known/security.txt
+  source: https://www.acen.eu/ACEN_vulnerability_disclosure_policy
+  source_name: ACEN policy
+  comment: The cybersecurity company in Kontich covers its own websites. The file gives soc@acen.eu.
+
+- name: Group S
+  url: https://www.groups.be
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.groups.be/en/responsible-disclosure-policy
+  rewards: []
+  security_txt: https://www.groups.be/.well-known/security.txt
+  source: https://www.groups.be/.well-known/security.txt
+  source_name: Group S contact file
+  comment: The payroll and HR services group gives cellulesecurity@groups.be. Its policy page blocks automated reading.
+
+- name: Verus One
+  url: https://verus-one.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://verus-one.com/.well-known/security.txt
+  source: https://verus-one.com/privacy
+  source_name: Verus One privacy statement, BE 1041.420.605
+  comment: The software company for restaurants in Holsbeek gives security@verus-one.com.
+
+- name: myID.be
+  url: https://myid.be
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://myid.be/.well-known/security.txt
+  source: https://myid.be/privacy
+  source_name: myID.be privacy statement, BE 0505.688.120
+  comment: The Belgian login service, based in Oostkamp, takes security reports through its own form.

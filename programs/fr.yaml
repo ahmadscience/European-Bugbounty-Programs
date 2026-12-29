@@ -1510,3 +1510,14 @@
   source: https://www.kreezalid.com/trust/responsible-disclosure
   source_name: Kreezalid disclosure page
   comment: The marketplace software company in Montmorency thanks reporters but pays no bounty.
+
+- name: HomeServe France
+  url: https://www.homeserve.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.homeserve.fr/.well-known/security.txt
+  source: https://www.homeserve.fr/mentions-legales
+  source_name: HomeServe legal notice
+  comment: The home repair company in Lyon gives vulnerability@homeserve.fr.
