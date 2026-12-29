@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Sweden: 12 bug bounties, 67 disclosure policies and 80 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Sweden: 13 bug bounties, 68 disclosure policies and 85 security contacts, each with a link to its source.
 
-**171 named entries** · 159 active · 8 uncertain · 4 paused
+**178 named entries** · 166 active · 8 uncertain · 4 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (15) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (71) · [Contact only](#contact-only) (84) · [Hall of Fame](#hall-of-fame) (10)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (16) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (72) · [Contact only](#contact-only) (89) · [Hall of Fame](#hall-of-fame) (11)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -14,7 +14,7 @@ Read the organization's current terms before testing. Neither this list nor a `s
 
 ## Public bug bounties
 
-Active programs with cash rewards · **12**
+Active programs with cash rewards · **13**
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
@@ -30,6 +30,7 @@ Active programs with cash rewards · **12**
 |[Securitas](https://www.securitas.com)|[Policy](https://www.securitas.com/sv/om-oss/ansvarsfull-redovisning/)|<span title="Money">💰</span>|Responsible disclosure program whose terms provide for possible rewards.|
 |[Spotify](https://www.spotify.com)|[HackerOne](https://hackerone.com/spotify)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|[Spotify](https://www.spotify.com/us/bounty/)|
 |[Telenor](https://www.telenor.com) - [Telenor Sweden](https://www.telenor.se)|[YesWeHack](https://yeswehack.com/programs/telenor-sweden-public-bug-bounty-program)<br>[security.txt](https://www.telenor.se/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Scope includes Telenor, Bredbandsbolaget, Vimla and Ownit.|
+|[Tillitis](https://www.tillitis.se)|[Policy](https://bugbounty.tillitis.se/bounty-program/)<br>[security.txt](https://www.tillitis.se/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|The Gothenburg maker of the TKey security token decides each reward itself. It pays for flaws that leak secrets from the device, not for flaws in its websites.<br>[Tillitis bug bounty site](https://bugbounty.tillitis.se)|
 |[Klarna](https://www.klarna.com) <span title="Paused">⏸️</span>|[HackerOne](https://hackerone.com/klarna)|<span title="Money">💰</span>|Reports are paused until 2027-01-11.|
 |[Soundtrack](https://www.soundtrack.io) <span title="Paused">⏸️</span>|[Intigriti](https://www.intigriti.com/programs/syb/soundtrackyourbrand/detail)<br>[security.txt](https://www.soundtrack.io/.well-known/security.txt)|<span title="Money">💰</span>|Rewards from 50 to 3,500 EUR. The contact file of the Stockholm music service, which expires on 2027-06-24, gives this program and security@soundtrack.io. Intigriti showed the program as suspended on 2026-12-27.|
 |[Voi](https://www.voi.com) - [Voi scooters](https://www.voi.com) <span title="Paused">⏸️</span>|[Intigriti](https://www.intigriti.com/programs/voi/voiscooters/detail)|<span title="Money">💰</span>|Covers the scooters, with rewards of up to 3,500 EUR. Intigriti showed the program as suspended on 2026-12-27.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/636700A5Q19VEFLZYA13)|
@@ -115,6 +116,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Xenit](https://xenit.se)|[Policy](https://xenit.se/vulnerability-disclosure-policy/)<br>[security.txt](https://xenit.se/.well-known/security.txt)|-|The Gothenburg IT services company pays no compensation. Reports go to security@xenit.se.|
 |[Xertified](https://xertified.se)|[Policy](https://xertified.se/foretag/sakerhet/)<br>[security.txt](https://xertified.se/.well-known/security.txt)|-|The security product company tells how to report a flaw. Reports go to security@xertified.com.|
 |[Yubico](https://www.yubico.com)|[Policy](https://www.yubico.com/support/issue-rating-system/)<br>[security.txt](https://www.yubico.com/.well-known/security.txt)|-|-|
+|[Ziklo Bank](https://www.ziklo.com)|[Policy](https://www.ziklo.com/om-oss/integritet-och-sakerhet/responsible-disclosure/)<br>[security.txt](https://www.ziklo.com/.well-known/security.txt)|-|The bank takes reports at responsible-disclosure@ziklo.com and does not accept demands for payment.|
 |[Ericsson](https://www.ericsson.com) - Enterprise IT <span title="Uncertain status">⚠️</span>|[Policy](https://www.ericsson.com/en/about-us/security/enterprise-it-vulnerability-disclosure-program)|-|Enterprise IT program. Found via search on ericsson.com; the page blocked automated access in December 2026.|
 |[Ericsson](https://www.ericsson.com) - Product security <span title="Uncertain status">⚠️</span>|[Policy](https://www.ericsson.com/en/about-us/security/ericsson-product-security-and-vulnerability-disclosure-policy)|<span title="Hall of Fame">🏆</span> ?|Product PSIRT policy. Found via search on ericsson.com; the page blocked automated access in December 2026.<br>[Ericsson acknowledgements](https://www.ericsson.com/en/about-us/security/vulnerability-reporting-form/acknowledgements)|
 |[Hemnet](https://www.hemnet.se) <span title="Uncertain status">⚠️</span>|[Policy](https://www.hemnet.se/responsible-disclosure)<br>[security.txt](https://www.hemnet.se/.well-known/security.txt)|-|Policy linked from a current security.txt, but the page blocked automated access in December 2026.|
@@ -146,6 +148,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[eData Solutions](https://edata.se)|[security.txt](https://edata.se/.well-known/security.txt)|The HR, security and compliance company gives security@edata.se.<br>[eData website](https://edata.se)|
 |[Edith Care](https://edithcare.se)|[security.txt](https://www.edithcare.se/.well-known/security.txt)|The Stockholm care software company gives security@edithcare.se.<br>[Edith Care site footer](https://edithcare.se)|
 |[Evoma](https://evoma.se)|[security.txt](https://evoma.se/.well-known/security.txt)|The company in Skövde gives security@evoma.se.<br>[Evoma website](https://evoma.se)|
+|[Excedo](https://www.excedo.se)|[security.txt](https://www.excedo.se/.well-known/security.txt)|The network and security company gives soc@excedo.se. Its security page needs a browser to read.|
 |[Expisoft](https://www.expisoft.se)|[security.txt](https://expisoft.se/.well-known/security.txt)|The issuer of organization certificates gives security@expisoft.se.|
 |[Finansinspektionen](https://www.fi.se)|[security.txt](https://fi.se/.well-known/security.txt)|-|
 |[Forex](https://www.forex.se)|[security.txt](https://www.forex.se/.well-known/security.txt)|The contact file of the currency exchange in Stockholm gives it.security@forex.se and expires on 2026-12-31.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/894500BGXZUABOZAT148)|
@@ -163,9 +166,11 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Karlshamn](https://www.karlshamn.se)|[security.txt](https://www.karlshamn.se/.well-known/security.txt)|The municipality gives security@karlshamn.se.|
 |[Karlskrona](https://www.karlskrona.se)|[security.txt](https://karlskrona.se/.well-known/security.txt)|The municipality gives csirt@karlskrona.se.|
 |[Kepler Cloud](https://keplercloud.se)|[security.txt](https://keplercloud.se/.well-known/security.txt)|Kepler Technologies AB runs the service. The file gives security@keplercloud.se.<br>[Kepler Cloud privacy policy, org. no. 556858-3131](https://keplercloud.se/integritetspolicy/)|
+|[Konferensanläggningar](https://konferensanlaggningar.se)|[security.txt](https://konferensanlaggningar.se/.well-known/security.txt)|Kontur Konferens AB runs the venue booking service. The file gives security@konferensanlaggningar.se.<br>[Site footer, org. no. 556442-0197](https://konferensanlaggningar.se)|
 |[Kronofogden](https://www.kronofogden.se)|[security.txt](https://kronofogden.se/.well-known/security.txt)|-|
 |[KTH Royal Institute of Technology](https://www.kth.se)|[security.txt](https://www.kth.se/.well-known/security.txt)|-|
 |[Lantmäteriet](https://www.lantmateriet.se)|[security.txt](https://www.lantmateriet.se/.well-known/security.txt)|Reports via a vulnerability form.|
+|[Ledarna](https://www.ledarna.se)|[security.txt](https://www.ledarna.se/security.txt)|The Swedish union for managers gives security@ledarna.se.<br>[Ledarna website](https://www.ledarna.se)|
 |[Legora](https://legora.com)|[security.txt](https://legora.com/.well-known/security.txt)|-|
 |[Lund University](https://www.lu.se)|[security.txt](https://www.lu.se/.well-known/security.txt)|-|
 |[Marginalen Bank](https://www.marginalen.se)|[security.txt](https://www.marginalen.se/.well-known/security.txt)|The policy page linked from security.txt redirects to the home page.|
@@ -206,6 +211,8 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[TRATON](https://traton.com) - [Scania](https://www.scania.com)|[security.txt](https://www.scania.com/.well-known/security.txt)|Contact is the Scania PSIRT page.|
 |[Truecaller](https://www.truecaller.com)|[security.txt](https://www.truecaller.com/.well-known/security.txt)|security.txt has no Expires field.|
 |[Umeå University](https://www.umu.se)|[security.txt](https://www.umu.se/.well-known/security.txt)|-|
+|[Webbhuset](https://webbhuset.se)|[security.txt](https://webbhuset.se/.well-known/security.txt)|The e-commerce agency gives infosec@webbhuset.se.<br>[Webbhuset website](https://webbhuset.se)|
+|[Whitespace](https://www.whitespace.se)|[security.txt](https://whitespace.se/security.txt)|The web agency gives security@whitespace.se.<br>[Whitespace website](https://www.whitespace.se)|
 |[Ellevio](https://www.ellevio.se) <span title="Uncertain status">⚠️</span>|-|security.txt expired in August 2026.<br>[Expired security.txt](https://www.ellevio.se/.well-known/security.txt)|
 |[Mentimeter](https://www.mentimeter.com) <span title="Uncertain status">⚠️</span>|-|security.txt expired in October 2026.<br>[Expired security.txt](https://www.mentimeter.com/.well-known/security.txt)|
 |[Prisjakt](https://www.prisjakt.nu) <span title="Uncertain status">⚠️</span>|[security.txt](https://www.prisjakt.nu/.well-known/security.txt)|security.txt expired in December 2025.|
@@ -224,6 +231,7 @@ These programs may credit researchers publicly. Terms vary.
 - [Polestar](https://www.polestar.com/global/vulnerability-disclosure/)
 - [Spotify](https://hackerone.com/spotify)
 - [Telenor / Telenor Sweden](https://yeswehack.com/programs/telenor-sweden-public-bug-bounty-program)
+- [Tillitis](https://bugbounty.tillitis.se/bounty-program/)
 - [TV4](https://responsible-disclosure.tv4.se/01-policy.html)
 
 Generated from [`programs/se.yaml`](../programs/se.yaml). Do not edit this page by hand.

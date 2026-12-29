@@ -3046,3 +3046,48 @@
   source: https://www.misterspex.de/.well-known/security.txt
   source_name: Mister Spex contact file
   comment: The eyewear retailer gives security@misterspex.de.
+
+- name: WIRmachenDRUCK
+  url: https://www.wir-machen-druck.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.wir-machen-druck.de/.well-known/security.txt
+  source: https://www.wir-machen-druck.de/.well-known/security.txt
+  source_name: WIRmachenDRUCK contact file
+  comment: The online printer gives bugbounty@wir-machen-druck.de. Despite the address name, no bounty terms were found.
+
+- name: ANWR Group
+  url: https://www.anwr-group.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://anwr-group.com/.well-known/security.txt
+  source: https://anwr-group.com/.well-known/security.txt
+  source_name: ANWR Group contact file
+  comment: The retail cooperative group gives the mailbox of its information security officer, isb@anwr-group.com.
+
+- name: Vogel Communications Group
+  url: https://www.vogel.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.vogel.de/.well-known/security.txt
+  source: https://www.vogel.de/.well-known/security.txt
+  source_name: Vogel contact file
+  comment: The trade publisher gives security@vogel.de.
+
+- name: Riverty
+  url: https://riverty.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://riverty.com/security-policy/
+  rewards: []
+  security_txt: https://www.riverty.com/.well-known/security.txt
+  source: https://riverty.com/en/imprint/
+  source_name: Riverty imprint
+  comment: Riverty Group GmbH in Baden-Baden runs the payment service. Reports go to vuln-disclosure@riverty.com.

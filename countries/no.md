@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Norway: 20 bug bounties, 79 disclosure policies and 81 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Norway: 20 bug bounties, 81 disclosure policies and 85 security contacts, each with a link to its source.
 
-**199 named entries** · 180 active · 16 uncertain · 3 paused
+**205 named entries** · 186 active · 16 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (10) · [Private bug bounties](#private-bug-bounties) (13) · [Disclosure policies](#disclosure-policies) (90) · [Contact only](#contact-only) (86) · [Hall of Fame](#hall-of-fame) (24)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (10) · [Private bug bounties](#private-bug-bounties) (13) · [Disclosure policies](#disclosure-policies) (92) · [Contact only](#contact-only) (90) · [Hall of Fame](#hall-of-fame) (24)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -81,6 +81,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Helse Sør-Øst](https://helse-sorost.no)|[security.txt](https://helse-sorost.no/.well-known/security.txt)|-|Same policy as Sykehuspartner.<br>[Sykehuspartner HF](https://www.sykehuspartner.no/4a7d73/siteassets/documents/sikkerhet/sikkerhet---regionale-bruksvilkar/en-38-responsible-disclosure-policy.pdf)|
 |[HISP Centre at the University of Oslo](https://dhis2.org) - [DHIS2](https://dhis2.org)|[Policy](https://dhis2.org/security/vulnerability-policy/)|<span title="Hall of Fame">🏆</span>|Reports about the DHIS2 health data platform go to security@dhis2.org. It pays no money and lists reporters in a hall of fame.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/DHIS2)|
 |[Horde](https://horde.no)|[Policy](https://horde.no/responsible-disclosure/)<br>[security.txt](https://horde.no/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
+|[Ibexa](https://ibexa.ai)|[Policy](https://ibexa.ai/en/legal-pages/security)<br>[security.txt](https://ibexa.ai/.well-known/security.txt)|-|The software company with headquarters in Oslo asks for time to fix a flaw before it is made public. Reports go to security@ibexa.co.<br>[Ibexa contact page](https://ibexa.ai/en/about-ibexa/contact-us)|
 |[Insono](https://www.insono.no)|[Policy](https://www.insono.no/disclosure-policy.txt)<br>[security.txt](https://insono.no/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The company in Mandal credits the first reporter of a flaw on its acknowledgments page.<br>[Insono site footer, org. no. 930 944 742](https://www.insono.no)|
 |[itslearning](https://itslearning.com)|[Policy](https://itslearning.com/privacy-commitment)<br>[security.txt](https://itslearning.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The school platform is based in Bergen.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/5493002ONR2ZOD2IRI53)|
 |[ITX](https://itx.no)|[Policy](https://itx.no/vulnerability-disclosure-policy/)<br>[security.txt](https://itxuc.com/.well-known/security.txt)|-|ITX Norge AS confirms reports within 2 business days. Reports go to security@itxuc.com.|
@@ -94,6 +95,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Kravklar](https://kravklar.no)|[Policy](https://kravklar.no/security)<br>[security.txt](https://kravklar.no/.well-known/security.txt)|-|See the vulnerability reporting section.|
 |[Kristiania University of Applied Sciences](https://www.kristiania.no)|[Policy](https://www.kristiania.no/responsible-disclosure-policy/)|-|The Oslo institution recognizes the first reporter of a flaw that leads to a fix. The date in its contact file has passed.|
 |[Kveck](https://kveck.no)|[Policy](https://kveck.no/en/security)|-|The company can credit reporters by name. Reports go to hei@kveck.no.<br>[Kveck site footer, org. no. 937 484 771](https://kveck.no)|
+|[Luca Labs](https://www.lucaregnskap.no)|[Policy](https://www.lucaregnskap.no/juridisk/sarbarheter)<br>[security.txt](https://www.lucalabs.com/.well-known/security.txt)|-|Luca Labs AS makes the Luca accounting software. It takes reports at support@lucalabs.com.|
 |[Mill International](https://millnorway.no)|[Policy](https://millnorway.no/cvd-policy)<br>[security.txt](https://millnorway.no/.well-known/security.txt)|-|The maker of connected heaters covers its devices, apps and cloud. Mill confirms reports within 48 hours. Reports go to security@millnorway.com.|
 |[NBIM](https://www.nbim.no)|[Policy](https://www.nbim.no/en/responsible-disclosure-policy/)|<span title="Hall of Fame">🏆</span>|Manages the Government Pension Fund Global, known as the Oil Fund.|
 |[Neat](https://neat.no)|[Policy](https://support.neat.no/article/security-vulnerability-reporting-policy-at-neat/)<br>[security.txt](https://neat.no/.well-known/security.txt)|-|No monetary rewards. The Norwegian maker of video meeting devices takes reports at security@neat.no.<br>[Neat contact page](https://neat.no/contact)|
@@ -169,6 +171,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Buypass](https://www.buypass.no)|[security.txt](https://www.buypass.no/security.txt)|The company behind Buypass ID gives it-security@buypass.no.<br>[Buypass website](https://www.buypass.no)|
 |[Calmocean](https://calmocean.no)|[security.txt](https://calmocean.no/.well-known/security.txt)|The maritime company gives security@calmocean.no.<br>[Calmocean privacy policy, org. no. 929 932 951](https://calmocean.no/privacy/)|
 |[Databank](https://databank.no)|[security.txt](https://databank.no/.well-known/security.txt)|NAND Technologies AS in Skodje runs the cloud service. The file gives security@databank.no.<br>[Databank site footer, org. no. 930 905 658](https://databank.no)|
+|[Devos Mail](https://devosmail.no)|[security.txt](https://devoskontor.no/.well-known/security.txt)|Devos AS in Bodø runs the e-mail service. The file gives sikkerhet@devosmail.no.<br>[Devos Mail privacy statement, org. no. 927 807 149](https://devosmail.no/personvern)|
 |[Diett.no](https://www.diett.no)|[security.txt](https://diett.no/.well-known/security.txt)|Dietika AS runs the diet service. The file gives security@diett.no.<br>[Diett.no site footer, org. no. 997 110 420](https://diett.no)|
 |[Direktoratet for medisinske produkter](https://www.dmp.no)|[security.txt](https://www.dmp.no/.well-known/security.txt)|The Norwegian Medical Products Agency gives informasjonssikkerhet@dmp.no.|
 |[DNB](https://www.dnb.no)|[security.txt](https://www.dnb.no/.well-known/security.txt)|Norway's largest bank names its incident response team at irt@dnb.no. Sbanken uses the same contact.<br>[DNB about page](https://www.dnb.no/en/about-us)|
@@ -191,6 +194,8 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Happygolucky](https://happygolucky.no)|[security.txt](https://happygolucky.no/.well-known/security.txt)|The software company gives security@happygolucky.no.<br>[Happygolucky site footer, org. no. 938 924 678](https://happygolucky.no)|
 |[HDO](https://www.hdo.no)|[security.txt](https://hdo.no/.well-known/security.txt)|HDO HF runs the health service's part of the emergency network and gives security@hdo.no.<br>[HDO website](https://www.hdo.no)|
 |[Hove West](https://hovewest.no)|[security.txt](https://hovewest.no/.well-known/security.txt)|The event equipment company in Stavanger gives websecurity@hovewest.no.<br>[Hove West site footer, org. no. 977 461 553](https://hovewest.no)|
+|[Infohub](https://infohub.no)|[security.txt](https://infohub.no/.well-known/security.txt)|The internal communication software company gives sikkerhet@infohub.no.<br>[Infohub privacy statement, org. no. 998 885 124](https://infohub.no/personvern)|
+|[Institute of Marine Research](https://www.hi.no)|[security.txt](https://www.hi.no/.well-known/security.txt)|The national research institute gives its IT duty mailbox, itvakt@hi.no.|
 |[KLVR](https://klvr.no)|[security.txt](https://klvr.no/.well-known/security.txt)|Klvr AS asks researchers to write to security@klvr.no before publishing.|
 |[Kommunalbanken](https://www.kbn.com)|[security.txt](https://www.kbn.com/.well-known/security.txt)|The state-owned lender to municipalities gives irt@kbn.com for vulnerability reports.|
 |[Kommunion](https://kommunion.no)|[security.txt](https://kommunion.no/.well-known/security.txt)|The contact file of the software company in Askim gives security@kommunion.no.<br>[Kommunion website](https://kommunion.no/)|
@@ -215,6 +220,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Offcenit](https://offcenit.no)|[security.txt](https://offcenit.no/.well-known/security.txt)|The cloud and development company gives security@offcenit.no.<br>[Offcenit site footer, org. no. 918 988 785](https://offcenit.no)|
 |[Olav Thon Gruppen](https://thon.no)|[security.txt](https://www.thonhotels.com/.well-known/security.txt)|The property and hotel group gives vulnerability@thon.no in the file of Thon Hotels. It asks to be contacted before tests that could cause an outage.|
 |[PowerOffice](https://www.poweroffice.no)|[security.txt](https://poweroffice.no/.well-known/security.txt)|The accounting software company gives security@poweroffice.no.|
+|[Ruter](https://ruter.no)|[security.txt](https://ruter.no/.well-known/security.txt)|The public transport company for Oslo and Akershus gives informasjonssikkerhet@ruter.no.|
 |[Sbanken](https://www.sbanken.no)|[security.txt](https://sbanken.no/.well-known/security.txt)|Part of DNB, contact irt@dnb.no.|
 |[Secure Practice](https://securepractice.co)|[Contact](https://securepractice.co/support)<br>[security.txt](https://securepractice.co/.well-known/security.txt)|The support page gives security@securepractice.co for possible vulnerabilities. The security training company is registered in Norway.|
 |[Sikt](https://sikt.no)|[security.txt](https://www.sikt.no/.well-known/security.txt)|Norway's shared services agency for education and research gives irt@sikt.no. The policy page linked in the file blocked our automated check.|

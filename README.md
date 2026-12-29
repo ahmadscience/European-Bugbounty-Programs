@@ -31,7 +31,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**3851 named entries** in 55 countries · 3687 active · 411 bug bounties · 1612 disclosure policies · 1664 contact only · Last updated 2026-12-29
+**3907 named entries** in 55 countries · 3743 active · 413 bug bounties · 1623 disclosure policies · 1707 contact only · Last updated 2026-12-29
 
 ## Countries
 
@@ -57,7 +57,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇫🇮 [Finland](countries/fi.md) | 10 | 58 | 78 | 146 |
 | 🇫🇷 [France](countries/fr.md) | 33 | 64 | 50 | 147 |
 | 🇬🇪 [Georgia](countries/ge.md) | - | 9 | 6 | 15 |
-| 🇩🇪 [Germany](countries/de.md) | 39 | 117 | 117 | 273 |
+| 🇩🇪 [Germany](countries/de.md) | 39 | 118 | 120 | 277 |
 | 🇬🇮 [Gibraltar](countries/gi.md) | - | 4 | 9 | 13 |
 | 🇬🇷 [Greece](countries/gr.md) | 1 | 12 | 11 | 24 |
 | 🇬🇬 [Guernsey](countries/gg.md) | - | 5 | 2 | 7 |
@@ -77,9 +77,9 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇲🇩 [Moldova](countries/md.md) | - | 9 | 19 | 28 |
 | 🇲🇨 [Monaco](countries/mc.md) | - | - | 2 | 2 |
 | 🇲🇪 [Montenegro](countries/me.md) | - | 1 | 7 | 8 |
-| 🇳🇱 [Netherlands](countries/nl.md) | 30 | 153 | 53 | 236 |
+| 🇳🇱 [Netherlands](countries/nl.md) | 30 | 153 | 54 | 237 |
 | 🇲🇰 [North Macedonia](countries/mk.md) | - | 3 | 13 | 16 |
-| 🇳🇴 [Norway](countries/no.md) | 20 | 79 | 81 | 180 |
+| 🇳🇴 [Norway](countries/no.md) | 20 | 81 | 85 | 186 |
 | 🇵🇱 [Poland](countries/pl.md) | 16 | 33 | 76 | 125 |
 | 🇵🇹 [Portugal](countries/pt.md) | 1 | 16 | 35 | 52 |
 | 🇷🇴 [Romania](countries/ro.md) | 3 | 46 | 61 | 110 |
@@ -89,19 +89,19 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇸🇰 [Slovakia](countries/sk.md) | 4 | 31 | 28 | 63 |
 | 🇸🇮 [Slovenia](countries/si.md) | - | 8 | 53 | 61 |
 | 🇪🇸 [Spain](countries/es.md) | 6 | 39 | 18 | 63 |
-| 🇸🇪 [Sweden](countries/se.md) | 12 | 67 | 80 | 159 |
-| 🇨🇭 [Switzerland](countries/ch.md) | 38 | 132 | 134 | 304 |
+| 🇸🇪 [Sweden](countries/se.md) | 13 | 68 | 85 | 166 |
+| 🇨🇭 [Switzerland](countries/ch.md) | 39 | 139 | 164 | 342 |
 | 🇹🇷 [Türkiye](countries/tr.md) | 1 | 34 | 22 | 57 |
 | 🇺🇦 [Ukraine](countries/ua.md) | 5 | 9 | 33 | 47 |
 | 🇬🇧 [United Kingdom](countries/gb.md) | 50 | 92 | 45 | 187 |
 | 🇻🇦 Vatican City | - | - | - | - |
 | 🇪🇺 [European Union institutions](countries/eu.md) | - | 4 | - | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 4 | 14 |
-| **Total** | **411** | **1612** | **1664** | **3687** |
+| **Total** | **413** | **1623** | **1707** | **3743** |
 
 ## Public bug bounties with cash rewards
 
-357 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
+359 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -378,6 +378,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[savignano software solutions](https://www.savignano.net)|🇩🇪 [Germany](countries/de.md)|[Bugcrowd](https://bugcrowd.com/engagements/savignano)|<span title="Money">💰</span>|Atlassian Marketplace app vendor in Ludwigsburg. Rewards of up to 1,500 USD on the roster.<br>[Atlassian Marketplace vendor address](https://marketplace.atlassian.com/vendors/1215056)|
 |[SBB](https://www.sbb.ch)|🇨🇭 [Switzerland](countries/ch.md)|[Intigriti](https://www.intigriti.com/programs/sbb/sbbglobal/detail)<br>[security.txt](https://www.sbb.ch/.well-known/security.txt)|<span title="Money">💰</span>|-|
 |[Sberbank](https://sber.ru)|🇷🇺 [Russia](countries/ru.md)|[BI.ZONE Bug Bounty](https://bugbounty.bi.zone/companies/sberbank-online/main)|<span title="Money">💰</span>|The public SberBank Online programme pays up to RUB 500,000. The group page lists nine public programmes for PAO Sberbank in Moscow.<br>[Sber group programme list](https://bugbounty.bi.zone/companies/sberbank/group)|
+|[scip](https://www.scip.ch)|🇨🇭 [Switzerland](countries/ch.md)|[Policy](https://www.scip.ch/?bugbounty)<br>[security.txt](https://scip.ch/.well-known/security.txt)|<span title="Money">💰</span> <span title="Swag">👕</span> <span title="Hall of Fame">🏆</span>|The Zurich security company may pay money for highly critical flaws. Other rewards are a 12-month VulDB account, books and a place in its hall of fame.|
 |[SecureFlag](https://www.secureflag.com/index.html)|🇬🇧 [United Kingdom](countries/gb.md)|[Bugcrowd](https://bugcrowd.com/engagements/secureflag-mbb-market)|<span title="Money">💰</span>|Atlassian Marketplace app vendor in London. Rewards of up to 1,500 USD on the roster.<br>[Atlassian Marketplace vendor address](https://marketplace.atlassian.com/vendors/1220664)|
 |[Securitas](https://www.securitas.com)|🇸🇪 [Sweden](countries/se.md)|[Policy](https://www.securitas.com/sv/om-oss/ansvarsfull-redovisning/)|<span title="Money">💰</span>|Responsible disclosure program whose terms provide for possible rewards.|
 |[SelSup](https://selsup.ru)|🇷🇺 [Russia](countries/ru.md)|[Policy](https://selsup.ru/bug-bounty/)|<span title="Money">💰</span>|The published policy describes monetary rewards, and the company lists a Moscow registered address.|
@@ -417,6 +418,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[THG](https://www.thg.com)|🇬🇧 [United Kingdom](countries/gb.md)|[Bugcrowd](https://bugcrowd.com/engagements/hutgroup-public)|<span title="Money">💰</span>|Covers brands such as Lookfantastic, Cult Beauty and Myprotein.|
 |[Threema](https://threema.com)|🇨🇭 [Switzerland](countries/ch.md)|[Policy](https://app.gobugfree.com/public/engagements/threema-org/threema)<br>[security.txt](https://threema.com/.well-known/security.txt)|<span title="Money">💰</span>|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[Thurgauer Kantonalbank](https://www.tkb.ch)|🇨🇭 [Switzerland](countries/ch.md)|[Policy](https://app.gobugfree.com/public/engagements/thurgauer-kantonalbank/thurgauer-kantonalbank)<br>[security.txt](https://www.tkb.ch/.well-known/security.txt)|<span title="Money">💰</span>|Hosted on GObugfree, a Swiss bug bounty platform.|
+|[Tillitis](https://www.tillitis.se)|🇸🇪 [Sweden](countries/se.md)|[Policy](https://bugbounty.tillitis.se/bounty-program/)<br>[security.txt](https://www.tillitis.se/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|The Gothenburg maker of the TKey security token decides each reward itself. It pays for flaws that leak secrets from the device, not for flaws in its websites.<br>[Tillitis bug bounty site](https://bugbounty.tillitis.se)|
 |[TIMEWEB](https://timeweb.com)|🇷🇺 [Russia](countries/ru.md)|[BI.ZONE Bug Bounty](https://bugbounty.bi.zone/companies/timeweb/main)|<span title="Money">💰</span>|The public programme pays up to RUB 500,000. The contacts place AO Timeweb in Saint Petersburg. A Standoff 365 listing also exists.<br>[TIMEWEB contacts](https://timeweb.com/ru/contacts)|
 |[Tiquo](https://www.tiquo.co)|🇬🇧 [United Kingdom](countries/gb.md)|[Policy](https://www.tiquo.co/fi/bug-bounty)|<span title="Money">💰</span>|The programme sets rewards case by case and pays within 30 days of rating a report. Tiquo Ltd runs the venue management software from London.<br>[Tiquo privacy policy](https://www.tiquo.co/fi/legals/privacy-policy)|
 |[toom Baumarkt](https://toom.de)|🇩🇪 [Germany](countries/de.md)|[YesWeHack](https://yeswehack.com/programs/toom-baumarkt-gmbh-bug-bounty-program)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|The programme pays EUR 50 to EUR 3,000 by severity and covers toom.de and api.toom.de.|

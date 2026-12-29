@@ -2122,3 +2122,71 @@
   source: https://www.kristiania.no/responsible-disclosure-policy/
   source_name: Kristiania policy
   comment: The Oslo institution recognizes the first reporter of a flaw that leads to a fix. The date in its contact file has passed.
+
+- name: Ruter
+  url: https://ruter.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ruter.no/.well-known/security.txt
+  source: https://ruter.no/.well-known/security.txt
+  source_name: Ruter contact file
+  comment: The public transport company for Oslo and Akershus gives informasjonssikkerhet@ruter.no.
+
+- name: Luca Labs
+  url: https://www.lucaregnskap.no
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.lucaregnskap.no/juridisk/sarbarheter
+  rewards: []
+  security_txt: https://www.lucalabs.com/.well-known/security.txt
+  source: https://www.lucaregnskap.no/juridisk/sarbarheter
+  source_name: Luca reporting page
+  comment: Luca Labs AS makes the Luca accounting software. It takes reports at support@lucalabs.com.
+
+- name: Institute of Marine Research
+  url: https://www.hi.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.hi.no/.well-known/security.txt
+  source: https://www.hi.no/.well-known/security.txt
+  source_name: Institute of Marine Research contact file
+  comment: The national research institute gives its IT duty mailbox, itvakt@hi.no.
+
+- name: Ibexa
+  url: https://ibexa.ai
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://ibexa.ai/en/legal-pages/security
+  rewards: []
+  security_txt: https://ibexa.ai/.well-known/security.txt
+  source: https://ibexa.ai/en/about-ibexa/contact-us
+  source_name: Ibexa contact page
+  comment: The software company with headquarters in Oslo asks for time to fix a flaw before it is made public. Reports go to security@ibexa.co.
+
+- name: Devos Mail
+  url: https://devosmail.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://devoskontor.no/.well-known/security.txt
+  source: https://devosmail.no/personvern
+  source_name: Devos Mail privacy statement, org. no. 927 807 149
+  comment: Devos AS in Bodø runs the e-mail service. The file gives sikkerhet@devosmail.no.
+
+- name: Infohub
+  url: https://infohub.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://infohub.no/.well-known/security.txt
+  source: https://infohub.no/personvern
+  source_name: Infohub privacy statement, org. no. 998 885 124
+  comment: The internal communication software company gives sikkerhet@infohub.no.

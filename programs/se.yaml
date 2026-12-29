@@ -1796,3 +1796,82 @@
   source: https://techquity.se/responsible-disclosure-policy/
   source_name: Techquity policy
   comment: The fund software company takes reports at security@techquity.se.
+
+- name: Tillitis
+  url: https://www.tillitis.se
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.tillitis.se/bounty-program/
+  rewards: [money,hall-of-fame]
+  security_txt: https://www.tillitis.se/.well-known/security.txt
+  source: https://bugbounty.tillitis.se
+  source_name: Tillitis bug bounty site
+  comment: The Gothenburg maker of the TKey security token decides each reward itself. It pays for flaws that leak secrets from the device, not for flaws in its websites.
+
+- name: Excedo
+  url: https://www.excedo.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.excedo.se/.well-known/security.txt
+  source: https://www.excedo.se/.well-known/security.txt
+  source_name: Excedo contact file
+  comment: The network and security company gives soc@excedo.se. Its security page needs a browser to read.
+
+- name: Konferensanläggningar
+  url: https://konferensanlaggningar.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://konferensanlaggningar.se/.well-known/security.txt
+  source: https://konferensanlaggningar.se
+  source_name: Site footer, org. no. 556442-0197
+  comment: Kontur Konferens AB runs the venue booking service. The file gives security@konferensanlaggningar.se.
+
+- name: Ledarna
+  url: https://www.ledarna.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.ledarna.se/security.txt
+  source: https://www.ledarna.se
+  source_name: Ledarna website
+  comment: The Swedish union for managers gives security@ledarna.se.
+
+- name: Ziklo Bank
+  url: https://www.ziklo.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.ziklo.com/om-oss/integritet-och-sakerhet/responsible-disclosure/
+  rewards: []
+  security_txt: https://www.ziklo.com/.well-known/security.txt
+  source: https://www.ziklo.com/om-oss/integritet-och-sakerhet/responsible-disclosure/
+  source_name: Ziklo Bank disclosure page
+  comment: The bank takes reports at responsible-disclosure@ziklo.com and does not accept demands for payment.
+
+- name: Whitespace
+  url: https://www.whitespace.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://whitespace.se/security.txt
+  source: https://www.whitespace.se
+  source_name: Whitespace website
+  comment: The web agency gives security@whitespace.se.
+
+- name: Webbhuset
+  url: https://webbhuset.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://webbhuset.se/.well-known/security.txt
+  source: https://webbhuset.se
+  source_name: Webbhuset website
+  comment: The e-commerce agency gives infosec@webbhuset.se.

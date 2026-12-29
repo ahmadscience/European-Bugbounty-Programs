@@ -3345,3 +3345,429 @@
   source: https://www.victorinox.com/.well-known/security.txt
   source_name: Victorinox contact file
   comment: The maker of the Swiss Army knife gives security.it.hq@victorinox.com.
+
+- name: Agenticsis
+  url: https://agenticsis.ch
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://agenticsis.ch/security-policy/
+  rewards: []
+  security_txt: https://agenticsis.ch/.well-known/security.txt
+  source: https://agenticsis.ch
+  source_name: Agenticsis website
+  comment: The AI consultancy in Zurich takes reports at info@agenticsis.ch with Security in the subject.
+
+- name: Arendi
+  url: https://www.arendi.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://files.arendi.ch/.well-known/security.txt
+  source: https://files.arendi.ch/.well-known/security.txt
+  source_name: Arendi contact file
+  comment: The electronics and software engineering company gives security@arendi.ch.
+
+- name: Dinotronic
+  url: https://www.dinotronic.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://dinotronic.ch/.well-known/security.txt
+  source: https://www.dinotronic.ch
+  source_name: Dinotronic website
+  comment: The Zurich IT services company gives security@dinotronic.ch.
+
+- name: FINMA
+  url: https://www.finma.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.finma.ch/.well-known/security.txt
+  source: https://www.finma.ch/.well-known/security.txt
+  source_name: FINMA contact file
+  comment: The Swiss Financial Market Supervisory Authority asks for vulnerability reports at security@finma.ch.
+
+- name: Kantonsspital Baselland
+  url: https://www.ksbl.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.ksbl.ch/.well-known/security.txt
+  source: https://www.ksbl.ch
+  source_name: Kantonsspital Baselland website
+  comment: The hospital gives ksbl.it-security@ksbl.ch.
+
+- name: MolTrust
+  url: https://moltrust.ch
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://moltrust.ch/security/
+  rewards: []
+  security_txt: https://moltrust.ch/.well-known/security.txt
+  source: https://moltrust.ch/security/
+  source_name: MolTrust security page
+  comment: CryptoKRI GmbH in Zurich runs the service. Reports go to hello@moltrust.ch.
+
+- name: onway
+  url: https://www.onway.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://onway.ch/.well-known/security.txt
+  source: https://www.onway.ch
+  source_name: onway website
+  comment: The Wi-Fi and network company gives security@onway.ch.
+
+- name: Open Interactive
+  url: https://openinteractive.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://openinteractive.ch/.well-known/security.txt
+  source: https://openinteractive.ch/impressum
+  source_name: Open Interactive imprint
+  comment: The Basel software company gives security@openinteractive.ch.
+
+- name: QoQa
+  url: https://www.qoqa.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.qoqa.ch/.well-known/security.txt
+  source: https://www.qoqa.ch
+  source_name: QoQa website
+  comment: The online shop gives security@qoqa.ch.
+
+- name: Verkehrsbetriebe Biel
+  url: https://www.vb-tpb.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://vb-tpb.ch/.well-known/security.txt
+  source: https://www.vb-tpb.ch
+  source_name: Verkehrsbetriebe Biel website
+  comment: The public transport company gives security@vb-tpb.ch.
+
+- name: scip
+  url: https://www.scip.ch
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.scip.ch/?bugbounty
+  rewards: [money,swag,hall-of-fame]
+  security_txt: https://scip.ch/.well-known/security.txt
+  source: https://www.scip.ch/?bugbounty
+  source_name: scip bug bounty page
+  comment: The Zurich security company may pay money for highly critical flaws. Other rewards are a 12-month VulDB account, books and a place in its hall of fame.
+
+- name: Cubera
+  url: https://www.cubera.ch
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.cubera.ch/security/
+  rewards: []
+  security_txt: https://www.cubera.ch/.well-known/security.txt
+  source: https://www.cubera.ch/security/
+  source_name: Cubera policy
+  comment: Cubera Solutions AG covers its products and services. Reports go to security@cubera.ch.
+
+- name: Inteligio
+  url: https://www.inteligio.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://inteligio.com/.well-known/security.txt
+  source: https://www.inteligio.com
+  source_name: Inteligio site footer
+  comment: Inteligio Technologies Sàrl in Prangins gives security@inteligio.com.
+
+- name: ITRIS
+  url: https://one.itris.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://itris.ch/.well-known/security.txt
+  source: https://one.itris.ch/.well-known/itris-csirt.txt
+  source_name: ITRIS incident response team description
+  comment: ITRIS One AG runs an incident response team. Reports go to csirt@itris.ch.
+
+- name: Mixel
+  url: https://www.mixel.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.mixel.ch/.well-known/security.txt
+  source: https://www.mixel.ch/de/legal/privacy/
+  source_name: Mixel privacy statement
+  comment: Mixel IT and Corporate Services GmbH gives security@mixel.ch.
+
+- name: Swiss Securitas Group
+  url: https://www.securitas.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.securitas.ch/.well-known/security.txt
+  source: https://www.securitas.ch/.well-known/security.txt
+  source_name: Securitas contact file
+  comment: The Swiss guarding company has separate addresses for its own systems, csirt@securitas.ch, and for its products, psirt@securitas.ch. It is not the Swedish Securitas.
+
+- name: St.Galler Kantonalbank
+  url: https://www.sgkb.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.sgkb.ch/.well-known/security.txt
+  source: https://www.sgkb.ch
+  source_name: St.Galler Kantonalbank website
+  comment: The cantonal bank gives bugs@sgkb.ch.
+
+- name: Schaffhauser Kantonalbank
+  url: https://www.shkb.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.shkb.ch/.well-known/security.txt
+  source: https://www.shkb.ch
+  source_name: Schaffhauser Kantonalbank website
+  comment: The cantonal bank gives security@shkb.ch.
+
+- name: Sontex
+  url: https://sontex.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://sontex.com/coordinated-vulnerability-disclosure/
+  rewards: []
+  security_txt: https://sontex.com/.well-known/security.txt
+  source: https://sontex.com/coordinated-vulnerability-disclosure/
+  source_name: Sontex policy
+  comment: The maker of heat and water meters covers its group and products. Reports go to security@sontex.ch.
+
+- name: Tremegisto Consulting
+  url: https://tremegisto.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://security.tremegisto.ch/.well-known/security.txt
+  source: https://tremegisto.ch
+  source_name: Tremegisto website
+  comment: The IT consultancy gives security@tremegisto.ch.
+
+- name: Coop
+  url: https://www.coop.ch
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.coop.ch
+  rewards: []
+  security_txt: https://www.interdiscount.ch/.well-known/security.txt
+  source: https://www.interdiscount.ch/.well-known/security.txt
+  source_name: Interdiscount contact file, naming Coop Genossenschaft
+  comment: The Swiss retailer takes reports for itself and subsidiaries such as Interdiscount through YesWeHack. It also runs private bug bounty programs that researchers can apply to join at security@coop.ch.
+
+- name: Vontobel
+  url: https://www.vontobel.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.vontobel.com/.well-known/security.txt
+  source: https://www.vontobel.com/.well-known/security.txt
+  source_name: Vontobel contact file
+  comment: The Zurich investment firm takes reports through a form on its website.
+
+- name: Tissot
+  url: https://www.tissotwatches.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.tissotwatches.com/vdp
+  rewards: []
+  security_txt: https://www.tissotwatches.com/on/demandware.static/Sites-NonTransactional-Site/-/-/VulnerabilityDisclosurePolicy/security.txt
+  source: https://www.tissotwatches.com/vdp
+  source_name: Tissot policy
+  comment: TISSOT SA takes reports on its website at responsibledisclosure@tissotwatches.com and pays no reward.
+
+- name: Berner Kantonalbank
+  url: https://www.bekb.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.bekb.ch/.well-known/security.txt
+  source: https://www.bekb.ch
+  source_name: Berner Kantonalbank website
+  comment: The cantonal bank gives info-sicherheit@bekb.ch.
+
+- name: EKZ
+  url: https://www.ekz.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.ekz.ch/.well-known/security.txt
+  source: https://www.ekz.ch/.well-known/security.txt
+  source_name: EKZ contact file
+  comment: The electricity company of the canton of Zurich gives ir@ekz.ch, its incident response mailbox.
+
+- name: ewl
+  url: https://www.ewl-luzern.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.ewl-luzern.ch/.well-known/security.txt
+  source: https://www.ewl-luzern.ch
+  source_name: ewl website
+  comment: The Lucerne energy and water company has a mailbox for its contact file, rfc9116@ewl-luzern.ch.
+
+- name: RBS
+  url: https://www.rbs.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.rbs.ch/.well-known/security.txt
+  source: https://www.rbs.ch
+  source_name: RBS website
+  comment: Regionalverkehr Bern-Solothurn gives sicherheit.ict@rbs.ch.
+
+- name: VZ VermögensZentrum
+  url: https://www.vzch.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.vermoegenszentrum.ch/security.txt
+  source: https://www.vzch.com
+  source_name: VZ website
+  comment: The financial services group gives e-security@vzch.com.
+
+- name: asa
+  url: https://asa.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://asa.ch/.well-known/security.txt
+  source: https://asa.ch
+  source_name: asa website
+  comment: The association of Swiss road traffic offices gives security@asa.ch and names the national disclosure rules.
+
+- name: "Ärztekasse"
+  url: https://www.aerztekasse.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://aerztekasse.ch/.well-known/security.txt
+  source: https://www.aerztekasse.ch
+  source_name: Ärztekasse website
+  comment: The billing and practice software cooperative for doctors gives it-security@cdm.ch.
+
+- name: Zünd Systemtechnik
+  url: https://www.zund.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.zund.com/.well-known/security.txt
+  source: https://www.zund.com/.well-known/security.txt
+  source_name: Zünd contact file
+  comment: The maker of digital cutting machines gives security@zund.com.
+
+- name: ATS-Tanner
+  url: https://www.ats-tanner.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.ats-tanner.com/.well-known/security.txt
+  source: https://www.ats-tanner.com
+  source_name: ATS-Tanner site footer
+  comment: ATS-Tanner Banding Systems AG in Zug gives security@ats-tanner.com.
+
+- name: MOS Systems
+  url: https://www.mos-systems.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://mos-systems.ch/.well-known/security.txt
+  source: https://www.mos-systems.ch
+  source_name: MOS Systems website
+  comment: The software company in Gettnau gives security@mos-systems.ch.
+
+- name: Merisa
+  url: https://www.merisa.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.merisa.ch/.well-known/security.txt
+  source: https://www.merisa.ch
+  source_name: Merisa website
+  comment: The cleaning products company gives security@merisa.ch.
+
+- name: Kickstart
+  url: https://www.kickstart.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://kickstart.ch/.well-known/security.txt
+  source: https://www.kickstart.ch
+  source_name: Kickstart website
+  comment: Kickstart GmbH in Schlieren gives security@kickstart.ch.
+
+- name: ALFA Klebstoffe
+  url: https://alfa.swiss
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://alfa.swiss/.well-known/security.txt
+  source: https://alfa.swiss
+  source_name: ALFA Klebstoffe site footer
+  comment: The adhesive maker in Rafz gives security@alfa.swiss.
+
+- name: arcade solutions
+  url: https://www.arcade.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.arcade.ch/.well-known/security.txt
+  source: https://www.arcade.ch
+  source_name: arcade website
+  comment: The IT services company has a mailbox for its contact file, rfc9116@arcade.ch.
+
+- name: Grondia
+  url: https://grondia.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://grondia.com/ch/en/security
+  rewards: []
+  security_txt: https://grondia.com/.well-known/security.txt
+  source: https://grondia.com/ch/en/legal/dsa
+  source_name: Grondia legal information
+  comment: CampOne GmbH in Herrliberg runs the campground software. Reports go to hello@grondia.com.
