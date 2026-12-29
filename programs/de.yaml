@@ -2851,3 +2851,27 @@
   source: https://search.gleif.org/#/record/5299004MA4IQUPEWN638
   source_name: GLEIF company record
   comment: The metals plant maker in Mönchengladbach has a report form and takes product flaws at productsecurity@sms-group.com. The policy page blocks automated reading.
+
+- name: finanzen.net
+  url: https://www.finanzen.net
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.finanzen.net/.well-known/bugbounty.txt
+  rewards: [money]
+  security_txt: https://www.finanzen.net/.well-known/security.txt
+  source: https://www.finanzen.net/impressum
+  source_name: finanzen.net imprint
+  comment: The finance portal pays EUR 25 to 1,200, at its own discretion. The scope includes finanzen.net, finanzen.at and the mobile app.
+
+- name: Wemolo
+  url: https://www.wemolo.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.wemolo.com/responsible-disclosure
+  rewards: []
+  security_txt: https://wemolo.at/.well-known/security.txt
+  source: https://www.wemolo.com/impressum
+  source_name: Wemolo imprint
+  comment: The Munich parking company has no reward program but decides case by case. Reports go to security@wemolo.com.

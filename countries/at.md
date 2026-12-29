@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Austria: 6 bug bounties, 36 disclosure policies and 29 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Austria: 6 bug bounties, 36 disclosure policies and 35 security contacts, each with a link to its source.
 
-**71 named entries** · 71 active · 0 uncertain · 0 paused
+**77 named entries** · 77 active · 0 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (6) · [Disclosure policies](#disclosure-policies) (36) · [Contact only](#contact-only) (29) · [Hall of Fame](#hall-of-fame) (1)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (6) · [Disclosure policies](#disclosure-policies) (36) · [Contact only](#contact-only) (35) · [Hall of Fame](#hall-of-fame) (1)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -75,7 +75,10 @@ Only a reporting channel is documented, such as a `security.txt`.
 |Organization|Reporting|Notes and source|
 |---|---|---|
 |[AdSimple](https://www.adsimple.at)|[security.txt](https://adsimple.at/.well-known/security.txt)|The contact file gives office@adsimple.at for the Austrian agency.|
+|[Anton Bruckner Privatuniversität](https://www.bruckneruni.at)|[security.txt](https://www.bruckneruni.at/.well-known/security.txt)|The Linz music university gives its own CERT mailbox, cert@bruckneruni.at.|
 |[Austrian Post](https://www.post.at)|[security.txt](https://www.post.at/.well-known/security.txt)|The contact file points to the Post CSIRT RFC 2350 page, which gives csirt@post.at.|
+|[Austrian Power Grid](https://www.apg.at)|[security.txt](https://www.apg.at/.well-known/security.txt)|The Austrian electricity grid operator gives securitytxt-atri@apg.at.<br>[APG imprint](https://www.apg.at/impressum)|
+|[BDO Austria](https://www.bdo.at)|[security.txt](https://www.bdo.at/.well-known/security.txt)|The Austrian audit and advisory firm gives security@bdo.at.<br>[BDO Austria imprint](https://www.bdo.at/de-at/impressum)|
 |[Bundeskanzleramt](https://www.bundeskanzleramt.gv.at)|[security.txt](https://www.bundeskanzleramt.gv.at/.well-known/security.txt)|The contact file gives cybersicherheit@bka.gv.at.|
 |[Bundesministerium für Inneres](https://www.bmi.gv.at)|[security.txt](https://www.bmi.gv.at/.well-known/security.txt)|The contact file gives cert@dsn.gv.at and says there is no commercial bug bounty and no payment. The policy page it links to was missing on 29 December 2026.|
 |[dm drogerie markt](https://www.dm.at)|[security.txt](https://www.dm.at/.well-known/security.txt)|The contact file gives disclosure@dm.de for the Austrian drugstore chain.|
@@ -94,7 +97,10 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[ÖBB](https://www.oebb.at)|[security.txt](https://www.oebb.at/.well-known/security.txt)|The contact file of the Austrian Federal Railways in Vienna gives security@oebb.at.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900Q4SDRO8QNBBJ33)|
 |[OMV](https://www.omv.com)|[security.txt](https://www.omv.com/.well-known/security.txt)|The contact file gives security@omv.com.|
 |[Österreichische Sozialversicherung](https://www.sozialversicherung.at)|[security.txt](https://www.sozialversicherung.at/.well-known/security.txt)|The Austrian social insurance system gives its own CERT mailbox, reports-svcert@sozialversicherung.at.<br>[Social insurance site footer](https://www.sozialversicherung.at/cdscontent/?contentid=10007.821628)|
+|[Pädagogische Hochschule Steiermark](https://www.phst.at)|[security.txt](https://www.phst.at/.well-known/security.txt)|The teacher training college in Styria gives security@phst.at.|
 |[Samariterbund Linz](https://www.asb.or.at)|[security.txt](https://www.asb.or.at/.well-known/security.txt)|The Linz group of the Austrian ambulance and aid organization gives security@asb.or.at.<br>[Samariterbund Linz imprint](https://www.asb.or.at/impressum)|
+|[Simma Electronic](https://simma.co.at)|[security.txt](https://simma.co.at/.well-known/security.txt)|The control systems company in Egg gives security@simma.co.at.<br>[Simma Electronic imprint](https://simma.co.at/impressum)|
+|[Stadt Wels](https://www.wels.gv.at)|[security.txt](https://www.wels.gv.at/.well-known/security.txt)|The city gives security@wels.gv.at.|
 |[SWARCO](https://www.swarco.com)|[security.txt](https://www.swarco.com/.well-known/security.txt)|The contact file of the traffic technology group in Wattens gives Security-Meldungen@swarco.de and has no expiry date.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900BTWJ6SISLJ5854)|
 |[Swarovski](https://swarovski.com)|[security.txt](https://swarovski.com/.well-known/security.txt)|The contact file gives security.txt@swarovski.com.|
 |[TU Graz](https://www.tugraz.at)|[security.txt](https://www.tugraz.at/.well-known/security.txt)|-|

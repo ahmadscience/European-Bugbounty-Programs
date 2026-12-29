@@ -1318,3 +1318,142 @@
   source: https://helpdesk.ugent.be/security/en/cvdp.php
   source_name: Ghent University disclosure page
   comment: A small group of invited hackers has tested the university's web applications for rewards since October 2025.
+
+- name: AZORG
+  url: https://azorg.be
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://azorg.be/.well-known/security.txt
+  source: https://azorg.be/nl/contact
+  source_name: AZORG contact page
+  comment: The hospital gives incident@azorg.be. The policy page its file links to was missing on 29 December 2026.
+
+- name: Baloise
+  url: https://www.baloise.com
+  unit: Baloise Belgium
+  unit_url: https://www.baloise.be
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.baloise.be/Security/vulnerability-disclose-policy.html
+  rewards: []
+  security_txt: https://www.baloise.be/.well-known/security.txt
+  source: https://www.baloise.be/.well-known/security.txt
+  source_name: Baloise Belgium contact file
+  comment: The insurer's Belgian company gives responsible-disclosure@baloise.be. Its policy page blocked our automated check.
+
+- name: Mega
+  url: https://www.mega.be
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.mega.be/site_files/CVDP_fr.pdf
+  rewards: []
+  security_txt: https://www.mega.be/.well-known/security.txt
+  source: https://www.mega.be/.well-known/security.txt
+  source_name: Mega contact file
+  comment: The energy supplier publishes its policy in French and Dutch. Reports go to vulnerability@mega.be.
+
+- name: Goed
+  url: https://www.goed.be
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.goed.be/nl/algemene-voorwaarden/security
+  rewards: []
+  security_txt: https://www.goed.be/.well-known/security.txt
+  source: https://www.goed.be/nl/algemene-voorwaarden/security
+  source_name: Goed policy, BE 0860.548.465
+  comment: The pharmacy and home care shop group runs no bug bounty and pays no rewards. Reports go to ict@goed.be.
+
+- name: Plopsa
+  url: https://www.plopsa.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.plopsa.com/en/responsible-disclosure-policy
+  rewards: [hall-of-fame]
+  security_txt: https://www.plopsa.com/.well-known/security.txt
+  source: https://www.plopsa.com/en/responsible-disclosure-policy
+  source_name: Plopsa policy
+  comment: The theme park group offers a hall of fame listing and no other reward. Reports go through a web form.
+
+- name: Stamhoofd
+  url: https://www.stamhoofd.be
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://stamhoofd.be/.well-known/security.txt
+  source: https://www.stamhoofd.be/privacy
+  source_name: Stamhoofd privacy policy
+  comment: Codawood BV in Wetteren runs the membership platform for associations. The file gives security@stamhoofd.be.
+
+- name: Streetbrewers
+  url: https://streetbrewers.be
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://streetbrewers.be/.well-known/security.txt
+  source: https://streetbrewers.be/contact
+  source_name: Streetbrewers contact page
+  comment: The company in Louvain-la-Neuve gives security@streetbrewers.be.
+
+- name: Clear IT
+  url: https://clearit.be
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://clearit.be/.well-known/security.txt
+  source: https://clearit.be
+  source_name: Clear IT site footer, BE 0771.725.763
+  comment: The IT company in Aarschot gives security@clearit.be.
+
+- name: Federal Planning Bureau
+  url: https://www.plan.be
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.plan.be/.well-known/security.txt
+  source: https://www.plan.be/.well-known/security.txt
+  source_name: Planning Bureau contact file
+  comment: The Belgian government's economic forecasting agency gives security@plan.be and an encryption key.
+
+- name: Balhalla
+  url: https://balhalla.be
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://balhalla.be/vulnerability-disclosure-policy
+  rewards: []
+  security_txt: https://balhalla.be/.well-known/security.txt
+  source: https://balhalla.be/vulnerability-disclosure-policy
+  source_name: Balhalla policy
+  comment: The nonprofit accepts anonymous reports at security@balhalla.be.
+
+- name: Sentra
+  url: https://sentra.be
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://sentra.be/.well-known/security.txt
+  source: https://sentra.be
+  source_name: Sentra site footer, BE 1039.158.822
+  comment: The security company in Leuven gives security@sentra.be.
+
+- name: Get Your Way
+  url: https://getyourway.be
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://getyourway.be/.well-known/security.txt
+  source: https://getyourway.be
+  source_name: Get Your Way site footer
+  comment: The company in Awans gives security@getyourway.be.

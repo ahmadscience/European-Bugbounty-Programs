@@ -31,7 +31,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**3374 named entries** in 55 countries · 3212 active · 404 bug bounties · 1440 disclosure policies · 1368 contact only · Last updated 2026-12-29
+**3398 named entries** in 55 countries · 3236 active · 405 bug bounties · 1447 disclosure policies · 1384 contact only · Last updated 2026-12-29
 
 ## Countries
 
@@ -42,22 +42,22 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇦🇱 [Albania](countries/al.md) | - | 6 | 9 | 15 |
 | 🇦🇩 [Andorra](countries/ad.md) | - | 2 | 8 | 10 |
 | 🇦🇲 [Armenia](countries/am.md) | - | 8 | 10 | 18 |
-| 🇦🇹 [Austria](countries/at.md) | 6 | 36 | 29 | 71 |
+| 🇦🇹 [Austria](countries/at.md) | 6 | 36 | 35 | 77 |
 | 🇦🇿 [Azerbaijan](countries/az.md) | 2 | 3 | 21 | 26 |
 | 🇧🇾 [Belarus](countries/by.md) | - | 3 | 36 | 39 |
-| 🇧🇪 [Belgium](countries/be.md) | 31 | 62 | 10 | 103 |
+| 🇧🇪 [Belgium](countries/be.md) | 31 | 67 | 17 | 115 |
 | 🇧🇦 [Bosnia and Herzegovina](countries/ba.md) | - | 3 | 17 | 20 |
 | 🇧🇬 [Bulgaria](countries/bg.md) | 5 | 15 | 9 | 29 |
 | 🇭🇷 [Croatia](countries/hr.md) | 1 | 11 | 23 | 35 |
 | 🇨🇾 [Cyprus](countries/cy.md) | 8 | 13 | 4 | 25 |
 | 🇨🇿 [Czechia](countries/cz.md) | 10 | 41 | 111 | 162 |
-| 🇩🇰 [Denmark](countries/dk.md) | 3 | 36 | 30 | 69 |
+| 🇩🇰 [Denmark](countries/dk.md) | 3 | 37 | 33 | 73 |
 | 🇪🇪 [Estonia](countries/ee.md) | 8 | 27 | 52 | 87 |
 | 🇫🇴 [Faroe Islands](countries/fo.md) | - | 1 | 23 | 24 |
 | 🇫🇮 [Finland](countries/fi.md) | 10 | 58 | 78 | 146 |
 | 🇫🇷 [France](countries/fr.md) | 33 | 63 | 49 | 145 |
 | 🇬🇪 [Georgia](countries/ge.md) | - | 9 | 6 | 15 |
-| 🇩🇪 [Germany](countries/de.md) | 38 | 110 | 108 | 256 |
+| 🇩🇪 [Germany](countries/de.md) | 39 | 111 | 108 | 258 |
 | 🇬🇮 [Gibraltar](countries/gi.md) | - | 4 | 9 | 13 |
 | 🇬🇷 [Greece](countries/gr.md) | 1 | 12 | 11 | 24 |
 | 🇬🇬 [Guernsey](countries/gg.md) | - | 5 | 2 | 7 |
@@ -97,11 +97,11 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇻🇦 Vatican City | - | - | - | - |
 | 🇪🇺 [European Union institutions](countries/eu.md) | - | 4 | - | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 4 | 14 |
-| **Total** | **404** | **1440** | **1368** | **3212** |
+| **Total** | **405** | **1447** | **1384** | **3236** |
 
 ## Public bug bounties with cash rewards
 
-350 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
+351 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -244,6 +244,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Exoscale](https://www.exoscale.com)|🇨🇭 [Switzerland](countries/ch.md)|[Intigriti](https://www.intigriti.com/programs/exoscale/excoscalebugbounty/detail)<br>[security.txt](https://www.exoscale.com/.well-known/security.txt)|<span title="Money">💰</span>|Part of A1 Digital.|
 |[FDJ United](https://www.fdjunited.com)|🇫🇷 [France](countries/fr.md)|[YesWeHack](https://yeswehack.com/programs/fdj-united-online-betting-gaming-bug-bounty-program)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|The public programme covers the Online Betting and Gaming business, the former Kindred Group, including Unibet, Maria Casino, Vlad Cazino and 32Red. The legal notice gives Française des Jeux in Boulogne-Billancourt.<br>[FDJ United legal notice](https://www.fdjunited.com/legal-notice/)|
 |[fidentity](https://fidentity.ch)|🇨🇭 [Switzerland](countries/ch.md)|[Policy](https://app.gobugfree.com/public/engagements/fidentity-org/fidentity)<br>[security.txt](https://www.fidentity.ch/.well-known/security.txt)|<span title="Money">💰</span>|Hosted on GObugfree, a Swiss bug bounty platform.|
+|[finanzen.net](https://www.finanzen.net)|🇩🇪 [Germany](countries/de.md)|[Policy](https://www.finanzen.net/.well-known/bugbounty.txt)<br>[security.txt](https://www.finanzen.net/.well-known/security.txt)|<span title="Money">💰</span>|The finance portal pays EUR 25 to 1,200, at its own discretion. The scope includes finanzen.net, finanzen.at and the mobile app.<br>[finanzen.net imprint](https://www.finanzen.net/impressum)|
 |[FindOut InfoVis](https://dependency-map.com)|🇸🇪 [Sweden](countries/se.md)|[Bugcrowd](https://bugcrowd.com/engagements/FindOut-infovis)|<span title="Money">💰</span>|Atlassian Marketplace apps such as Dependency Map for Jira.|
 |[Flipdish](https://www.flipdish.com)|🇮🇪 [Ireland](countries/ie.md)|[Policy](https://www.flipdish.com/security)<br>[security.txt](https://flipdish.com/.well-known/security.txt)|<span title="Money">💰</span>|The contact file gives security@flipdish.com and expires on 2027-09-07. The policy pays for reports that qualify and offers safe harbour. The restaurant ordering company is based in Dublin.<br>[Irish companies register](https://opendata.cro.ie/api/3/action/datastore_search?resource_id=3fef41bc-b8f4-4b10-8434-ce51c29b1bba&limit=1&filters=%7B%22company_num%22%3A555703%7D)|
 |[Flo Health](https://flo.health)|🇬🇧 [United Kingdom](countries/gb.md)|[Policy](https://flo.health/responsible-vulnerability-disclosure-program)<br>[security.txt](https://flo.health/.well-known/security.txt)|<span title="Money">💰</span>|Rewards are only paid through HackerOne. The contact file gives security@flo.health and expires on 2027-03-18. The app company's British arm is based in London.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/894500FQ02UEOUJCS475)|

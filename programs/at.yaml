@@ -740,3 +740,69 @@
   source: https://www.medcom.at/impressum
   source_name: medcom imprint
   comment: The Vienna laboratory software company takes reports about labcomplete and its websites at security@medcom.at.
+
+- name: Austrian Power Grid
+  url: https://www.apg.at
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.apg.at/.well-known/security.txt
+  source: https://www.apg.at/impressum
+  source_name: APG imprint
+  comment: The Austrian electricity grid operator gives securitytxt-atri@apg.at.
+
+- name: BDO Austria
+  url: https://www.bdo.at
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.bdo.at/.well-known/security.txt
+  source: https://www.bdo.at/de-at/impressum
+  source_name: BDO Austria imprint
+  comment: The Austrian audit and advisory firm gives security@bdo.at.
+
+- name: Anton Bruckner Privatuniversität
+  url: https://www.bruckneruni.at
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.bruckneruni.at/.well-known/security.txt
+  source: https://www.bruckneruni.at/.well-known/security.txt
+  source_name: Bruckner University contact file
+  comment: The Linz music university gives its own CERT mailbox, cert@bruckneruni.at.
+
+- name: Pädagogische Hochschule Steiermark
+  url: https://www.phst.at
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.phst.at/.well-known/security.txt
+  source: https://www.phst.at/.well-known/security.txt
+  source_name: PHSt contact file
+  comment: The teacher training college in Styria gives security@phst.at.
+
+- name: Stadt Wels
+  url: https://www.wels.gv.at
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.wels.gv.at/.well-known/security.txt
+  source: https://www.wels.gv.at/.well-known/security.txt
+  source_name: City of Wels contact file
+  comment: The city gives security@wels.gv.at.
+
+- name: Simma Electronic
+  url: https://simma.co.at
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://simma.co.at/.well-known/security.txt
+  source: https://simma.co.at/impressum
+  source_name: Simma Electronic imprint
+  comment: The control systems company in Egg gives security@simma.co.at.

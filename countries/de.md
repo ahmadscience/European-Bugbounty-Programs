@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Germany: 38 bug bounties, 110 disclosure policies and 108 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Germany: 39 bug bounties, 111 disclosure policies and 108 security contacts, each with a link to its source.
 
-**262 named entries** · 256 active · 3 uncertain · 3 paused
+**264 named entries** · 258 active · 3 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (34) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (112) · [Contact only](#contact-only) (109) · [Hall of Fame](#hall-of-fame) (21)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (35) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (113) · [Contact only](#contact-only) (109) · [Hall of Fame](#hall-of-fame) (21)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -14,7 +14,7 @@ Read the organization's current terms before testing. Neither this list nor a `s
 
 ## Public bug bounties
 
-Active programs with cash rewards · **32**
+Active programs with cash rewards · **33**
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
@@ -35,6 +35,7 @@ Active programs with cash rewards · **32**
 |[Decadis](https://www.decadis.de)|[Bugcrowd](https://bugcrowd.com/engagements/decadisag)|<span title="Money">💰</span>|Atlassian Marketplace app vendor in Koblenz. Rewards of up to 1,500 USD on the roster.<br>[Atlassian Marketplace vendor address](https://marketplace.atlassian.com/vendors/1210905)|
 |[Deutsche Telekom](https://www.telekom.com)|[Policy](https://www.telekom.com/bug-bounty-program)<br>[security.txt](https://www.telekom.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|-|
 |[Domain-Offensive](https://www.do.de)|[Policy](https://www.do.de/bug-bounty/)<br>[security.txt](https://do.de/.well-known/security.txt)|<span title="Money">💰</span>|The reward depends on severity. The domain registrar is run by Greenmark IT GmbH.<br>[Domain-Offensive imprint](https://www.do.de/impressum/)|
+|[finanzen.net](https://www.finanzen.net)|[Policy](https://www.finanzen.net/.well-known/bugbounty.txt)<br>[security.txt](https://www.finanzen.net/.well-known/security.txt)|<span title="Money">💰</span>|The finance portal pays EUR 25 to 1,200, at its own discretion. The scope includes finanzen.net, finanzen.at and the mobile app.<br>[finanzen.net imprint](https://www.finanzen.net/impressum)|
 |[GMX](https://www.gmx.net)|[Policy](https://bugbounty.gmx.net/)<br>[security.txt](https://gmx.net/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|The reward depends on the effect on users. The email service is run by 1&1 Mail & Media GmbH.<br>[GMX imprint](https://www.gmx.net/impressum/)|
 |[InnoGames](https://www.innogames.com)|[Intigriti](https://www.intigriti.com/programs/innogames/innogames/detail)|<span title="Money">💰</span>|Rewards from 50 to 4,500 EUR. The games studio is based in Hamburg.<br>[InnoGames imprint](https://legal.innogames.com/portal/en/imprint)|
 |[K15t](https://www.k15t.com)|[Bugcrowd](https://bugcrowd.com/engagements/k15t)|<span title="Money">💰</span>|Atlassian Marketplace app vendor in Stuttgart. Rewards of up to 1,500 USD on the roster.<br>[Atlassian Marketplace vendor address](https://marketplace.atlassian.com/vendors/7016)|
@@ -179,6 +180,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Volkswagen Group](https://www.volkswagen-group.com) - [CARIAD](https://cariad.technology)|[Intigriti](https://www.intigriti.com/programs/skodaauto/cariadvdp/detail)<br>[security.txt](https://cariad.technology/.well-known/security.txt)|-|No rewards. The group's software company is based in Wolfsburg. Its contact file, which expires on 2029-01-30, gives sirt@cariad.technology.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900WOC79AX06POL23)|
 |[Volkswagen Group](https://www.volkswagen-group.com) - [Volkswagen Passenger Cars and Commercial Vehicles](https://www.volkswagen.de)|[Policy](https://www.volkswagen.de/de/mehr/rechtliches/kontakt-cyber-security.html)|-|-|
 |[WALDNER](https://www.waldner.de)|[Policy](https://www.waldner.de/de/schwachstelle-melden-product-security/)<br>[security.txt](https://www.waldner.es/.well-known/security.txt)|-|The maker of laboratories and packaging machines in Wangen takes product reports by form or email. Reports go to psirt@waldner.de.<br>[WALDNER imprint](https://www.waldner.de/de/impressum/)|
+|[Wemolo](https://www.wemolo.com)|[Policy](https://www.wemolo.com/responsible-disclosure)<br>[security.txt](https://wemolo.at/.well-known/security.txt)|-|The Munich parking company has no reward program but decides case by case. Reports go to security@wemolo.com.<br>[Wemolo imprint](https://www.wemolo.com/impressum)|
 |[WIBU-SYSTEMS](https://www.wibu.com)|[Policy](https://www.wibu.com/.well-known/WIBU-SYSTEMS_Vulnerability_Disclosure_Policy.pdf)|-|The software licensing company takes product reports at cert@wibu.com. The policy is a PDF.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/wibu)|
 |[WILKA](https://www.wilka.de)|[Policy](https://www.wilka.de/security)<br>[security.txt](https://www.wilka.pl/.well-known/security.txt)|-|The lock maker in Velbert takes reports through this form and pays no bounty. Reports go to psirt@wilka.de.<br>[WILKA imprint](https://www.wilka.de/impressum)|
 |[Winkhaus](https://www.winkhaus.de)|[Policy](https://www.winkhaus.pl/informacje-prawne/vulnerabity-disclosure-policy)|-|The lock and window hardware maker takes reports through its reporting portal and answers in five days.<br>[Winkhaus imprint](https://www.winkhaus.de/impressum)|

@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Denmark: 3 bug bounties, 36 disclosure policies and 30 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Denmark: 3 bug bounties, 37 disclosure policies and 33 security contacts, each with a link to its source.
 
-**74 named entries** · 69 active · 5 uncertain · 0 paused
+**78 named entries** · 73 active · 5 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (3) · [Disclosure policies](#disclosure-policies) (38) · [Contact only](#contact-only) (33) · [Hall of Fame](#hall-of-fame) (3)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (3) · [Disclosure policies](#disclosure-policies) (39) · [Contact only](#contact-only) (36) · [Hall of Fame](#hall-of-fame) (3)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -28,6 +28,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
+|[Broberg.ai](https://broberg.ai)|[Policy](https://broberg.ai/trust)<br>[security.txt](https://broberg.ai/.well-known/security.txt)|-|Web House ApS in Blokhus answers reports within one working day at security@broberg.ai.|
 |[Canon](https://global.canon) - [Milestone Systems](https://www.milestonesys.com)|[Policy](https://doc.milestonesys.com/latest/en-US/portal/htm/chapter-page-cve-vulnerabilitymanagementpolicy.htm)|-|The video software maker's policy covers supported XProtect products. Reports go to psirt@milestonesys.com.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/milestonesys)|
 |[Dagrofa](https://dagrofa.dk)|[Policy](https://dagrofa.dk/.well-known/responsible_disclosure.pdf)<br>[security.txt](https://dagrofa.dk/.well-known/security.txt)|-|The food retail and wholesale group in Ringsted runs no bug bounty. Reports go to sikkerhed@dagrofa.dk, and scanner-only findings are out of scope.<br>[Dagrofa contact page](https://dagrofa.dk/kontakt)|
 |[Danadresse.dk](https://danadresse.dk)|[Policy](https://danadresse.dk/aabenhed)<br>[security.txt](https://danadresse.dk/.well-known/security.txt)|-|LynBro ApS runs the address service. Its openness page promises a reply within 48 hours at security@lynbro.dk.|
@@ -78,8 +79,11 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[ATP](https://www.atp.dk)|[security.txt](https://www.atp.dk/.well-known/security.txt)|-|
 |[Bang & Olufsen](https://www.bang-olufsen.com)|[security.txt](https://www.bang-olufsen.com/.well-known/security.txt)|security.txt has no Expires field.|
 |[Bankdata](https://www.bankdata.dk)|[security.txt](https://www.bankdata.dk/.well-known/security.txt)|-|
+|[BilligKanel](https://billigkanel.dk)|[security.txt](https://billigkanel.dk/.well-known/security.txt)|TZTrade ApS in Vejle runs the cinnamon webshop. The file gives security@billigkanel.dk.<br>[BilligKanel contact page, CVR 41759836](https://billigkanel.dk/kontakt/)|
 |[BizzAssist](https://bizzassist.dk)|[security.txt](https://bizzassist.dk/.well-known/security.txt)|Pecunia IT ApS runs the company data service. The file gives security@bizzassist.dk.<br>[BizzAssist site footer](https://bizzassist.dk)|
+|[Campfire Security](https://campfiresecurity.dk)|[security.txt](https://campfiresecurity.dk/.well-known/security.txt)|The Danish security training company gives security@campfiresecurity.dk.<br>[Campfire Security site footer, CVR 44318563](https://campfiresecurity.dk)|
 |[Danish Agro](https://danishagro.com)|[security.txt](https://danishagro.com/.well-known/security.txt)|The contact file of the farm supply group in Karise gives security@danishagro.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/5299004SF5LN10PLR080)|
+|[DK Medier](https://www.dkmedier.dk) - [DKNYT](https://dknyt.dk)|[security.txt](https://dknyt.dk/.well-known/security.txt)|DK Medier runs the public sector news site. The file gives security@dknyt.dk.<br>[DKNYT site footer, CVR 31598559](https://dknyt.dk)|
 |[DR](https://www.dr.dk)|[security.txt](https://www.dr.dk/.well-known/security.txt)|Danish public broadcaster.|
 |[DSB](https://www.dsb.dk)|[security.txt](https://www.dsb.dk/.well-known/security.txt)|The policy page linked from security.txt returned 404 in December 2026.|
 |[Flatpay](https://flatpay.com)|[security.txt](https://flatpay.com/.well-known/security.txt)|The Danish card terminal company's contact file gives security@flatpay.com and expires on 2026-12-31.<br>[Flatpay privacy policy](https://flatpay.com/privacy-policy)|

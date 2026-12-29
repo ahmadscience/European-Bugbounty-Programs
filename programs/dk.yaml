@@ -769,3 +769,50 @@
   source: https://koebersmaegler.dk
   source_name: Købersmægler site footer, CVR 36391030
   comment: The home buyer advisory company in Copenhagen gives security@koebersmaegler.dk.
+
+- name: Campfire Security
+  url: https://campfiresecurity.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://campfiresecurity.dk/.well-known/security.txt
+  source: https://campfiresecurity.dk
+  source_name: Campfire Security site footer, CVR 44318563
+  comment: The Danish security training company gives security@campfiresecurity.dk.
+
+- name: DK Medier
+  url: https://www.dkmedier.dk
+  unit: DKNYT
+  unit_url: https://dknyt.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://dknyt.dk/.well-known/security.txt
+  source: https://dknyt.dk
+  source_name: DKNYT site footer, CVR 31598559
+  comment: DK Medier runs the public sector news site. The file gives security@dknyt.dk.
+
+- name: Broberg.ai
+  url: https://broberg.ai
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://broberg.ai/trust
+  rewards: []
+  security_txt: https://broberg.ai/.well-known/security.txt
+  source: https://broberg.ai/trust
+  source_name: Broberg.ai trust page, CVR 21221198
+  comment: Web House ApS in Blokhus answers reports within one working day at security@broberg.ai.
+
+- name: BilligKanel
+  url: https://billigkanel.dk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://billigkanel.dk/.well-known/security.txt
+  source: https://billigkanel.dk/kontakt/
+  source_name: BilligKanel contact page, CVR 41759836
+  comment: TZTrade ApS in Vejle runs the cinnamon webshop. The file gives security@billigkanel.dk.
