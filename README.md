@@ -31,7 +31,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**3578 named entries** in 55 countries · 3416 active · 407 bug bounties · 1543 disclosure policies · 1466 contact only · Last updated 2026-12-29
+**3619 named entries** in 55 countries · 3457 active · 408 bug bounties · 1561 disclosure policies · 1488 contact only · Last updated 2026-12-29
 
 ## Countries
 
@@ -79,7 +79,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇲🇪 [Montenegro](countries/me.md) | - | 1 | 7 | 8 |
 | 🇳🇱 [Netherlands](countries/nl.md) | 30 | 153 | 53 | 236 |
 | 🇲🇰 [North Macedonia](countries/mk.md) | - | 3 | 13 | 16 |
-| 🇳🇴 [Norway](countries/no.md) | 19 | 69 | 29 | 117 |
+| 🇳🇴 [Norway](countries/no.md) | 19 | 70 | 32 | 121 |
 | 🇵🇱 [Poland](countries/pl.md) | 16 | 33 | 76 | 125 |
 | 🇵🇹 [Portugal](countries/pt.md) | 1 | 16 | 35 | 52 |
 | 🇷🇴 [Romania](countries/ro.md) | 3 | 46 | 61 | 110 |
@@ -90,18 +90,18 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇸🇮 [Slovenia](countries/si.md) | - | 8 | 53 | 61 |
 | 🇪🇸 [Spain](countries/es.md) | 6 | 39 | 18 | 63 |
 | 🇸🇪 [Sweden](countries/se.md) | 12 | 53 | 43 | 108 |
-| 🇨🇭 [Switzerland](countries/ch.md) | 35 | 87 | 26 | 148 |
+| 🇨🇭 [Switzerland](countries/ch.md) | 36 | 104 | 44 | 184 |
 | 🇹🇷 [Türkiye](countries/tr.md) | 1 | 34 | 22 | 57 |
 | 🇺🇦 [Ukraine](countries/ua.md) | 5 | 9 | 33 | 47 |
-| 🇬🇧 [United Kingdom](countries/gb.md) | 50 | 92 | 44 | 186 |
+| 🇬🇧 [United Kingdom](countries/gb.md) | 50 | 92 | 45 | 187 |
 | 🇻🇦 Vatican City | - | - | - | - |
 | 🇪🇺 [European Union institutions](countries/eu.md) | - | 4 | - | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 4 | 14 |
-| **Total** | **407** | **1543** | **1466** | **3416** |
+| **Total** | **408** | **1561** | **1488** | **3457** |
 
 ## Public bug bounties with cash rewards
 
-353 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
+354 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -246,6 +246,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[fidentity](https://fidentity.ch)|🇨🇭 [Switzerland](countries/ch.md)|[Policy](https://app.gobugfree.com/public/engagements/fidentity-org/fidentity)<br>[security.txt](https://www.fidentity.ch/.well-known/security.txt)|<span title="Money">💰</span>|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[finanzen.net](https://www.finanzen.net)|🇩🇪 [Germany](countries/de.md)|[Policy](https://www.finanzen.net/.well-known/bugbounty.txt)<br>[security.txt](https://www.finanzen.net/.well-known/security.txt)|<span title="Money">💰</span>|The finance portal pays EUR 25 to 1,200, at its own discretion. The scope includes finanzen.net, finanzen.at and the mobile app.<br>[finanzen.net imprint](https://www.finanzen.net/impressum)|
 |[FindOut InfoVis](https://dependency-map.com)|🇸🇪 [Sweden](countries/se.md)|[Bugcrowd](https://bugcrowd.com/engagements/FindOut-infovis)|<span title="Money">💰</span>|Atlassian Marketplace apps such as Dependency Map for Jira.|
+|[Flenio](https://flenio.ch)|🇨🇭 [Switzerland](countries/ch.md)|[Policy](https://flenio.ch/fr/securite)<br>[security.txt](https://flenio.ch/.well-known/security.txt)|<span title="Money">💰</span>|The Zug company credits reporters on request and gives CHF 100 or a year of its Team plan. Reports go to security@flenio.ch.<br>[Flenio legal notice, CHE-219.727.921](https://flenio.ch/fr/mentions-legales)|
 |[Flipdish](https://www.flipdish.com)|🇮🇪 [Ireland](countries/ie.md)|[Policy](https://www.flipdish.com/security)<br>[security.txt](https://flipdish.com/.well-known/security.txt)|<span title="Money">💰</span>|The contact file gives security@flipdish.com and expires on 2027-09-07. The policy pays for reports that qualify and offers safe harbour. The restaurant ordering company is based in Dublin.<br>[Irish companies register](https://opendata.cro.ie/api/3/action/datastore_search?resource_id=3fef41bc-b8f4-4b10-8434-ce51c29b1bba&limit=1&filters=%7B%22company_num%22%3A555703%7D)|
 |[Flo Health](https://flo.health)|🇬🇧 [United Kingdom](countries/gb.md)|[Policy](https://flo.health/responsible-vulnerability-disclosure-program)<br>[security.txt](https://flo.health/.well-known/security.txt)|<span title="Money">💰</span>|Rewards are only paid through HackerOne. The contact file gives security@flo.health and expires on 2027-03-18. The app company's British arm is based in London.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/894500FQ02UEOUJCS475)|
 |[Flutter Entertainment](https://www.flutter.com) - Flutter UK and Ireland|🇬🇧 [United Kingdom](countries/gb.md)|[HackerOne](https://hackerone.com/flutteruki)|<span title="Money">💰</span>|Covers UK and Ireland brands such as Betfair, Paddy Power and Sky Betting and Gaming.|

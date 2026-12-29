@@ -1957,3 +1957,14 @@
   source: https://hoycall.no/privacy
   source_name: HoyCall privacy policy
   comment: The phone assistant company confirms reports within 5 working days. Reports go to security@hoycall.com.
+
+- name: Bagdock
+  url: https://bagdock.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://bagdock.ch/.well-known/security.txt
+  source: https://bagdock.com
+  source_name: Bagdock site footer, company number 16878626
+  comment: The company gives security@bagdock.com.

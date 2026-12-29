@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Switzerland: 35 bug bounties, 87 disclosure policies and 26 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Switzerland: 36 bug bounties, 104 disclosure policies and 44 security contacts, each with a link to its source.
 
-**158 named entries** · 148 active · 8 uncertain · 2 paused
+**194 named entries** · 184 active · 8 uncertain · 2 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (37) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (90) · [Contact only](#contact-only) (30) · [Hall of Fame](#hall-of-fame) (4)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (38) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (107) · [Contact only](#contact-only) (48) · [Hall of Fame](#hall-of-fame) (5)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -14,7 +14,7 @@ Read the organization's current terms before testing. Neither this list nor a `s
 
 ## Public bug bounties
 
-Active programs with cash rewards · **34**
+Active programs with cash rewards · **35**
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
@@ -26,6 +26,7 @@ Active programs with cash rewards · **34**
 |[Compass Security](https://www.compass-security.com) - [Hacking-Lab](https://www.hacking-lab.com)|[Policy](https://bugbounty.compass-security.com/service-details.html?id=4)|<span title="Money">💰</span>|Rewards from 100 to 5,000 CHF for the training platform.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/506700E5I60633H65O45)|
 |[Exoscale](https://www.exoscale.com)|[Intigriti](https://www.intigriti.com/programs/exoscale/excoscalebugbounty/detail)<br>[security.txt](https://www.exoscale.com/.well-known/security.txt)|<span title="Money">💰</span>|Part of A1 Digital.|
 |[fidentity](https://fidentity.ch)|[Policy](https://app.gobugfree.com/public/engagements/fidentity-org/fidentity)<br>[security.txt](https://www.fidentity.ch/.well-known/security.txt)|<span title="Money">💰</span>|Hosted on GObugfree, a Swiss bug bounty platform.|
+|[Flenio](https://flenio.ch)|[Policy](https://flenio.ch/fr/securite)<br>[security.txt](https://flenio.ch/.well-known/security.txt)|<span title="Money">💰</span>|The Zug company credits reporters on request and gives CHF 100 or a year of its Team plan. Reports go to security@flenio.ch.<br>[Flenio legal notice, CHE-219.727.921](https://flenio.ch/fr/mentions-legales)|
 |[GObugfree](https://gobugfree.com)|[Policy](https://app.gobugfree.com/public/engagements/gobugfree-org/bbh)<br>[security.txt](https://gobugfree.com/.well-known/security.txt)|<span title="Money">💰</span>|The platform's own programme.|
 |[Health Info Net](https://www.hin.ch)|[Policy](https://app.gobugfree.com/public/engagements/health-info-net/health-info-net)|<span title="Money">💰</span>|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[Hostpoint](https://www.hostpoint.ch)|[Policy](https://www.hostpoint.ch/bugbounty/)<br>[security.txt](https://www.hostpoint.ch/.well-known/security.txt)|<span title="Money">💰</span>|-|
@@ -72,6 +73,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |---|---|---|---|
 |[Aargau Verkehr](https://www.aargauverkehr.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/cb21619f-715b-430a-8858-059ebc646ea7)<br>[security.txt](https://www.aargauverkehr.ch/.well-known/security.txt)|-|Launched Mar 2025|
 |[ABB](https://www.abb.com)|[HackerOne](https://hackerone.com/abb)<br>[security.txt](https://www.abb.com/.well-known/security.txt)|-|-|
+|[AboTracker](https://abotracker.ch)|[Policy](https://abotracker.ch/sicherheit)<br>[security.txt](https://abotracker.ch/.well-known/security.txt)|-|Innopulse Consulting GmbH runs the subscription tracker and promises no legal action for responsible reports.<br>[AboTracker imprint](https://abotracker.ch/impressum)|
 |[Abraxas Informatik](https://www.abraxas.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/dd5761e8-104c-408b-8588-365b6b2fb2b5)<br>[security.txt](https://www.abraxas.ch/.well-known/security.txt)|-|Launched Feb 2024|
 |[Adcubum](https://www.adcubum.com)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/a1ab667b-4229-44d3-82da-d79b3cd528ff)|-|Launched Nov 2024|
 |[Aequivalent](https://www.aequivalent.ch)|[Policy](https://app.gobugfree.com/public/engagements/aequivalent/aequivalent-vdp-eqht2f0ueamoia)<br>[security.txt](https://www.aequivalent.ch/.well-known/security.txt)|-|Hosted on GObugfree, a Swiss bug bounty platform.|
@@ -79,6 +81,8 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Alters- und Pflegeheime Binningen](https://aph-binningen.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/d4996d43-20c3-4ad8-8702-14c62e507cb5)<br>[security.txt](https://www.aph-binningen.ch/.well-known/security.txt)|-|Launched Oct 2026|
 |[ANULUM](https://anulum.li)|[security.txt](https://anulum.li/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The contact file gives protoscience@anulum.li and expires on 2027-04-12. The file sets the scope and offers public credit without payment. The research business is based in Marbach, St. Gallen.<br>[ANULUM imprint](https://anulum.li/impressum.html)|
 |[Arbonia](https://www.arbonia.com)|[Intigriti](https://www.intigriti.com/programs/arbonia/arboniavdpprogram/detail)|-|-|
+|[ark.swiss](https://arkstock.ch)|[Policy](https://arkstock.ch/en/security/)|-|The company makes the ark.stock inventory software. Reports go to security@ark.swiss.|
+|[ASTES4](https://www.astes4.ch)|[Policy](https://www.astes4.ch/sicurezza/)|-|The maker of sheet metal automation takes reports at cra@astes4.com.|
 |[Atupri](https://www.atupri.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/a7b2e7e1-a5f0-41e6-98fe-7a9d1dfa4014)|-|Launched Nov 2025|
 |[Baloise](https://www.baloise.com)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/568e2d99-380c-433b-86fd-8ee6063fc141)<br>[security.txt](https://www.baloise.com/.well-known/security.txt)|-|Listed as Helvetia Baloise VDP.<br>Launched Feb 2025|
 |[Banque Cantonale Neuchâteloise](https://www.bcn.ch)|[Policy](https://app.gobugfree.com/public/engagements/bcn/bcn-vdp)<br>[security.txt](https://www.bcn.ch/.well-known/security.txt)|-|Hosted on GObugfree, a Swiss bug bounty platform.|
@@ -100,38 +104,49 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Ergon Informatik](https://www.ergon.ch) - [Airlock](https://www.airlock.com)|[Policy](https://www.airlock.com/security-advisories)|-|Reports about Airlock products go to security@airlock.com. The team aims to confirm them within five business days.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/Airlock)|
 |[ETH Zurich](https://ethz.ch)|[Policy](https://www.ethz.ch/content/dam/ethz/associates/services/Service/IT-Services/files/documents/eth-disclosure-policy-en.pdf)<br>[security.txt](https://ethz.ch/.well-known/security.txt)|-|-|
 |[FHNW University of Applied Sciences and Arts Northwestern Switzerland](https://www.fhnw.ch)|[Policy](https://app.gobugfree.com/public/engagements/fhnw-org/fhnw-vdp)|-|Hosted on GObugfree, a Swiss bug bounty platform.|
+|[FlexDSL Telecommunications](https://www.flexdsl.ch)|[Policy](https://www.flexdsl.ch/vulnerability-disclosure-policy.php)<br>[security.txt](https://flexdsl.ch/.well-known/security.txt)|-|The maker of network equipment in Urdorf takes reports by form or at security@flexdsl.ch.<br>[FlexDSL report form](https://www.flexdsl.ch/report-security-vulnerabilities.php)|
 |[fortControl](https://www.fortcontrol.ch)|[Policy](https://app.gobugfree.com/public/engagements/fortit-org/fortcontrol-vdp)|-|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[gibb Berufsfachschule Bern](https://www.gibb.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/62a21a99-6a44-4569-bbc7-dea6cfa9e3e0)<br>[security.txt](https://www.gibb.ch/.well-known/security.txt)|-|Launched May 2025|
 |[Glencore](https://glencore.com)|[Policy](https://www.glencore.com/service/report-vulnerability)<br>[security.txt](https://www.glencore.com/.well-known/security.txt)|-|The mining and trading group in Baar runs a disclosure program with a report form.|
 |[Gmelius](https://gmelius.com)|[HackerOne](https://hackerone.com/gmelius)|-|-|
 |[GObugfree](https://gobugfree.com)|[Policy](https://app.gobugfree.com/public/engagements/gobugfree-org/gobugfree-vdp)<br>[security.txt](https://gobugfree.com/.well-known/security.txt)|-|The platform's own VDP.|
 |[Gösgen-Däniken Nuclear Power Plant](https://www.kkg.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/3b8277b1-4b39-41ad-b7d8-74c6a5ec78cf)|-|Launched Apr 2025|
+|[Grand-Saconnex](https://www.grand-saconnex.ch)|[Policy](https://www.grand-saconnex.ch/signaler-une-vulnerabilite)<br>[security.txt](https://grand-saconnex.ch/.well-known/security.txt)|-|The town near Geneva publishes a coordinated disclosure policy. Reports go to it@grand-saconnex.ch.|
+|[HAIMAT](https://haimat.ch)|[Policy](https://haimat.ch/security)|-|The software company in Lauerz takes reports at security@haimat.ch.<br>[HAIMAT imprint](https://haimat.ch/impressum)|
 |[Health Info Net](https://www.hin.ch)|[Policy](https://app.gobugfree.com/public/engagements/health-info-net/health-info-net-vdp)|-|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[Hypotheke.ch](https://www.hypotheke.ch)|[Policy](https://app.gobugfree.com/public/engagements/hypotheke/hypotheke-ch-vdp)<br>[security.txt](https://www.hypotheke.ch/.well-known/security.txt)|-|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[Infomaniak](https://www.infomaniak.com)|[Policy](https://infomaniak.vulnerability-disclosure.com)|-|-|
+|[Inventaris](https://inventaris.ch)|[Policy](https://inventaris.ch/en/sicherheit)<br>[security.txt](https://inventaris.ch/.well-known/security.txt)|-|Swyron GmbH in Oberwangen makes the inventory software and replies within a working day. Reports go to security@swyron.com.|
 |[Jungfrau Railways](https://www.jungfrau.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/cc9f13b5-5568-4cc6-8f83-6ca747751b1a)<br>[security.txt](https://www.jungfrau.ch/.well-known/security.txt)|-|Launched Mar 2025|
+|[JurShare](https://jurshare.ch)|[Policy](https://jurshare.ch/sicherheit/)|<span title="Hall of Fame">🏆</span>|Swissmakers GmbH in Bern runs the file sharing service for law firms. It confirms reports within 72 hours. Reports go to security@jurshare.ch.|
 |[KNIME](https://www.knime.com)|[Policy](https://www.knime.com/security/policy)|-|The analytics software maker takes reports at security@knime.com and aims to confirm them within one business day.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/KNIME)|
 |[KPT](https://www.kpt.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/291c747e-d690-45bd-9aa3-54990d75e265)<br>[security.txt](https://www.kpt.ch/.well-known/security.txt)|-|Launched Feb 2024|
 |[Kudelski Group](https://www.kudelski.com)|[Policy](https://vdp.kudelski.com)<br>[security.txt](https://www.kudelski.com/.well-known/security.txt)|-|-|
 |[Kudelski Group](https://www.kudelski.com) - [Nagra](https://www.nagra.com)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/13237a73-75c3-49a9-ab0d-26655f0fcf31)<br>[security.txt](https://www.nagra.com/.well-known/security.txt)|-|Launched Oct 2025|
 |[Landqart](https://www.landqart.com)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/e0a9f8fe-ef96-45c9-99e7-f6d4453dfbff)|-|Launched Oct 2026|
+|[LAW4](https://law4.ch)|[Policy](https://law4.ch/sicherheit#vorfaelle)<br>[security.txt](https://law4.ch/.well-known/security.txt)|-|NiloTec GmbH in Geroldswil makes the software for law firms. Reports go to security@law4.ch.<br>[LAW4 imprint, CHE-499.311.089](https://law4.ch/impressum)|
 |[Lienhardt & Partner Privatbank](https://www.lienhardt.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/9aaae401-7099-4ba7-88a6-fc949eb567ad)|-|Launched Jun 2025|
+|[MAKOA](https://makoa.ch)|[Policy](https://makoa.ch/security)|-|MAKOA LLC makes the risk management app and acknowledges every report. Reports go to support@makoa.ch.|
 |[Massive Mind](https://massivemind.ch)|[Policy](https://massivemind.ch/en/security)<br>[security.txt](https://massivemind.ch/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The contact file gives security@massivemind.ch and expires on 2027-06-09. The policy has a safe harbour and covers client sites that link to it. The company is based in Gais.<br>[Massive Mind legal notice](https://massivemind.ch/en/imprint)|
 |[MediData](https://www.medidata.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/28963724-45a6-43e5-8906-4fc1075550aa)|-|Launched Feb 2026|
 |[Mobiliar](https://www.mobiliar.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/470451ae-a71a-4b88-b86e-7d66601b3536)<br>[security.txt](https://www.mobiliar.ch/.well-known/security.txt)|-|Launched Mar 2025|
 |[Mobiliar](https://www.mobiliar.ch) - XpertCenter|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/065351e2-2766-4169-aab9-dc4abaca3cb1)|-|Launched Apr 2026|
 |[Nestlé](https://www.nestle.com)|[Intigriti](https://www.intigriti.com/programs/nestl%C3%A9/nestl%C3%A9vdp/detail)|-|-|
+|[Netstream](https://www.netstream.ch)|[Policy](https://docs.netstream.ch/help/meldung-von-sicherheitsl%C3%BCcken)<br>[security.txt](https://www.netstream.ch/.well-known/security.txt)|-|The hosting and network company takes reports through its helpdesk.|
 |[Neue Zürcher Zeitung](https://www.nzz.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/fec64995-e81c-493b-92ee-f68149a27ab4)<br>[security.txt](https://www.nzz.ch/.well-known/security.txt)|-|Launched May 2025|
 |[Nexthink](https://www.nexthink.com)|[Policy](https://www.nexthink.com/responsible-disclosure-policy/)|-|-|
 |[On](https://www.on.com)|[HackerOne](https://hackerone.com/on)|-|-|
 |[placeB](https://www.placeb.ch)|[Policy](https://app.gobugfree.com/public/engagements/placeb-ag-org/placeb-vdp)|-|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[Prizoma](https://secbird.me) - Secbird|[Policy](https://secbird.me/security/disclosure/)<br>[security.txt](https://secbird.me/.well-known/security.txt)|-|Secbird is operated by Prizoma GmbH in Zug.|
+|[Punkt](https://www.punkt.ch)|[Policy](https://support.punkt.ch/it-IT/segnalazione-di-vulnerabilita-di-sicurezza-2041927)|-|The mobile phone maker confirms reports on its products and software within 48 hours.|
 |[Puzzle ITC](https://www.puzzle.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/2d63f8dd-fc5f-482a-bc3e-c4c4ee60f624)<br>[security.txt](https://www.puzzle.ch/.well-known/security.txt)|-|Launched Jan 2024|
 |[Quevita](https://runningcoach.me) - [running.COACH](https://runningcoach.me)|[Policy](https://runningcoach.me/.well-known/security-policy.txt)<br>[security.txt](https://runningcoach.me/.well-known/security.txt)|-|The policy promises confirmation within 5 business days and no legal action for good-faith reports. It pays nothing by default. Quevita AG is based in Olten.<br>[running.COACH imprint](https://runningcoach.me/en/pages/imprint)|
 |[Raiffeisen Switzerland](https://www.raiffeisen.ch)|[Policy](https://www.raiffeisen.ch/vdp)<br>[security.txt](https://www.raiffeisen.ch/.well-known/security.txt)|-|A VDP is also hosted on GObugfree.|
 |[RaiseNow](https://www.raisenow.com)|[Policy](https://app.gobugfree.com/public/engagements/raisenow/raise-now-vdp-agardpstze8uiq)|-|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[Rieter](https://www.rieter.com)|[Policy](https://app.gobugfree.com/public/engagements/rieter/rieter-vdp)|-|Hosted on GObugfree, a Swiss bug bounty platform.|
+|[RonTech](https://rontech.ch)|[Policy](https://rontech.ch/service/psirt)|-|The electronics company in Felsberg confirms reports within 3 working days. Reports go to psirt@rontech.ch.|
 |[Schwyzer Kantonalbank](https://www.szkb.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/8e0b15d5-9916-497d-ae1f-639e78a772fd)<br>[security.txt](https://www.szkb.ch/.well-known/security.txt)|-|Also covers the cantonal pension fund of Schwyz.<br>Launched Apr 2024|
+|[seantis](https://www.seantis.ch)|[Policy](https://www.seantis.ch/security/)<br>[security.txt](https://www.seantis.ch/.well-known/security.txt)|-|The Lucerne software company acknowledges reporters in public if they wish. Reports go to security@seantis.ch.|
 |[Sensirion](https://sensirion.com)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/1783d3b1-7d98-4971-8dd0-0754c08b053a)|-|Launched Sep 2026|
 |[SignalFisher](https://signalfisher.com)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/de64822a-60a2-45be-96ba-cd24a48bca24)<br>[security.txt](https://signalfisher.com/.well-known/security.txt)|-|Formerly Bug Bounty Switzerland.<br>Launched Jan 2023|
 |[Skribble](https://www.skribble.com)|[Policy](https://www.skribble.com/security/disclosure)<br>[security.txt](https://skribble.com/.well-known/security.txt)|-|Monetary rewards are not usual. Reports go to security@skribble.com. The e-signature company is registered in Zurich.<br>[Skribble imprint](https://www.skribble.com/en-eu/imprint/)|
@@ -144,9 +159,11 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Swiss Marketplace Group](https://swissmarketplace.group)|[Policy](https://swissmarketplace.group/vulnerability-disclosure-program/)<br>[security.txt](https://www.homegate.ch/.well-known/security.txt)|-|Covers Homegate, ImmoScout24 and other SMG marketplaces.|
 |[Swiss Post](https://www.post.ch)|[Policy](https://vdp.post.ch/p/Information-Security)<br>[security.txt](https://www.post.ch/.well-known/security.txt)|-|-|
 |[Talus Informatik](https://www.talus.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/4311aa09-78ed-44f4-8005-f4dc6a0e4e3d)<br>[security.txt](https://www.talus.ch/.well-known/security.txt)|-|Launched Mar 2024|
+|[TaxWize](https://taxwize.ch)|[Policy](https://taxwize.ch/en/security)<br>[security.txt](https://taxwize.ch/.well-known/security.txt)|-|The tax software company in Aargau takes reports at security@taxwize.ch.<br>[TaxWize imprint, CHE-289.567.114](https://taxwize.ch/en/imprint)|
 |[Tezos Foundation](https://tezos.foundation)|[Policy](https://tezos.foundation/security/)<br>[security.txt](https://tezos.foundation/.well-known/security.txt)|-|The foundation behind the Tezos blockchain works under Swiss law. Its contact file gives security@tezos.com.<br>[Tezos Foundation terms of use](https://tezos.foundation/terms-of-use/)|
 |[Threema](https://threema.com)|[Policy](https://app.gobugfree.com/public/engagements/threema-org/threema-vdp-kmszpichxhd9)<br>[security.txt](https://threema.com/.well-known/security.txt)|-|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[Thurgauer Kantonalbank](https://www.tkb.ch)|[Policy](https://app.gobugfree.com/public/engagements/thurgauer-kantonalbank/thurgauer-kantonalbank-vdp)<br>[security.txt](https://www.tkb.ch/.well-known/security.txt)|-|Hosted on GObugfree, a Swiss bug bounty platform.|
+|[Tirugo](https://www.tirugo.ch)|[Policy](https://www.tirugo.ch/de/security-policy.html)<br>[security.txt](https://www.tirugo.ch/.well-known/security.txt)|-|The lifting equipment company takes reports at security@tirugo.ch.<br>[Tirugo imprint](https://www.tirugo.ch/de/impressum.html)|
 |[TYPO3](https://typo3.org)|[Policy](https://typo3.community/contribute/teams-committees/security/security-in-typo3)<br>[security.txt](https://typo3.org/.well-known/security.txt)|-|The security team of the open source content management system takes reports at security@typo3.org. The TYPO3 Association is based in Baar.<br>[TYPO3 legal notice](https://typo3.org/legal-notice)|
 |[University Hospital Zurich](https://www.usz.ch)|[Intigriti](https://www.intigriti.com/programs/universitatsspitalzurich/usz-vdp/detail)|-|-|
 |[univote](https://univote.ch)|[Policy](https://app.gobugfree.com/public/engagements/univote/univote-vdp)|-|Hosted on GObugfree, a Swiss bug bounty platform.|
@@ -155,6 +172,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Wetrok](https://www.wetrok.com)|[Policy](https://wetrok.pl/pl_en/vulnerability-disclosure-policy)|-|The cleaning machine maker in Kloten takes reports through a form or at productsecurity@wetrok.com.<br>[Wetrok page footer](https://wetrok.com/impressum)|
 |[WISeKey](https://www.wisekey.com)|[Policy](https://www.wisekey.com/vulnerabilities/)|-|Reports go to vulnerabilities@wisekey.com. The security company is based in Zug.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900Y5PNKBOZG3YE28)|
 |[ylah](https://ylah.ch)|[Policy](https://app.gobugfree.com/public/engagements/ylah/ylah-vdp)<br>[security.txt](https://static.ylah.ch/.well-known/security.txt)|-|Hosted on GObugfree, a Swiss bug bounty platform.|
+|[YourStore](https://yourstore.ch)|[Policy](https://yourstore.ch/en/security)<br>[security.txt](https://yourstore.ch/.well-known/security.txt)|-|The unattended shop company takes reports at security@yourstore.ch.|
 |[Zitadel](https://zitadel.com)|[Policy](https://zitadel.com/vulnerability)<br>[security.txt](https://zitadel.com/.well-known/security.txt)|-|The identity software company is based in St. Gallen.<br>[Zitadel terms of service](https://zitadel.com/legal/terms-of-service)|
 |[Zurich Insurance](https://www.zurich.com)|[HackerOne](https://hackerone.com/zurich-insurance)|-|-|
 |[Hitachi](https://www.hitachi.com) - [Hitachi Energy](https://www.hitachienergy.com) <span title="Uncertain status">⚠️</span>|[Policy](https://publisher.hitachienergy.com/preview?DocumentID=9AKK107991A7713&LanguageCode=en&DocumentPartId=&Action=Launch)|-|Product reports go to cybersecurity@hitachienergy.com. The policy document needs a script to open, so its text was not read. The company is based in Zurich.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/Hitachi_Energy)|
@@ -172,27 +190,45 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[BAUHAUS](https://www.bauhaus.info)|[security.txt](https://www.bauhaus.info/.well-known/security.txt)|The contact file of the hardware store chain gives security.txt@bahag.com. BAUHAUS AG is based in Belp and runs its German business from Mannheim.<br>[BAUHAUS imprint](https://partner.bauhaus/de/impressum)|
 |[BKW](https://www.bkw.ch)|[security.txt](https://www.bkw.ch/.well-known/security.txt)|-|
 |[BPER Banca](https://www.bper.it) - [BPS Suisse](https://www.bps-suisse.ch)|[security.txt](https://www.bps-suisse.ch/.well-known/security.txt)|The Lugano bank has its own reporting mailbox, which its Monaco site also publishes. The file expires on 2027-02-11.<br>[BPS Suisse company profile](https://www.bps-suisse.ch/chi-siamo.php)|
+|[BRACK.CH](https://www.brack.ch)|[security.txt](https://brack.ch/.well-known/security.txt)|The online shop of Brack.Alltron gives it-security@brackalltron.ch.|
+|[BVK](https://www.bvk.ch)|[security.txt](https://www.bvk.ch/.well-known/security.txt)|The pension fund gives incidents@bvk.ch.<br>[BVK website](https://www.bvk.ch)|
+|[Canton of Graubünden](https://www.gr.ch)|[security.txt](https://www.gr.ch/.well-known/security.txt)|The canton gives security@gr.ch.|
 |[Canton of Vaud](https://www.vd.ch)|[security.txt](https://www.vd.ch/.well-known/security.txt)|security.txt links to a VDP form that was unavailable when checked.|
+|[Ceruno](https://ceruno.ch)|[security.txt](https://ceruno.ch/.well-known/security.txt)|The IT security company in St. Gallen gives security@ceruno.ch.<br>[Ceruno contact page](https://ceruno.ch/kontakt)|
 |[Cilooth](https://dc.gg) - [DC.GG](https://dc.gg)|[security.txt](https://dc.gg/.well-known/security.txt)|The contact file gives contact@dc.gg and expires on 2027-09-01. Cilooth in Geneva runs the Discord link service.<br>[DC.GG terms](https://dc.gg/terms)|
 |[Cloudrexx](https://www.cloudrexx.com)|[security.txt](https://cloudrexx.com/security.txt)|The contact file of the website software company in Thun gives security@cloudrexx.com and has no expiry date.<br>[Cloudrexx imprint](https://www.cloudrexx.com/impressum)|
 |[Concordia](https://www.concordia.ch)|[security.txt](https://www.concordia.ch/.well-known/security.txt)|The contact file gives CSIRT@concordia.ch and expires on 2027-12-31. The health insurer in Lucerne serves the same file for its Liechtenstein branch and says it has no bug bounty.<br>[Concordia imprint](https://www.concordia.ch/de/agb/impressum.html)|
 |[CSS](https://www.css.ch)|[security.txt](https://www.css.ch/.well-known/security.txt)|-|
+|[CyberOps Advisory](https://cyberops.ch)|[security.txt](https://cyberops.ch/.well-known/security.txt)|The security consultancy gives security@cyberops.ch.<br>[CyberOps site footer](https://cyberops.ch)|
 |[cyon](https://www.cyon.ch)|[security.txt](https://www.cyon.ch/.well-known/security.txt)|-|
+|[Digitec Galaxus](https://www.galaxus.ch)|[security.txt](https://digitecgalaxus.ch/.well-known/security.txt)|The online shop gives vulnerability@digitecgalaxus.ch. The file links a policy at galaxus.ch/security, which blocked our automated check.|
 |[Galliker](https://galliker.com)|[security.txt](https://galliker.com/.well-known/security.txt)|The contact file of the logistics company in Altishofen gives security@galliker.com and expires on 2026-12-31.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/8945006DVBYGATMTTH53)|
 |[GenTwo](https://gentwo.com)|[security.txt](https://gentwo.com/.well-known/security.txt)|The contact file gives security@gentwo.com and expires on 2027-12-31. GenTwo in Zurich runs a platform for investment products.<br>[GenTwo site](https://gentwo.com/)|
 |[green.ch](https://www.green.ch)|[security.txt](https://www.green.ch/.well-known/security.txt)|-|
+|[HES-SO Fribourg](https://www.hefr.ch)|[security.txt](https://www.hefr.ch/.well-known/security.txt)|The university of applied sciences asks for reports at cybersec-incident@hefr.ch. The rules page linked in the file did not open for us.|
+|[HYDRO Exploitation](https://hydro.ch)|[security.txt](https://hydro.ch/.well-known/security.txt)|The company in Sion runs hydropower plants and gives cyber@hydro.ch.<br>[HYDRO Exploitation website](https://hydro.ch)|
+|[Hypothekarbank Lenzburg](https://www.hbl.ch)|[security.txt](https://hbl.ch/.well-known/security.txt)|The bank gives security@hbl.ch.<br>[Hypothekarbank Lenzburg website](https://www.hbl.ch)|
 |[Julius Baer](https://www.juliusbaer.com)|[security.txt](https://www.juliusbaer.com/.well-known/security.txt)|-|
 |[Migros](https://www.migros.ch)|[security.txt](https://www.migros.ch/.well-known/security.txt)|-|
+|[NeoVac](https://neovac.ch)|[security.txt](https://neovac.ch/.well-known/security.txt)|The metering and heating company gives securityissues@neovac.ch.<br>[NeoVac website](https://neovac.ch)|
 |[Oviva](https://oviva.com)|[security.txt](https://oviva.com/.well-known/security.txt)|The digital health company is Swiss. Its contact file gives security@oviva.com and links to a security page that blocks automated reading.<br>[Oviva about page](https://oviva.com/global/en/about-us/)|
 |[PostFinance](https://www.postfinance.ch)|[security.txt](https://www.postfinance.ch/.well-known/security.txt)|-|
 |[RealAdvisor](https://realadvisor.ch)|[security.txt](https://realadvisor.ch/.well-known/security.txt)|The contact file of the property portal in Plan-les-Ouates gives security@realadvisor.com.<br>[RealAdvisor contact page](https://realadvisor.ch/en/contact)|
+|[Renuo](https://www.renuo.ch)|[security.txt](https://renuo.ch/.well-known/security.txt)|The software company in Wallisellen gives security@renuo.ch.<br>[Renuo website](https://www.renuo.ch)|
+|[Resilience Guard](https://resilienceguard.ch)|[security.txt](https://resilienceguard.ch/.well-known/security.txt)|The business continuity consultancy in Steinhausen gives security@resilienceguard.ch.<br>[Resilience Guard site footer](https://resilienceguard.ch)|
+|[Spital Uster](https://spitaluster.ch)|[security.txt](https://spitaluster.ch/.well-known/security.txt)|The hospital gives security@spitaluster.ch.<br>[Spital Uster site footer](https://spitaluster.ch)|
+|[Submira](https://submira.ch)|[security.txt](https://submira.ch/.well-known/security.txt)|Innopulse Consulting GmbH in Zug runs the service. The file gives security@submira.ch.<br>[Submira trust page, CHE-219.727.921](https://submira.ch/en/trust)|
 |[SwissSign](https://www.swisssign.com)|[security.txt](https://www.swisssign.com/.well-known/security.txt)|-|
 |[SWITCH](https://www.switch.ch)|[security.txt](https://www.switch.ch/.well-known/security.txt)|SWITCH-CERT, also the .ch and .li registry.|
 |[Tetra Pak](https://www.tetrapak.com)|[security.txt](https://www.tetrapak.com/.well-known/security.txt)|The signed contact file gives psirt@tetrapak.com for product security. Tetra Pak International SA is based in Pully.<br>[Tetra Pak legal information](https://www.tetrapak.com/about-tetra-pak/legal-information)|
 |[University of Bern](https://www.unibe.ch)|-|[University of Bern vulnerability reporting](https://www.unibesecure.unibe.ch/reporting_incidents/index_eng.html)|
 |[University of Zurich](https://www.uzh.ch)|[security.txt](https://www.uzh.ch/.well-known/security.txt)|-|
+|[v.FISCHER INVESTAS](https://www.vfischer-investas.ch)|[security.txt](https://www.vfischer-investas.ch/.well-known/security.txt)|The asset manager gives security@vfischer-investas.ch.<br>[v.FISCHER INVESTAS website](https://www.vfischer-investas.ch)|
+|[Visana](https://www.visana.ch)|[security.txt](https://www.visana.ch/.well-known/security.txt)|The health insurer in Bern asks for security reports at security@visana.ch.<br>[Visana site footer](https://www.visana.ch)|
 |[VSHN](https://www.vshn.ch)|[Contact](https://kb.vshn.ch/kb/security_vulnerability_process.html)|The page takes security reports at support@vshn.ch. VSHN AG runs cloud operations from Zurich.<br>[VSHN imprint](https://www.vshn.ch/en/imprint/)|
+|[WeCanGroup](https://wecangroup.ch)|[security.txt](https://wecangroup.ch/.well-known/security.txt)|The Geneva compliance software company gives security@wecangroup.ch.<br>[WeCanGroup legal notice](https://wecangroup.ch/legal-notice)|
 |[Zehnder Group](https://www.zehndergroup.com)|[security.txt](https://www.zehndergroup.com/.well-known/security.txt)|The contact file of the indoor climate company in Gränichen gives security@zehndergroup.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/8945000LUWFSSFRPU761)|
+|[zvoove](https://zvoove.ch) - [zvoove Switzerland](https://zvoove.ch)|[security.txt](https://zvoove.ch/.well-known/security.txt)|The staffing software company gives security@zvoove.com.<br>[zvoove Switzerland imprint, CHE-103.889.888](https://zvoove.ch/impressum)|
 |[Canton of Basel-Stadt](https://www.bs.ch) <span title="Uncertain status">⚠️</span>|-|security.txt expired on 2025-12-31.<br>[Expired security.txt](https://www.bs.ch/.well-known/security.txt)|
 |[Helsana](https://www.helsana.ch) <span title="Uncertain status">⚠️</span>|-|security.txt expired on 2025-12-31.<br>[Expired security.txt](https://www.helsana.ch/.well-known/security.txt)|
 |[SRG SSR](https://www.srgssr.ch) - [SRF](https://www.srf.ch) <span title="Uncertain status">⚠️</span>|-|security.txt expired on 2026-11-30.<br>[Expired security.txt](https://www.srf.ch/.well-known/security.txt)|
@@ -203,6 +239,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 These programs may credit researchers publicly. Terms vary.
 
 - [ANULUM](https://anulum.li/.well-known/security.txt)
+- [JurShare](https://jurshare.ch/sicherheit/)
 - [Logitech](https://hackerone.com/logitech)
 - [Massive Mind](https://massivemind.ch/en/security)
 - [SonarSource](https://community.sonarsource.com/t/responsible-vulnerability-disclosure/9317)

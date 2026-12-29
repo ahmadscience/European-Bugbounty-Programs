@@ -1406,3 +1406,48 @@
   source: https://sayable.no/personvern
   source_name: Sayable privacy statement
   comment: A-JOB AS makes the dictation app. Reports go to hei@sayable.no.
+
+- name: Hove West
+  url: https://hovewest.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://hovewest.no/.well-known/security.txt
+  source: https://hovewest.no
+  source_name: Hove West site footer, org. no. 977 461 553
+  comment: The event equipment company in Stavanger gives websecurity@hovewest.no.
+
+- name: MF Norwegian School of Theology
+  url: https://www.mf.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://mf.no/.well-known/security.txt
+  source: https://mf.no/.well-known/security.txt
+  source_name: MF contact file
+  comment: The Oslo university college gives security@mf.no.
+
+- name: OsloMet
+  url: https://www.oslomet.no
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://nett.oslomet.no/.well-known/rfc2350.pdf
+  rewards: []
+  security_txt: https://www.oslomet.no/.well-known/security.txt
+  source: https://www.oslomet.no/.well-known/security.txt
+  source_name: OsloMet contact file
+  comment: Oslo Metropolitan University pays no rewards. Reports go to csirt@oslomet.no.
+
+- name: Dr.Dropin
+  url: https://www.drdropin.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://drdropin.no/.well-known/security.txt
+  source: https://drdropin.no/.well-known/security.txt
+  source_name: Dr.Dropin contact file
+  comment: The chain of medical clinics gives security@drdropin.com.

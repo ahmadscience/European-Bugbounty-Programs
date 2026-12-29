@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in the United Kingdom: 50 bug bounties, 92 disclosure policies and 44 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in the United Kingdom: 50 bug bounties, 92 disclosure policies and 45 security contacts, each with a link to its source.
 
-**194 named entries** · 186 active · 5 uncertain · 3 paused
+**195 named entries** · 187 active · 5 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (47) · [Private bug bounties](#private-bug-bounties) (6) · [Disclosure policies](#disclosure-policies) (97) · [Contact only](#contact-only) (44) · [Hall of Fame](#hall-of-fame) (25)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (47) · [Private bug bounties](#private-bug-bounties) (6) · [Disclosure policies](#disclosure-policies) (97) · [Contact only](#contact-only) (45) · [Hall of Fame](#hall-of-fame) (25)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -192,6 +192,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Aberystwyth University](https://www.aber.ac.uk)|[security.txt](https://www.aber.ac.uk/.well-known/security.txt)|-|
 |[Alan Turing Institute](https://www.turing.ac.uk)|[security.txt](https://www.turing.ac.uk/.well-known/security.txt)|The security.txt links a vulnerability disclosure policy page that blocks automated access.|
 |[Andrews & Arnold](https://www.aa.net.uk)|[security.txt](https://www.aa.net.uk/.well-known/security.txt)|-|
+|[Bagdock](https://bagdock.com)|[security.txt](https://bagdock.ch/.well-known/security.txt)|The company gives security@bagdock.com.<br>[Bagdock site footer, company number 16878626](https://bagdock.com)|
 |[Barclays](https://home.barclays)|[security.txt](https://home.barclays/.well-known/security.txt)|The security.txt also points to a responsible disclosure portal that blocks automated access.|
 |[Befriendswith](https://www.chitchat.gg) - [Chitchat](https://www.chitchat.gg)|[security.txt](https://www.chitchat.gg/.well-known/security.txt)|The contact file gives security@chitchat.gg and expires on 2030-12-04. Befriendswith Ltd, registered in England, runs the chat service.<br>[Chitchat terms](https://www.chitchat.gg/terms/)|
 |[Burberry](https://www.burberry.com)|[security.txt](https://www.burberry.com/.well-known/security.txt)|-|

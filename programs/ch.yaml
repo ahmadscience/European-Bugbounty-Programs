@@ -1576,3 +1576,412 @@
   source: https://wetrok.com/impressum
   source_name: Wetrok page footer
   comment: The cleaning machine maker in Kloten takes reports through a form or at productsecurity@wetrok.com.
+
+- name: Flenio
+  url: https://flenio.ch
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://flenio.ch/fr/securite
+  rewards: [money]
+  security_txt: https://flenio.ch/.well-known/security.txt
+  source: https://flenio.ch/fr/mentions-legales
+  source_name: Flenio legal notice, CHE-219.727.921
+  comment: The Zug company credits reporters on request and gives CHF 100 or a year of its Team plan. Reports go to security@flenio.ch.
+
+- name: Netstream
+  url: https://www.netstream.ch
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://docs.netstream.ch/help/meldung-von-sicherheitsl%C3%BCcken
+  rewards: []
+  security_txt: https://www.netstream.ch/.well-known/security.txt
+  source: https://docs.netstream.ch/help/meldung-von-sicherheitsl%C3%BCcken
+  source_name: Netstream reporting page
+  comment: The hosting and network company takes reports through its helpdesk.
+
+- name: YourStore
+  url: https://yourstore.ch
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://yourstore.ch/en/security
+  rewards: []
+  security_txt: https://yourstore.ch/.well-known/security.txt
+  source: https://yourstore.ch/en/security
+  source_name: YourStore policy
+  comment: The unattended shop company takes reports at security@yourstore.ch.
+
+- name: RonTech
+  url: https://rontech.ch
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://rontech.ch/service/psirt
+  rewards: []
+  source: https://rontech.ch/service/psirt
+  source_name: RonTech security page
+  comment: The electronics company in Felsberg confirms reports within 3 working days. Reports go to psirt@rontech.ch.
+
+- name: Inventaris
+  url: https://inventaris.ch
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://inventaris.ch/en/sicherheit
+  rewards: []
+  security_txt: https://inventaris.ch/.well-known/security.txt
+  source: https://inventaris.ch/en/sicherheit
+  source_name: Inventaris security page
+  comment: Swyron GmbH in Oberwangen makes the inventory software and replies within a working day. Reports go to security@swyron.com.
+
+- name: ark.swiss
+  url: https://arkstock.ch
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://arkstock.ch/en/security/
+  rewards: []
+  source: https://arkstock.ch/en/security/
+  source_name: ark.stock security page, CHE-139.880.181
+  comment: The company makes the ark.stock inventory software. Reports go to security@ark.swiss.
+
+- name: FlexDSL Telecommunications
+  url: https://www.flexdsl.ch
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.flexdsl.ch/vulnerability-disclosure-policy.php
+  rewards: []
+  security_txt: https://flexdsl.ch/.well-known/security.txt
+  source: https://www.flexdsl.ch/report-security-vulnerabilities.php
+  source_name: FlexDSL report form
+  comment: The maker of network equipment in Urdorf takes reports by form or at security@flexdsl.ch.
+
+- name: seantis
+  url: https://www.seantis.ch
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.seantis.ch/security/
+  rewards: []
+  security_txt: https://www.seantis.ch/.well-known/security.txt
+  source: https://www.seantis.ch/security/
+  source_name: seantis policy
+  comment: The Lucerne software company acknowledges reporters in public if they wish. Reports go to security@seantis.ch.
+
+- name: HAIMAT
+  url: https://haimat.ch
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://haimat.ch/security
+  rewards: []
+  source: https://haimat.ch/impressum
+  source_name: HAIMAT imprint
+  comment: The software company in Lauerz takes reports at security@haimat.ch.
+
+- name: Submira
+  url: https://submira.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://submira.ch/.well-known/security.txt
+  source: https://submira.ch/en/trust
+  source_name: Submira trust page, CHE-219.727.921
+  comment: Innopulse Consulting GmbH in Zug runs the service. The file gives security@submira.ch.
+
+- name: AboTracker
+  url: https://abotracker.ch
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://abotracker.ch/sicherheit
+  rewards: []
+  security_txt: https://abotracker.ch/.well-known/security.txt
+  source: https://abotracker.ch/impressum
+  source_name: AboTracker imprint
+  comment: Innopulse Consulting GmbH runs the subscription tracker and promises no legal action for responsible reports.
+
+- name: ASTES4
+  url: https://www.astes4.ch
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.astes4.ch/sicurezza/
+  rewards: []
+  source: https://www.astes4.ch/sicurezza/
+  source_name: ASTES4 security page
+  comment: The maker of sheet metal automation takes reports at cra@astes4.com.
+
+- name: JurShare
+  url: https://jurshare.ch
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://jurshare.ch/sicherheit/
+  rewards: [hall-of-fame]
+  source: https://jurshare.ch/sicherheit/
+  source_name: JurShare security page
+  comment: Swissmakers GmbH in Bern runs the file sharing service for law firms. It confirms reports within 72 hours. Reports go to security@jurshare.ch.
+
+- name: Tirugo
+  url: https://www.tirugo.ch
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.tirugo.ch/de/security-policy.html
+  rewards: []
+  security_txt: https://www.tirugo.ch/.well-known/security.txt
+  source: https://www.tirugo.ch/de/impressum.html
+  source_name: Tirugo imprint
+  comment: The lifting equipment company takes reports at security@tirugo.ch.
+
+- name: TaxWize
+  url: https://taxwize.ch
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://taxwize.ch/en/security
+  rewards: []
+  security_txt: https://taxwize.ch/.well-known/security.txt
+  source: https://taxwize.ch/en/imprint
+  source_name: TaxWize imprint, CHE-289.567.114
+  comment: The tax software company in Aargau takes reports at security@taxwize.ch.
+
+- name: MAKOA
+  url: https://makoa.ch
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://makoa.ch/security
+  rewards: []
+  source: https://makoa.ch/security
+  source_name: MAKOA security page
+  comment: MAKOA LLC makes the risk management app and acknowledges every report. Reports go to support@makoa.ch.
+
+- name: Punkt
+  url: https://www.punkt.ch
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://support.punkt.ch/it-IT/segnalazione-di-vulnerabilita-di-sicurezza-2041927
+  rewards: []
+  source: https://support.punkt.ch/it-IT/segnalazione-di-vulnerabilita-di-sicurezza-2041927
+  source_name: Punkt support page
+  comment: The mobile phone maker confirms reports on its products and software within 48 hours.
+
+- name: BRACK.CH
+  url: https://www.brack.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://brack.ch/.well-known/security.txt
+  source: https://brack.ch/.well-known/security.txt
+  source_name: BRACK.CH contact file
+  comment: The online shop of Brack.Alltron gives it-security@brackalltron.ch.
+
+- name: BVK
+  url: https://www.bvk.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.bvk.ch/.well-known/security.txt
+  source: https://www.bvk.ch
+  source_name: BVK website
+  comment: The pension fund gives incidents@bvk.ch.
+
+- name: Ceruno
+  url: https://ceruno.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ceruno.ch/.well-known/security.txt
+  source: https://ceruno.ch/kontakt
+  source_name: Ceruno contact page
+  comment: The IT security company in St. Gallen gives security@ceruno.ch.
+
+- name: CyberOps Advisory
+  url: https://cyberops.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://cyberops.ch/.well-known/security.txt
+  source: https://cyberops.ch
+  source_name: CyberOps site footer
+  comment: The security consultancy gives security@cyberops.ch.
+
+- name: Digitec Galaxus
+  url: https://www.galaxus.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://digitecgalaxus.ch/.well-known/security.txt
+  source: https://digitecgalaxus.ch/.well-known/security.txt
+  source_name: Digitec Galaxus contact file
+  comment: The online shop gives vulnerability@digitecgalaxus.ch. The file links a policy at galaxus.ch/security, which blocked our automated check.
+
+- name: Canton of Graubünden
+  url: https://www.gr.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.gr.ch/.well-known/security.txt
+  source: https://www.gr.ch/.well-known/security.txt
+  source_name: Canton of Graubünden contact file
+  comment: The canton gives security@gr.ch.
+
+- name: Grand-Saconnex
+  url: https://www.grand-saconnex.ch
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.grand-saconnex.ch/signaler-une-vulnerabilite
+  rewards: []
+  security_txt: https://grand-saconnex.ch/.well-known/security.txt
+  source: https://www.grand-saconnex.ch/signaler-une-vulnerabilite
+  source_name: Grand-Saconnex policy
+  comment: The town near Geneva publishes a coordinated disclosure policy. Reports go to it@grand-saconnex.ch.
+
+- name: Hypothekarbank Lenzburg
+  url: https://www.hbl.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://hbl.ch/.well-known/security.txt
+  source: https://www.hbl.ch
+  source_name: Hypothekarbank Lenzburg website
+  comment: The bank gives security@hbl.ch.
+
+- name: HES-SO Fribourg
+  url: https://www.hefr.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.hefr.ch/.well-known/security.txt
+  source: https://www.hefr.ch/.well-known/security.txt
+  source_name: HES-SO Fribourg contact file
+  comment: The university of applied sciences asks for reports at cybersec-incident@hefr.ch. The rules page linked in the file did not open for us.
+
+- name: HYDRO Exploitation
+  url: https://hydro.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://hydro.ch/.well-known/security.txt
+  source: https://hydro.ch
+  source_name: HYDRO Exploitation website
+  comment: The company in Sion runs hydropower plants and gives cyber@hydro.ch.
+
+- name: LAW4
+  url: https://law4.ch
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://law4.ch/sicherheit#vorfaelle
+  rewards: []
+  security_txt: https://law4.ch/.well-known/security.txt
+  source: https://law4.ch/impressum
+  source_name: LAW4 imprint, CHE-499.311.089
+  comment: NiloTec GmbH in Geroldswil makes the software for law firms. Reports go to security@law4.ch.
+
+- name: NeoVac
+  url: https://neovac.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://neovac.ch/.well-known/security.txt
+  source: https://neovac.ch
+  source_name: NeoVac website
+  comment: The metering and heating company gives securityissues@neovac.ch.
+
+- name: Renuo
+  url: https://www.renuo.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://renuo.ch/.well-known/security.txt
+  source: https://www.renuo.ch
+  source_name: Renuo website
+  comment: The software company in Wallisellen gives security@renuo.ch.
+
+- name: Resilience Guard
+  url: https://resilienceguard.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://resilienceguard.ch/.well-known/security.txt
+  source: https://resilienceguard.ch
+  source_name: Resilience Guard site footer
+  comment: The business continuity consultancy in Steinhausen gives security@resilienceguard.ch.
+
+- name: Spital Uster
+  url: https://spitaluster.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://spitaluster.ch/.well-known/security.txt
+  source: https://spitaluster.ch
+  source_name: Spital Uster site footer
+  comment: The hospital gives security@spitaluster.ch.
+
+- name: v.FISCHER INVESTAS
+  url: https://www.vfischer-investas.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.vfischer-investas.ch/.well-known/security.txt
+  source: https://www.vfischer-investas.ch
+  source_name: v.FISCHER INVESTAS website
+  comment: The asset manager gives security@vfischer-investas.ch.
+
+- name: Visana
+  url: https://www.visana.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.visana.ch/.well-known/security.txt
+  source: https://www.visana.ch
+  source_name: Visana site footer
+  comment: The health insurer in Bern asks for security reports at security@visana.ch.
+
+- name: WeCanGroup
+  url: https://wecangroup.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://wecangroup.ch/.well-known/security.txt
+  source: https://wecangroup.ch/legal-notice
+  source_name: WeCanGroup legal notice
+  comment: The Geneva compliance software company gives security@wecangroup.ch.
+
+- name: zvoove
+  url: https://zvoove.ch
+  unit: zvoove Switzerland
+  unit_url: https://zvoove.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://zvoove.ch/.well-known/security.txt
+  source: https://zvoove.ch/impressum
+  source_name: zvoove Switzerland imprint, CHE-103.889.888
+  comment: The staffing software company gives security@zvoove.com.

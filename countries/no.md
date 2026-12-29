@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Norway: 19 bug bounties, 69 disclosure policies and 29 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Norway: 19 bug bounties, 70 disclosure policies and 32 security contacts, each with a link to its source.
 
-**135 named entries** · 117 active · 15 uncertain · 3 paused
+**139 named entries** · 121 active · 15 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (9) · [Private bug bounties](#private-bug-bounties) (13) · [Disclosure policies](#disclosure-policies) (79) · [Contact only](#contact-only) (34) · [Hall of Fame](#hall-of-fame) (23)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (9) · [Private bug bounties](#private-bug-bounties) (13) · [Disclosure policies](#disclosure-policies) (80) · [Contact only](#contact-only) (37) · [Hall of Fame](#hall-of-fame) (23)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -97,6 +97,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Norsk Helsenett](https://www.nhn.no) - [Helsenorge](https://www.helsenorge.no)|[Policy](https://www.nhn.no/.well-known/vulnerability-disclosure.html)<br>[security.txt](https://www.nhn.no/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
 |[NRK](https://nrk.no)|[Policy](https://info.nrk.no/responsible-disclosure-policy/)<br>[security.txt](https://nrk.no/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
 |[Oslo kommune](https://www.oslo.kommune.no)|[Policy](https://www.oslo.kommune.no/security-policy/)<br>[security.txt](https://www.oslo.kommune.no/.well-known/security.txt)|-|-|
+|[OsloMet](https://www.oslomet.no)|[Policy](https://nett.oslomet.no/.well-known/rfc2350.pdf)<br>[security.txt](https://www.oslomet.no/.well-known/security.txt)|-|Oslo Metropolitan University pays no rewards. Reports go to csirt@oslomet.no.|
 |[Paralov](https://paralov.com)|[Policy](https://paralov.com/security-policy)<br>[security.txt](https://paralov.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The contact file gives security@paralov.com and expires on 2027-01-01. Paralov AS runs Studs, the game maker. Its policy offers safe harbour and optional credit.<br>[Studs terms of service](https://studs.gg/terms-of-service)|
 |[Pengefix](https://pengefix.no)|[Policy](https://pengefix.no/sikkerhet)<br>[security.txt](https://pengefix.no/.well-known/security.txt)|-|The personal finance app pays no rewards but can credit reporters by name. Reports go to security@pengefix.no.<br>[Pengefix site footer, org. no. 937 165 560](https://pengefix.no)|
 |[Pexip](https://www.pexip.com)|[Policy](https://www.pexip.com/trust-center/vulnerability-disclosure)<br>[security.txt](https://pexip.com/.well-known/security.txt)|-|Reports go to securityreports@pexip.com. The video meeting company is based in Oslo.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/549300Y1KLIPPT7PLJ47)|
@@ -147,12 +148,15 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Brønnøysundregistrene](https://www.brreg.no)|[security.txt](https://www.brreg.no/.well-known/security.txt)|Norway's national company registers give cybersikkerhet@brreg.no.|
 |[Diett.no](https://www.diett.no)|[security.txt](https://diett.no/.well-known/security.txt)|Dietika AS runs the diet service. The file gives security@diett.no.<br>[Diett.no site footer, org. no. 997 110 420](https://diett.no)|
 |[DNB](https://www.dnb.no)|[security.txt](https://www.dnb.no/.well-known/security.txt)|Norway's largest bank names its incident response team at irt@dnb.no. Sbanken uses the same contact.<br>[DNB about page](https://www.dnb.no/en/about-us)|
+|[Dr.Dropin](https://www.drdropin.no)|[security.txt](https://drdropin.no/.well-known/security.txt)|The chain of medical clinics gives security@drdropin.com.|
 |[Fiken](https://fiken.no)|[security.txt](https://fiken.no/.well-known/security.txt)|The accounting software company gives security@fiken.no.|
 |[Forsvaret](https://www.forsvaret.no)|[security.txt](https://www.forsvaret.no/.well-known/security.txt)|-|
 |[Gelato](https://www.gelato.com)|[security.txt](https://www.gelato.com/.well-known/security.txt)|Report vulnerabilities to responsible.disclosure@gelato.com.<br>[Gelato Trust Centre](https://www.gelato.com/trust)|
 |[Gjensidige](https://www.gjensidige.no)|[security.txt](https://www.gjensidige.no/.well-known/security.txt)|The contact file gives sikkerhet@gjensidige.no and expires on 2026-12-31.|
+|[Hove West](https://hovewest.no)|[security.txt](https://hovewest.no/.well-known/security.txt)|The event equipment company in Stavanger gives websecurity@hovewest.no.<br>[Hove West site footer, org. no. 977 461 553](https://hovewest.no)|
 |[Kommunion](https://kommunion.no)|[security.txt](https://kommunion.no/.well-known/security.txt)|The contact file of the software company in Askim gives security@kommunion.no.<br>[Kommunion website](https://kommunion.no/)|
 |[Kongsberg Gruppen](https://www.kongsberg.com)|[security.txt](https://www.kongsberg.com/.well-known/security.txt)|Contact provided as plain text.|
+|[MF Norwegian School of Theology](https://www.mf.no)|[security.txt](https://mf.no/.well-known/security.txt)|The Oslo university college gives security@mf.no.|
 |[Midlaier](https://midlaier.no)|[security.txt](https://midlaier.no/.well-known/security.txt)|The company gives security@midlaier.no.<br>[Midlaier site footer, org. no. 931 422 936](https://midlaier.no)|
 |[Møller Mobility Group](https://moller.no)|[security.txt](https://moller.no/.well-known/security.txt)|The contact file of the car dealer group in Oslo gives itsecurity@moller.no.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/5299007KP4QRX6IGNE95)|
 |[Morrow Bank](https://morrowbank.com)|[security.txt](https://morrowbank.com/.well-known/security.txt)|The contact file of the consumer bank in Lysaker gives security@morrowbank.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/5967007LIEEXZXF0PK63)|
