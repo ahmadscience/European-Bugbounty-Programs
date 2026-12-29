@@ -1404,3 +1404,14 @@
   source: https://xertified.se/foretag/sakerhet/
   source_name: Xertified security page
   comment: The security product company tells how to report a flaw. Reports go to security@xertified.com.
+
+- name: AFA Försäkring
+  url: https://www.afaforsakring.se
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.afaforsakring.se/security.txt
+  source: https://www.afaforsakring.se
+  source_name: AFA Försäkring website
+  comment: The work insurance company gives security@afaforsakring.se.

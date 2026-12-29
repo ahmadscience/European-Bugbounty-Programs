@@ -2473,3 +2473,47 @@
   source: https://yeees.ch/
   source_name: Yeees! site footer
   comment: The shop in Sainte-Croix gives security@yeees.ch.
+
+- name: Centriq
+  url: https://www.centriq.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://centriq.ch/.well-known/security.txt
+  source: https://www.centriq.ch
+  source_name: Centriq website
+  comment: The IT services company gives incident-security@centriq.ch.
+
+- name: Energie 360°
+  url: https://www.energie360.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://energie360.ch/.well-known/security.txt
+  source: https://www.energie360.ch
+  source_name: Energie 360° site footer
+  comment: The Zurich energy company gives informationsecurity@energie360.ch.
+
+- name: Nagra
+  url: https://nagra.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://nagra.ch/.well-known/security.txt
+  source: https://nagra.ch
+  source_name: Nagra website
+  comment: The cooperative responsible for radioactive waste gives incidents@nagra.ch.
+
+- name: Swisscard
+  url: https://www.swisscard.ch
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://swisscard.ch/.well-known/security.txt
+  source: https://swisscard.ch/.well-known/security.txt
+  source_name: Swisscard contact file
+  comment: The credit card company gives security@swisscard.ch.

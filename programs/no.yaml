@@ -1584,3 +1584,14 @@
   source: https://teste.no
   source_name: Teste.no site footer, org. no. 996 706 354
   comment: Kloner AS runs the website testing service. The file gives security@kloner.no.
+
+- name: KLVR
+  url: https://klvr.no
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://klvr.no/.well-known/security.txt
+  source: https://klvr.no/.well-known/security.txt
+  source_name: KLVR contact file
+  comment: Klvr AS asks researchers to write to security@klvr.no before publishing.

@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Norway: 20 bug bounties, 70 disclosure policies and 43 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Norway: 20 bug bounties, 70 disclosure policies and 44 security contacts, each with a link to its source.
 
-**151 named entries** · 133 active · 15 uncertain · 3 paused
+**152 named entries** · 134 active · 15 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (10) · [Private bug bounties](#private-bug-bounties) (13) · [Disclosure policies](#disclosure-policies) (80) · [Contact only](#contact-only) (48) · [Hall of Fame](#hall-of-fame) (23)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (10) · [Private bug bounties](#private-bug-bounties) (13) · [Disclosure policies](#disclosure-policies) (80) · [Contact only](#contact-only) (49) · [Hall of Fame](#hall-of-fame) (23)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -161,6 +161,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Gelato](https://www.gelato.com)|[security.txt](https://www.gelato.com/.well-known/security.txt)|Report vulnerabilities to responsible.disclosure@gelato.com.<br>[Gelato Trust Centre](https://www.gelato.com/trust)|
 |[Gjensidige](https://www.gjensidige.no)|[security.txt](https://www.gjensidige.no/.well-known/security.txt)|The contact file gives sikkerhet@gjensidige.no and expires on 2026-12-31.|
 |[Hove West](https://hovewest.no)|[security.txt](https://hovewest.no/.well-known/security.txt)|The event equipment company in Stavanger gives websecurity@hovewest.no.<br>[Hove West site footer, org. no. 977 461 553](https://hovewest.no)|
+|[KLVR](https://klvr.no)|[security.txt](https://klvr.no/.well-known/security.txt)|Klvr AS asks researchers to write to security@klvr.no before publishing.|
 |[Kommunion](https://kommunion.no)|[security.txt](https://kommunion.no/.well-known/security.txt)|The contact file of the software company in Askim gives security@kommunion.no.<br>[Kommunion website](https://kommunion.no/)|
 |[Kongsberg Gruppen](https://www.kongsberg.com)|[security.txt](https://www.kongsberg.com/.well-known/security.txt)|Contact provided as plain text.|
 |[MF Norwegian School of Theology](https://www.mf.no)|[security.txt](https://mf.no/.well-known/security.txt)|The Oslo university college gives security@mf.no.|

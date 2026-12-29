@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Switzerland: 37 bug bounties, 123 disclosure policies and 67 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Switzerland: 37 bug bounties, 123 disclosure policies and 71 security contacts, each with a link to its source.
 
-**237 named entries** · 227 active · 8 uncertain · 2 paused
+**241 named entries** · 231 active · 8 uncertain · 2 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (39) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (126) · [Contact only](#contact-only) (71) · [Hall of Fame](#hall-of-fame) (6)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (39) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (126) · [Contact only](#contact-only) (75) · [Hall of Fame](#hall-of-fame) (6)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -220,6 +220,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[BVK](https://www.bvk.ch)|[security.txt](https://www.bvk.ch/.well-known/security.txt)|The pension fund gives incidents@bvk.ch.<br>[BVK website](https://www.bvk.ch)|
 |[Canton of Graubünden](https://www.gr.ch)|[security.txt](https://www.gr.ch/.well-known/security.txt)|The canton gives security@gr.ch.|
 |[Canton of Vaud](https://www.vd.ch)|[security.txt](https://www.vd.ch/.well-known/security.txt)|security.txt links to a VDP form that was unavailable when checked.|
+|[Centriq](https://www.centriq.ch)|[security.txt](https://centriq.ch/.well-known/security.txt)|The IT services company gives incident-security@centriq.ch.<br>[Centriq website](https://www.centriq.ch)|
 |[Ceruno](https://ceruno.ch)|[security.txt](https://ceruno.ch/.well-known/security.txt)|The IT security company in St. Gallen gives security@ceruno.ch.<br>[Ceruno contact page](https://ceruno.ch/kontakt)|
 |[Cilooth](https://dc.gg) - [DC.GG](https://dc.gg)|[security.txt](https://dc.gg/.well-known/security.txt)|The contact file gives contact@dc.gg and expires on 2027-09-01. Cilooth in Geneva runs the Discord link service.<br>[DC.GG terms](https://dc.gg/terms)|
 |[Cloudrexx](https://www.cloudrexx.com)|[security.txt](https://cloudrexx.com/security.txt)|The contact file of the website software company in Thun gives security@cloudrexx.com and has no expiry date.<br>[Cloudrexx imprint](https://www.cloudrexx.com/impressum)|
@@ -228,6 +229,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[CyberOps Advisory](https://cyberops.ch)|[security.txt](https://cyberops.ch/.well-known/security.txt)|The security consultancy gives security@cyberops.ch.<br>[CyberOps site footer](https://cyberops.ch)|
 |[cyon](https://www.cyon.ch)|[security.txt](https://www.cyon.ch/.well-known/security.txt)|-|
 |[Digitec Galaxus](https://www.galaxus.ch)|[security.txt](https://digitecgalaxus.ch/.well-known/security.txt)|The online shop gives vulnerability@digitecgalaxus.ch. The file links a policy at galaxus.ch/security, which blocked our automated check.|
+|[Energie 360°](https://www.energie360.ch)|[security.txt](https://energie360.ch/.well-known/security.txt)|The Zurich energy company gives informationsecurity@energie360.ch.<br>[Energie 360° site footer](https://www.energie360.ch)|
 |[ENSI](https://www.ensi.ch)|[security.txt](https://www.ensi.ch/.well-known/security.txt)|The Swiss nuclear safety regulator gives cybersecurity@ensi.ch.|
 |[FromDual](https://www.fromdual.com)|[security.txt](https://fromdual.ch/.well-known/security.txt)|The MySQL and MariaDB services company gives security@fromdual.com.<br>[FromDual website](https://www.fromdual.com/)|
 |[Galliker](https://galliker.com)|[security.txt](https://galliker.com/.well-known/security.txt)|The contact file of the logistics company in Altishofen gives security@galliker.com and expires on 2026-12-31.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/8945006DVBYGATMTTH53)|
@@ -243,6 +245,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Meeting.com](https://meeting-com.ch)|[security.txt](https://meeting-com.ch/.well-known/security.txt)|The company in Cheseaux gives securite@meeting-com.ch.<br>[Meeting.com site footer](https://meeting-com.ch/)|
 |[Migros](https://www.migros.ch)|[security.txt](https://www.migros.ch/.well-known/security.txt)|-|
 |[MilesGuard](https://milesguard.ch)|[security.txt](https://milesguard.ch/.well-known/security.txt)|The security company in St. Gallen gives security@milesguard.ch and a Signal contact.<br>[MilesGuard site footer](https://milesguard.ch)|
+|[Nagra](https://nagra.ch)|[security.txt](https://nagra.ch/.well-known/security.txt)|The cooperative responsible for radioactive waste gives incidents@nagra.ch.<br>[Nagra website](https://nagra.ch)|
 |[NeoVac](https://neovac.ch)|[security.txt](https://neovac.ch/.well-known/security.txt)|The metering and heating company gives securityissues@neovac.ch.<br>[NeoVac website](https://neovac.ch)|
 |[Oviva](https://oviva.com)|[security.txt](https://oviva.com/.well-known/security.txt)|The digital health company is Swiss. Its contact file gives security@oviva.com and links to a security page that blocks automated reading.<br>[Oviva about page](https://oviva.com/global/en/about-us/)|
 |[PostFinance](https://www.postfinance.ch)|[security.txt](https://www.postfinance.ch/.well-known/security.txt)|-|
@@ -256,6 +259,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Stiftung Wendepunkt](https://wende.ch)|[security.txt](https://wende.ch/.well-known/security.txt)|The foundation gives web.security@wende.ch.<br>[Stiftung Wendepunkt site footer](https://wende.ch/)|
 |[Submira](https://submira.ch)|[security.txt](https://submira.ch/.well-known/security.txt)|Innopulse Consulting GmbH in Zug runs the service. The file gives security@submira.ch.<br>[Submira trust page, CHE-219.727.921](https://submira.ch/en/trust)|
 |[Swiss TPH](https://www.swisstph.ch)|[security.txt](https://www.swisstph.ch/.well-known/security.txt)|The Swiss Tropical and Public Health Institute gives security@swisstph.ch.|
+|[Swisscard](https://www.swisscard.ch)|[security.txt](https://swisscard.ch/.well-known/security.txt)|The credit card company gives security@swisscard.ch.|
 |[SwissSign](https://www.swisssign.com)|[security.txt](https://www.swisssign.com/.well-known/security.txt)|-|
 |[SWITCH](https://www.switch.ch)|[security.txt](https://www.switch.ch/.well-known/security.txt)|SWITCH-CERT, also the .ch and .li registry.|
 |[SZU](https://www.szu.ch)|[security.txt](https://www.szu.ch/.well-known/security.txt)|The Sihltal Zürich Uetliberg railway asks for vulnerability reports at security@szu.ch.|

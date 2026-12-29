@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Sweden: 12 bug bounties, 60 disclosure policies and 52 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Sweden: 12 bug bounties, 60 disclosure policies and 53 security contacts, each with a link to its source.
 
-**136 named entries** · 124 active · 8 uncertain · 4 paused
+**137 named entries** · 125 active · 8 uncertain · 4 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (15) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (64) · [Contact only](#contact-only) (56) · [Hall of Fame](#hall-of-fame) (10)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (15) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (64) · [Contact only](#contact-only) (57) · [Hall of Fame](#hall-of-fame) (10)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -119,6 +119,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 
 |Organization|Reporting|Notes and source|
 |---|---|---|
+|[AFA Försäkring](https://www.afaforsakring.se)|[security.txt](https://www.afaforsakring.se/security.txt)|The work insurance company gives security@afaforsakring.se.<br>[AFA Försäkring website](https://www.afaforsakring.se)|
 |[Apoteket](https://www.apoteket.se)|[security.txt](https://www.apoteket.se/.well-known/security.txt)|-|
 |[Avanza](https://www.avanza.se)|[security.txt](https://www.avanza.se/.well-known/security.txt)|The security page linked as policy is rendered client-side; security.txt has no Expires field.|
 |[Blekinge Institute of Technology](https://www.bth.se)|[security.txt](https://www.bth.se/.well-known/security.txt)|-|
