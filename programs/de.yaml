@@ -3091,3 +3091,1184 @@
   source: https://riverty.com/en/imprint/
   source_name: Riverty imprint
   comment: Riverty Group GmbH in Baden-Baden runs the payment service. Reports go to vuln-disclosure@riverty.com.
+
+- name: Hotel Bayerischer Hof
+  url: https://bayerischerhof.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://bayerischerhof.de/.well-known/security.txt
+  source: https://bayerischerhof.de/.well-known/security.txt
+  source_name: Hotel Bayerischer Hof contact file
+  comment: The hotel in Munich gives securityreports.security@bayerischerhof.de.
+
+- name: basecom
+  url: https://basecom.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://bscm.systems/.well-known/security.txt
+  source: https://basecom.de
+  source_name: basecom website
+  comment: The digital agency from Osnabrück gives security@basecom.de.
+
+- name: CCC Veranstaltungsgesellschaft
+  url: https://cccv.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://cccv.de/.well-known/security.txt
+  source: https://cccv.de
+  source_name: CCC Veranstaltungsgesellschaft website
+  comment: The event company of the Chaos Computer Club gives incident@cccv.de.
+
+- name: Bayerische Landesärztekammer
+  url: https://www.blaek.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://blaek.de/.well-known/security.txt
+  source: https://www.blaek.de/
+  source_name: Bayerische Landesärztekammer website
+  comment: The medical chamber of Bavaria gives vl_security@blaek.de.
+
+- name: Cashlink
+  url: https://cashlink.de/de/
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://cashlink.de/.well-known/security.txt
+  source: https://cashlink.de/de/
+  source_name: Cashlink website
+  comment: The German digital securities company gives security@cashlink.de.
+
+- name: AUBI-plus
+  url: https://www.aubi-plus.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.aubi-plus.de/.well-known/security.txt
+  source: https://www.aubi-plus.de/
+  source_name: AUBI-plus website
+  comment: The German apprenticeship platform gives security@aubi-plus.de.
+
+- name: BKK GS
+  url: https://www.bkkgs.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.bkkgs.de/.well-known/security.txt
+  source: https://www.bkkgs.de/
+  source_name: BKK GS website
+  comment: The German health insurer gives security@bkkgs.de.
+
+- name: Böcker
+  url: https://boecker.de/de/
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://boecker.de/security.txt
+  source: https://boecker.de/de/
+  source_name: Böcker website
+  comment: The German maker of cranes and lifts gives it-security@boecker.de.
+
+- name: Bisping & Bisping
+  url: https://www.bisping.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://bisping.de/.well-known/security.txt
+  source: https://www.bisping.de/
+  source_name: Bisping & Bisping website
+  comment: The German internet provider gives support-security@bisping.de.
+
+- name: ContainerGrid
+  url: https://containergrid.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://containergrid.de/.well-known/security.txt
+  source: https://containergrid.de
+  source_name: ContainerGrid website
+  comment: The German platform for container trading gives security@containergrid.de.
+
+- name: Bundesamt für Naturschutz
+  url: https://www.bfn.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.bfn.de/.well-known/security.txt
+  source: https://www.bfn.de/
+  source_name: Bundesamt für Naturschutz website
+  comment: The German federal agency for nature conservation gives it-sicherheitsbeauftragter@bfn.de.
+
+- name: Stadt Braunschweig
+  url: https://www.braunschweig.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.braunschweig.de/.well-known/security.txt
+  source: https://www.braunschweig.de
+  source_name: Stadt Braunschweig website
+  comment: The German city gives IT-Sicherheit@braunschweig.de.
+
+- name: andrena objects
+  url: https://www.andrena.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.andrena.de/.well-known/security.txt
+  source: https://www.andrena.de/
+  source_name: andrena objects website
+  comment: The software company from Karlsruhe gives security@andrena.de.
+
+- name: Bundesdruckerei
+  url: https://www.bundesdruckerei.de/de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.bundesdruckerei.de/en/vulnerability-policy
+  rewards: []
+  security_txt: https://www.bundesdruckerei.de/.well-known/security.txt
+  source: https://www.bundesdruckerei.de/en/vulnerability-policy
+  source_name: Bundesdruckerei disclosure page
+  comment: The German federal printing and identity company takes reports at security@bdr.de.
+
+- name: Contilia
+  url: https://www.contilia.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.contilia.de/.well-known/security.txt
+  source: https://www.contilia.de
+  source_name: Contilia website
+  comment: The hospital group in the Ruhr area gives sicherheit@contilia.de.
+
+- name: Advantic
+  url: https://www.advantic.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.advantic.de/.well-known/security.txt
+  source: https://www.advantic.de
+  source_name: Advantic website
+  comment: The maker of a content system for German towns gives security@advantic.de.
+
+- name: Berliner Beauftragte für Datenschutz
+  url: https://www.datenschutz-berlin.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://datenschutz-berlin.de/.well-known/security.txt
+  source: https://www.datenschutz-berlin.de/
+  source_name: Berliner Beauftragte für Datenschutz website
+  comment: The data protection authority of Berlin gives infosec@datenschutz-berlin.de.
+
+- name: dbh Logistics IT
+  url: https://www.dbh.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://dbh.de/.well-known/security.txt
+  source: https://www.dbh.de
+  source_name: dbh Logistics IT website
+  comment: The logistics software company from Bremen gives security@dbh.de.
+
+- name: credativ
+  url: https://www.credativ.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.credativ.de/.well-known/security.txt
+  source: https://www.credativ.de
+  source_name: credativ website
+  comment: The German open source services company gives security@credativ.de.
+
+- name: CPA SoftwareConsult
+  url: https://www.cpa.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.cpa.de/.well-known/security.txt
+  source: https://www.cpa.de
+  source_name: CPA SoftwareConsult website
+  comment: The German software company gives security@cpa.de.
+
+- name: decide
+  url: https://decide.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://decide.de/service/sicherheit
+  rewards: []
+  security_txt: https://decide.de/.well-known/security.txt
+  source: https://decide.de/service/sicherheit
+  source_name: decide disclosure page
+  comment: The German digital agency takes reports at security@decide.de. It has no bug bounty.
+
+- name: DKB
+  url: https://www.dkb.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.dkb.de/security.txt
+  source: https://www.dkb.de/
+  source_name: DKB website
+  comment: The German direct bank gives vulnerabilities@dkb.de.
+
+- name: Dampsoft
+  url: https://www.dampsoft.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.dampsoft.de/.well-known/security.txt
+  source: https://www.dampsoft.de
+  source_name: Dampsoft website
+  comment: The German maker of dental practice software gives csirt@dampsoft.de.
+
+- name: Deutscher Fußball-Bund
+  url: https://www.dfb.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.dfb.de/richtlinie-koordinierte-schwachstellenoffenlegung
+  rewards: [hall-of-fame]
+  security_txt: https://www.dfb.de/.well-known/security.txt
+  source: https://www.dfb.de/richtlinie-koordinierte-schwachstellenoffenlegung
+  source_name: Deutscher Fußball-Bund disclosure page
+  comment: The German football association takes reports at security@dfb.de.
+
+- name: dotSource
+  url: https://www.dotsource.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://dotsource.de/.well-known/security.txt
+  source: https://www.dotsource.de
+  source_name: dotSource website
+  comment: The digital agency from Jena gives security@dotsource.de.
+
+- name: Euchner
+  url: https://www.euchner.com/en-us/
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.euchner.com/.well-known/security.txt
+  source: https://www.euchner.com/en-us/
+  source_name: Euchner website
+  comment: The German maker of industrial safety switches gives psirt@euchner.de.
+
+- name: FH Münster
+  url: https://www.fh-muenster.de/de/
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.fh-muenster.de/.well-known/security.txt
+  source: https://www.fh-muenster.de/de/
+  source_name: FH Münster website
+  comment: The university of applied sciences in Münster gives it-security@fh-muenster.de.
+
+- name: Fachhochschule Dortmund
+  url: https://www.fh-dortmund.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://fh-dortmund.de/.well-known/security.txt
+  source: https://www.fh-dortmund.de/
+  source_name: Fachhochschule Dortmund website
+  comment: The university of applied sciences in Dortmund gives it-sicherheitsvorfall@fh-dortmund.de.
+
+- name: FIZ Karlsruhe
+  url: https://www.fiz-karlsruhe.de/de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.fiz-karlsruhe.de/.well-known/security.txt
+  source: https://www.fiz-karlsruhe.de/de
+  source_name: FIZ Karlsruhe website
+  comment: The German information infrastructure institute gives it-security@fiz-karlsruhe.de.
+
+- name: Elsner Elektronik
+  url: https://www.elsner-elektronik.de/de/
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.elsner-elektronik.de/de/security
+  rewards: []
+  security_txt: https://www.elsner-elektronik.de/de/.well-known/security.txt
+  source: https://www.elsner-elektronik.de/de/security
+  source_name: Elsner Elektronik disclosure page
+  comment: The German maker of building automation takes reports at security@elsner-elektronik.de.
+
+- name: Famedly
+  url: https://www.famedly.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.famedly.com/responsible-vulnerability-disclosure
+  rewards: []
+  security_txt: https://famedly.de/.well-known/security.txt
+  source: https://www.famedly.com/responsible-vulnerability-disclosure
+  source_name: Famedly policy
+  comment: The German healthcare messenger company takes reports at security@famedly.com.
+
+- name: FloraPrima
+  url: https://www.floraprima.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://floraprima.de/.well-known/security.txt
+  source: https://www.floraprima.de
+  source_name: FloraPrima website
+  comment: The German flower delivery company gives security@floraprima.de.
+
+- name: Fachhochschule Potsdam
+  url: https://www.fh-potsdam.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://fh-potsdam.de/.well-known/security.txt
+  source: https://www.fh-potsdam.de
+  source_name: Fachhochschule Potsdam website
+  comment: The university of applied sciences in Potsdam gives security@fh-potsdam.de.
+
+- name: genua
+  url: https://www.genua.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.genua.de/datenschutzerklaerung/datenschutzhinweise
+  rewards: []
+  security_txt: https://www.genua.de/.well-known/security.txt
+  source: https://www.genua.de/datenschutzerklaerung/datenschutzhinweise
+  source_name: genua disclosure page
+  comment: The German maker of firewalls, part of the Bundesdruckerei group, takes reports at security@genua.de.
+
+- name: HanseMerkur
+  url: https://www.hansemerkur.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.hansemerkur.de/.well-known/security.txt
+  source: https://www.hansemerkur.de
+  source_name: HanseMerkur website
+  comment: The German insurer gives security@hansemerkur.de.
+
+- name: hkk Krankenkasse
+  url: https://www.hkk.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://hkk.de/.well-known/security.txt
+  source: https://www.hkk.de
+  source_name: hkk Krankenkasse website
+  comment: The German health insurer gives Informationssicherheit@hkk.de.
+
+- name: Intevation
+  url: https://intevation.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://intevation.de/.well-known/security.txt
+  source: https://intevation.de
+  source_name: Intevation website
+  comment: The free software company from Osnabrück gives security@intevation.de.
+
+- name: INP Greifswald
+  url: https://www.inp-greifswald.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.inp-greifswald.de/.well-known/security.txt
+  source: https://www.inp-greifswald.de/
+  source_name: INP Greifswald website
+  comment: The Leibniz institute for plasma research gives security.it@inp-greifswald.de.
+
+- name: Stadt Kaiserslautern
+  url: https://kaiserslautern.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://kaiserslautern.de/.well-known/security.txt
+  source: https://kaiserslautern.de
+  source_name: Stadt Kaiserslautern website
+  comment: The German city gives security@kaiserslautern.de.
+
+- name: hosting.de
+  url: https://hosting.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.hosting.de/ueber-uns/sicherheit/
+  rewards: [hall-of-fame]
+  security_txt: https://www.hosting.de/.well-known/security.txt
+  source: https://www.hosting.de/ueber-uns/sicherheit/
+  source_name: hosting.de disclosure page
+  comment: The German hosting company takes reports at security@hosting.de.
+
+- name: KMG Kliniken
+  url: https://kmg-kliniken.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://kmg-kliniken.de/.well-known/security.txt
+  source: https://kmg-kliniken.de
+  source_name: KMG Kliniken website
+  comment: The hospital group in north east Germany gives informationssicherheit@kmg-kliniken.de.
+
+- name: LernSax
+  url: https://lernsax.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://lernsax.de/.well-known/security.txt
+  source: https://lernsax.de
+  source_name: LernSax website
+  comment: The school platform of Saxony gives security@lernsax.de.
+
+- name: Max Delbrück Center
+  url: https://www.mdc-berlin.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.mdc-berlin.de/security.txt
+  source: https://www.mdc-berlin.de/
+  source_name: Max Delbrück Center website
+  comment: The medical research centre in Berlin gives cert@mdc-berlin.de.
+
+- name: Landkreis Marburg-Biedenkopf
+  url: https://www.marburg-biedenkopf.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.marburg-biedenkopf.de/.well-known/security.txt
+  source: https://www.marburg-biedenkopf.de/
+  source_name: Landkreis Marburg-Biedenkopf website
+  comment: The German district gives security@marburg-biedenkopf.de.
+
+- name: LogiTel
+  url: https://www.logitel.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://logitel.de/.well-known/security.txt
+  source: https://www.logitel.de/
+  source_name: LogiTel website
+  comment: The German phone contract seller gives it-sicherheit@logitel.de.
+
+- name: Kreis Unna
+  url: https://www.kreis-unna.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.kreis-unna.de/.well-known/security.txt
+  source: https://www.kreis-unna.de
+  source_name: Kreis Unna website
+  comment: The German district gives security@kreis-unna.de.
+
+- name: SaferPage
+  url: https://saferpage.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://saferpage.de/sicherheitskontakt
+  rewards: []
+  security_txt: https://saferpage.de/.well-known/security.txt
+  source: https://saferpage.de/sicherheitskontakt
+  source_name: SaferPage disclosure page
+  comment: The German website privacy scanner of HXT takes reports through its website.
+
+- name: REWE digital
+  url: https://rewe.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.rewe.de/.well-known/security.txt
+  source: https://www.rewe.de/.well-known/security.txt
+  source_name: REWE digital contact file
+  comment: The German supermarket group gives security@rewe-digital.com.
+
+- name: sourcepark
+  url: https://sourcepark.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://sourcepark.de/.well-known/security.txt
+  source: https://sourcepark.de
+  source_name: sourcepark website
+  comment: The German software company gives security@sourcepark.de.
+
+- name: secova
+  url: https://www.secova.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.secova.de/responsible-disclosure/
+  rewards: []
+  security_txt: https://www.secova.de/.well-known/security.txt
+  source: https://www.secova.de/responsible-disclosure/
+  source_name: secova disclosure page
+  comment: The German maker of workplace safety software takes reports at security@secova.de. It has no bug bounty.
+
+- name: SoSci Survey
+  url: https://www.soscisurvey.de
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.soscisurvey.de/en/security
+  rewards: [money]
+  security_txt: https://www.soscisurvey.de/.well-known/security.txt
+  source: https://www.soscisurvey.de/en/security
+  source_name: SoSci Survey policy
+  comment: The German online survey service takes reports at info@soscisurvey.de. Bounties typically range from EUR 25 to EUR 250.
+
+- name: RRZE
+  url: https://www.rrze.fau.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.rrze.fau.de/infocenter/kontakt-hilfe/sicherheitsvorfaelle/abuse/
+  rewards: []
+  security_txt: https://www.rrze.fau.de/.well-known/security.txt
+  source: https://www.rrze.fau.de/infocenter/kontakt-hilfe/sicherheitsvorfaelle/abuse/
+  source_name: RRZE disclosure page
+  comment: The computing centre of the University of Erlangen-Nuremberg takes reports at abuse@fau.de.
+
+- name: Freistaat Sachsen
+  url: https://www.sachsen.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.sachsen.de/.well-known/security.txt
+  source: https://www.sachsen.de/
+  source_name: Freistaat Sachsen website
+  comment: The German state gives sax.cert@cert.sachsen.de. The address is the state CERT.
+
+- name: Stadt Rosenheim
+  url: https://www.rosenheim.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.rosenheim.de/.well-known/security.txt
+  source: https://www.rosenheim.de/
+  source_name: Stadt Rosenheim website
+  comment: The German city gives IT+security@rosenheim.de.
+
+- name: SoftwareNotion
+  url: https://software-notion.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://software-notion.de/apps/focus-family
+  rewards: []
+  security_txt: https://software-notion.de/.well-known/security.txt
+  source: https://software-notion.de/apps/focus-family
+  source_name: SoftwareNotion disclosure page
+  comment: The German software company takes reports at security@software-notion.de.
+
+- name: Wöhler
+  url: https://www.woehler.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.woehler.de/.well-known/security.txt
+  source: https://www.woehler.de/
+  source_name: Wöhler website
+  comment: The German maker of measuring devices gives security@woehler.de.
+
+- name: WOBCOM
+  url: https://www.wobcom.de//
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.wobcom.de//.well-known/security.txt
+  source: https://www.wobcom.de//
+  source_name: WOBCOM website
+  comment: The telecom company from Wolfsburg gives security@wobcom.de.
+
+- name: EHEIM
+  url: https://eheim.com/en_GB
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://eheim.de/.well-known/security.txt
+  source: https://eheim.com/en_GB
+  source_name: EHEIM website
+  comment: The German aquarium equipment maker gives security@eheim.com.
+
+- name: Diakonissen Speyer
+  url: https://www.diakonissen.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://diakonissen.de/.well-known/security.txt
+  source: https://www.diakonissen.de/
+  source_name: Diakonissen Speyer website
+  comment: The German hospital and care group gives it-sicherheit@diakonissen.de.
+
+- name: Dresden International University
+  url: https://www.di-uni.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.di-uni.de/.well-known/security.txt
+  source: https://www.di-uni.de/
+  source_name: Dresden International University website
+  comment: The private university in Dresden gives security@di-uni.de.
+
+- name: DRS Deutsche Retail Services
+  url: https://www.drs-ag.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.drs-ag.de/responsible-disclosure/
+  rewards: []
+  security_txt: https://www.drs-ag.de/.well-known/security.txt
+  source: https://www.drs-ag.de/responsible-disclosure/
+  source_name: DRS Deutsche Retail Services disclosure page
+  comment: The German retail IT company takes reports at security@drs-ag.de.
+
+- name: DJE Kapital
+  url: https://www.dje.de/de/
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.dje.de/.well-known/security.txt
+  source: https://www.dje.de/de/
+  source_name: DJE Kapital website
+  comment: The German asset manager gives security@dje.de.
+
+- name: eBuSy
+  url: https://www.ebusy.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.ebusy.de/sicherheit-bei-ebusy/
+  rewards: []
+  security_txt: https://ebusy.de/.well-known/security.txt
+  source: https://www.ebusy.de/sicherheit-bei-ebusy/
+  source_name: eBuSy disclosure page
+  comment: The German booking system for sports venues takes reports at security@ebusy.de.
+
+- name: Domicil Senioren-Residenzen
+  url: https://www.domicil-seniorenresidenzen.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.domicil-seniorenresidenzen.de/.well-known/security.txt
+  source: https://www.domicil-seniorenresidenzen.de
+  source_name: Domicil Senioren-Residenzen website
+  comment: The German care home operator gives security@domicil-seniorenresidenzen.de.
+
+- name: GEMA
+  url: https://www.gema.de/de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.gema.de/.well-known/security.txt
+  source: https://www.gema.de/de
+  source_name: GEMA website
+  comment: The German music rights society gives infosec@gema.de.
+
+- name: IP SYSCON
+  url: https://www.ipsyscon.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.ipsyscon.de/trust-center
+  rewards: []
+  security_txt: https://ipsyscon.de/.well-known/security.txt
+  source: https://www.ipsyscon.de/trust-center
+  source_name: IP SYSCON disclosure page
+  comment: The German maker of asset and map software takes reports at security@ipsyscon.de.
+
+- name: IServ
+  url: https://iserv.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://iserv.de/.well-known/security.txt
+  source: https://iserv.de
+  source_name: IServ website
+  comment: The German school platform gives security@iserv.de.
+
+- name: Hekatron
+  url: https://www.hekatron.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.hekatron.de/.well-known/security.txt
+  source: https://www.hekatron.de
+  source_name: Hekatron website
+  comment: The German fire safety company gives psirt@hekatron.de.
+
+- name: govIT
+  url: https://www.govit.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.govit.de/.well-known/security.txt
+  source: https://www.govit.de
+  source_name: govIT website
+  comment: The German government IT company gives it-sicherheit@govit.de.
+
+- name: inett
+  url: https://www.inett.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.inett.de/sicherheitsluecken-melden
+  rewards: []
+  security_txt: https://www.inett.de/.well-known/security.txt
+  source: https://www.inett.de/sicherheitsluecken-melden
+  source_name: inett disclosure page
+  comment: The IT company from Saarbrücken takes reports at security@inett.de.
+
+- name: i-net software
+  url: https://inetsoftware.de/en/
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.inetsoftware.de/en/company/vulnerability-disclosure/
+  rewards: []
+  security_txt: https://inetsoftware.de/.well-known/security.txt
+  source: https://www.inetsoftware.de/en/company/vulnerability-disclosure/
+  source_name: i-net software policy
+  comment: The Berlin maker of reporting and help desk software takes reports at security@inetsoftware.de.
+
+- name: Jobflow
+  url: https://www.jobflow.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://jobflow.de/.well-known/security.txt
+  source: https://www.jobflow.de/
+  source_name: Jobflow website
+  comment: The German recruiting company gives security@jobflow.de.
+
+- name: IU Internationale Hochschule
+  url: https://www.iu.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.iu.de/.well-known/security.txt
+  source: https://www.iu.de/
+  source_name: IU Internationale Hochschule website
+  comment: The German private university gives security@iu.org.
+
+- name: IHK
+  url: https://www.ihk.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.ihk.de/blueprint/servlet/resource/blob/5577166/625486e86b45e14abf392e63719d3dff/security-data.txt?shortUrl=/.well-known/security.txt
+  source: https://www.ihk.de/
+  source_name: IHK website
+  comment: The German chambers of commerce and industry gives cert@gfi.ihk.de. The address is the shared CERT of the chambers.
+
+- name: GRUMA
+  url: https://www.gruma.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.gruma.de/.well-known/security.txt
+  source: https://www.gruma.de
+  source_name: GRUMA website
+  comment: The German forklift and farm machinery dealer gives infosec@gruma.de.
+
+- name: Stadt Ingolstadt
+  url: https://www.ingolstadt.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.ingolstadt.de/Schwachstelle-melden
+  rewards: []
+  security_txt: https://www.ingolstadt.de/.well-known/security.txt
+  source: https://www.ingolstadt.de/Schwachstelle-melden
+  source_name: Stadt Ingolstadt disclosure page
+  comment: The German city takes reports at security@ingolstadt.de. It may give a reward that depends on the severity.
+
+- name: Hochschule Bremen
+  url: https://www.hs-bremen.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.hs-bremen.de/en/security/disclosure-policy/
+  rewards: []
+  security_txt: https://www.hs-bremen.de/.well-known/security.txt
+  source: https://www.hs-bremen.de/en/security/disclosure-policy/
+  source_name: Hochschule Bremen disclosure page
+  comment: The university of applied sciences in Bremen takes reports at security@hs-bremen.de.
+
+- name: HOTSPLOTS
+  url: https://hotsplots.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://security.hotsplots.de/policy.php
+  rewards: []
+  security_txt: https://hotsplots.de/.well-known/security.txt
+  source: https://security.hotsplots.de/policy.php
+  source_name: HOTSPLOTS policy
+  comment: The German hotspot provider takes reports at security@hotsplots.de. It pays no rewards.
+
+- name: imbus
+  url: https://www.imbus.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.imbus.de/.well-known/security.txt
+  source: https://www.imbus.de
+  source_name: imbus website
+  comment: The German software testing company gives cert@imbus.de.
+
+- name: Hochschule Furtwangen
+  url: https://www.hs-furtwangen.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.hs-furtwangen.de/security.txt
+  source: https://www.hs-furtwangen.de
+  source_name: Hochschule Furtwangen website
+  comment: The university of applied sciences in the Black Forest gives isb@hs-furtwangen.de.
+
+- name: kernel concepts
+  url: https://www.kernelconcepts.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.kernelconcepts.de/.well-known/security.txt
+  source: https://www.kernelconcepts.de
+  source_name: kernel concepts website
+  comment: The German embedded Linux company gives security@kernelconcepts.de.
+
+- name: KKH
+  url: https://www.kkh.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.kkh.de/security.txt
+  source: https://www.kkh.de
+  source_name: KKH website
+  comment: The German health insurer gives cert@kkh.de.
+
+- name: Leibniz-Institut für Ostseeforschung Warnemünde
+  url: https://www.iow.de/de_index.html
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.iow.de/.well-known/security.txt
+  source: https://www.iow.de/de_index.html
+  source_name: Leibniz-Institut für Ostseeforschung Warnemünde website
+  comment: The Baltic Sea research institute gives security@iow.de.
+
+- name: Hochschule Koblenz
+  url: https://www.hs-koblenz.de/home
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.hs-koblenz.de/.well-known/security.txt
+  source: https://www.hs-koblenz.de/home
+  source_name: Hochschule Koblenz website
+  comment: The university of applied sciences in Koblenz gives security@hs-koblenz.de.
+
+- name: Novamag
+  url: https://novamag.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://novamag.de/.well-known/security.txt
+  source: https://novamag.de
+  source_name: Novamag website
+  comment: The German digital magazine software gives security@novamag.de.
+
+- name: Vision Systems
+  url: https://visionsystems.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.visionsystems.de/security/
+  rewards: []
+  security_txt: https://visionsystems.de/.well-known/security.txt
+  source: https://www.visionsystems.de/security/
+  source_name: Vision Systems policy
+  comment: The German maker of serial and industrial network devices takes reports at psirt@visionsystems.de. It pays no rewards.
+
+- name: Universität Duisburg-Essen
+  url: https://www.uni-due.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.uni-due.de/ciso/vulnerability_reporting_form.php
+  rewards: []
+  security_txt: https://www.uni-due.de/.well-known/security.txt
+  source: https://www.uni-due.de/ciso/vulnerability_reporting_form.php
+  source_name: Universität Duisburg-Essen disclosure page
+  comment: The German university takes reports at ciso@uni-due.de.
+
+- name: viadee
+  url: https://www.viadee.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.viadee.de/.well-known/security.txt
+  source: https://www.viadee.de/
+  source_name: viadee website
+  comment: The IT consultancy from Münster gives security@viadee.de.
+
+- name: Vallen Systeme
+  url: https://www.vallen.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.vallen.de/.well-known/security.txt
+  source: https://www.vallen.de/
+  source_name: Vallen Systeme website
+  comment: The German maker of acoustic test systems gives security@vallen.de.
+
+- name: "ÜSTRA"
+  url: https://www.uestra.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.uestra.de/.well-known/security.txt
+  source: https://www.uestra.de/
+  source_name: ÜSTRA website
+  comment: The public transport company of Hanover gives IT-Sicherheitsmanagement@uestra.de.
+
+- name: VDI/VDE Innovation + Technik
+  url: https://www.vdivde-it.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.vdivde-it.de/en/contact/
+  rewards: []
+  security_txt: https://vdivde-it.de/.well-known/security.txt
+  source: https://www.vdivde-it.de/en/contact/
+  source_name: VDI/VDE Innovation + Technik policy
+  comment: The German project management agency for innovation takes reports at isb@vdivde-it.de.
+
+- name: Widas
+  url: https://www.widas.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.cidaas.com/security/vulnerability-disclosure-policy/
+  rewards: []
+  security_txt: https://www.cidaas.com/.well-known/security.txt
+  source: https://www.cidaas.com/security/vulnerability-disclosure-policy/
+  source_name: Widas policy
+  comment: The German maker of the cidaas login service takes reports at security@widas.de. The contact file expired in May 2026.
+
+- name: Westfälische Verkehrsgesellschaft
+  url: https://www.wvg-online.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.wvg-online.de/.well-known/security.txt
+  source: https://www.wvg-online.de/
+  source_name: Westfälische Verkehrsgesellschaft website
+  comment: The bus and rail company group in Münster gives security@wvg-online.de.
+
+- name: Universität zu Lübeck
+  url: https://www.uni-luebeck.de/universitaet/universitaet.html
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.uni-luebeck.de/.well-known/security.txt
+  source: https://www.uni-luebeck.de/universitaet/universitaet.html
+  source_name: Universität zu Lübeck website
+  comment: The German university gives itsc.security@uni-luebeck.de.
+
+- name: Uniklinikum Erlangen
+  url: https://www.uk-erlangen.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.uk-erlangen.de/.well-known/security.txt
+  source: https://www.uk-erlangen.de
+  source_name: Uniklinikum Erlangen website
+  comment: The university hospital in Erlangen gives vulnerability@uk-erlangen.de.
+
+- name: Landeshauptstadt Wiesbaden
+  url: https://www.wiesbaden.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.wiesbaden.de/.well-known/security.txt
+  source: https://www.wiesbaden.de/
+  source_name: Landeshauptstadt Wiesbaden website
+  comment: The German city gives it-sicherheit@wiesbaden.de.
+
+- name: Univention
+  url: https://www.univention.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.univention.com/security-policy/
+  rewards: []
+  security_txt: https://univention.de/.well-known/security.txt
+  source: https://www.univention.com/security-policy/
+  source_name: Univention disclosure page
+  comment: The open source software company from Bremen takes reports at security@univention.de.
+
+- name: Technische Universität Hamburg
+  url: https://www.tuhh.de/tuhh/startseite
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.tuhh.de/.well-known/security.txt
+  source: https://www.tuhh.de/tuhh/startseite
+  source_name: Technische Universität Hamburg website
+  comment: The German university gives security@tuhh.de.
+
+- name: Virtueller Campus Rheinland-Pfalz
+  url: https://www.vcrp.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://vcrp.de/security.txt
+  source: https://www.vcrp.de/
+  source_name: Virtueller Campus Rheinland-Pfalz website
+  comment: The shared e-learning service of universities in Rhineland-Palatinate gives security@vcrp.de.
+
+- name: Verivox
+  url: https://www.verivox.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.verivox.de/.well-known/security.txt
+  source: https://www.verivox.de
+  source_name: Verivox website
+  comment: The German price comparison site gives itsecurity@verivox.com.
+
+- name: Bergische Universität Wuppertal
+  url: https://www.uni-wuppertal.de/de/
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.uni-wuppertal.de/.well-known/security.txt
+  source: https://www.uni-wuppertal.de/de/
+  source_name: Bergische Universität Wuppertal website
+  comment: The German university gives disclosure@uni-wuppertal.de.
+
+- name: Die Zieglerschen
+  url: https://www.zieglersche.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://zieglersche.de/.well-known/security.txt
+  source: https://www.zieglersche.de
+  source_name: Die Zieglerschen website
+  comment: The German social care organisation gives ITSecurity@zieglersche.de.
+
+- name: VBL
+  url: https://vbl.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.vbl.de/en/security-disclosure
+  rewards: []
+  security_txt: https://www.vbl.de/.well-known/security.txt
+  source: https://www.vbl.de/en/security-disclosure
+  source_name: VBL disclosure page
+  comment: The German public sector pension fund takes reports through its website.
+
+- name: wwschool
+  url: https://www.wwschool.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://wwschool.de/.well-known/security.txt
+  source: https://www.wwschool.de
+  source_name: wwschool website
+  comment: The German school platform of DigiOnline gives security@wwschool.de.
+
+- name: ZDH
+  url: https://www.zdh.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.zdh.de/.well-known/security.txt
+  source: https://www.zdh.de
+  source_name: ZDH website
+  comment: The German confederation of skilled crafts gives isb@zdh.de.

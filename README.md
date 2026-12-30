@@ -31,7 +31,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**3951 named entries** in 55 countries · 3787 active · 413 bug bounties · 1633 disclosure policies · 1741 contact only · Last updated 2026-12-29
+**4276 named entries** in 55 countries · 4112 active · 417 bug bounties · 1818 disclosure policies · 1877 contact only · Last updated 2026-12-29
 
 ## Countries
 
@@ -57,7 +57,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇫🇮 [Finland](countries/fi.md) | 10 | 58 | 78 | 146 |
 | 🇫🇷 [France](countries/fr.md) | 33 | 64 | 50 | 147 |
 | 🇬🇪 [Georgia](countries/ge.md) | - | 9 | 6 | 15 |
-| 🇩🇪 [Germany](countries/de.md) | 39 | 118 | 120 | 277 |
+| 🇩🇪 [Germany](countries/de.md) | 40 | 143 | 199 | 382 |
 | 🇬🇮 [Gibraltar](countries/gi.md) | - | 4 | 9 | 13 |
 | 🇬🇷 [Greece](countries/gr.md) | 1 | 12 | 11 | 24 |
 | 🇬🇬 [Guernsey](countries/gg.md) | - | 5 | 2 | 7 |
@@ -77,7 +77,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇲🇩 [Moldova](countries/md.md) | - | 9 | 19 | 28 |
 | 🇲🇨 [Monaco](countries/mc.md) | - | - | 2 | 2 |
 | 🇲🇪 [Montenegro](countries/me.md) | - | 1 | 7 | 8 |
-| 🇳🇱 [Netherlands](countries/nl.md) | 30 | 153 | 54 | 237 |
+| 🇳🇱 [Netherlands](countries/nl.md) | 32 | 283 | 82 | 397 |
 | 🇲🇰 [North Macedonia](countries/mk.md) | - | 3 | 13 | 16 |
 | 🇳🇴 [Norway](countries/no.md) | 20 | 81 | 85 | 186 |
 | 🇵🇱 [Poland](countries/pl.md) | 16 | 33 | 76 | 125 |
@@ -93,15 +93,15 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇨🇭 [Switzerland](countries/ch.md) | 39 | 139 | 164 | 342 |
 | 🇹🇷 [Türkiye](countries/tr.md) | 1 | 34 | 22 | 57 |
 | 🇺🇦 [Ukraine](countries/ua.md) | 5 | 9 | 33 | 47 |
-| 🇬🇧 [United Kingdom](countries/gb.md) | 50 | 92 | 45 | 187 |
+| 🇬🇧 [United Kingdom](countries/gb.md) | 51 | 122 | 74 | 247 |
 | 🇻🇦 Vatican City | - | - | - | - |
 | 🇪🇺 [European Union institutions](countries/eu.md) | - | 4 | - | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 4 | 14 |
-| **Total** | **413** | **1633** | **1741** | **3787** |
+| **Total** | **417** | **1818** | **1877** | **4112** |
 
 ## Public bug bounties with cash rewards
 
-359 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
+363 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -253,8 +253,10 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Flutter Entertainment](https://www.flutter.com) - Flutter UK and Ireland|🇬🇧 [United Kingdom](countries/gb.md)|[HackerOne](https://hackerone.com/flutteruki)|<span title="Money">💰</span>|Covers UK and Ireland brands such as Betfair, Paddy Power and Sky Betting and Gaming.|
 |[Fluvius](https://www.fluvius.be)|🇧🇪 [Belgium](countries/be.md)|[Intigriti](https://www.intigriti.com/programs/fluvius/fluvius/detail)|<span title="Money">💰</span>|-|
 |[Freedom Holding Corp](https://freedomholdingcorp.com)|🇰🇿 [Kazakhstan](countries/kz.md)|[Tumar.One](https://tumar.one/programs/78)|<span title="Money">💰</span>|The Tumar.One programme pays up to 300,000 KZT and covers group brands including ftel.kz, bankffin.kz and ticketon.kz.<br>Launched 2026|
+|[GBLT](https://gblt.nl)|🇳🇱 [Netherlands](countries/nl.md)|[Policy](https://gblt.nl/kwetsbaarheid-melden)|<span title="Money">💰</span>|The Dutch tax office for municipalities and water authorities takes reports at security@gblt.nl. A payment is possible for unknown high-risk flaws in MijnGBLT.|
 |[Gcore](https://gcore.com)|🇱🇺 [Luxembourg](countries/lu.md)|[Policy](https://gcore.com/bug-bounty-program/)|<span title="Money">💰</span>|The self-hosted bug bounty pays cash rewards for valid reports.<br>[Gcore about page](https://gcore.com/about)|
 |[Gearset](https://gearset.com)|🇬🇧 [United Kingdom](countries/gb.md)|[Bugcrowd](https://bugcrowd.com/engagements/gearset-mbb)|<span title="Money">💰</span>|-|
+|[Gemeente Westland](https://www.gemeentewestland.nl)|🇳🇱 [Netherlands](countries/nl.md)|[Policy](https://www.gemeentewestland.nl/over-deze-site/kwetsbaarheden-ict-systemen-melden/reporting-weak-spots-in-it-systems)|<span title="Money">💰</span>|The Dutch municipality takes reports at informatiebeveiliging@gemeentewestland.nl. Rewards go up to EUR 300.|
 |[GG International Limited](https://ggpoker.com) - GGPoker|🇮🇲 [Isle of Man](countries/im.md)|[Policy](https://ggpoker.com/ggpoker-bug-bounty-program/)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|The self-hosted bug bounty pays USD 100 to USD 50,000 and offers public recognition. The terms identify the Douglas company.<br>[GG International Limited operator terms](https://ggpoker.com/terms-conditions/)|
 |[Gladia](https://www.gladia.io)|🇫🇷 [France](countries/fr.md)|[Policy](https://www.gladia.io/bug-bounty)|<span title="Money">💰</span>|Rewards from 50 to 2,000 USD. The speech recognition company is based in Roubaix.<br>[Gladia legal notice](https://www.gladia.io/legal-notice)|
 |[Gmina Władysławowo](https://wladyslawowo.pl)|🇵🇱 [Poland](countries/pl.md)|[Policy](https://hack.cert.pl/programs/cciod-wladyslawowo/gmina-wladyslawowo/editions/2/)|<span title="Money">💰</span>|Municipality program run by CCIOD Władysławowo in monthly editions on CERT Polska's hack.cert.pl platform.<br>Launched Nov 2026|
@@ -395,6 +397,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[SolDevelo](https://www.soldevelo.com)|🇵🇱 [Poland](countries/pl.md)|[Bugcrowd](https://bugcrowd.com/engagements/soldevelo)|<span title="Money">💰</span>|Atlassian Marketplace app vendor.|
 |[Sophos](https://www.sophos.com)|🇬🇧 [United Kingdom](countries/gb.md)|[Bugcrowd](https://bugcrowd.com/engagements/sophos)|<span title="Money">💰</span>|-|
 |[Sorare](https://sorare.com)|🇫🇷 [France](countries/fr.md)|[HackerOne](https://hackerone.com/sorare)<br>[security.txt](https://sorare.com/.well-known/security.txt)|<span title="Money">💰</span>|-|
+|[SoSci Survey](https://www.soscisurvey.de)|🇩🇪 [Germany](countries/de.md)|[Policy](https://www.soscisurvey.de/en/security)<br>[security.txt](https://www.soscisurvey.de/.well-known/security.txt)|<span title="Money">💰</span>|The German online survey service takes reports at info@soscisurvey.de. Bounties typically range from EUR 25 to EUR 250.|
 |[SoundCloud](https://soundcloud.com)|🇩🇪 [Germany](countries/de.md)|[Bugcrowd](https://bugcrowd.com/engagements/soundcloud)|<span title="Money">💰</span>|Rewards of up to 4,500 USD on the roster. The music platform is registered in Berlin.<br>[SoundCloud imprint](https://soundcloud.com/imprint)|
 |[Spotify](https://www.spotify.com)|🇸🇪 [Sweden](countries/se.md)|[HackerOne](https://hackerone.com/spotify)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|[Spotify](https://www.spotify.com/us/bounty/)|
 |[STAGIL](https://www.stagil.com)|🇩🇪 [Germany](countries/de.md)|[Bugcrowd](https://bugcrowd.com/engagements/stagil)|<span title="Money">💰</span>|Atlassian Marketplace app vendor in Cologne. Rewards of up to 1,500 USD on the roster.<br>[Atlassian Marketplace vendor address](https://marketplace.atlassian.com/vendors/1212444)|
@@ -425,6 +428,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[TopV](https://topv.gg)|🇫🇷 [France](countries/fr.md)|[security.txt](https://topv.gg/.well-known/security.txt)|<span title="Hall of Fame">🏆</span> <span title="Money">💰</span>|The contact file gives contact@topv.gg and expires on 2027-12-31. The security contact file carries the rules. It offers public credit, premium access and case-by-case payment for critical issues.<br>[TopV legal notice](https://topv.gg/mentions-legales)|
 |[Torfs](https://www.torfs.be)|🇧🇪 [Belgium](countries/be.md)|[Intigriti](https://www.intigriti.com/programs/torfs/torfs/detail)|<span title="Money">💰</span>|-|
 |[Tothemoon](https://tothemoon.com)|🇨🇾 [Cyprus](countries/cy.md)|[HackenProof](https://hackenproof.com/programs/tothemoon-web)<br>[security.txt](https://tothemoon.com/.well-known/security.txt)|<span title="Money">💰</span>|The crypto platform pays 50 to 50,000 US dollars through HackenProof. Brilliantscope Trading Limited in Limassol runs it for the European Economic Area, and a Panama company may serve other regions.<br>[Tothemoon terms](https://tothemoon.com/faq/terms-of-use-43000509173)|
+|[Transport Made Simple](https://transportmadesimple.co.uk)|🇬🇧 [United Kingdom](countries/gb.md)|[Policy](https://transportmadesimple.co.uk/vulnerability-disclosure-program/)|<span title="Money">💰</span>|The UK transport software of Central Connect takes reports at contact@central-connect.co.uk. The reward is GBP 250 for a proven way to reach personal data.|
 |[Trendyol](https://www.trendyol.com)|🇹🇷 [Türkiye](countries/tr.md)|[HackerOne](https://hackerone.com/trendyol)|<span title="Money">💰</span>|The public HackerOne programme is run by DSM Grup for Trendyol, Dolap and Trendyol Go and pays USD 50 to USD 3,000 by severity.|
 |[Trip.com Group](https://www.trip.com) - [Skyscanner](https://www.skyscanner.net)|🇬🇧 [United Kingdom](countries/gb.md)|[Bugcrowd](https://bugcrowd.com/engagements/skyscanner)<br>[security.txt](https://www.skyscanner.net/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Skyscanner is an Edinburgh-based subsidiary of Trip.com Group.|
 |[Tripadvisor](https://www.tripadvisor.com) - [TheFork](https://www.thefork.com)|🇫🇷 [France](countries/fr.md)|[Bugcrowd](https://bugcrowd.com/engagements/thefork-mbb-og)|<span title="Money">💰</span>|TheFork is based in Paris.|
