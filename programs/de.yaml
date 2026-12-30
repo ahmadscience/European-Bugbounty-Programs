@@ -8459,3 +8459,508 @@
   source: https://www.solvimus.de/
   source_name: solvimus website
   comment: The German maker of metering gateways gives security@solvimus.de.
+
+- name: CRA Response Center
+  url: https://cra-response-center.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://cra-response-center.de/security-policy/
+  rewards: []
+  security_txt: https://cra-response-center.de/.well-known/security.txt
+  source: https://cra-response-center.de/security-policy/
+  source_name: CRA Response Center disclosure page
+  comment: The German CRA reporting service takes reports at psirt@cra-response-center.de.
+
+- name: Borago
+  url: https://borago.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://borago.de/.well-known/security.txt
+  source: https://borago.de
+  source_name: Borago website
+  comment: The German garden products shop gives security@borago.de.
+
+- name: Sprintwerk
+  url: https://canity.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://canity.de/security
+  rewards: []
+  security_txt: https://canity.de/.well-known/security.txt
+  source: https://canity.de/security
+  source_name: Sprintwerk policy
+  comment: The German maker of the dog trainer software CANITY takes reports at security@sprintwerk.de.
+
+- name: ragsuite
+  url: https://ragsuite.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://ragsuite.de/sicherheitsluecke-melden/
+  rewards: []
+  security_txt: https://ragsuite.de/.well-known/security.txt
+  source: https://ragsuite.de/sicherheitsluecke-melden/
+  source_name: ragsuite disclosure page
+  comment: The German AI knowledge platform of NITSAN takes reports at security@ragsuite.de.
+
+- name: Techeve
+  url: https://techeve.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://techeve.de/bug-bounty/
+  rewards: []
+  security_txt: https://techeve.de/.well-known/security.txt
+  source: https://techeve.de/bug-bounty/
+  source_name: Techeve disclosure page
+  comment: The German web and hosting company from Thuringia takes reports at security@techeve.de.
+
+- name: awesome IT
+  url: https://awesome-it.de/de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://awesome-it.de/.well-known/security.txt
+  source: https://awesome-it.de/de
+  source_name: awesome IT website
+  comment: The German cloud infrastructure company gives ciso@awesome-it.de.
+
+- name: Vision in Automation
+  url: https://vision-in-automation.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://vision-in-automation.de/cvd-richtlinie/
+  rewards: []
+  security_txt: https://vision-in-automation.de/.well-known/security.txt
+  source: https://vision-in-automation.de/cvd-richtlinie/
+  source_name: Vision in Automation policy
+  comment: The German machine vision company takes reports at psirt@vision-in-automation.de.
+
+- name: Strama-MPS
+  url: https://www.strama-mps.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.strama-mps.de/en/security
+  rewards: []
+  security_txt: https://www.strama-mps.de/.well-known/security.txt
+  source: https://www.strama-mps.de/en/security
+  source_name: Strama-MPS policy
+  comment: The German maker of assembly and test machines takes reports at security@strama-mps.de.
+
+- name: VON ARDENNE
+  url: https://vonardenne.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://vonardenne.de/.well-known/security.txt
+  source: https://vonardenne.de
+  source_name: VON ARDENNE website
+  comment: The German maker of vacuum coating systems gives cert@vonardenne.com.
+
+- name: S&N Group
+  url: https://www.sn-group.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.sn-group.de/vulnerability-disclosure/
+  rewards: []
+  security_txt: https://www.sn-group.de/.well-known/security.txt
+  source: https://www.sn-group.de/vulnerability-disclosure/
+  source_name: S&N Group policy
+  comment: The German software company takes reports at productsecurity@sn-group.de.
+
+- name: X2E
+  url: https://x2e.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://x2e.de/.well-known/security.txt
+  source: https://x2e.de
+  source_name: X2E website
+  comment: The German maker of vehicle data loggers gives psirt@x2e.de.
+
+- name: JoJo IT
+  url: https://jojo.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://jojo.de/.well-known/security.txt
+  source: https://jojo.de/
+  source_name: JoJo IT website
+  comment: The German IT company from Lich gives security@jojo.de.
+
+- name: AccountDesk
+  url: https://www.accountdesk.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.accountdesk.de/sicherheit
+  rewards: []
+  source: https://www.accountdesk.de/sicherheit
+  source_name: AccountDesk disclosure page
+  comment: The German accounting software takes reports through its website.
+
+- name: BAS
+  url: https://bas-on.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://bas-on.de/en/report-vulnerability
+  rewards: []
+  source: https://bas-on.de/en/report-vulnerability
+  source_name: BAS policy
+  comment: The German maker of fibre network components takes reports at info@bas-on.de.
+
+- name: Baumann Automation
+  url: https://www.baumann-gmbh.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.baumann-gmbh.de/en/Cybersecurity/
+  rewards: []
+  source: https://www.baumann-gmbh.de/en/Cybersecurity/
+  source_name: Baumann Automation disclosure page
+  comment: The German automation machine maker takes reports through its website.
+
+- name: Billance
+  url: https://billance.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://billance.de/en/security
+  rewards: []
+  source: https://billance.de/en/security
+  source_name: Billance disclosure page
+  comment: The German invoicing software takes reports at security@billance.de.
+
+- name: BundesMessenger
+  url: https://bundesmessenger.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://bundesmessenger.de/en/security
+  rewards: []
+  source: https://bundesmessenger.de/en/security
+  source_name: BundesMessenger policy
+  comment: The secure messenger of the German public sector, run by BWI, takes reports at bundesmessenger@bwi.de.
+
+- name: BURKHARDT+WEBER
+  url: https://burkhardt-weber.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://burkhardt-weber.de/en/services/general-product-safety-vulnerability-disclosure-psirt/
+  rewards: []
+  source: https://burkhardt-weber.de/en/services/general-product-safety-vulnerability-disclosure-psirt/
+  source_name: BURKHARDT+WEBER policy
+  comment: The German maker of machining centres takes reports at security@burkhardt-weber.de.
+
+- name: CORONIC
+  url: https://www.coronic.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.coronic.de/security/disclosure/
+  rewards: []
+  source: https://www.coronic.de/security/disclosure/
+  source_name: CORONIC disclosure page
+  comment: The German security software company takes reports at security@coronic.de.
+
+- name: easyRadiology
+  url: https://easyradiology.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://easyradiology.de/responsible-disclosure/
+  rewards: []
+  source: https://easyradiology.de/responsible-disclosure/
+  source_name: easyRadiology disclosure page
+  comment: The German medical image sharing company takes reports at info@easyradiology.net.
+
+- name: CSS AG
+  url: https://egecko.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://egecko.de/responsible-disclosure-policy/
+  rewards: []
+  source: https://egecko.de/responsible-disclosure-policy/
+  source_name: CSS AG disclosure page
+  comment: The German maker of the business software eGecko takes reports through its website.
+
+- name: epis Automation
+  url: https://www.epis.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.epis.de/en/security/
+  rewards: []
+  source: https://www.epis.de/en/security/
+  source_name: epis Automation policy
+  comment: The German industrial automation company takes reports at security@epis.de.
+
+- name: EMDE Automation
+  url: https://www.emde.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.emde.de/en/security/
+  rewards: []
+  source: https://www.emde.de/en/security/
+  source_name: EMDE Automation disclosure page
+  comment: The German automation company takes reports at schwachstellenmeldung@emde.de.
+
+- name: Gosign
+  url: https://www.gosign.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.gosign.de/en/security/
+  rewards: []
+  source: https://www.gosign.de/en/security/
+  source_name: Gosign disclosure page
+  comment: The German digital agency takes reports through its website.
+
+- name: gh0stservice
+  url: https://gh0stservice.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://gh0stservice.com/en/security
+  rewards: []
+  source: https://gh0stservice.com/en/security
+  source_name: gh0stservice policy
+  comment: The German cloud company takes reports at info@gh0stservice.com.
+
+- name: KOCO MOTION
+  url: https://www.kocomotion.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.kocomotion.de/en/vulnerability-disclosure-policy/
+  rewards: []
+  source: https://www.kocomotion.de/en/vulnerability-disclosure-policy/
+  source_name: KOCO MOTION policy
+  comment: The German maker of electric drives takes reports at compliance@koco-group.com.
+
+- name: Lagetisch
+  url: https://lagetisch.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://lagetisch.de/sicherheit
+  rewards: []
+  source: https://lagetisch.de/sicherheit
+  source_name: Lagetisch disclosure page
+  comment: The German situation map software takes reports at security@lagetisch.de.
+
+- name: MBS
+  url: https://en.mbs-solutions.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://en.mbs-solutions.de/schwachstelle-melden
+  rewards: []
+  source: https://en.mbs-solutions.de/schwachstelle-melden
+  source_name: MBS disclosure page
+  comment: The German building automation gateway maker takes reports at psirt@mbs-solutions.de.
+
+- name: Metreg Technologies
+  url: https://www.metreg-technologies.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.metreg-technologies.de/en/vulnerability-disclosure
+  rewards: []
+  source: https://www.metreg-technologies.de/en/vulnerability-disclosure
+  source_name: Metreg Technologies policy
+  comment: The German maker of measuring technology takes reports through its website.
+
+- name: neuro11
+  url: https://neuro11.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://neuro11.de/mhighp/security/
+  rewards: []
+  source: https://neuro11.de/mhighp/security/
+  source_name: neuro11 disclosure page
+  comment: The German pain therapy device company takes reports at legal@mhighp.com.
+
+- name: Secretary42
+  url: https://secretary42.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://secretary42.de/security/
+  rewards: []
+  source: https://secretary42.de/security/
+  source_name: Secretary42 policy
+  comment: The German AI assistant of insight42 takes reports at security@insight42.com.
+
+- name: SecuMailer
+  url: https://secumailer.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://secumailer.de/responsible-disclosure/
+  rewards: []
+  source: https://secumailer.de/responsible-disclosure/
+  source_name: SecuMailer disclosure page
+  comment: The German email security company takes reports at info@secumailer.com.
+
+- name: ServiceERP
+  url: https://service-erp.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://service-erp.de/leitlinien-zur-offenlegung-von-schwachstellen/
+  rewards: []
+  source: https://service-erp.de/leitlinien-zur-offenlegung-von-schwachstellen/
+  source_name: ServiceERP disclosure page
+  comment: The German field service software company takes reports through its website.
+
+- name: tecalor
+  url: https://www.tecalor.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.tecalor.de/de/unternehmen/unternehmen-ueberblick/ueber-tecalor/compliance/cybersicherheit.html
+  rewards: []
+  source: https://www.tecalor.de/de/unternehmen/unternehmen-ueberblick/ueber-tecalor/compliance/cybersicherheit.html
+  source_name: tecalor policy
+  comment: The German heat pump company of the Stiebel Eltron group takes reports at security@stiebel-eltron.com.
+
+- name: M.O.P.
+  url: https://www.tom-instandhaltungssoftware.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.tom-instandhaltungssoftware.de/cvd/
+  rewards: []
+  source: https://www.tom-instandhaltungssoftware.de/cvd/
+  source_name: M.O.P. policy
+  comment: The German maker of the maintenance software TOM takes reports at datenschutz@mop-zwickau.de.
+
+- name: Unitec
+  url: https://unitec.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://unitec.de/sicherheit
+  rewards: []
+  source: https://unitec.de/sicherheit
+  source_name: Unitec policy
+  comment: The German engineering data software company takes reports at security@unitec.de.
+
+- name: Vivodepot
+  url: https://vivodepot.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://vivodepot.de/sicherheit.html
+  rewards: []
+  source: https://vivodepot.de/sicherheit.html
+  source_name: Vivodepot policy
+  comment: The German digital estate planning service takes reports at security@vivodepot.de.
+
+- name: Vizitcard
+  url: https://vizitcard.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://vizitcard.de/sicherheit
+  rewards: []
+  source: https://vizitcard.de/sicherheit
+  source_name: Vizitcard disclosure page
+  comment: The German digital business card service takes reports at security@vizitcard.de.
+
+- name: SoftVision Development
+  url: https://docs.webpdf.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://docs.webpdf.de/security/faq/
+  rewards: []
+  source: https://docs.webpdf.de/security/faq/
+  source_name: SoftVision Development disclosure page
+  comment: The German maker of the PDF software webPDF takes reports at security@softvision.de.
+
+- name: GOHA Systems
+  url: https://panther-hr.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://panther-hr.de/sicherheit
+  rewards: []
+  security_txt: https://panther-hr.de/.well-known/security.txt
+  source: https://panther-hr.de/sicherheit
+  source_name: GOHA Systems disclosure page
+  comment: The German maker of the HR software Panther HR takes reports at security@panther-hr.de.
+
+- name: OXOM
+  url: https://oxom.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://oxom.de/security
+  rewards: []
+  security_txt: https://oxom.de/.well-known/security.txt
+  source: https://oxom.de/security
+  source_name: OXOM disclosure page
+  comment: The German link page service of PeoplesSquare takes reports at security@oxom.de.
+
+- name: niteflite networxx
+  url: https://www.niteflite.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.niteflite.de/security.txt
+  source: https://www.niteflite.de/
+  source_name: niteflite networxx website
+  comment: The German IT service company gives ISB@niteflite.de.
+
+- name: Admijalo
+  url: https://admijalo.de
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://admijalo.de/bug-bounty/
+  rewards: [money]
+  security_txt: https://admijalo.de/.well-known/security.txt
+  source: https://admijalo.de/bug-bounty/
+  source_name: Admijalo policy
+  comment: The German cyber security company takes reports at security@admijalo.de. It pays 50 to 1,500 euros.
+
+- name: TROESTER
+  url: https://www.troester.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.troester.de/.well-known/security.txt
+  source: https://www.troester.de/
+  source_name: TROESTER website
+  comment: The German maker of extrusion machines takes reports through its website.
+
+- name: iSYS Software
+  url: https://www.isys.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://isys.de/.well-known/security.txt
+  source: https://www.isys.de/
+  source_name: iSYS Software website
+  comment: The German software company gives security@isys.de.

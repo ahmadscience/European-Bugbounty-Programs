@@ -31,7 +31,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**4998 named entries** in 55 countries · 4833 active · 422 bug bounties · 2116 disclosure policies · 2295 contact only · Last updated 2026-12-30
+**5116 named entries** in 55 countries · 4951 active · 425 bug bounties · 2197 disclosure policies · 2329 contact only · Last updated 2026-12-30
 
 ## Countries
 
@@ -57,7 +57,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇫🇮 [Finland](countries/fi.md) | 10 | 58 | 78 | 146 |
 | 🇫🇷 [France](countries/fr.md) | 33 | 64 | 50 | 147 |
 | 🇬🇪 [Georgia](countries/ge.md) | - | 9 | 6 | 15 |
-| 🇩🇪 [Germany](countries/de.md) | 42 | 241 | 470 | 753 |
+| 🇩🇪 [Germany](countries/de.md) | 43 | 277 | 478 | 798 |
 | 🇬🇮 [Gibraltar](countries/gi.md) | - | 4 | 9 | 13 |
 | 🇬🇷 [Greece](countries/gr.md) | 1 | 12 | 11 | 24 |
 | 🇬🇬 [Guernsey](countries/gg.md) | - | 5 | 2 | 7 |
@@ -77,7 +77,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇲🇩 [Moldova](countries/md.md) | - | 9 | 19 | 28 |
 | 🇲🇨 [Monaco](countries/mc.md) | - | - | 2 | 2 |
 | 🇲🇪 [Montenegro](countries/me.md) | - | 1 | 7 | 8 |
-| 🇳🇱 [Netherlands](countries/nl.md) | 34 | 400 | 184 | 618 |
+| 🇳🇱 [Netherlands](countries/nl.md) | 36 | 426 | 200 | 662 |
 | 🇲🇰 [North Macedonia](countries/mk.md) | - | 3 | 13 | 16 |
 | 🇳🇴 [Norway](countries/no.md) | 20 | 81 | 85 | 186 |
 | 🇵🇱 [Poland](countries/pl.md) | 16 | 33 | 76 | 125 |
@@ -93,15 +93,15 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇨🇭 [Switzerland](countries/ch.md) | 39 | 139 | 164 | 342 |
 | 🇹🇷 [Türkiye](countries/tr.md) | 1 | 34 | 22 | 57 |
 | 🇺🇦 [Ukraine](countries/ua.md) | 5 | 9 | 33 | 47 |
-| 🇬🇧 [United Kingdom](countries/gb.md) | 52 | 205 | 119 | 376 |
+| 🇬🇧 [United Kingdom](countries/gb.md) | 52 | 224 | 129 | 405 |
 | 🇻🇦 Vatican City | - | - | - | - |
 | 🇪🇺 [European Union institutions](countries/eu.md) | - | 4 | - | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 4 | 14 |
-| **Total** | **422** | **2116** | **2295** | **4833** |
+| **Total** | **425** | **2197** | **2329** | **4951** |
 
 ## Public bug bounties with cash rewards
 
-367 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
+370 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -118,11 +118,13 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Acronis](https://www.acronis.com)|🇨🇭 [Switzerland](countries/ch.md)|[HackerOne](https://hackerone.com/acronis)|<span title="Money">💰</span>|-|
 |[Active24](https://www.active24.cz)|🇨🇿 [Czechia](countries/cz.md)|[Policy](https://faq.active24.com/cz/933388-Hl%C3%A1%C5%A1en%C3%AD-bezpe%C4%8Dnostn%C3%ADch-zranitelnost%C3%AD)<br>[security.txt](https://active24.cz/.well-known/security.txt)|<span title="Money">💰</span>|Promises a financial reward for vulnerabilities rated serious.|
 |[Adevinta](https://adevinta.com) - [Marktplaats](https://www.marktplaats.nl)|🇳🇱 [Netherlands](countries/nl.md)|[Policy](https://www.marktplaats.nl/i/help/veilig-en-succesvol/responsible-disclosure-program.dot.html)<br>[security.txt](https://www.marktplaats.nl/.well-known/security.txt)|<span title="Money">💰</span>|-|
+|[Admijalo](https://admijalo.de)|🇩🇪 [Germany](countries/de.md)|[Policy](https://admijalo.de/bug-bounty/)<br>[security.txt](https://admijalo.de/.well-known/security.txt)|<span title="Money">💰</span>|The German cyber security company takes reports at security@admijalo.de. It pays 50 to 1,500 euros.|
 |[Aelbox](https://aelbox.com)|🇧🇬 [Bulgaria](countries/bg.md)|[Bugcrowd](https://bugcrowd.com/engagements/aelbox)|<span title="Money">💰</span>|Atlassian Marketplace app vendor in Sofia. Rewards of up to 1,500 USD on the roster.<br>[Atlassian Marketplace vendor address](https://marketplace.atlassian.com/vendors/1215786)|
 |[AgilePulse](https://agilepulse.co)|🇬🇧 [United Kingdom](countries/gb.md)|[Bugcrowd](https://bugcrowd.com/engagements/agile-pulse)|<span title="Money">💰</span>|Atlassian Marketplace app vendor in Waterlooville. Rewards of up to 1,500 USD on the roster.<br>[Atlassian Marketplace vendor address](https://marketplace.atlassian.com/vendors/1225397)|
 |[Agilis LT](https://www.simple-reports.com)|🇱🇹 [Lithuania](countries/lt.md)|[Bugcrowd](https://bugcrowd.com/engagements/agilislt)|<span title="Money">💰</span>|Atlassian Marketplace app vendor in Vilnius. Rewards of up to 1,500 USD on the roster.<br>[Atlassian Marketplace vendor address](https://marketplace.atlassian.com/vendors/1215481)|
 |[Aikido Security](https://www.aikido.dev)|🇧🇪 [Belgium](countries/be.md)|[Intigriti](https://www.intigriti.com/programs/aikido/aikido/detail)<br>[security.txt](https://aikido.dev/.well-known/security.txt)|<span title="Money">💰</span>|-|
 |[AirVPN](https://airvpn.org)|🇮🇹 [Italy](countries/it.md)|[Policy](https://airvpn.org/security_policy/)<br>[security.txt](https://airvpn.org/.well-known/security.txt)|<span title="Money">💰</span>|Critical reports earn at least 300 EUR. Reports go to security@airvpn.org. The VPN service is registered in Perugia.<br>[AirVPN privacy notice](https://airvpn.org/privacy/)|
+|[AIStudio](https://www.aistudio.nl)|🇳🇱 [Netherlands](countries/nl.md)|[Policy](https://www.aistudio.nl/responsible-disclosure)<br>[security.txt](https://www.aistudio.nl/.well-known/security.txt)|<span title="Money">💰</span>|The Dutch AI software company takes reports at security@aistudio.nl. It pays for serious vulnerabilities and sets the amount per report.|
 |[Aiven](https://aiven.io)|🇫🇮 [Finland](countries/fi.md)|[Bugcrowd](https://bugcrowd.com/engagements/aiven-mbb-og)|<span title="Money">💰</span>|The programme lists rewards of up to 25,000 USD. The cloud data platform has its head office in Helsinki.<br>[Aiven contact page](https://aiven.io/contact)|
 |[Akimat of Astana city](https://www.gov.kz/memleket/entities/astana?lang=ru)|🇰🇿 [Kazakhstan](countries/kz.md)|[Tumar.One](https://tumar.one/programs/28)|<span title="Money">💰</span>|The Tumar.One programme pays about 900 KZT per point and covers systems of the Astana city administration.<br>Launched 2023|
 |[Akimat of the Ulytau District](https://www.gov.kz/memleket/entities/ulytau?lang=ru)|🇰🇿 [Kazakhstan](countries/kz.md)|[Tumar.One](https://tumar.one/programs/76)|<span title="Money">💰</span>|The Tumar.One programme pays about 900 KZT per point and lists a maximum payout of USD 180.<br>Launched 2025|
@@ -265,6 +267,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Gmina Władysławowo](https://wladyslawowo.pl)|🇵🇱 [Poland](countries/pl.md)|[Policy](https://hack.cert.pl/programs/cciod-wladyslawowo/gmina-wladyslawowo/editions/2/)|<span title="Money">💰</span>|Municipality program run by CCIOD Władysławowo in monthly editions on CERT Polska's hack.cert.pl platform.<br>Launched Nov 2026|
 |[GMX](https://www.gmx.net)|🇩🇪 [Germany](countries/de.md)|[Policy](https://bugbounty.gmx.net/)<br>[security.txt](https://gmx.net/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|The reward depends on the effect on users. The email service is run by 1&1 Mail & Media GmbH.<br>[GMX imprint](https://www.gmx.net/impressum/)|
 |[GObugfree](https://gobugfree.com)|🇨🇭 [Switzerland](countries/ch.md)|[Policy](https://app.gobugfree.com/public/engagements/gobugfree-org/bbh)<br>[security.txt](https://gobugfree.com/.well-known/security.txt)|<span title="Money">💰</span>|The platform's own programme.|
+|[GR de Bevelanden](https://www.grdebevelanden.nl)|🇳🇱 [Netherlands](countries/nl.md)|[Policy](https://www.grdebevelanden.nl/coordinated-vulnerability-disclosure)<br>[security.txt](https://www.grdebevelanden.nl/.well-known/security.txt)|<span title="Money">💰</span>|The shared services organisation of municipalities in Zeeland takes reports at security@grdebevelanden.nl. It pays up to 300 euros.|
 |[Guardian360](https://guardian360.net)|🇳🇱 [Netherlands](countries/nl.md)|[Policy](https://guardian360.net/coordinated-vulnerability-disclosure/)<br>[security.txt](https://guardian360.net/.well-known/security.txt)|<span title="Money">💰</span> <span title="Swag">👕</span>|Rewards range from a T-shirt to gift vouchers worth up to 300 euros.|
 |[Halyk Bank](https://halykbank.kz) - Online banking services|🇰🇿 [Kazakhstan](countries/kz.md)|[Tumar.One](https://tumar.one/programs/52)|<span title="Money">💰</span>|The Tumar.One programme pays up to 300,000 KZT at high severity and lists a maximum payout of USD 1,000.<br>Launched 2025|
 |[Health Info Net](https://www.hin.ch)|🇨🇭 [Switzerland](countries/ch.md)|[Policy](https://app.gobugfree.com/public/engagements/health-info-net/health-info-net)|<span title="Money">💰</span>|Hosted on GObugfree, a Swiss bug bounty platform.|
