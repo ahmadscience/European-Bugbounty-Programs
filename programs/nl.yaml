@@ -7683,3 +7683,208 @@
   source: https://underdark.nl
   source_name: Innerheight Internet Diensten website
   comment: The Dutch internet services company gives security@underdark.nl.
+
+- name: CJG Rijnmond
+  url: https://cjgrijnmond.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://cjgrijnmond.nl/.well-known/security.txt
+  source: https://cjgrijnmond.nl
+  source_name: CJG Rijnmond website
+  comment: The youth health care organisation in the Rotterdam region gives security@cjgrijnmond.nl.
+
+- name: De Toetsenmaker
+  url: https://detoetsenmaker.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://detoetsenmaker.nl/.well-known/security.txt
+  source: https://detoetsenmaker.nl
+  source_name: De Toetsenmaker website
+  comment: The Dutch exam and test development company gives security@detoetsenmaker.nl.
+
+- name: Fiber Nederland
+  url: https://fiber.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://fiber.nl/.well-known/security.txt
+  source: https://fiber.nl
+  source_name: Fiber Nederland website
+  comment: The Dutch fibre internet provider gives infosec@fibergroep.nl.
+
+- name: Digital Impact
+  url: https://digitalimpact.nl/nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://digitalimpact.nl/.well-known/security.txt
+  source: https://digitalimpact.nl/nl
+  source_name: Digital Impact website
+  comment: The Dutch AI and marketing company gives security@digitalimpact.nl.
+
+- name: Hoogheemraadschap van Rijnland
+  url: https://www.rijnland.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.rijnland.nl/contact/meldpunt/kwetsbaarheden-in-onze-systemen/
+  rewards: []
+  security_txt: https://www.rijnland.nl/.well-known/security.txt
+  source: https://www.rijnland.nl/contact/meldpunt/kwetsbaarheden-in-onze-systemen/
+  source_name: Hoogheemraadschap van Rijnland disclosure page
+  comment: The Dutch water authority takes reports at ServiceDesk-ICT@rijnland.net. It gives a reward that depends on the severity.
+
+- name: Alzheimer Nederland
+  url: https://www.alzheimer-nederland.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.alzheimer-nederland.nl/responsible-disclosure
+  rewards: []
+  security_txt: https://www.alzheimer-nederland.nl/.well-known/security.txt
+  source: https://www.alzheimer-nederland.nl/
+  source_name: Alzheimer Nederland website
+  comment: The Dutch dementia charity takes reports at security@alzheimer-nederland.nl.
+
+- name: Pameijer
+  url: https://pameijer.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://pameijer.nl/.well-known/security.txt
+  source: https://pameijer.nl
+  source_name: Pameijer website
+  comment: The Dutch care and support organisation gives privacyinformatieveiligheid@pameijer.nl.
+
+- name: soChicken
+  url: https://sochicken.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://sochicken.nl/.well-known/security.txt
+  source: https://sochicken.nl
+  source_name: soChicken website
+  comment: The Dutch personal development site gives security@sochicken.nl.
+
+- name: Cross Internet
+  url: https://www.crossinternet.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.crossinternet.nl/.well-known/security.txt
+  source: https://www.crossinternet.nl/
+  source_name: Cross Internet website
+  comment: The Dutch web agency gives security@crossinternet.nl.
+
+- name: Rivas Zorggroep
+  url: https://www.rivas.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.rivas.nl/over-rivas/privacy-en-veiligheid/beveiligingsprobleem-melden/
+  rewards: []
+  security_txt: https://www.rivas.nl/.well-known/security.txt
+  source: https://www.rivas.nl/over-rivas/privacy-en-veiligheid/beveiligingsprobleem-melden/
+  source_name: Rivas Zorggroep disclosure page
+  comment: The Dutch care group takes reports at responsible-disclosure@rivas.nl.
+
+- name: Gemeente Barneveld
+  url: https://www.barneveld.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.barneveld.nl/melding-of-klacht/datalek-melden
+  rewards: []
+  security_txt: https://www.barneveld.nl/.well-known/security.txt
+  source: https://www.barneveld.nl/melding-of-klacht/datalek-melden
+  source_name: Gemeente Barneveld disclosure page
+  comment: The Dutch municipality takes reports through its website. The contact file expired in May 2025.
+
+- name: ExamenBureau Installatietechniek
+  url: https://www.examenbureau-installatietechniek.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.examenbureau-installatietechniek.nl/.well-known/security.txt
+  source: https://www.examenbureau-installatietechniek.nl/
+  source_name: ExamenBureau Installatietechniek website
+  comment: The Dutch exam organisation for installation engineers gives security@examenbureau-installatietechniek.nl.
+
+- name: Gemeente Staphorst
+  url: https://www.staphorst.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.staphorst.nl/meld-datalek-beveiligingslek-zwakke-plek-of-misbruik-computersystemen
+  rewards: []
+  security_txt: https://www.staphorst.nl/.well-known/security.txt
+  source: https://www.staphorst.nl/meld-datalek-beveiligingslek-zwakke-plek-of-misbruik-computersystemen
+  source_name: Gemeente Staphorst policy
+  comment: The Dutch municipality takes reports through its website.
+
+- name: PUM
+  url: https://www.pum.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://pum.nl/.well-known/security.txt
+  source: https://www.pum.nl/
+  source_name: PUM website
+  comment: The Dutch organisation of volunteer business experts gives security-officer@pum.nl.
+
+- name: Gemeente Stichtse Vecht
+  url: https://www.stichtsevecht.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.stichtsevecht.nl/over-deze-website/kwetsbaarheid-ict-of-beveiligingslek-melden/
+  rewards: []
+  security_txt: https://www.stichtsevecht.nl/.well-known/security.txt
+  source: https://www.stichtsevecht.nl/over-deze-website/kwetsbaarheid-ict-of-beveiligingslek-melden/
+  source_name: Gemeente Stichtse Vecht disclosure page
+  comment: The Dutch municipality takes reports at i-beveiliging@stichtsevecht.nl.
+
+- name: xxllnc
+  url: https://xxllnc.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://xxllnc.nl/beleid-en-voorwaarden
+  rewards: []
+  security_txt: https://xxllnc.nl/.well-known/security.txt
+  source: https://xxllnc.nl/beleid-en-voorwaarden
+  source_name: xxllnc disclosure page
+  comment: The Dutch software company for public administrations takes reports at security@xxllnc.nl. It gives a small reward that depends on the severity.
+
+- name: Gemeente Zaanstad
+  url: https://www.zaanstad.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.zaanstad.nl/.well-known/security.txt
+  source: https://www.zaanstad.nl
+  source_name: Gemeente Zaanstad website
+  comment: The Dutch city gives informatieveiligheid@zaanstad.nl.
+
+- name: Roadwise Group
+  url: https://tollvignettes.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://digitalevignetten.de/en_gb/responsible-disclosure-policy
+  rewards: []
+  source: https://digitalevignetten.de/en_gb/responsible-disclosure-policy
+  source_name: Roadwise Group policy
+  comment: The Dutch seller of toll vignettes takes reports at support@tollvignettes.com. It gives a reward that depends on the severity.

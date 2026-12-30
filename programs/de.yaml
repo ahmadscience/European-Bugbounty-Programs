@@ -9250,3 +9250,231 @@
   source: https://www.vantarion.de/sicherheitsluecke-melden/
   source_name: Vantarion disclosure page
   comment: The German compliance software company takes reports at security@vantarion.de.
+
+- name: Coding 9
+  url: https://coding9.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://coding9.de/.well-known/security.txt
+  source: https://coding9.de
+  source_name: Coding 9 website
+  comment: The German digital agency gives security@coding9.de.
+
+- name: LegacyMind
+  url: https://www.legacymind.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.legacymind.de/sicherheit/schwachstelle-melden
+  rewards: []
+  security_txt: https://www.legacymind.de/.well-known/security.txt
+  source: https://www.legacymind.de/sicherheit/schwachstelle-melden
+  source_name: LegacyMind disclosure page
+  comment: The German firmware analysis company takes reports at security@legacymind.de.
+
+- name: Blackfort Technology
+  url: https://blackfort-tec.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://blackfort-tec.de/schwachstelle-melden
+  rewards: []
+  security_txt: https://blackfort-tec.de/.well-known/security.txt
+  source: https://blackfort-tec.de/schwachstelle-melden
+  source_name: Blackfort Technology policy
+  comment: The German information security company takes reports at security@blackfort-tec.de.
+
+- name: HGDEVS
+  url: https://hgdevs.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://hgdevs.de/.well-known/security.txt
+  source: https://hgdevs.de
+  source_name: HGDEVS website
+  comment: The IT company from Ulm gives security@hgdevs.eu.
+
+- name: MB-ITiL
+  url: https://mb-itil.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://mb-itil.de/.well-known/security.txt
+  source: https://mb-itil.de
+  source_name: MB-ITiL website
+  comment: The German software company gives security@mb-itil.de.
+
+- name: Elinava
+  url: https://elinava.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://elinava.de/security-policy/
+  rewards: []
+  security_txt: https://elinava.de/.well-known/security.txt
+  source: https://elinava.de/security-policy/
+  source_name: Elinava policy
+  comment: The German software company takes reports at feedback@elinava.de.
+
+- name: Holigov
+  url: https://holigov.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://holigov.de/sicherheit
+  rewards: []
+  security_txt: https://holigov.de/.well-known/security.txt
+  source: https://holigov.de/sicherheit
+  source_name: Holigov disclosure page
+  comment: The German software company takes reports at hello@holigov.de.
+
+- name: HEC
+  url: https://hec.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://hec.de/.well-known/security.txt
+  source: https://hec.de
+  source_name: HEC website
+  comment: The software company from Bremen gives hec-sicherheit@hec.de.
+
+- name: move elevator
+  url: https://www.move-elevator.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.move-elevator.de/security-policy
+  rewards: []
+  security_txt: https://www.move-elevator.de/.well-known/security.txt
+  source: https://www.move-elevator.de/security-policy
+  source_name: move elevator disclosure page
+  comment: The German digital agency takes reports at security@move-elevator.de.
+
+- name: forty-four
+  url: https://www.forty-four.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.forty-four.de/.well-known/security.txt
+  source: https://www.forty-four.de/
+  source_name: forty-four website
+  comment: The digital agency from Koblenz gives security@forty-four.de.
+
+- name: Metalogie
+  url: https://www.metalogie.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.metalogie.de/security
+  rewards: []
+  security_txt: https://www.metalogie.de/.well-known/security.txt
+  source: https://www.metalogie.de/security
+  source_name: Metalogie disclosure page
+  comment: The German laboratory and quality software company takes reports at security@metalogie.de.
+
+- name: Micromata
+  url: https://www.micromata.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.micromata.de/sicherheit/
+  rewards: []
+  security_txt: https://www.micromata.de/.well-known/security.txt
+  source: https://www.micromata.de/sicherheit/
+  source_name: Micromata disclosure page
+  comment: The German software company from Kassel takes reports through its website.
+
+- name: NewTec
+  url: https://www.newtec.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.newtec.de/security/cvd-policy
+  rewards: []
+  security_txt: https://www.newtec.de/.well-known/security.txt
+  source: https://www.newtec.de/security/cvd-policy
+  source_name: NewTec policy
+  comment: The German functional safety and embedded security company takes reports at security@newtec.de.
+
+- name: Ruxiom
+  url: https://ruxiom.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ruxiom.de/.well-known/security.txt
+  source: https://ruxiom.de
+  source_name: Ruxiom website
+  comment: The German web development company gives security@ruxiom.de.
+
+- name: VIDEC Data Engineering
+  url: https://videc.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://videc.de/.well-known/security.txt
+  source: https://videc.de
+  source_name: VIDEC Data Engineering website
+  comment: The German industrial software and security company gives security@videc.de.
+
+- name: Nash!Com
+  url: https://nashcom.de/nshweb/pages/home.htm
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://nashcom.de/.well-known/security.txt
+  source: https://nashcom.de/nshweb/pages/home.htm
+  source_name: Nash!Com website
+  comment: The German HCL Domino software company gives psirt@nashcom.de.
+
+- name: Mitkov Systems
+  url: https://www.mitkov-systems.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.mitkov-systems.de/richtlinie-zur-koordinierten-offenlegung-von-schwachstellen
+  rewards: []
+  source: https://www.mitkov-systems.de/richtlinie-zur-koordinierten-offenlegung-von-schwachstellen
+  source_name: Mitkov Systems disclosure page
+  comment: The German hardware and software company from Bensheim takes reports at security@mitkov-systems.de.
+
+- name: IVG Energy Solutions
+  url: https://ivg-energy-solutions.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://ivg-energy-solutions.de/sicherheit
+  rewards: []
+  source: https://ivg-energy-solutions.de/sicherheit
+  source_name: IVG Energy Solutions disclosure page
+  comment: The German energy company takes reports at info@ivg-energy-solutions.de.
+
+- name: Tiefel Gartengeräte
+  url: https://www.tiefel-gartengeraete.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.tiefel-gartengeraete.de/sicherheitsluecken-melden/
+  rewards: []
+  source: https://www.tiefel-gartengeraete.de/sicherheitsluecken-melden/
+  source_name: Tiefel Gartengeräte disclosure page
+  comment: The German garden equipment shop takes reports at info@tiefel-gartengeraete.de.
+
+- name: SAMSON
+  url: https://www.ubix.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.ubix.de/vulnerability-report/
+  rewards: []
+  source: https://www.ubix.de/vulnerability-report/
+  source_name: SAMSON disclosure page
+  comment: The German valve maker, on its platform ubix, takes reports at info-ubix-de@samsongroup.com.
