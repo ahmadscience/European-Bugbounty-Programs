@@ -10597,3 +10597,227 @@
   source: https://security.tuerantuer.org/policy.txt
   source_name: Digitalfabrik Tür an Tür disclosure page
   comment: The nonprofit from Augsburg behind the Integreat app takes reports at security@tuerantuer.org.
+
+- name: AMIC
+  url: https://www.amic.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.amic.de/leitlinien-zur-offenlegung-von-schwachstellen/
+  rewards: []
+  source: https://www.amic.de/leitlinien-zur-offenlegung-von-schwachstellen/
+  source_name: AMIC disclosure page
+  comment: The German maker of software for agricultural trade takes reports through its website.
+
+- name: Assurances du Crédit Mutuel
+  url: https://www.acmdeutschland.de
+  unit: ACM Deutschland
+  unit_url: https://www.acmdeutschland.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.acmdeutschland.de/en/legal-information/vulnerability-disclosure-policy.html
+  rewards: []
+  source: https://www.acmdeutschland.de/en/legal-information/vulnerability-disclosure-policy.html
+  source_name: Assurances du Crédit Mutuel policy
+  comment: The German arm of the French insurer takes reports through its CERT.
+
+- name: Codext
+  url: https://codext.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://autoseo.codext.de/security
+  rewards: []
+  source: https://autoseo.codext.de/security
+  source_name: Codext disclosure page
+  comment: The German maker of the AutoSEO software takes reports at security@codext.de.
+
+- name: DeDeNet
+  url: https://dedenet.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://dedenet.de/schwachstelle-melden
+  rewards: []
+  source: https://dedenet.de/schwachstelle-melden
+  source_name: DeDeNet disclosure page
+  comment: The German maker of mobile IT software takes reports at security@dedenet.de.
+
+- name: EXAKT
+  url: https://www.exakt.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.exakt.de/en/security/
+  rewards: []
+  source: https://www.exakt.de/en/security/
+  source_name: EXAKT policy
+  comment: The German maker of three roll mills and lab machines takes reports at info@exakt.de.
+
+- name: FEIG ELECTRONIC
+  url: https://www.feig.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.feig.de/en/cyber-security/
+  rewards: []
+  source: https://www.feig.de/en/cyber-security/
+  source_name: FEIG ELECTRONIC disclosure page
+  comment: The German maker of RFID readers and gate controllers takes reports through its website.
+
+- name: bella Extrudex
+  url: https://extrudex.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://extrudex.de/en/service/report-a-security-vulnerability-cvd
+  rewards: []
+  source: https://extrudex.de/en/service/report-a-security-vulnerability-cvd
+  source_name: bella Extrudex policy
+  comment: The German maker of extrusion machines takes reports at info@extrudex.de.
+
+- name: HALaser Systems
+  url: https://halaser.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://halaser.de/security.php
+  rewards: []
+  source: https://halaser.de/security.php
+  source_name: HALaser Systems disclosure page
+  comment: The German maker of laser controllers takes reports through its website.
+
+- name: iQLASE
+  url: https://iqlase.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://iqlase.de/en/cvd-policy.html
+  rewards: []
+  source: https://iqlase.de/en/cvd-policy.html
+  source_name: iQLASE policy
+  comment: The German maker of laser process control systems takes reports at security@iqlase.de.
+
+- name: Lapmaster Wolters
+  url: https://lapmaster-wolters.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://lapmaster-wolters.de/security
+  rewards: []
+  source: https://lapmaster-wolters.de/security
+  source_name: Lapmaster Wolters policy
+  comment: The German maker of lapping and polishing machines takes reports through its website.
+
+- name: KLOTZ
+  url: https://www.klotz.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.klotz.de/security/
+  rewards: []
+  source: https://www.klotz.de/security/
+  source_name: KLOTZ disclosure page
+  comment: The German maker of special purpose machines takes reports through its website.
+
+- name: MTG
+  url: https://mtg.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://mtg.de/en/vulnerability-report/
+  rewards: []
+  source: https://mtg.de/en/vulnerability-report/
+  source_name: MTG disclosure page
+  comment: The German maker of encryption and key management software takes reports at security@mtg.de.
+
+- name: Numerik Jena
+  url: https://www.numerikjena.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.numerikjena.de/unternehmen-name/cyber-security/
+  rewards: []
+  source: https://www.numerikjena.de/unternehmen-name/cyber-security/
+  source_name: Numerik Jena policy
+  comment: The German maker of position encoders takes reports through its website.
+
+- name: ProPerforma
+  url: https://www.properforma.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.properforma.de/sicherheit/
+  rewards: []
+  source: https://www.properforma.de/sicherheit/
+  source_name: ProPerforma disclosure page
+  comment: The German digital marketing agency takes reports at security@properforma.de.
+
+- name: Randstad
+  url: https://www.randstad.de
+  unit: Randstad Deutschland
+  unit_url: https://www.randstad.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.randstad.de/ueber-randstad/meldung-von-schwachstellen-der-sicherheit/
+  rewards: []
+  source: https://www.randstad.de/ueber-randstad/meldung-von-schwachstellen-der-sicherheit/
+  source_name: Randstad disclosure page
+  comment: The German arm of the Dutch staffing group takes reports through its website.
+
+- name: SEP
+  url: https://www.sep.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.sep.de/sep-sesam/sep-sesam/disclosurepolicy/
+  rewards: []
+  source: https://www.sep.de/sep-sesam/sep-sesam/disclosurepolicy/
+  source_name: SEP policy
+  comment: The German maker of the backup software SEP sesam takes reports through its website.
+
+- name: soft Xpansion
+  url: https://soft-xpansion.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://soft-xpansion.de/security/
+  rewards: []
+  source: https://soft-xpansion.de/security/
+  source_name: soft Xpansion disclosure page
+  comment: The German PDF software company takes reports at security@soft-xpansion.com.
+
+- name: SOREL
+  url: https://www.sorel.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.sorel.de/it/security/
+  rewards: []
+  source: https://www.sorel.de/it/security/
+  source_name: SOREL disclosure page
+  comment: The German maker of heating controllers takes reports at cybersecurity@sorel.de.
+
+- name: soffico
+  url: https://soffico.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://soffico.de/responsible-disclosure/
+  rewards: []
+  source: https://soffico.de/responsible-disclosure/
+  source_name: soffico disclosure page
+  comment: The German maker of the integration platform Orchestra takes reports through its website.
+
+- name: Webservices Engineering
+  url: https://webservices-engineering.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://real-estate-management.webservices-engineering.de/de/security
+  rewards: []
+  source: https://real-estate-management.webservices-engineering.de/de/security
+  source_name: Webservices Engineering disclosure page
+  comment: The German maker of property management software takes reports at real-estate-management@webservices-engineering.de.
