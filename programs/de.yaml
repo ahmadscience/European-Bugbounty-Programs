@@ -5439,7 +5439,7 @@
   security_txt: https://foodsharing.de/security.txt
   source: https://foodsharing.de
   source_name: foodsharing website
-  comment: The German food sharing platform gives security@foodsharing.network.
+  comment: The German food sharing platform gives security@foodsharing.network. The contact file expired in January 2026.
 
 - name: Fun Forest
   url: https://funforest.de
@@ -7507,7 +7507,7 @@
   security_txt: https://www.uni-paderborn.de/security.txt
   source: https://www.uni-paderborn.de/
   source_name: Universität Paderborn website
-  comment: The German university gives informationssicherheit@uni-paderborn.de.
+  comment: The German university gives informationssicherheit@uni-paderborn.de. The contact file expired in December 2026.
 
 - name: Universität Ulm
   url: https://www.uni-ulm.de

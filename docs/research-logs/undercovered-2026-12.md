@@ -1052,3 +1052,64 @@ About 26,600 pages with a policy-like address were read: 12,539 Swiss, 5,227 Nor
 - BVK, Spital Uster, BRACK.CH, Energie 360°, CHUV, Unisanté, the Canton of Zug, the Canton of Schwyz, BitHawk, the University of Lausanne, RomandIX, NTNU, Midlaier, CalWin, YourStore, Berg-Hansen, Centriq, Kommunalbanken, instride, AFA Försäkring, Solnet, Dinotronic, Kantonsspital Baselland, Vontobel, EKZ, RBS, Zünd, Riverty, Vogel and Förvaltaren end on 2026-12-30 or 2026-12-31. Bare Bitcoin, DealGuru and Garagehjälpen end on 2027-01-01. Vetlanda and Sävsjö end on 2027-01-22, and Fremtind, scip, Billerud and ewl by the end of January.
 
 **Link check.** On 2026-12-29 a full check of 11,028 URLs, run before the last 44 entries, returned 10,491 ok, 529 blocked and 8 dead. All eight are the older entries already known: SNYFT, Verify.ge and the Canton of Jura. The addresses added after that were opened separately and none returned 404.
+
+## Host-inventory pass · the Netherlands, the United Kingdom and Germany · 2026-12-30
+
+**Method.** Same as the pass over [Switzerland, Norway and Sweden](#host-inventory-pass--switzerland-norway-and-sweden--2026-12-29). The December Common Crawl index gave 876,022 Dutch, 1,288,862 British and 2,595,014 German domains. The top-site lists of Tranco, Umbrella and Majestic were asked first, then policy addresses and public bodies, then the domains with the most captured pages, up to 100,000 per country. About 4.46 million domains of the three countries have not been asked. Policy pages were read with a generic link-checker user agent.
+
+Two official lists were used for government sites: the [Dutch register of government organizations](https://organisaties.overheid.nl/archive/exportOO.xml) with 1,237 domains, and the [list of gov.uk domain names](https://www.gov.uk/government/publications/list-of-gov-uk-domain-names) with 5,547. Germany publishes no such list, so about 4,549 government hosts were picked by name from the crawl index and the state portals.
+
+| Country domain | Domains asked | Contact files found | Refused (403) | TLS, connection or timeout failures |
+|---|---|---|---|---|
+| .nl | 100,000 | 10,749 | 4,480 | 8,590 |
+| .uk | 100,000 | 2,107 | 31,629 | 7,559 |
+| .de | 100,000 | 4,868 | 7,963 | 10,230 |
+
+Almost half of the most visited British sites answered 403. They are counted as refused and were not asked another way, so large British companies are the clearest gap in this pass.
+
+About 140,000 addresses that looked like policy pages were read: 27,070 Dutch, 58,455 British and 54,433 German. Parent and contact domains named in the files were asked for their own file.
+
+**Operators.** Each new entry rests on the site's imprint, terms, privacy page or footer, or on the contact file itself where the organization is plainly the owner.
+
+**Programs with published rewards**
+
+- GR de Bevelanden pays up to EUR 300. AUNOVIS pays up to EUR 1,000, and Admijalo EUR 50 to 1,500. SoSci Survey pays EUR 25 to 250, Brain Payroll GBP 25 to 100, Transport Made Simple GBP 250, Gemeente Westland up to EUR 300 and Gemeente Goeree-Overflakkee up to EUR 250.
+- Crisp, AIStudio, dogado, lise, eXtreme Hosting and Yellenge run bounty programs and decide the amount themselves or do not state it. eXtreme Hosting requires researchers to register before they test.
+- WhiteHats, ONVZ and other Dutch organizations promise a reward that depends on severity but call it a disclosure policy. They are listed without a reward tag, and the comment says what they promise.
+- Gift cards and small presents are tagged as swag.
+
+**What was added.** 1,715 entries: Germany 772, the Netherlands 702, the United Kingdom 238, and one each for Sweden, Austria and Belgium.
+
+**Shared mailboxes.** 214 government sites in Rhineland-Palatinate name security@cert.rlp.de, and 88 in Brandenburg name cert@zit-bb.brandenburg.de. Each is listed once, under the state body that runs the mailbox. Menzis, GGD Zuid-Limburg, GR de Bevelanden, Fashion Musthaves and Slash2 also use one address for several sites and are listed once.
+
+**Rejected**
+
+- Supplier mailboxes on customer sites, such as Advantic, OWL-IT, hennemannundspeck, roxit, Hitcom, nol-is, SIS Schwerin, ODAV, Yard, iWink, DotMove and inspire.scot.
+- Dutch central government pages that send reporters to the NCSC. The NCSC is listed.
+- Operator outside Europe: Emsisoft, Wayfair, Ancestry, Autodesk, Getty Images, Red Hat, Tanium, AOL, Miraheze, Play Digital Signage and Nextdoor.
+- Already listed under the parent or owner: Conclusion, freenet, GMX, LogPulse, PHYTEC, Second Love, UX, Wortell, Honest Burgers, iwoca, the Ministry of Justice, Company.info, BerlinOnline, Daikin and Strama-MPS.
+- Sole traders, private individuals and hobby sites. A Dutch VAT number that starts with NL00 marks a sole trader.
+- NMMN. Its contact file names a reporting page that returns 404 and otherwise a data protection mailbox.
+- A general mailbox only and no policy found: Bildkontakte and many small agencies.
+
+**Leads left for later**
+
+- Page refused: MoneyHelper, Oldenzaal, daliono.de, bounty.kloots.nl, trimbos.nl and Christleton parish council.
+- Expired files with no readable policy: CACI UK, ANS, Greggs, the Natural History Museum, North York Moors, Utility Warehouse, Greenwheels, IJsselgemeenten, FITKO, renewableweb and slimverbruik. FITKO also names it-sicherheit@fitko.de on govdata.de.
+- Operator not named or not confirmed: Kollestee, TCTG, lizensa, phenc.nl, IDM Group, StarSquare Designs, alarmpunkt.de, primeitler.de, motion-tm.de, nexvyra.de and agencyg.de.
+- Large names seen without a security contact of their own: Mainline Menswear, Koru Kids, Vewin, Obvion, Spar Netherlands, BDO Germany, BIBB, eco, Motatos, Staatstheater Stuttgart, Greetz, Betway and tombola.
+
+**Recheck soon**
+
+These new entries rest on contact files that end within days. Open them again first, and add a note to the comment if a file was not renewed.
+
+- 2026-12-30: Gemeente Coevorden, Northwave and SVHW.
+- 2026-12-31, the Netherlands: Allianz Nederland, AllSolutions, Avres, CAK, DUWO, EDSN, FreeGoodies, Beverwijk, Bunnik, Eijsden-Margraten, Schagen, Súdwest-Fryslân, Voorne aan Zee, Gflex, HOIST IT, Infozorg, Infracom, Kompas Veiligheidsgroep, Lensing Media, Mediamens, Metafoor Vastgoed, Natuurmonumenten, OGD, Omgevingsdienst Flevoland, Gooi en Vechtstreek, Omroep Brabant, the provinces of Groningen, Overijssel and Zuid-Holland, Time-Team, Totaalnet, Veiligheidsregio IJsselland and the water authorities Hollandse Delta, Rijn en IJssel and Scheldestromen.
+- 2026-12-31, the United Kingdom: Ai Solutions, Causeway Coast and Glens, Good Energy, New Forest National Park Authority, NHS Scotland, QL Security, Stephen George + Partners, SWGfL, UK Debt Management Office and VioVet.
+- 2026-12-31, Germany: Bayerische Waagenbau Werkstätte, bott, DocMorris, ECOMMERCE ONE, Famedly, Helmholz, ISHD, iSYS Software, Jobflow, KKH, KKMU Solutions, KORN Recycling, Kassenärztliche Vereinigung Bayerns, Landkreis Miltenberg, LogiTel, Max Delbrück Center, Nash!Com, PathConnect, Playa Games, RESOL, Robert Bosch Krankenhaus, Spectra, Testberichte.de, UD Media, Universität Münster, usd, Wirtschaftsbetriebe Duisburg, WITRON and ÜSTRA.
+- 2027-01-01: Afilio, All4Running, Apple Museum, British Red Cross, CertificateManager.nl, Conny Janssen Danst, de Alliantie, E-T-A, Gorinchem, Heemskerk, Leeuwarden, Groene Hart Ziekenhuis, Hochschule Kehl, Huis Marseille, IKNL, Invest Northern Ireland, muenchen.de, MyWheels, Northern Data Group, RedaktionsNetzwerk Deutschland, regiogate, Shock Media, TENT Rotterdam, Veiligheidsregio Utrecht, Vonovia and Warpnet.
+- Later in January 2027: about 50 more, among them ONVZ, Zoetermeer, Den Haag, 's-Hertogenbosch, LMU München and OHB.
+
+A few well-known organizations are listed although their contact file has expired, because it names a dedicated security mailbox: Zivver, 1&1, foodsharing, METRO and Universität Paderborn. The comment of each says so.
+
+**Link check.** On 2026-12-30 a full check of 14,772 URLs, run before the last 285 entries, returned 14,128 ok, 633 blocked and 11 dead. Three were new: the Helion and Tresoar links were corrected and NMMN was removed. The other eight are the older entries already known: SNYFT, Verify.ge and the Canton of Jura. The addresses added after that were opened separately, and none was found dead.
