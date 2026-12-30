@@ -31,7 +31,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**4276 named entries** in 55 countries · 4112 active · 417 bug bounties · 1818 disclosure policies · 1877 contact only · Last updated 2026-12-29
+**4473 named entries** in 55 countries · 4308 active · 418 bug bounties · 1908 disclosure policies · 1982 contact only · Last updated 2026-12-30
 
 ## Countries
 
@@ -57,7 +57,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇫🇮 [Finland](countries/fi.md) | 10 | 58 | 78 | 146 |
 | 🇫🇷 [France](countries/fr.md) | 33 | 64 | 50 | 147 |
 | 🇬🇪 [Georgia](countries/ge.md) | - | 9 | 6 | 15 |
-| 🇩🇪 [Germany](countries/de.md) | 40 | 143 | 199 | 382 |
+| 🇩🇪 [Germany](countries/de.md) | 40 | 150 | 236 | 426 |
 | 🇬🇮 [Gibraltar](countries/gi.md) | - | 4 | 9 | 13 |
 | 🇬🇷 [Greece](countries/gr.md) | 1 | 12 | 11 | 24 |
 | 🇬🇬 [Guernsey](countries/gg.md) | - | 5 | 2 | 7 |
@@ -77,7 +77,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇲🇩 [Moldova](countries/md.md) | - | 9 | 19 | 28 |
 | 🇲🇨 [Monaco](countries/mc.md) | - | - | 2 | 2 |
 | 🇲🇪 [Montenegro](countries/me.md) | - | 1 | 7 | 8 |
-| 🇳🇱 [Netherlands](countries/nl.md) | 32 | 283 | 82 | 397 |
+| 🇳🇱 [Netherlands](countries/nl.md) | 32 | 339 | 138 | 509 |
 | 🇲🇰 [North Macedonia](countries/mk.md) | - | 3 | 13 | 16 |
 | 🇳🇴 [Norway](countries/no.md) | 20 | 81 | 85 | 186 |
 | 🇵🇱 [Poland](countries/pl.md) | 16 | 33 | 76 | 125 |
@@ -93,15 +93,15 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇨🇭 [Switzerland](countries/ch.md) | 39 | 139 | 164 | 342 |
 | 🇹🇷 [Türkiye](countries/tr.md) | 1 | 34 | 22 | 57 |
 | 🇺🇦 [Ukraine](countries/ua.md) | 5 | 9 | 33 | 47 |
-| 🇬🇧 [United Kingdom](countries/gb.md) | 51 | 122 | 74 | 247 |
+| 🇬🇧 [United Kingdom](countries/gb.md) | 52 | 149 | 86 | 287 |
 | 🇻🇦 Vatican City | - | - | - | - |
 | 🇪🇺 [European Union institutions](countries/eu.md) | - | 4 | - | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 4 | 14 |
-| **Total** | **417** | **1818** | **1877** | **4112** |
+| **Total** | **418** | **1908** | **1982** | **4308** |
 
 ## Public bug bounties with cash rewards
 
-363 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
+364 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -163,6 +163,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Booking.com](https://www.booking.com)|🇳🇱 [Netherlands](countries/nl.md)|[HackerOne](https://hackerone.com/bookingcom)<br>[security.txt](https://www.booking.com/.well-known/security.txt)|<span title="Money">💰</span>|-|
 |[Boozt](https://www.boozt.com)|🇸🇪 [Sweden](countries/se.md)|[HackerOne](https://hackerone.com/boozt)<br>[security.txt](https://www.boozt.com/.well-known/security.txt)|<span title="Money">💰</span>|-|
 |[BoursoBank](https://www.boursobank.com)|🇫🇷 [France](countries/fr.md)|[YesWeHack](https://yeswehack.com/programs/boursobank-bug-bounty-program)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|-|
+|[Brain Payroll](https://www.brainpayroll.co.uk)|🇬🇧 [United Kingdom](countries/gb.md)|[Policy](https://www.brainpayroll.co.uk/responsible-disclosure.html)|<span title="Money">💰</span>|The UK payroll software company takes reports at securityincidents@brainpayroll.co.uk. Bounties range from GBP 25 to GBP 100.|
 |[BrizoIT](https://brizoit.com)|🇺🇦 [Ukraine](countries/ua.md)|[Bugcrowd](https://bugcrowd.com/engagements/brizoit)|<span title="Money">💰</span>|Covers its Atlassian Marketplace apps. The company lists an office in Lviv.|
 |[Broken Build](https://www.brokenbuild.net)|🇬🇧 [United Kingdom](countries/gb.md)|[Bugcrowd](https://bugcrowd.com/engagements/brokenbuild)|<span title="Money">💰</span>|Atlassian Marketplace app vendor in London. Rewards of up to 1,500 USD on the roster.<br>[Atlassian Marketplace vendor address](https://marketplace.atlassian.com/vendors/1210856)|
 |[Bybit](https://www.bybit.kz) - Kazakhstan|🇰🇿 [Kazakhstan](countries/kz.md)|[Policy](https://www.bybit.kz/en-KAZ/help-center/article/Bybit-Bug-Bounty-Program-T-C)|<span title="Money">💰</span>|The help article offers USDT rewards and directs reports to a security web form. The AFSA register lists Bybit Limited in Astana.<br>[AFSA public register listing](https://publicreg.myafsa.com/details/211140900046)|

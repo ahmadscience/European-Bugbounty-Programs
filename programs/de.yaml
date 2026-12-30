@@ -4272,3 +4272,494 @@
   source: https://www.zdh.de
   source_name: ZDH website
   comment: The German confederation of skilled crafts gives isb@zdh.de.
+
+- name: Netto Marken-Discount
+  url: https://netto-online.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.netto-online.de/.well-known/security.txt
+  source: https://www.netto-online.de/.well-known/security.txt
+  source_name: Netto Marken-Discount contact file
+  comment: The German discount supermarket gives security@netto-online.de.
+
+- name: NBank
+  url: https://www.nbank.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.nbank.de/.well-known/security.txt
+  source: https://www.nbank.de/
+  source_name: NBank website
+  comment: The investment bank of Lower Saxony gives ITSecurity@nbank.de.
+
+- name: Netresearch
+  url: https://www.netresearch.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.netresearch.de/.well-known/security.txt
+  source: https://www.netresearch.de/
+  source_name: Netresearch website
+  comment: The digital agency from Leipzig gives security@netresearch.de.
+
+- name: noris network
+  url: https://www.noris.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.noris.de/.well-known/security.txt
+  source: https://www.noris.de/
+  source_name: noris network website
+  comment: The IT and data centre company from Nuremberg gives soc@noris.de.
+
+- name: ODAV
+  url: https://www.odav.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.odav.de/.well-known/security.txt
+  source: https://www.odav.de/
+  source_name: ODAV website
+  comment: The IT company for German craft chambers gives unternehmenssicherheit@odav.de.
+
+- name: Mittwald
+  url: https://www.mittwald.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.mittwald.de/.well-known/security.txt
+  source: https://www.mittwald.de/
+  source_name: Mittwald website
+  comment: The German hosting company gives security@mittwald.de.
+
+- name: medius Kliniken
+  url: https://www.medius-kliniken.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.medius-kliniken.de/.well-known/security.txt
+  source: https://www.medius-kliniken.de/
+  source_name: medius Kliniken website
+  comment: The hospital group in the Esslingen district gives security-mk@medius-kliniken.de.
+
+- name: Knuddels
+  url: https://www.knuddels.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.knuddels.de/.well-known/security.txt
+  source: https://www.knuddels.de
+  source_name: Knuddels website
+  comment: The German chat community gives securityreports@knuddels.de.
+
+- name: NV-Versicherungen
+  url: https://www.nv-online.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.nv-online.de/security.txt
+  source: https://www.nv-online.de/
+  source_name: NV-Versicherungen website
+  comment: The German insurer gives soc@nv-online.de.
+
+- name: Landkreis Miltenberg
+  url: https://www.landkreis-miltenberg.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.landkreis-miltenberg.de/vdp.html
+  rewards: []
+  security_txt: https://www.landkreis-miltenberg.de/.well-known/security.txt
+  source: https://www.landkreis-miltenberg.de/vdp.html
+  source_name: Landkreis Miltenberg policy
+  comment: The German district takes reports at security@lra-mil.de. It has no bug bounty.
+
+- name: Lotto Schleswig-Holstein
+  url: https://www.lotto-sh.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.lotto-sh.de/responsible-disclosure
+  rewards: []
+  security_txt: https://www.lotto-sh.de/.well-known/security.txt
+  source: https://www.lotto-sh.de/responsible-disclosure
+  source_name: Lotto Schleswig-Holstein disclosure page
+  comment: The state lottery of Schleswig-Holstein takes reports at responsible.disclosure@lotto-sh.de.
+
+- name: Lekkerland
+  url: https://www.lekkerland.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.lekkerland.de/.well-known/security.txt
+  source: https://www.lekkerland.de/
+  source_name: Lekkerland website
+  comment: The German convenience wholesaler gives it-security@lekkerland.com.
+
+- name: ORBIT
+  url: https://www.orbit.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.orbit.de/.well-known/security.txt
+  source: https://www.orbit.de
+  source_name: ORBIT website
+  comment: The IT company from Bonn gives security@orbit.de.
+
+- name: Parkdepot
+  url: https://www.park-depot.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.park-depot.com/responsible-disclosure
+  rewards: []
+  security_txt: https://park-depot.de/.well-known/security.txt
+  source: https://www.park-depot.com/responsible-disclosure
+  source_name: Parkdepot disclosure page
+  comment: The German parking technology company takes reports at security@park-depot.de. It has no bug bounty.
+
+- name: opta data
+  url: https://www.optadata.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.optadata.de/security.txt
+  source: https://www.optadata.de
+  source_name: opta data website
+  comment: The German healthcare billing company gives odsecurity@optadata-gruppe.de.
+
+- name: OrgaCard
+  url: https://www.orgacard.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.orgacard.de/.well-known/security.txt
+  source: https://www.orgacard.de
+  source_name: OrgaCard website
+  comment: The German maker of time and access systems gives ssg@orgacard.de.
+
+- name: Stadt Osnabrück
+  url: https://www.osnabrueck.de/de/
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.osnabrueck.de/.well-known/security.txt
+  source: https://www.osnabrueck.de/de/
+  source_name: Stadt Osnabrück website
+  comment: The German city gives it-sicherheit@osnabrueck.de.
+
+- name: OSKAR
+  url: https://www.oskar.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.oskar.de/.well-known/security.txt
+  source: https://www.oskar.de
+  source_name: OSKAR website
+  comment: The German online savings plan service gives team-information-security@oskar.de.
+
+- name: Landkreis Gießen
+  url: https://www.lkgi.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://lkgi.de/.well-known/security.txt
+  source: https://www.lkgi.de/
+  source_name: Landkreis Gießen website
+  comment: The German district gives it-sicherheit@lkgi.de.
+
+- name: ottonova
+  url: https://www.ottonova.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.ottonova.de/.well-known/security.txt
+  source: https://www.ottonova.de
+  source_name: ottonova website
+  comment: The German private health insurer gives security@ottonova.de.
+
+- name: Robert Bosch Krankenhaus
+  url: https://www.rbk.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.rbk.de/.well-known/security.txt
+  source: https://www.rbk.de/
+  source_name: Robert Bosch Krankenhaus website
+  comment: The hospital in Stuttgart gives informationssicherheit@rbk.de.
+
+- name: OSN Online Service Nürnberg
+  url: https://www.osn.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://osn.de/.well-known/security.txt
+  source: https://www.osn.de
+  source_name: OSN Online Service Nürnberg website
+  comment: The internet provider from Nuremberg gives security@osn.de.
+
+- name: Stadt Ravensburg
+  url: https://www.ravensburg.de/rv/index.php
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.ravensburg.de/rv/security-policy.php
+  rewards: []
+  security_txt: https://ravensburg.de/.well-known/security.txt
+  source: https://www.ravensburg.de/rv/security-policy.php
+  source_name: Stadt Ravensburg disclosure page
+  comment: The German city takes reports at it-webservices@ravensburg.de.
+
+- name: thermondo
+  url: https://www.thermondo.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.thermondo.de/.well-known/security.txt
+  source: https://www.thermondo.de/
+  source_name: thermondo website
+  comment: The German heating installer gives security@thermondo.de.
+
+- name: Stadt Meerbusch
+  url: https://meerbusch.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://meerbusch.de/.well-known/security.txt
+  source: https://meerbusch.de/
+  source_name: Stadt Meerbusch website
+  comment: The German town gives security@meerbusch.de.
+
+- name: Pädagogische Hochschule Schwäbisch Gmünd
+  url: https://www.ph-gmuend.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.ph-gmuend.de/.well-known/security.txt
+  source: https://www.ph-gmuend.de/
+  source_name: Pädagogische Hochschule Schwäbisch Gmünd website
+  comment: The German university of education gives isb@ph-gmuend.de.
+
+- name: Katholisches Datenschutzzentrum
+  url: https://www.katholisches-datenschutzzentrum.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://katholisches-datenschutzzentrum.de/.well-known/security.txt
+  source: https://www.katholisches-datenschutzzentrum.de
+  source_name: Katholisches Datenschutzzentrum website
+  comment: The Catholic data protection authority in Dortmund gives security-kdsz@kdsz.de.
+
+- name: terrestris
+  url: https://terrestris.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://terrestris.de/.well-known/security.txt
+  source: https://terrestris.de
+  source_name: terrestris website
+  comment: The map software company from Bonn gives security@terrestris.de.
+
+- name: Träwelling
+  url: https://traewelling.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://traewelling.de/security.txt
+  source: https://traewelling.de
+  source_name: Träwelling website
+  comment: The German travel check-in service gives security@traewelling.de.
+
+- name: Thomas Daily
+  url: https://www.thomas-daily.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.thomas-daily.de/.well-known/security.txt
+  source: https://www.thomas-daily.de/
+  source_name: Thomas Daily website
+  comment: The German property news service gives security@thomas-daily.de.
+
+- name: REWE Dortmund
+  url: https://www.rewe-dortmund.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://rewe-dortmund.de/.well-known/security.txt
+  source: https://www.rewe-dortmund.de/
+  source_name: REWE Dortmund website
+  comment: The supermarket cooperative in Dortmund gives security@rewe-dortmund.de.
+
+- name: Technische Hochschule Ingolstadt
+  url: https://www.thi.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://thi.de/.well-known/security.txt
+  source: https://www.thi.de/
+  source_name: Technische Hochschule Ingolstadt website
+  comment: The German university of applied sciences gives security@thi.de.
+
+- name: Thermokon
+  url: https://www.thermokon.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.thermokon.de/unternehmen/corporate-social-responsibility/it-sicherheit-/-cra
+  rewards: []
+  security_txt: https://www.thermokon.de/security.txt
+  source: https://www.thermokon.de/unternehmen/corporate-social-responsibility/it-sicherheit-/-cra
+  source_name: Thermokon disclosure page
+  comment: The German maker of building sensors takes reports at product-security@thermokon.de.
+
+- name: Technische Hochschule Augsburg
+  url: https://www.tha.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.tha.de/.well-known/security.txt
+  source: https://www.tha.de/
+  source_name: Technische Hochschule Augsburg website
+  comment: The German university of applied sciences gives security@tha.de.
+
+- name: Systemhaus EHST
+  url: https://www.systemhaus-ehst.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.systemhaus-ehst.de/.well-known/security.txt
+  source: https://www.systemhaus-ehst.de/
+  source_name: Systemhaus EHST website
+  comment: The German IT service company gives security@systemhaus-ehst.de.
+
+- name: Sodah
+  url: https://www.sodah.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://sodah.de/.well-known/security.txt
+  source: https://www.sodah.de/
+  source_name: Sodah website
+  comment: The German online marketing agency gives security@sodah.de.
+
+- name: Städtisches Klinikum Braunschweig
+  url: https://klinikum-braunschweig.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://klinikum-braunschweig.de/.well-known/security.txt
+  source: https://klinikum-braunschweig.de/
+  source_name: Städtisches Klinikum Braunschweig website
+  comment: The city hospital in Braunschweig gives it.security@skbs.de.
+
+- name: ECOMMERCE ONE
+  url: https://ecommerceone.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ec1.de/.well-known/security.txt
+  source: https://ecommerceone.de/
+  source_name: ECOMMERCE ONE website
+  comment: The German e-commerce software group gives security@ec1.de.
+
+- name: LALALO
+  url: https://www.lalalo.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://lalalo.de/.well-known/security.txt
+  source: https://www.lalalo.de/
+  source_name: LALALO website
+  comment: The German gift shop of Krisla gives security@lalalo.de.
+
+- name: ComConnect
+  url: https://www.comconnect.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://comconnect.de/.well-known/security.txt
+  source: https://www.comconnect.com/
+  source_name: ComConnect website
+  comment: The German IT security company gives security@comconnect.com.
+
+- name: dpa Deutsche Presse-Agentur
+  url: https://www.dpa.com/de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.dpa.com/.well-known/security.txt
+  source: https://www.dpa.com/de
+  source_name: dpa Deutsche Presse-Agentur website
+  comment: The German news agency gives security@dpa.com.
+
+- name: Lotto Sachsen-Anhalt
+  url: https://www.lottosachsenanhalt.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.lottosachsenanhalt.de/unternehmen/zertifizierung/responsible-disclosure
+  rewards: []
+  security_txt: https://www.lottosachsenanhalt.de/.well-known/security.txt
+  source: https://www.lottosachsenanhalt.de/unternehmen/zertifizierung/responsible-disclosure
+  source_name: Lotto Sachsen-Anhalt disclosure page
+  comment: The state lottery of Saxony-Anhalt takes reports at responsible-disclosure@sachsen-anhalt-lotto.de.
+
+- name: Lotto Niedersachsen
+  url: https://www.lotto-niedersachsen.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://vdp.lotto-niedersachsen.de/p/Policy
+  rewards: []
+  security_txt: https://www.lotto-niedersachsen.de/.well-known/security.txt
+  source: https://vdp.lotto-niedersachsen.de/p/Policy
+  source_name: Lotto Niedersachsen disclosure page
+  comment: The state lottery of Lower Saxony takes reports at security@lotto-niedersachsen.de.
+
+- name: Teamnet
+  url: https://teamnet.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://teamnet.de/.well-known/security.txt
+  source: https://teamnet.de
+  source_name: Teamnet website
+  comment: The German web services company gives security@teamnet.de.
