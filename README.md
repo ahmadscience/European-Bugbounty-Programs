@@ -31,7 +31,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**4473 named entries** in 55 countries · 4308 active · 418 bug bounties · 1908 disclosure policies · 1982 contact only · Last updated 2026-12-30
+**4612 named entries** in 55 countries · 4447 active · 419 bug bounties · 1974 disclosure policies · 2054 contact only · Last updated 2026-12-30
 
 ## Countries
 
@@ -57,7 +57,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇫🇮 [Finland](countries/fi.md) | 10 | 58 | 78 | 146 |
 | 🇫🇷 [France](countries/fr.md) | 33 | 64 | 50 | 147 |
 | 🇬🇪 [Georgia](countries/ge.md) | - | 9 | 6 | 15 |
-| 🇩🇪 [Germany](countries/de.md) | 40 | 150 | 236 | 426 |
+| 🇩🇪 [Germany](countries/de.md) | 40 | 154 | 246 | 440 |
 | 🇬🇮 [Gibraltar](countries/gi.md) | - | 4 | 9 | 13 |
 | 🇬🇷 [Greece](countries/gr.md) | 1 | 12 | 11 | 24 |
 | 🇬🇬 [Guernsey](countries/gg.md) | - | 5 | 2 | 7 |
@@ -77,7 +77,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇲🇩 [Moldova](countries/md.md) | - | 9 | 19 | 28 |
 | 🇲🇨 [Monaco](countries/mc.md) | - | - | 2 | 2 |
 | 🇲🇪 [Montenegro](countries/me.md) | - | 1 | 7 | 8 |
-| 🇳🇱 [Netherlands](countries/nl.md) | 32 | 339 | 138 | 509 |
+| 🇳🇱 [Netherlands](countries/nl.md) | 33 | 363 | 170 | 566 |
 | 🇲🇰 [North Macedonia](countries/mk.md) | - | 3 | 13 | 16 |
 | 🇳🇴 [Norway](countries/no.md) | 20 | 81 | 85 | 186 |
 | 🇵🇱 [Poland](countries/pl.md) | 16 | 33 | 76 | 125 |
@@ -93,15 +93,15 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇨🇭 [Switzerland](countries/ch.md) | 39 | 139 | 164 | 342 |
 | 🇹🇷 [Türkiye](countries/tr.md) | 1 | 34 | 22 | 57 |
 | 🇺🇦 [Ukraine](countries/ua.md) | 5 | 9 | 33 | 47 |
-| 🇬🇧 [United Kingdom](countries/gb.md) | 52 | 149 | 86 | 287 |
+| 🇬🇧 [United Kingdom](countries/gb.md) | 52 | 187 | 116 | 355 |
 | 🇻🇦 Vatican City | - | - | - | - |
 | 🇪🇺 [European Union institutions](countries/eu.md) | - | 4 | - | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 4 | 14 |
-| **Total** | **418** | **1908** | **1982** | **4308** |
+| **Total** | **419** | **1974** | **2054** | **4447** |
 
 ## Public bug bounties with cash rewards
 
-364 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
+365 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -257,6 +257,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[GBLT](https://gblt.nl)|🇳🇱 [Netherlands](countries/nl.md)|[Policy](https://gblt.nl/kwetsbaarheid-melden)|<span title="Money">💰</span>|The Dutch tax office for municipalities and water authorities takes reports at security@gblt.nl. A payment is possible for unknown high-risk flaws in MijnGBLT.|
 |[Gcore](https://gcore.com)|🇱🇺 [Luxembourg](countries/lu.md)|[Policy](https://gcore.com/bug-bounty-program/)|<span title="Money">💰</span>|The self-hosted bug bounty pays cash rewards for valid reports.<br>[Gcore about page](https://gcore.com/about)|
 |[Gearset](https://gearset.com)|🇬🇧 [United Kingdom](countries/gb.md)|[Bugcrowd](https://bugcrowd.com/engagements/gearset-mbb)|<span title="Money">💰</span>|-|
+|[Gemeente Goeree-Overflakkee](https://www.goeree-overflakkee.nl)|🇳🇱 [Netherlands](countries/nl.md)|[Policy](https://www.goeree-overflakkee.nl/security)<br>[security.txt](https://www.goeree-overflakkee.nl/.well-known/security.txt)|<span title="Money">💰</span>|The Dutch municipality takes reports at webmaster@goeree-overflakkee.nl. Rewards go up to EUR 250.|
 |[Gemeente Westland](https://www.gemeentewestland.nl)|🇳🇱 [Netherlands](countries/nl.md)|[Policy](https://www.gemeentewestland.nl/over-deze-site/kwetsbaarheden-ict-systemen-melden/reporting-weak-spots-in-it-systems)|<span title="Money">💰</span>|The Dutch municipality takes reports at informatiebeveiliging@gemeentewestland.nl. Rewards go up to EUR 300.|
 |[GG International Limited](https://ggpoker.com) - GGPoker|🇮🇲 [Isle of Man](countries/im.md)|[Policy](https://ggpoker.com/ggpoker-bug-bounty-program/)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|The self-hosted bug bounty pays USD 100 to USD 50,000 and offers public recognition. The terms identify the Douglas company.<br>[GG International Limited operator terms](https://ggpoker.com/terms-conditions/)|
 |[Gladia](https://www.gladia.io)|🇫🇷 [France](countries/fr.md)|[Policy](https://www.gladia.io/bug-bounty)|<span title="Money">💰</span>|Rewards from 50 to 2,000 USD. The speech recognition company is based in Roubaix.<br>[Gladia legal notice](https://www.gladia.io/legal-notice)|

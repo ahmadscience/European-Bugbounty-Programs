@@ -4763,3 +4763,161 @@
   source: https://teamnet.de
   source_name: Teamnet website
   comment: The German web services company gives security@teamnet.de.
+
+- name: Landkreis Trier-Saarburg
+  url: https://trier-saarburg.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://trier-saarburg.de/.well-known/security.txt
+  source: https://trier-saarburg.de
+  source_name: Landkreis Trier-Saarburg website
+  comment: The German district gives it-sicherheit@trier-saarburg.de.
+
+- name: regio iT
+  url: https://www.regioit.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.regioit.de/.well-known/security.txt
+  source: https://www.regioit.de
+  source_name: regio iT website
+  comment: The municipal IT company from Aachen gives komcert@regioit.de.
+
+- name: Bundesamt für Sicherheit in der Informationstechnik
+  url: https://www.bsi.bund.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.bsi.bund.de/DE/IT-Sicherheitsvorfall/IT-Schwachstellen/it-schwachstellen_node.html
+  rewards: [hall-of-fame]
+  security_txt: https://www.bsi.bund.de/.well-known/security.txt
+  source: https://www.bsi.bund.de/DE/IT-Sicherheitsvorfall/IT-Schwachstellen/it-schwachstellen_node.html
+  source_name: BSI policy
+  comment: The German federal cyber security agency takes reports at vulnerability@bsi.bund.de. Its policy also covers the systems of the federal administration.
+
+- name: Bundeswehr
+  url: https://www.bundeswehr.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.bundeswehr.de/de/security-policy
+  rewards: [hall-of-fame]
+  security_txt: https://www.bundeswehr.de/.well-known/security.txt
+  source: https://www.bundeswehr.de/de/security-policy
+  source_name: Bundeswehr policy
+  comment: The German armed forces take reports at security@bundeswehr.org.
+
+- name: DigitalService des Bundes
+  url: https://digitalservice.bund.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://raw.githubusercontent.com/digitalservicebund/public_documents/main/SECURITY.md
+  rewards: []
+  security_txt: https://digitalservice.bund.de/.well-known/security.txt
+  source: https://raw.githubusercontent.com/digitalservicebund/public_documents/main/SECURITY.md
+  source_name: DigitalService policy
+  comment: The federal software company takes reports at security@digitalservice.bund.de. The contact file on its main site expired in December 2025, those on its services are current.
+
+- name: Bundesbeauftragte für den Datenschutz
+  url: https://www.bfdi.bund.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.bfdi.bund.de/static/security/security.txt
+  source: https://www.bfdi.bund.de
+  source_name: BfDI website
+  comment: The German federal data protection authority gives security@bfdi.bund.de.
+
+- name: Bundesamt für Bevölkerungsschutz
+  url: https://www.bbk.bund.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://warnung.bund.de/.well-known/security.txt
+  source: https://warnung.bund.de/.well-known/security.txt
+  source_name: BBK contact file
+  comment: The German civil protection agency gives nina-vulnerability@bbk.bund.de for its warning app NINA and warnung.bund.de.
+
+- name: Land Rheinland-Pfalz
+  url: https://www.rlp.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://lfbk.rlp.de/.well-known/security.txt
+  source: https://cert.rlp.de
+  source_name: CERT-rlp website
+  comment: The state CERT gives security@cert.rlp.de. More than 200 websites of ministries, courts and agencies under rlp.de publish this address.
+
+- name: Land Brandenburg
+  url: https://brandenburg.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://lelf.brandenburg.de/security.txt
+  source: https://zit-bb.brandenburg.de/zit-bb/de/
+  source_name: ZIT-BB website
+  comment: The state IT service gives cert@zit-bb.brandenburg.de. Almost 90 websites of ministries, courts and agencies under brandenburg.de publish this address.
+
+- name: Landesamt für Sicherheit in der Informationstechnik Bayern
+  url: https://lsi.bayern.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://lsi.bayern.de/.well-known/security.txt
+  source: https://lsi.bayern.de
+  source_name: LSI website
+  comment: The cyber security agency of Bavaria gives cert@lsi.bayern.de.
+
+- name: Landesamt für Schule Bayern
+  url: https://www.las.bayern.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.las.bayern.de/.well-known/security.txt
+  source: https://www.las.bayern.de
+  source_name: Landesamt für Schule website
+  comment: The Bavarian school agency gives cert@las.bayern.de.
+
+- name: Bayerisches Landesamt für Steuern
+  url: https://www.lfst.bayern.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.authega.bayern.de/.well-known/security.txt
+  source: https://www.lfst.bayern.de
+  source_name: Bayerisches Landesamt für Steuern website
+  comment: The Bavarian tax agency gives schwachstelle@lfst.bayern.de for its login service authega.
+
+- name: ekom21
+  url: https://www.ekom21.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.ekom21.de/.well-known/security.txt
+  source: https://www.ekom21.de
+  source_name: ekom21 website
+  comment: The IT provider for municipalities in Hesse gives cert@ekom21.de.
+
+- name: Geoportal Hessen
+  url: https://www.geoportal.hessen.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.geoportal.hessen.de/.well-known/cvd_geoportal.txt
+  rewards: []
+  security_txt: https://www.geoportal.hessen.de/.well-known/security.txt
+  source: https://www.geoportal.hessen.de/.well-known/cvd_geoportal.txt
+  source_name: Geoportal Hessen policy
+  comment: The map portal of the state of Hesse takes reports at verHVBG-Geoportal-Root@hvbg.hessen.de.
