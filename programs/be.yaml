@@ -1930,3 +1930,14 @@
   source: https://myid.be/privacy
   source_name: myID.be privacy statement, BE 0505.688.120
   comment: The Belgian login service, based in Oostkamp, takes security reports through its own form.
+
+- name: Jaga
+  url: https://jaga.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://jaga.com/.well-known/security.txt
+  source: https://jaga.com/ex/
+  source_name: Jaga website
+  comment: The Belgian maker of radiators gives security@jaga.com.

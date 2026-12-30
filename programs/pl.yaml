@@ -778,7 +778,7 @@
   visibility: public
   type: contact-only
   rewards: []
-  security_txt: https://helion.pl/.well-known/security.txt
+  security_txt: https://helion.pl/security.txt
   source: https://helion.pl/
   source_name: Helion website
   comment: The contact file of the publisher in Gliwice gives security@helion.pl and has no expiry date.

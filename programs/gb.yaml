@@ -1968,3 +1968,2700 @@
   source: https://bagdock.com
   source_name: Bagdock site footer, company number 16878626
   comment: The company gives security@bagdock.com.
+
+- name: SpareRoom
+  url: https://www.spareroom.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://spareroom.co.uk/.well-known/security.txt
+  source: https://www.spareroom.co.uk
+  source_name: SpareRoom website
+  comment: The UK room rental site of Flatshare Ltd gives security@spareroom.co.uk.
+
+- name: Raileasy
+  url: https://raileasy.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://raileasy.co.uk/.well-known/security.txt
+  source: https://raileasy.co.uk
+  source_name: Raileasy website
+  comment: The UK train ticket seller gives websecurity@raileasy.co.uk.
+
+- name: Scottish Friendly
+  url: https://www.scottishfriendly.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.scottishfriendly.co.uk/.well-known/security.txt
+  source: https://www.scottishfriendly.co.uk/
+  source_name: Scottish Friendly website
+  comment: The mutual insurer from Glasgow gives security@scottishfriendly.co.uk.
+
+- name: The Royal Household
+  url: https://www.royal.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.royal.uk/report-vulnerability
+  rewards: []
+  security_txt: https://www.royal.uk/.well-known/security.txt
+  source: https://www.royal.uk/report-vulnerability
+  source_name: The Royal Household policy
+  comment: The office of the UK royal family takes reports at cyber@royal.uk. The contact file expired in February 2024.
+
+- name: Derby City Council
+  url: https://derby.gov.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://derby.gov.uk/.well-known/security.txt
+  source: https://derby.gov.uk
+  source_name: Derby City Council website
+  comment: The city council in England gives security@derby.gov.uk.
+
+- name: FreshClick
+  url: https://www.freshclick.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.freshclick.co.uk/.well-known/security.txt
+  source: https://www.freshclick.co.uk
+  source_name: FreshClick website
+  comment: The UK maker of online shop apps gives security@freshclick.co.uk.
+
+- name: Fasthosts
+  url: https://www.fasthosts.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.fasthosts.co.uk/.well-known/security.txt
+  source: https://www.fasthosts.co.uk
+  source_name: Fasthosts website
+  comment: The UK hosting company gives security@fasthosts.com.
+
+- name: Calderdale Council
+  url: https://www.calderdale.gov.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://new.calderdale.gov.uk/council/data/vulnerability-disclosure-policy
+  rewards: []
+  security_txt: https://www.calderdale.gov.uk/.well-known/security.txt
+  source: https://new.calderdale.gov.uk/council/data/vulnerability-disclosure-policy
+  source_name: Calderdale Council policy
+  comment: The council in West Yorkshire takes reports at ithelpdesk@calderdale.gov.uk. It pays no rewards. The contact file expired in August 2026.
+
+- name: Philip Cullen Limited
+  url: https://philipcullen.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://philipcullen.co.uk/.well-known/security.txt
+  source: https://philipcullen.co.uk
+  source_name: Philip Cullen Limited website
+  comment: The UK data and software consultancy for colleges gives security@philipcullen.co.uk.
+
+- name: Plinth
+  url: https://www.plinth.org.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.plinth.org.uk/.well-known/security.txt
+  source: https://www.plinth.org.uk/
+  source_name: Plinth website
+  comment: The charity software of Time to Spare Ltd gives security@plinth.org.uk.
+
+- name: Toner Dampproofing Supplies
+  url: https://tonerdampproofingsupplies.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://tonerdampproofingsupplies.co.uk/.well-known/security.txt
+  source: https://tonerdampproofingsupplies.co.uk
+  source_name: Toner Dampproofing Supplies website
+  comment: The Northern Irish shop for damp proofing products gives security@tonerdampproofingsupplies.co.uk.
+
+- name: Coventry City Council
+  url: https://www.coventry.gov.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.coventry.gov.uk/vulnerabilitypolicy
+  rewards: []
+  security_txt: https://www.coventry.gov.uk/.well-known/security.txt
+  source: https://www.coventry.gov.uk/vulnerabilitypolicy
+  source_name: Coventry City Council policy
+  comment: The city council in England takes reports at vulnerability@coventry.gov.uk. It pays no rewards.
+
+- name: MS Society
+  url: https://www.mssociety.org.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://mssociety.org.uk/.well-known/security.txt
+  source: https://www.mssociety.org.uk
+  source_name: MS Society website
+  comment: The UK multiple sclerosis charity gives websecurity@mssociety.org.uk.
+
+- name: Carpatic Giveaways
+  url: https://carpatic.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://carpatic.co.uk/.well-known/security.txt
+  source: https://carpatic.co.uk
+  source_name: Carpatic Giveaways website
+  comment: The UK prize competition company gives security@carpaticgiveaways.com.
+
+- name: ChurchSuite
+  url: https://www.churchsuite.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://churchsuite.com/security/vulnerability-disclosure-policy/
+  rewards: []
+  security_txt: https://churchsuite.com/.well-known/security.txt
+  source: https://churchsuite.com/security/vulnerability-disclosure-policy/
+  source_name: ChurchSuite policy
+  comment: The UK church management software takes reports at support@churchsuite.com. It pays no rewards.
+
+- name: BCS, The Chartered Institute for IT
+  url: https://bcs.org.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.bcs.org/contact-us/vulnerability-disclosure-policy/
+  rewards: []
+  security_txt: https://www.bcs.org/.well-known/security.txt
+  source: https://www.bcs.org/contact-us/vulnerability-disclosure-policy/
+  source_name: BCS, The Chartered Institute for IT policy
+  comment: The UK chartered institute for IT takes reports at infosecurity@bcs.uk. It pays no rewards.
+
+- name: Three UK
+  url: https://www.three.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.three.co.uk/security.txt
+  source: https://www.three.co.uk/
+  source_name: Three UK website
+  comment: The UK mobile network gives security.disclosure@three.co.uk.
+
+- name: Good Energy
+  url: https://www.goodenergy.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.goodenergy.co.uk/.well-known/security.txt
+  source: https://www.goodenergy.co.uk
+  source_name: Good Energy website
+  comment: The UK renewable electricity supplier gives security@goodenergy.co.uk.
+
+- name: Nesta
+  url: https://www.nesta.org.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.nesta.org.uk/vulnerability-disclosure-policy/
+  rewards: []
+  security_txt: https://media.nesta.org.uk/documents/security.txt
+  source: https://www.nesta.org.uk/vulnerability-disclosure-policy/
+  source_name: Nesta policy
+  comment: The UK innovation charity takes reports at software-vulnerability@nesta.org.uk. It pays no rewards.
+
+- name: Chinasearch
+  url: https://www.chinasearch.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://chinasearch.co.uk/.well-known/security.txt
+  source: https://www.chinasearch.co.uk
+  source_name: Chinasearch website
+  comment: The UK tableware shop gives security@chinasearch.co.uk.
+
+- name: Sheffield Children's NHS Foundation Trust
+  url: https://sheffieldchildrens.nhs.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.sheffieldchildrens.nhs.uk/report-a-vulnerability/
+  rewards: []
+  security_txt: https://sheffieldchildrens.nhs.uk/.well-known/security.txt
+  source: https://www.sheffieldchildrens.nhs.uk/report-a-vulnerability/
+  source_name: Sheffield Children's NHS Foundation Trust policy
+  comment: The children's hospital trust in Sheffield takes reports through its website. It pays no rewards. The contact file expired in November 2023.
+
+- name: LINETS
+  url: https://linets.gov.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.linets.gov.uk/vulnerability-reporting
+  rewards: []
+  security_txt: https://linets.gov.uk/.well-known/security.txt
+  source: https://www.linets.gov.uk/vulnerability-reporting
+  source_name: LINETS policy
+  comment: The legal information network for Scotland takes reports through its website. It pays no rewards. The contact file expired in January 2024.
+
+- name: CPD Online College
+  url: https://cpdonline.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://cpdonline.co.uk/.well-known/security.txt
+  source: https://cpdonline.co.uk
+  source_name: CPD Online College website
+  comment: The UK online training provider gives security@cpdonline.co.uk.
+
+- name: Airpay
+  url: https://www.air-pay.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://air-pay.uk/.well-known/security.txt
+  source: https://www.air-pay.uk
+  source_name: Airpay website
+  comment: The UK taxi payment service gives security@air-pay.uk.
+
+- name: BCN
+  url: https://bcn.co.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://bcn.co.uk/security/vulnerability-disclosure
+  rewards: []
+  security_txt: https://bcn.co.uk/.well-known/security.txt
+  source: https://bcn.co.uk/security/vulnerability-disclosure
+  source_name: BCN policy
+  comment: The UK IT services company takes reports at internalsecurity@bcn.co.uk. It has no paid bug bounty.
+
+- name: UK Hydrographic Office
+  url: https://www.admiralty.co.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.admiralty.co.uk/vulnerability-reporting
+  rewards: []
+  security_txt: https://www.admiralty.co.uk/.well-known/security.txt
+  source: https://www.admiralty.co.uk/vulnerability-reporting
+  source_name: UK Hydrographic Office policy
+  comment: The UK government office for sea charts takes reports through its website. The contact file expired in April 2024.
+
+- name: Floor Giants
+  url: https://floorgiants.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://floorgiants.co.uk/.well-known/security.txt
+  source: https://floorgiants.co.uk
+  source_name: Floor Giants website
+  comment: The UK flooring shop gives security@floorgiants.co.uk.
+
+- name: Creditspring
+  url: https://www.creditspring.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://creditspring.co.uk/.well-known/security.txt
+  source: https://www.creditspring.co.uk
+  source_name: Creditspring website
+  comment: The UK subscription loan company gives disclosure@creditspring.co.
+
+- name: Guy's and St Thomas' NHS Foundation Trust
+  url: https://www.guysandstthomas.nhs.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.guysandstthomas.nhs.uk/vulnerability-disclosure-policy
+  rewards: []
+  security_txt: https://www.guysandstthomas.nhs.uk/.well-known/security.txt
+  source: https://www.guysandstthomas.nhs.uk/vulnerability-disclosure-policy
+  source_name: Guy's and St Thomas' NHS Foundation Trust policy
+  comment: The hospital trust in London takes reports at gstt.informationsecurityteam@nhs.net. It pays no rewards.
+
+- name: CCP4
+  url: https://www.ccp4.ac.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.ccp4.ac.uk/.well-known/security.txt
+  source: https://www.ccp4.ac.uk
+  source_name: CCP4 website
+  comment: The UK software project for protein crystallography gives incident@ukri.org.
+
+- name: Crossfader
+  url: https://wearecrossfader.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://wearecrossfader.co.uk/.well-known/security.txt
+  source: https://wearecrossfader.co.uk
+  source_name: Crossfader website
+  comment: The UK online DJ school gives security@wearecrossfader.co.uk.
+
+- name: WWT
+  url: https://www.wwt.org.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.wwt.org.uk/.well-known/security.txt
+  source: https://www.wwt.org.uk
+  source_name: WWT website
+  comment: The UK wetland conservation charity gives security@wwt.org.uk.
+
+- name: Yopa
+  url: https://www.yopa.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.yopa.co.uk/.well-known/security.txt
+  source: https://www.yopa.co.uk
+  source_name: Yopa website
+  comment: The UK estate agent gives security@yopa.co.uk.
+
+- name: VioVet
+  url: https://www.viovet.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://viovet.co.uk/.well-known/security.txt
+  source: https://www.viovet.co.uk
+  source_name: VioVet website
+  comment: The UK online pet pharmacy gives web-security@viovet.co.uk.
+
+- name: Third Light
+  url: https://www.thirdlight.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://updates.thirdlight.com/security-policy.html
+  rewards: []
+  security_txt: https://thirdlight.co.uk/.well-known/security.txt
+  source: https://updates.thirdlight.com/security-policy.html
+  source_name: Third Light disclosure page
+  comment: The UK maker of media library software takes reports at security@thirdlight.com.
+
+- name: Policy Expert
+  url: https://www.policyexpert.co.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.policyexpert.co.uk/vulnerability-disclosure/
+  rewards: []
+  security_txt: https://www.policyexpert.co.uk/security.txt
+  source: https://www.policyexpert.co.uk/vulnerability-disclosure/
+  source_name: Policy Expert policy
+  comment: The UK home and car insurer takes reports at vulndisclosure@policyexpert.co.uk. It pays no rewards.
+
+- name: Postcodewise
+  url: https://postcodewise.co.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://postcodewise.co.uk/security
+  rewards: [hall-of-fame]
+  security_txt: https://postcodewise.co.uk/.well-known/security.txt
+  source: https://postcodewise.co.uk/security
+  source_name: Postcodewise policy
+  comment: The UK postcode report service of Digitsflow takes reports at security@digitsflow.co.uk. It has no paid bug bounty.
+
+- name: Racelogic
+  url: https://racelogic.co.uk/index.php/en/
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.racelogic.co.uk/index.php/en/security
+  rewards: []
+  security_txt: https://racelogic.co.uk/.well-known/security.txt
+  source: https://www.racelogic.co.uk/index.php/en/security
+  source_name: Racelogic policy
+  comment: The UK maker of vehicle test systems takes reports at product-security@racelogic.co.uk. It has no bug bounty.
+
+- name: Redcorn
+  url: https://www.redcorn.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://redcorn.co.uk/.well-known/security.txt
+  source: https://www.redcorn.co.uk/
+  source_name: Redcorn website
+  comment: The UK scrap car company gives security@redcorn.co.uk.
+
+- name: British Motor Museum
+  url: https://www.britishmotormuseum.co.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://bmm.co.uk/vulnerability-disclosure-policy.md
+  rewards: []
+  security_txt: https://bmm.co.uk/.well-known/security.txt
+  source: https://bmm.co.uk/vulnerability-disclosure-policy.md
+  source_name: British Motor Museum policy
+  comment: The motor museum in Warwickshire takes reports at security@bmm.co.uk.
+
+- name: Helyx
+  url: https://www.helyx.co.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.helyx.co.uk/vulnerability-reporting/
+  rewards: []
+  source: https://www.helyx.co.uk/vulnerability-reporting/
+  source_name: Helyx policy
+  comment: The UK defence information company takes reports at enquiries@helyx.co.uk. It has no public bug bounty.
+
+- name: Slatewick
+  url: https://slatewick.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://slatewick.co.uk/security.html
+  rewards: []
+  source: https://slatewick.co.uk/security.html
+  source_name: Slatewick disclosure page
+  comment: The UK software service of Kronaxis takes reports at security@slatewick.co.uk.
+
+- name: Stratford Consulting
+  url: https://stratfordconsulting.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://stratfordconsulting.co.uk/security
+  rewards: []
+  source: https://stratfordconsulting.co.uk/security
+  source_name: Stratford Consulting disclosure page
+  comment: The UK consultancy takes reports at info@stratfordconsulting.co.uk.
+
+- name: BlueHat Cyber
+  url: https://www.bluehat-cyber.co.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.bluehat-cyber.co.uk/vulnerability-policy
+  rewards: []
+  source: https://www.bluehat-cyber.co.uk/vulnerability-policy
+  source_name: BlueHat Cyber policy
+  comment: The UK cyber security company takes reports at disclosure@bluehat-cyber.co.uk.
+
+- name: CSM Trade North East
+  url: https://csmtrade.co.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://csmtrade.co.uk/vulnerability-disclosure/
+  rewards: []
+  source: https://csmtrade.co.uk/vulnerability-disclosure/
+  source_name: CSM Trade North East policy
+  comment: The UK trade supplier takes reports at info@csmne.co.uk. It has no bug bounty.
+
+- name: Kensa
+  url: https://kensa.co.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://kensa.co.uk/terms/Security-vulnerability-policy
+  rewards: []
+  source: https://kensa.co.uk/terms/Security-vulnerability-policy
+  source_name: Kensa policy
+  comment: The UK heat pump maker takes reports at psti@kensa.co.uk.
+
+- name: Techport
+  url: https://techport.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://techport.uk/security
+  rewards: []
+  source: https://techport.uk/security
+  source_name: Techport disclosure page
+  comment: The UK software company takes reports at technical@techport.uk.
+
+- name: Transport Made Simple
+  url: https://transportmadesimple.co.uk
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://transportmadesimple.co.uk/vulnerability-disclosure-program/
+  rewards: [money]
+  source: https://transportmadesimple.co.uk/vulnerability-disclosure-program/
+  source_name: Transport Made Simple policy
+  comment: The UK transport software of Central Connect takes reports at contact@central-connect.co.uk. The reward is GBP 250 for a proven way to reach personal data.
+
+- name: tmGroup
+  url: https://www.tmgroup.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.tmgroup.co.uk/vulnerability-disclosure/
+  rewards: []
+  source: https://www.tmgroup.co.uk/vulnerability-disclosure/
+  source_name: tmGroup disclosure page
+  comment: The UK property search company takes reports at helpdesk@tmgroup.co.uk.
+
+- name: DemoSoft
+  url: https://demosoft.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://demosoft.uk/security
+  rewards: []
+  source: https://demosoft.uk/security
+  source_name: DemoSoft policy
+  comment: The UK software company takes reports at sales@demosoft.uk. It has no paid program.
+
+- name: BikeTrac
+  url: https://biketrac.co.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://biketrac.co.uk/vulnerability-disclosure
+  rewards: []
+  source: https://biketrac.co.uk/vulnerability-disclosure
+  source_name: BikeTrac policy
+  comment: The UK motorcycle tracker company takes reports at hello@alltrac.co.uk.
+
+- name: Bank of England
+  url: https://www.bankofengland.co.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.bankofengland.co.uk/vulnerability-disclosure-policy
+  rewards: []
+  source: https://www.bankofengland.co.uk/vulnerability-disclosure-policy
+  source_name: Bank of England policy
+  comment: The central bank of the United Kingdom takes reports through its website. It pays no rewards.
+
+- name: Quarterwise
+  url: https://quarterwise.co.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://quarterwise.co.uk/security
+  rewards: []
+  source: https://quarterwise.co.uk/security
+  source_name: Quarterwise policy
+  comment: The UK software service of Malden takes reports at security@quarterwise.co.uk.
+
+- name: Olilo
+  url: https://olilo.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://olilo.co.uk/security
+  rewards: []
+  source: https://olilo.co.uk/security
+  source_name: Olilo disclosure page
+  comment: The UK broadband provider takes reports at security@olilo.co.uk. It has no paid bug bounty.
+
+- name: Solusec
+  url: https://solusec.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://solusec.co.uk/trust-center/
+  rewards: []
+  security_txt: https://solusec.co.uk/.well-known/security.txt
+  source: https://solusec.co.uk/trust-center/
+  source_name: Solusec policy
+  comment: The UK penetration testing company takes reports at security@solusec.co.uk.
+
+- name: The Business Hub
+  url: https://thebusinesshub.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://thebusinesshub.co.uk/.well-known/security.txt
+  source: https://thebusinesshub.co.uk/
+  source_name: The Business Hub website
+  comment: The UK business services broker gives security@thebusinesshub.co.uk.
+
+- name: The Land Trust
+  url: https://thelandtrust.org.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://thelandtrust.org.uk/.well-known/security.txt
+  source: https://thelandtrust.org.uk/
+  source_name: The Land Trust website
+  comment: The UK charity for public open space gives security@thelandtrust.org.uk.
+
+- name: Clear Books
+  url: https://clearbooks.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.clearbooks.co.uk/terms/security/
+  rewards: []
+  security_txt: https://www.clearbooks.co.uk/.well-known/security.txt
+  source: https://www.clearbooks.co.uk/terms/security/
+  source_name: Clear Books disclosure page
+  comment: The UK accounting software company takes reports through its website. It pays no rewards.
+
+- name: ProCook
+  url: https://procook.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://procook.co.uk/.well-known/security.txt
+  source: https://procook.co.uk/.well-known/security.txt
+  source_name: ProCook contact file
+  comment: The UK cookware retailer gives security@procook.co.uk.
+
+- name: Braintree District Council
+  url: https://braintree.gov.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://braintree.gov.uk/.well-known/security.txt
+  source: https://braintree.gov.uk/.well-known/security.txt
+  source_name: Braintree District Council contact file
+  comment: The district council in Essex gives cybersecurity@braintree.gov.uk.
+
+- name: Brain Payroll
+  url: https://www.brainpayroll.co.uk
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.brainpayroll.co.uk/responsible-disclosure.html
+  rewards: [money]
+  source: https://www.brainpayroll.co.uk/responsible-disclosure.html
+  source_name: Brain Payroll policy
+  comment: The UK payroll software company takes reports at securityincidents@brainpayroll.co.uk. Bounties range from GBP 25 to GBP 100.
+
+- name: EfficientEther
+  url: https://legal.efficientether.co.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://legal.efficientether.co.uk/vulnerability-disclosure-policy.html
+  rewards: []
+  source: https://legal.efficientether.co.uk/vulnerability-disclosure-policy.html
+  source_name: EfficientEther policy
+  comment: The UK Microsoft cost control company takes reports at security@efficientether.co.uk.
+
+- name: Office for Nuclear Regulation
+  url: https://www.onr.org.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.onr.org.uk/access-to-information/vulnerability-disclosure-policy
+  rewards: []
+  source: https://www.onr.org.uk/access-to-information/vulnerability-disclosure-policy
+  source_name: Office for Nuclear Regulation policy
+  comment: The UK nuclear safety regulator takes reports through its website. It pays no rewards.
+
+- name: HexVault
+  url: https://hexvault.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://hexvault.co.uk/security
+  rewards: []
+  source: https://hexvault.co.uk/security
+  source_name: HexVault disclosure page
+  comment: The UK password vault service takes reports at security@hexvault.co.uk.
+
+- name: The National Lottery Heritage Fund
+  url: https://www.heritagefund.org.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.heritagefund.org.uk/vulnerability-reporting
+  rewards: []
+  source: https://www.heritagefund.org.uk/vulnerability-reporting
+  source_name: The National Lottery Heritage Fund policy
+  comment: The UK heritage funder takes reports at investment-service-support@heritagefund.org.uk. It pays no rewards.
+
+- name: Knight Watch Security Solutions
+  url: https://www.knightwatchssl.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.knightwatchssl.co.uk/responsible-disclosure/
+  rewards: []
+  source: https://www.knightwatchssl.co.uk/responsible-disclosure/
+  source_name: Knight Watch Security Solutions disclosure page
+  comment: The UK security company takes reports at admin@knightwatchssl.co.uk. It gives a reward for important new problems.
+
+- name: Voucher Magpie
+  url: https://vouchermagpie.co.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://vouchermagpie.co.uk/vulnerability-disclosure
+  rewards: []
+  source: https://vouchermagpie.co.uk/vulnerability-disclosure
+  source_name: Voucher Magpie policy
+  comment: The UK charity shopping site of Digital Gnome takes reports at hello@vouchermagpie.co.uk.
+
+- name: Varangian
+  url: https://varangian.co.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://varangian.co.uk/vulnerability-disclosure.html
+  rewards: []
+  source: https://varangian.co.uk/vulnerability-disclosure.html
+  source_name: Varangian policy
+  comment: The UK security engineering service of PureTensor takes reports at security@varangian.co.uk. It has no paid bug bounty.
+
+- name: Slink
+  url: https://slink.co.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://slink.co.uk/security
+  rewards: []
+  source: https://slink.co.uk/security
+  source_name: Slink policy
+  comment: The UK IT services company takes reports at security@slink.co.uk. It has no paid bug bounty.
+
+- name: Compare Your Business Costs
+  url: https://compareyourbusinesscosts.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://compareyourbusinesscosts.co.uk/responsible-disclosure
+  rewards: []
+  source: https://compareyourbusinesscosts.co.uk/responsible-disclosure
+  source_name: Compare Your Business Costs disclosure page
+  comment: The UK business price comparison site of Point 1 Solutions takes reports at security@compareyourbusinesscosts.co.uk.
+
+- name: HGV247
+  url: https://hgv247.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://hgv247.co.uk/security
+  rewards: []
+  source: https://hgv247.co.uk/security
+  source_name: HGV247 disclosure page
+  comment: The UK lorry services platform of Fleeta takes reports at security@hgv247.co.uk. It promises no bounty.
+
+- name: eNurture
+  url: https://www.enurture.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.enurture.co.uk/security/
+  rewards: []
+  source: https://www.enurture.co.uk/security/
+  source_name: eNurture disclosure page
+  comment: The UK digital health company takes reports at infosec@enurture.co.uk.
+
+- name: Cybersmith
+  url: https://www.cybersmith.co.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.cybersmith.co.uk/policy/disclosure/
+  rewards: []
+  source: https://www.cybersmith.co.uk/policy/disclosure/
+  source_name: Cybersmith policy
+  comment: The UK cyber security company takes reports at info@cybersmith.co.uk.
+
+- name: Nebula IT
+  url: https://nebulait.co.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://nebulait.co.uk/vulnerability-disclosure-policy/
+  rewards: []
+  source: https://nebulait.co.uk/vulnerability-disclosure-policy/
+  source_name: Nebula IT policy
+  comment: The UK IT company takes reports at help@nebula.support.
+
+- name: Beautay
+  url: https://beautay.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://beautay.co.uk/security
+  rewards: []
+  source: https://beautay.co.uk/security
+  source_name: Beautay disclosure page
+  comment: The UK clinic software company takes reports at security@beautay.co.uk. It has no public bug bounty.
+
+- name: Requio
+  url: https://requio.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://requio.co.uk/security
+  rewards: []
+  source: https://requio.co.uk/security
+  source_name: Requio disclosure page
+  comment: The UK maker of requirements software takes reports at support@requio.co.uk.
+
+- name: Action for Children
+  url: https://www.actionforchildren.org.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.actionforchildren.org.uk/security-disclosure-policy/
+  rewards: []
+  security_txt: https://www.actionforchildren.org.uk/.well-known/security.txt
+  source: https://www.actionforchildren.org.uk/security-disclosure-policy/
+  source_name: Action for Children policy
+  comment: The UK children's charity takes reports at security@actionforchildren.org.uk.
+
+- name: Bud
+  url: https://bud.co.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://bud.co.uk/vulnerability-disclosure
+  rewards: []
+  security_txt: https://www.bud.co.uk/.well-known/security.txt
+  source: https://bud.co.uk/vulnerability-disclosure
+  source_name: Bud policy
+  comment: The UK training management software takes reports at security@bud.co.uk. It has no paid bug bounty.
+
+- name: Community Fibre
+  url: https://communityfibre.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://communityfibre.co.uk/.well-known/security.txt
+  source: https://communityfibre.co.uk
+  source_name: Community Fibre website
+  comment: The London broadband provider gives security@communityfibre.co.uk.
+
+- name: Causeway Coast and Glens Borough Council
+  url: https://causewaycoastandglens.gov.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://causewaycoastandglens.gov.uk/.well-known/security.txt
+  source: https://causewaycoastandglens.gov.uk
+  source_name: Causeway Coast and Glens Borough Council website
+  comment: The council in Northern Ireland gives security@causewaycoastandglens.gov.uk.
+
+- name: Alzheimer's Society
+  url: https://www.alzheimers.org.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.alzheimers.org.uk/responsible-disclosure
+  rewards: []
+  security_txt: https://www.alzheimers.org.uk/.well-known/security.txt
+  source: https://www.alzheimers.org.uk/responsible-disclosure
+  source_name: Alzheimer's Society disclosure page
+  comment: The UK dementia charity takes reports at security-disclosures@alzheimers.org.uk.
+
+- name: Cartridge Save
+  url: https://www.cartridgesave.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.cartridgesave.co.uk/.well-known/security.txt
+  source: https://www.cartridgesave.co.uk
+  source_name: Cartridge Save website
+  comment: The UK printer ink shop gives security@cartridgesave.co.uk.
+
+- name: Anchor
+  url: https://www.anchor.org.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.anchor.org.uk/security-disclosure-policy
+  rewards: []
+  security_txt: https://www.anchor.org.uk/.well-known/security.txt
+  source: https://www.anchor.org.uk/security-disclosure-policy
+  source_name: Anchor policy
+  comment: The UK housing and care provider for older people takes reports at infosec@anchor.org.uk.
+
+- name: Barbican Centre
+  url: https://www.barbican.org.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.barbican.org.uk/report-web-vulnerability
+  rewards: []
+  security_txt: https://barbican.org.uk/.well-known/security.txt
+  source: https://www.barbican.org.uk/report-web-vulnerability
+  source_name: Barbican Centre disclosure page
+  comment: The arts centre in London takes reports through its website.
+
+- name: City College Norwich
+  url: https://ccn.ac.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ccn.ac.uk/.well-known/security.txt
+  source: https://ccn.ac.uk/.well-known/security.txt
+  source_name: City College Norwich contact file
+  comment: The college in Norwich gives help@ccn.ac.uk.
+
+- name: Birkbeck, University of London
+  url: https://www.bbk.ac.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.bbk.ac.uk/.well-known/security.txt
+  source: https://www.bbk.ac.uk
+  source_name: Birkbeck, University of London website
+  comment: The UK university gives infosec@bbk.ac.uk.
+
+- name: Brunel University of London
+  url: https://www.brunel.ac.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.brunel.ac.uk/about/administration/vulnerability-reporting
+  rewards: [hall-of-fame]
+  security_txt: https://www.brunel.ac.uk/.well-known/security.txt
+  source: https://www.brunel.ac.uk/about/administration/vulnerability-reporting
+  source_name: Brunel University of London disclosure page
+  comment: The UK university takes reports through its website. It pays no rewards.
+
+- name: Heriot-Watt University
+  url: https://hw.ac.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.hw.ac.uk/about/professional-services/governance-and-legal-services/information-governance/protect-information/information-security/vulnerability-reporting
+  rewards: []
+  security_txt: https://hw.ac.uk/.well-known/security.txt
+  source: https://www.hw.ac.uk/about/professional-services/governance-and-legal-services/information-governance/protect-information/information-security/vulnerability-reporting
+  source_name: Heriot-Watt University policy
+  comment: The university in Edinburgh takes reports through its website. It pays no rewards.
+
+- name: Home Group
+  url: https://www.homegroup.org.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.homegroup.org.uk/about-us/corporate/transparency/security-disclosure-policy
+  rewards: []
+  security_txt: https://homegroup.org.uk/.well-known/security.txt
+  source: https://www.homegroup.org.uk/about-us/corporate/transparency/security-disclosure-policy
+  source_name: Home Group policy
+  comment: The UK housing association takes reports at securitydisclosure@homegroup.org.uk.
+
+- name: South West College
+  url: https://swc.ac.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://swc.ac.uk/.well-known/security.txt
+  source: https://swc.ac.uk
+  source_name: South West College website
+  comment: The college in Northern Ireland gives security@swc.ac.uk.
+
+- name: WJEC
+  url: https://www.wjec.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.wjec.co.uk/home/cyber-security-disclosure-statement/
+  rewards: []
+  security_txt: https://www.wjec.co.uk/.well-known/security.txt
+  source: https://www.wjec.co.uk/home/cyber-security-disclosure-statement/
+  source_name: WJEC disclosure page
+  comment: The Welsh exam board takes reports at security@wjec.co.uk. It has no bug bounty.
+
+- name: University of South Wales
+  url: https://southwales.ac.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://southwales.ac.uk/.well-known/security.txt
+  source: https://southwales.ac.uk/.well-known/security.txt
+  source_name: University of South Wales contact file
+  comment: The UK university gives itsecurity@southwales.ac.uk.
+
+- name: Travelodge
+  url: https://www.travelodge.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.travelodge.co.uk/security.txt
+  source: https://www.travelodge.co.uk/
+  source_name: Travelodge website
+  comment: The UK hotel chain gives disclosure@travelodge.co.uk. The address in its contact file has an extra letter at the end.
+
+- name: Somerset Council
+  url: https://www.somerset.gov.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.somerset.gov.uk/.well-known/security.txt
+  source: https://www.somerset.gov.uk
+  source_name: Somerset Council website
+  comment: The council in England gives cybersecurity@somerset.gov.uk.
+
+- name: GP Sites
+  url: https://www.gpsites.co.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.gpsites.co.uk/security/vulnerability-disclosure
+  rewards: []
+  source: https://www.gpsites.co.uk/security/vulnerability-disclosure
+  source_name: GP Sites policy
+  comment: The UK website company for doctors takes reports at security@gpsites.co.uk.
+
+- name: MeshX
+  url: https://meshx.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://meshx.uk/security
+  rewards: []
+  source: https://meshx.uk/security
+  source_name: MeshX disclosure page
+  comment: The UK print on demand software company takes reports at security@meshx.uk.
+
+- name: Sessional
+  url: https://sessional.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://sessional.co.uk/security
+  rewards: []
+  source: https://sessional.co.uk/security
+  source_name: Sessional disclosure page
+  comment: The UK app for locum healthcare workers takes reports at security@email.sessional.co.uk. It has no bug bounty.
+
+- name: ScoutingSite
+  url: https://scoutingsite.org.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://scoutingsite.org.uk/legal/responsible-disclosure
+  rewards: [hall-of-fame]
+  source: https://scoutingsite.org.uk/legal/responsible-disclosure
+  source_name: ScoutingSite disclosure page
+  comment: The UK website service for scout groups takes reports at hello@scoutingsite.org.uk.
+
+- name: TSB Bank
+  url: https://www.tsb.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.tsb.co.uk/help-and-support/responsible-disclosure-policy.html
+  rewards: []
+  source: https://www.tsb.co.uk/help-and-support/responsible-disclosure-policy.html
+  source_name: TSB Bank disclosure page
+  comment: The UK bank takes reports at ResponsibleDisclosure@tsb.co.uk.
+
+- name: Spoken Ink
+  url: https://www.whooshmedia.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.whooshmedia.co.uk/cs/security
+  rewards: []
+  source: https://www.whooshmedia.co.uk/cs/security
+  source_name: Spoken Ink disclosure page
+  comment: The UK rail accessibility software and media company takes reports at security@spokenink.co.uk.
+
+- name: CEF
+  url: https://cef.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.cef.co.uk/.well-known/security.txt
+  source: https://www.cef.co.uk/.well-known/security.txt
+  source_name: CEF contact file
+  comment: The UK electrical wholesaler gives itsecurity@cef.co.uk.
+
+- name: DssW
+  url: https://dssw.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://dssw.co.uk/readme/security/
+  rewards: []
+  security_txt: https://dssw.co.uk/.well-known/security.txt
+  source: https://dssw.co.uk/readme/security/
+  source_name: DssW disclosure page
+  comment: The UK maker of Mac energy software takes reports at support@dssw.co.uk. It does not pay for unrequested reports.
+
+- name: UK Debt Management Office
+  url: https://dmo.gov.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://dmo.gov.uk/.well-known/security.txt
+  source: https://dmo.gov.uk
+  source_name: UK Debt Management Office website
+  comment: The UK government debt office gives cybersecurity@dmo.gov.uk.
+
+- name: Connection Technologies
+  url: https://connection-technologies.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://connection-technologies.co.uk/.well-known/security.txt
+  source: https://connection-technologies.co.uk
+  source_name: Connection Technologies website
+  comment: The UK business telecom company gives security@connection-technologies.co.uk.
+
+- name: Chip
+  url: https://www.getchip.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.getchip.uk/security/vulnerability-disclosure-policy
+  rewards: []
+  security_txt: https://getchip.uk/.well-known/security.txt
+  source: https://www.getchip.uk/security/vulnerability-disclosure-policy
+  source_name: Chip policy
+  comment: The UK savings app takes reports at security@getchip.uk. It pays no rewards.
+
+- name: UK Civil Aviation Authority
+  url: https://www.caa.co.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.caa.co.uk/website-policies/vulnerability-disclosure-policy/
+  rewards: []
+  security_txt: https://www.caa.co.uk/.well-known/security.txt
+  source: https://www.caa.co.uk/website-policies/vulnerability-disclosure-policy/
+  source_name: UK Civil Aviation Authority policy
+  comment: The UK aviation regulator takes reports through its website. It pays no rewards.
+
+- name: Frontier Developments
+  url: https://www.frontier.co.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.frontier.co.uk/legal/vulnerability-disclosure-policy
+  rewards: []
+  security_txt: https://www.frontier.co.uk/.well-known/security.txt
+  source: https://www.frontier.co.uk/legal/vulnerability-disclosure-policy
+  source_name: Frontier Developments policy
+  comment: The UK video game developer takes reports at security@frontier.co.uk. The contact file expired in September 2026.
+
+- name: Elysium Healthcare
+  url: https://elysiumhealthcare.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://elysiumhealthcare.co.uk/.well-known/security.txt
+  source: https://elysiumhealthcare.co.uk/.well-known/security.txt
+  source_name: Elysium Healthcare contact file
+  comment: The UK mental health care provider gives information.security@elysiumhealthcare.co.uk.
+
+- name: FCDO Services
+  url: https://fcdoservices.gov.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.fcdoservices.gov.uk/vulnerability-reporting/
+  rewards: []
+  security_txt: https://fcdoservices.gov.uk/.well-known/security.txt
+  source: https://www.fcdoservices.gov.uk/vulnerability-reporting/
+  source_name: FCDO Services policy
+  comment: The UK government service for diplomatic security and technology takes reports at fcdoservices.cirt@fcdo.gov.uk. It pays no rewards.
+
+- name: Harlow Council
+  url: https://www.harlow.gov.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.harlow.gov.uk/.well-known/security.txt
+  source: https://www.harlow.gov.uk
+  source_name: Harlow Council website
+  comment: The district council in Essex gives it.security@harlow.gov.uk.
+
+- name: Greenhouse School Websites
+  url: https://www.greenhouseschoolwebsites.co.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.greenhouseschoolwebsites.co.uk/legal/disclosures/
+  rewards: []
+  security_txt: https://greenhouseschoolwebsites.co.uk/security.txt
+  source: https://www.greenhouseschoolwebsites.co.uk/legal/disclosures/
+  source_name: Greenhouse School Websites policy
+  comment: The UK school website company takes reports through its website.
+
+- name: Honest Burgers
+  url: https://www.honestburgers.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://well-known.honestburgers.co.uk/.well-known/security.txt
+  source: https://www.honestburgers.co.uk
+  source_name: Honest Burgers website
+  comment: The UK burger restaurant chain gives security@honestburgers.co.uk.
+
+- name: The Independent
+  url: https://www.independent.co.uk/us
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.independent.co.uk/.well-known/security.txt
+  source: https://www.independent.co.uk/us
+  source_name: The Independent website
+  comment: The UK news publisher gives infosec@independent.co.uk.
+
+- name: Imperial War Museums
+  url: https://www.iwm.org.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.iwm.org.uk/corporate/policies/vulnerability-reporting
+  rewards: []
+  security_txt: https://www.iwm.org.uk/.well-known/security.txt
+  source: https://www.iwm.org.uk/corporate/policies/vulnerability-reporting
+  source_name: Imperial War Museums policy
+  comment: The UK museum group takes reports through its website. The contact file expired in February 2026.
+
+- name: Islington Council
+  url: https://www.islington.gov.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.islington.gov.uk/.well-known/security.txt
+  source: https://www.islington.gov.uk
+  source_name: Islington Council website
+  comment: The London borough council gives cybersecurity@islington.gov.uk.
+
+- name: iwoca
+  url: https://www.iwoca.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://sites.google.com/iwoca.co.uk/securityreporting/
+  rewards: []
+  security_txt: https://www.iwoca.co.uk/.well-known/security.txt
+  source: https://sites.google.com/iwoca.co.uk/securityreporting/
+  source_name: iwoca disclosure page
+  comment: The UK small business lender takes reports at security@iwoca.co.uk. The contact file expired in December 2026. Payment is agreed case by case.
+
+- name: SWGfL
+  url: https://swgfl.org.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://swgfl.org.uk/legal/vulnerability-disclosure-policy/
+  rewards: []
+  security_txt: https://swgfl.org.uk/.well-known/security.txt
+  source: https://swgfl.org.uk/legal/vulnerability-disclosure-policy/
+  source_name: SWGfL policy
+  comment: The UK online safety charity takes reports at securityreports@swgfl.org.uk.
+
+- name: Walsall Council
+  url: https://go.walsall.gov.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://go.walsall.gov.uk/security.txt
+  source: https://go.walsall.gov.uk/
+  source_name: Walsall Council website
+  comment: The council in the West Midlands gives DaTS.Security@walsall.gov.uk.
+
+- name: "2Go Software"
+  url: https://2gosoftware.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://2gosoftware.co.uk/.well-known/security.txt
+  source: https://2gosoftware.co.uk/.well-known/security.txt
+  source_name: 2Go Software contact file
+  comment: The UK software company gives security@2gosoftware.co.uk.
+
+- name: London Metropolitan University
+  url: https://www.londonmet.ac.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.londonmet.ac.uk/.well-known/svr.html
+  rewards: []
+  security_txt: https://www.londonmet.ac.uk/.well-known/security.txt
+  source: https://www.londonmet.ac.uk/.well-known/svr.html
+  source_name: London Metropolitan University policy
+  comment: The UK university takes reports at security@londonmet.ac.uk. It pays no rewards.
+
+- name: Liquid Light
+  url: https://www.liquidlight.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.liquidlight.co.uk/.well-known/security.txt
+  source: https://www.liquidlight.co.uk/
+  source_name: Liquid Light website
+  comment: The UK web agency gives security@liquidlight.co.uk.
+
+- name: Nando's UK
+  url: https://www.nandos.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.nandos.co.uk/.well-known/security.txt
+  source: https://www.nandos.co.uk/
+  source_name: Nando's UK website
+  comment: The UK restaurant chain gives security@nandos.co.uk.
+
+- name: NATS
+  url: https://www.nats.aero
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.nats.aero/.well-known/security.txt
+  source: https://www.nats.aero/
+  source_name: NATS website
+  comment: The UK air traffic control company takes reports through its website.
+
+- name: Pret A Manger
+  url: https://www.pret.co.uk/en-GB
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.pret.co.uk/.well-known/security.txt
+  source: https://www.pret.co.uk/en-GB
+  source_name: Pret A Manger website
+  comment: The UK sandwich and coffee chain gives security@pret.com.
+
+- name: Freethought
+  url: https://www.freethought.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.freethought.uk/.well-known/security.txt
+  source: https://www.freethought.uk
+  source_name: Freethought website
+  comment: The UK hosting company gives security@freethought.uk.
+
+- name: New Reg
+  url: https://www.newreg.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.newreg.co.uk/.well-known/security.txt
+  source: https://www.newreg.co.uk
+  source_name: New Reg website
+  comment: The UK number plate seller gives security@newreg.co.uk.
+
+- name: Lancashire and South Cumbria NHS Foundation Trust
+  url: https://www.lscft.nhs.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.lscft.nhs.uk/.well-known/security.txt
+  source: https://www.lscft.nhs.uk
+  source_name: Lancashire and South Cumbria NHS Foundation Trust website
+  comment: The NHS trust in north west England gives security@lscft.nhs.uk.
+
+- name: Postcode Lottery Limited
+  url: https://www.postcodelottery.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.postcodelottery.co.uk/policies/responsible-disclosure
+  rewards: []
+  security_txt: https://www.postcodelottery.co.uk/.well-known/security.txt
+  source: https://www.postcodelottery.co.uk/policies/responsible-disclosure
+  source_name: Postcode Lottery Limited disclosure page
+  comment: The UK charity lottery operator takes reports at security@postcodelottery.co.uk.
+
+- name: Online Scout Manager
+  url: https://www.onlinescoutmanager.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.onlinescoutmanager.co.uk/security.html
+  rewards: []
+  security_txt: https://www.onlinescoutmanager.co.uk/.well-known/security.txt
+  source: https://www.onlinescoutmanager.co.uk/security.html
+  source_name: Online Scout Manager disclosure page
+  comment: The UK scout group software of Online Youth Manager takes reports through its website.
+
+- name: Peter Symonds College
+  url: https://psc.ac.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://psc.ac.uk/security-disclosure-policy
+  rewards: []
+  security_txt: https://psc.ac.uk/.well-known/security.txt
+  source: https://psc.ac.uk/security-disclosure-policy
+  source_name: Peter Symonds College policy
+  comment: The sixth form college in Winchester takes reports at webservices@psc.ac.uk. It pays no rewards. The contact file expired in September 2026.
+
+- name: British Red Cross
+  url: https://redcross.org.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.redcross.org.uk/.well-known/security.txt
+  source: https://www.redcross.org.uk/.well-known/security.txt
+  source_name: British Red Cross contact file
+  comment: The UK humanitarian charity gives securitydisclosures@redcross.org.uk.
+
+- name: National Library of Scotland
+  url: https://www.nls.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.nls.uk/about-us/plans-and-policies/corporate-documents/vulnerability-disclosure-policy/
+  rewards: []
+  security_txt: https://www.nls.uk/.well-known/security.txt
+  source: https://www.nls.uk/about-us/plans-and-policies/corporate-documents/vulnerability-disclosure-policy/
+  source_name: National Library of Scotland policy
+  comment: The national library in Edinburgh takes reports at vulnerabilitydisclosure@nls.uk. It pays no rewards. The contact file expired in October 2026.
+
+- name: Raptor Supplies
+  url: https://www.raptorsupplies.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.raptorsupplies.co.uk/.well-known/security.txt
+  source: https://www.raptorsupplies.co.uk/
+  source_name: Raptor Supplies website
+  comment: The UK industrial parts supplier gives security@raptorsupplies.com.
+
+- name: Netcraft
+  url: https://www.netcraft.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.netcraft.com/.well-known/security.txt
+  source: https://www.netcraft.com/
+  source_name: Netcraft website
+  comment: The UK internet security company takes reports through its website.
+
+- name: New Forest National Park Authority
+  url: https://www.newforestnpa.gov.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.newforestnpa.gov.uk/vulnerability-disclosure-policy/
+  rewards: []
+  security_txt: https://www.newforestnpa.gov.uk/.well-known/security.txt
+  source: https://www.newforestnpa.gov.uk/vulnerability-disclosure-policy/
+  source_name: New Forest National Park Authority policy
+  comment: The national park authority in Hampshire takes reports through its website.
+
+- name: South Eastern Regional College
+  url: https://www.serc.ac.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.serc.ac.uk/.well-known/security.txt
+  source: https://www.serc.ac.uk/
+  source_name: South Eastern Regional College website
+  comment: The college in Northern Ireland gives security@serc.ac.uk.
+
+- name: Advanced Informatics
+  url: https://advancedinformatics.co.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://advancedinformatics.co.uk/security/disclosure/
+  rewards: []
+  source: https://advancedinformatics.co.uk/security/disclosure/
+  source_name: Advanced Informatics policy
+  comment: The UK software company takes reports at security@advancedinformatics.co.uk.
+
+- name: ALF Assist
+  url: https://alfassist.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://alfassist.co.uk/responsible-disclosure/
+  rewards: []
+  source: https://alfassist.co.uk/responsible-disclosure/
+  source_name: ALF Assist disclosure page
+  comment: The UK virtual assistant service takes reports at disclosure@alfassist.co.uk. It may give a small reward.
+
+- name: Ceidwad
+  url: https://ceidwad.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://ceidwad.co.uk/security
+  rewards: []
+  source: https://ceidwad.co.uk/security
+  source_name: Ceidwad disclosure page
+  comment: The UK cyber security company for schools takes reports at security@ceidwad.co.uk. It pays no rewards.
+
+- name: Esani
+  url: https://esani.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://esani.co.uk/responsible-disclosure/
+  rewards: []
+  source: https://esani.co.uk/responsible-disclosure/
+  source_name: Esani disclosure page
+  comment: The UK Microsoft 365 consultancy takes reports at security@esani.co.uk.
+
+- name: InspectReady
+  url: https://inspectready.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://inspectready.co.uk/legal/security/
+  rewards: []
+  source: https://inspectready.co.uk/legal/security/
+  source_name: InspectReady disclosure page
+  comment: The UK inspection software of Crocker Digital takes reports at security@inspectready.co.uk. It has no paid bug bounty.
+
+- name: Lesson Diary
+  url: https://lessondiary.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://lessondiary.co.uk/security
+  rewards: []
+  source: https://lessondiary.co.uk/security
+  source_name: Lesson Diary disclosure page
+  comment: The UK diary app for driving instructors takes reports at support@lessondiary.co.uk. It pays no rewards.
+
+- name: PSIP
+  url: https://psip.co.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://psip.co.uk/security
+  rewards: []
+  source: https://psip.co.uk/security
+  source_name: PSIP policy
+  comment: The UK property software of BN Solutions takes reports at security@psip.co.uk.
+
+- name: ProtoFlex
+  url: https://protoflex.co.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://protoflex.co.uk/vulnerability-disclosure/
+  rewards: []
+  source: https://protoflex.co.uk/vulnerability-disclosure/
+  source_name: ProtoFlex policy
+  comment: The UK healthcare software company takes reports at security@protoflex.co.uk. It pays no rewards.
+
+- name: PureNet
+  url: https://www.purenet.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.purenet.co.uk/security/
+  rewards: []
+  source: https://www.purenet.co.uk/security/
+  source_name: PureNet disclosure page
+  comment: The UK e-commerce agency takes reports at security@purenet.co.uk. It has no paid bug bounty.
+
+- name: QuickEasyTax
+  url: https://app.quickeasytax.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://app.quickeasytax.co.uk/security
+  rewards: []
+  source: https://app.quickeasytax.co.uk/security
+  source_name: QuickEasyTax disclosure page
+  comment: The UK tax return service of Acciom takes reports at security@quickeasytax.co.uk.
+
+- name: Spicy Mango
+  url: https://www.spicymango.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.spicymango.co.uk/security
+  rewards: []
+  source: https://www.spicymango.co.uk/security
+  source_name: Spicy Mango disclosure page
+  comment: The UK video technology company takes reports at security@spicymango.co.uk. It has no bug bounty.
+
+- name: Weldon Web
+  url: https://www.weldonweb.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.weldonweb.co.uk/security
+  rewards: []
+  source: https://www.weldonweb.co.uk/security
+  source_name: Weldon Web disclosure page
+  comment: The UK web agency takes reports at security@weldonweb.co.uk.
+
+- name: Digital Dexterity
+  url: https://www.digitaldexterity.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.digitaldexterity.co.uk/security/Security/
+  rewards: []
+  source: https://www.digitaldexterity.co.uk/security/Security/
+  source_name: Digital Dexterity disclosure page
+  comment: The web agency from Glasgow takes reports through its website.
+
+- name: Boratech Solutions
+  url: https://boratech.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://boratech.uk/.well-known/security.txt
+  source: https://boratech.uk
+  source_name: Boratech Solutions website
+  comment: The UK software company gives security@boratech.uk.
+
+- name: Universities at Medway
+  url: https://www.medway.ac.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.medway.ac.uk/.well-known/security.txt
+  source: https://www.medway.ac.uk/
+  source_name: Universities at Medway website
+  comment: The shared university campus in Kent gives security@medway.ac.uk.
+
+- name: Sentinel Infrastructure
+  url: https://sentinelinfra.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://sentinelinfra.co.uk/.well-known/security.txt
+  source: https://sentinelinfra.co.uk
+  source_name: Sentinel Infrastructure website
+  comment: The UK IT services company gives security@sentinelinfra.co.uk.
+
+- name: Steelwise
+  url: https://steelwise.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://steelwise.uk/contact
+  rewards: []
+  security_txt: https://steelwise.uk/.well-known/security.txt
+  source: https://steelwise.uk/contact
+  source_name: Steelwise disclosure page
+  comment: The UK security advisory company takes reports at security@steelwise.uk.
+
+- name: School Atlas
+  url: https://www.schoolatlas.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.schoolatlas.co.uk/.well-known/security.txt
+  source: https://www.schoolatlas.co.uk/
+  source_name: School Atlas website
+  comment: The UK school comparison site gives security@schoolatlas.co.uk.
+
+- name: Smart Start IT
+  url: https://smartstartit.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://smartstartit.co.uk/.well-known/security.txt
+  source: https://smartstartit.co.uk
+  source_name: Smart Start IT website
+  comment: The UK IT support company gives security@smartstartit.co.uk.
+
+- name: Real Code
+  url: https://www.realcode.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.realcode.co.uk/vulnerability-disclosure/
+  rewards: []
+  security_txt: https://www.realcode.co.uk/.well-known/security.txt
+  source: https://www.realcode.co.uk/vulnerability-disclosure/
+  source_name: Real Code disclosure page
+  comment: The UK software company takes reports at contact@realcode.co.uk.
+
+- name: ProRoute
+  url: https://proroute.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://proroute.co.uk/support/report-security-issue/
+  rewards: []
+  security_txt: https://proroute.co.uk/.well-known/security.txt
+  source: https://proroute.co.uk/support/report-security-issue/
+  source_name: ProRoute disclosure page
+  comment: The UK maker of industrial routers takes reports at security@proroute.co.uk.
+
+- name: CourtPilot
+  url: https://www.courtpilot.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.courtpilot.co.uk/.well-known/security.txt
+  source: https://www.courtpilot.co.uk/
+  source_name: CourtPilot website
+  comment: The UK small claims service of LupaSoft gives security@courtpilot.co.uk.
+
+- name: GEMS Performance Electronics
+  url: https://gems.co.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://gems.co.uk/contact/
+  rewards: []
+  security_txt: https://gems.co.uk/.well-known/security.txt
+  source: https://gems.co.uk/contact/
+  source_name: GEMS Performance Electronics policy
+  comment: The UK maker of engine control electronics takes reports at software.security@gems.co.uk.
+
+- name: Bakers Hub
+  url: https://www.bakershub.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.bakershub.co.uk/security
+  rewards: []
+  security_txt: https://www.bakershub.co.uk/.well-known/security.txt
+  source: https://www.bakershub.co.uk/security
+  source_name: Bakers Hub disclosure page
+  comment: The UK software service for home bakers takes reports at security@bakershub.co.uk.
+
+- name: Lincoln Minster School
+  url: https://www.lincolnminsterschool.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.lincolnminsterschool.co.uk/.well-known/security.txt
+  source: https://www.lincolnminsterschool.co.uk
+  source_name: Lincoln Minster School website
+  comment: The independent school in Lincoln gives security@lincolnminsterschool.co.uk.
+
+- name: ComplyChat
+  url: https://chat.org.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://chat.org.uk/security.html
+  rewards: []
+  source: https://chat.org.uk/security.html
+  source_name: ComplyChat disclosure page
+  comment: The UK compliance software company takes reports at app@chat.org.uk. It has no paid bug bounty.
+
+- name: MOSH
+  url: https://mosh.co.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://mosh.co.uk/trust/security/
+  rewards: []
+  source: https://mosh.co.uk/trust/security/
+  source_name: MOSH policy
+  comment: The UK technology consultancy takes reports at security@mosh.co.uk. It has no paid bug bounty.
+
+- name: names.co.uk
+  url: https://www.names.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.names.co.uk/info/company/vulnerability-disclosure
+  rewards: []
+  source: https://www.names.co.uk/info/company/vulnerability-disclosure
+  source_name: names.co.uk disclosure page
+  comment: The UK domain and hosting company takes reports at vdp@names.co.uk.
+
+- name: RxSure
+  url: https://rxsure.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://rxsure.co.uk/security/
+  rewards: []
+  source: https://rxsure.co.uk/security/
+  source_name: RxSure disclosure page
+  comment: The UK pharmacy software of QASTCO takes reports at security@qastco.com.
+
+- name: Run Baby Run
+  url: https://runbabyrun.co.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://runbabyrun.co.uk/report-security-issue/
+  rewards: []
+  source: https://runbabyrun.co.uk/report-security-issue/
+  source_name: Run Baby Run policy
+  comment: The UK baby products shop takes reports at welcome@runbabyrun.co.uk. It pays no rewards.
+
+- name: Cyber Rebels
+  url: https://cyberrebels.co.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://cyberrebels.co.uk/our-policies-and-terms/vulnerability-disclosure-policy
+  rewards: []
+  source: https://cyberrebels.co.uk/our-policies-and-terms/vulnerability-disclosure-policy
+  source_name: Cyber Rebels policy
+  comment: The UK cyber security training company takes reports at security@cyberrebels.co.uk.
+
+- name: TPSClear
+  url: https://tpsclear.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://tpsclear.co.uk/security
+  rewards: []
+  source: https://tpsclear.co.uk/security
+  source_name: TPSClear disclosure page
+  comment: The UK phone list checking service of Voll Studios takes reports at support@tpsclear.co.uk. It has no paid bug bounty.
+
+- name: ByteRay
+  url: https://byteray.co.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://byteray.co.uk/terms/
+  rewards: []
+  security_txt: https://byteray.co.uk/.well-known/security.txt
+  source: https://byteray.co.uk/terms/
+  source_name: ByteRay policy
+  comment: The UK product security company takes reports at hello@byteray.co.uk.
+
+- name: DormantFile
+  url: https://dormantfile.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://dormantfile.co.uk/security
+  rewards: []
+  security_txt: https://dormantfile.co.uk/.well-known/security.txt
+  source: https://dormantfile.co.uk/security
+  source_name: DormantFile disclosure page
+  comment: The UK filing service for dormant companies takes reports at hello@dormantfile.co.uk.
+
+- name: Dead Simple Computing
+  url: https://deadsimplecomputing.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://deadsimplecomputing.co.uk/.well-known/security.txt
+  source: https://deadsimplecomputing.co.uk
+  source_name: Dead Simple Computing website
+  comment: The IT support company from Reading gives security@deadsimplecomputing.co.uk.
+
+- name: JobStaq
+  url: https://jobstaq.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://jobstaq.co.uk/.well-known/security.txt
+  source: https://jobstaq.co.uk
+  source_name: JobStaq website
+  comment: The UK field service software gives security@jobstaq.co.uk.
+
+- name: HauliK
+  url: https://www.haulik.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.haulik.co.uk/security
+  rewards: []
+  security_txt: https://www.haulik.co.uk/.well-known/security.txt
+  source: https://www.haulik.co.uk/security
+  source_name: HauliK disclosure page
+  comment: The UK haulage software of Mat Mad takes reports at support@haulik.co.uk.
+
+- name: GetPetVet
+  url: https://getpetvet.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://getpetvet.co.uk/.well-known/security.txt
+  source: https://getpetvet.co.uk
+  source_name: GetPetVet website
+  comment: The UK vet booking site gives security@getpetvet.co.uk.
+
+- name: KinMatch
+  url: https://kinmatch.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://kinmatch.co.uk/trust
+  rewards: []
+  security_txt: https://kinmatch.co.uk/.well-known/security.txt
+  source: https://kinmatch.co.uk/trust
+  source_name: KinMatch disclosure page
+  comment: The UK fostering referral software of McTip IT takes reports at hello@kinmatch.co.uk.
+
+- name: Canoli
+  url: https://canoli.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://canoli.co.uk/security
+  rewards: [hall-of-fame]
+  security_txt: https://canoli.co.uk/.well-known/security.txt
+  source: https://canoli.co.uk/security
+  source_name: Canoli disclosure page
+  comment: The UK product development software of Nibblr takes reports at security@canoli.co.uk.
+
+- name: Jatzo
+  url: https://jatzo.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://jatzo.co.uk/security
+  rewards: []
+  security_txt: https://jatzo.co.uk/.well-known/security.txt
+  source: https://jatzo.co.uk/security
+  source_name: Jatzo disclosure page
+  comment: The UK cyber and fraud protection company takes reports at contact@jatzo.co.uk.
+
+- name: Supplio
+  url: https://supplio.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://supplio.co.uk/legal/security
+  rewards: []
+  security_txt: https://supplio.co.uk/.well-known/security.txt
+  source: https://supplio.co.uk/legal/security
+  source_name: Supplio disclosure page
+  comment: The UK supplier management software company takes reports at security@supplio.co.uk.
+
+- name: LGPS Central
+  url: https://lgpscentral.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://lgpscentral.co.uk/.well-known/security.txt
+  source: https://lgpscentral.co.uk
+  source_name: LGPS Central website
+  comment: The UK local government pension investment company gives security@lgpscentral.co.uk.
+
+- name: QL Security
+  url: https://qlsecurity.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://qlsecurity.co.uk/.well-known/security.txt
+  source: https://qlsecurity.co.uk
+  source_name: QL Security website
+  comment: The UK security company of Quantum Leap Security gives security@qlsecurity.co.uk.
+
+- name: RMC Technology
+  url: https://rmctech.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://rmctech.co.uk/legal/security
+  rewards: []
+  security_txt: https://rmctech.co.uk/.well-known/security.txt
+  source: https://rmctech.co.uk/legal/security
+  source_name: RMC Technology disclosure page
+  comment: The UK software company takes reports at security@rmctech.co.uk.
+
+- name: Sentrixa
+  url: https://sentrixa.co.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://sentrixa.co.uk/legal/
+  rewards: []
+  security_txt: https://sentrixa.co.uk/.well-known/security.txt
+  source: https://sentrixa.co.uk/legal/
+  source_name: Sentrixa policy
+  comment: The UK cyber security and IT company takes reports at security@sentrixa.co.uk.
+
+- name: Techcare
+  url: https://techcare.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://techcare.co.uk/.well-known/security.txt
+  source: https://techcare.co.uk
+  source_name: Techcare website
+  comment: The UK managed IT company gives security@techcare.co.uk.
+
+- name: SwiftCase
+  url: https://swiftcase.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://swiftcase.co.uk/.well-known/security.txt
+  source: https://swiftcase.co.uk
+  source_name: SwiftCase website
+  comment: The UK workflow software company gives security@swiftcase.co.uk.
+
+- name: Xharvoc
+  url: https://xharvoc.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://xharvoc.co.uk/security
+  rewards: []
+  security_txt: https://xharvoc.co.uk/.well-known/security.txt
+  source: https://xharvoc.co.uk/security
+  source_name: Xharvoc disclosure page
+  comment: The UK software company takes reports at security@xharvoc.co.uk.
+
+- name: The Good Penguin
+  url: https://www.thegoodpenguin.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://thegoodpenguin.co.uk/.well-known/security.txt
+  source: https://www.thegoodpenguin.co.uk/
+  source_name: The Good Penguin website
+  comment: The UK embedded software company gives security@thegoodpenguin.co.uk.
+
+- name: Nanorisk
+  url: https://www.nanorisk.co.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.nanorisk.co.uk/vulnerability-disclosure.html
+  rewards: []
+  security_txt: https://www.nanorisk.co.uk/.well-known/security.txt
+  source: https://www.nanorisk.co.uk/vulnerability-disclosure.html
+  source_name: Nanorisk policy
+  comment: The UK penetration testing company takes reports at info@nanorisk.co.uk.
+
+- name: Westminster Adult Education Service
+  url: https://www.waes.ac.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://waes.ac.uk/.well-known/security.txt
+  source: https://www.waes.ac.uk/
+  source_name: Westminster Adult Education Service website
+  comment: The adult education college in London gives security@waes.ac.uk.
+
+- name: Vupiy
+  url: https://vupiy.co.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://vupiy.co.uk/security/disclosure-policy.html
+  rewards: [hall-of-fame]
+  security_txt: https://vupiy.co.uk/.well-known/security.txt
+  source: https://vupiy.co.uk/security/disclosure-policy.html
+  source_name: Vupiy policy
+  comment: The UK invoicing software of Global Global takes reports at security@vupiy.co.uk.
+
+- name: FormHam
+  url: https://formham.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://formham.co.uk/security
+  rewards: []
+  security_txt: https://formham.co.uk/.well-known/security.txt
+  source: https://formham.co.uk/security
+  source_name: FormHam disclosure page
+  comment: The UK contact form service of TGF Digital takes reports at security@formham.co.uk.
+
+- name: Guinndex
+  url: https://guinndex.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://guinndex.co.uk/.well-known/security.txt
+  source: https://guinndex.co.uk
+  source_name: Guinndex website
+  comment: The UK pint price index of Prime Directive AI gives security@guinndex.co.uk.
+
+- name: LuwaSuite
+  url: https://luwasuite.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://luwasuite.co.uk/.well-known/security.txt
+  source: https://luwasuite.co.uk
+  source_name: LuwaSuite website
+  comment: The UK sponsor licence and HR software company gives security@luwasuite.co.uk.
+
+- name: AI Twin
+  url: https://www.ai-twin.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.ai-twin.co.uk/trust
+  rewards: []
+  security_txt: https://www.ai-twin.co.uk/.well-known/security.txt
+  source: https://www.ai-twin.co.uk/trust
+  source_name: AI Twin disclosure page
+  comment: The UK AI memory software company takes reports at hello@ai-twin.co.uk.
+
+- name: Ai Solutions
+  url: https://www.aisolutions.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.aisolutions.co.uk/.well-known/security.txt
+  source: https://www.aisolutions.co.uk/
+  source_name: Ai Solutions website
+  comment: The UK construction and asbestos software company gives security@aisolutions.co.uk.
+
+- name: Logiq Consulting
+  url: https://www.logiq.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.logiq.co.uk/security-policy/
+  rewards: []
+  security_txt: https://logiq.co.uk/.well-known/security.txt
+  source: https://www.logiq.co.uk/security-policy/
+  source_name: Logiq Consulting disclosure page
+  comment: The UK cyber security consultancy takes reports at security@logiq.co.uk. The contact file expired in October 2026.
+
+- name: MotorSync
+  url: https://motorsync.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://motorsync.co.uk/security/
+  rewards: []
+  security_txt: https://motorsync.co.uk/.well-known/security.txt
+  source: https://motorsync.co.uk/security/
+  source_name: MotorSync disclosure page
+  comment: The UK software for motor businesses takes reports at admin@motorsync.co.uk.
+
+- name: Patient info
+  url: https://patient-info.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://patient-info.co.uk/.well-known/security.txt
+  source: https://patient-info.co.uk
+  source_name: Patient info website
+  comment: The UK site for medicine leaflets gives security@patient-info.co.uk.
+
+- name: scOS
+  url: https://scos.co.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://scos.co.uk/security/vdp/
+  rewards: []
+  security_txt: https://scos.co.uk/.well-known/security.txt
+  source: https://scos.co.uk/security/vdp/
+  source_name: scOS policy
+  comment: The UK home security company takes reports through its website.
+
+- name: Puzzle Technology
+  url: https://puzzletech.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://puzzletech.co.uk/legal/
+  rewards: []
+  security_txt: https://puzzletech.co.uk/.well-known/security.txt
+  source: https://puzzletech.co.uk/legal/
+  source_name: Puzzle Technology disclosure page
+  comment: The IT support company from Cambridgeshire takes reports at help@puzzletech.co.uk.
+
+- name: Police CyberAlarm
+  url: https://www.cyberalarm.police.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.cyberalarm.police.uk/.well-known/security.txt
+  source: https://www.cyberalarm.police.uk/
+  source_name: Police CyberAlarm website
+  comment: The threat detection service of the UK police gives enquiries@cyberalarm.police.uk.
+
+- name: Crescent Purchasing Consortium
+  url: https://thecpc.ac.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://thecpc.ac.uk/.well-known/security.txt
+  source: https://thecpc.ac.uk/.well-known/security.txt
+  source_name: Crescent Purchasing Consortium contact file
+  comment: The purchasing organisation for UK colleges and schools gives security@thecpc.ac.uk.
+
+- name: Secure Select
+  url: https://www.secureselect.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.secureselect.co.uk/.well-known/security.txt
+  source: https://www.secureselect.co.uk/
+  source_name: Secure Select website
+  comment: The UK cyber security and IT company gives security@secureselect.co.uk.
+
+- name: Waypilot
+  url: https://waypilot.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://waypilot.co.uk/.well-known/security.txt
+  source: https://waypilot.co.uk
+  source_name: Waypilot website
+  comment: The UK driving school software gives security@waypilot.co.uk.
+
+- name: Stephen George + Partners
+  url: https://www.stephengeorge.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.stephengeorge.co.uk/.well-known/security.txt
+  source: https://www.stephengeorge.co.uk/
+  source_name: Stephen George + Partners website
+  comment: The UK architecture practice gives security@stephengeorge.co.uk.
+
+- name: National Heritage Memorial Fund
+  url: https://www.memorialfund.org.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.memorialfund.org.uk/vulnerability-reporting
+  rewards: []
+  security_txt: https://www.memorialfund.org.uk/.well-known/security.txt
+  source: https://www.memorialfund.org.uk/vulnerability-reporting
+  source_name: National Heritage Memorial Fund policy
+  comment: The UK heritage fund takes reports through its website. The contact file expired in September 2026.
+
+- name: Capasight
+  url: https://capasight.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://capasight.co.uk/security.html
+  rewards: []
+  source: https://capasight.co.uk/security.html
+  source_name: Capasight disclosure page
+  comment: The UK capacity planning software takes reports at security@capasight.co.uk.
+
+- name: University of Chichester
+  url: https://help.chi.ac.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://help.chi.ac.uk/docs/vulnerability-responsible-disclosure-policy/
+  rewards: []
+  source: https://help.chi.ac.uk/docs/vulnerability-responsible-disclosure-policy/
+  source_name: University of Chichester disclosure page
+  comment: The UK university takes reports at SecOps@chi.ac.uk.
+
+- name: Platinum Creative
+  url: https://www.platinumcreative.co.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.platinumcreative.co.uk/vulnerability-disclosure-policy
+  rewards: []
+  source: https://www.platinumcreative.co.uk/vulnerability-disclosure-policy
+  source_name: Platinum Creative policy
+  comment: The UK web agency takes reports at hello@platinumcreative.co.uk.
+
+- name: AlgoVoi
+  url: https://docs.algovoi.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://docs.algovoi.co.uk/security
+  rewards: []
+  source: https://docs.algovoi.co.uk/security
+  source_name: AlgoVoi disclosure page
+  comment: The UK payment software company takes reports at security@algovoi.co.uk.
+
+- name: Cozens Software Solutions
+  url: https://docs.cososo.co.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://docs.cososo.co.uk/solid-syslog/security/policy/
+  rewards: []
+  source: https://docs.cososo.co.uk/solid-syslog/security/policy/
+  source_name: Cozens Software Solutions policy
+  comment: The UK embedded logging software company takes reports at security@cososo.co.uk.
+
+- name: Immediate
+  url: https://www.immediate.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.immediate.co.uk/security-disclosure-policy/
+  rewards: []
+  source: https://www.immediate.co.uk/security-disclosure-policy/
+  source_name: Immediate disclosure page
+  comment: The UK magazine publisher takes reports at digital-security@immediate.co.uk. It has no paid bug bounty.
+
+- name: ACE Learning
+  url: https://www.ace-learning.org.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.ace-learning.org.uk/vulnerability-disclosure-policy/
+  rewards: []
+  security_txt: https://ace-learning.org.uk/.well-known/security.txt
+  source: https://www.ace-learning.org.uk/vulnerability-disclosure-policy/
+  source_name: ACE Learning policy
+  comment: The multi academy trust in England takes reports at security@ace-learning.org.uk.
+
+- name: South West Coast Walk
+  url: https://walksouthwestcoast.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://walksouthwestcoast.co.uk/.well-known/security.txt
+  source: https://walksouthwestcoast.co.uk
+  source_name: South West Coast Walk website
+  comment: The UK walking guide of Pixelo Mobile gives security@walksouthwestcoast.co.uk.
+
+- name: Carestead
+  url: https://carestead.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://carestead.co.uk/trust
+  rewards: []
+  security_txt: https://carestead.co.uk/.well-known/security.txt
+  source: https://carestead.co.uk/trust
+  source_name: Carestead disclosure page
+  comment: The UK care record software for care homes takes reports at security@carestead.co.uk.
+
+- name: Hackworth
+  url: https://www.hackworthltd.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.hackworthltd.uk/security/
+  rewards: []
+  security_txt: https://www.hackworthltd.uk/.well-known/security.txt
+  source: https://www.hackworthltd.uk/security/
+  source_name: Hackworth disclosure page
+  comment: The UK programming education company takes reports at security@hackworthltd.com.
+
+- name: Fig Group
+  url: https://www.figgroup.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.figgroup.co.uk/responsible-disclosure
+  rewards: []
+  security_txt: https://www.figgroup.co.uk/.well-known/security.txt
+  source: https://www.figgroup.co.uk/responsible-disclosure
+  source_name: Fig Group disclosure page
+  comment: The UK cyber security platform and Cyber Essentials company takes reports at security@figgroup.co.uk.
+
+- name: Lighting Control
+  url: https://lightingcontrol.co.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://lightingcontrol.co.uk/security-policy/
+  rewards: []
+  security_txt: https://lightingcontrol.co.uk/wp-content/uploads/2026/10/security.txt
+  source: https://lightingcontrol.co.uk/security-policy/
+  source_name: Lighting Control policy
+  comment: The UK maker of lighting control software takes reports at security@lightingcontrol.co.uk.
+
+- name: Bayford Church of England Primary School
+  url: https://bayford.herts.sch.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://bayford.herts.sch.uk/security-policy/
+  rewards: []
+  security_txt: https://bayford.herts.sch.uk/.well-known/security.txt
+  source: https://bayford.herts.sch.uk/security-policy/
+  source_name: Bayford Church of England Primary School disclosure page
+  comment: The primary school in Hertfordshire takes reports at security@bayford.herts.sch.uk.
+
+- name: Morse Networks
+  url: https://morsenetworks.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://morsenetworks.co.uk/security.txt
+  source: https://morsenetworks.co.uk
+  source_name: Morse Networks website
+  comment: The IT support company from Bristol gives websecurity@morsenetworks.co.uk.
+
+- name: Beacon CRM
+  url: https://www.beaconcrm.org
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://beaconcrm.org/.well-known/security.txt
+  source: https://www.beaconcrm.org/
+  source_name: Beacon CRM website
+  comment: The UK charity CRM company gives security@beaconcrm.org.
+
+- name: BrightMinded
+  url: https://brightminded.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://brightminded.com/.well-known/security.txt
+  source: https://brightminded.com
+  source_name: BrightMinded website
+  comment: The software development company from Brighton gives security@brightminded.com.
+
+- name: MQube
+  url: https://mqube.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://mqube.com/.well-known/security.txt
+  source: https://mqube.com
+  source_name: MQube website
+  comment: The UK mortgage technology company gives security@mqube.com.
+
+- name: Digital Rewards Group
+  url: https://www.digitalrewardsgroup.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://drg.co.uk/.well-known/security.txt
+  source: https://www.digitalrewardsgroup.co.uk
+  source_name: Digital Rewards Group website
+  comment: The UK digital rewards company gives soc@drg.co.uk.
+
+- name: Nexus Point
+  url: https://nexuspoint.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://nexuspoint.co.uk/.well-known/security.txt
+  source: https://nexuspoint.co.uk
+  source_name: Nexus Point website
+  comment: The UK software company for car dealers gives security@nexuspoint.co.uk.
+
+- name: Kedos Consulting
+  url: https://www.kedos.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://kedos.co.uk/.well-known/security.txt
+  source: https://www.kedos.co.uk/
+  source_name: Kedos Consulting website
+  comment: The UK technical consultancy gives security@kedos.co.uk.
+
+- name: Ceta Insurance
+  url: https://www.ceta.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.ceta.co.uk/security.txt
+  source: https://www.ceta.co.uk/
+  source_name: Ceta Insurance website
+  comment: The UK insurance broker gives securityfeed@ceta.co.uk.
+
+- name: Efficient Ether
+  url: https://efficientether.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://legal.efficientether.co.uk/.well-known/security.txt
+  source: https://efficientether.co.uk/
+  source_name: Efficient Ether website
+  comment: The UK Microsoft cloud management company gives security@efficientether.co.uk.
+
+- name: Placecube
+  url: https://placecube.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.placecube.com/security
+  rewards: []
+  security_txt: https://placecube.com/.well-known/security.txt
+  source: https://www.placecube.com/security
+  source_name: Placecube policy
+  comment: The UK digital platform company for councils takes reports through its website.
+
+- name: Invest Northern Ireland
+  url: https://www.investni.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.investni.com/vulnerability-disclosure
+  rewards: []
+  security_txt: https://www.investni.com/.well-known/security.txt
+  source: https://www.investni.com/vulnerability-disclosure
+  source_name: Invest Northern Ireland policy
+  comment: The economic development agency of Northern Ireland takes reports through its website.
+
+- name: Claranet
+  url: https://www.claranet.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.claranet.com/.well-known/security.txt
+  source: https://www.claranet.com/
+  source_name: Claranet website
+  comment: The UK managed services group gives security@claranet.com.
+
+- name: The Journal of Chinese Medicine
+  url: https://www.jcm.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://jcm.uk/security-policy
+  rewards: []
+  security_txt: https://www.jcm.co.uk/.well-known/security.txt
+  source: https://jcm.uk/security-policy
+  source_name: The Journal of Chinese Medicine disclosure page
+  comment: The UK journal and shop for Chinese medicine takes reports at security@jcm.uk.
+
+- name: Global Web
+  url: https://www.globalweb.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.globalweb.co.uk/.well-known/security.txt
+  source: https://www.globalweb.co.uk
+  source_name: Global Web website
+  comment: The UK software and consultancy company gives security@globalweb.co.uk.
+
+- name: Secure Trust Bank
+  url: https://www.securetrustbank.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.securetrustbank.com/vulnerability-disclosure-policy
+  rewards: []
+  security_txt: https://www.securetrustbank.com/.well-known/security.txt
+  source: https://www.securetrustbank.com/vulnerability-disclosure-policy
+  source_name: Secure Trust Bank policy
+  comment: The UK bank takes reports at itsecurity@securetrustbank.co.uk. The contact file expired in December 2026.
+
+- name: PXC
+  url: https://www.pxc.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.pxc.co.uk/.well-known/security.txt
+  source: https://www.pxc.co.uk/
+  source_name: PXC website
+  comment: The UK telecom wholesale company gives securityresearch@pxc.co.uk.
+
+- name: Tamperan
+  url: https://tamperan.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://tamperan.com/security/disclosure/
+  rewards: []
+  security_txt: https://tamperan.com/.well-known/security.txt
+  source: https://tamperan.com/security/disclosure/
+  source_name: Tamperan disclosure page
+  comment: The business automation company from Fareham takes reports at security@tamperan.com.
+
+- name: Romo
+  url: https://www.romo.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.romo.com/.well-known/security.txt
+  source: https://www.romo.com/
+  source_name: Romo website
+  comment: The UK fabric maker gives security@romo.com.
+
+- name: NHS Scotland
+  url: https://scot.nhs.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.scot.nhs.uk/vulnerability-disclosure-policy/
+  rewards: []
+  security_txt: https://scot.nhs.uk/.well-known/security.txt
+  source: https://www.scot.nhs.uk/vulnerability-disclosure-policy/
+  source_name: NHS Scotland policy
+  comment: The public health service of Scotland takes reports through its website. Its contact file names a HackerOne form.
+
+- name: West Suffolk Council
+  url: https://www.westsuffolk.gov.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.westsuffolk.gov.uk/vulnerability-reporting.cfm
+  rewards: []
+  security_txt: https://www.westsuffolk.gov.uk/.well-known/security.txt
+  source: https://www.westsuffolk.gov.uk/vulnerability-reporting.cfm
+  source_name: West Suffolk Council disclosure page
+  comment: The UK district council takes reports at cyber.security@westsuffolk.gov.uk.

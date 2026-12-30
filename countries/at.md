@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Austria: 7 bug bounties, 51 disclosure policies and 55 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Austria: 7 bug bounties, 52 disclosure policies and 55 security contacts, each with a link to its source.
 
-**113 named entries** · 113 active · 0 uncertain · 0 paused
+**114 named entries** · 114 active · 0 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (51) · [Contact only](#contact-only) (55) · [Hall of Fame](#hall-of-fame) (2)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (52) · [Contact only](#contact-only) (55) · [Hall of Fame](#hall-of-fame) (2)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -44,6 +44,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Coesia](https://www.coesia.com) - [Amaco](https://www.amaco-solutions.com)|[Policy](https://www.amaco-solutions.com/en/vulnerability-disclosure)|-|The medical printing company in Lustenau takes reports on actively exploited flaws and serious incidents in its machines at psirt@amaco-solutions.com.<br>[Amaco contact page](https://www.amaco-solutions.com/en/contacts)|
 |[Compact Electric](https://www.compactelectric.at)|[Policy](https://www.compactelectric.at/en/report-a-vulnerability)|-|The Vienna electrical manufacturer has a form for reporting flaws in its products.|
 |[CyberDanube](https://cyberdanube.com)|[Policy](https://cyberdanube.com/en/responsible-disclosure-policy/)|-|The industrial security company's policy covers its own products and its research. Contact is office@cyberdanube.com.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/CyberDanube)|
+|[DocuFleet](https://docufleet.de)|[Policy](https://docufleet.de/sicherheit/melden)<br>[security.txt](https://docufleet.de/.well-known/security.txt)|-|The Austrian fleet management software takes reports through its website.|
 |[Dynell](https://www.dynell.at)|[Policy](https://www.dynell.at/security/vulnerability-reporting)<br>[security.txt](https://dynell.at/.well-known/security.txt)|-|The maker of aircraft ground power units takes reports at it-security@dynell.at.|
 |[Erste Bank und Sparkasse](https://www.sparkasse.at/erstebank/privatkunden)|[Policy](https://www.sparkasse.at/sicherheitscenter/melden-von-sicherheitsluecken-und-schwachstellen)|-|The Austrian banking network publishes a dedicated vulnerability reporting address.|
 |[FIDELA](https://fidela.at)|[Policy](https://fidela.at/vulnerability-disclosure-policy/)|<span title="Swag">👕</span>|The Linz security consultancy gives a YubiKey for high or critical findings, one per person per year. Reports go to security@fidela.at.<br>[FIDELA imprint](https://fidela.at/impressum/)|

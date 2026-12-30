@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Sweden: 13 bug bounties, 78 disclosure policies and 119 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Sweden: 13 bug bounties, 79 disclosure policies and 119 security contacts, each with a link to its source.
 
-**222 named entries** · 210 active · 8 uncertain · 4 paused
+**223 named entries** · 211 active · 8 uncertain · 4 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (16) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (82) · [Contact only](#contact-only) (123) · [Hall of Fame](#hall-of-fame) (13)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (16) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (83) · [Contact only](#contact-only) (123) · [Hall of Fame](#hall-of-fame) (13)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -120,6 +120,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Thermia](https://www.thermia.se)|[Policy](https://www.thermia.se/legal/vdppolicy/vdp-english/)|-|The heat pump maker confirms reports within 3 business days. Reports go to security@thermia.com.|
 |[Tidvis](https://tidvis.se)|[Policy](https://tidvis.se/no/informasjonssikkerhet)|-|The scheduling software company for care providers takes reports at security@tidvis.se.|
 |[TV4](https://www.tv4.se)|[Policy](https://responsible-disclosure.tv4.se/01-policy.html)<br>[security.txt](https://www.tv4.se/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|No money or swag.|
+|[Vattenfall](https://group.vattenfall.com)|[Zerocopter](https://group.vattenfall.com/site-assets/privacy-policy---general)<br>[security.txt](https://www.vattenfall.nl/.well-known/security.txt)|-|The Swedish energy company takes reports through its website. Its Dutch site sends reports to a Zerocopter form.|
 |[Viskan](https://www.viskan.com)|[Policy](https://www.viskan.com/en-eu/responsible-disclosure/)<br>[security.txt](https://www.viskan.com/.well-known/security.txt)|-|The e-commerce system maker in Borås gives safe harbour and a first reply within 48 hours. Reports go to security@viskan.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/549300OCMSWD0LFW9N66)|
 |[Voi](https://www.voi.com)|[Intigriti](https://www.intigriti.com/programs/voi/voivulnerabilitydisclosureprogram/detail)|-|-|
 |[Xenit](https://xenit.se)|[Policy](https://xenit.se/vulnerability-disclosure-policy/)<br>[security.txt](https://xenit.se/.well-known/security.txt)|-|The Gothenburg IT services company pays no compensation. Reports go to security@xenit.se.|

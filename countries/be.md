@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Belgium: 32 bug bounties, 89 disclosure policies and 35 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Belgium: 32 bug bounties, 89 disclosure policies and 36 security contacts, each with a link to its source.
 
-**182 named entries** · 156 active · 9 uncertain · 17 paused
+**183 named entries** · 157 active · 9 uncertain · 17 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (40) · [Private bug bounties](#private-bug-bounties) (6) · [Disclosure policies](#disclosure-policies) (100) · [Contact only](#contact-only) (36) · [Hall of Fame](#hall-of-fame) (12)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (40) · [Private bug bounties](#private-bug-bounties) (6) · [Disclosure policies](#disclosure-policies) (100) · [Contact only](#contact-only) (37) · [Hall of Fame](#hall-of-fame) (12)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -204,6 +204,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[INUITS](https://inuits.eu)|[security.txt](https://inuits.eu/.well-known/security.txt)|The open source services company in Brasschaat gives security@inuits.eu.<br>[INUITS site footer](https://inuits.eu)|
 |[Isabel Group](https://www.isabel.eu)|[security.txt](https://www.isabel.eu/.well-known/security.txt)|The security.txt has no Expires field.|
 |[itsme](https://www.itsme-id.com)|[security.txt](https://www.itsme-id.com/.well-known/security.txt)|Belgian Mobile ID. The security.txt has no Expires field.|
+|[Jaga](https://jaga.com)|[security.txt](https://jaga.com/.well-known/security.txt)|The Belgian maker of radiators gives security@jaga.com.<br>[Jaga website](https://jaga.com/ex/)|
 |[Klantendienst.be](https://klantendienst.be)|[security.txt](https://klantendienst.be/.well-known/security.txt)|Monto bleu BV runs the customer service directory. The file gives security@klantendienst.be.<br>[Klantendienst.be contact page](https://klantendienst.be/contact)|
 |[Lufthansa Group](https://www.lufthansagroup.com) - [Brussels Airlines](https://www.brusselsairlines.com)|[security.txt](https://www.brusselsairlines.com/.well-known/security.txt)|The security.txt refers to the Lufthansa Group cybersecurity policy.|
 |[Luminex](https://luminex.be)|[security.txt](https://luminex.be/.well-known/security.txt)|The maker of network equipment for lighting and events in Genk gives security@luminex.be.<br>[Luminex contact page](https://luminex.be/contact)|
