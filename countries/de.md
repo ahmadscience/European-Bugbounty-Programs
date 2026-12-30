@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Germany: 44 bug bounties, 395 disclosure policies and 601 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Germany: 44 bug bounties, 398 disclosure policies and 607 security contacts, each with a link to its source.
 
-**1046 named entries** · 1040 active · 3 uncertain · 3 paused
+**1055 named entries** · 1049 active · 3 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (40) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (397) · [Contact only](#contact-only) (602) · [Hall of Fame](#hall-of-fame) (36)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (40) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (400) · [Contact only](#contact-only) (608) · [Hall of Fame](#hall-of-fame) (36)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -132,6 +132,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[BURKHARDT+WEBER](https://burkhardt-weber.de)|[Policy](https://burkhardt-weber.de/en/services/general-product-safety-vulnerability-disclosure-psirt/)|-|The German maker of machining centres takes reports at security@burkhardt-weber.de.|
 |[Camtek](https://www.camtek.de)|[Policy](https://www.camtek.de/sicherheit.html)<br>[security.txt](https://camtek.de/.well-known/security.txt)|-|The German maker of CAM software takes reports at security@camtek.de.|
 |[cantamen](https://www.cantamen.de)|[Policy](https://cantamen.de/security-policy/)<br>[security.txt](https://cantamen.de/.well-known/security.txt)|-|The German car sharing software company takes reports at security-info@cantamen.de.|
+|[Cartesy](https://cartesy.de)|[Policy](https://cartesy.de/cra-meldeformular/)<br>[security.txt](https://cartesy.de/.well-known/security.txt)|-|The German maker of vehicle testing equipment takes reports at security@cartesy.de.|
 |[CERT@VDE](https://certvde.com)|[Policy](https://certvde.com/en/about-us/disclosure-policy/)|-|The response team for industrial automation takes reports about its partners' products at info@cert.vde.com or through its form.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/CERTVDE)|
 |[Checkly](https://www.checklyhq.com)|[Policy](https://www.checklyhq.com/security-response/)|-|Reports go to security@checklyhq.com. The monitoring company is based in Berlin.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/984500DA5HDF840BBC40)|
 |[Checkmk](https://checkmk.com)|[Policy](https://checkmk.com/vulnerability-disclosure-policy)<br>[security.txt](https://checkmk.com/.well-known/security.txt)|-|No bounties until further notice, and replies are slow because of the number of reports. The monitoring software company is based in Munich.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/9845006CB958B4AF3961)|
@@ -307,6 +308,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Murrelektronik](https://murrelektronik.com)|[Policy](https://www.murrelektronik.com/home/en/services-support/support/vulnerability-disclosure-policy)<br>[security.txt](https://my.murrelektronik.com/.well-known/security.txt)|-|The page describes how the product security team of the automation technology maker handles reports. Reports go to psirt@murrelektronik.de.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900J3OOQZY4CQNQ96)|
 |[museum FLUXUS+](https://fluxusplus.de/home.html)|[Policy](https://fluxusplus.de/security-policy.html)<br>[security.txt](https://fluxusplus.de/.well-known/security.txt)|-|The art museum in Potsdam takes reports at info@fluxusplus.de.|
 |[n8n](https://n8n.io)|[Policy](https://n8n.io/report-a-vulnerability/)<br>[security.txt](https://n8n.io/.well-known/security.txt)|-|The workflow automation company is registered in Berlin.<br>[n8n imprint](https://n8n.io/imprint/)|
+|[Nano-Comp](https://www.nanocomp.com)|[Policy](https://www.nanocomp.com/?page_id=579)<br>[security.txt](https://www.nanocomp.com/.well-known/security.txt)|-|The German electronics manufacturer takes reports at security@nanocomp.com.|
 |[Nanoscribe](https://www.nanoscribe.com/en/)|[Policy](https://www.nanoscribe.com/en/product-security/disclosure-policy/)<br>[security.txt](https://www.nanoscribe.com/.well-known/security.txt)|-|The German maker of micro 3D printers takes reports at psirt@nanoscribe.com.|
 |[NDR](https://www.ndr.de)|[Policy](https://www.ndr.de/vulnerability-disclosure-policy)<br>[security.txt](https://www.ndr.de/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The policy covers MDR, Tagesschau, Sportschau and other ARD domains; it offers no payment, only an appreciation list.|
 |[Nema](https://nema.im)|[Policy](https://nema.im/security)<br>[security.txt](https://nema.im/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The contact file gives support@nema.im and expires on 2027-11-06. A registered sole proprietor in Cologne makes the AI products. The policy offers safe harbour and optional credit.<br>[Nema imprint](https://nema.im/legal/imprint)|
@@ -459,6 +461,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[WAREMA](https://www.warema.com/de/)|[Policy](https://www.warema.com/en/companies/legal-details_data-privacy.html)<br>[security.txt](https://warema.de/.well-known/security.txt)|-|The German maker of sun shading systems takes reports at it.security@warema.de.|
 |[WDM Webdesign München](https://security-txt.de)|[Policy](https://security-txt.de/security-policy/)<br>[security.txt](https://security-txt.de/.well-known/security.txt)|-|The Munich web agency behind the generator security-txt.de takes reports at psirt@security-txt.de.|
 |[WDoku](https://wdoku.de)|[Policy](https://wdoku.de/homepage/sicherheit)|-|The German documentation software takes reports at security@wdoku.de.|
+|[wealthAPI](https://wealthapi.eu)|[Policy](https://wealthapi.eu/apiDocumentation/securityPolicy)<br>[security.txt](https://wealthapi.eu/.well-known/security.txt)|-|The German wealth data company takes reports at security@wealthapi.eu.|
 |[Webservices Engineering](https://webservices-engineering.de)|[Policy](https://real-estate-management.webservices-engineering.de/de/security)|-|The German maker of property management software takes reports at real-estate-management@webservices-engineering.de.|
 |[Wemolo](https://www.wemolo.com)|[Policy](https://www.wemolo.com/responsible-disclosure)<br>[security.txt](https://wemolo.at/.well-known/security.txt)|-|The Munich parking company has no reward program but decides case by case. Reports go to security@wemolo.com.<br>[Wemolo imprint](https://www.wemolo.com/impressum)|
 |[WERTGARANTIE](https://www.wertgarantie.de)|[Policy](https://www.wertgarantie.de/.well-known/security-policy.txt)<br>[security.txt](https://wertgarantie.at/.well-known/security.txt)|-|The device insurer publishes its program rules as a text file. Reports go to security@wertgarantie-group.com.|
@@ -515,6 +518,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[ATOSS Software](https://www.atoss.com)|[security.txt](https://www.atoss.com/.well-known/security.txt)|The workforce management software company gives security@atoss.com.|
 |[Atruvia](https://atruvia.de)|[security.txt](https://atruvia.de/.well-known/security.txt)|The contact file of the IT provider of the German cooperative banks gives security-contact@atruvia.de.<br>[Atruvia imprint](https://atruvia.de/impressum)|
 |[AUBI-plus](https://www.aubi-plus.de)|[security.txt](https://www.aubi-plus.de/.well-known/security.txt)|The German apprenticeship platform gives security@aubi-plus.de.<br>[AUBI-plus website](https://www.aubi-plus.de/)|
+|[AUMA](https://www.auma.com)|[security.txt](https://www.auma.com/.well-known/security.txt)|The German maker of electric valve actuators gives psirt@auma.com.<br>[AUMA website](https://www.auma.com/en_001)|
 |[AVEA](https://www.avea.de)|[security.txt](https://www.avea.de/.well-known/security.txt)|The waste company of Leverkusen and the Oberberg district gives ciso@avea.de.<br>[AVEA website](https://www.avea.de/)|
 |[AWARE7](https://a7.de)|[security.txt](https://a7.de/.well-known/security.txt)|The German security testing company gives sicherheit@a7.de.<br>[AWARE7 website](https://a7.de)|
 |[AWB Köln](https://www.awbkoeln.de)|[security.txt](https://www.awbkoeln.de/.well-known/security.txt)|The waste and cleaning company of Cologne gives it-security@awbkoeln.de.<br>[AWB Köln website](https://www.awbkoeln.de)|
@@ -566,6 +570,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[CDD](https://www.cdd.de)|[security.txt](https://cdd.de/.well-known/security.txt)|The IT company from Heinsberg gives security@cdd.de.<br>[CDD website](https://www.cdd.de/)|
 |[CertMap](https://certmap.de/de)|[security.txt](https://certmap.de/.well-known/security.txt)|The German comparison site for IT certifications gives security@certmap.de.<br>[CertMap website](https://certmap.de/de)|
 |[CEWE](https://www.cewe.de)|[security.txt](https://www.cewe.de/.well-known/security.txt)|The contact file of the photo printing company in Oldenburg gives security-reporting@cewe.de.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900IDFHN9MQ3WUD64)|
+|[cFos eMobility](https://www.cfos-emobility.de/de/index.htm)|[security.txt](https://www.cfos-emobility.de/.well-known/security.txt)|The German maker of charging controllers and load management gives security@cfos-emobility.de.<br>[cFos eMobility website](https://www.cfos-emobility.de/de/index.htm)|
 |[Chamaeleon](https://www.chamaeleon.de)|[security.txt](https://www.chamaeleon.de/.well-known/security.txt)|The German web agency for municipalities gives isb@chamaeleon.de.<br>[Chamaeleon website](https://www.chamaeleon.de/)|
 |[Chaos Computer Club](https://www.ccc.de)|[security.txt](https://www.ccc.de/.well-known/security.txt)|The German hacker association gives disclosure@ccc.de.<br>[Chaos Computer Club website](https://www.ccc.de)|
 |[Chaosdorf](https://chaosdorf.de)|[security.txt](https://chaosdorf.de/.well-known/security.txt)|The hackerspace of the Chaos Computer Club in Düsseldorf gives admin+security@chaosdorf.de.<br>[Chaosdorf website](https://chaosdorf.de)|
@@ -673,6 +678,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Fraport](https://www.fraport.com/de.html)|[security.txt](https://fraport.com/.well-known/security.txt)|The operator of Frankfurt Airport gives cybersecurity@fraport.de.<br>[Fraport website](https://www.fraport.com/de.html)|
 |[freelancermap](https://www.freelancermap.de)|[security.txt](https://www.freelancermap.de/.well-known/security.txt)|The freelance job marketplace in Nuremberg gives security@freelancermap.de.|
 |[freenet](https://freenet.ag)|[security.txt](https://freenet.ag/.well-known/security.txt)|The contact file gives security@freenet.ag.|
+|[Freifunk München](https://ffmuc.net)|[security.txt](https://ffmuc.net/.well-known/security.txt)|The community wireless network in Munich gives security@ffmuc.net.<br>[Freifunk München website](https://ffmuc.net)|
 |[Freifunk Rhein-Neckar](https://www.freifunk-rhein-neckar.de)|[security.txt](https://ffrn.de/.well-known/security.txt)|The community network in the Rhine-Neckar region gives security@ffrn.de.<br>[Freifunk Rhein-Neckar website](https://www.freifunk-rhein-neckar.de/)|
 |[Freistaat Sachsen](https://www.sachsen.de)|[security.txt](https://www.sachsen.de/.well-known/security.txt)|The German state gives sax.cert@cert.sachsen.de. The address is the state CERT.<br>[Freistaat Sachsen website](https://www.sachsen.de/)|
 |[Friedrich Schiller University Jena](https://www.uni-jena.de)|[security.txt](https://www.uni-jena.de/.well-known/security.txt)|-|
@@ -748,6 +754,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[inovex](https://inovex.de)|[security.txt](https://www.inovex.de/.well-known/security.txt)|The German IT project company gives security@inovex.de.|
 |[INP Greifswald](https://www.inp-greifswald.de)|[security.txt](https://www.inp-greifswald.de/.well-known/security.txt)|The Leibniz institute for plasma research gives security.it@inp-greifswald.de.<br>[INP Greifswald website](https://www.inp-greifswald.de/)|
 |[inpro electric](https://www.inpro-electric.de)|[security.txt](https://www.inpro-electric.de/security.txt)|The contact file of the automation company in Wolfsburg gives isb@inpro-electric.de.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/391200WZVUFN1JZU9D31)|
+|[IntelliTrend](https://www.intellitrend.de/content/de/)|[security.txt](https://intellitrend.de/.well-known/security.txt)|The German IT service company and Zabbix partner gives security@intellitrend.de.<br>[IntelliTrend website](https://www.intellitrend.de/content/de/)|
 |[Intevation](https://intevation.de)|[security.txt](https://intevation.de/.well-known/security.txt)|The free software company from Osnabrück gives security@intevation.de.<br>[Intevation website](https://intevation.de)|
 |[Investitionsbank des Landes Brandenburg](https://www.ilb.de/de/)|[security.txt](https://www.ilb.de/.well-known/security.txt)|The development bank of the state of Brandenburg gives sicherheitsmeldungen@ilb.de.<br>[Investitionsbank des Landes Brandenburg website](https://www.ilb.de/de/)|
 |[IQ-optimize Software](https://www.iq-optimize.de)|[security.txt](https://iq-optimize.de/.well-known/security.txt)|The German software maker and IT service company gives security@iq-optimize.de.<br>[IQ-optimize Software website](https://www.iq-optimize.de/)|
@@ -1031,6 +1038,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[UNSINN Fahrzeugtechnik](https://www.unsinn.de)|[security.txt](https://www.unsinn.de/.well-known/security.txt)|The German trailer maker gives security@unsinn.de.<br>[UNSINN Fahrzeugtechnik website](https://www.unsinn.de/)|
 |[Unzer](https://www.unzer.com/de/)|[security.txt](https://www.unzer.com/.well-known/security.txt)|The German payment company gives security@unzer.com.<br>[Unzer website](https://www.unzer.com/de/)|
 |[ÜSTRA](https://www.uestra.de)|[security.txt](https://www.uestra.de/.well-known/security.txt)|The public transport company of Hanover gives IT-Sicherheitsmanagement@uestra.de.<br>[ÜSTRA website](https://www.uestra.de/)|
+|[UTOVER](https://www.utover.com)|[security.txt](https://www.utover.com/.well-known/security.txt)|The software company from Leverkusen gives security@utover.com.<br>[UTOVER website](https://www.utover.com/)|
 |[Vallen Systeme](https://www.vallen.de)|[security.txt](https://www.vallen.de/.well-known/security.txt)|The German maker of acoustic test systems gives security@vallen.de.<br>[Vallen Systeme website](https://www.vallen.de/)|
 |[VegaSystems](https://www.vegasystems.de)|[security.txt](https://www.vegasystems.de/.well-known/security.txt)|The German cloud and colocation company gives security@VegaSystems.de.<br>[VegaSystems website](https://www.vegasystems.de/)|
 |[ver.di](https://www.verdi.de)|[security.txt](https://www.verdi.de/.well-known/security.txt)|The German services union gives soc@verdi.de.<br>[ver.di website](https://www.verdi.de/)|
@@ -1065,6 +1073,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[WITTENSTEIN](https://www.wittenstein-group.com/en-us)|[security.txt](https://www.wittenstein-group.com/.well-known/security.txt)|The German maker of drives and gearboxes gives psirt@wittenstein-group.com.<br>[WITTENSTEIN website](https://www.wittenstein-group.com/en-us)|
 |[WOBCOM](https://www.wobcom.de//)|[security.txt](https://www.wobcom.de//.well-known/security.txt)|The telecom company from Wolfsburg gives security@wobcom.de.<br>[WOBCOM website](https://www.wobcom.de//)|
 |[Wöhler](https://www.woehler.de)|[security.txt](https://www.woehler.de/.well-known/security.txt)|The German maker of measuring devices gives security@woehler.de.<br>[Wöhler website](https://www.woehler.de/)|
+|[Workwise](https://www.workwise.io)|[security.txt](https://workwise.io/.well-known/security.txt)|The job platform from Karlsruhe gives security@workwise.io.<br>[Workwise website](https://www.workwise.io/)|
 |[WPS - Workplace Solutions](https://www.wps.de)|[security.txt](https://www.wps.de/.well-known/security.txt)|The software company from Hamburg gives informationssicherheit@wps.de.<br>[WPS - Workplace Solutions website](https://www.wps.de)|
 |[WSV Systemhaus](https://wsv-systemhaus.de)|[security.txt](https://wsv-systemhaus.de/.well-known/security.txt)|The IT company from Bad Camberg gives security@wsv-systemhaus.de.<br>[WSV Systemhaus website](https://wsv-systemhaus.de)|
 |[WSW Wuppertaler Stadtwerke](https://www.wsw-online.de)|[security.txt](https://www.wsw-online.de/.well-known/security.txt)|The utility and transport company of Wuppertal gives it-sicherheit@wsw-online.de.<br>[WSW Wuppertaler Stadtwerke website](https://www.wsw-online.de/)|

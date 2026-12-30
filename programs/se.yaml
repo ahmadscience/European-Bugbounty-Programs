@@ -2369,3 +2369,15 @@
   source: https://nikkasystems.com/
   source_name: Nikka Systems site footer, org. no. 559132-8116
   comment: The Malmö security company gives security@nikkasystems.com.
+
+- name: Vattenfall
+  url: https://group.vattenfall.com
+  platform: zerocopter
+  visibility: public
+  type: rdp
+  program_url: https://group.vattenfall.com/site-assets/privacy-policy---general
+  rewards: []
+  security_txt: https://www.vattenfall.nl/.well-known/security.txt
+  source: https://group.vattenfall.com/site-assets/privacy-policy---general
+  source_name: Vattenfall disclosure page
+  comment: The Swedish energy company takes reports through its website. Its Dutch site sends reports to a Zerocopter form.

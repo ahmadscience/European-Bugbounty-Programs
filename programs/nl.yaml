@@ -10464,3 +10464,152 @@
   source: https://www.windesheim.nl/
   source_name: Hogeschool Windesheim website
   comment: The university of applied sciences in Zwolle and Almere gives security@windesheim.nl.
+
+- name: Arda
+  url: https://arda.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://arda.nl/.well-known/security.txt
+  source: https://arda.nl
+  source_name: Arda website
+  comment: The Dutch security awareness training service by Thingks gives security@arda.nl.
+
+- name: Agentancy
+  url: https://agentancy.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://agentancy.nl/beveiliging
+  rewards: []
+  security_txt: https://agentancy.nl/.well-known/security.txt
+  source: https://agentancy.nl/beveiliging
+  source_name: Agentancy disclosure page
+  comment: The Dutch AI agent for invoice processing by New Generation Company takes reports at compliance@agentancy.nl.
+
+- name: CIIIC
+  url: https://www.ciiic.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.ciiic.nl/.well-known/security.txt
+  source: https://www.ciiic.nl/
+  source_name: CIIIC website
+  comment: The Dutch public program for immersive media gives security@ciiic.nl.
+
+- name: Gemeente Apeldoorn
+  url: https://www.apeldoorn.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.apeldoorn.nl/coordinated-vulnerability-disclosure-cvd
+  rewards: []
+  security_txt: https://apeldoorn.nl/.well-known/security.txt
+  source: https://www.apeldoorn.nl/coordinated-vulnerability-disclosure-cvd
+  source_name: Gemeente Apeldoorn policy
+  comment: The Dutch city takes reports at cvd@apeldoorn.nl.
+
+- name: Cannock
+  url: https://www.cannock.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://cannock.nl/.well-known/security.txt
+  source: https://www.cannock.nl/
+  source_name: Cannock website
+  comment: The Dutch debt collection company gives security@cannock.nl.
+
+- name: Gemeente Hoeksche Waard
+  url: https://www.gemeentehw.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.gemeentehw.nl/proclaimer/
+  rewards: []
+  security_txt: https://www.gemeentehw.nl/.well-known/security.txt
+  source: https://www.gemeentehw.nl/proclaimer/
+  source_name: Gemeente Hoeksche Waard policy
+  comment: The Dutch municipality takes reports at servicedesk@gemeentehw.nl.
+
+- name: Gemeente Meierijstad
+  url: https://www.meierijstad.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.meierijstad.nl/.well-known/security.txt
+  source: https://www.meierijstad.nl/
+  source_name: Gemeente Meierijstad website
+  comment: The Dutch municipality gives cert@meierijstad.nl.
+
+- name: BIMcollab
+  url: https://www.bimcollab.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.bimcollab.com/en/terms-conditions/responsible-disclosure-policy/
+  rewards: []
+  security_txt: https://bimcollab.com/.well-known/security.txt
+  source: https://www.bimcollab.com/en/terms-conditions/responsible-disclosure-policy/
+  source_name: BIMcollab policy
+  comment: The Dutch maker of building model collaboration software takes reports at security@bimcollab.com.
+
+- name: Perfect Web Team
+  url: https://pwt.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://pwt.nl/.well-known/security.txt
+  source: https://pwt.nl/
+  source_name: Perfect Web Team website
+  comment: The Dutch web agency gives security@pwt.nl.
+
+- name: de Staat van Creatie
+  url: https://destaatvancreatie.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://destaatvancreatie.nl/.well-known/security.txt
+  source: https://destaatvancreatie.nl
+  source_name: de Staat van Creatie website
+  comment: The Dutch web agency from Leeuwarden gives security@destaatvancreatie.nl.
+
+- name: Newtee
+  url: https://newtee.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://newtee.nl/coordinated-vulnerability-disclosure/
+  rewards: []
+  security_txt: https://newtee.nl/.well-known/security.txt
+  source: https://newtee.nl/coordinated-vulnerability-disclosure/
+  source_name: Newtee policy
+  comment: The Dutch chat software company takes reports at developers@newtee.nl.
+
+- name: Ter AA
+  url: https://www.ter-aa.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.ter-aa.nl/.well-known/security.txt
+  source: https://www.ter-aa.nl/
+  source_name: Ter AA website
+  comment: The vocational school in Helmond gives websecurity@ter-aa.nl.
+
+- name: TISDA
+  url: https://www.tisda.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.tisda.nl/cvd-responsible-disclosure-beleid/
+  rewards: []
+  security_txt: https://www.tisda.nl/.well-known/security.txt
+  source: https://www.tisda.nl/cvd-responsible-disclosure-beleid/
+  source_name: TISDA policy
+  comment: The Dutch web design agency takes reports through its website.

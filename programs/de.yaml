@@ -11707,3 +11707,105 @@
   source: https://thai-massage.de/de
   source_name: TM Services website
   comment: The German booking system for Thai massage studios gives security@thai-massage.de.
+
+- name: IntelliTrend
+  url: https://www.intellitrend.de/content/de/
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://intellitrend.de/.well-known/security.txt
+  source: https://www.intellitrend.de/content/de/
+  source_name: IntelliTrend website
+  comment: The German IT service company and Zabbix partner gives security@intellitrend.de.
+
+- name: Cartesy
+  url: https://cartesy.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://cartesy.de/cra-meldeformular/
+  rewards: []
+  security_txt: https://cartesy.de/.well-known/security.txt
+  source: https://cartesy.de/cra-meldeformular/
+  source_name: Cartesy disclosure page
+  comment: The German maker of vehicle testing equipment takes reports at security@cartesy.de.
+
+- name: cFos eMobility
+  url: https://www.cfos-emobility.de/de/index.htm
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.cfos-emobility.de/.well-known/security.txt
+  source: https://www.cfos-emobility.de/de/index.htm
+  source_name: cFos eMobility website
+  comment: The German maker of charging controllers and load management gives security@cfos-emobility.de.
+
+- name: Freifunk München
+  url: https://ffmuc.net
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ffmuc.net/.well-known/security.txt
+  source: https://ffmuc.net
+  source_name: Freifunk München website
+  comment: The community wireless network in Munich gives security@ffmuc.net.
+
+- name: wealthAPI
+  url: https://wealthapi.eu
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://wealthapi.eu/apiDocumentation/securityPolicy
+  rewards: []
+  security_txt: https://wealthapi.eu/.well-known/security.txt
+  source: https://wealthapi.eu/apiDocumentation/securityPolicy
+  source_name: wealthAPI policy
+  comment: The German wealth data company takes reports at security@wealthapi.eu.
+
+- name: Workwise
+  url: https://www.workwise.io
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://workwise.io/.well-known/security.txt
+  source: https://www.workwise.io/
+  source_name: Workwise website
+  comment: The job platform from Karlsruhe gives security@workwise.io.
+
+- name: AUMA
+  url: https://www.auma.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.auma.com/.well-known/security.txt
+  source: https://www.auma.com/en_001
+  source_name: AUMA website
+  comment: The German maker of electric valve actuators gives psirt@auma.com.
+
+- name: UTOVER
+  url: https://www.utover.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.utover.com/.well-known/security.txt
+  source: https://www.utover.com/
+  source_name: UTOVER website
+  comment: The software company from Leverkusen gives security@utover.com.
+
+- name: Nano-Comp
+  url: https://www.nanocomp.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.nanocomp.com/?page_id=579
+  rewards: []
+  security_txt: https://www.nanocomp.com/.well-known/security.txt
+  source: https://www.nanocomp.com/?page_id=579
+  source_name: Nano-Comp policy
+  comment: The German electronics manufacturer takes reports at security@nanocomp.com.
