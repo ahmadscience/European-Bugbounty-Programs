@@ -31,7 +31,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**4612 named entries** in 55 countries · 4447 active · 419 bug bounties · 1974 disclosure policies · 2054 contact only · Last updated 2026-12-30
+**4909 named entries** in 55 countries · 4744 active · 419 bug bounties · 2034 disclosure policies · 2291 contact only · Last updated 2026-12-30
 
 ## Countries
 
@@ -57,7 +57,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇫🇮 [Finland](countries/fi.md) | 10 | 58 | 78 | 146 |
 | 🇫🇷 [France](countries/fr.md) | 33 | 64 | 50 | 147 |
 | 🇬🇪 [Georgia](countries/ge.md) | - | 9 | 6 | 15 |
-| 🇩🇪 [Germany](countries/de.md) | 40 | 154 | 246 | 440 |
+| 🇩🇪 [Germany](countries/de.md) | 40 | 213 | 483 | 736 |
 | 🇬🇮 [Gibraltar](countries/gi.md) | - | 4 | 9 | 13 |
 | 🇬🇷 [Greece](countries/gr.md) | 1 | 12 | 11 | 24 |
 | 🇬🇬 [Guernsey](countries/gg.md) | - | 5 | 2 | 7 |
@@ -77,7 +77,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇲🇩 [Moldova](countries/md.md) | - | 9 | 19 | 28 |
 | 🇲🇨 [Monaco](countries/mc.md) | - | - | 2 | 2 |
 | 🇲🇪 [Montenegro](countries/me.md) | - | 1 | 7 | 8 |
-| 🇳🇱 [Netherlands](countries/nl.md) | 33 | 363 | 170 | 566 |
+| 🇳🇱 [Netherlands](countries/nl.md) | 33 | 364 | 170 | 567 |
 | 🇲🇰 [North Macedonia](countries/mk.md) | - | 3 | 13 | 16 |
 | 🇳🇴 [Norway](countries/no.md) | 20 | 81 | 85 | 186 |
 | 🇵🇱 [Poland](countries/pl.md) | 16 | 33 | 76 | 125 |
@@ -97,7 +97,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇻🇦 Vatican City | - | - | - | - |
 | 🇪🇺 [European Union institutions](countries/eu.md) | - | 4 | - | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 4 | 14 |
-| **Total** | **419** | **1974** | **2054** | **4447** |
+| **Total** | **419** | **2034** | **2291** | **4744** |
 
 ## Public bug bounties with cash rewards
 

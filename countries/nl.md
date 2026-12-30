@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in the Netherlands: 33 bug bounties, 363 disclosure policies and 170 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in the Netherlands: 33 bug bounties, 364 disclosure policies and 170 security contacts, each with a link to its source.
 
-**579 named entries** · 566 active · 9 uncertain · 4 paused
+**580 named entries** · 567 active · 9 uncertain · 4 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (29) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (373) · [Contact only](#contact-only) (170) · [Hall of Fame](#hall-of-fame) (50)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (29) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (374) · [Contact only](#contact-only) (170) · [Hall of Fame](#hall-of-fame) (50)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -150,6 +150,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Directa](https://www.directa.nl)|[Policy](https://www.directa.nl/responsible-disclosure-policy)|-|The Dutch consumer lender takes reports at website.security@qander.nl. It gives a reward that depends on the severity.|
 |[Dirk van den Broek](https://www.dirk.nl)|[Policy](https://dirk.nl/meer/over-dirk/BugBountyProgram)<br>[security.txt](https://www.dirk.nl/.well-known/security.txt)|-|Despite the page name, no reward is described.|
 |[DIVD](https://www.divd.nl)|[Zerocopter](https://www.divd.nl/security/)<br>[security.txt](https://www.divd.nl/.well-known/security.txt)|-|Dutch Institute for Vulnerability Disclosure. Reports go through Zerocopter.|
+|[DocMorris](https://www.docmorris.de)|[Policy](https://www.docmorris.de/ueber-uns/cyber-security)<br>[security.txt](https://www.docmorris.de/.well-known/security.txt)|-|The online pharmacy from Heerlen, active in Germany, takes reports at cyber-security@docmorris.de.|
 |[Driessen](https://www.driessen.nl)|[Intigriti](https://www.intigriti.com/programs/driessengroep/driessenvdp/detail)|-|-|
 |[EASEO](https://easeo.nl)|[Policy](https://easeo.nl/responsible-disclosure/)|-|The Dutch online marketing company takes reports at security@easeo.nl. It pays no rewards.|
 |[Ede Doet](https://www.ededoet.nl)|[Policy](https://www.ededoet.nl/responsible-disclosure)<br>[security.txt](https://www.ededoet.nl/.well-known/security.txt)|-|The participation website of the municipality of Ede takes reports at security@ededoet.nl.|

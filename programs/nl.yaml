@@ -6322,3 +6322,15 @@
   source: https://www.groterinwonen.nl/beveiligingslek-melden
   source_name: Groter in Wonen policy
   comment: The Dutch furniture store takes reports through its website. The contact file expired in January 2026.
+
+- name: DocMorris
+  url: https://www.docmorris.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.docmorris.de/ueber-uns/cyber-security
+  rewards: []
+  security_txt: https://www.docmorris.de/.well-known/security.txt
+  source: https://www.docmorris.de/ueber-uns/cyber-security
+  source_name: DocMorris policy
+  comment: The online pharmacy from Heerlen, active in Germany, takes reports at cyber-security@docmorris.de.
