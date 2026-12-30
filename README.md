@@ -31,7 +31,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**5200 named entries** in 55 countries · 5035 active · 425 bug bounties · 2245 disclosure policies · 2365 contact only · Last updated 2026-12-30
+**5381 named entries** in 55 countries · 5216 active · 425 bug bounties · 2298 disclosure policies · 2493 contact only · Last updated 2026-12-30
 
 ## Countries
 
@@ -57,7 +57,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇫🇮 [Finland](countries/fi.md) | 10 | 58 | 78 | 146 |
 | 🇫🇷 [France](countries/fr.md) | 33 | 64 | 50 | 147 |
 | 🇬🇪 [Georgia](countries/ge.md) | - | 9 | 6 | 15 |
-| 🇩🇪 [Germany](countries/de.md) | 43 | 309 | 491 | 843 |
+| 🇩🇪 [Germany](countries/de.md) | 43 | 323 | 546 | 912 |
 | 🇬🇮 [Gibraltar](countries/gi.md) | - | 4 | 9 | 13 |
 | 🇬🇷 [Greece](countries/gr.md) | 1 | 12 | 11 | 24 |
 | 🇬🇬 [Guernsey](countries/gg.md) | - | 5 | 2 | 7 |
@@ -77,7 +77,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇲🇩 [Moldova](countries/md.md) | - | 9 | 19 | 28 |
 | 🇲🇨 [Monaco](countries/mc.md) | - | - | 2 | 2 |
 | 🇲🇪 [Montenegro](countries/me.md) | - | 1 | 7 | 8 |
-| 🇳🇱 [Netherlands](countries/nl.md) | 36 | 442 | 223 | 701 |
+| 🇳🇱 [Netherlands](countries/nl.md) | 36 | 475 | 282 | 793 |
 | 🇲🇰 [North Macedonia](countries/mk.md) | - | 3 | 13 | 16 |
 | 🇳🇴 [Norway](countries/no.md) | 20 | 81 | 85 | 186 |
 | 🇵🇱 [Poland](countries/pl.md) | 16 | 33 | 76 | 125 |
@@ -93,11 +93,11 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇨🇭 [Switzerland](countries/ch.md) | 39 | 139 | 164 | 342 |
 | 🇹🇷 [Türkiye](countries/tr.md) | 1 | 34 | 22 | 57 |
 | 🇺🇦 [Ukraine](countries/ua.md) | 5 | 9 | 33 | 47 |
-| 🇬🇧 [United Kingdom](countries/gb.md) | 52 | 224 | 129 | 405 |
+| 🇬🇧 [United Kingdom](countries/gb.md) | 52 | 230 | 143 | 425 |
 | 🇻🇦 Vatican City | - | - | - | - |
 | 🇪🇺 [European Union institutions](countries/eu.md) | - | 4 | - | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 4 | 14 |
-| **Total** | **425** | **2245** | **2365** | **5035** |
+| **Total** | **425** | **2298** | **2493** | **5216** |
 
 ## Public bug bounties with cash rewards
 
@@ -378,7 +378,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Requirement Yogi](https://www.requirementyogi.com)|🇫🇷 [France](countries/fr.md)|[Bugcrowd](https://bugcrowd.com/engagements/requirement-yogi)|<span title="Money">💰</span>|Atlassian Marketplace app vendor based in Sophia-Antipolis.|
 |[resolution](https://www.resolution.de)|🇩🇪 [Germany](countries/de.md)|[Bugcrowd](https://bugcrowd.com/engagements/resolutionde)|<span title="Money">💰</span>|Atlassian Marketplace app vendor in Zweibrücken. Rewards of up to 1,500 USD on the roster.<br>[Atlassian Marketplace vendor address](https://marketplace.atlassian.com/vendors/1210947)|
 |[RIPE NCC](https://www.ripe.net)|🌐 [International organisations](countries/int.md)|[Intigriti](https://www.intigriti.com/programs/ripencc/ripencc/detail)<br>[security.txt](https://www.ripe.net/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Regional Internet Registry, legally an association under Dutch law in Amsterdam.|
-|[Roadwise Group](https://elektronskavinjeta.si)|🇳🇱 [Netherlands](countries/nl.md)|[Policy](https://elektronskavinjeta.si/en-GB/responsible-disclosure-policy)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|The e-vignette seller offers a reward for previously unknown issues, starting at a 50 euro gift certificate, and public credit. Roadwise Group B.V. is based in Utrecht and the policy is on its Slovenian and Polish shops.<br>[Roadwise Group terms](https://elektronskavinjeta.si/en-GB/terms-and-conditions)|
+|[Roadwise Group](https://elektronskavinjeta.si)|🇳🇱 [Netherlands](countries/nl.md)|[Policy](https://elektronskavinjeta.si/en-GB/responsible-disclosure-policy)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|The e-vignette seller offers a reward for previously unknown issues, starting at a 50 euro gift certificate, and public credit. Roadwise Group B.V. is based in Utrecht and the policy is on its Slovenian, Polish and German shops.<br>[Roadwise Group terms](https://elektronskavinjeta.si/en-GB/terms-and-conditions)|
 |[S-Pankki](https://www.s-pankki.fi)|🇫🇮 [Finland](countries/fi.md)|[HackerOne](https://hackerone.com/s-pankki)<br>[security.txt](https://www.s-pankki.fi/.well-known/security.txt)|<span title="Money">💰</span>|The contact file writes its mailbox as turvallisuus at s-pankki.fi, so automated tools cannot read it. The bank is based in Helsinki.<br>[Finnish business register](https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=2557308-3)|
 |[SaaSJet](https://saasjet.com)|🇵🇱 [Poland](countries/pl.md)|[Bugcrowd](https://bugcrowd.com/engagements/saasjet)|<span title="Money">💰</span>|Atlassian Marketplace app vendor.|
 |[Salesflare](https://salesflare.com)|🇧🇪 [Belgium](countries/be.md)|[Policy](https://salesflare.com/vdp)|<span title="Money">💰</span>|Bounties are usually between 20 and 80 USD. The CRM company is based in Antwerp.<br>[Salesflare terms](https://salesflare.com/terms)|

@@ -4438,3 +4438,229 @@
   source: https://bayford.herts.sch.uk/security-policy/
   source_name: Bayford Church of England Primary School disclosure page
   comment: The primary school in Hertfordshire takes reports at security@bayford.herts.sch.uk.
+
+- name: Morse Networks
+  url: https://morsenetworks.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://morsenetworks.co.uk/security.txt
+  source: https://morsenetworks.co.uk
+  source_name: Morse Networks website
+  comment: The IT support company from Bristol gives websecurity@morsenetworks.co.uk.
+
+- name: Beacon CRM
+  url: https://www.beaconcrm.org
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://beaconcrm.org/.well-known/security.txt
+  source: https://www.beaconcrm.org/
+  source_name: Beacon CRM website
+  comment: The UK charity CRM company gives security@beaconcrm.org.
+
+- name: BrightMinded
+  url: https://brightminded.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://brightminded.com/.well-known/security.txt
+  source: https://brightminded.com
+  source_name: BrightMinded website
+  comment: The software development company from Brighton gives security@brightminded.com.
+
+- name: MQube
+  url: https://mqube.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://mqube.com/.well-known/security.txt
+  source: https://mqube.com
+  source_name: MQube website
+  comment: The UK mortgage technology company gives security@mqube.com.
+
+- name: Digital Rewards Group
+  url: https://www.digitalrewardsgroup.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://drg.co.uk/.well-known/security.txt
+  source: https://www.digitalrewardsgroup.co.uk
+  source_name: Digital Rewards Group website
+  comment: The UK digital rewards company gives soc@drg.co.uk.
+
+- name: Nexus Point
+  url: https://nexuspoint.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://nexuspoint.co.uk/.well-known/security.txt
+  source: https://nexuspoint.co.uk
+  source_name: Nexus Point website
+  comment: The UK software company for car dealers gives security@nexuspoint.co.uk.
+
+- name: Kedos Consulting
+  url: https://www.kedos.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://kedos.co.uk/.well-known/security.txt
+  source: https://www.kedos.co.uk/
+  source_name: Kedos Consulting website
+  comment: The UK technical consultancy gives security@kedos.co.uk.
+
+- name: Ceta Insurance
+  url: https://www.ceta.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.ceta.co.uk/security.txt
+  source: https://www.ceta.co.uk/
+  source_name: Ceta Insurance website
+  comment: The UK insurance broker gives securityfeed@ceta.co.uk.
+
+- name: Efficient Ether
+  url: https://efficientether.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://legal.efficientether.co.uk/.well-known/security.txt
+  source: https://efficientether.co.uk/
+  source_name: Efficient Ether website
+  comment: The UK Microsoft cloud management company gives security@efficientether.co.uk.
+
+- name: Placecube
+  url: https://placecube.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.placecube.com/security
+  rewards: []
+  security_txt: https://placecube.com/.well-known/security.txt
+  source: https://www.placecube.com/security
+  source_name: Placecube policy
+  comment: The UK digital platform company for councils takes reports through its website.
+
+- name: Invest Northern Ireland
+  url: https://www.investni.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.investni.com/vulnerability-disclosure
+  rewards: []
+  security_txt: https://www.investni.com/.well-known/security.txt
+  source: https://www.investni.com/vulnerability-disclosure
+  source_name: Invest Northern Ireland policy
+  comment: The economic development agency of Northern Ireland takes reports through its website.
+
+- name: Claranet
+  url: https://www.claranet.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.claranet.com/.well-known/security.txt
+  source: https://www.claranet.com/
+  source_name: Claranet website
+  comment: The UK managed services group gives security@claranet.com.
+
+- name: The Journal of Chinese Medicine
+  url: https://www.jcm.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://jcm.uk/security-policy
+  rewards: []
+  security_txt: https://www.jcm.co.uk/.well-known/security.txt
+  source: https://jcm.uk/security-policy
+  source_name: The Journal of Chinese Medicine disclosure page
+  comment: The UK journal and shop for Chinese medicine takes reports at security@jcm.uk.
+
+- name: Global Web
+  url: https://www.globalweb.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.globalweb.co.uk/.well-known/security.txt
+  source: https://www.globalweb.co.uk
+  source_name: Global Web website
+  comment: The UK software and consultancy company gives security@globalweb.co.uk.
+
+- name: Secure Trust Bank
+  url: https://www.securetrustbank.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.securetrustbank.com/vulnerability-disclosure-policy
+  rewards: []
+  security_txt: https://www.securetrustbank.com/.well-known/security.txt
+  source: https://www.securetrustbank.com/vulnerability-disclosure-policy
+  source_name: Secure Trust Bank policy
+  comment: The UK bank takes reports at itsecurity@securetrustbank.co.uk. The contact file expired in December 2026.
+
+- name: PXC
+  url: https://www.pxc.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.pxc.co.uk/.well-known/security.txt
+  source: https://www.pxc.co.uk/
+  source_name: PXC website
+  comment: The UK telecom wholesale company gives securityresearch@pxc.co.uk.
+
+- name: Tamperan
+  url: https://tamperan.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://tamperan.com/security/disclosure/
+  rewards: []
+  security_txt: https://tamperan.com/.well-known/security.txt
+  source: https://tamperan.com/security/disclosure/
+  source_name: Tamperan disclosure page
+  comment: The business automation company from Fareham takes reports at security@tamperan.com.
+
+- name: Romo
+  url: https://www.romo.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.romo.com/.well-known/security.txt
+  source: https://www.romo.com/
+  source_name: Romo website
+  comment: The UK fabric maker gives security@romo.com.
+
+- name: NHS Scotland
+  url: https://scot.nhs.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://scot.nhs.uk/.well-known/security.txt
+  source: https://scot.nhs.uk/.well-known/security.txt
+  source_name: NHS Scotland contact file
+  comment: The public health service of Scotland takes reports through its website. Its contact file names a HackerOne form.
+
+- name: West Suffolk Council
+  url: https://www.westsuffolk.gov.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.westsuffolk.gov.uk/vulnerability-reporting.cfm
+  rewards: []
+  security_txt: https://www.westsuffolk.gov.uk/.well-known/security.txt
+  source: https://www.westsuffolk.gov.uk/vulnerability-reporting.cfm
+  source_name: West Suffolk Council disclosure page
+  comment: The UK district council takes reports at cyber.security@westsuffolk.gov.uk.
