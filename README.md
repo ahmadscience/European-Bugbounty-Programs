@@ -31,7 +31,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**4909 named entries** in 55 countries · 4744 active · 419 bug bounties · 2034 disclosure policies · 2291 contact only · Last updated 2026-12-30
+**4998 named entries** in 55 countries · 4833 active · 422 bug bounties · 2116 disclosure policies · 2295 contact only · Last updated 2026-12-30
 
 ## Countries
 
@@ -57,7 +57,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇫🇮 [Finland](countries/fi.md) | 10 | 58 | 78 | 146 |
 | 🇫🇷 [France](countries/fr.md) | 33 | 64 | 50 | 147 |
 | 🇬🇪 [Georgia](countries/ge.md) | - | 9 | 6 | 15 |
-| 🇩🇪 [Germany](countries/de.md) | 40 | 213 | 483 | 736 |
+| 🇩🇪 [Germany](countries/de.md) | 42 | 241 | 470 | 753 |
 | 🇬🇮 [Gibraltar](countries/gi.md) | - | 4 | 9 | 13 |
 | 🇬🇷 [Greece](countries/gr.md) | 1 | 12 | 11 | 24 |
 | 🇬🇬 [Guernsey](countries/gg.md) | - | 5 | 2 | 7 |
@@ -77,7 +77,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇲🇩 [Moldova](countries/md.md) | - | 9 | 19 | 28 |
 | 🇲🇨 [Monaco](countries/mc.md) | - | - | 2 | 2 |
 | 🇲🇪 [Montenegro](countries/me.md) | - | 1 | 7 | 8 |
-| 🇳🇱 [Netherlands](countries/nl.md) | 33 | 364 | 170 | 567 |
+| 🇳🇱 [Netherlands](countries/nl.md) | 34 | 400 | 184 | 618 |
 | 🇲🇰 [North Macedonia](countries/mk.md) | - | 3 | 13 | 16 |
 | 🇳🇴 [Norway](countries/no.md) | 20 | 81 | 85 | 186 |
 | 🇵🇱 [Poland](countries/pl.md) | 16 | 33 | 76 | 125 |
@@ -93,15 +93,15 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇨🇭 [Switzerland](countries/ch.md) | 39 | 139 | 164 | 342 |
 | 🇹🇷 [Türkiye](countries/tr.md) | 1 | 34 | 22 | 57 |
 | 🇺🇦 [Ukraine](countries/ua.md) | 5 | 9 | 33 | 47 |
-| 🇬🇧 [United Kingdom](countries/gb.md) | 52 | 187 | 116 | 355 |
+| 🇬🇧 [United Kingdom](countries/gb.md) | 52 | 205 | 119 | 376 |
 | 🇻🇦 Vatican City | - | - | - | - |
 | 🇪🇺 [European Union institutions](countries/eu.md) | - | 4 | - | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 4 | 14 |
-| **Total** | **419** | **2034** | **2291** | **4744** |
+| **Total** | **422** | **2116** | **2295** | **4833** |
 
 ## Public bug bounties with cash rewards
 
-365 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
+367 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -136,6 +136,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Assurance Maladie](https://www.ameli.fr) - [Mon Espace Santé](https://www.monespacesante.fr)|🇫🇷 [France](countries/fr.md)|[YesWeHack](https://yeswehack.com/programs/mon-espace-sante-mes)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|-|
 |[ATG](https://www.atg.se)|🇸🇪 [Sweden](countries/se.md)|[YesWeHack](https://yeswehack.com/programs/atg-public-bug-bounty-program)<br>[security.txt](https://www.atg.se/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|KYC verification on YesWeHack is required.|
 |[ATI.SU](https://ati.su)|🇷🇺 [Russia](countries/ru.md)|[Standoff 365](https://bugbounty.standoff365.com/en-US/programs/ati_su)|<span title="Money">💰</span>|The public programme pays up to RUB 250,000. The company details place OOO ATI.SU in Saint Petersburg.<br>[ATI.SU company details](https://ati.su/policies/requisites)|
+|[AUNOVIS](https://www.aunovis.de)|🇩🇪 [Germany](countries/de.md)|[Policy](https://www.aunovis.de/security-portal/)<br>[security.txt](https://aunovis.de/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|The German industrial software company takes reports at security@aunovis.de. It may pay up to 1,000 euros.|
 |[Automation Consultants](https://www.appfox.io) - [AppFox](https://www.appfox.io)|🇬🇧 [United Kingdom](countries/gb.md)|[Bugcrowd](https://bugcrowd.com/engagements/automationconsultants)|<span title="Money">💰</span>|Atlassian Marketplace apps.|
 |[Avisi](https://www.avisi.nl)|🇳🇱 [Netherlands](countries/nl.md)|[Bugcrowd](https://bugcrowd.com/engagements/avisi)|<span title="Money">💰</span>|Covers its Atlassian Marketplace apps.|
 |[Avito](https://www.avito.ru)|🇷🇺 [Russia](countries/ru.md)|[BI.ZONE Bug Bounty](https://bugbounty.bi.zone/companies/avito/main)|<span title="Money">💰</span>|The public BI.ZONE programme pays up to RUB 1,000,000. The legal contacts place OOO KEH Ecommerce in Moscow.<br>[Avito legal contacts](https://www.avito.ru/legal/contacts)|
@@ -307,6 +308,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Ledger](https://www.ledger.com)|🇫🇷 [France](countries/fr.md)|[Policy](https://donjon.ledger.com/bounty/)|<span title="Money">💰</span>|Run by the Ledger Donjon security team; covers devices, Ledger Wallet apps and web services.|
 |[Liechtenstein National Administration](https://www.llv.li) - Public Bug Bounty|🇱🇮 [Liechtenstein](countries/li.md)|[Policy](https://app.gobugfree.com/public/engagements/llv/llv-pub)|<span title="Money">💰</span>|GObugfree hosts this paid public programme alongside the administration's separate disclosure policy.|
 |[Liip](https://www.liip.ch)|🇨🇭 [Switzerland](countries/ch.md)|[Policy](https://liip.to/security)|<span title="Money">💰</span>|The digital agency decides each reward itself. Researchers must register by email before testing and follow the testing rules on the page.|
+|[lise](https://www.lise.de)|🇩🇪 [Germany](countries/de.md)|[Policy](https://www.lise.de/security-policy/)<br>[security.txt](https://www.lise.de/.well-known/security.txt)|<span title="Money">💰</span>|The software company from Cologne takes reports at security@lise.de. It pays discretionary bounties and does not publish the amounts.|
 |[LiveAgent](https://www.liveagent.com)|🇸🇰 [Slovakia](countries/sk.md)|[Policy](https://www.liveagent.com/bug-bounty-program/)|<span title="Money">💰</span>|The usual reward is 100 US dollars per verified vulnerability, paid to the first reporter. Quality Unit in Bratislava makes the help desk software.|
 |[Livesport](https://www.livesport.eu)|🇨🇿 [Czechia](countries/cz.md)|[Policy](https://bugbounty.livesport.eu/)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Self-hosted program covering Flashscore and other brands. Pays up to 2,000 US dollars for critical findings and keeps a Hall of Fame.<br>[Livesport company details](https://www.livesport.eu/en/)|
 |[Logitech](https://www.logitech.com)|🇨🇭 [Switzerland](countries/ch.md)|[HackerOne](https://hackerone.com/logitech)<br>[security.txt](https://www.logitech.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|-|

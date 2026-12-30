@@ -2819,23 +2819,25 @@
   url: https://www.exonet.nl
   platform: none
   visibility: public
-  type: contact-only
+  type: vdp
+  program_url: https://www.exonet.nl/coordinated-vulnerability-disclosure/
   rewards: []
   security_txt: https://www.exonet.nl/.well-known/security.txt
-  source: https://www.exonet.nl
-  source_name: Exonet website
-  comment: The Dutch hosting company gives security@exonet.nl.
+  source: https://www.exonet.nl/coordinated-vulnerability-disclosure/
+  source_name: Exonet policy
+  comment: The Dutch hosting company takes reports at security@exonet.nl. It may give a reward.
 
 - name: Core-Vision
   url: https://www.core-vision.nl
   platform: none
   visibility: public
-  type: contact-only
+  type: vdp
+  program_url: https://www.core-vision.nl/wp-content/uploads/2026/06/Core-Vision_General_QUALITY_CVD-EN.pdf
   rewards: []
   security_txt: https://core-vision.nl/.well-known/security.txt
-  source: https://www.core-vision.nl
-  source_name: Core-Vision website
-  comment: The Dutch technology company gives psirt@core-vision.nl.
+  source: https://www.core-vision.nl/wp-content/uploads/2026/06/Core-Vision_General_QUALITY_CVD-EN.pdf
+  source_name: Core-Vision policy
+  comment: The Dutch technology company takes reports at psirt@core-vision.nl.
 
 - name: Checkjelinkje
   url: https://www.checkjelinkje.nl
@@ -4729,12 +4731,13 @@
   url: https://www.deurne.nl
   platform: none
   visibility: public
-  type: contact-only
+  type: rdp
+  program_url: https://www.deurne.nl/kwetsbaarheid-beveiliging
   rewards: []
   security_txt: https://www.deurne.nl/.well-known/security.txt
-  source: https://www.deurne.nl
-  source_name: Gemeente Deurne website
-  comment: The Dutch municipality gives teamibp@deurne.nl.
+  source: https://www.deurne.nl/kwetsbaarheid-beveiliging
+  source_name: Gemeente Deurne policy
+  comment: The Dutch municipality takes reports at teamibp@deurne.nl.
 
 - name: FreeGoodies
   url: https://www.freegoodies.nl
@@ -4960,12 +4963,13 @@
   url: https://gomonta.com/nl/
   platform: none
   visibility: public
-  type: contact-only
+  type: vdp
+  program_url: https://gomonta.com/nl/over-monta/coordinated-vulnerability-disclosure/
   rewards: []
   security_txt: https://monta.nl/.well-known/security.txt
-  source: https://gomonta.com/nl/
-  source_name: Monta website
-  comment: The Dutch logistics company for web shops gives security@monta.nl.
+  source: https://gomonta.com/nl/over-monta/coordinated-vulnerability-disclosure/
+  source_name: Monta policy
+  comment: The Dutch logistics company for web shops takes reports at security@monta.nl. It may give a reward that depends on the severity.
 
 - name: Nederlands Tijdschrift voor Geneeskunde
   url: https://www.ntvg.nl
@@ -5206,12 +5210,13 @@
   url: https://westlandinfra.nl
   platform: none
   visibility: public
-  type: contact-only
+  type: rdp
+  program_url: https://westlandinfra.nl/over-westland-infra/responsible-disclosure
   rewards: []
   security_txt: https://westlandinfra.nl/.well-known/security.txt
-  source: https://westlandinfra.nl
-  source_name: Westland Infra website
-  comment: The Dutch grid operator, part of Juva, gives CVD@Juva.nl.
+  source: https://westlandinfra.nl/over-westland-infra/responsible-disclosure
+  source_name: Westland Infra policy
+  comment: The Dutch grid operator, part of Juva, takes reports at CVD@Juva.nl.
 
 - name: Udens College
   url: https://www.udenscollege.nl
@@ -5239,23 +5244,25 @@
   url: https://www.waalwijk.nl
   platform: none
   visibility: public
-  type: contact-only
-  rewards: []
+  type: rdp
+  program_url: https://www.waalwijk.nl/responsible-disclosure
+  rewards: [swag]
   security_txt: https://www.waalwijk.nl/.well-known/security.txt
-  source: https://www.waalwijk.nl
-  source_name: Gemeente Waalwijk website
-  comment: The Dutch municipality gives helpdesk@waalwijk.nl.
+  source: https://www.waalwijk.nl/responsible-disclosure
+  source_name: Gemeente Waalwijk policy
+  comment: The Dutch municipality takes reports at helpdesk@waalwijk.nl. It may give a small local present.
 
 - name: Gemeente Urk
   url: https://www.urk.nl
   platform: none
   visibility: public
-  type: contact-only
+  type: vdp
+  program_url: https://www.urk.nl/coordinated-vulnerability-disclosure
   rewards: []
   security_txt: https://www.urk.nl/.well-known/security.txt
-  source: https://www.urk.nl
-  source_name: Gemeente Urk website
-  comment: The Dutch municipality gives fg@urk.nl.
+  source: https://www.urk.nl/coordinated-vulnerability-disclosure
+  source_name: Gemeente Urk policy
+  comment: The Dutch municipality takes reports at fg@urk.nl.
 
 - name: TotalParts
   url: https://www.totalparts.nl
@@ -6008,12 +6015,13 @@
   url: https://batenburg.nl
   platform: none
   visibility: public
-  type: contact-only
+  type: vdp
+  program_url: https://batenburg.nl/.well-known/Vulnerability_Disclosure_Policy_-_Batenburg_Techniek.pdf
   rewards: []
   security_txt: https://batenburg.nl/.well-known/security.txt
-  source: https://batenburg.nl
-  source_name: Batenburg Techniek website
-  comment: The Dutch industrial technology group gives vulnerability.disclosure@batenburg.com.
+  source: https://batenburg.nl/.well-known/Vulnerability_Disclosure_Policy_-_Batenburg_Techniek.pdf
+  source_name: Batenburg Techniek policy
+  comment: The Dutch industrial technology group takes reports at vulnerability.disclosure@batenburg.com.
 
 - name: Gemeente Waterland
   url: https://waterland.nl
@@ -6334,3 +6342,593 @@
   source: https://www.docmorris.de/ueber-uns/cyber-security
   source_name: DocMorris policy
   comment: The online pharmacy from Heerlen, active in Germany, takes reports at cyber-security@docmorris.de.
+
+- name: Apple Museum
+  url: https://applemuseum.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://applemuseum.nl/.well-known/security-policy.html
+  rewards: []
+  security_txt: https://applemuseum.nl/.well-known/security.txt
+  source: https://applemuseum.nl/.well-known/security-policy.html
+  source_name: Apple Museum policy
+  comment: The museum in Utrecht takes reports at security@applemuseum.nl.
+
+- name: Company.info
+  url: https://companyinfo.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://companyinfo.nl/responsible-disclosure/
+  rewards: []
+  security_txt: https://companyinfo.nl/.well-known/security.txt
+  source: https://companyinfo.nl/responsible-disclosure/
+  source_name: Company.info disclosure page
+  comment: The Dutch business information company of FD Mediagroep takes reports at security@fdmediagroep.nl. It may give a reward.
+
+- name: CloudVikings
+  url: https://cloudvikings.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://cloudvikings.nl/misbruik/
+  rewards: []
+  security_txt: https://cloudvikings.nl/.well-known/security.txt
+  source: https://cloudvikings.nl/misbruik/
+  source_name: CloudVikings disclosure page
+  comment: The Dutch website building and hosting service takes reports at security@cloudvikings.nl.
+
+- name: Gemeente Beekdaelen
+  url: https://www.beekdaelen.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.beekdaelen.nl/responsible-disclosure
+  rewards: []
+  security_txt: https://www.beekdaelen.nl/.well-known/security.txt
+  source: https://www.beekdaelen.nl/responsible-disclosure
+  source_name: Gemeente Beekdaelen disclosure page
+  comment: The Dutch municipality takes reports through its website.
+
+- name: CodeSprinter
+  url: https://codesprinter.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://codesprinter.nl/security
+  rewards: []
+  security_txt: https://codesprinter.nl/.well-known/security.txt
+  source: https://codesprinter.nl/security
+  source_name: CodeSprinter policy
+  comment: The Dutch software company takes reports at security@codesprinter.net.
+
+- name: AT5
+  url: https://www.at5.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.at5.nl/.well-known/security.txt
+  source: https://www.at5.nl/
+  source_name: AT5 website
+  comment: The local news broadcaster of Amsterdam gives security@at5.nl.
+
+- name: "123schoon"
+  url: https://www.123schoon.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.123schoon.nl/page/responsible_disclosure.html
+  rewards: []
+  security_txt: https://www.123schoon.nl/.well-known/security.txt
+  source: https://www.123schoon.nl/page/responsible_disclosure.html
+  source_name: 123schoon disclosure page
+  comment: The Dutch cleaning products shop takes reports at security@123schoon.nl.
+
+- name: DAS
+  url: https://www.das.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.das.nl/kwetsbaarheid-melden
+  rewards: []
+  security_txt: https://www.das.nl/security.txt
+  source: https://www.das.nl/kwetsbaarheid-melden
+  source_name: DAS policy
+  comment: The Dutch legal insurer takes reports at responsibledisclosure@das.nl. The contact file expired in December 2025.
+
+- name: Crisp
+  url: https://crisp.nl
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://crispnl.notion.site/Bug-Bounty-1122f30a494e802d8cfbef6afeb94fdf
+  rewards: []
+  security_txt: https://crisp.nl/.well-known/security.txt
+  source: https://crispnl.notion.site/Bug-Bounty-1122f30a494e802d8cfbef6afeb94fdf
+  source_name: Crisp bug bounty page
+  comment: The Dutch online supermarket takes reports at tech.security@crisp.nl. Test on the for-hackers.crisp.nl site. The page does not state the rewards.
+
+- name: Balans
+  url: https://balansenergie.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://balansenergie.nl/responsible-disclosure/
+  rewards: []
+  security_txt: https://balansenergie.nl/.well-known/security.txt
+  source: https://balansenergie.nl/responsible-disclosure/
+  source_name: Balans policy
+  comment: The Dutch home battery company takes reports at security@balansenergie.nl.
+
+- name: Dierenpensionreview
+  url: https://dierenpensionreview.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://dierenpensionreview.nl/.well-known/security.txt
+  source: https://dierenpensionreview.nl
+  source_name: Dierenpensionreview website
+  comment: The Dutch review site for pet boarding gives security@dierenpensionreview.nl.
+
+- name: Aventus
+  url: https://www.bpv-boekje.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.bpv-boekje.nl/.well-known/security.txt
+  source: https://www.bpv-boekje.nl/
+  source_name: Aventus website
+  comment: The vocational school in Apeldoorn gives servicedesk@aventus.nl.
+
+- name: Evides
+  url: https://www.evides.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.evides.nl/.well-known/security.txt
+  source: https://www.evides.nl/
+  source_name: Evides website
+  comment: The Dutch drinking water company gives ictsecurity@evides.nl.
+
+- name: Gemeente Oldambt
+  url: https://gemeente-oldambt.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.gemeente-oldambt.nl/.well-known/security.txt
+  source: https://www.gemeente-oldambt.nl/.well-known/security.txt
+  source_name: Gemeente Oldambt contact file
+  comment: The Dutch municipality gives cert@gemeente-oldambt.nl.
+
+- name: DUWO
+  url: https://www.duwo.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.duwo.nl/kwetsbaarheid-melden
+  rewards: []
+  security_txt: https://www.duwo.nl/.well-known/security.txt
+  source: https://www.duwo.nl/kwetsbaarheid-melden
+  source_name: DUWO policy
+  comment: The Dutch student housing foundation takes reports through its website.
+
+- name: de Alliantie
+  url: https://www.de-alliantie.nl/ik-huur/
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.de-alliantie.nl/kwetsbaarheid-systemen-melden/
+  rewards: [swag]
+  security_txt: https://www.de-alliantie.nl/.well-known/security.txt
+  source: https://www.de-alliantie.nl/kwetsbaarheid-systemen-melden/
+  source_name: de Alliantie disclosure page
+  comment: The Dutch housing association takes reports at security@de-alliantie.nl.
+
+- name: Fauna & Flora
+  url: https://fauna-flora.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://fauna-flora.nl/.well-known/security.txt
+  source: https://fauna-flora.nl
+  source_name: Fauna & Flora website
+  comment: The Dutch web shop gives security@fauna-flora.nl.
+
+- name: DELTA Fiber
+  url: https://www.deltafiber.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.deltafiber.nl/.well-known/security.txt
+  source: https://www.deltafiber.nl
+  source_name: DELTA Fiber website
+  comment: The Dutch fibre network company gives beveiligingsmelding@deltafiber.nl.
+
+- name: Insocial
+  url: https://insocial.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://insocial.nl/.well-known/security.txt
+  source: https://insocial.nl/.well-known/security.txt
+  source_name: Insocial contact file
+  comment: The Dutch feedback software company gives security@insocial.nl.
+
+- name: Gemeente Eijsden-Margraten
+  url: https://www.eijsden-margraten.nl/nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.eijsden-margraten.nl/Coordinated-Vulnerability-Disclosure
+  rewards: []
+  security_txt: https://www.eijsden-margraten.nl/.well-known/security.txt
+  source: https://www.eijsden-margraten.nl/Coordinated-Vulnerability-Disclosure
+  source_name: Gemeente Eijsden-Margraten policy
+  comment: The Dutch municipality takes reports through its website.
+
+- name: Exedo
+  url: https://www.exedo.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.exedo.nl/informatiebeveiligingsbeleid
+  rewards: []
+  security_txt: https://www.exedo.nl/.well-known/security.txt
+  source: https://www.exedo.nl/informatiebeveiligingsbeleid
+  source_name: Exedo disclosure page
+  comment: The web agency from Bleiswijk takes reports at security@exedo.net.
+
+- name: Hackify
+  url: https://hackify.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://hackify.nl/beleid/responsible-disclosure/
+  rewards: [hall-of-fame]
+  security_txt: https://hackify.nl/.well-known/security.txt
+  source: https://hackify.nl/beleid/responsible-disclosure/
+  source_name: Hackify policy
+  comment: The Dutch security testing company takes reports at security@hackify.nl.
+
+- name: Huisly
+  url: https://www.huisly.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.huisly.nl/.well-known/security.txt
+  source: https://www.huisly.nl/
+  source_name: Huisly website
+  comment: The Dutch housing search site gives security@huisly.nl.
+
+- name: Provincie Flevoland
+  url: https://www.flevoland.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://flevoland.nl/.well-known/security.txt
+  source: https://www.flevoland.nl
+  source_name: Provincie Flevoland website
+  comment: The Dutch province gives security@flevoland.nl.
+
+- name: IDFA
+  url: https://www.idfa.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.idfa.nl/security.txt
+  source: https://www.idfa.nl/
+  source_name: IDFA website
+  comment: The documentary film festival in Amsterdam gives web-security@idfa.nl.
+
+- name: Intergas
+  url: https://www.intergas-verwarming.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.intergas-verwarming.nl/consument/product-security-compliance/
+  rewards: []
+  security_txt: https://intergas-verwarming.nl/.well-known/security.txt
+  source: https://www.intergas-verwarming.nl/consument/product-security-compliance/
+  source_name: Intergas disclosure page
+  comment: The Dutch maker of heating boilers takes reports through its website.
+
+- name: De Dienst Noardwest Fryslân
+  url: https://www.dedienst.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.dedienst.nl/de-dienst/security/
+  rewards: []
+  security_txt: https://www.dedienst.nl/.well-known/security.txt
+  source: https://www.dedienst.nl/de-dienst/security/
+  source_name: De Dienst Noardwest Fryslân disclosure page
+  comment: The social services organisation in north west Friesland takes reports at wittehoed@dedienst.nl.
+
+- name: CAK
+  url: https://www.hetcak.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.hetcak.nl/kwetsbare-plek-ontdekt/
+  rewards: []
+  security_txt: https://www.hetcak.nl/.well-known/security.txt
+  source: https://www.hetcak.nl/kwetsbare-plek-ontdekt/
+  source_name: CAK disclosure page
+  comment: The Dutch agency for care contributions and regulations takes reports at responsible-disclosure@hetcak.nl.
+
+- name: IKNL
+  url: https://iknl.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://iknl.nl/beveiligingskwetsbaarheid-melden
+  rewards: []
+  security_txt: https://iknl.nl/.well-known/security.txt
+  source: https://iknl.nl/beveiligingskwetsbaarheid-melden
+  source_name: IKNL disclosure page
+  comment: The Netherlands Comprehensive Cancer Organisation takes reports at security@iknl.nl.
+
+- name: Gemeente Houten
+  url: https://www.houten.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.houten.nl/over-deze-site/beveiligingslek-melden
+  rewards: []
+  security_txt: https://www.houten.nl/.well-known/security.txt
+  source: https://www.houten.nl/over-deze-site/beveiligingslek-melden
+  source_name: Gemeente Houten disclosure page
+  comment: The Dutch municipality takes reports at securitycvd@houten.nl.
+
+- name: ICTU
+  url: https://www.ictu.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.ictu.nl/kwetsbaarheid-melden/
+  rewards: []
+  security_txt: https://ictu.nl/.well-known/security.txt
+  source: https://www.ictu.nl/kwetsbaarheid-melden/
+  source_name: ICTU disclosure page
+  comment: The Dutch government IT project organisation takes reports at securityalerts@ictu.nl.
+
+- name: Slachtofferhulp Nederland
+  url: https://www.slachtofferhulp.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.slachtofferhulp.nl/.well-known/security.txt
+  source: https://www.slachtofferhulp.nl/
+  source_name: Slachtofferhulp Nederland website
+  comment: The Dutch victim support organisation gives security@slachtofferhulp.nl.
+
+- name: Het Nederlandse Rode Kruis
+  url: https://www.rodekruis.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.rodekruis.nl/wie-zijn-wij/contact/kwetsbaarheid-melden/
+  rewards: []
+  security_txt: https://www.rodekruis.nl/.well-known/security.txt
+  source: https://www.rodekruis.nl/wie-zijn-wij/contact/kwetsbaarheid-melden/
+  source_name: Het Nederlandse Rode Kruis disclosure page
+  comment: The Netherlands Red Cross takes reports at security@redcross.nl.
+
+- name: KRO-NCRV
+  url: https://kro-ncrv.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://kro-ncrv.nl/kwetsbaarheid-website-melden
+  rewards: [hall-of-fame]
+  security_txt: https://kro-ncrv.nl/.well-known/security.txt
+  source: https://kro-ncrv.nl/kwetsbaarheid-website-melden
+  source_name: KRO-NCRV disclosure page
+  comment: The Dutch public broadcaster takes reports through its website.
+
+- name: Gemeente Noordenveld
+  url: https://www.noordenveld.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.noordenveld.nl/privacyverklaring
+  rewards: []
+  security_txt: https://www.noordenveld.nl/.well-known/security.txt
+  source: https://www.noordenveld.nl/privacyverklaring
+  source_name: Gemeente Noordenveld disclosure page
+  comment: The Dutch municipality takes reports at informatiebeveiliging@noordenveld.nl. The contact file expired in April 2026.
+
+- name: MCX
+  url: https://www.mcx.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.mcx.nl/.well-known/security.txt
+  source: https://www.mcx.nl/
+  source_name: MCX website
+  comment: The Dutch IT company gives soc@mcx.nl.
+
+- name: Magmodules
+  url: https://www.magmodules.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.magmodules.nl/.well-known/security.txt
+  source: https://www.magmodules.nl/
+  source_name: Magmodules website
+  comment: The Dutch maker of Magento and Shopware plugins gives security@magmodules.eu.
+
+- name: Gemeente Tytsjerksteradiel
+  url: https://www.t-diel.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.t-diel.nl/kwetsbaarheid-melden
+  rewards: []
+  security_txt: https://www.t-diel.nl/.well-known/security.txt
+  source: https://www.t-diel.nl/kwetsbaarheid-melden
+  source_name: Gemeente Tytsjerksteradiel policy
+  comment: The Dutch municipality takes reports at datalek@t-diel.nl.
+
+- name: Nivel
+  url: https://www.nivel.nl/nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.nivel.nl/nl/responsible-disclosure-policy
+  rewards: []
+  security_txt: https://www.nivel.nl/.well-known/security.txt
+  source: https://www.nivel.nl/nl/responsible-disclosure-policy
+  source_name: Nivel disclosure page
+  comment: The Dutch health care research institute takes reports at security@nivel.nl. The contact file expired in October 2025.
+
+- name: Tresoar
+  url: https://tresoar.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://tresoar.nl/.well-known/security.txt
+  source: https://tresoar.nl
+  source_name: Tresoar website
+  comment: The Frisian history and literature centre in Leeuwarden gives security@tresoar.nl.
+
+- name: Vitrino
+  url: https://vitrino.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://vitrino.nl/beveiliging/
+  rewards: []
+  security_txt: https://vitrino.nl/.well-known/security.txt
+  source: https://vitrino.nl/beveiliging/
+  source_name: Vitrino policy
+  comment: The Dutch school website service takes reports at security@vitrino.nl.
+
+- name: WML
+  url: https://wml.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.wml.nl/over-wml/beveiligingsmelding
+  rewards: []
+  security_txt: https://wml.nl/.well-known/security.txt
+  source: https://www.wml.nl/over-wml/beveiligingsmelding
+  source_name: WML policy
+  comment: The drinking water company of Limburg takes reports at csirt@wml.nl.
+
+- name: ZETA
+  url: https://www.zeta.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.zeta.nl/.well-known/security.txt
+  source: https://www.zeta.nl/
+  source_name: ZETA website
+  comment: The Dutch cyber security and data centre company gives security@zeta.nl.
+
+- name: Werkzaak Rivierenland
+  url: https://www.werkzaakrivierenland.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.werkzaakrivierenland.nl/.well-known/security.txt
+  source: https://www.werkzaakrivierenland.nl/
+  source_name: Werkzaak Rivierenland website
+  comment: The Dutch work and income organisation in Tiel gives security@werkzaakrivierenland.nl.
+
+- name: Ziekenhuisgroep Twente
+  url: https://www.zgt.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.zgt.nl/.well-known/security.txt
+  source: https://www.zgt.nl/
+  source_name: Ziekenhuisgroep Twente website
+  comment: The hospital group in Almelo and Hengelo gives informatiebeveiliging@zgt.nl.
+
+- name: Gemeente Zoetermeer
+  url: https://www.zoetermeer.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.zoetermeer.nl/beveiligingslek-of-datalek-melden?origin=/beveiliginglek-of-datalek-melden
+  rewards: []
+  security_txt: https://www.zoetermeer.nl/.well-known/security.txt
+  source: https://www.zoetermeer.nl/beveiligingslek-of-datalek-melden?origin=/beveiliginglek-of-datalek-melden
+  source_name: Gemeente Zoetermeer policy
+  comment: The Dutch municipality takes reports at informatiebeveiliging@zoetermeer.nl.
+
+- name: Zest Software
+  url: https://www.zestsoftware.nl/nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.zestsoftware.nl/.well-known/security.txt
+  source: https://www.zestsoftware.nl/nl
+  source_name: Zest Software website
+  comment: The Dutch Plone and web development company gives security@zestsoftware.nl.
+
+- name: Provincie Zuid-Holland
+  url: https://www.zuid-holland.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.zuid-holland.nl/algemeen/informatieveiligheid-0/
+  rewards: []
+  security_txt: https://zuid-holland.nl/.well-known/security.txt
+  source: https://www.zuid-holland.nl/algemeen/informatieveiligheid-0/
+  source_name: Provincie Zuid-Holland disclosure page
+  comment: The Dutch province takes reports at informatieveiligheid@pzh.nl.
+
+- name: ZRTI
+  url: https://www.zrti.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.zrti.nl/.well-known/security.txt
+  source: https://www.zrti.nl/
+  source_name: ZRTI website
+  comment: The radiotherapy institute in Zeeland gives informatiebeveiliging@zrti.nl.
+
+- name: RiskGovernor
+  url: https://riskgovernor.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://riskgovernor.nl/.well-known/security.txt
+  source: https://riskgovernor.nl
+  source_name: RiskGovernor website
+  comment: The Dutch risk management software gives security@riskgovernor.nl.
+
+- name: Marketingburos.nl
+  url: https://www.marketingburos.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.marketingburos.nl/.well-known/security.txt
+  source: https://www.marketingburos.nl/
+  source_name: Marketingburos.nl website
+  comment: The Dutch marketing agency comparison site of Honest AI gives security@marketingburos.nl.

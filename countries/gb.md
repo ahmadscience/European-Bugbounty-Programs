@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in the United Kingdom: 52 bug bounties, 187 disclosure policies and 116 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in the United Kingdom: 52 bug bounties, 205 disclosure policies and 119 security contacts, each with a link to its source.
 
-**363 named entries** · 355 active · 5 uncertain · 3 paused
+**384 named entries** · 376 active · 5 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (49) · [Private bug bounties](#private-bug-bounties) (6) · [Disclosure policies](#disclosure-policies) (192) · [Contact only](#contact-only) (116) · [Hall of Fame](#hall-of-fame) (28)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (49) · [Private bug bounties](#private-bug-bounties) (6) · [Disclosure policies](#disclosure-policies) (210) · [Contact only](#contact-only) (119) · [Hall of Fame](#hall-of-fame) (30)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -87,10 +87,12 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
+|[Action for Children](https://www.actionforchildren.org.uk)|[Policy](https://www.actionforchildren.org.uk/security-disclosure-policy/)<br>[security.txt](https://www.actionforchildren.org.uk/.well-known/security.txt)|-|The UK children's charity takes reports at security@actionforchildren.org.uk.|
 |[Advanced Informatics](https://advancedinformatics.co.uk)|[Policy](https://advancedinformatics.co.uk/security/disclosure/)|-|The UK software company takes reports at security@advancedinformatics.co.uk.|
 |[AGS Airports](https://www.agsairports.co.uk)|[Policy](https://www.agsairports.co.uk/report-a-vulnerability/)|-|Covers Aberdeen, Glasgow and Southampton airports.|
 |[ALF Assist](https://alfassist.co.uk)|[Policy](https://alfassist.co.uk/responsible-disclosure/)|-|The UK virtual assistant service takes reports at disclosure@alfassist.co.uk. It may give a small reward.|
 |[Alzheimer's Society](https://www.alzheimers.org.uk)|[Policy](https://www.alzheimers.org.uk/responsible-disclosure)<br>[security.txt](https://www.alzheimers.org.uk/.well-known/security.txt)|-|The UK dementia charity takes reports at security-disclosures@alzheimers.org.uk.|
+|[Anchor](https://www.anchor.org.uk)|[Policy](https://www.anchor.org.uk/security-disclosure-policy)<br>[security.txt](https://www.anchor.org.uk/.well-known/security.txt)|-|The UK housing and care provider for older people takes reports at infosec@anchor.org.uk.|
 |[Axel Springer](https://www.axelspringer.com) - [The Telegraph](https://www.telegraph.co.uk)|[Intigriti](https://www.intigriti.com/programs/axelspringerse/thetelegraphvdp/detail)|-|Axel Springer completed its acquisition of The Telegraph in 2026.|
 |[Bakers Hub](https://www.bakershub.co.uk)|[Policy](https://www.bakershub.co.uk/security)<br>[security.txt](https://www.bakershub.co.uk/.well-known/security.txt)|-|The UK software service for home bakers takes reports at security@bakershub.co.uk.|
 |[Bank of England](https://www.bankofengland.co.uk)|[Policy](https://www.bankofengland.co.uk/vulnerability-disclosure-policy)|-|The central bank of the United Kingdom takes reports through its website. It pays no rewards.|
@@ -107,9 +109,11 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Brunel University of London](https://www.brunel.ac.uk)|[Policy](https://www.brunel.ac.uk/about/administration/vulnerability-reporting)<br>[security.txt](https://www.brunel.ac.uk/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The UK university takes reports through its website. It pays no rewards.|
 |[BT Group](https://www.bt.com)|[Policy](https://www.bt.com/about/contact-bt/responsible-disclosure)<br>[security.txt](https://www.openreach.co.uk/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|Covers EE, Plusnet and Openreach. The bt.com security.txt expired in 2025; the Openreach one is current.|
 |[Bud](https://bud.co.uk)|[Policy](https://bud.co.uk/vulnerability-disclosure)<br>[security.txt](https://www.bud.co.uk/.well-known/security.txt)|-|The UK training management software takes reports at security@bud.co.uk. It has no paid bug bounty.|
+|[ByteRay](https://byteray.co.uk)|[Policy](https://byteray.co.uk/terms/)<br>[security.txt](https://byteray.co.uk/.well-known/security.txt)|-|The UK product security company takes reports at hello@byteray.co.uk.|
 |[Cabinet Office](https://www.gov.uk/government/organisations/cabinet-office) - [GOV.UK](https://www.gov.uk)|[HackerOne](https://www.gov.uk/help/report-vulnerability)<br>[security.txt](https://www.gov.uk/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|Shared government VDP; covers domains whose security.txt points to it, e.g. DWP, Companies House and HM Land Registry.|
 |[Calderdale Council](https://www.calderdale.gov.uk)|[Policy](https://new.calderdale.gov.uk/council/data/vulnerability-disclosure-policy)<br>[security.txt](https://www.calderdale.gov.uk/.well-known/security.txt)|-|The council in West Yorkshire takes reports at ithelpdesk@calderdale.gov.uk. It pays no rewards. The contact file expired in August 2026.|
 |[Callsign](https://www.callsign.com)|[HackerOne](https://hackerone.com/callsign)<br>[security.txt](https://www.callsign.com/.well-known/security.txt)|-|-|
+|[Canoli](https://canoli.co.uk)|[Policy](https://canoli.co.uk/security)<br>[security.txt](https://canoli.co.uk/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The UK product development software of Nibblr takes reports at security@canoli.co.uk.|
 |[Canonical](https://canonical.com) - [Ubuntu](https://ubuntu.com)|[Policy](https://ubuntu.com/security/disclosure-policy)|-|No payments. Reports about Ubuntu go to security@ubuntu.com. The company is based in London.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/2549007OF5P02ZF2RB81)|
 |[Ceidwad](https://ceidwad.co.uk)|[Policy](https://ceidwad.co.uk/security)|-|The UK cyber security company for schools takes reports at security@ceidwad.co.uk. It pays no rewards.|
 |[Centrica](https://www.centrica.com) - [British Gas](https://www.britishgas.co.uk)|[Policy](https://www.britishgas.co.uk/legal-compliance/responsible-disclosure.html)|-|-|
@@ -139,6 +143,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[DemoSoft](https://demosoft.uk)|[Policy](https://demosoft.uk/security)|-|The UK software company takes reports at sales@demosoft.uk. It has no paid program.|
 |[Department of Finance Northern Ireland](https://www.finance-ni.gov.uk)|[HackerOne](https://www.finance-ni.gov.uk/articles/vulnerability-disclosure)<br>[security.txt](https://www.nidirect.gov.uk/.well-known/security.txt)|-|Covers nidirect.|
 |[Digital Dexterity](https://www.digitaldexterity.co.uk)|[Policy](https://www.digitaldexterity.co.uk/security/Security/)|-|The web agency from Glasgow takes reports through its website.|
+|[DormantFile](https://dormantfile.co.uk)|[Policy](https://dormantfile.co.uk/security)<br>[security.txt](https://dormantfile.co.uk/.well-known/security.txt)|-|The UK filing service for dormant companies takes reports at hello@dormantfile.co.uk.|
 |[Driver and Vehicle Standards Agency](https://www.gov.uk/government/organisations/driver-and-vehicle-standards-agency)|[HackerOne](https://www.gov.uk/guidance/report-a-vulnerability-on-a-dvsa-system)|-|The security.txt on dvsa.gov.uk expired in 2024; the policy page is current.|
 |[DssW](https://dssw.co.uk)|[Policy](https://dssw.co.uk/readme/security/)<br>[security.txt](https://dssw.co.uk/.well-known/security.txt)|-|The UK maker of Mac energy software takes reports at support@dssw.co.uk. It does not pay for unrequested reports.|
 |[EfficientEther](https://legal.efficientether.co.uk)|[Policy](https://legal.efficientether.co.uk/vulnerability-disclosure-policy.html)|-|The UK Microsoft cost control company takes reports at security@efficientether.co.uk.|
@@ -148,26 +153,31 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Evri](https://www.evri.com)|[Policy](https://www.evri.com/responsible-disclosure-policy)|<span title="Hall of Fame">🏆</span>|No paid bounty; a token of appreciation may be offered at its discretion.|
 |[FCDO Services](https://fcdoservices.gov.uk)|[Policy](https://www.fcdoservices.gov.uk/vulnerability-reporting/)<br>[security.txt](https://fcdoservices.gov.uk/.well-known/security.txt)|-|The UK government service for diplomatic security and technology takes reports at fcdoservices.cirt@fcdo.gov.uk. It pays no rewards.|
 |[Frontier Developments](https://www.frontier.co.uk)|[Policy](https://www.frontier.co.uk/legal/vulnerability-disclosure-policy)<br>[security.txt](https://www.frontier.co.uk/.well-known/security.txt)|-|The UK video game developer takes reports at security@frontier.co.uk. The contact file expired in September 2026.|
+|[GEMS Performance Electronics](https://gems.co.uk)|[Policy](https://gems.co.uk/contact/)<br>[security.txt](https://gems.co.uk/.well-known/security.txt)|-|The UK maker of engine control electronics takes reports at software.security@gems.co.uk.|
 |[GP Sites](https://www.gpsites.co.uk)|[Policy](https://www.gpsites.co.uk/security/vulnerability-disclosure)|-|The UK website company for doctors takes reports at security@gpsites.co.uk.|
 |[Greenhouse School Websites](https://www.greenhouseschoolwebsites.co.uk)|[Policy](https://www.greenhouseschoolwebsites.co.uk/legal/disclosures/)<br>[security.txt](https://greenhouseschoolwebsites.co.uk/security.txt)|-|The UK school website company takes reports through its website.|
 |[Guy's and St Thomas' NHS Foundation Trust](https://www.guysandstthomas.nhs.uk)|[Policy](https://www.guysandstthomas.nhs.uk/vulnerability-disclosure-policy)<br>[security.txt](https://www.guysandstthomas.nhs.uk/.well-known/security.txt)|-|The hospital trust in London takes reports at gstt.informationsecurityteam@nhs.net. It pays no rewards.|
 |[Gymshark](https://www.gymshark.com)|[HackerOne](https://hackerone.com/gymshark)|-|-|
 |[Hack The Box](https://www.hackthebox.com)|[HackerOne](https://hackerone.com/hack_the_box)<br>[security.txt](https://www.hackthebox.com/.well-known/security.txt)|-|-|
+|[HauliK](https://www.haulik.co.uk)|[Policy](https://www.haulik.co.uk/security)<br>[security.txt](https://www.haulik.co.uk/.well-known/security.txt)|-|The UK haulage software of Mat Mad takes reports at support@haulik.co.uk.|
 |[Helyx](https://www.helyx.co.uk)|[Policy](https://www.helyx.co.uk/vulnerability-reporting/)|-|The UK defence information company takes reports at enquiries@helyx.co.uk. It has no public bug bounty.|
 |[Heriot-Watt University](https://hw.ac.uk)|[Policy](https://www.hw.ac.uk/about/professional-services/governance-and-legal-services/information-governance/protect-information/information-security/vulnerability-reporting)<br>[security.txt](https://hw.ac.uk/.well-known/security.txt)|-|The university in Edinburgh takes reports through its website. It pays no rewards.|
 |[HexVault](https://hexvault.co.uk)|[Policy](https://hexvault.co.uk/security)|-|The UK password vault service takes reports at security@hexvault.co.uk.|
 |[HGV247](https://hgv247.co.uk)|[Policy](https://hgv247.co.uk/security)|-|The UK lorry services platform of Fleeta takes reports at security@hgv247.co.uk. It promises no bounty.|
 |[Hitachi Rail](https://www.hitachirail.com)|[Policy](https://www.hitachirail.com/media/re0d1h54/coordinated_vulnerability_disclosure_policy.pdf)<br>[security.txt](https://hitachirail.com/.well-known/security.txt)|-|The coordinated disclosure policy of the London-based rail company takes reports at cert@hitachirail.com. Its parent is Hitachi in Japan.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/213800LPXQQUVDXSN309)|
+|[Home Group](https://www.homegroup.org.uk)|[Policy](https://www.homegroup.org.uk/about-us/corporate/transparency/security-disclosure-policy)<br>[security.txt](https://homegroup.org.uk/.well-known/security.txt)|-|The UK housing association takes reports at securitydisclosure@homegroup.org.uk.|
 |[HoyCall](https://hoycall.co.uk)|[Policy](https://hoycall.co.uk/security)<br>[security.txt](https://hoycall.no/.well-known/security.txt)|-|The phone assistant company confirms reports within 5 working days. Reports go to security@hoycall.com.<br>[HoyCall privacy policy](https://hoycall.no/privacy)|
 |[Imagination Technologies](https://www.imaginationtech.com)|[Policy](https://www.imaginationtech.com/product-security-policy/)|-|The chip designer takes reports at product.security@imgtec.com and has no product bug bounty.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/imaginationtech)|
 |[Imperial War Museums](https://www.iwm.org.uk)|[Policy](https://www.iwm.org.uk/corporate/policies/vulnerability-reporting)<br>[security.txt](https://www.iwm.org.uk/.well-known/security.txt)|-|The UK museum group takes reports through its website. The contact file expired in February 2026.|
 |[incident.io](https://incident.io)|[Policy](https://incident.io/legal/vulnerability-disclosure)<br>[security.txt](https://incident.io/.well-known/security.txt)|-|No monetary rewards. Reports go to security@incident.io. The company is based in London.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/64887X0VMLA3868JE393)|
 |[InspectReady](https://inspectready.co.uk)|[Policy](https://inspectready.co.uk/legal/security/)|-|The UK inspection software of Crocker Digital takes reports at security@inspectready.co.uk. It has no paid bug bounty.|
 |[iwoca](https://www.iwoca.co.uk)|[Policy](https://sites.google.com/iwoca.co.uk/securityreporting/)<br>[security.txt](https://www.iwoca.co.uk/.well-known/security.txt)|-|The UK small business lender takes reports at security@iwoca.co.uk. The contact file expired in December 2026. Payment is agreed case by case.|
+|[Jatzo](https://jatzo.co.uk)|[Policy](https://jatzo.co.uk/security)<br>[security.txt](https://jatzo.co.uk/.well-known/security.txt)|-|The UK cyber and fraud protection company takes reports at contact@jatzo.co.uk.|
 |[John Lewis Partnership](https://www.johnlewispartnership.co.uk)|[Policy](https://hackerone.com/john_lewis)|-|Policy listed in the HackerOne directory; reports go by email.|
 |[Kape Technologies](https://www.kape.com)|[Policy](https://www.kape.com/vulnerability-disclosure-program/)<br>[security.txt](https://www.kape.com/.well-known/security.txt)|-|-|
 |[Keepnet Labs](https://keepnetlabs.com)|[Policy](https://doc.keepnetlabs.com/legal-hub/for-everyone/security-policy)<br>[security.txt](https://keepnetlabs.com/.well-known/security.txt)|-|The London security training company takes good-faith reports at security@keepnetlabs.com. Testing needs its written authorization, and there is no bug bounty.<br>[Keepnet contact page](https://keepnetlabs.com/contact-us)|
 |[Kensa](https://kensa.co.uk)|[Policy](https://kensa.co.uk/terms/Security-vulnerability-policy)|-|The UK heat pump maker takes reports at psti@kensa.co.uk.|
+|[KinMatch](https://kinmatch.co.uk)|[Policy](https://kinmatch.co.uk/trust)<br>[security.txt](https://kinmatch.co.uk/.well-known/security.txt)|-|The UK fostering referral software of McTip IT takes reports at hello@kinmatch.co.uk.|
 |[Knight Watch Security Solutions](https://www.knightwatchssl.co.uk)|[Policy](https://www.knightwatchssl.co.uk/responsible-disclosure/)|-|The UK security company takes reports at admin@knightwatchssl.co.uk. It gives a reward for important new problems.|
 |[KORDU](https://changelog.gg) - [Changelog.gg](https://changelog.gg)|[Policy](https://changelog.gg/security)<br>[security.txt](https://changelog.gg/.well-known/security.txt)|-|The contact file gives security@kordu.gg and expires on 2027-06-24. KORDU LTD in London publishes a disclosure policy with safe harbour. It promises neither payment nor credit.<br>[Changelog.gg terms of service](https://changelog.gg/terms-of-service)|
 |[Kroo](https://kroo.com)|[Policy](https://kroo.com/responsible-disclosure)<br>[security.txt](https://kroo.com/.well-known/security.txt)|-|-|
@@ -187,6 +197,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Mintel](https://www.mintel.com)|[HackerOne](https://hackerone.com/mintel)|-|-|
 |[MOSH](https://mosh.co.uk)|[Policy](https://mosh.co.uk/trust/security/)|-|The UK technology consultancy takes reports at security@mosh.co.uk. It has no paid bug bounty.|
 |[names.co.uk](https://www.names.co.uk)|[Policy](https://www.names.co.uk/info/company/vulnerability-disclosure)|-|The UK domain and hosting company takes reports at vdp@names.co.uk.|
+|[Nanorisk](https://www.nanorisk.co.uk)|[Policy](https://www.nanorisk.co.uk/vulnerability-disclosure.html)<br>[security.txt](https://www.nanorisk.co.uk/.well-known/security.txt)|-|The UK penetration testing company takes reports at info@nanorisk.co.uk.|
 |[National Cyber Security Centre](https://www.ncsc.gov.uk)|[Policy](https://vulnerability-reporting.service.security.gov.uk/)<br>[security.txt](https://www.ncsc.gov.uk/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|Also covers GCHQ.|
 |[National Library of Scotland](https://www.nls.uk)|[Policy](https://www.nls.uk/about-us/plans-and-policies/corporate-documents/vulnerability-disclosure-policy/)<br>[security.txt](https://www.nls.uk/.well-known/security.txt)|-|The national library in Edinburgh takes reports at vulnerabilitydisclosure@nls.uk. It pays no rewards. The contact file expired in October 2026.|
 |[Nationwide Building Society](https://www.nationwide.co.uk)|[Policy](https://www.nationwide.co.uk/help/fraud-and-security/report-security-vulnerability)<br>[security.txt](https://www.nationwide.co.uk/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
@@ -196,6 +207,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Nebula IT](https://nebulait.co.uk)|[Policy](https://nebulait.co.uk/vulnerability-disclosure-policy/)|-|The UK IT company takes reports at help@nebula.support.|
 |[Nepotism](https://nepoti.sm)|[Policy](https://nepoti.sm/security)<br>[security.txt](https://nepoti.sm/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|Nepotism Ltd is registered in England and Wales despite the San Marino domain. The policy sets out scope and safe harbour, offers thanks by name and states that there is no paid bounty.<br>[Nepotism terms of service](https://nepoti.sm/terms)|
 |[Nesta](https://www.nesta.org.uk)|[Policy](https://www.nesta.org.uk/vulnerability-disclosure-policy/)<br>[security.txt](https://media.nesta.org.uk/documents/security.txt)|-|The UK innovation charity takes reports at software-vulnerability@nesta.org.uk. It pays no rewards.|
+|[New Forest National Park Authority](https://www.newforestnpa.gov.uk)|[Policy](https://www.newforestnpa.gov.uk/vulnerability-disclosure-policy/)<br>[security.txt](https://www.newforestnpa.gov.uk/.well-known/security.txt)|-|The national park authority in Hampshire takes reports through its website.|
 |[News Corp](https://newscorp.com) - [News UK](https://www.news.co.uk)|[Policy](https://www.news.co.uk/vulnerability-disclosure/)|-|-|
 |[NHS Business Services Authority](https://www.nhsbsa.nhs.uk)|[HackerOne](https://www.nhsbsa.nhs.uk/our-policies/policies-and-procedures/security-vulnerability-disclosure-policy)|-|The security.txt expired in November 2026; the policy page is current.|
 |[Nominet](https://www.nominet.uk)|[HackerOne](https://hackerone.com/nominet)|-|-|
@@ -232,22 +244,26 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Renishaw](https://renishaw.com)|[Policy](https://www.renishaw.com/legal/en/information-security-statement--47292)<br>[security.txt](https://renishaw.com/.well-known/security.txt)|-|The measurement technology maker publishes a group disclosure policy as a PDF. Reports go to vulnerabilities@renishaw.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/21380048ADXM6Z67CT18)|
 |[Requio](https://requio.co.uk)|[Policy](https://requio.co.uk/security)|-|The UK maker of requirements software takes reports at support@requio.co.uk.|
 |[Revolut](https://www.revolut.com)|[Intigriti](https://www.intigriti.com/programs/revolut/revolutvdp/detail)<br>[security.txt](https://www.revolut.com/.well-known/security.txt)|-|-|
+|[RMC Technology](https://rmctech.co.uk)|[Policy](https://rmctech.co.uk/legal/security)<br>[security.txt](https://rmctech.co.uk/.well-known/security.txt)|-|The UK software company takes reports at security@rmctech.co.uk.|
 |[Run Baby Run](https://runbabyrun.co.uk)|[Policy](https://runbabyrun.co.uk/report-security-issue/)|-|The UK baby products shop takes reports at welcome@runbabyrun.co.uk. It pays no rewards.|
 |[RxSure](https://rxsure.co.uk)|[Policy](https://rxsure.co.uk/security/)|-|The UK pharmacy software of QASTCO takes reports at security@qastco.com.|
 |[Scottish Government](https://www.gov.scot)|[HackerOne](https://www.gov.scot/publications/vulnerability-disclosure-policy/)<br>[security.txt](https://www.gov.scot/.well-known/security.txt)|-|-|
 |[ScoutingSite](https://scoutingsite.org.uk)|[Policy](https://scoutingsite.org.uk/legal/responsible-disclosure)|<span title="Hall of Fame">🏆</span>|The UK website service for scout groups takes reports at hello@scoutingsite.org.uk.|
 |[SenseOn](https://www.senseon.io)|[Policy](https://www.senseon.io/responsible-disclosure-policy)<br>[security.txt](https://senseon.io/.well-known/security.txt)|-|No formal bug bounty, but strong reports may be rewarded. The security company is based in London.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/984500AVC9CC67438367)|
+|[Sentrixa](https://sentrixa.co.uk)|[Policy](https://sentrixa.co.uk/legal/)<br>[security.txt](https://sentrixa.co.uk/.well-known/security.txt)|-|The UK cyber security and IT company takes reports at security@sentrixa.co.uk.|
 |[Sessional](https://sessional.co.uk)|[Policy](https://sessional.co.uk/security)|-|The UK app for locum healthcare workers takes reports at security@email.sessional.co.uk. It has no bug bounty.|
 |[Sheffield Children's NHS Foundation Trust](https://sheffieldchildrens.nhs.uk)|[Policy](https://www.sheffieldchildrens.nhs.uk/report-a-vulnerability/)<br>[security.txt](https://sheffieldchildrens.nhs.uk/.well-known/security.txt)|-|The children's hospital trust in Sheffield takes reports through its website. It pays no rewards. The contact file expired in November 2023.|
 |[Shell](https://www.shell.com)|[Policy](https://www.shell.com/who-we-are/our-values/shell-global-helpline/responsible-disclosure-policy.html)|-|No rewards. Reports go to cert@shell.com. The energy group is based in London.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/21380068P1DRHMJ8KU70)|
 |[Slatewick](https://slatewick.co.uk)|[Policy](https://slatewick.co.uk/security.html)|-|The UK software service of Kronaxis takes reports at security@slatewick.co.uk.|
 |[Slink](https://slink.co.uk)|[Policy](https://slink.co.uk/security)|-|The UK IT services company takes reports at security@slink.co.uk. It has no paid bug bounty.|
+|[Solusec](https://solusec.co.uk)|[Policy](https://solusec.co.uk/trust-center/)<br>[security.txt](https://solusec.co.uk/.well-known/security.txt)|-|The UK penetration testing company takes reports at security@solusec.co.uk.|
 |[Spicy Mango](https://www.spicymango.co.uk)|[Policy](https://www.spicymango.co.uk/security)|-|The UK video technology company takes reports at security@spicymango.co.uk. It has no bug bounty.|
 |[Spoken Ink](https://www.whooshmedia.co.uk)|[Policy](https://www.whooshmedia.co.uk/cs/security)|-|The UK rail accessibility software and media company takes reports at security@spokenink.co.uk.|
 |[Starling Bank](https://www.starlingbank.com)|[Policy](https://www.starlingbank.com/security/disclosure/)|-|-|
 |[Starling Bank](https://www.starlingbank.com)|[HackerOne](https://hackerone.com/starling_bank)|-|-|
 |[Steelwise](https://steelwise.uk)|[Policy](https://steelwise.uk/contact)<br>[security.txt](https://steelwise.uk/.well-known/security.txt)|-|The UK security advisory company takes reports at security@steelwise.uk.|
 |[Stratford Consulting](https://stratfordconsulting.co.uk)|[Policy](https://stratfordconsulting.co.uk/security)|-|The UK consultancy takes reports at info@stratfordconsulting.co.uk.|
+|[Supplio](https://supplio.co.uk)|[Policy](https://supplio.co.uk/legal/security)<br>[security.txt](https://supplio.co.uk/.well-known/security.txt)|-|The UK supplier management software company takes reports at security@supplio.co.uk.|
 |[SWGfL](https://swgfl.org.uk)|[Policy](https://swgfl.org.uk/legal/vulnerability-disclosure-policy/)<br>[security.txt](https://swgfl.org.uk/.well-known/security.txt)|-|The UK online safety charity takes reports at securityreports@swgfl.org.uk.|
 |[Techport](https://techport.uk)|[Policy](https://techport.uk/security)|-|The UK software company takes reports at technical@techport.uk.|
 |[Tesco](https://www.tesco.com)|[HackerOne](https://hackerone.com/tesco)<br>[security.txt](https://www.tesco.com/.well-known/security.txt)|-|-|
@@ -270,9 +286,11 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Varangian](https://varangian.co.uk)|[Policy](https://varangian.co.uk/vulnerability-disclosure.html)|-|The UK security engineering service of PureTensor takes reports at security@varangian.co.uk. It has no paid bug bounty.|
 |[Vodafone Group](https://www.vodafone.com)|[HackerOne](https://hackerone.com/vodafone)|-|-|
 |[Voucher Magpie](https://vouchermagpie.co.uk)|[Policy](https://vouchermagpie.co.uk/vulnerability-disclosure)|-|The UK charity shopping site of Digital Gnome takes reports at hello@vouchermagpie.co.uk.|
+|[Vupiy](https://vupiy.co.uk)|[Policy](https://vupiy.co.uk/security/disclosure-policy.html)<br>[security.txt](https://vupiy.co.uk/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The UK invoicing software of Global Global takes reports at security@vupiy.co.uk.|
 |[Weldon Web](https://www.weldonweb.co.uk)|[Policy](https://www.weldonweb.co.uk/security)|-|The UK web agency takes reports at security@weldonweb.co.uk.|
 |[WJEC](https://www.wjec.co.uk)|[Policy](https://www.wjec.co.uk/home/cyber-security-disclosure-statement/)<br>[security.txt](https://www.wjec.co.uk/.well-known/security.txt)|-|The Welsh exam board takes reports at security@wjec.co.uk. It has no bug bounty.|
 |[Xen Project](https://xenproject.org)|[Policy](https://xenproject.org/about/security-policy/)|-|The hypervisor project takes reports at security@xen.org and publishes how it handles them, including its early notice list.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/XEN)|
+|[Xharvoc](https://xharvoc.co.uk)|[Policy](https://xharvoc.co.uk/security)<br>[security.txt](https://xharvoc.co.uk/.well-known/security.txt)|-|The UK software company takes reports at security@xharvoc.co.uk.|
 |[ZebraByte](https://www.zebrabyte.ro)|[Policy](https://www.zebrabyte.ro/security/report)<br>[security.txt](https://www.zebrabyte.ro/.well-known/security.txt)|-|A web form takes vulnerability reports for the web host. ZebraByte Limited is based in London and serves Romania.<br>[ZebraByte website](https://www.zebrabyte.ro/)|
 |[Co-op](https://www.coop.co.uk) <span title="Uncertain status">⚠️</span>|[Policy](https://www.coop.co.uk/terms/vulnerability-disclosure)|-|The security.txt expired in September 2026 and the policy page blocks automated access.|
 |[GSMA](https://www.gsma.com) <span title="Uncertain status">⚠️</span>|[Policy](https://www.gsma.com/solutions-and-impact/technologies/security/gsma-coordinated-vulnerability-disclosure-programme/)|-|The mobile industry body's program covers flaws that affect many operators or device makers. It gives security@gsma.com and pays no rewards. The site blocks automated reading, so the page was only seen through a web search.|
@@ -288,10 +306,8 @@ Only a reporting channel is documented, such as a `security.txt`.
 |---|---|---|
 |[2Go Software](https://2gosoftware.co.uk)|[security.txt](https://2gosoftware.co.uk/.well-known/security.txt)|The UK software company gives security@2gosoftware.co.uk.|
 |[Aberystwyth University](https://www.aber.ac.uk)|[security.txt](https://www.aber.ac.uk/.well-known/security.txt)|-|
-|[Action for Children](https://www.actionforchildren.org.uk)|[security.txt](https://www.actionforchildren.org.uk/.well-known/security.txt)|The UK children's charity gives security@actionforchildren.org.uk.<br>[Action for Children website](https://www.actionforchildren.org.uk/)|
 |[Airpay](https://www.air-pay.uk)|[security.txt](https://air-pay.uk/.well-known/security.txt)|The UK taxi payment service gives security@air-pay.uk.<br>[Airpay website](https://www.air-pay.uk)|
 |[Alan Turing Institute](https://www.turing.ac.uk)|[security.txt](https://www.turing.ac.uk/.well-known/security.txt)|The security.txt links a vulnerability disclosure policy page that blocks automated access.|
-|[Anchor](https://www.anchor.org.uk)|[security.txt](https://www.anchor.org.uk/.well-known/security.txt)|The UK housing and care provider for older people gives infosec@anchor.org.uk.<br>[Anchor website](https://www.anchor.org.uk)|
 |[Andrews & Arnold](https://www.aa.net.uk)|[security.txt](https://www.aa.net.uk/.well-known/security.txt)|-|
 |[Bagdock](https://bagdock.com)|[security.txt](https://bagdock.ch/.well-known/security.txt)|The company gives security@bagdock.com.<br>[Bagdock site footer, company number 16878626](https://bagdock.com)|
 |[Barclays](https://home.barclays)|[security.txt](https://home.barclays/.well-known/security.txt)|The security.txt also points to a responsible disclosure portal that blocks automated access.|
@@ -317,6 +333,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[CPD Online College](https://cpdonline.co.uk)|[security.txt](https://cpdonline.co.uk/.well-known/security.txt)|The UK online training provider gives security@cpdonline.co.uk.<br>[CPD Online College website](https://cpdonline.co.uk)|
 |[Creditspring](https://www.creditspring.co.uk)|[security.txt](https://creditspring.co.uk/.well-known/security.txt)|The UK subscription loan company gives disclosure@creditspring.co.<br>[Creditspring website](https://www.creditspring.co.uk)|
 |[Crossfader](https://wearecrossfader.co.uk)|[security.txt](https://wearecrossfader.co.uk/.well-known/security.txt)|The UK online DJ school gives security@wearecrossfader.co.uk.<br>[Crossfader website](https://wearecrossfader.co.uk)|
+|[Dead Simple Computing](https://deadsimplecomputing.co.uk)|[security.txt](https://deadsimplecomputing.co.uk/.well-known/security.txt)|The IT support company from Reading gives security@deadsimplecomputing.co.uk.<br>[Dead Simple Computing website](https://deadsimplecomputing.co.uk)|
 |[Derby City Council](https://derby.gov.uk)|[security.txt](https://derby.gov.uk/.well-known/security.txt)|The city council in England gives security@derby.gov.uk.<br>[Derby City Council website](https://derby.gov.uk)|
 |[DoorDash](https://www.doordash.com) - [Deliveroo](https://deliveroo.co.uk)|[security.txt](https://security-report.deliveroo.net/.well-known/security.txt)|-|
 |[DPDgroup](https://www.dpd.com) - [DPD UK](https://www.dpd.co.uk)|[security.txt](https://www.dpd.co.uk/.well-known/security.txt)|The security.txt points to a HackerOne program that is not public.|
@@ -328,18 +345,19 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Freethought](https://www.freethought.uk)|[security.txt](https://www.freethought.uk/.well-known/security.txt)|The UK hosting company gives security@freethought.uk.<br>[Freethought website](https://www.freethought.uk)|
 |[FreshClick](https://www.freshclick.co.uk)|[security.txt](https://www.freshclick.co.uk/.well-known/security.txt)|The UK maker of online shop apps gives security@freshclick.co.uk.<br>[FreshClick website](https://www.freshclick.co.uk)|
 |[Gear4music](https://gear4music.com)|[security.txt](https://gear4music.com/.well-known/security.txt)|The contact file of the music shop in York gives security@gear4music.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/213800IF6J93YE4PJA03)|
-|[GEMS Performance Electronics](https://gems.co.uk)|[security.txt](https://gems.co.uk/.well-known/security.txt)|The UK maker of engine control electronics gives software.security@gems.co.uk.<br>[GEMS Performance Electronics website](https://gems.co.uk)|
+|[GetPetVet](https://getpetvet.co.uk)|[security.txt](https://getpetvet.co.uk/.well-known/security.txt)|The UK vet booking site gives security@getpetvet.co.uk.<br>[GetPetVet website](https://getpetvet.co.uk)|
 |[Good Energy](https://www.goodenergy.co.uk)|[security.txt](https://www.goodenergy.co.uk/.well-known/security.txt)|The UK renewable electricity supplier gives security@goodenergy.co.uk.<br>[Good Energy website](https://www.goodenergy.co.uk)|
 |[GSK](https://www.gsk.com)|[security.txt](https://www.gsk.com/.well-known/security.txt)|The security.txt contact is the GSK Speak Up reporting portal.|
 |[Hargreaves Lansdown](https://www.hl.co.uk)|[security.txt](https://www.hl.co.uk/.well-known/security.txt)|The security.txt points to a hosted vulnerability disclosure portal.|
 |[Harlow Council](https://www.harlow.gov.uk)|[security.txt](https://www.harlow.gov.uk/.well-known/security.txt)|The district council in Essex gives it.security@harlow.gov.uk.<br>[Harlow Council website](https://www.harlow.gov.uk)|
-|[Home Group](https://www.homegroup.org.uk)|[security.txt](https://homegroup.org.uk/.well-known/security.txt)|The UK housing association gives securitydisclosure@homegroup.org.uk.<br>[Home Group website](https://www.homegroup.org.uk)|
 |[Honest Burgers](https://www.honestburgers.co.uk)|[security.txt](https://well-known.honestburgers.co.uk/.well-known/security.txt)|The UK burger restaurant chain gives security@honestburgers.co.uk.<br>[Honest Burgers website](https://www.honestburgers.co.uk)|
 |[InstaVolt](https://instavolt.com)|[security.txt](https://instavolt.com/.well-known/security.txt)|The contact file of the car charging network in Basingstoke gives security@instavolt.com and expires on 2027-01-01.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/2594005108LP4UC3Z379)|
 |[Islington Council](https://www.islington.gov.uk)|[security.txt](https://www.islington.gov.uk/.well-known/security.txt)|The London borough council gives cybersecurity@islington.gov.uk.<br>[Islington Council website](https://www.islington.gov.uk)|
+|[JobStaq](https://jobstaq.co.uk)|[security.txt](https://jobstaq.co.uk/.well-known/security.txt)|The UK field service software gives security@jobstaq.co.uk.<br>[JobStaq website](https://jobstaq.co.uk)|
 |[Keen Property 1](https://planningportal.im) - [Planning Portal IoM](https://planningportal.im)|[security.txt](https://planningportal.im/.well-known/security.txt)|The contact file gives contact@planningportal.im and expires on 2027-12-01. Keen Property 1 Ltd in London runs the independent planning data site for the Isle of Man.<br>[Planning Portal IoM about page](https://planningportal.im/about)|
 |[Lancashire and South Cumbria NHS Foundation Trust](https://www.lscft.nhs.uk)|[security.txt](https://www.lscft.nhs.uk/.well-known/security.txt)|The NHS trust in north west England gives security@lscft.nhs.uk.<br>[Lancashire and South Cumbria NHS Foundation Trust website](https://www.lscft.nhs.uk)|
 |[Lancaster University](https://www.lancaster.ac.uk)|[security.txt](https://www.lancaster.ac.uk/.well-known/security.txt)|-|
+|[LGPS Central](https://lgpscentral.co.uk)|[security.txt](https://lgpscentral.co.uk/.well-known/security.txt)|The UK local government pension investment company gives security@lgpscentral.co.uk.<br>[LGPS Central website](https://lgpscentral.co.uk)|
 |[Lincoln Minster School](https://www.lincolnminsterschool.co.uk)|[security.txt](https://www.lincolnminsterschool.co.uk/.well-known/security.txt)|The independent school in Lincoln gives security@lincolnminsterschool.co.uk.<br>[Lincoln Minster School website](https://www.lincolnminsterschool.co.uk)|
 |[Linde](https://www.linde.com)|[security.txt](https://www.linde.com/.well-known/security.txt)|The contact file of the industrial gas group in Woking gives cybersecurity.contact@linde.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/5299003QR1WT0EF88V51)|
 |[Liquid Light](https://www.liquidlight.co.uk)|[security.txt](https://www.liquidlight.co.uk/.well-known/security.txt)|The UK web agency gives security@liquidlight.co.uk.<br>[Liquid Light website](https://www.liquidlight.co.uk/)|
@@ -352,7 +370,6 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Nando's UK](https://www.nandos.co.uk)|[security.txt](https://www.nandos.co.uk/.well-known/security.txt)|The UK restaurant chain gives security@nandos.co.uk.<br>[Nando's UK website](https://www.nandos.co.uk/)|
 |[NATS](https://www.nats.aero)|[security.txt](https://www.nats.aero/.well-known/security.txt)|The UK air traffic control company takes reports through its website.<br>[NATS website](https://www.nats.aero/)|
 |[Netcraft](https://www.netcraft.com)|[security.txt](https://www.netcraft.com/.well-known/security.txt)|The UK internet security company takes reports through its website.<br>[Netcraft website](https://www.netcraft.com/)|
-|[New Forest National Park Authority](https://www.newforestnpa.gov.uk)|[security.txt](https://www.newforestnpa.gov.uk/.well-known/security.txt)|The national park authority in Hampshire takes reports through its website.<br>[New Forest National Park Authority website](https://www.newforestnpa.gov.uk)|
 |[New Reg](https://www.newreg.co.uk)|[security.txt](https://www.newreg.co.uk/.well-known/security.txt)|The UK number plate seller gives security@newreg.co.uk.<br>[New Reg website](https://www.newreg.co.uk)|
 |[NHS England](https://www.england.nhs.uk)|[security.txt](https://www.nhs.uk/.well-known/security.txt)|The nhs.uk security.txt points to a HackerOne submission form.|
 |[Nikkei](https://www.nikkei.co.jp) - [Financial Times](https://www.ft.com)|[security.txt](https://www.ft.com/.well-known/security.txt)|The security.txt also links a vulnerability report page that blocks automated access.|
@@ -360,6 +377,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Plinth](https://www.plinth.org.uk)|[security.txt](https://www.plinth.org.uk/.well-known/security.txt)|The charity software of Time to Spare Ltd gives security@plinth.org.uk.<br>[Plinth website](https://www.plinth.org.uk/)|
 |[Pret A Manger](https://www.pret.co.uk/en-GB)|[security.txt](https://www.pret.co.uk/.well-known/security.txt)|The UK sandwich and coffee chain gives security@pret.com.<br>[Pret A Manger website](https://www.pret.co.uk/en-GB)|
 |[ProCook](https://procook.co.uk)|[security.txt](https://procook.co.uk/.well-known/security.txt)|The UK cookware retailer gives security@procook.co.uk.|
+|[QL Security](https://qlsecurity.co.uk)|[security.txt](https://qlsecurity.co.uk/.well-known/security.txt)|The UK security company of Quantum Leap Security gives security@qlsecurity.co.uk.<br>[QL Security website](https://qlsecurity.co.uk)|
 |[Quantexa](https://www.quantexa.com)|[security.txt](https://www.quantexa.com/.well-known/security.txt)|-|
 |[Raileasy](https://raileasy.co.uk)|[security.txt](https://raileasy.co.uk/.well-known/security.txt)|The UK train ticket seller gives websecurity@raileasy.co.uk.<br>[Raileasy website](https://raileasy.co.uk)|
 |[Raptor Supplies](https://www.raptorsupplies.co.uk)|[security.txt](https://www.raptorsupplies.co.uk/.well-known/security.txt)|The UK industrial parts supplier gives security@raptorsupplies.com.<br>[Raptor Supplies website](https://www.raptorsupplies.co.uk/)|
@@ -375,14 +393,16 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Sentinel Infrastructure](https://sentinelinfra.co.uk)|[security.txt](https://sentinelinfra.co.uk/.well-known/security.txt)|The UK IT services company gives security@sentinelinfra.co.uk.<br>[Sentinel Infrastructure website](https://sentinelinfra.co.uk)|
 |[Smart Start IT](https://smartstartit.co.uk)|[security.txt](https://smartstartit.co.uk/.well-known/security.txt)|The UK IT support company gives security@smartstartit.co.uk.<br>[Smart Start IT website](https://smartstartit.co.uk)|
 |[Softcat](https://www.softcat.com)|[security.txt](https://www.softcat.com/.well-known/security.txt)|-|
-|[Solusec](https://solusec.co.uk)|[security.txt](https://solusec.co.uk/.well-known/security.txt)|The UK penetration testing company gives security@solusec.co.uk.<br>[Solusec website](https://solusec.co.uk)|
 |[Somerset Council](https://www.somerset.gov.uk)|[security.txt](https://www.somerset.gov.uk/.well-known/security.txt)|The council in England gives cybersecurity@somerset.gov.uk.<br>[Somerset Council website](https://www.somerset.gov.uk)|
 |[South Eastern Regional College](https://www.serc.ac.uk)|[security.txt](https://www.serc.ac.uk/.well-known/security.txt)|The college in Northern Ireland gives security@serc.ac.uk.<br>[South Eastern Regional College website](https://www.serc.ac.uk/)|
 |[South West College](https://swc.ac.uk)|[security.txt](https://swc.ac.uk/.well-known/security.txt)|The college in Northern Ireland gives security@swc.ac.uk.<br>[South West College website](https://swc.ac.uk)|
 |[SpareRoom](https://www.spareroom.co.uk)|[security.txt](https://spareroom.co.uk/.well-known/security.txt)|The UK room rental site of Flatshare Ltd gives security@spareroom.co.uk.<br>[SpareRoom website](https://www.spareroom.co.uk)|
+|[SwiftCase](https://swiftcase.co.uk)|[security.txt](https://swiftcase.co.uk/.well-known/security.txt)|The UK workflow software company gives security@swiftcase.co.uk.<br>[SwiftCase website](https://swiftcase.co.uk)|
 |[TalkTalk](https://www.talktalk.co.uk)|[security.txt](https://www.talktalk.co.uk/.well-known/security.txt)|-|
+|[Techcare](https://techcare.co.uk)|[security.txt](https://techcare.co.uk/.well-known/security.txt)|The UK managed IT company gives security@techcare.co.uk.<br>[Techcare website](https://techcare.co.uk)|
 |[Terravision](https://www.terravision.eu)|[security.txt](https://www.terravision.eu/.well-known/security.txt)|The signed contact file of the airport bus company gives security@terravision.eu and has no expiry date. Terravision London Finance runs the site.<br>[Terravision imprint](https://www.terravision.eu/italiano/imprint-terravision-group.html)|
 |[The Business Hub](https://thebusinesshub.co.uk)|[security.txt](https://thebusinesshub.co.uk/.well-known/security.txt)|The UK business services broker gives security@thebusinesshub.co.uk.<br>[The Business Hub website](https://thebusinesshub.co.uk/)|
+|[The Good Penguin](https://www.thegoodpenguin.co.uk)|[security.txt](https://thegoodpenguin.co.uk/.well-known/security.txt)|The UK embedded software company gives security@thegoodpenguin.co.uk.<br>[The Good Penguin website](https://www.thegoodpenguin.co.uk/)|
 |[The Independent](https://www.independent.co.uk/us)|[security.txt](https://www.independent.co.uk/.well-known/security.txt)|The UK news publisher gives infosec@independent.co.uk.<br>[The Independent website](https://www.independent.co.uk/us)|
 |[The Land Trust](https://thelandtrust.org.uk)|[security.txt](https://thelandtrust.org.uk/.well-known/security.txt)|The UK charity for public open space gives security@thelandtrust.org.uk.<br>[The Land Trust website](https://thelandtrust.org.uk/)|
 |[Three UK](https://www.three.co.uk)|[security.txt](https://www.three.co.uk/security.txt)|The UK mobile network gives security.disclosure@three.co.uk.<br>[Three UK website](https://www.three.co.uk/)|
@@ -397,6 +417,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[University of Warwick](https://warwick.ac.uk)|[security.txt](https://www.warwick.ac.uk/.well-known/security.txt)|-|
 |[VioVet](https://www.viovet.co.uk)|[security.txt](https://viovet.co.uk/.well-known/security.txt)|The UK online pet pharmacy gives web-security@viovet.co.uk.<br>[VioVet website](https://www.viovet.co.uk)|
 |[Walsall Council](https://go.walsall.gov.uk)|[security.txt](https://go.walsall.gov.uk/security.txt)|The council in the West Midlands gives DaTS.Security@walsall.gov.uk.<br>[Walsall Council website](https://go.walsall.gov.uk/)|
+|[Westminster Adult Education Service](https://www.waes.ac.uk)|[security.txt](https://waes.ac.uk/.well-known/security.txt)|The adult education college in London gives security@waes.ac.uk.<br>[Westminster Adult Education Service website](https://www.waes.ac.uk/)|
 |[Which?](https://www.which.co.uk)|[security.txt](https://www.which.co.uk/.well-known/security.txt)|-|
 |[WWT](https://www.wwt.org.uk)|[security.txt](https://www.wwt.org.uk/.well-known/security.txt)|The UK wetland conservation charity gives security@wwt.org.uk.<br>[WWT website](https://www.wwt.org.uk)|
 |[Yopa](https://www.yopa.co.uk)|[security.txt](https://www.yopa.co.uk/.well-known/security.txt)|The UK estate agent gives security@yopa.co.uk.<br>[Yopa website](https://www.yopa.co.uk)|
@@ -411,6 +432,7 @@ These programs may credit researchers publicly. Terms vary.
 - [Brunel University of London](https://www.brunel.ac.uk/about/administration/vulnerability-reporting)
 - [BT Group](https://www.bt.com/about/contact-bt/responsible-disclosure)
 - [Cabinet Office / GOV.UK](https://www.gov.uk/help/report-vulnerability)
+- [Canoli](https://canoli.co.uk/security)
 - [Childcare.co.uk](https://www.childcare.co.uk/responsible-disclosure-policy)
 - [Claromentis](https://www.claromentis.com/responsible-disclosure-policy)
 - [Cloudsmith](https://docs.cloudsmith.com/resources/bug-bounty-program)
@@ -434,6 +456,7 @@ These programs may credit researchers publicly. Terms vary.
 - [ScoutingSite](https://scoutingsite.org.uk/legal/responsible-disclosure)
 - [Trip.com Group / Skyscanner](https://bugcrowd.com/engagements/skyscanner)
 - [University of York](https://www.york.ac.uk/it-services/about/policies/vulnerability-disclosure/)
+- [Vupiy](https://vupiy.co.uk/security/disclosure-policy.html)
 - [Wise](https://bugcrowd.com/engagements/wise)
 
 Generated from [`programs/gb.yaml`](../programs/gb.yaml). Do not edit this page by hand.

@@ -2583,12 +2583,13 @@
   url: https://solusec.co.uk
   platform: none
   visibility: public
-  type: contact-only
+  type: rdp
+  program_url: https://solusec.co.uk/trust-center/
   rewards: []
   security_txt: https://solusec.co.uk/.well-known/security.txt
-  source: https://solusec.co.uk
-  source_name: Solusec website
-  comment: The UK penetration testing company gives security@solusec.co.uk.
+  source: https://solusec.co.uk/trust-center/
+  source_name: Solusec policy
+  comment: The UK penetration testing company takes reports at security@solusec.co.uk.
 
 - name: The Business Hub
   url: https://thebusinesshub.co.uk
@@ -2826,12 +2827,13 @@
   url: https://www.actionforchildren.org.uk
   platform: none
   visibility: public
-  type: contact-only
+  type: vdp
+  program_url: https://www.actionforchildren.org.uk/security-disclosure-policy/
   rewards: []
   security_txt: https://www.actionforchildren.org.uk/.well-known/security.txt
-  source: https://www.actionforchildren.org.uk/
-  source_name: Action for Children website
-  comment: The UK children's charity gives security@actionforchildren.org.uk.
+  source: https://www.actionforchildren.org.uk/security-disclosure-policy/
+  source_name: Action for Children policy
+  comment: The UK children's charity takes reports at security@actionforchildren.org.uk.
 
 - name: Bud
   url: https://bud.co.uk
@@ -2894,12 +2896,13 @@
   url: https://www.anchor.org.uk
   platform: none
   visibility: public
-  type: contact-only
+  type: vdp
+  program_url: https://www.anchor.org.uk/security-disclosure-policy
   rewards: []
   security_txt: https://www.anchor.org.uk/.well-known/security.txt
-  source: https://www.anchor.org.uk
-  source_name: Anchor website
-  comment: The UK housing and care provider for older people gives infosec@anchor.org.uk.
+  source: https://www.anchor.org.uk/security-disclosure-policy
+  source_name: Anchor policy
+  comment: The UK housing and care provider for older people takes reports at infosec@anchor.org.uk.
 
 - name: Barbican Centre
   url: https://www.barbican.org.uk
@@ -2963,12 +2966,13 @@
   url: https://www.homegroup.org.uk
   platform: none
   visibility: public
-  type: contact-only
+  type: vdp
+  program_url: https://www.homegroup.org.uk/about-us/corporate/transparency/security-disclosure-policy
   rewards: []
   security_txt: https://homegroup.org.uk/.well-known/security.txt
-  source: https://www.homegroup.org.uk
-  source_name: Home Group website
-  comment: The UK housing association gives securitydisclosure@homegroup.org.uk.
+  source: https://www.homegroup.org.uk/about-us/corporate/transparency/security-disclosure-policy
+  source_name: Home Group policy
+  comment: The UK housing association takes reports at securitydisclosure@homegroup.org.uk.
 
 - name: South West College
   url: https://swc.ac.uk
@@ -3484,11 +3488,12 @@
   url: https://www.newforestnpa.gov.uk
   platform: none
   visibility: public
-  type: contact-only
+  type: vdp
+  program_url: https://www.newforestnpa.gov.uk/vulnerability-disclosure-policy/
   rewards: []
   security_txt: https://www.newforestnpa.gov.uk/.well-known/security.txt
-  source: https://www.newforestnpa.gov.uk
-  source_name: New Forest National Park Authority website
+  source: https://www.newforestnpa.gov.uk/vulnerability-disclosure-policy/
+  source_name: New Forest National Park Authority policy
   comment: The national park authority in Hampshire takes reports through its website.
 
 - name: South Eastern Regional College
@@ -3751,12 +3756,13 @@
   url: https://gems.co.uk
   platform: none
   visibility: public
-  type: contact-only
+  type: vdp
+  program_url: https://gems.co.uk/contact/
   rewards: []
   security_txt: https://gems.co.uk/.well-known/security.txt
-  source: https://gems.co.uk
-  source_name: GEMS Performance Electronics website
-  comment: The UK maker of engine control electronics gives software.security@gems.co.uk.
+  source: https://gems.co.uk/contact/
+  source_name: GEMS Performance Electronics policy
+  comment: The UK maker of engine control electronics takes reports at software.security@gems.co.uk.
 
 - name: Bakers Hub
   url: https://www.bakershub.co.uk
@@ -3857,3 +3863,246 @@
   source: https://tpsclear.co.uk/security
   source_name: TPSClear disclosure page
   comment: The UK phone list checking service of Voll Studios takes reports at support@tpsclear.co.uk. It has no paid bug bounty.
+
+- name: ByteRay
+  url: https://byteray.co.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://byteray.co.uk/terms/
+  rewards: []
+  security_txt: https://byteray.co.uk/.well-known/security.txt
+  source: https://byteray.co.uk/terms/
+  source_name: ByteRay policy
+  comment: The UK product security company takes reports at hello@byteray.co.uk.
+
+- name: DormantFile
+  url: https://dormantfile.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://dormantfile.co.uk/security
+  rewards: []
+  security_txt: https://dormantfile.co.uk/.well-known/security.txt
+  source: https://dormantfile.co.uk/security
+  source_name: DormantFile disclosure page
+  comment: The UK filing service for dormant companies takes reports at hello@dormantfile.co.uk.
+
+- name: Dead Simple Computing
+  url: https://deadsimplecomputing.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://deadsimplecomputing.co.uk/.well-known/security.txt
+  source: https://deadsimplecomputing.co.uk
+  source_name: Dead Simple Computing website
+  comment: The IT support company from Reading gives security@deadsimplecomputing.co.uk.
+
+- name: JobStaq
+  url: https://jobstaq.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://jobstaq.co.uk/.well-known/security.txt
+  source: https://jobstaq.co.uk
+  source_name: JobStaq website
+  comment: The UK field service software gives security@jobstaq.co.uk.
+
+- name: HauliK
+  url: https://www.haulik.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.haulik.co.uk/security
+  rewards: []
+  security_txt: https://www.haulik.co.uk/.well-known/security.txt
+  source: https://www.haulik.co.uk/security
+  source_name: HauliK disclosure page
+  comment: The UK haulage software of Mat Mad takes reports at support@haulik.co.uk.
+
+- name: GetPetVet
+  url: https://getpetvet.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://getpetvet.co.uk/.well-known/security.txt
+  source: https://getpetvet.co.uk
+  source_name: GetPetVet website
+  comment: The UK vet booking site gives security@getpetvet.co.uk.
+
+- name: KinMatch
+  url: https://kinmatch.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://kinmatch.co.uk/trust
+  rewards: []
+  security_txt: https://kinmatch.co.uk/.well-known/security.txt
+  source: https://kinmatch.co.uk/trust
+  source_name: KinMatch disclosure page
+  comment: The UK fostering referral software of McTip IT takes reports at hello@kinmatch.co.uk.
+
+- name: Canoli
+  url: https://canoli.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://canoli.co.uk/security
+  rewards: [hall-of-fame]
+  security_txt: https://canoli.co.uk/.well-known/security.txt
+  source: https://canoli.co.uk/security
+  source_name: Canoli disclosure page
+  comment: The UK product development software of Nibblr takes reports at security@canoli.co.uk.
+
+- name: Jatzo
+  url: https://jatzo.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://jatzo.co.uk/security
+  rewards: []
+  security_txt: https://jatzo.co.uk/.well-known/security.txt
+  source: https://jatzo.co.uk/security
+  source_name: Jatzo disclosure page
+  comment: The UK cyber and fraud protection company takes reports at contact@jatzo.co.uk.
+
+- name: Supplio
+  url: https://supplio.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://supplio.co.uk/legal/security
+  rewards: []
+  security_txt: https://supplio.co.uk/.well-known/security.txt
+  source: https://supplio.co.uk/legal/security
+  source_name: Supplio disclosure page
+  comment: The UK supplier management software company takes reports at security@supplio.co.uk.
+
+- name: LGPS Central
+  url: https://lgpscentral.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://lgpscentral.co.uk/.well-known/security.txt
+  source: https://lgpscentral.co.uk
+  source_name: LGPS Central website
+  comment: The UK local government pension investment company gives security@lgpscentral.co.uk.
+
+- name: QL Security
+  url: https://qlsecurity.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://qlsecurity.co.uk/.well-known/security.txt
+  source: https://qlsecurity.co.uk
+  source_name: QL Security website
+  comment: The UK security company of Quantum Leap Security gives security@qlsecurity.co.uk.
+
+- name: RMC Technology
+  url: https://rmctech.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://rmctech.co.uk/legal/security
+  rewards: []
+  security_txt: https://rmctech.co.uk/.well-known/security.txt
+  source: https://rmctech.co.uk/legal/security
+  source_name: RMC Technology disclosure page
+  comment: The UK software company takes reports at security@rmctech.co.uk.
+
+- name: Sentrixa
+  url: https://sentrixa.co.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://sentrixa.co.uk/legal/
+  rewards: []
+  security_txt: https://sentrixa.co.uk/.well-known/security.txt
+  source: https://sentrixa.co.uk/legal/
+  source_name: Sentrixa policy
+  comment: The UK cyber security and IT company takes reports at security@sentrixa.co.uk.
+
+- name: Techcare
+  url: https://techcare.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://techcare.co.uk/.well-known/security.txt
+  source: https://techcare.co.uk
+  source_name: Techcare website
+  comment: The UK managed IT company gives security@techcare.co.uk.
+
+- name: SwiftCase
+  url: https://swiftcase.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://swiftcase.co.uk/.well-known/security.txt
+  source: https://swiftcase.co.uk
+  source_name: SwiftCase website
+  comment: The UK workflow software company gives security@swiftcase.co.uk.
+
+- name: Xharvoc
+  url: https://xharvoc.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://xharvoc.co.uk/security
+  rewards: []
+  security_txt: https://xharvoc.co.uk/.well-known/security.txt
+  source: https://xharvoc.co.uk/security
+  source_name: Xharvoc disclosure page
+  comment: The UK software company takes reports at security@xharvoc.co.uk.
+
+- name: The Good Penguin
+  url: https://www.thegoodpenguin.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://thegoodpenguin.co.uk/.well-known/security.txt
+  source: https://www.thegoodpenguin.co.uk/
+  source_name: The Good Penguin website
+  comment: The UK embedded software company gives security@thegoodpenguin.co.uk.
+
+- name: Nanorisk
+  url: https://www.nanorisk.co.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.nanorisk.co.uk/vulnerability-disclosure.html
+  rewards: []
+  security_txt: https://www.nanorisk.co.uk/.well-known/security.txt
+  source: https://www.nanorisk.co.uk/vulnerability-disclosure.html
+  source_name: Nanorisk policy
+  comment: The UK penetration testing company takes reports at info@nanorisk.co.uk.
+
+- name: Westminster Adult Education Service
+  url: https://www.waes.ac.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://waes.ac.uk/.well-known/security.txt
+  source: https://www.waes.ac.uk/
+  source_name: Westminster Adult Education Service website
+  comment: The adult education college in London gives security@waes.ac.uk.
+
+- name: Vupiy
+  url: https://vupiy.co.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://vupiy.co.uk/security/disclosure-policy.html
+  rewards: [hall-of-fame]
+  security_txt: https://vupiy.co.uk/.well-known/security.txt
+  source: https://vupiy.co.uk/security/disclosure-policy.html
+  source_name: Vupiy policy
+  comment: The UK invoicing software of Global Global takes reports at security@vupiy.co.uk.
