@@ -11285,3 +11285,210 @@
   source: https://www.triathlon-bielefeld.de/sicherheit
   source_name: TSVE 1890 Bielefeld disclosure page
   comment: The Bielefeld sports club takes reports for its triathlon site at service@triathlon-bielefeld.de.
+
+- name: Blured
+  url: https://blured.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://blured.de/.well-known/security.txt
+  source: https://blured.de
+  source_name: Blured website
+  comment: The IT company from Düsseldorf gives security@blured.de.
+
+- name: ayedo
+  url: https://ayedo.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ayedo.de/.well-known/security.txt
+  source: https://ayedo.de
+  source_name: ayedo website
+  comment: The German cloud and Kubernetes hosting company gives security@ayedo.de.
+
+- name: CyberSafe24
+  url: https://cybersafe24.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://cybersafe24.de/.well-known/security.txt
+  source: https://cybersafe24.de
+  source_name: CyberSafe24 website
+  comment: The digital alarm system company from Stuttgart gives support@cybersafe24.de.
+
+- name: Helmholz
+  url: https://www.helmholz.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.helmholz.de/en/service-support/service/security-psirt/
+  rewards: []
+  security_txt: https://www.helmholz.de/.well-known/security.txt
+  source: https://www.helmholz.de/en/service-support/service/security-psirt/
+  source_name: Helmholz disclosure page
+  comment: The German maker of industrial network devices takes reports at psirt@helmholz.de.
+
+- name: CDD
+  url: https://www.cdd.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://cdd.de/.well-known/security.txt
+  source: https://www.cdd.de/
+  source_name: CDD website
+  comment: The IT company from Heinsberg gives security@cdd.de.
+
+- name: Maasewers
+  url: https://maasewers.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://maasewers.de/sicherheit
+  rewards: []
+  security_txt: https://maasewers.de/.well-known/security.txt
+  source: https://maasewers.de/sicherheit
+  source_name: Maasewers disclosure page
+  comment: The German maker of emergency lighting and backup power takes reports at security@maasewers.de.
+
+- name: Kämmer Consulting
+  url: https://www.kaemmer-consulting.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://kaemmer-consulting.de/.well-known/security.txt
+  source: https://www.kaemmer-consulting.de/
+  source_name: Kämmer Consulting website
+  comment: The data protection consultancy from Braunschweig gives isb-team@kaemmer-consulting.de.
+
+- name: "3e Solutions"
+  url: https://www.3esolutions.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.3esolutions.de/security-policy-de/
+  rewards: []
+  security_txt: https://3esolutions.de/.well-known/security.txt
+  source: https://www.3esolutions.de/security-policy-de/
+  source_name: 3e Solutions disclosure page
+  comment: The German IT security company takes reports at security@3esolutions.de.
+
+- name: SAFELOG
+  url: https://www.safelog.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://safelog.de/.well-known/security.txt
+  source: https://www.safelog.de/
+  source_name: SAFELOG website
+  comment: The German maker of picking systems and transport robots gives security@safelog.de.
+
+- name: Ott Antriebe
+  url: https://www.ott-antriebe.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.ott-antriebe.de/cra-sicherheit/
+  rewards: []
+  security_txt: https://ott-antriebe.de/.well-known/security.txt
+  source: https://www.ott-antriebe.de/cra-sicherheit/
+  source_name: Ott Antriebe disclosure page
+  comment: The German drive technology supplier takes reports at incident@ott-antriebe.de.
+
+- name: Schott Software Solutions
+  url: https://schottsoftware.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://schottsoftware.de/sicherheit/
+  rewards: []
+  security_txt: https://schottsoftware.de/.well-known/security.txt
+  source: https://schottsoftware.de/sicherheit/
+  source_name: Schott Software Solutions disclosure page
+  comment: The German maker of production software takes reports at security@schottsoftware.de.
+
+- name: Promicon Systems
+  url: https://www.promicon-systems.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.promicon.de/psirt/promicon-cvd-260730.pdf
+  rewards: []
+  security_txt: https://www.promicon-systems.de/.well-known/security.txt
+  source: https://www.promicon.de/psirt/promicon-cvd-260730.pdf
+  source_name: Promicon Systems policy
+  comment: The German maker of motion control systems takes reports at psec-psirt@promicon-systems.de.
+
+- name: Starline Computer
+  url: https://www.starline.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.starline.de/.well-known/security.txt
+  source: https://www.starline.de
+  source_name: Starline Computer website
+  comment: The German maker of storage systems and servers gives security@starline.de.
+
+- name: foxx-merch
+  url: https://werbeartikel-sonderanfertigungen.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://werbeartikel-sonderanfertigungen.de/cvd-policy/
+  rewards: []
+  security_txt: https://werbeartikel-sonderanfertigungen.de/security.txt
+  source: https://werbeartikel-sonderanfertigungen.de/cvd-policy/
+  source_name: foxx-merch policy
+  comment: The promotional products company from Hildesheim takes reports at it@foxx-merch.gmbh.
+
+- name: Valued
+  url: https://www.valued.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.valued.com/security
+  rewards: []
+  security_txt: https://www.valued.com/.well-known/security.txt
+  source: https://www.valued.com/security
+  source_name: Valued disclosure page
+  comment: The portfolio tracking service from Hamburg takes reports at security@valued.com.
+
+- name: xKMU
+  url: https://www.xkmu.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.xkmu.de/.well-known/security.txt
+  source: https://www.xkmu.de/
+  source_name: xKMU website
+  comment: The IT company from Weimar gives security@xkmu.de.
+
+- name: Traeger
+  url: https://www.traeger.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.traeger.de/security/cvd-policy
+  rewards: []
+  security_txt: https://www.traeger.de/.well-known/security.txt
+  source: https://www.traeger.de/security/cvd-policy
+  source_name: Traeger policy
+  comment: The German maker of industrial data software takes reports at psirt@traeger.de.
+
+- name: WeDoIT
+  url: https://www.wedoit-group.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://wedoit-group.de/.well-known/security.txt
+  source: https://www.wedoit-group.de/
+  source_name: WeDoIT website
+  comment: The IT security company from Munich gives security@wedoit-group.de.

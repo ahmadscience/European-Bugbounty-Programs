@@ -1218,3 +1218,15 @@
   source: https://www.klimabonus.gv.at/.well-known/security.txt
   source_name: Klimabonus contact file
   comment: The climate ministry's website for the climate bonus gives klimabonus-security@bmluk.gv.at.
+
+- name: DocuFleet
+  url: https://docufleet.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://docufleet.de/sicherheit/melden
+  rewards: []
+  security_txt: https://docufleet.de/.well-known/security.txt
+  source: https://docufleet.de/sicherheit/melden
+  source_name: DocuFleet disclosure page
+  comment: The Austrian fleet management software takes reports through its website.
