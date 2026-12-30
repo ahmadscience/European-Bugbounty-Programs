@@ -31,7 +31,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**5530 named entries** in 55 countries · 5365 active · 427 bug bounties · 2389 disclosure policies · 2549 contact only · Last updated 2026-12-30
+**5549 named entries** in 55 countries · 5384 active · 428 bug bounties · 2402 disclosure policies · 2554 contact only · Last updated 2026-12-30
 
 ## Countries
 
@@ -57,7 +57,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇫🇮 [Finland](countries/fi.md) | 10 | 58 | 78 | 146 |
 | 🇫🇷 [France](countries/fr.md) | 33 | 64 | 50 | 147 |
 | 🇬🇪 [Georgia](countries/ge.md) | - | 9 | 6 | 15 |
-| 🇩🇪 [Germany](countries/de.md) | 43 | 369 | 577 | 989 |
+| 🇩🇪 [Germany](countries/de.md) | 44 | 380 | 579 | 1003 |
 | 🇬🇮 [Gibraltar](countries/gi.md) | - | 4 | 9 | 13 |
 | 🇬🇷 [Greece](countries/gr.md) | 1 | 12 | 11 | 24 |
 | 🇬🇬 [Guernsey](countries/gg.md) | - | 5 | 2 | 7 |
@@ -77,7 +77,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇲🇩 [Moldova](countries/md.md) | - | 9 | 19 | 28 |
 | 🇲🇨 [Monaco](countries/mc.md) | - | - | 2 | 2 |
 | 🇲🇪 [Montenegro](countries/me.md) | - | 1 | 7 | 8 |
-| 🇳🇱 [Netherlands](countries/nl.md) | 38 | 519 | 308 | 865 |
+| 🇳🇱 [Netherlands](countries/nl.md) | 38 | 521 | 311 | 870 |
 | 🇲🇰 [North Macedonia](countries/mk.md) | - | 3 | 13 | 16 |
 | 🇳🇴 [Norway](countries/no.md) | 20 | 81 | 85 | 186 |
 | 🇵🇱 [Poland](countries/pl.md) | 16 | 33 | 76 | 125 |
@@ -97,11 +97,11 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇻🇦 Vatican City | - | - | - | - |
 | 🇪🇺 [European Union institutions](countries/eu.md) | - | 4 | - | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 4 | 14 |
-| **Total** | **427** | **2389** | **2549** | **5365** |
+| **Total** | **428** | **2402** | **2554** | **5384** |
 
 ## Public bug bounties with cash rewards
 
-372 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
+373 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -221,6 +221,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Distilled](https://www.distilled.ie)|🇮🇪 [Ireland](countries/ie.md)|[Policy](https://security.distilled.ie/hc/en-us)|<span title="Money">💰</span>|Distilled Ltd in Dublin publishes a responsible disclosure policy covering Daft.ie, DoneDeal.ie, Adverts.ie and other platforms. Bounties are paid via PayPal at its discretion.|
 |[DN](https://www.dn.no)|🇳🇴 [Norway](countries/no.md)|[Policy](https://www.dn.no/kundeservice/faq/vilkar-og-personvern/bug-bounty)|<span title="Money">💰</span>|Dagens Næringsliv. Reward based on severity, report to sikkerhet@dn.no.|
 |[Doctolib](https://www.doctolib.fr)|🇫🇷 [France](countries/fr.md)|[YesWeHack](https://yeswehack.com/programs/doctolib-public-bug-bounty-program)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|[Publisher programme announcement](https://about.doctolib.com/news/doctolib-announces-the-public-launch-of-its-bug-bounty-program/)|
+|[dogado](https://www.dogado.de)|🇩🇪 [Germany](countries/de.md)|[Policy](https://www.dogado.de/support/support-services/sicherheitsmeldungen-bug-bounty/bug-bounty-sicherheitsluecken-melden)|<span title="Money">💰</span>|The German web hosting company takes reports at bugbounty@group.one. It pays cash rewards and decides the amount for each report.|
 |[Domain-Offensive](https://www.do.de)|🇩🇪 [Germany](countries/de.md)|[Policy](https://www.do.de/bug-bounty/)<br>[security.txt](https://do.de/.well-known/security.txt)|<span title="Money">💰</span>|The reward depends on severity. The domain registrar is run by Greenmark IT GmbH.<br>[Domain-Offensive imprint](https://www.do.de/impressum/)|
 |[DPG Media](https://www.dpgmediagroup.com) - [Algemeen Dagblad](https://www.ad.nl)|🇧🇪 [Belgium](countries/be.md)|[Intigriti](https://www.intigriti.com/programs/dpgm/algemeendagblad/detail)|<span title="Money">💰</span>|-|
 |[DPG Media](https://www.dpgmediagroup.com) - [De Morgen](https://www.demorgen.be)|🇧🇪 [Belgium](countries/be.md)|[Intigriti](https://www.intigriti.com/programs/dpgm/demorgen/detail)<br>[security.txt](https://demorgen.be/.well-known/security.txt)|<span title="Money">💰</span>|-|

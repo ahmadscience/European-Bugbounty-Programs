@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in the Netherlands: 38 bug bounties, 519 disclosure policies and 308 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in the Netherlands: 38 bug bounties, 521 disclosure policies and 311 security contacts, each with a link to its source.
 
-**878 named entries** · 865 active · 9 uncertain · 4 paused
+**883 named entries** · 870 active · 9 uncertain · 4 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (34) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (529) · [Contact only](#contact-only) (308) · [Hall of Fame](#hall-of-fame) (53)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (34) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (531) · [Contact only](#contact-only) (311) · [Hall of Fame](#hall-of-fame) (53)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -356,6 +356,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Keistoer](https://www.keistoer.nl)|[Policy](https://security.keistoer.io/contact/)<br>[security.txt](https://www.keistoer.nl/security.txt)|-|The Dutch software company for manufacturers takes reports at security@keistoer.nl.|
 |[Key-IT](https://key-it.nl)|[Policy](https://vulnerabilities.key-it.nl/?vanaf=key-it.nl)<br>[security.txt](https://key-it.nl/.well-known/security.txt)|-|The IT company for small businesses in the Zaanstreek takes reports through its website.|
 |[Kiwa](https://www.kiwa.com)|[Intigriti](https://www.intigriti.com/programs/kiwa/kiwavdp/detail)|-|[Kiwa](https://www.kiwa.com/en/responsible-disclosure-policy/)|
+|[Kliksafe](https://www.kliksafe.nl)|[Policy](https://www.kliksafe.nl/coordinated-vulnerability-disclosure/)<br>[security.txt](https://kliksafe.nl/.well-known/security.txt)|-|The Dutch internet provider with a content filter takes reports at disclosure@kliksafe.nl. The contact file expired in May 2026.|
 |[Kliniek Viasana](https://www.viasana.nl)|[Policy](https://www.viasana.nl/responsible-disclosure/)|<span title="Hall of Fame">🏆</span>|The Dutch orthopaedic clinic takes reports at cvd@z-cert.nl. It may also give a reward.|
 |[Knab](https://www.knab.nl)|[Policy](https://www.knab.nl/veiligheid/beveiligingslek-melden)|-|Its security.txt expired in December 2025.|
 |[KNB](https://www.knb.nl)|[Policy](https://www.knb.nl/kwetsbaarheid-melden)<br>[security.txt](https://knb.nl/.well-known/security.txt)|-|The Dutch association of notaries takes reports at responsible-disclosure@knb.nl. It is based in The Hague.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/724500NCWBGY23ZDTX78)|
@@ -396,6 +397,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[NederHost](https://www.nederhost.nl)|[Policy](https://www.nederhost.nl/security)<br>[security.txt](https://nederhost.nl/.well-known/security.txt)|-|The hosting company takes reports by form or at cert@nederhost.nl.|
 |[Nederlands Tijdschrift voor Geneeskunde](https://www.ntvg.nl)|[Policy](https://www.ntvg.nl/disclaimer)<br>[security.txt](https://www.ntvg.nl/.well-known/security.txt)|-|The Dutch medical journal takes reports at security@ntvg.nl. The contact file expired in October 2026.|
 |[Nederlandse Loterij](https://www.nederlandseloterij.nl)|[Intigriti](https://www.intigriti.com/programs/nederlandseloterij/dutchlotteryvdp/detail)<br>[security.txt](https://www.nederlandseloterij.nl/.well-known/security.txt)|-|-|
+|[NFIR](https://www.nfir.nl)|[Policy](https://www.nfir.nl/responsible-disclosure/)<br>[security.txt](https://www.nfir.nl/.well-known/security.txt)|-|The Dutch cyber security company takes reports at security@nfir.nl.|
 |[NH](https://www.nhnieuws.nl)|[Policy](https://www.nhnieuws.nl/responsible-disclosure)<br>[security.txt](https://www.nhnieuws.nl/.well-known/security.txt)|-|The regional broadcaster in North Holland takes reports at security@nhnieuws.nl.|
 |[Nh1816](https://www.nh1816.nl)|[Policy](https://www.nh1816.nl/kwetsbaarheid-melden)<br>[security.txt](https://nh1816.nl/.well-known/security.txt)|-|The Dutch insurer takes reports at security@nh1816.nl.|
 |[NIPV](https://nipv.nl)|[Policy](https://nipv.nl/kwetsbaarheidmelden/)<br>[security.txt](https://nipv.nl/.well-known/security.txt)|-|The Dutch Institute for Public Safety takes reports at cert@nipv.nl.|
@@ -431,6 +433,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[OTseqr](https://www.otseqr.nl)|[Policy](https://www.otseqr.nl/coordinated-vulnerability-disclosure/)|-|The Dutch industrial security company takes reports at info@itseqr.nl.|
 |[OZHW](https://www.ozhw.nl)|[Policy](https://maximacollege.nl/responsible-disclosure/)|-|The Dutch school group near Rotterdam takes reports at privacy@ozhw.nl.|
 |[Palliaweb](https://netwerk-noordhollandzuid.palliaweb.nl)|[Policy](https://netwerk-noordhollandzuid.palliaweb.nl/beveiligingskwetsbaarheid-melden)|-|The Dutch palliative care platform takes reports at palliaweb@pznl.nl.|
+|[Panteia](https://panteia.nl)|[Policy](https://panteia.nl/coordinated-vulnerability-disclosure-beleid/)<br>[security.txt](https://panteia.nl/.well-known/security.txt)|-|The Dutch research agency takes reports at webteam@panteia.nl. The contact file expired in December 2023.|
 |[Partij voor de Dieren](https://www.partijvoordedieren.nl)|[Policy](https://www.partijvoordedieren.nl/responsible-disclosure)<br>[security.txt](https://www.partijvoordedieren.nl/.well-known/security.txt)|-|The Dutch political party takes reports at beveiliging@partijvoordedieren.nl. The contact file expired in May 2026.|
 |[Partnerjacht](https://partnerjacht.nl)|[Policy](https://partnerjacht.nl/responsible-disclosure/)|<span title="Swag">👕</span>|The Dutch dating site of Ster Software takes reports at info@stersoftware.nl. The minimum reward is a gift card of EUR 50.|
 |[Pathé Nederland](https://www.werkenbijpathe.nl)|[Policy](https://www.werkenbijpathe.nl/cvd)|-|The Dutch cinema chain takes reports at werkenbijpathe@pathe.nl. It gives a reward for new problems.|
@@ -537,7 +540,6 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Topicus](https://topicus.nl)|[Policy](https://topicus.nl/disclosure)|-|New reports earn a reward that depends on severity. Reports go to security@topicus.nl. The software company is based in Deventer. Its contact file expired in 2025.<br>[Topicus contact page](https://topicus.nl/contact)|
 |[Tourspider](https://www.tourspider.nl/nl)|[Policy](https://www.tourspider.nl/nl/responsible-disclosure)<br>[security.txt](https://www.tourspider.nl/.well-known/security.txt)|-|The Dutch concert agenda takes reports at security@tourspider.nl.|
 |[TRES](https://tres.nl)|[Policy](https://tres.nl/responsible-disclosure)|-|The Dutch digital agency takes reports at service@tres.nl. It gives no rewards.|
-|[Tresoar](https://tresoar.nl)|[Policy](https://www.tresoar.nl/organisatie/kwetsbaarheid-melden)<br>[security.txt](https://tresoar.nl/.well-known/security.txt)|-|The Frisian history and literature centre in Leeuwarden takes reports at security@tresoar.nl.|
 |[Triodos Bank](https://www.triodos.com)|[Policy](https://www.triodos.com/en/security-contact)<br>[security.txt](https://www.triodos.nl/.well-known/security.txt)|-|-|
 |[TrueFullstaq](https://www.truefullstaq.com)|[Policy](https://www.truefullstaq.com/nl/over-ons/responsible-disclosure)<br>[security.txt](https://www.true.nl/.well-known/security.txt)|-|-|
 |[TrueLime](https://www.truelime.nl)|[Policy](https://www.truelime.nl/kwetsbaarheid-melden/)|-|The Dutch digital agency takes reports at security@truelime.nl. It pays no rewards.|
@@ -614,6 +616,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Access42](https://access42.nl)|[security.txt](https://access42.nl/.well-known/security.txt)|The Dutch cyber security company gives security@access42.nl.<br>[Access42 website](https://access42.nl)|
 |[AEDcenter](https://aedcenter.nl)|[security.txt](https://aedcenter.nl/.well-known/security.txt)|The Dutch AED service and training company gives security@aedcenter.nl.<br>[AEDcenter website](https://aedcenter.nl)|
 |[Air Miles](https://www.airmiles.nl)|[security.txt](https://www.airmiles.nl/.well-known/security.txt)|The policy page named in security.txt did not render without JavaScript.|
+|[Ajax](https://www.ajax.nl)|[security.txt](https://www.ajax.nl/.well-known/security.txt)|The Amsterdam football club gives it-security@ajax.nl.<br>[Ajax website](https://www.ajax.nl/)|
 |[Akeroh](https://www.akeroh.nl/nl)|[security.txt](https://www.akeroh.nl/.well-known/security.txt)|The Dutch menu software company takes reports through its website.<br>[Akeroh website](https://www.akeroh.nl/nl)|
 |[All Automation Service](https://www.aashq.nl)|[security.txt](https://aashq.nl/.well-known/security.txt)|The IT company from Aalsmeer gives security@aashq.nl.<br>[All Automation Service website](https://www.aashq.nl/)|
 |[All4Running](https://all4running.nl)|[security.txt](https://all4running.nl/.well-known/security.txt)|The Dutch running shop of All4Sports gives security@all4running.nl.<br>[All4Running website](https://all4running.nl)|
@@ -803,6 +806,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Onderwijs Maak Je Samen](https://onderwijsmaakjesamen.nl)|[security.txt](https://onderwijsmaakjesamen.nl/.well-known/security.txt)|The Dutch education consultancy gives security@onderwijsmaakjesamen.nl.<br>[Onderwijs Maak Je Samen website](https://onderwijsmaakjesamen.nl)|
 |[ONE Risk Advisory](https://oneriskadvisory.nl)|[security.txt](https://oneriskadvisory.nl/.well-known/security.txt)|The Dutch risk management consultancy gives security@oneriskadvisory.nl.<br>[ONE Risk Advisory website](https://oneriskadvisory.nl)|
 |[OnView](https://www.onview.nl)|[security.txt](https://onview.nl/.well-known/security.txt)|The Dutch software company for financial guardians gives security@onview.nl.<br>[OnView website](https://www.onview.nl/)|
+|[OOM Verzekeringen](https://www.oomverzekeringen.nl)|[security.txt](https://www.oomverzekeringen.nl/.well-known/security.txt)|The Dutch insurer for expats and travel gives security@oomverzekeringen.nl.<br>[OOM Verzekeringen website](https://www.oomverzekeringen.nl/)|
 |[Oosterberg](https://www.oosterberg.nl)|[security.txt](https://oosterberg.nl/.well-known/security.txt)|The Dutch electrical wholesaler gives security@oosterberg.nl.<br>[Oosterberg website](https://www.oosterberg.nl)|
 |[OpenGemeenten](https://www.opengemeenten.nl)|[security.txt](https://www.opengemeenten.nl/.well-known/security.txt)|The Dutch maker of municipal websites gives security@opengemeenten.nl.<br>[OpenGemeenten website](https://www.opengemeenten.nl/)|
 |[OSSO](https://www.osso.nl)|[security.txt](https://download.osso.pub/.well-known/security.txt)|The Dutch cloud and hosting company gives security@osso.nl.<br>[OSSO website](https://www.osso.nl)|
@@ -866,6 +870,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Time-Team](https://time-team.nl/en/info)|[security.txt](https://time-team.nl/.well-known/security.txt)|The Dutch regatta timing company gives security@time-team.nl.<br>[Time-Team website](https://time-team.nl/en/info)|
 |[Totaalnet](https://www.totaalnet.nl)|[security.txt](https://totaalnet.nl/.well-known/security.txt)|The Dutch internet provider gives security@totaalnet.nl.<br>[Totaalnet website](https://www.totaalnet.nl/)|
 |[TotalParts](https://www.totalparts.nl)|[security.txt](https://totalparts.nl/security.txt)|The Dutch market for used car parts gives security@totalparts.nl.<br>[TotalParts website](https://www.totalparts.nl)|
+|[Tresoar](https://tresoar.nl)|[security.txt](https://tresoar.nl/.well-known/security.txt)|The Frisian history and literature centre in Leeuwarden gives security@tresoar.nl. The policy page its contact file names returns 404.<br>[Tresoar website](https://www.tresoar.nl)|
 |[Tribion](https://www.vpo.nl)|[security.txt](https://www.vpo.nl/.well-known/security.txt)|The Dutch private cloud company gives security@vpo.nl.<br>[Tribion website](https://www.vpo.nl/)|
 |[Triple](https://triple.nl)|[security.txt](https://triple.nl/.well-known/security.txt)|The contact file of the digital agency in Alkmaar gives security@triple.nl. The file expired on 2026-05-10.<br>[GLEIF LEI record](https://api.gleif.org/api/v1/lei-records/7245005AWQF0D9EN7S35)|
 |[Triple Audio](https://tripleaudio.nl/en)|[security.txt](https://tripleaudio.nl/.well-known/security.txt)|The Dutch broadcast engineering company gives security@tripleaudio.nl.<br>[Triple Audio website](https://tripleaudio.nl/en)|

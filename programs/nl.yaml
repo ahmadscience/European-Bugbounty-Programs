@@ -6802,13 +6802,12 @@
   url: https://tresoar.nl
   platform: none
   visibility: public
-  type: vdp
-  program_url: https://www.tresoar.nl/organisatie/kwetsbaarheid-melden
+  type: contact-only
   rewards: []
   security_txt: https://tresoar.nl/.well-known/security.txt
-  source: https://www.tresoar.nl/organisatie/kwetsbaarheid-melden
-  source_name: Tresoar policy
-  comment: The Frisian history and literature centre in Leeuwarden takes reports at security@tresoar.nl.
+  source: https://www.tresoar.nl
+  source_name: Tresoar website
+  comment: The Frisian history and literature centre in Leeuwarden gives security@tresoar.nl. The policy page its contact file names returns 404.
 
 - name: Vitrino
   url: https://vitrino.nl
@@ -9776,3 +9775,61 @@
   source: https://www.zaansmedischcentrum.nl/over-zmc/responsible-disclosure-verklaring/
   source_name: Zaans Medisch Centrum disclosure page
   comment: The hospital in Zaandam takes reports at communicatie@zmc.nl.
+
+- name: Panteia
+  url: https://panteia.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://panteia.nl/coordinated-vulnerability-disclosure-beleid/
+  rewards: []
+  security_txt: https://panteia.nl/.well-known/security.txt
+  source: https://panteia.nl/coordinated-vulnerability-disclosure-beleid/
+  source_name: Panteia policy
+  comment: The Dutch research agency takes reports at webteam@panteia.nl. The contact file expired in December 2023.
+
+- name: NFIR
+  url: https://www.nfir.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.nfir.nl/responsible-disclosure/
+  rewards: []
+  security_txt: https://www.nfir.nl/.well-known/security.txt
+  source: https://www.nfir.nl/responsible-disclosure/
+  source_name: NFIR disclosure page
+  comment: The Dutch cyber security company takes reports at security@nfir.nl.
+
+- name: Kliksafe
+  url: https://www.kliksafe.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.kliksafe.nl/coordinated-vulnerability-disclosure/
+  rewards: []
+  security_txt: https://kliksafe.nl/.well-known/security.txt
+  source: https://www.kliksafe.nl/coordinated-vulnerability-disclosure/
+  source_name: Kliksafe policy
+  comment: The Dutch internet provider with a content filter takes reports at disclosure@kliksafe.nl. The contact file expired in May 2026.
+
+- name: Ajax
+  url: https://www.ajax.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.ajax.nl/.well-known/security.txt
+  source: https://www.ajax.nl/
+  source_name: Ajax website
+  comment: The Amsterdam football club gives it-security@ajax.nl.
+
+- name: OOM Verzekeringen
+  url: https://www.oomverzekeringen.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.oomverzekeringen.nl/.well-known/security.txt
+  source: https://www.oomverzekeringen.nl/
+  source_name: OOM Verzekeringen website
+  comment: The Dutch insurer for expats and travel gives security@oomverzekeringen.nl.

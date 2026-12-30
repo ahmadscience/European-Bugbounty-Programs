@@ -7298,7 +7298,7 @@
   comment: The German data room company gives security@netfiles.de.
 
 - name: notebooksbilliger.de
-  url: https://notebooksbilliger.de
+  url: https://www.notebooksbilliger.de
   platform: none
   visibility: public
   type: contact-only
@@ -11130,3 +11130,158 @@
   source: https://www.whitespring.de/
   source_name: whitespring website
   comment: The German digitalisation consultancy for social services gives security@whitespring.de.
+
+- name: Accounting Scalable
+  url: https://accounting-scalable.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://accounting-scalable.de/en/report-a-vulnerability
+  rewards: []
+  source: https://accounting-scalable.de/en/report-a-vulnerability
+  source_name: Accounting Scalable disclosure page
+  comment: The German accounting software company takes reports at contact@accounting-scalable.de.
+
+- name: codewerk
+  url: https://www.codewerk.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.codewerk.de/schwachstelle-melden/
+  rewards: []
+  source: https://www.codewerk.de/schwachstelle-melden/
+  source_name: codewerk disclosure page
+  comment: The software company for railways and industry from Karlsruhe takes reports at security@codewerk.de.
+
+- name: dogado
+  url: https://www.dogado.de
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.dogado.de/support/support-services/sicherheitsmeldungen-bug-bounty/bug-bounty-sicherheitsluecken-melden
+  rewards: [money]
+  source: https://www.dogado.de/support/support-services/sicherheitsmeldungen-bug-bounty/bug-bounty-sicherheitsluecken-melden
+  source_name: dogado policy
+  comment: The German web hosting company takes reports at bugbounty@group.one. It pays cash rewards and decides the amount for each report.
+
+- name: doctronic
+  url: https://www.doctronic.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.doctronic.de/security/
+  rewards: []
+  source: https://www.doctronic.de/security/
+  source_name: doctronic disclosure page
+  comment: The German software company for academic publishers takes reports at security@doctronic.de.
+
+- name: Neue Gute Software
+  url: https://neue-gute-software.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://neue-gute-software.de/cvd/
+  rewards: []
+  source: https://neue-gute-software.de/cvd/
+  source_name: Neue Gute Software policy
+  comment: The WordPress agency from Eckernförde takes reports at security@neue-gute-software.de.
+
+- name: NOVENTI
+  url: https://www.my-yolo.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.my-yolo.de/sicherheit/
+  rewards: []
+  source: https://www.my-yolo.de/sicherheit/
+  source_name: NOVENTI disclosure page
+  comment: The myYOLO software for rehabilitation sport by the German pharmacy service company takes reports at security@my-yolo.de.
+
+- name: SKOPION
+  url: https://skopion.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://skopion.de/en/responsible-disclosure
+  rewards: []
+  source: https://skopion.de/en/responsible-disclosure
+  source_name: SKOPION policy
+  comment: The IT security company from Mönchengladbach takes reports at kontakt@skopion.de.
+
+- name: Skalvar Technologies
+  url: https://skalvar.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://skalvar.de/sicherheit
+  rewards: []
+  source: https://skalvar.de/sicherheit
+  source_name: Skalvar Technologies policy
+  comment: The German maker of a reporting service for vulnerabilities takes reports at info@skalvar.de.
+
+- name: Suchy MIPS
+  url: https://www.suchymips.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.suchymips.de/security__trashed/disclosure-policy/
+  rewards: []
+  source: https://www.suchymips.de/security__trashed/disclosure-policy/
+  source_name: Suchy MIPS policy
+  comment: The German maker of print server software takes reports at info@suchymips.de.
+
+- name: ZENNER
+  url: https://zenner.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://zenner.de/schwachstellenmeldung/
+  rewards: []
+  source: https://zenner.de/schwachstellenmeldung/
+  source_name: ZENNER disclosure page
+  comment: The German maker of water and heat meters takes reports through its website.
+
+- name: Wallstabe & Schneider
+  url: https://www.wallstabe-schneider.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.wallstabe-schneider.de/informationssicherheit/
+  rewards: []
+  source: https://www.wallstabe-schneider.de/informationssicherheit/
+  source_name: Wallstabe & Schneider disclosure page
+  comment: The German maker of seals takes reports at isms@wallstabe-schneider.de.
+
+- name: OC München
+  url: https://oc-muenchen.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://oc-muenchen.de/.well-known/security.txt
+  source: https://oc-muenchen.de
+  source_name: OC München website
+  comment: The orienteering club in Munich gives security@oc-muenchen.de.
+
+- name: "8Solutions"
+  url: https://8solutions.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://8solutions.de/.well-known/security.txt
+  source: https://8solutions.de
+  source_name: 8Solutions website
+  comment: The data centre and IT company from Regensburg gives security@8solutions.de.
+
+- name: TSVE 1890 Bielefeld
+  url: https://www.triathlon-bielefeld.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.triathlon-bielefeld.de/sicherheit
+  rewards: []
+  security_txt: https://www.triathlon-bielefeld.de/.well-known/security.txt
+  source: https://www.triathlon-bielefeld.de/sicherheit
+  source_name: TSVE 1890 Bielefeld disclosure page
+  comment: The Bielefeld sports club takes reports for its triathlon site at service@triathlon-bielefeld.de.
