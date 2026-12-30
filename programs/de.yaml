@@ -8964,3 +8964,289 @@
   source: https://www.isys.de/
   source_name: iSYS Software website
   comment: The German software company gives security@isys.de.
+
+- name: SWH Softwarehaus Heider
+  url: https://www.atlantis-schulsoftware.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.atlantis-schulsoftware.de/security
+  rewards: []
+  source: https://www.atlantis-schulsoftware.de/security
+  source_name: SWH Softwarehaus Heider policy
+  comment: The German maker of the school software ATLANTIS takes reports at security@swh-heider.de.
+
+- name: Adapt2Move
+  url: https://adapt2move.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://adapt2move.de/security
+  rewards: []
+  source: https://adapt2move.de/security
+  source_name: Adapt2Move disclosure page
+  comment: The German fleet and business travel software company takes reports at info@adapt2move.de.
+
+- name: Energie Vorpommern
+  url: https://energie-vorpommern.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.energie-vorpommern.de/schwachstelle-melden
+  rewards: []
+  security_txt: https://energie-vorpommern.de/.well-known/security.txt
+  source: https://www.energie-vorpommern.de/schwachstelle-melden
+  source_name: Energie Vorpommern policy
+  comment: The German gas and electricity supplier takes reports at security@energie-vorpommern.eu.
+
+- name: Financemate
+  url: https://financemate.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://financemate.de/security-disclosure-policy
+  rewards: []
+  security_txt: https://financemate.de/.well-known/security.txt
+  source: https://financemate.de/security-disclosure-policy
+  source_name: Financemate disclosure page
+  comment: The German property finance company takes reports at security@financemate.de. The contact file expired in October 2026.
+
+- name: KLXM Crossmedia
+  url: https://studio.klxm.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://studio.klxm.de/en/security
+  rewards: []
+  source: https://studio.klxm.de/en/security
+  source_name: KLXM Crossmedia disclosure page
+  comment: The German web agency takes reports at info@klxm.de.
+
+- name: ipc-core
+  url: https://ipc-core.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://ipc-core.de/sicherheit/
+  rewards: []
+  source: https://ipc-core.de/sicherheit/
+  source_name: ipc-core disclosure page
+  comment: The German maker of industrial computers takes reports at security@ipc-core.de.
+
+- name: secudor
+  url: https://www.secudor.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.secudor.de/security
+  rewards: []
+  source: https://www.secudor.de/security
+  source_name: secudor disclosure page
+  comment: The German security company takes reports at security@secudor.de.
+
+- name: sampas
+  url: https://www.sampas.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.sampas.de/en/service/report-a-security-vulnerability-cvd/
+  rewards: []
+  source: https://www.sampas.de/en/service/report-a-security-vulnerability-cvd/
+  source_name: sampas policy
+  comment: The German maker of robot and automation systems takes reports through its website.
+
+- name: Rootsektor
+  url: https://www.rootsektor.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.rootsektor.de/schwachstelle-melden/
+  rewards: []
+  source: https://www.rootsektor.de/schwachstelle-melden/
+  source_name: Rootsektor disclosure page
+  comment: The German IT security company takes reports at security@rootsektor.de.
+
+- name: WDoku
+  url: https://wdoku.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://wdoku.de/homepage/sicherheit
+  rewards: []
+  source: https://wdoku.de/homepage/sicherheit
+  source_name: WDoku disclosure page
+  comment: The German documentation software takes reports at security@wdoku.de.
+
+- name: Vista Nova
+  url: https://www.vistanova.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.vistanova.de/vulnerability-disclosure-policy/
+  rewards: []
+  source: https://www.vistanova.de/vulnerability-disclosure-policy/
+  source_name: Vista Nova policy
+  comment: The German PHP software company takes reports at info@vistanova.de.
+
+- name: Alarm IT Factory
+  url: https://alarm-it-factory.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://alarm-it-factory.de/.well-known/security-policy.txt
+  rewards: []
+  security_txt: https://alarm-it-factory.de/.well-known/security.txt
+  source: https://alarm-it-factory.de/.well-known/security-policy.txt
+  source_name: Alarm IT Factory policy
+  comment: The German alarm management software company takes reports at security@alarm-it-factory.de.
+
+- name: Frybad
+  url: https://frybad.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://frybad.de/sicherheit/
+  rewards: []
+  security_txt: https://frybad.de/.well-known/security.txt
+  source: https://frybad.de/sicherheit/
+  source_name: Frybad disclosure page
+  comment: The Kubernetes and platform consultancy from Munich takes reports at hello@frybad.com.
+
+- name: ASB Neustadt in Sachsen
+  url: https://asb-neustadt-sachsen.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.asb-neustadt-sachsen.de/security.php
+  rewards: []
+  security_txt: https://asb-neustadt-sachsen.de/.well-known/security.txt
+  source: https://www.asb-neustadt-sachsen.de/security.php
+  source_name: ASB Neustadt in Sachsen disclosure page
+  comment: The local branch of the Arbeiter-Samariter-Bund takes reports at security@asb-neustadt-sachsen.de.
+
+- name: octoja
+  url: https://octoja.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://octoja.de/sicherheit
+  rewards: []
+  security_txt: https://octoja.de/.well-known/security.txt
+  source: https://octoja.de/sicherheit
+  source_name: octoja disclosure page
+  comment: The German remote monitoring platform for IT teams takes reports at security@octoja.de.
+
+- name: HanseSecure
+  url: https://hansesecure.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://hansesecure.de/security.txt
+  source: https://hansesecure.de
+  source_name: HanseSecure website
+  comment: The German security testing company gives security@hansesecure.de.
+
+- name: Bitsea
+  url: https://bitsea.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://bitsea.de/.well-known/security.txt
+  source: https://bitsea.de
+  source_name: Bitsea website
+  comment: The German software quality company gives security@bitsea.de.
+
+- name: Wenske Cyber Solutions
+  url: https://wenske-cs.de/de/
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://wenske-cs.de/.well-known/security.txt
+  source: https://wenske-cs.de/de/
+  source_name: Wenske Cyber Solutions website
+  comment: The German cyber security company gives security@wenske-cs.de.
+
+- name: Startup Business Cockpit
+  url: https://startup-business-cockpit.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://startup-business-cockpit.de/security
+  rewards: []
+  security_txt: https://startup-business-cockpit.de/.well-known/security.txt
+  source: https://startup-business-cockpit.de/security
+  source_name: Startup Business Cockpit disclosure page
+  comment: The German startup software of OPC On Promise Cloud takes reports at security@cs.startup-business-cockpit.de.
+
+- name: RIGGTEK
+  url: https://riggtek.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://riggtek.de/company-information/security/
+  rewards: []
+  security_txt: https://riggtek.de/.well-known/security.txt
+  source: https://riggtek.de/company-information/security/
+  source_name: RIGGTEK policy
+  comment: The German maker of pharmaceutical testing instruments takes reports at it@riggtek.de.
+
+- name: phexnet
+  url: https://www.phexnet.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.phexnet.de/.well-known/security.txt
+  source: https://www.phexnet.de/
+  source_name: phexnet website
+  comment: The software and hosting company from Hamburg gives security@phexnet.de.
+
+- name: PRAEMON
+  url: https://praemon.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://praemon.de/.well-known/security.txt
+  source: https://praemon.de
+  source_name: PRAEMON website
+  comment: The German monitoring company gives security@praemon.de.
+
+- name: InPASS
+  url: https://www.cirs-health-care.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.cirs-health-care.de/cra-meldungen
+  rewards: []
+  security_txt: https://cirs-health-care.de/.well-known/security.txt
+  source: https://www.cirs-health-care.de/cra-meldungen
+  source_name: InPASS policy
+  comment: The German platform for critical incident reports in health care takes reports at security@inworks.de.
+
+- name: turbopress
+  url: https://turbopress.io
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://turbopress.io/sicherheit-melden/
+  rewards: []
+  security_txt: https://turbopress.de/.well-known/security.txt
+  source: https://turbopress.io/sicherheit-melden/
+  source_name: turbopress disclosure page
+  comment: The German WordPress hosting company takes reports at security@turbopress.io.
+
+- name: Vantarion
+  url: https://www.vantarion.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.vantarion.de/sicherheitsluecke-melden/
+  rewards: []
+  security_txt: https://www.vantarion.de/.well-known/security.txt
+  source: https://www.vantarion.de/sicherheitsluecke-melden/
+  source_name: Vantarion disclosure page
+  comment: The German compliance software company takes reports at security@vantarion.de.

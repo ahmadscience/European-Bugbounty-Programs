@@ -7444,3 +7444,242 @@
   source: https://www.tuxis.nl/en/policies
   source_name: Tuxis policy
   comment: The Dutch cloud company takes reports through its website.
+
+- name: Interactivated Solutions
+  url: https://www.interactivated.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.interactivated.nl/.well-known/security.txt
+  source: https://www.interactivated.nl/
+  source_name: Interactivated Solutions website
+  comment: The Dutch web development company gives security@interactivated.me.
+
+- name: Scanalyse
+  url: https://scanalyse.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://scanalyse.nl/.well-known/security.txt
+  source: https://scanalyse.nl
+  source_name: Scanalyse website
+  comment: The Dutch security testing company gives security@scanalyse.nl.
+
+- name: iLetsel
+  url: https://www.iletsel.nl/login/index.html
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.iletsel.nl/.well-known/security.txt
+  source: https://www.iletsel.nl/login/index.html
+  source_name: iLetsel website
+  comment: The Dutch injury claim system gives security-automated@iletsel.nl.
+
+- name: Kabelshop
+  url: https://www.kabelshop.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.kabelshop.nl/.well-known/security.txt
+  source: https://www.kabelshop.nl/
+  source_name: Kabelshop website
+  comment: The Dutch cable shop gives security@kabelshop.nl.
+
+- name: Gemeente Overbetuwe
+  url: https://www.overbetuwe.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.overbetuwe.nl/beveiliging-computersystemen-responsible-disclosure
+  rewards: []
+  security_txt: https://www.overbetuwe.nl/.well-known/security.txt
+  source: https://www.overbetuwe.nl/beveiliging-computersystemen-responsible-disclosure
+  source_name: Gemeente Overbetuwe policy
+  comment: The Dutch municipality takes reports through its website.
+
+- name: Gemeente Katwijk
+  url: https://www.katwijk.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.katwijk.nl/algemeen/over-de-site/responsible-disclosure
+  rewards: []
+  security_txt: https://www.katwijk.nl/.well-known/security.txt
+  source: https://www.katwijk.nl/algemeen/over-de-site/responsible-disclosure
+  source_name: Gemeente Katwijk policy
+  comment: The Dutch municipality takes reports through its website.
+
+- name: Gemeente Hollands Kroon
+  url: https://www.hollandskroon.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.hollandskroon.nl/.well-known/security.txt
+  source: https://www.hollandskroon.nl
+  source_name: Gemeente Hollands Kroon website
+  comment: The Dutch municipality gives security@hollandskroon.nl.
+
+- name: HCS
+  url: https://hcs.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://hcs.nl/responsible-disclosure/
+  rewards: []
+  security_txt: https://hcs.nl/.well-known/security.txt
+  source: https://hcs.nl/responsible-disclosure/
+  source_name: HCS disclosure page
+  comment: The Dutch IT and audiovisual company from Hengelo takes reports at soc@hcs.nl.
+
+- name: Gemeente Haaksbergen
+  url: https://www.haaksbergen.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.haaksbergen.nl/Home/Overig-footer/Responsible-disclosure-NL.html
+  rewards: []
+  security_txt: https://www.haaksbergen.nl/.well-known/security.txt
+  source: https://www.haaksbergen.nl/Home/Overig-footer/Responsible-disclosure-NL.html
+  source_name: Gemeente Haaksbergen disclosure page
+  comment: The Dutch municipality takes reports at informatiebeveiliging@haaksbergen.nl.
+
+- name: Primera
+  url: https://www.primera.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://primera.nl/.well-known/security.txt
+  source: https://www.primera.nl/
+  source_name: Primera website
+  comment: The Dutch chain of gift and tobacco shops gives security@primera.nl.
+
+- name: NWO
+  url: https://www.nwo.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.nwo.nl/responsible-disclosure
+  rewards: []
+  security_txt: https://www.nwo.nl/.well-known/security.txt
+  source: https://www.nwo.nl/responsible-disclosure
+  source_name: NWO disclosure page
+  comment: The Dutch Research Council takes reports at security@nwo.nl.
+
+- name: Mr-Orange
+  url: https://www.mr-orange.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.mr-orange.nl/security-policy/
+  rewards: []
+  security_txt: https://mr-orange.nl/.well-known/security.txt
+  source: https://www.mr-orange.nl/security-policy/
+  source_name: Mr-Orange disclosure page
+  comment: The Dutch web agency takes reports at info@mr-orange.nl.
+
+- name: ICT West-Brabant West
+  url: https://www.ictwbw.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ictwbw.nl/.well-known/security.txt
+  source: https://www.ictwbw.nl/
+  source_name: ICT West-Brabant West website
+  comment: The shared IT organisation of municipalities in West Brabant gives security@ictwbw.nl.
+
+- name: Time-Team
+  url: https://time-team.nl/en/info
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://time-team.nl/.well-known/security.txt
+  source: https://time-team.nl/en/info
+  source_name: Time-Team website
+  comment: The Dutch regatta timing company gives security@time-team.nl.
+
+- name: Sowiso
+  url: https://www.sowiso.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.sowiso.com/security.txt
+  source: https://www.sowiso.com/
+  source_name: Sowiso website
+  comment: The Dutch maths learning software company gives security@sowiso.com.
+
+- name: Sturdy Digital
+  url: https://sturdydigital.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://sturdydigital.nl/responsible-disclosure/
+  rewards: []
+  security_txt: https://sturdydigital.nl/.well-known/security.txt
+  source: https://sturdydigital.nl/responsible-disclosure/
+  source_name: Sturdy Digital disclosure page
+  comment: The Dutch WordPress company takes reports at security@getsturdy.nl.
+
+- name: Staatsbosbeheer
+  url: https://www.staatsbosbeheer.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.staatsbosbeheer.nl/.well-known/security.txt
+  source: https://www.staatsbosbeheer.nl/
+  source_name: Staatsbosbeheer website
+  comment: The Dutch state forestry organisation gives cyber.security@staatsbosbeheer.nl.
+
+- name: Tilaa
+  url: https://www.tilaa.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.tilaa.com/.well-known/security.txt
+  source: https://www.tilaa.com/
+  source_name: Tilaa website
+  comment: The Dutch cloud hosting company takes reports through its website. Its bug bounty policy page blocks automated checks.
+
+- name: Veiligheidsregio Midden- en West-Brabant
+  url: https://www.vrmwb.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://vrmwb.nl/.well-known/security.txt
+  source: https://www.vrmwb.nl/
+  source_name: Veiligheidsregio Midden- en West-Brabant website
+  comment: The Dutch safety region gives informatieveiligheid@vrmwb.nl.
+
+- name: Univé
+  url: https://www.unive.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.unive.nl/kwetsbaarheid-melden
+  rewards: []
+  security_txt: https://www.unive.nl/.well-known/security.txt
+  source: https://www.unive.nl/kwetsbaarheid-melden
+  source_name: Univé policy
+  comment: The Dutch insurance cooperative takes reports at security@unive.nl.
+
+- name: Innerheight Internet Diensten
+  url: https://underdark.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://underdark.nl/.well-known/security.txt
+  source: https://underdark.nl
+  source_name: Innerheight Internet Diensten website
+  comment: The Dutch internet services company gives security@underdark.nl.
