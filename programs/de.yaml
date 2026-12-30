@@ -9977,18 +9977,6 @@
   source_name: Lensing Media website
   comment: The German regional newspaper publisher gives security@lensingmedia.de.
 
-- name: NMMN
-  url: https://nmmn.com
-  platform: none
-  visibility: public
-  type: rdp
-  program_url: https://nmmn.com/vulnerability-reporting
-  rewards: []
-  security_txt: https://nmmn.com/.well-known/security.txt
-  source: https://nmmn.com/vulnerability-reporting
-  source_name: NMMN disclosure page
-  comment: The German hosting and data centre company takes reports at datenschutz@nmmn.com.
-
 - name: Jonas und der Wolf
   url: https://www.jonasundderwolf.de
   platform: none
@@ -10253,3 +10241,359 @@
   source: https://www.zunicode.de/
   source_name: Zunicode website
   comment: The German open source hosting company gives security@zunicode.de.
+
+- name: ANNA
+  url: https://frag-anna.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://frag-anna.de/.well-known/security.txt
+  source: https://frag-anna.de
+  source_name: ANNA website
+  comment: The German enquiry form service for surveyors gives sicherheit@frag-anna.de.
+
+- name: EACG
+  url: https://www.eacg.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.eacg.de/en/security-policy/
+  rewards: []
+  security_txt: https://www.eacg.de/.well-known/security.txt
+  source: https://www.eacg.de/en/security-policy/
+  source_name: EACG policy
+  comment: The German product security and digital consultancy takes reports at psirt@eacg.de.
+
+- name: Sartoris Consulting
+  url: https://www.dsb-datenschutz.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.dsb-datenschutz.de/security-policy/
+  rewards: []
+  security_txt: https://www.dsb-datenschutz.de/.well-known/security.txt
+  source: https://www.dsb-datenschutz.de/security-policy/
+  source_name: Sartoris Consulting policy
+  comment: The German compliance and data protection consultancy takes reports at impressum@dsb-datenschutz.de.
+
+- name: easyKonto
+  url: https://www.easykonto.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.easykonto.de/security-policy/
+  rewards: []
+  security_txt: https://www.easykonto.de/.well-known/security.txt
+  source: https://www.easykonto.de/security-policy/
+  source_name: easyKonto policy
+  comment: The German bank account checking service takes reports at security@easykonto.de.
+
+- name: HUNARI
+  url: https://hunari.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://hunari.de/.well-known/security.txt
+  source: https://hunari.de
+  source_name: HUNARI website
+  comment: The IT company from Düsseldorf gives security@hunari.de.
+
+- name: Camtek
+  url: https://www.camtek.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.camtek.de/sicherheit.html
+  rewards: []
+  security_txt: https://camtek.de/.well-known/security.txt
+  source: https://www.camtek.de/sicherheit.html
+  source_name: Camtek disclosure page
+  comment: The German maker of CAM software takes reports at security@camtek.de.
+
+- name: EDV-Labor IT-Services
+  url: https://www.edvlabor.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://edvlabor.de/.well-known/security.txt
+  source: https://www.edvlabor.de/
+  source_name: EDV-Labor IT-Services website
+  comment: The IT company from Münster gives informationssicherheit@edvlabor.de.
+
+- name: HDx Solutions
+  url: https://www.hdx-solutions.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.hdx-solutions.de/security/
+  rewards: []
+  security_txt: https://hdx-solutions.de/.well-known/security.txt
+  source: https://www.hdx-solutions.de/security/
+  source_name: HDx Solutions policy
+  comment: The German maker of ERP software for manufacturers takes reports at security@hdx-solutions.de.
+
+- name: IT-Dock
+  url: https://it-dock.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://it-dock.de/sicherheitsluecke-melden/
+  rewards: []
+  security_txt: https://it-dock.de/.well-known/security.txt
+  source: https://it-dock.de/sicherheitsluecke-melden/
+  source_name: IT-Dock disclosure page
+  comment: The German portal for IT buyers and IT service providers takes reports at security@it-dock.de.
+
+- name: Identeco
+  url: https://identeco.de/en/
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://identeco.de/.well-known/security.txt
+  source: https://identeco.de/en/
+  source_name: Identeco website
+  comment: The German company that protects accounts from identity theft gives security@identeco.de.
+
+- name: KORN Recycling
+  url: https://korn-recycling.de/korn-albstadt-engstingen-container.html
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://korn-recycling.de/.well-known/security.txt
+  source: https://korn-recycling.de/korn-albstadt-engstingen-container.html
+  source_name: KORN Recycling website
+  comment: The German recycling company gives it-security@service.korn-recycling.de.
+
+- name: IT-ZU
+  url: https://it-zu.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://it-zu.de/.well-known/security.txt
+  source: https://it-zu.de
+  source_name: IT-ZU website
+  comment: The IT company from Mainz and Frankfurt gives security@it-zu.de.
+
+- name: MOGWAI LABS
+  url: https://mogwailabs.de/en/
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://mogwailabs.de/.well-known/security.txt
+  source: https://mogwailabs.de/en/
+  source_name: MOGWAI LABS website
+  comment: The German security testing company gives security@mogwailabs.de.
+
+- name: Feuerwehr Mamming
+  url: https://www.feuerwehr-mamming.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.feuerwehr-mamming.de/sicherheitsrichtlinie
+  rewards: []
+  security_txt: https://www.feuerwehr-mamming.de/.well-known/security.txt
+  source: https://www.feuerwehr-mamming.de/sicherheitsrichtlinie
+  source_name: Feuerwehr Mamming disclosure page
+  comment: The volunteer fire brigade of Mamming takes reports at secur1ty@feuerwehr-mamming.de.
+
+- name: Hain Tiershop
+  url: https://www.hain-tiershop.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.hain-tiershop.de/.well-known/security.txt
+  source: https://www.hain-tiershop.de/
+  source_name: Hain Tiershop website
+  comment: The German pet supplies shop gives security@hain-tiershop.de.
+
+- name: Missing Gear Solutions
+  url: https://www.missinggearsolutions.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.missinggearsolutions.de/sicherheit
+  rewards: []
+  security_txt: https://www.missinggearsolutions.de/.well-known/security.txt
+  source: https://www.missinggearsolutions.de/sicherheit
+  source_name: Missing Gear Solutions policy
+  comment: The IT service company from Essen takes reports at support@missinggearsolutions.de.
+
+- name: mindbrain
+  url: https://www.mindbrain.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.mindbrain.de/.well-known/security.txt
+  source: https://www.mindbrain.de/
+  source_name: mindbrain website
+  comment: The IT company from the Dortmund area gives security@mindbrain.de.
+
+- name: OpenSprinklerShop
+  url: https://opensprinklershop.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://opensprinklershop.de/sicherheitshinweise/
+  rewards: []
+  security_txt: https://opensprinklershop.de/.well-known/security.txt
+  source: https://opensprinklershop.de/sicherheitshinweise/
+  source_name: OpenSprinklerShop policy
+  comment: The German shop for garden irrigation controllers takes reports at security@opensprinklershop.de.
+
+- name: OCTUM
+  url: https://www.octum.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.octum.de/.well-known/security.txt
+  source: https://www.octum.de/
+  source_name: OCTUM website
+  comment: The German maker of industrial image processing systems gives productcert@octum.de.
+
+- name: NeuroCheck
+  url: https://www.neurocheck.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.neurocheck.com/company/product-security/vdp/
+  rewards: []
+  security_txt: https://www.neurocheck.de/.well-known/security.txt
+  source: https://www.neurocheck.com/company/product-security/vdp/
+  source_name: NeuroCheck policy
+  comment: The German maker of image processing software takes reports at security@neurocheck.com.
+
+- name: Zeitcore
+  url: https://zeitcore.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://zeitcore.de/sicherheit
+  rewards: []
+  security_txt: https://zeitcore.de/.well-known/security.txt
+  source: https://zeitcore.de/sicherheit
+  source_name: Zeitcore disclosure page
+  comment: The German time tracking service by Reflyne takes reports at info@zeitcore.de.
+
+- name: Zierhut IT
+  url: https://zierhut-it.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://zierhut-it.de/.well-known/security.txt
+  source: https://zierhut-it.de
+  source_name: Zierhut IT website
+  comment: The German custom software company gives security@zierhut-it.de.
+
+- name: TELEDATA IT
+  url: https://teledata-it.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://teledata-it.de/.well-known/security.txt
+  source: https://teledata-it.de
+  source_name: TELEDATA IT website
+  comment: The German IT company for tax advisers gives security@teledata-it.de.
+
+- name: total10
+  url: https://t10.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://t10.de/.well-known/security.txt
+  source: https://t10.de
+  source_name: total10 website
+  comment: The German software company for online shops and pharma gives security@t10.de.
+
+- name: Smart Mechatronics
+  url: https://smartmechatronics.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://smartmechatronics.de/.well-known/security.txt
+  source: https://smartmechatronics.de
+  source_name: Smart Mechatronics website
+  comment: The German electronics and software developer gives security@smartmechatronics.de.
+
+- name: SafeKnot
+  url: https://safeknot.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://safeknot.de/sicherheitsluecke-melden/
+  rewards: []
+  security_txt: https://safeknot.de/.well-known/security.txt
+  source: https://safeknot.de/sicherheitsluecke-melden/
+  source_name: SafeKnot disclosure page
+  comment: The German maker of a child safety app takes reports at kontakt@safeknot.de.
+
+- name: proXcel
+  url: https://www.proxcel.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.proxcel.de/.well-known/security.txt
+  source: https://www.proxcel.de/
+  source_name: proXcel website
+  comment: The German security and digitalisation consultancy gives isb@proxcel.de.
+
+- name: RebeIT
+  url: https://www.rebeit.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.rebeit.de/.well-known/security.txt
+  source: https://www.rebeit.de/
+  source_name: RebeIT website
+  comment: The IT service company from Berlin gives security@rebeit.de.
+
+- name: UWFUN24
+  url: https://www.uwfun24.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.uwfun24.de/security
+  rewards: []
+  security_txt: https://www.uwfun24.de/.well-known/security.txt
+  source: https://www.uwfun24.de/security
+  source_name: UWFUN24 disclosure page
+  comment: The German diving equipment shop takes reports by email.
+
+- name: SoCom
+  url: https://www.socom.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.socom.de/security/
+  rewards: []
+  security_txt: https://socom.de/.well-known/security.txt
+  source: https://www.socom.de/security/
+  source_name: SoCom disclosure page
+  comment: The German maker of software for laundries takes reports at security@socom.de.
+
+- name: Digitalfabrik Tür an Tür
+  url: https://tuerantuer.de/digitalfabrik/
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://security.tuerantuer.org/policy.txt
+  rewards: []
+  security_txt: https://tuerantuer.org/.well-known/security.txt
+  source: https://security.tuerantuer.org/policy.txt
+  source_name: Digitalfabrik Tür an Tür disclosure page
+  comment: The nonprofit from Augsburg behind the Integreat app takes reports at security@tuerantuer.org.
