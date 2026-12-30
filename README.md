@@ -31,7 +31,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**5470 named entries** in 55 countries · 5305 active · 425 bug bounties · 2353 disclosure policies · 2527 contact only · Last updated 2026-12-30
+**5530 named entries** in 55 countries · 5365 active · 427 bug bounties · 2389 disclosure policies · 2549 contact only · Last updated 2026-12-30
 
 ## Countries
 
@@ -57,7 +57,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇫🇮 [Finland](countries/fi.md) | 10 | 58 | 78 | 146 |
 | 🇫🇷 [France](countries/fr.md) | 33 | 64 | 50 | 147 |
 | 🇬🇪 [Georgia](countries/ge.md) | - | 9 | 6 | 15 |
-| 🇩🇪 [Germany](countries/de.md) | 43 | 357 | 562 | 962 |
+| 🇩🇪 [Germany](countries/de.md) | 43 | 369 | 577 | 989 |
 | 🇬🇮 [Gibraltar](countries/gi.md) | - | 4 | 9 | 13 |
 | 🇬🇷 [Greece](countries/gr.md) | 1 | 12 | 11 | 24 |
 | 🇬🇬 [Guernsey](countries/gg.md) | - | 5 | 2 | 7 |
@@ -77,7 +77,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇲🇩 [Moldova](countries/md.md) | - | 9 | 19 | 28 |
 | 🇲🇨 [Monaco](countries/mc.md) | - | - | 2 | 2 |
 | 🇲🇪 [Montenegro](countries/me.md) | - | 1 | 7 | 8 |
-| 🇳🇱 [Netherlands](countries/nl.md) | 36 | 496 | 300 | 832 |
+| 🇳🇱 [Netherlands](countries/nl.md) | 38 | 519 | 308 | 865 |
 | 🇲🇰 [North Macedonia](countries/mk.md) | - | 3 | 13 | 16 |
 | 🇳🇴 [Norway](countries/no.md) | 20 | 81 | 85 | 186 |
 | 🇵🇱 [Poland](countries/pl.md) | 16 | 33 | 76 | 125 |
@@ -93,15 +93,15 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇨🇭 [Switzerland](countries/ch.md) | 39 | 139 | 164 | 342 |
 | 🇹🇷 [Türkiye](countries/tr.md) | 1 | 34 | 22 | 57 |
 | 🇺🇦 [Ukraine](countries/ua.md) | 5 | 9 | 33 | 47 |
-| 🇬🇧 [United Kingdom](countries/gb.md) | 52 | 230 | 143 | 425 |
+| 🇬🇧 [United Kingdom](countries/gb.md) | 52 | 231 | 142 | 425 |
 | 🇻🇦 Vatican City | - | - | - | - |
 | 🇪🇺 [European Union institutions](countries/eu.md) | - | 4 | - | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 4 | 14 |
-| **Total** | **425** | **2353** | **2527** | **5305** |
+| **Total** | **427** | **2389** | **2549** | **5365** |
 
 ## Public bug bounties with cash rewards
 
-370 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
+372 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -247,6 +247,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Excentia](https://www.excentia.es)|🇪🇸 [Spain](countries/es.md)|[Bugcrowd](https://bugcrowd.com/engagements/excentia)|<span title="Money">💰</span>|Atlassian Marketplace bug bounty covering its Jira apps.|
 |[Exness](https://www.exness.com)|🇨🇾 [Cyprus](countries/cy.md)|[HackerOne](https://hackerone.com/exness)|<span title="Money">💰</span>|The public HackerOne programme pays cash rewards.<br>Launched Mar 2022 · [Exness governance page](https://www.exness.org/governance)|
 |[Exoscale](https://www.exoscale.com)|🇨🇭 [Switzerland](countries/ch.md)|[Intigriti](https://www.intigriti.com/programs/exoscale/excoscalebugbounty/detail)<br>[security.txt](https://www.exoscale.com/.well-known/security.txt)|<span title="Money">💰</span>|Part of A1 Digital.|
+|[eXtreme Hosting](https://extremehosting.nl)|🇳🇱 [Netherlands](countries/nl.md)|[Policy](https://extremehosting.nl/en/security)<br>[security.txt](https://extremehosting.nl/.well-known/security.txt)|<span title="Money">💰</span>|The Dutch hosting company takes reports through its website. Researchers must register before testing. The company decides the reward by severity, impact and report quality.|
 |[FDJ United](https://www.fdjunited.com)|🇫🇷 [France](countries/fr.md)|[YesWeHack](https://yeswehack.com/programs/fdj-united-online-betting-gaming-bug-bounty-program)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|The public programme covers the Online Betting and Gaming business, the former Kindred Group, including Unibet, Maria Casino, Vlad Cazino and 32Red. The legal notice gives Française des Jeux in Boulogne-Billancourt.<br>[FDJ United legal notice](https://www.fdjunited.com/legal-notice/)|
 |[fidentity](https://fidentity.ch)|🇨🇭 [Switzerland](countries/ch.md)|[Policy](https://app.gobugfree.com/public/engagements/fidentity-org/fidentity)<br>[security.txt](https://www.fidentity.ch/.well-known/security.txt)|<span title="Money">💰</span>|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[finanzen.net](https://www.finanzen.net)|🇩🇪 [Germany](countries/de.md)|[Policy](https://www.finanzen.net/.well-known/bugbounty.txt)<br>[security.txt](https://www.finanzen.net/.well-known/security.txt)|<span title="Money">💰</span>|The finance portal pays EUR 25 to 1,200, at its own discretion. The scope includes finanzen.net, finanzen.at and the mobile app.<br>[finanzen.net imprint](https://www.finanzen.net/impressum)|
@@ -469,6 +470,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Xopero Software](https://xopero.com)|🇵🇱 [Poland](countries/pl.md)|[Bugcrowd](https://bugcrowd.com/engagements/xopero-software-marketplace)|<span title="Money">💰</span>|Atlassian Marketplace apps.|
 |[Xplora Technologies](https://xplora.no)|🇳🇴 [Norway](countries/no.md)|[Policy](https://static.myxplora.com/vdp/)|<span title="Money">💰</span>|Xplora reviews each report and may award a bounty in euros.|
 |[Yandex](https://yandex.com)|🇷🇺 [Russia](countries/ru.md)|[Policy](https://yandex.com/bugbounty/)|<span title="Money">💰</span>|-|
+|[Yellenge](https://www.yellenge.nl)|🇳🇱 [Netherlands](countries/nl.md)|[Policy](https://www.yellenge.nl/en/responsible-disclosure-policy-english/)<br>[security.txt](https://yellenge.nl/.well-known/security.txt)|<span title="Money">💰</span>|The Dutch event platform takes reports through its website. Its operator Owello runs a bug bounty scheme and decides the amount itself.|
 |[YesWeHack](https://www.yeswehack.com)|🇫🇷 [France](countries/fr.md)|[YesWeHack](https://yeswehack.com/programs/yes-we-hack)<br>[security.txt](https://yeswehack.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|-|
 |[YooMoney](https://yoomoney.ru)|🇷🇺 [Russia](countries/ru.md)|[Standoff 365](https://bugbounty.standoff365.com/en-US/programs/yoomoney)|<span title="Money">💰</span>|The public programme pays up to RUB 400,000. The legal details page identifies OOO NKO YooMoney at Sadovnicheskaya 82 in Moscow.<br>[YooMoney legal details](https://yoomoney.ru/document/rekviziti-ooo-nko-yoomoney?lang=ru)|
 |[Yoti](https://www.yoti.com)|🇬🇧 [United Kingdom](countries/gb.md)|[HackerOne](https://hackerone.com/yoti)|<span title="Money">💰</span>|-|

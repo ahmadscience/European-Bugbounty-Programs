@@ -4646,11 +4646,12 @@
   url: https://scot.nhs.uk
   platform: none
   visibility: public
-  type: contact-only
+  type: vdp
+  program_url: https://www.scot.nhs.uk/vulnerability-disclosure-policy/
   rewards: []
   security_txt: https://scot.nhs.uk/.well-known/security.txt
-  source: https://scot.nhs.uk/.well-known/security.txt
-  source_name: NHS Scotland contact file
+  source: https://www.scot.nhs.uk/vulnerability-disclosure-policy/
+  source_name: NHS Scotland policy
   comment: The public health service of Scotland takes reports through its website. Its contact file names a HackerOne form.
 
 - name: West Suffolk Council

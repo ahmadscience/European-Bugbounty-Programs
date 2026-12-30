@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in the United Kingdom: 52 bug bounties, 230 disclosure policies and 143 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in the United Kingdom: 52 bug bounties, 231 disclosure policies and 142 security contacts, each with a link to its source.
 
 **433 named entries** · 425 active · 5 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (49) · [Private bug bounties](#private-bug-bounties) (6) · [Disclosure policies](#disclosure-policies) (235) · [Contact only](#contact-only) (143) · [Hall of Fame](#hall-of-fame) (30)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (49) · [Private bug bounties](#private-bug-bounties) (6) · [Disclosure policies](#disclosure-policies) (236) · [Contact only](#contact-only) (142) · [Hall of Fame](#hall-of-fame) (30)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -226,6 +226,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[New Forest National Park Authority](https://www.newforestnpa.gov.uk)|[Policy](https://www.newforestnpa.gov.uk/vulnerability-disclosure-policy/)<br>[security.txt](https://www.newforestnpa.gov.uk/.well-known/security.txt)|-|The national park authority in Hampshire takes reports through its website.|
 |[News Corp](https://newscorp.com) - [News UK](https://www.news.co.uk)|[Policy](https://www.news.co.uk/vulnerability-disclosure/)|-|-|
 |[NHS Business Services Authority](https://www.nhsbsa.nhs.uk)|[HackerOne](https://www.nhsbsa.nhs.uk/our-policies/policies-and-procedures/security-vulnerability-disclosure-policy)|-|The security.txt expired in November 2026; the policy page is current.|
+|[NHS Scotland](https://scot.nhs.uk)|[Policy](https://www.scot.nhs.uk/vulnerability-disclosure-policy/)<br>[security.txt](https://scot.nhs.uk/.well-known/security.txt)|-|The public health service of Scotland takes reports through its website. Its contact file names a HackerOne form.|
 |[Nominet](https://www.nominet.uk)|[HackerOne](https://hackerone.com/nominet)|-|-|
 |[OakNorth Bank](https://oaknorth.co.uk)|[HackerOne](https://hackerone.com/oaknorth_bank)|-|-|
 |[Octopus Energy Group](https://octopusenergy.group)|[HackerOne](https://hackerone.com/octopus-energy)<br>[security.txt](https://octopusenergy.group/.well-known/security.txt)|-|-|
@@ -412,7 +413,6 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[New Reg](https://www.newreg.co.uk)|[security.txt](https://www.newreg.co.uk/.well-known/security.txt)|The UK number plate seller gives security@newreg.co.uk.<br>[New Reg website](https://www.newreg.co.uk)|
 |[Nexus Point](https://nexuspoint.co.uk)|[security.txt](https://nexuspoint.co.uk/.well-known/security.txt)|The UK software company for car dealers gives security@nexuspoint.co.uk.<br>[Nexus Point website](https://nexuspoint.co.uk)|
 |[NHS England](https://www.england.nhs.uk)|[security.txt](https://www.nhs.uk/.well-known/security.txt)|The nhs.uk security.txt points to a HackerOne submission form.|
-|[NHS Scotland](https://scot.nhs.uk)|[security.txt](https://scot.nhs.uk/.well-known/security.txt)|The public health service of Scotland takes reports through its website. Its contact file names a HackerOne form.|
 |[Nikkei](https://www.nikkei.co.jp) - [Financial Times](https://www.ft.com)|[security.txt](https://www.ft.com/.well-known/security.txt)|The security.txt also links a vulnerability report page that blocks automated access.|
 |[Patient info](https://patient-info.co.uk)|[security.txt](https://patient-info.co.uk/.well-known/security.txt)|The UK site for medicine leaflets gives security@patient-info.co.uk.<br>[Patient info website](https://patient-info.co.uk)|
 |[Philip Cullen Limited](https://philipcullen.co.uk)|[security.txt](https://philipcullen.co.uk/.well-known/security.txt)|The UK data and software consultancy for colleges gives security@philipcullen.co.uk.<br>[Philip Cullen Limited website](https://philipcullen.co.uk)|
