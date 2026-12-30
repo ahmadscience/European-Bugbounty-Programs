@@ -11492,3 +11492,218 @@
   source: https://www.wedoit-group.de/
   source_name: WeDoIT website
   comment: The IT security company from Munich gives security@wedoit-group.de.
+
+- name: Bayerische Waagenbau Werkstätte
+  url: https://bayernwaage.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://bayernwaage.de/.well-known/security.txt
+  source: https://bayernwaage.de
+  source_name: Bayerische Waagenbau Werkstätte website
+  comment: The Bavarian maker of industrial scales gives security@bayernwaage.de.
+
+- name: anexio
+  url: https://anexio.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://anexio.de/security
+  rewards: []
+  security_txt: https://anexio.de/.well-known/security.txt
+  source: https://anexio.de/security
+  source_name: anexio disclosure page
+  comment: The German maintenance software for water and energy plants takes reports at security@anexio.de.
+
+- name: CertMap
+  url: https://certmap.de/de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://certmap.de/.well-known/security.txt
+  source: https://certmap.de/de
+  source_name: CertMap website
+  comment: The German comparison site for IT certifications gives security@certmap.de.
+
+- name: FORMALITY
+  url: https://www.formality.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://formality.de/.well-known/security.txt
+  source: https://www.formality.de/
+  source_name: FORMALITY website
+  comment: The German web hosting company gives security@formality.de.
+
+- name: eXirius
+  url: https://www.exirius.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://exirius.de/.well-known/security.txt
+  source: https://www.exirius.de/
+  source_name: eXirius website
+  comment: The German IT service company for critical infrastructure gives security.txt@exirius.de.
+
+- name: HEPTACOM
+  url: https://www.heptacom.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.heptacom.de/.well-known/security.txt
+  source: https://www.heptacom.de/
+  source_name: HEPTACOM website
+  comment: The Shopware agency from Bremen gives security@heptacom.de.
+
+- name: DUALIS
+  url: https://www.dualis-it.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.dualis-it.de/en/cybersecurity/
+  rewards: []
+  security_txt: https://dualis-it.de/.well-known/security.txt
+  source: https://www.dualis-it.de/en/cybersecurity/
+  source_name: DUALIS disclosure page
+  comment: The German maker of production planning and factory simulation software takes reports at psirt@dualis-it.de.
+
+- name: SecTepe
+  url: https://sectepe.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://sectepe.de/.well-known/security.txt
+  source: https://sectepe.de
+  source_name: SecTepe website
+  comment: The German IT security consultancy gives security@sectepe.de.
+
+- name: SEKurity
+  url: https://www.sekurity.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.sekurity.de/.well-known/security.txt
+  source: https://www.sekurity.de/
+  source_name: SEKurity website
+  comment: The German penetration testing company gives security@sekurity.gmbh.
+
+- name: KKMU Solutions
+  url: https://www.securygo.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.securygo.de/.well-known/security.txt
+  source: https://www.securygo.de/
+  source_name: KKMU Solutions website
+  comment: The German maker of the security training service SECURYGO gives security@securygo.de.
+
+- name: SportsPirates
+  url: https://sportspirates.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://sportspirates.de/sicherheit/
+  rewards: []
+  security_txt: https://sportspirates.de/.well-known/security.txt
+  source: https://sportspirates.de/sicherheit/
+  source_name: SportsPirates disclosure page
+  comment: The Munich maker of AI tools for sports clubs takes reports at security@sportspirates.de.
+
+- name: SCHRAML
+  url: https://www.schraml.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.schraml.de/wp-content/uploads/2026/09/20260929_v2_Richtlinie-zur-koordinierten-Offenlegung-von-Schwachstellen-CVD-Policy_SCHRAML.pdf
+  rewards: []
+  security_txt: https://schraml.de/.well-known/security.txt
+  source: https://www.schraml.de/wp-content/uploads/2026/09/20260929_v2_Richtlinie-zur-koordinierten-Offenlegung-von-Schwachstellen-CVD-Policy_SCHRAML.pdf
+  source_name: SCHRAML policy
+  comment: The German maker of process control systems for water plants takes reports at psirt@schraml.de.
+
+- name: Servicestelle Jugendberufsagenturen
+  url: https://www.servicestelle-jba.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://servicestelle-jba.de/.well-known/security.txt
+  source: https://www.servicestelle-jba.de/
+  source_name: Servicestelle Jugendberufsagenturen website
+  comment: The German federal service centre for youth employment agencies gives security@servicestelle-jba.de.
+
+- name: SOFI AI
+  url: https://sofi-ai.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://sofi-ai.de/.well-known/security.txt
+  source: https://sofi-ai.de
+  source_name: SOFI AI website
+  comment: The German AI workspace for tax firms and companies gives help@sofi-ai.de.
+
+- name: RA Consulting
+  url: https://www.rac.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.rac.de/unternehmen/rechtliches/security-center/
+  rewards: []
+  security_txt: https://rac.de/.well-known/security.txt
+  source: https://www.rac.de/unternehmen/rechtliches/security-center/
+  source_name: RA Consulting disclosure page
+  comment: The German maker of vehicle diagnostics software takes reports at psirt@rac.de.
+
+- name: KUMAVISION
+  url: https://kumavision.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://kumavision.com/.well-known/security.txt
+  source: https://kumavision.com/
+  source_name: KUMAVISION website
+  comment: The German ERP software company gives informationssicherheit@kumavision.com.
+
+- name: TSMONDO
+  url: https://tsmondo.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://tsmondo.de/.well-known/security.txt
+  source: https://tsmondo.de
+  source_name: TSMONDO website
+  comment: The IT security consultancy from Münster gives security@tsmondo.de.
+
+- name: veronto
+  url: https://veronto.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://veronto.de/compliance
+  rewards: []
+  security_txt: https://veronto.de/.well-known/security.txt
+  source: https://veronto.de/compliance
+  source_name: veronto disclosure page
+  comment: The German software company for sensitive data takes reports at security@veronto.de.
+
+- name: TM Services
+  url: https://thai-massage.de/de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://thai-massage.de/.well-known/security.txt
+  source: https://thai-massage.de/de
+  source_name: TM Services website
+  comment: The German booking system for Thai massage studios gives security@thai-massage.de.
