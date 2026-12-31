@@ -2541,3 +2541,299 @@
   source: https://www.cert-ist.fr/public/en/declarerVulnerabilite
   source_name: Cert-IST vulnerability report form
   comment: The incident response team for French industry and services takes reports of software flaws through a form.
+
+- name: MEDERI CONSULTING
+  url: https://mederi-consulting.fr
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://mederi-consulting.fr/security-policy.html
+  rewards: []
+  security_txt: https://mederi-consulting.fr/.well-known/security.txt
+  source: https://mederi-consulting.fr/security-policy.html
+  source_name: MEDERI CONSULTING policy
+  comment: The cyber security company from Creil takes reports at security@mederi-consulting.fr.
+
+- name: Mines Saint-Étienne
+  url: https://emse.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://emse.fr/.well-known/security.txt
+  source: https://www.emse.fr
+  source_name: Mines Saint-Étienne website
+  comment: The French engineering school gives rssi@emse.fr.
+
+- name: Afsol
+  url: https://www.afsol.fr
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.afsol.fr/security/
+  rewards: []
+  security_txt: https://afsol.fr/.well-known/security.txt
+  source: https://www.afsol.fr/security/
+  source_name: Afsol policy
+  comment: The French payment software company takes reports at security@afsol.fr.
+
+- name: Yoopies
+  url: https://yoopies.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://yoopies.fr/.well-known/security.txt
+  source: https://yoopies.fr
+  source_name: Yoopies website
+  comment: The French childcare and home services platform gives security-report@yoopies.com.
+
+- name: FACIL'iti
+  url: https://www.facil-iti.com/fr/index.html
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.facil-iti.com/en/legal/responsible-vulnerability-disclosure-policy.html
+  rewards: []
+  security_txt: https://www.facil-iti.fr/.well-known/security.txt
+  source: https://www.facil-iti.com/en/legal/responsible-vulnerability-disclosure-policy.html
+  source_name: FACIL'iti policy
+  comment: The French web accessibility company takes reports at security@facil-iti.com.
+
+- name: RésoSports
+  url: https://resosports.fr
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://resosports.fr/securite
+  rewards: []
+  security_txt: https://resosports.fr/.well-known/security.txt
+  source: https://resosports.fr/securite
+  source_name: RésoSports disclosure page
+  comment: The French sports prediction game takes reports at contact@resosports.fr.
+
+- name: Eur'Net
+  url: https://eurenet.fr
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://eurenet.fr/signalement-de-failles-de-securite/
+  rewards: []
+  security_txt: https://eurenet.fr/security.txt
+  source: https://eurenet.fr/signalement-de-failles-de-securite/
+  source_name: Eur'Net disclosure page
+  comment: The French cyber security and IT company takes reports at security@eurenet.com.
+
+- name: Atral
+  url: https://logisty.fr/fr
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://logisty.fr/fr/page/politique-de-divulgation-coordonnee-des-vulnerabilites
+  rewards: []
+  source: https://logisty.fr/fr/page/politique-de-divulgation-coordonnee-des-vulnerabilites
+  source_name: Logisty coordinated disclosure policy
+  comment: The French alarm maker behind Logisty takes reports at security@atraltech.com.
+
+- name: Crouzet
+  url: https://www.crouzet.fr
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.crouzet.fr/portail-de-support-cybersecurite/
+  rewards: []
+  source: https://www.crouzet.fr/portail-de-support-cybersecurite/
+  source_name: Crouzet cyber security portal
+  comment: The French maker of controls and switches takes reports on its products through a form.
+
+- name: Symétrie
+  url: https://symetrie.fr
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://symetrie.fr/coordinated-vulnerability-disclosure-policy/
+  rewards: []
+  source: https://symetrie.fr/coordinated-vulnerability-disclosure-policy/
+  source_name: Symétrie disclosure policy
+  comment: The French hexapod and motion system maker takes reports at security@symetrie.fr.
+
+- name: RDMC
+  url: https://www.rdmc.fr
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.rdmc.fr/en/trust-center/disclosure
+  rewards: []
+  source: https://www.rdmc.fr/en/trust-center/disclosure
+  source_name: RDMC vulnerability disclosure
+  comment: The IT and hosting company from Cergy takes reports at security@rdmc.fr. It pays no reward.
+
+- name: Miraca
+  url: https://miraca.fr
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://docs.miraca.fr/signaler-une-vulnerabilite/
+  rewards: []
+  security_txt: https://miraca.fr/.well-known/security.txt
+  source: https://docs.miraca.fr/signaler-une-vulnerabilite/
+  source_name: Miraca disclosure page
+  comment: The French AI assistant for teams takes reports at security@miraca.fr.
+
+- name: Librasoft
+  url: https://rhcomptalink.fr
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://rhcomptalink.fr/securite
+  rewards: []
+  source: https://rhcomptalink.fr/securite
+  source_name: RHCL security policy
+  comment: The French software company behind the RHCL payroll and accounting link takes reports at security@librasoft.fr.
+
+- name: Well'd
+  url: https://www.welld.fr
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.welld.fr/politique-de-divulgation-responsable/
+  rewards: []
+  source: https://www.welld.fr/politique-de-divulgation-responsable/
+  source_name: Well'd responsible disclosure policy
+  comment: The French engineering and cyber security company takes reports at contact@welld.fr.
+
+- name: LordHosting
+  url: https://lordhosting.fr
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://lordhosting.fr/securite
+  rewards: []
+  security_txt: https://lordhosting.fr/.well-known/security.txt
+  source: https://lordhosting.fr/securite
+  source_name: LordHosting security page
+  comment: The French server and game hosting company takes reports at security@lordhosting.fr.
+
+- name: Myreklam
+  url: https://www.myreklam.fr
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.myreklam.fr/securite
+  rewards: []
+  source: https://www.myreklam.fr/securite
+  source_name: Myreklam security page
+  comment: The French deals and referral community takes reports through its contact form.
+
+- name: Wavatec
+  url: https://www.wavatec.fr
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.wavatec.fr/securite
+  rewards: []
+  source: https://www.wavatec.fr/securite
+  source_name: Wavatec security policy
+  comment: The French supply chain software company takes reports at contact@wavatec.fr.
+
+- name: Cerema
+  url: https://mission-adaptation.fr
+  unit: Recommandations collaboratives
+  unit_url: https://mission-adaptation.fr
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://mission-adaptation.fr/securite
+  rewards: []
+  source: https://mission-adaptation.fr/securite
+  source_name: Mission Adaptation security page
+  comment: The French public agency for climate and land planning takes reports at recommandations-collaboratives@beta.gouv.fr.
+
+- name: Châteauneuf-Grasse
+  url: https://ville-chateauneuf.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ville-chateauneuf.fr/.well-known/security.txt
+  source: https://ville-chateauneuf.fr
+  source_name: Châteauneuf-Grasse website
+  comment: The town near Grasse gives security@ville-chateauneuf.fr.
+
+- name: own2pwn
+  url: https://own2pwn.fr
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://own2pwn.fr/legal/divulgation-vulnerabilites
+  rewards: []
+  security_txt: https://own2pwn.fr/.well-known/security.txt
+  source: https://own2pwn.fr/legal/divulgation-vulnerabilites
+  source_name: own2pwn policy
+  comment: The French security testing company takes reports at security@own2pwn.fr.
+
+- name: Ouest-France
+  url: https://ouest-france.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.ouest-france.fr/.well-known/security.txt
+  source: https://www.ouest-france.fr/.well-known/security.txt
+  source_name: Ouest-France contact file
+  comment: The French regional newspaper gives prevention.risquescyber@sipa.ouest-france.fr.
+
+- name: macompta.fr
+  url: https://www.macompta.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.macompta.fr/.well-known/security.txt
+  source: https://www.macompta.fr/
+  source_name: macompta.fr website
+  comment: The French online accounting software gives rssi@macompta.fr.
+
+- name: Mauboussin
+  url: https://www.mauboussin.fr/fr/
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.mauboussin.fr/.well-known/security.txt
+  source: https://www.mauboussin.fr/fr/
+  source_name: Mauboussin website
+  comment: The French jeweller gives rssi@mauboussin.com.
+
+- name: ANCT
+  url: https://anct.gouv.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://anct.gouv.fr/.well-known/security.txt
+  source: https://anct.gouv.fr/
+  source_name: ANCT website
+  comment: The French agency for local and regional authorities gives security@incubateur.anct.gouv.fr.
+
+- name: BRGM
+  url: https://www.brgm.fr/fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.brgm.fr/.well-known/security.txt
+  source: https://www.brgm.fr/fr
+  source_name: BRGM website
+  comment: The French geological survey gives incident-ssi@brgm.fr.
+
+- name: Octopuce
+  url: https://www.octopuce.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.octopuce.fr/.well-known/security.txt
+  source: https://www.octopuce.fr/
+  source_name: Octopuce website
+  comment: The French hosting company gives rssi@octopuce.fr.

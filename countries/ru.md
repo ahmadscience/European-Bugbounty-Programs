@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Russia: 125 bug bounties, 8 disclosure policies and 17 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Russia: 125 bug bounties, 9 disclosure policies and 21 security contacts, each with a link to its source.
 
-**150 named entries** · 150 active · 0 uncertain · 0 paused
+**155 named entries** · 155 active · 0 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (125) · [Disclosure policies](#disclosure-policies) (8) · [Contact only](#contact-only) (17) · [Hall of Fame](#hall-of-fame) (2)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (125) · [Disclosure policies](#disclosure-policies) (9) · [Contact only](#contact-only) (21) · [Hall of Fame](#hall-of-fame) (2)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -154,6 +154,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[D-Extra](https://d-extra.ru)|[Policy](https://d-extra.ru/security/)<br>[security.txt](https://d-extra.ru/.well-known/security.txt)|-|The clinic software company from Novosibirsk takes reports at post@d-extra.ru.|
 |[Domodedovo Airport](https://dme.ru)|[Policy](https://dme.ru/security/disclosure-policy/)<br>[security.txt](https://dme.ru/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The policy gives security@dme.ru and optional public recognition by agreement. The group page places OOO Domodedovo International Airport in Moscow Oblast.<br>[Domodedovo group information](https://business.dme.ru/company/group/daf)|
 |[Immortal Regiment](https://polkrf.ru) - Moy Polk|[BugBounty.ru](https://bugbounty.ru/app/programs/moi-polk)|-|The Russian site of the memorial movement. The program does not pay rewards.|
+|[Intelbit](https://intelbit.ru)|[Policy](https://intelbit.ru/company/trust/)<br>[security.txt](https://intelbit.ru/.well-known/security.txt)|-|The Russian software development company takes reports at security@intelbit.ru.|
 |[RuDesktop](https://rudesktop.ru)|[Policy](https://rudesktop.ru/security/disclosure)<br>[security.txt](https://rudesktop.ru/.well-known/security.txt)|-|The policy gives security@rudesktop.ru, and the contacts place the company in Moscow.<br>[RuDesktop contacts](https://rudesktop.ru/contacts/)|
 |[TeamHero](https://teamhero.ru)|[Policy](https://teamhero.ru/vulnerability-disclosure-policy)<br>[security.txt](https://teamhero.ru/.well-known/security.txt)|-|The policy gives security@teamhero.ru and states that no paid bug bounty is run. The offer places OOO AI Labs in Moscow.<br>[TeamHero offer and operator](https://teamhero.ru/offer)|
 |[Trialix](https://trialix.ru)|[Policy](https://trialix.ru/security)<br>[security.txt](https://trialix.ru/.well-known/security.txt)|-|The Russian business automation platform takes reports at support@trialix.ru.|
@@ -165,13 +166,17 @@ Only a reporting channel is documented, such as a `security.txt`.
 
 |Organization|Reporting|Notes and source|
 |---|---|---|
+|[Baltika](https://baltika.ru)|[security.txt](https://www.baltika.ru/.well-known/security.txt)|The Russian brewery gives itsecurity@baltika.com.|
 |[Beeline](https://www.beeline.ru)|[security.txt](https://beeline.ru/.well-known/security.txt)|The Russian mobile operator gives securitytxt@beeline.ru.<br>[Beeline website](https://moskva.beeline.ru/customers/products/)|
 |[Chatium](https://chatium.ru)|[security.txt](https://chatium.ru/.well-known/security.txt)|The Russian app and workspace platform gives security@chatium.ru.<br>[Chatium website](https://chatium.ru)|
 |[City of Moscow](https://www.mos.ru)|[security.txt](https://www.mos.ru/.well-known/security.txt)|The Moscow city government gives infosec@mos.ru.<br>[Moscow city website](https://www.mos.ru)|
 |[Doctor Web](https://www.drweb.ru)|[security.txt](https://www.drweb.ru/.well-known/security.txt)|The Russian antivirus company takes reports through a security form on its support site.<br>[Doctor Web security form](https://support.drweb.ru/new/security/)|
+|[DVHAB](https://www.dvhab.ru)|[security.txt](https://www.dvhab.ru/.well-known/security.txt)|The city portal of Khabarovsk gives security@dvhab.ru.<br>[DVHAB website](https://www.dvhab.ru/)|
 |[Easyhoster](https://easyhoster.ru)|[security.txt](https://easyhoster.ru/.well-known/security.txt)|The Russian web hosting company gives security@easyhoster.ru.<br>[Easyhoster website](https://easyhoster.ru)|
+|[Gde moi deti](https://gdemoideti.ru)|[security.txt](https://gdemoideti.ru/.well-known/security.txt)|The Russian family location app gives security@gdemoideti.ru.<br>[Gde moi deti website](https://gdemoideti.ru)|
 |[Infolog24](https://www.infolog24.ru)|[security.txt](https://www.infolog24.ru/.well-known/security.txt)|The Russian service for truck permits and transport documents gives security@infolog24.ru.<br>[Infolog24 website](https://www.infolog24.ru/)|
 |[Ingosstrakh](https://www.ingos.ru)|[security.txt](https://www.ingos.ru/.well-known/security.txt)|The Russian insurance company gives security@ingos.ru.<br>[Ingosstrakh website](https://www.ingos.ru)|
+|[ITSpeaker](https://itspeaker.ru)|[security.txt](https://itspeaker.ru/.well-known/security.txt)|The Russian IT news site gives bug-bounty@itspeaker.ru.<br>[ITSpeaker website](https://itspeaker.ru)|
 |[Krassystem](https://krassystem-service.ru)|[security.txt](https://krassystem-service.ru/.well-known/security.txt)|The IT service company from Krasnogorsk gives security@krassystem-service.ru.<br>[Krassystem website](https://krassystem-service.ru)|
 |[MTS Bank](https://mtsdengi.ru)|[security.txt](https://mtsdengi.ru/security.txt)|The Russian bank gives security-bug@mtsbank.ru on its MTS Money website.<br>[MTS Money website](https://mtsdengi.ru)|
 |[NewsVL.ru](https://www.newsvl.ru)|[security.txt](https://www.newsvl.ru/.well-known/security.txt)|The news site from Vladivostok gives security@newsvl.ru.<br>[NewsVL.ru website](https://www.newsvl.ru/)|

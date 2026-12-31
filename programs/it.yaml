@@ -1257,3 +1257,14 @@
   source: https://www.carel.com
   source_name: CAREL website
   comment: The maker of controls for heating and cooling systems takes product reports at psirt@carel.com and keeps the reporter informed.
+
+- name: WeRoad
+  url: https://www.weroad.it
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.weroad.fr/security
+  rewards: []
+  source: https://www.weroad.fr/security
+  source_name: WeRoad security page
+  comment: The group travel company from Milan takes reports at security@weroad.com.

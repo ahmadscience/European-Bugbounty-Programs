@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Italy: 3 bug bounties, 75 disclosure policies and 33 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Italy: 3 bug bounties, 76 disclosure policies and 33 security contacts, each with a link to its source.
 
-**112 named entries** · 111 active · 0 uncertain · 1 paused
+**113 named entries** · 112 active · 0 uncertain · 1 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (4) · [Disclosure policies](#disclosure-policies) (75) · [Contact only](#contact-only) (33) · [Hall of Fame](#hall-of-fame) (9)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (4) · [Disclosure policies](#disclosure-policies) (76) · [Contact only](#contact-only) (33) · [Hall of Fame](#hall-of-fame) (9)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -101,6 +101,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Vivaldi](https://vivaldigroup.it)|[Policy](https://vivaldigroup.it/it/security-policy.html)<br>[security.txt](https://vivaldigroup.it/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|Vivaldi s.r.l. credits reporters with consent; the policy link in its contact file returned HTTP 404, so the current policy page is linked.|
 |[WEBDEPLOY](https://webdeploy.it)|[Policy](https://webdeploy.it/security)|-|The Parma software company takes no legal action over good-faith reports. Reports go to security@webdeploy.it.|
 |[Webmaster360](https://webmaster360.it)|[Policy](https://webmaster360.it/trust/vulnerability-disclosure-policy/)<br>[security.txt](https://webmaster360.it/.well-known/security.txt)|-|The website platform sets scope and reply times. Reports go to webmaster360@tagmood.it. Tagmood in Tremestieri Etneo runs it.<br>[Webmaster360 trust center](https://webmaster360.it/trust/)|
+|[WeRoad](https://www.weroad.it)|[Policy](https://www.weroad.fr/security)|-|The group travel company from Milan takes reports at security@weroad.com.|
 |[WorkSite CRM](https://worksitecrm.it)|[Policy](https://worksitecrm.it/legal/security/)|-|The security page takes reports at security@worksitecrm.it. It says that the text is still a draft. Castaldo Solutions in Milan runs the service.<br>[WorkSite CRM privacy notice](https://worksitecrm.it/legal/privacy/)|
 |[Zornade](https://zornade.com)|[Policy](https://zornade.com/sicurezza/)<br>[security.txt](https://zornade.com/.well-known/security.txt)|-|The responsible disclosure page says there are no cash rewards and takes reports at sicurezza@zornade.com. The company sells Italian land parcel data.<br>[Zornade contact page](https://zornade.com/contatti/)|
 |[Zorzan Sistemi](https://www.zorzan.it)|[Policy](https://www.zorzan.it/psirt)|-|The coordinated disclosure policy of the automation company in Varese follows Articles 13 and 14 of the Cyber Resilience Act.<br>[Zorzan Sistemi website](https://www.zorzan.it/)|

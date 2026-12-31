@@ -1752,3 +1752,59 @@
   source: https://truckfuel.ru
   source_name: TruckFuel website
   comment: The Russian fuel service for truck fleets gives security@truckfuel.ru.
+
+- name: Baltika
+  url: https://baltika.ru
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.baltika.ru/.well-known/security.txt
+  source: https://www.baltika.ru/.well-known/security.txt
+  source_name: Baltika contact file
+  comment: The Russian brewery gives itsecurity@baltika.com.
+
+- name: Intelbit
+  url: https://intelbit.ru
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://intelbit.ru/company/trust/
+  rewards: []
+  security_txt: https://intelbit.ru/.well-known/security.txt
+  source: https://intelbit.ru/company/trust/
+  source_name: Intelbit disclosure page
+  comment: The Russian software development company takes reports at security@intelbit.ru.
+
+- name: Gde moi deti
+  url: https://gdemoideti.ru
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://gdemoideti.ru/.well-known/security.txt
+  source: https://gdemoideti.ru
+  source_name: Gde moi deti website
+  comment: The Russian family location app gives security@gdemoideti.ru.
+
+- name: ITSpeaker
+  url: https://itspeaker.ru
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://itspeaker.ru/.well-known/security.txt
+  source: https://itspeaker.ru
+  source_name: ITSpeaker website
+  comment: The Russian IT news site gives bug-bounty@itspeaker.ru.
+
+- name: DVHAB
+  url: https://www.dvhab.ru
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.dvhab.ru/.well-known/security.txt
+  source: https://www.dvhab.ru/
+  source_name: DVHAB website
+  comment: The city portal of Khabarovsk gives security@dvhab.ru.
