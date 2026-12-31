@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in France: 33 bug bounties, 124 disclosure policies and 131 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in France: 33 bug bounties, 125 disclosure policies and 134 security contacts, each with a link to its source.
 
-**295 named entries** · 288 active · 7 uncertain · 0 paused
+**299 named entries** · 292 active · 7 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (31) · [Private bug bounties](#private-bug-bounties) (5) · [Disclosure policies](#disclosure-policies) (126) · [Contact only](#contact-only) (133) · [Hall of Fame](#hall-of-fame) (25)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (31) · [Private bug bounties](#private-bug-bounties) (5) · [Disclosure policies](#disclosure-policies) (127) · [Contact only](#contact-only) (136) · [Hall of Fame](#hall-of-fame) (25)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -68,6 +68,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
+|[Abakus Sécurité](https://abakus-securite.fr)|[Policy](https://www.abakus-securite.fr/divulgation-vulnerabilites.html)<br>[security.txt](https://abakus-securite.fr/.well-known/security.txt)|-|The French cyber security company takes reports at blueteam@abakus-securite.fr.|
 |[Accor](https://group.accor.com)|[Policy](https://app.yogosha.com/cvd/accor/4x1VTlxOId9BiSALrGT2vg)<br>[security.txt](https://all.accor.com/.well-known/security.txt)|-|Reports go through a disclosure form hosted on Yogosha, linked from security.txt.|
 |[AEON Systems](https://aeon-systems.fr)|[Policy](https://aeon-systems.fr/securite/)<br>[security.txt](https://aeon-systems.fr/.well-known/security.txt)|-|The French maker of the StrucTime management software takes reports at admin@aeon-systems.fr.|
 |[Afsol](https://www.afsol.fr)|[Policy](https://www.afsol.fr/security/)<br>[security.txt](https://afsol.fr/.well-known/security.txt)|-|The French payment software company takes reports at security@afsol.fr.|
@@ -235,6 +236,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Crédit Mutuel Arkéa](https://www.cm-arkea.com)|[Contact](https://cert.arkea.com/#contact)|The group CERT publishes its contact and encryption details. Fortuneo directs security reports to the same team.|
 |[Criteo](https://www.criteo.com)|[security.txt](https://criteo.com/.well-known/security.txt)|-|
 |[CSIRT-BFC](https://www.csirt-bfc.fr)|[security.txt](https://www.csirt-bfc.fr/.well-known/security.txt)|The regional incident response centre for Bourgogne-Franche-Comté gives csirt@csirt-bfc.fr.<br>[CSIRT-BFC website](https://www.csirt-bfc.fr)|
+|[CTMS](https://ctms.fr)|[security.txt](https://ctms.fr/.well-known/security.txt)|The identity check and anti-fraud company from Lyon gives security@ctms.fr.<br>[CTMS website](https://ctms.fr)|
 |[Cultura](https://www.cultura.com)|[security.txt](https://www.cultura.com/.well-known/security.txt)|-|
 |[Dhala](https://dhala.fr)|[security.txt](https://dhala.fr/.well-known/security.txt)|The cyber security company from Paris gives security@dha.la.<br>[Dhala website](https://dhala.fr)|
 |[DigDeo](https://www.digdeo.fr)|[security.txt](https://www.digdeo.fr/.well-known/security.txt)|The French web hosting and open source company gives security@digdeo.fr.<br>[DigDeo legal notice](https://www.digdeo.fr/mentions-legales)|
@@ -258,6 +260,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Integral System](https://www.integral-system.fr)|[security.txt](https://www.integral-system.fr/.well-known/security.txt)|The French industrial computer distributor gives security@integral-system.fr.<br>[Integral System website](https://www.integral-system.fr/fr_FR/)|
 |[Irisio](https://irisio.fr)|[security.txt](https://irisio.fr/security.txt)|The web and communication agency from Prades gives securitytxt@irisio.fr.<br>[Irisio website](https://irisio.fr)|
 |[IRSAM](https://www.irsam.fr)|[security.txt](https://www.irsam.fr/.well-known/security.txt)|The association from Marseille for people with sensory disabilities gives dsi-securite@irsam.fr.<br>[IRSAM website](https://www.irsam.fr)|
+|[ITHI](https://www.ithi.fr)|[security.txt](https://www.ithi.fr/.well-known/security.txt)|The IT service company for Paris and Val-d'Oise gives security@ithi.fr.<br>[ITHI website](https://www.ithi.fr/)|
 |[KparK](https://www.kpark.fr)|[security.txt](https://www.kpark.fr/.well-known/security.txt)|The French window company gives security@kpark-groupe.com.<br>[KparK website](https://www.kpark.fr)|
 |[L'Agefi](https://www.agefi.fr)|[security.txt](https://www.agefi.fr/.well-known/security.txt)|The French financial newspaper gives security@beymedias.fr, the mailbox of its publisher Bey Médias.<br>[L'Agefi website](https://www.agefi.fr)|
 |[L'NKBOOT](https://www.lnkboot.fr)|[security.txt](https://lnkboot.fr/.well-known/security.txt)|The French web development company gives securite@lnkboot.fr.<br>[L'NKBOOT website](https://www.lnkboot.fr)|
@@ -302,6 +305,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Région Normandie](https://www.normandie.fr)|[security.txt](https://www.normandiepourlapaix.fr/.well-known/security.txt)|The regional council gives secu-web@normandie.fr on its event websites.<br>[Normandie pour la Paix website](https://www.normandiepourlapaix.fr)|
 |[RENATER](https://www.renater.fr)|[Contact](https://www.renater.fr/hall-of-fame.html)<br>[security.txt](https://www.renater.fr/.well-known/security.txt)|National research and education network.|
 |[ResolvR](https://resolvrapp.fr)|[security.txt](https://resolvrapp.fr/.well-known/security.txt)|The French service that helps people with administrative paperwork gives security@resolvrapp.fr.<br>[ResolvR website](https://resolvrapp.fr)|
+|[RH5](https://rh5.fr)|[security.txt](https://rh5.fr/.well-known/security.txt)|The French HR software by TechVision gives security@rh5.fr.<br>[RH5 website](https://rh5.fr)|
 |[Ripple Motion](https://ripplemotion.fr)|[security.txt](https://ripplemotion.fr/.well-known/security.txt)|The French software development company gives security@ripplemotion.fr.<br>[Ripple Motion website](https://ripplemotion.fr)|
 |[Saint-Gobain](https://www.saint-gobain.com)|[security.txt](https://www.saint-gobain.com/.well-known/security.txt)|-|
 |[Sekost](https://sekost.fr)|[security.txt](https://sekost.fr/security.txt)|The French company that offers quick cyber security checks gives security@sekost.fr.<br>[Sekost website](https://sekost.fr)|

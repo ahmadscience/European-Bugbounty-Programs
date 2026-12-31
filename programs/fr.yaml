@@ -3135,3 +3135,48 @@
   source: https://www.bastionsecurity.fr
   source_name: Bastion Security website
   comment: The French cyber security company gives security@bastionsecurity.fr.
+
+- name: Abakus Sécurité
+  url: https://abakus-securite.fr
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.abakus-securite.fr/divulgation-vulnerabilites.html
+  rewards: []
+  security_txt: https://abakus-securite.fr/.well-known/security.txt
+  source: https://www.abakus-securite.fr/divulgation-vulnerabilites.html
+  source_name: Abakus Sécurité policy
+  comment: The French cyber security company takes reports at blueteam@abakus-securite.fr.
+
+- name: CTMS
+  url: https://ctms.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ctms.fr/.well-known/security.txt
+  source: https://ctms.fr
+  source_name: CTMS website
+  comment: The identity check and anti-fraud company from Lyon gives security@ctms.fr.
+
+- name: RH5
+  url: https://rh5.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://rh5.fr/.well-known/security.txt
+  source: https://rh5.fr
+  source_name: RH5 website
+  comment: The French HR software by TechVision gives security@rh5.fr.
+
+- name: ITHI
+  url: https://www.ithi.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.ithi.fr/.well-known/security.txt
+  source: https://www.ithi.fr/
+  source_name: ITHI website
+  comment: The IT service company for Paris and Val-d'Oise gives security@ithi.fr.

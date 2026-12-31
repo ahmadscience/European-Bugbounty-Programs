@@ -1940,3 +1940,36 @@
   source: https://www.farpost.ru/
   source_name: FarPost website
   comment: The classifieds site from Vladivostok gives security@farpost.com.
+
+- name: Admitad
+  url: https://www.admitad.ru
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://admitad.ru/.well-known/security.txt
+  source: https://www.admitad.ru/
+  source_name: Admitad website
+  comment: The Russian affiliate marketing platform gives infosecurity@admitad.ru.
+
+- name: United Mentors
+  url: https://unimentors.ru
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://unimentors.ru/.well-known/security.txt
+  source: https://unimentors.ru
+  source_name: United Mentors website
+  comment: The Russian business mentoring service gives security@unimentors.ru.
+
+- name: BuySellAny
+  url: https://buysellanybot.ru
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://buysellanybot.ru/.well-known/security.txt
+  source: https://buysellanybot.ru
+  source_name: BuySellAny website
+  comment: The classifieds service from Saint Petersburg gives security@buysellanybot.ru.

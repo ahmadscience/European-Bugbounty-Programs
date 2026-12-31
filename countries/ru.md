@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Russia: 125 bug bounties, 9 disclosure policies and 33 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Russia: 125 bug bounties, 9 disclosure policies and 36 security contacts, each with a link to its source.
 
-**167 named entries** · 167 active · 0 uncertain · 0 paused
+**170 named entries** · 170 active · 0 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (125) · [Disclosure policies](#disclosure-policies) (9) · [Contact only](#contact-only) (33) · [Hall of Fame](#hall-of-fame) (2)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (125) · [Disclosure policies](#disclosure-policies) (9) · [Contact only](#contact-only) (36) · [Hall of Fame](#hall-of-fame) (2)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -167,12 +167,14 @@ Only a reporting channel is documented, such as a `security.txt`.
 |Organization|Reporting|Notes and source|
 |---|---|---|
 |[1C-Bitrix](https://www.1c-bitrix.ru)|[security.txt](https://www.1c-bitrix.ru/.well-known/security.txt)|The Russian maker of the Bitrix site builder and Bitrix24 gives bugbounty@bitrix.ru.<br>[1C-Bitrix website](https://www.1c-bitrix.ru)|
+|[Admitad](https://www.admitad.ru)|[security.txt](https://admitad.ru/.well-known/security.txt)|The Russian affiliate marketing platform gives infosecurity@admitad.ru.<br>[Admitad website](https://www.admitad.ru/)|
 |[AGIMA](https://www.agima.ru)|[security.txt](https://www.agima.ru/.well-known/security.txt)|The Russian digital agency gives security@agima.ru.<br>[AGIMA website](https://www.agima.ru)|
 |[Arcsinus](https://arcsinus.ru)|[security.txt](https://arcsinus.ru/.well-known/security.txt)|The Russian IT development company gives security@arcsinus.ru.<br>[Arcsinus website](https://arcsinus.ru)|
 |[Baltika](https://baltika.ru)|[security.txt](https://www.baltika.ru/.well-known/security.txt)|The Russian brewery gives itsecurity@baltika.com.|
 |[Beeline](https://www.beeline.ru)|[security.txt](https://beeline.ru/.well-known/security.txt)|The Russian mobile operator gives securitytxt@beeline.ru.<br>[Beeline website](https://moskva.beeline.ru/customers/products/)|
 |[Blago](https://gcblago.ru)|[security.txt](https://gcblago.ru/.well-known/security.txt)|The Russian vegetable oil producer gives it_security@gcblago.ru.<br>[Blago website](https://gcblago.ru)|
 |[Bureau 4276](https://4276.ru)|[security.txt](https://4276.ru/.well-known/security.txt)|The Moscow software and digital forensics company gives security@4276.ru.<br>[Bureau 4276 website](https://4276.ru)|
+|[BuySellAny](https://buysellanybot.ru)|[security.txt](https://buysellanybot.ru/.well-known/security.txt)|The classifieds service from Saint Petersburg gives security@buysellanybot.ru.<br>[BuySellAny website](https://buysellanybot.ru)|
 |[Chatium](https://chatium.ru)|[security.txt](https://chatium.ru/.well-known/security.txt)|The Russian app and workspace platform gives security@chatium.ru.<br>[Chatium website](https://chatium.ru)|
 |[Cian](https://www.cian.ru)|[security.txt](https://cian.ru/.well-known/security.txt)|The Russian property listing site gives security@cian.ru.<br>[Cian website](https://www.cian.ru/)|
 |[City of Moscow](https://www.mos.ru)|[security.txt](https://www.mos.ru/.well-known/security.txt)|The Moscow city government gives infosec@mos.ru.<br>[Moscow city website](https://www.mos.ru)|
@@ -197,6 +199,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[The Personal](https://thepersonal.ru)|[security.txt](https://thepersonal.ru/.well-known/security.txt)|The Russian online gallery for prints and posters gives security@thepersonal.ru.<br>[The Personal website](https://thepersonal.ru)|
 |[TruckFuel](https://truckfuel.ru)|[security.txt](https://truckfuel.ru/.well-known/security.txt)|The Russian fuel service for truck fleets gives security@truckfuel.ru.<br>[TruckFuel website](https://truckfuel.ru)|
 |[UGift](https://ugift.ru)|[security.txt](https://ugift.ru/.well-known/security.txt)|The Russian gift certificate service gives security@ugift.ru.<br>[UGift website](https://ugift.ru)|
+|[United Mentors](https://unimentors.ru)|[security.txt](https://unimentors.ru/.well-known/security.txt)|The Russian business mentoring service gives security@unimentors.ru.<br>[United Mentors website](https://unimentors.ru)|
 |[VL.ru](https://www.vl.ru)|[security.txt](https://www.vl.ru/.well-known/security.txt)|The city portal of Vladivostok gives security@vl.ru.<br>[VL.ru website](https://www.vl.ru/)|
 |[Volgograd State University](https://volsu.ru)|[security.txt](https://volsu.ru/.well-known/security.txt)|The university gives oib@volsu.ru, its information security office.<br>[Volgograd State University website](https://volsu.ru)|
 
