@@ -3023,3 +3023,115 @@
   source: https://www.immonot.com
   source_name: Immonot website
   comment: The French property site for notaries gives security@immonot.com.
+
+- name: APGL
+  url: https://apgl.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://apgl.fr/.well-known/security.txt
+  source: https://apgl.fr/.well-known/security.txt
+  source_name: APGL contact file
+  comment: The public agency in Isère that helps local authorities gives security@apgl.fr.
+
+- name: Abby
+  url: https://abby.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://abby.fr/.well-known/security.txt
+  source: https://abby.fr
+  source_name: Abby website
+  comment: The French invoicing software for self-employed people gives security@abby.fr.
+
+- name: SynapxLab
+  url: https://synapx.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://synapx.fr/.well-known/security.txt
+  source: https://synapx.fr
+  source_name: SynapxLab website
+  comment: The French developer tools company gives security@synapxlab.com.
+
+- name: Honax
+  url: https://honax.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://honax.fr/.well-known/security.txt
+  source: https://honax.fr/fr
+  source_name: Honax website
+  comment: The French AI phone answering service gives security@honax.fr.
+
+- name: M-KIS
+  url: https://m-kis.fr
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://m-kis.fr/security/
+  rewards: []
+  security_txt: https://m-kis.fr/.well-known/security.txt
+  source: https://m-kis.fr/security/
+  source_name: M-KIS disclosure page
+  comment: The IT service company from Nancy takes reports at security@m-kis.fr.
+
+- name: Bonbay
+  url: https://www.bonbay.fr
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.bonbay.fr/confiance/signaler-une-vulnerabilite/
+  rewards: []
+  security_txt: https://www.bonbay.fr/.well-known/security.txt
+  source: https://www.bonbay.fr/confiance/signaler-une-vulnerabilite/
+  source_name: Bonbay policy
+  comment: The Bordeaux AI, security and design company takes reports at contact@bonbay.fr.
+
+- name: Brightway
+  url: https://brightway.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://brightway.fr/.well-known/security.txt
+  source: https://brightway.fr
+  source_name: Brightway website
+  comment: The French cyber security company gives incident@brightway.fr.
+
+- name: happn
+  url: https://www.happn.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://happn.com/.well-known/security.txt
+  source: https://www.happn.com/
+  source_name: happn website
+  comment: The French dating app gives security@happn.com.
+
+- name: Operis
+  url: https://www.operis.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://operis.fr/.well-known/security.txt
+  source: https://web.operis.fr/
+  source_name: Operis website
+  comment: The French software company for local authorities gives security@operis.fr.
+
+- name: Bastion Security
+  url: https://www.bastionsecurity.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.bastionsecurity.fr/.well-known/security.txt
+  source: https://www.bastionsecurity.fr
+  source_name: Bastion Security website
+  comment: The French cyber security company gives security@bastionsecurity.fr.

@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Russia: 125 bug bounties, 9 disclosure policies and 28 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Russia: 125 bug bounties, 9 disclosure policies and 33 security contacts, each with a link to its source.
 
-**162 named entries** · 162 active · 0 uncertain · 0 paused
+**167 named entries** · 167 active · 0 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (125) · [Disclosure policies](#disclosure-policies) (9) · [Contact only](#contact-only) (28) · [Hall of Fame](#hall-of-fame) (2)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (125) · [Disclosure policies](#disclosure-policies) (9) · [Contact only](#contact-only) (33) · [Hall of Fame](#hall-of-fame) (2)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -168,19 +168,24 @@ Only a reporting channel is documented, such as a `security.txt`.
 |---|---|---|
 |[1C-Bitrix](https://www.1c-bitrix.ru)|[security.txt](https://www.1c-bitrix.ru/.well-known/security.txt)|The Russian maker of the Bitrix site builder and Bitrix24 gives bugbounty@bitrix.ru.<br>[1C-Bitrix website](https://www.1c-bitrix.ru)|
 |[AGIMA](https://www.agima.ru)|[security.txt](https://www.agima.ru/.well-known/security.txt)|The Russian digital agency gives security@agima.ru.<br>[AGIMA website](https://www.agima.ru)|
+|[Arcsinus](https://arcsinus.ru)|[security.txt](https://arcsinus.ru/.well-known/security.txt)|The Russian IT development company gives security@arcsinus.ru.<br>[Arcsinus website](https://arcsinus.ru)|
 |[Baltika](https://baltika.ru)|[security.txt](https://www.baltika.ru/.well-known/security.txt)|The Russian brewery gives itsecurity@baltika.com.|
 |[Beeline](https://www.beeline.ru)|[security.txt](https://beeline.ru/.well-known/security.txt)|The Russian mobile operator gives securitytxt@beeline.ru.<br>[Beeline website](https://moskva.beeline.ru/customers/products/)|
 |[Blago](https://gcblago.ru)|[security.txt](https://gcblago.ru/.well-known/security.txt)|The Russian vegetable oil producer gives it_security@gcblago.ru.<br>[Blago website](https://gcblago.ru)|
 |[Bureau 4276](https://4276.ru)|[security.txt](https://4276.ru/.well-known/security.txt)|The Moscow software and digital forensics company gives security@4276.ru.<br>[Bureau 4276 website](https://4276.ru)|
 |[Chatium](https://chatium.ru)|[security.txt](https://chatium.ru/.well-known/security.txt)|The Russian app and workspace platform gives security@chatium.ru.<br>[Chatium website](https://chatium.ru)|
+|[Cian](https://www.cian.ru)|[security.txt](https://cian.ru/.well-known/security.txt)|The Russian property listing site gives security@cian.ru.<br>[Cian website](https://www.cian.ru/)|
 |[City of Moscow](https://www.mos.ru)|[security.txt](https://www.mos.ru/.well-known/security.txt)|The Moscow city government gives infosec@mos.ru.<br>[Moscow city website](https://www.mos.ru)|
 |[Doctor Web](https://www.drweb.ru)|[security.txt](https://www.drweb.ru/.well-known/security.txt)|The Russian antivirus company takes reports through a security form on its support site.<br>[Doctor Web security form](https://support.drweb.ru/new/security/)|
 |[DVHAB](https://www.dvhab.ru)|[security.txt](https://www.dvhab.ru/.well-known/security.txt)|The city portal of Khabarovsk gives security@dvhab.ru.<br>[DVHAB website](https://www.dvhab.ru/)|
 |[Easyhoster](https://easyhoster.ru)|[security.txt](https://easyhoster.ru/.well-known/security.txt)|The Russian web hosting company gives security@easyhoster.ru.<br>[Easyhoster website](https://easyhoster.ru)|
+|[FarPost](https://www.farpost.ru)|[security.txt](https://farpost.ru/.well-known/security.txt)|The classifieds site from Vladivostok gives security@farpost.com.<br>[FarPost website](https://www.farpost.ru/)|
 |[Gde moi deti](https://gdemoideti.ru)|[security.txt](https://gdemoideti.ru/.well-known/security.txt)|The Russian family location app gives security@gdemoideti.ru.<br>[Gde moi deti website](https://gdemoideti.ru)|
+|[Identigy](https://identigy.ru)|[security.txt](https://identigy.ru/.well-known/security.txt)|The Russian identity management software company gives security@identigy.ru.<br>[Identigy website](https://identigy.ru)|
 |[Infolog24](https://www.infolog24.ru)|[security.txt](https://www.infolog24.ru/.well-known/security.txt)|The Russian service for truck permits and transport documents gives security@infolog24.ru.<br>[Infolog24 website](https://www.infolog24.ru/)|
 |[Ingosstrakh](https://www.ingos.ru)|[security.txt](https://www.ingos.ru/.well-known/security.txt)|The Russian insurance company gives security@ingos.ru.<br>[Ingosstrakh website](https://www.ingos.ru)|
 |[ITSpeaker](https://itspeaker.ru)|[security.txt](https://itspeaker.ru/.well-known/security.txt)|The Russian IT news site gives bug-bounty@itspeaker.ru.<br>[ITSpeaker website](https://itspeaker.ru)|
+|[Kontur](https://kontur.ru)|[security.txt](https://kontur.ru/.well-known/security.txt)|The Russian business software company gives security@kontur.ru.|
 |[Krassystem](https://krassystem-service.ru)|[security.txt](https://krassystem-service.ru/.well-known/security.txt)|The IT service company from Krasnogorsk gives security@krassystem-service.ru.<br>[Krassystem website](https://krassystem-service.ru)|
 |[Kupibilet](https://www.kupibilet.ru)|[security.txt](https://www.kupibilet.ru/.well-known/security.txt)|The Russian ticket booking service gives iib@kupibilet.ru.<br>[Kupibilet website](https://www.kupibilet.ru)|
 |[MTS Bank](https://mtsdengi.ru)|[security.txt](https://mtsdengi.ru/security.txt)|The Russian bank gives security-bug@mtsbank.ru on its MTS Money website.<br>[MTS Money website](https://mtsdengi.ru)|

@@ -1885,3 +1885,58 @@
   source: https://4276.ru
   source_name: Bureau 4276 website
   comment: The Moscow software and digital forensics company gives security@4276.ru.
+
+- name: Arcsinus
+  url: https://arcsinus.ru
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://arcsinus.ru/.well-known/security.txt
+  source: https://arcsinus.ru
+  source_name: Arcsinus website
+  comment: The Russian IT development company gives security@arcsinus.ru.
+
+- name: Cian
+  url: https://www.cian.ru
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://cian.ru/.well-known/security.txt
+  source: https://www.cian.ru/
+  source_name: Cian website
+  comment: The Russian property listing site gives security@cian.ru.
+
+- name: Identigy
+  url: https://identigy.ru
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://identigy.ru/.well-known/security.txt
+  source: https://identigy.ru
+  source_name: Identigy website
+  comment: The Russian identity management software company gives security@identigy.ru.
+
+- name: Kontur
+  url: https://kontur.ru
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://kontur.ru/.well-known/security.txt
+  source: https://kontur.ru/.well-known/security.txt
+  source_name: Kontur contact file
+  comment: The Russian business software company gives security@kontur.ru.
+
+- name: FarPost
+  url: https://www.farpost.ru
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://farpost.ru/.well-known/security.txt
+  source: https://www.farpost.ru/
+  source_name: FarPost website
+  comment: The classifieds site from Vladivostok gives security@farpost.com.
