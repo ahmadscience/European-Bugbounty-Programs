@@ -1172,3 +1172,10 @@ These new entries rest on contact files that end within days. Open them again fi
 Three organizations are listed although their contact file has expired, because the site still shows a reporting route: Flus, CHU Brest and CHU de Toulouse. The comment of each says so.
 
 **Link check.** On 2026-12-31 all 671 new addresses of the France and Russia pass were opened: 640 answered, 28 returned 403, av.ru answered 450, vkvideo.ru redirects to a sign-in check, and ingos.ru timed out in that run after answering earlier. None returned 404. The last full check, on 2026-12-30 after the Netherlands, United Kingdom and Germany pass, covered 15,536 URLs: 14,879 ok, 648 blocked and 9 dead. The dead ones are SNYFT, Verify.ge and the Canton of Jura, plus the home page of notebooksbilliger.de, which answers 404 to bots only.
+
+**Full check after the pass.** The pull request check of 2026-12-31 covered 15,994 URLs: 15,267 ok, 708 blocked and 19 dead. None of the dead ones came from this pass. Each new failure was opened again:
+
+- BoursoBank and Louis Vuitton: the YesWeHack pages return 404 and neither program is among the 45 on the public list. Both are now `unknown`.
+- Calenso: the GObugfree policy page returns 404. Now `unknown`.
+- iLabs: the contact file returns 404 while the site answers. Now `unknown`.
+- Actief De Wolden and IT-Dock: the site certificates have expired. Both stay active until the January recheck.

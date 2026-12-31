@@ -719,7 +719,7 @@ Every organization in this directory with a published way to report a security v
 |**Bosch**|🇩🇪 [Germany](de.md)|Policy|[Policy](https://psirt.bosch.com/bosch-responsible-disclosure-policy/)|
 |**Botrygg**|🇸🇪 [Sweden](se.md)|Contact|[security.txt](https://botrygg.se/security.txt)|
 |**bott**|🇩🇪 [Germany](de.md)|Contact|[security.txt](https://www.bott.de/.well-known/security.txt)|
-|**BoursoBank**|🇫🇷 [France](fr.md)|Bug bounty 💰|[YesWeHack](https://yeswehack.com/programs/boursobank-bug-bounty-program)|
+|**BoursoBank** ⚠️|🇫🇷 [France](fr.md)|Bug bounty 💰|[YesWeHack](https://yeswehack.com/programs/boursobank-bug-bounty-program)|
 |**Bouygues Telecom**|🇫🇷 [France](fr.md)|Policy|[Policy](https://app.yogosha.com/cvd/bouygues-telecom/PkK9PX6Iia0Ts5ya8A5dl)|
 |**Bovemij**|🇳🇱 [Netherlands](nl.md)|Policy|[Policy](https://bovemijgroup.nl/responsible-disclosure)|
 |**BovenIJ ziekenhuis**|🇳🇱 [Netherlands](nl.md)|Policy|[Policy](https://www.bovenij.nl/over-bovenij/privacy/melding-maken-van-een-kwetsbaarheid)|
@@ -832,7 +832,7 @@ Every organization in this directory with a published way to report a security v
 |**CAK**|🇳🇱 [Netherlands](nl.md)|Policy|[Policy](https://www.hetcak.nl/kwetsbare-plek-ontdekt/)|
 |**Calarasi100**|🇷🇴 [Romania](ro.md)|Policy|[Policy](https://calarasi100.ro/securitate)|
 |**Calderdale Council**|🇬🇧 [United Kingdom](gb.md)|Policy|[Policy](https://new.calderdale.gov.uk/council/data/vulnerability-disclosure-policy)|
-|**Calenso**|🇨🇭 [Switzerland](ch.md)|Policy|[Policy](https://app.gobugfree.com/public/engagements/calenso/calenso-vdp)|
+|**Calenso** ⚠️|🇨🇭 [Switzerland](ch.md)|Policy|[Policy](https://app.gobugfree.com/public/engagements/calenso/calenso-vdp)|
 |**CallMeIE**|🇮🇪 [Ireland](ie.md)|Contact|[security.txt](https://callmeie.ie/.well-known/security.txt)|
 |**Callsign**|🇬🇧 [United Kingdom](gb.md)|Policy|[HackerOne](https://hackerone.com/callsign)|
 |**Calltürk**|🇹🇷 [Türkiye](tr.md)|Policy|[Policy](https://callturk.com.tr/security)|
@@ -2602,7 +2602,7 @@ Every organization in this directory with a published way to report a security v
 |**IKEA**|🇳🇱 [Netherlands](nl.md)|Policy|[Policy](https://bugs.ikea.com/)|
 |**Ikigai**|🇯🇪 [Jersey](je.md)|Contact|[security.txt](https://www.ikigai.je/.well-known/security.txt)|
 |**IKNL**|🇳🇱 [Netherlands](nl.md)|Policy|[Policy](https://iknl.nl/beveiligingskwetsbaarheid-melden)|
-|**iLabs**|🇵🇱 [Poland](pl.md)|Contact|[security.txt](https://ilabs.dev/.well-known/security.txt)|
+|**iLabs** ⚠️|🇵🇱 [Poland](pl.md)|Contact|[security.txt](https://ilabs.dev/.well-known/security.txt)|
 |**iLetsel**|🇳🇱 [Netherlands](nl.md)|Contact|[security.txt](https://www.iletsel.nl/.well-known/security.txt)|
 |**Iliad** / Free|🇫🇷 [France](fr.md)|Policy|[YesWeHack](https://vdp.iliad-free.fr/p/Policy)|
 |**ILIAS open source e-Learning**|🇩🇪 [Germany](de.md)|Contact|[security.txt](https://ilias.de/.well-known/security.txt)|
@@ -3252,7 +3252,7 @@ Every organization in this directory with a published way to report a security v
 |**Lotto Niedersachsen**|🇩🇪 [Germany](de.md)|Policy|[Policy](https://vdp.lotto-niedersachsen.de/p/Policy)|
 |**Lotto Sachsen-Anhalt**|🇩🇪 [Germany](de.md)|Policy|[Policy](https://www.lottosachsenanhalt.de/unternehmen/zertifizierung/responsible-disclosure)|
 |**Lotto Schleswig-Holstein**|🇩🇪 [Germany](de.md)|Policy|[Policy](https://www.lotto-sh.de/responsible-disclosure)|
-|**Louis Vuitton**|🇫🇷 [France](fr.md)|Bug bounty 💰|[YesWeHack](https://yeswehack.com/programs/louis-vuitton-malletier-public-bug-bounty-program)|
+|**Louis Vuitton** ⚠️|🇫🇷 [France](fr.md)|Bug bounty 💰|[YesWeHack](https://yeswehack.com/programs/louis-vuitton-malletier-public-bug-bounty-program)|
 |**loupe**|🇦🇹 [Austria](at.md)|Policy|[Policy](https://loupe.at/trust-center/)|
 |**Lovable**|🇸🇪 [Sweden](se.md)|Policy|[HackerOne](https://hackerone.com/lovable-vdp)|
 |**loveholidays**|🇬🇧 [United Kingdom](gb.md)|Private bounty 💰|[Policy](https://www.loveholidays.com/security)|

@@ -886,7 +886,8 @@
   type: vdp
   program_url: https://app.gobugfree.com/public/engagements/calenso/calenso-vdp
   rewards: []
-  comment: Hosted on GObugfree, a Swiss bug bounty platform.
+  status: unknown
+  comment: The policy page on GObugfree, a Swiss bug bounty platform, returned 404 on 2026-12-31.
 
 - name: Cyberunity
   url: https://cyberunity.io
