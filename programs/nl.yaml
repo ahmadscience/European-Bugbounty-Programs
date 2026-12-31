@@ -10624,3 +10624,14 @@
   source: https://www.tripper.nl
   source_name: Tripper website
   comment: The Dutch deals website gives security@houseoftickets.nl.
+
+- name: Helloprint
+  url: https://www.helloprint.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.helloprint.com/.well-known/security.txt
+  source: https://www.helloprint.com
+  source_name: Helloprint website
+  comment: The online printing company from Rotterdam gives security@helloprint.com.

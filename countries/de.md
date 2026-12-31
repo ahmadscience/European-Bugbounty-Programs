@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Germany: 44 bug bounties, 399 disclosure policies and 607 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Germany: 44 bug bounties, 399 disclosure policies and 608 security contacts, each with a link to its source.
 
-**1056 named entries** · 1050 active · 3 uncertain · 3 paused
+**1057 named entries** · 1051 active · 3 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (40) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (401) · [Contact only](#contact-only) (608) · [Hall of Fame](#hall-of-fame) (36)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (40) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (401) · [Contact only](#contact-only) (609) · [Hall of Fame](#hall-of-fame) (36)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -983,6 +983,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Storck](https://www.storck.com)|[security.txt](https://www.storck.com/.well-known/security.txt)|The contact file of the confectionery maker in Halle gives it-security@de.storck.com and expires on 2026-12-31.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900YNBT62HCUPRG10)|
 |[STREICHER Group](https://streicher.de)|[security.txt](https://www.streicher.de/.well-known/security.txt)|The contact file of the construction and engineering group in Deggendorf gives it-security@streicher.de. The file expires on 2026-12-31.<br>[STREICHER imprint](https://www.streicher.de/impressum)|
 |[Studierendenwerk OstNiedersachsen](https://stw-on.de)|[security.txt](https://stw-on.de/.well-known/security.txt)|The student services organisation in Lower Saxony takes reports through its website.<br>[Studierendenwerk OstNiedersachsen website](https://stw-on.de)|
+|[supermagnete](https://www.supermagnete.de)|[security.txt](https://www.supermagnete.fr/.well-known/security.txt)|The magnet shop run by Webcraft GmbH in Gottmadingen gives security@webcraft.ch.<br>[supermagnete website](https://www.supermagnete.de/eng/)|
 |[Supratix](https://supratix.com)|[security.txt](https://supratix.com/.well-known/security.txt)|The German digitalisation company gives security@supratix.com.<br>[Supratix website](https://supratix.com/)|
 |[Swiss Life](https://swisslife.de) - [Swiss Life Deutschland](https://www.swisslife.de)|[security.txt](https://www.swisslife.de/.well-known/security.txt)|The German arm of the Swiss insurer gives schwachstelle@swisslife.de.|
 |[SWR](https://www.swr.de)|[security.txt](https://www.swr.de/.well-known/security.txt)|The contact file gives it-sicherheit@swr.de.|

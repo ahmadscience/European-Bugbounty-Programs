@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in France: 33 bug bounties, 120 disclosure policies and 109 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in France: 33 bug bounties, 122 disclosure policies and 123 security contacts, each with a link to its source.
 
-**269 named entries** · 262 active · 7 uncertain · 0 paused
+**285 named entries** · 278 active · 7 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (31) · [Private bug bounties](#private-bug-bounties) (5) · [Disclosure policies](#disclosure-policies) (122) · [Contact only](#contact-only) (111) · [Hall of Fame](#hall-of-fame) (25)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (31) · [Private bug bounties](#private-bug-bounties) (5) · [Disclosure policies](#disclosure-policies) (124) · [Contact only](#contact-only) (125) · [Hall of Fame](#hall-of-fame) (25)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -126,6 +126,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[France Travail](https://www.francetravail.fr)|[YesWeHack](https://vdp.francetravail.fr)|-|The security.txt still points to the old vdp.pole-emploi.fr address, which no longer resolves.|
 |[Gandi](https://www.gandi.net)|[Policy](https://www.gandi.net/fr/security-acknowledgements)<br>[security.txt](https://www.gandi.net/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
 |[Geduk](https://geduk.fr)|[Policy](https://geduk.fr/securite/)|-|The French learning management system by CVBSP takes reports through its website.|
+|[Generali France](https://www.generali.fr)|[Policy](https://vdp.generali.fr/p/Policy)<br>[security.txt](https://www.generali.fr/sites/default/files-d8/2025-02/security.txt)|-|The French insurer takes reports through a disclosure page run with YesWeHack.|
 |[GitGuardian](https://www.gitguardian.com)|[YesWeHack](https://vdp.gitguardian.com/)|-|The security.txt expired on 2025-12-31, the VDP is still online.|
 |[GTT Marine](https://www.gttmarine.fr)|[Policy](https://www.gttmarine.fr/support/report-a-cybersecurity-vulnerability)|-|The French maritime data company takes reports at cybersecurity@gttmarine.fr.|
 |[Hermès](https://www.hermes.com)|[YesWeHack](https://vdp.hermes.com/)<br>[security.txt](https://www.hermes.com/.well-known/security.txt)|-|-|
@@ -155,6 +156,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Pluxee](https://www.pluxeegroup.com)|[YesWeHack](https://pluxee.vulnerability-disclosure.com)|-|-|
 |[PRACARTIS](https://pracartis.fr)|[Policy](https://pracartis.fr/securite/)<br>[security.txt](https://pracartis.fr/.well-known/security.txt)|-|The French precision machining company takes reports at it@pracartis.fr.|
 |[RDMC](https://www.rdmc.fr)|[Policy](https://www.rdmc.fr/en/trust-center/disclosure)|-|The IT and hosting company from Cergy takes reports at security@rdmc.fr. It pays no reward.|
+|[Région Grand Est](https://www.grandest.fr)|[Policy](https://www.grandest.fr/politique-de-divulgation/)<br>[security.txt](https://www.ceser-grandest.fr/.well-known/security.txt)|-|The regional council takes reports through the policy page that its contact file links. The page blocks automated visits.|
 |[Renault Group](https://www.renaultgroup.com)|[Policy](https://www.renaultgroup.com/en/vulnerability-disclosure-policy/)|-|-|
 |[RésoSports](https://resosports.fr)|[Policy](https://resosports.fr/securite)<br>[security.txt](https://resosports.fr/.well-known/security.txt)|-|The French sports prediction game takes reports at contact@resosports.fr.|
 |[Rix](https://www.rix.fr)|[Policy](https://www.rix.fr/responsible-disclosure/)<br>[security.txt](https://www.rix.fr/.well-known/security.txt)|-|The French hosting company for critical applications takes reports at security@rix.fr.|
@@ -197,6 +199,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 
 |Organization|Reporting|Notes and source|
 |---|---|---|
+|[Actual Group](https://www.esup.fr) - [ESUP](https://www.esup.fr)|[security.txt](https://www.esup.fr/.well-known/security.txt)|The French staffing group gives security@actualgroup.com on the site of its business school.<br>[ESUP website](https://www.esup.fr)|
 |[Adservio](https://adservio.fr)|[security.txt](https://adservio.fr/.well-known/security.txt)|The French IT consulting company gives securite@adservio.fr.<br>[Adservio website](https://adservio.fr)|
 |[Advitam](https://advitam.fr)|[security.txt](https://advitam.fr/.well-known/security.txt)|The French funeral company gives security@advitam.fr.<br>[Advitam website](https://advitam.fr)|
 |[AG2R La Mondiale](https://www.ag2rlamondiale.fr)|[security.txt](https://www.aidonslesnotres.fr/.well-known/security.txt)|The security.txt served for ag2rlamondiale.fr names the group CERT.|
@@ -217,7 +220,9 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Bpifrance](https://www.bpifrance.fr)|[security.txt](https://www.bpifrance.fr/.well-known/security.txt)|-|
 |[BRGM](https://www.brgm.fr/fr)|[security.txt](https://www.brgm.fr/.well-known/security.txt)|The French geological survey gives incident-ssi@brgm.fr.<br>[BRGM website](https://www.brgm.fr/fr)|
 |[Bureau Veritas](https://bureauveritas.com)|[security.txt](https://group.bureauveritas.com/.well-known/security.txt)|The contact file of the testing and certification group in Courbevoie gives security@bureauveritas.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/969500TPU5T3HA5D1F11)|
+|[Burger King France](https://www.burgerking.fr)|[security.txt](https://www.burgerking.fr/.well-known/security.txt)|The French restaurant operator takes reports through a Yogosha form that the contact file links.<br>[Burger King France website](https://www.burgerking.fr)|
 |[Butagaz](https://www.butagaz.fr)|[security.txt](https://www.butagaz.fr/security.txt)|The French gas and electricity supplier gives securite.web@butagaz.com.<br>[Butagaz website](https://www.butagaz.fr/)|
+|[ChapsVision](https://www.chapsvision.com)|[security.txt](https://www.chapsvision.com/.well-known/security.txt)|The French data and intelligence software company gives security@chapsvision.com.<br>[ChapsVision website](https://www.chapsvision.com)|
 |[Châteauneuf-Grasse](https://ville-chateauneuf.fr)|[security.txt](https://ville-chateauneuf.fr/.well-known/security.txt)|The town near Grasse gives security@ville-chateauneuf.fr.<br>[Châteauneuf-Grasse website](https://ville-chateauneuf.fr)|
 |[Clever Cloud](https://www.clever.cloud)|[security.txt](https://clever.cloud/.well-known/security.txt)|-|
 |[Coface](https://coface.com)|[security.txt](https://coface.com/.well-known/security.txt)|The contact file of the credit insurer in Bois-Colombes gives security-txt@coface.com and expires on 2026-12-31.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/96950025N07LTJYFSN57)|
@@ -227,21 +232,26 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Cultura](https://www.cultura.com)|[security.txt](https://www.cultura.com/.well-known/security.txt)|-|
 |[Dhala](https://dhala.fr)|[security.txt](https://dhala.fr/.well-known/security.txt)|The cyber security company from Paris gives security@dha.la.<br>[Dhala website](https://dhala.fr)|
 |[DigDeo](https://www.digdeo.fr)|[security.txt](https://www.digdeo.fr/.well-known/security.txt)|The French web hosting and open source company gives security@digdeo.fr.<br>[DigDeo legal notice](https://www.digdeo.fr/mentions-legales)|
+|[Distrivizion](https://www.distrivizion.fr)|[security.txt](https://www.distrivizion.fr/.well-known/security.txt)|The video surveillance distributor on La Réunion gives securite@distrivizion.fr.<br>[Distrivizion website](https://www.distrivizion.fr)|
 |[Ekwateur](https://ekwateur.fr)|[security.txt](https://ekwateur.fr/.well-known/security.txt)|The French green energy supplier gives security@ekwateur.fr.<br>[Ekwateur website](https://ekwateur.fr)|
 |[Equans](https://www.equans.com)|[security.txt](https://www.equans.com/.well-known/security.txt)|The technical services group in Courbevoie names its security team at csirt@equans.com and gives an encryption key.<br>[GLEIF company record](https://search.gleif.org/#/record/969500YC6ZKE2VXLI756)|
 |[Eurêkom](https://eurekom.fr)|[security.txt](https://eurekom.fr/.well-known/security.txt)|The network training company from Rennes gives security@eurekom.fr.<br>[Eurêkom website](https://eurekom.fr)|
+|[FDJ United](https://www.unibet.fr) - [Unibet France](https://www.unibet.fr)|[security.txt](https://www.unibet.fr/.well-known/security.txt)|The French betting sites Unibet and ZEturf give csirt@kindredgroup.com.<br>[Unibet France website](https://www.unibet.fr)|
 |[Gagnac-sur-Garonne](https://www.gagnac-sur-garonne.fr)|[security.txt](https://gagnac-sur-garonne.fr/.well-known/security.txt)|The town near Toulouse gives security@gagnac-sur-garonne.fr.<br>[Gagnac-sur-Garonne website](https://www.gagnac-sur-garonne.fr)|
 |[Gameloft](https://www.gameloft.com)|[security.txt](https://www.gameloft.com/.well-known/security.txt)|-|
 |[Grasp](https://grasp.gg)|[security.txt](https://grasp.gg/.well-known/security.txt)|The contact file gives support@grasp.gg and expires on 2027-12-15. Grasp SAS in Tours makes media buying software.<br>[Grasp privacy statement](https://grasp.gg/privacy)|
 |[Groupe CEO](https://groupeceo.fr)|[security.txt](https://groupeceo.fr/.well-known/security.txt)|The telecom and IT company from Montpellier gives security@groupeceo.fr.<br>[Groupe CEO website](https://groupeceo.fr)|
 |[Groupe Cyllene](https://groupe-cyllene.com)|[security.txt](https://groupe-cyllene.com/.well-known/security.txt)|The contact file of the hosting company in Nanterre gives website-security@groupe-cyllene.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/9695001FXZ7WL4QZFG81)|
 |[Hebeko](https://hebeko.fr)|[security.txt](https://hebeko.fr/.well-known/security.txt)|The French IT company that sets up La Suite numérique and Linux desktops gives security@hebeko.fr.<br>[Hebeko website](https://hebeko.fr)|
+|[Hello Watt](https://www.hellowatt.fr)|[security.txt](https://www.hellowatt.fr/.well-known/security.txt)|The French energy advice and comparison company gives securite@hellowatt.fr.<br>[Hello Watt website](https://www.hellowatt.fr)|
 |[HiPay](https://www.hipay.com)|[security.txt](https://www.hipay.com/.well-known/security.txt)|-|
 |[HomeServe France](https://www.homeserve.fr)|[security.txt](https://www.homeserve.fr/.well-known/security.txt)|The home repair company in Lyon gives vulnerability@homeserve.fr.<br>[HomeServe legal notice](https://www.homeserve.fr/mentions-legales)|
 |[Infopro Digital](https://webikeo.fr) - [Webikeo](https://webikeo.fr)|[security.txt](https://webikeo.fr/security.txt)|The French webinar platform gives ssi@infopro-digital.com, the mailbox of its parent company.<br>[Webikeo website](https://webikeo.fr)|
 |[Integral System](https://www.integral-system.fr)|[security.txt](https://www.integral-system.fr/.well-known/security.txt)|The French industrial computer distributor gives security@integral-system.fr.<br>[Integral System website](https://www.integral-system.fr/fr_FR/)|
 |[Irisio](https://irisio.fr)|[security.txt](https://irisio.fr/security.txt)|The web and communication agency from Prades gives securitytxt@irisio.fr.<br>[Irisio website](https://irisio.fr)|
 |[IRSAM](https://www.irsam.fr)|[security.txt](https://www.irsam.fr/.well-known/security.txt)|The association from Marseille for people with sensory disabilities gives dsi-securite@irsam.fr.<br>[IRSAM website](https://www.irsam.fr)|
+|[KparK](https://www.kpark.fr)|[security.txt](https://www.kpark.fr/.well-known/security.txt)|The French window company gives security@kpark-groupe.com.<br>[KparK website](https://www.kpark.fr)|
+|[L'Agefi](https://www.agefi.fr)|[security.txt](https://www.agefi.fr/.well-known/security.txt)|The French financial newspaper gives security@beymedias.fr, the mailbox of its publisher Bey Médias.<br>[L'Agefi website](https://www.agefi.fr)|
 |[L'NKBOOT](https://www.lnkboot.fr)|[security.txt](https://lnkboot.fr/.well-known/security.txt)|The French web development company gives securite@lnkboot.fr.<br>[L'NKBOOT website](https://www.lnkboot.fr)|
 |[L'Opinion](https://www.lopinion.fr)|[security.txt](https://www.lopinion.fr/.well-known/security.txt)|The French daily newspaper gives security@beymedias.fr, the mailbox of its publisher Bey Médias.<br>[L'Opinion terms of use](https://www.lopinion.fr/conditions-generales-d-utilisation)|
 |[La Redoute](https://www.laredoute.fr)|[security.txt](https://www.laredoute.fr/.well-known/security.txt)|The contact file of the Roubaix fashion and home shop links to a report form on Yogosha. The file expired on 2025-12-31 and its policy page blocks automated reading.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/969500N8478XR49SLX54)|
@@ -250,9 +260,11 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Leroy Merlin](https://www.leroymerlin.fr)|[security.txt](https://www.leroymerlin.it/.well-known/security.txt)|The contact file on the Italian site gives the French company's address, csirt@leroymerlin.fr. The home improvement chain is based in Ronchin.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/549300MIFJ37MRBXG431)|
 |[Libriciel](https://www.libriciel.fr)|[security.txt](https://libriciel.fr/.well-known/security.txt)|The French software cooperative for public bodies gives rssi@libriciel.coop.<br>[Libriciel website](https://www.libriciel.fr/)|
 |[Loir-et-Cher](https://www.departement41.fr)|[security.txt](https://www.departement41.fr/.well-known/security.txt)|The French department gives rssi@departement41.fr.<br>[Loir-et-Cher website](https://www.departement41.fr/)|
+|[Lucca](https://www.lucca.fr)|[security.txt](https://www.lucca.fr/.well-known/security.txt)|The French HR software company gives security@luccasoftware.com.<br>[Lucca website](https://www.lucca.fr)|
 |[Lydia Solutions](https://lydia-app.com) - [Sumeria](https://sumeria.eu)|[security.txt](https://lydia-app.com/.well-known/security.txt)|-|
 |[M6 Group](https://www.groupem6.fr)|[security.txt](https://www.m6.fr/.well-known/security.txt)|Contact goes to Bedrock Streaming, the M6 streaming technology company.|
 |[macompta.fr](https://www.macompta.fr)|[security.txt](https://www.macompta.fr/.well-known/security.txt)|The French online accounting software gives rssi@macompta.fr.<br>[macompta.fr website](https://www.macompta.fr/)|
+|[Mafutureboîte](https://mafutureboite.fr)|[security.txt](https://mafutureboite.fr/.well-known/security.txt)|The French job and brand platform gives security@mafutureboite.com.<br>[Mafutureboîte website](https://mafutureboite.fr)|
 |[Make IT Safe](https://www.makeitsafe.fr)|[security.txt](https://www.makeitsafe.fr/.well-known/security.txt)|The French compliance software company gives rssi@makeitsafe.fr.<br>[Make IT Safe website](https://www.makeitsafe.fr)|
 |[ManoMano](https://www.manomano.fr)|[security.txt](https://www.manomano.fr/.well-known/security.txt)|The French DIY marketplace gives security@manomano.com. The HackerOne page named in the file is not public.<br>[ManoMano website](https://www.manomano.fr)|
 |[Mappy](https://fr.mappy.com)|[security.txt](https://fr.mappy.com/.well-known/security.txt)|The French maps and route planner gives security@mappy.com.<br>[Mappy website](https://fr.mappy.com)|
@@ -263,7 +275,9 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Monoprix](https://www.monoprix.fr)|[security.txt](https://www.monoprix.fr/.well-known/security.txt)|The French supermarket chain gives websecurity@monoprix.fr.<br>[Monoprix website](https://www.monoprix.fr)|
 |[MSA](https://www.msa.fr)|[security.txt](https://www.msa.fr/.well-known/security.txt)|Agricultural social security fund; contact includes the CERT of the social security bodies.|
 |[Neverhack](https://neverhack.com)|[security.txt](https://neverhack.com/.well-known/security.txt)|The contact file of the French cybersecurity company gives security@neverhack.com and expires on 2027-01-01.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/9695007G0F9DPOCJL426)|
+|[Next Decision](https://next-decision.fr)|[security.txt](https://next-decision.fr/security.txt)|The data consulting company from Nantes gives rssi@nextdecision.fr.<br>[Next Decision website](https://next-decision.fr)|
 |[Norauto](https://www.norauto.fr)|[security.txt](https://www.norauto.fr/.well-known/security.txt)|The French car service and parts chain takes reports through a Yogosha form that the contact file links.<br>[Norauto website](https://www.norauto.fr)|
+|[Notariat Services](https://www.immonot.com) - [Immonot](https://www.immonot.com)|[security.txt](https://www.immonot.com/.well-known/security.txt)|The French property site for notaries gives security@immonot.com.<br>[Immonot website](https://www.immonot.com)|
 |[Numberly](https://numberly.com)|[security.txt](https://numberly.com/.well-known/security.txt)|The contact file of the marketing company in Paris gives security@numberly.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/9695009UQ3QIRQZAWU89)|
 |[Octopuce](https://www.octopuce.fr)|[security.txt](https://www.octopuce.fr/.well-known/security.txt)|The French hosting company gives rssi@octopuce.fr.<br>[Octopuce website](https://www.octopuce.fr/)|
 |[Orange](https://www.orange.com)|[security.txt](https://www.orange.fr/.well-known/security.txt)|-|
@@ -271,6 +285,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Padoa](https://www.padoa.fr)|[security.txt](https://www.padoa.fr/_functions/securitytxt)|The French occupational health software company gives security@padoa-group.com.<br>[Padoa website](https://www.padoa.fr/)|
 |[PEReN](https://www.peren.gouv.fr)|[security.txt](https://www.peren.gouv.fr/.well-known/security.txt)|The French government expert centre for platform regulation gives contact.securite@peren.gouv.fr.<br>[PEReN website](https://www.peren.gouv.fr/fr/)|
 |[Prisjakt](https://ledenicheur.fr) - [leDénicheur](https://ledenicheur.fr)|[security.txt](https://ledenicheur.fr/.well-known/security.txt)|The French version of the price comparison service gives security@ledenicheur.fr.<br>[Prisjakt website](https://ledenicheur.fr)|
+|[Publilegal](https://registre-numerique.fr) - [Registre numérique](https://registre-numerique.fr)|[security.txt](https://registre-numerique.fr/.well-known/security.txt)|The French public inquiry platform gives securite@publilegal.fr.<br>[Registre numérique website](https://registre-numerique.fr)|
 |[Qonto](https://qonto.com)|[security.txt](https://qonto.com/.well-known/security.txt)|-|
 |[Qwant](https://www.qwant.com)|[security.txt](https://www.qwant.com/.well-known/security.txt)|security.txt also links a YesWeHack program that is no longer publicly listed.|
 |[Radio France](https://www.radiofrance.fr)|[security.txt](https://www.radiofrance.fr/.well-known/security.txt)|-|
@@ -293,6 +308,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[URLR](https://www.urlr.me)|[security.txt](https://www.urlr.me/.well-known/security.txt)|The contact file gives security@urlr-mail.com and expires on 2027-11-26. The company runs the link shortener from Orléans.<br>[URLR legal notice](https://www.urlr.me/en/legal-notices/)|
 |[Vacances Réunion](https://vacancesreunion.fr)|[security.txt](https://vacancesreunion.fr/.well-known/security.txt/)|The travel guide for La Réunion gives securite@vacancesreunion.fr.<br>[Vacances Réunion website](https://vacancesreunion.fr/)|
 |[Vestiaire Collective](https://www.vestiairecollective.com)|[security.txt](https://www.vestiairecollective.com/.well-known/security.txt)|-|
+|[Viasanté](https://www.viasante.fr)|[security.txt](https://www.viasante.fr/.well-known/security.txt)|The French health insurance mutual gives alertes.ssi@viasante.fr.<br>[Viasanté website](https://www.viasante.fr)|
 |[Ville d'Albi](https://albi.fr)|[security.txt](https://albi.fr/.well-known/security.txt)|The French city gives dsi-securite@mairie-albi.fr.<br>[Ville d'Albi website](https://albi.fr)|
 |[Ville d'Orléans](https://www.orleans.fr)|[security.txt](https://www.orleans.fr/.well-known/security.txt)|The French city gives security@orleans-metropole.fr.<br>[Ville d'Orléans website](https://www.orleans.fr/)|
 |[Villejuif](https://www.villejuif.fr)|[security.txt](https://villejuif.fr/.well-known/security.txt)|The city near Paris gives ssi@villejuif.fr.<br>[Villejuif website](https://www.villejuif.fr/accueil)|

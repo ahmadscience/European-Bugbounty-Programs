@@ -11821,3 +11821,14 @@
   source: https://bugcrowd.com/a22b9798-491e-4d3a-87f3-a69484e02a2f/external/report
   source_name: Sixt vulnerability disclosure policy
   comment: The German car rental company takes reports through a Bugcrowd form.
+
+- name: supermagnete
+  url: https://www.supermagnete.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.supermagnete.fr/.well-known/security.txt
+  source: https://www.supermagnete.de/eng/
+  source_name: supermagnete website
+  comment: The magnet shop run by Webcraft GmbH in Gottmadingen gives security@webcraft.ch.

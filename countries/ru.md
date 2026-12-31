@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Russia: 125 bug bounties, 9 disclosure policies and 21 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Russia: 125 bug bounties, 9 disclosure policies and 28 security contacts, each with a link to its source.
 
-**155 named entries** · 155 active · 0 uncertain · 0 paused
+**162 named entries** · 162 active · 0 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (125) · [Disclosure policies](#disclosure-policies) (9) · [Contact only](#contact-only) (21) · [Hall of Fame](#hall-of-fame) (2)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (125) · [Disclosure policies](#disclosure-policies) (9) · [Contact only](#contact-only) (28) · [Hall of Fame](#hall-of-fame) (2)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -166,8 +166,12 @@ Only a reporting channel is documented, such as a `security.txt`.
 
 |Organization|Reporting|Notes and source|
 |---|---|---|
+|[1C-Bitrix](https://www.1c-bitrix.ru)|[security.txt](https://www.1c-bitrix.ru/.well-known/security.txt)|The Russian maker of the Bitrix site builder and Bitrix24 gives bugbounty@bitrix.ru.<br>[1C-Bitrix website](https://www.1c-bitrix.ru)|
+|[AGIMA](https://www.agima.ru)|[security.txt](https://www.agima.ru/.well-known/security.txt)|The Russian digital agency gives security@agima.ru.<br>[AGIMA website](https://www.agima.ru)|
 |[Baltika](https://baltika.ru)|[security.txt](https://www.baltika.ru/.well-known/security.txt)|The Russian brewery gives itsecurity@baltika.com.|
 |[Beeline](https://www.beeline.ru)|[security.txt](https://beeline.ru/.well-known/security.txt)|The Russian mobile operator gives securitytxt@beeline.ru.<br>[Beeline website](https://moskva.beeline.ru/customers/products/)|
+|[Blago](https://gcblago.ru)|[security.txt](https://gcblago.ru/.well-known/security.txt)|The Russian vegetable oil producer gives it_security@gcblago.ru.<br>[Blago website](https://gcblago.ru)|
+|[Bureau 4276](https://4276.ru)|[security.txt](https://4276.ru/.well-known/security.txt)|The Moscow software and digital forensics company gives security@4276.ru.<br>[Bureau 4276 website](https://4276.ru)|
 |[Chatium](https://chatium.ru)|[security.txt](https://chatium.ru/.well-known/security.txt)|The Russian app and workspace platform gives security@chatium.ru.<br>[Chatium website](https://chatium.ru)|
 |[City of Moscow](https://www.mos.ru)|[security.txt](https://www.mos.ru/.well-known/security.txt)|The Moscow city government gives infosec@mos.ru.<br>[Moscow city website](https://www.mos.ru)|
 |[Doctor Web](https://www.drweb.ru)|[security.txt](https://www.drweb.ru/.well-known/security.txt)|The Russian antivirus company takes reports through a security form on its support site.<br>[Doctor Web security form](https://support.drweb.ru/new/security/)|
@@ -178,8 +182,10 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Ingosstrakh](https://www.ingos.ru)|[security.txt](https://www.ingos.ru/.well-known/security.txt)|The Russian insurance company gives security@ingos.ru.<br>[Ingosstrakh website](https://www.ingos.ru)|
 |[ITSpeaker](https://itspeaker.ru)|[security.txt](https://itspeaker.ru/.well-known/security.txt)|The Russian IT news site gives bug-bounty@itspeaker.ru.<br>[ITSpeaker website](https://itspeaker.ru)|
 |[Krassystem](https://krassystem-service.ru)|[security.txt](https://krassystem-service.ru/.well-known/security.txt)|The IT service company from Krasnogorsk gives security@krassystem-service.ru.<br>[Krassystem website](https://krassystem-service.ru)|
+|[Kupibilet](https://www.kupibilet.ru)|[security.txt](https://www.kupibilet.ru/.well-known/security.txt)|The Russian ticket booking service gives iib@kupibilet.ru.<br>[Kupibilet website](https://www.kupibilet.ru)|
 |[MTS Bank](https://mtsdengi.ru)|[security.txt](https://mtsdengi.ru/security.txt)|The Russian bank gives security-bug@mtsbank.ru on its MTS Money website.<br>[MTS Money website](https://mtsdengi.ru)|
 |[NewsVL.ru](https://www.newsvl.ru)|[security.txt](https://www.newsvl.ru/.well-known/security.txt)|The news site from Vladivostok gives security@newsvl.ru.<br>[NewsVL.ru website](https://www.newsvl.ru/)|
+|[NSPK](https://privetmir.ru)|[security.txt](https://privetmir.ru/.well-known/security.txt)|The operator of the Mir payment system gives sec_alert@nspk.ru.<br>[Privet Mir website](https://privetmir.ru)|
 |[Stackfort](https://stackfort.ru)|[security.txt](https://stackfort.ru/.well-known/security.txt)|The Russian customer data platform company gives security@stackfort.ru.<br>[Stackfort website](https://stackfort.ru)|
 |[STORE-SERVER](https://store-server.ru)|[security.txt](https://store-server.ru/.well-known/security.txt)|The server hardware shop from Moscow gives security@store-server.ru.<br>[STORE-SERVER website](https://store-server.ru)|
 |[Tensor](https://tensor.ru)|[security.txt](https://tensor.ru/.well-known/security.txt)|The business software company in Yaroslavl, maker of Saby, takes reports at security@tensor.ru. The file says a bug bounty is still being prepared. It expires on 2027-01-30.<br>[Tensor contacts](https://tensor.ru/contacts)|
@@ -187,6 +193,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[TruckFuel](https://truckfuel.ru)|[security.txt](https://truckfuel.ru/.well-known/security.txt)|The Russian fuel service for truck fleets gives security@truckfuel.ru.<br>[TruckFuel website](https://truckfuel.ru)|
 |[UGift](https://ugift.ru)|[security.txt](https://ugift.ru/.well-known/security.txt)|The Russian gift certificate service gives security@ugift.ru.<br>[UGift website](https://ugift.ru)|
 |[VL.ru](https://www.vl.ru)|[security.txt](https://www.vl.ru/.well-known/security.txt)|The city portal of Vladivostok gives security@vl.ru.<br>[VL.ru website](https://www.vl.ru/)|
+|[Volgograd State University](https://volsu.ru)|[security.txt](https://volsu.ru/.well-known/security.txt)|The university gives oib@volsu.ru, its information security office.<br>[Volgograd State University website](https://volsu.ru)|
 
 ## Hall of Fame
 

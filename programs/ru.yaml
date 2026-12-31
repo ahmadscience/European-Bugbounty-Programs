@@ -1808,3 +1808,80 @@
   source: https://www.dvhab.ru/
   source_name: DVHAB website
   comment: The city portal of Khabarovsk gives security@dvhab.ru.
+
+- name: NSPK
+  url: https://privetmir.ru
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://privetmir.ru/.well-known/security.txt
+  source: https://privetmir.ru
+  source_name: Privet Mir website
+  comment: The operator of the Mir payment system gives sec_alert@nspk.ru.
+
+- name: "1C-Bitrix"
+  url: https://www.1c-bitrix.ru
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.1c-bitrix.ru/.well-known/security.txt
+  source: https://www.1c-bitrix.ru
+  source_name: 1C-Bitrix website
+  comment: The Russian maker of the Bitrix site builder and Bitrix24 gives bugbounty@bitrix.ru.
+
+- name: Kupibilet
+  url: https://www.kupibilet.ru
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.kupibilet.ru/.well-known/security.txt
+  source: https://www.kupibilet.ru
+  source_name: Kupibilet website
+  comment: The Russian ticket booking service gives iib@kupibilet.ru.
+
+- name: AGIMA
+  url: https://www.agima.ru
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.agima.ru/.well-known/security.txt
+  source: https://www.agima.ru
+  source_name: AGIMA website
+  comment: The Russian digital agency gives security@agima.ru.
+
+- name: Volgograd State University
+  url: https://volsu.ru
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://volsu.ru/.well-known/security.txt
+  source: https://volsu.ru
+  source_name: Volgograd State University website
+  comment: The university gives oib@volsu.ru, its information security office.
+
+- name: Blago
+  url: https://gcblago.ru
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://gcblago.ru/.well-known/security.txt
+  source: https://gcblago.ru
+  source_name: Blago website
+  comment: The Russian vegetable oil producer gives it_security@gcblago.ru.
+
+- name: Bureau 4276
+  url: https://4276.ru
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://4276.ru/.well-known/security.txt
+  source: https://4276.ru
+  source_name: Bureau 4276 website
+  comment: The Moscow software and digital forensics company gives security@4276.ru.
