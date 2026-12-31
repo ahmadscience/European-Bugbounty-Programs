@@ -10613,3 +10613,14 @@
   source: https://www.tisda.nl/cvd-responsible-disclosure-beleid/
   source_name: TISDA policy
   comment: The Dutch web design agency takes reports through its website.
+
+- name: Tripper
+  url: https://www.tripper.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.tripper.nl/.well-known/security.txt
+  source: https://www.tripper.nl
+  source_name: Tripper website
+  comment: The Dutch deals website gives security@houseoftickets.nl.

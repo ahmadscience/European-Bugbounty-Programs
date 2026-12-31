@@ -1572,3 +1572,71 @@
   source: https://www.abcp.ru/.well-known/security-policy.html
   source_name: ABCP policy
   comment: The Russian platform for auto parts shops takes reports at infosec@abcp.online. Many shops that run on it show the same contact.
+
+- name: Infolog24
+  url: https://www.infolog24.ru
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.infolog24.ru/.well-known/security.txt
+  source: https://www.infolog24.ru/
+  source_name: Infolog24 website
+  comment: The Russian service for truck permits and transport documents gives security@infolog24.ru.
+
+- name: MoySklad
+  url: https://www.moysklad.ru
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.moysklad.ru
+  rewards: [money]
+  security_txt: https://www.moysklad.ru/security.txt
+  source: https://bugbounty.moysklad.ru
+  source_name: MoySklad policy
+  comment: The Russian cloud inventory software company takes reports at security@moysklad.ru. The program pays up to RUB 900,000 for critical flaws.
+
+- name: MTS Bank
+  url: https://mtsdengi.ru
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://mtsdengi.ru/security.txt
+  source: https://mtsdengi.ru
+  source_name: MTS Money website
+  comment: The Russian bank gives security-bug@mtsbank.ru on its MTS Money website.
+
+- name: City of Moscow
+  url: https://www.mos.ru
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.mos.ru/.well-known/security.txt
+  source: https://www.mos.ru
+  source_name: Moscow city website
+  comment: The Moscow city government gives infosec@mos.ru.
+
+- name: The Personal
+  url: https://thepersonal.ru
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://thepersonal.ru/.well-known/security.txt
+  source: https://thepersonal.ru
+  source_name: The Personal website
+  comment: The Russian online gallery for prints and posters gives security@thepersonal.ru.
+
+- name: D-Extra
+  url: https://d-extra.ru
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://d-extra.ru/security/
+  rewards: []
+  security_txt: https://d-extra.ru/.well-known/security.txt
+  source: https://d-extra.ru/security/
+  source_name: D-Extra disclosure page
+  comment: The clinic software company from Novosibirsk takes reports at post@d-extra.ru.

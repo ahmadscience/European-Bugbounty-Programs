@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Russia: 123 bug bounties, 6 disclosure policies and 5 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Russia: 124 bug bounties, 7 disclosure policies and 9 security contacts, each with a link to its source.
 
-**134 named entries** · 134 active · 0 uncertain · 0 paused
+**140 named entries** · 140 active · 0 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (123) · [Disclosure policies](#disclosure-policies) (6) · [Contact only](#contact-only) (5) · [Hall of Fame](#hall-of-fame) (2)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (124) · [Disclosure policies](#disclosure-policies) (7) · [Contact only](#contact-only) (9) · [Hall of Fame](#hall-of-fame) (2)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -14,7 +14,7 @@ Read the organization's current terms before testing. Neither this list nor a `s
 
 ## Public bug bounties
 
-Active programs with cash rewards · **123**
+Active programs with cash rewards · **124**
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
@@ -57,6 +57,7 @@ Active programs with cash rewards · **123**
 |[Ministry of Digital Development of Russia](https://digital.gov.ru) - NSUD|[BI.ZONE Bug Bounty](https://bugbounty.bi.zone/companies/fgis-eip-nsud/main)|<span title="Money">💰</span>|The national data management system of Russia. The program pays up to RUB 500,000.|
 |[Ministry of Digital Development of Russia](https://digital.gov.ru) - SMEV|[BI.ZONE Bug Bounty](https://bugbounty.bi.zone/companies/fgis-smev/main)|<span title="Money">💰</span>|The data exchange system between Russian public bodies. The program pays up to RUB 1,000,000.|
 |[Ministry of Digital Development of Russia](https://digital.gov.ru) - Unified Biometric System|[BI.ZONE Bug Bounty](https://bugbounty.bi.zone/companies/gis-ebs/main)|<span title="Money">💰</span>|The national biometric system of Russia. The program pays up to RUB 1,000,000.|
+|[MoySklad](https://www.moysklad.ru)|[Policy](https://bugbounty.moysklad.ru)<br>[security.txt](https://www.moysklad.ru/security.txt)|<span title="Money">💰</span>|The Russian cloud inventory software company takes reports at security@moysklad.ru. The program pays up to RUB 900,000 for critical flaws.|
 |[MTS Link](https://mts-link.ru)|[Policy](https://bugbounty.mts-link.ru/)|<span title="Money">💰</span>|The self-hosted programme pays RUB 1,000 to RUB 100,000 and accepts reports at security@webinar.ru. The contacts place OOO Webinar Technologies in Moscow.<br>[MTS Link contacts](https://mts-link.ru/contacts)|
 |[Okko](https://okko.tv)|[Standoff 365](https://bugbounty.standoff365.com/en-US/programs/okko)|<span title="Money">💰</span>|The Russian streaming service. The program pays up to RUB 500,000.|
 |[Ozon](https://corp.ozon.ru)|[Standoff 365](https://bugbounty.standoff365.com/en-US/programs/ozon)|<span title="Money">💰</span>|The public programme pays up to RUB 1,000,000. Ozon's help page lists Standoff 365 and BI.ZONE, and the operator is OOO Internet Resheniya in Moscow.<br>[Ozon bug bounty help page](https://docs.ozon.ru/common/my-settings/bezopasnost/bugbounty/)|
@@ -149,6 +150,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
 |[ABCP](https://www.abcp.ru)|[Policy](https://www.abcp.ru/.well-known/security-policy.html)<br>[security.txt](https://www.abcp.ru/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The Russian platform for auto parts shops takes reports at infosec@abcp.online. Many shops that run on it show the same contact.|
+|[D-Extra](https://d-extra.ru)|[Policy](https://d-extra.ru/security/)<br>[security.txt](https://d-extra.ru/.well-known/security.txt)|-|The clinic software company from Novosibirsk takes reports at post@d-extra.ru.|
 |[Domodedovo Airport](https://dme.ru)|[Policy](https://dme.ru/security/disclosure-policy/)<br>[security.txt](https://dme.ru/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The policy gives security@dme.ru and optional public recognition by agreement. The group page places OOO Domodedovo International Airport in Moscow Oblast.<br>[Domodedovo group information](https://business.dme.ru/company/group/daf)|
 |[Immortal Regiment](https://polkrf.ru) - Moy Polk|[BugBounty.ru](https://bugbounty.ru/app/programs/moi-polk)|-|The Russian site of the memorial movement. The program does not pay rewards.|
 |[RuDesktop](https://rudesktop.ru)|[Policy](https://rudesktop.ru/security/disclosure)<br>[security.txt](https://rudesktop.ru/.well-known/security.txt)|-|The policy gives security@rudesktop.ru, and the contacts place the company in Moscow.<br>[RuDesktop contacts](https://rudesktop.ru/contacts/)|
@@ -162,10 +164,14 @@ Only a reporting channel is documented, such as a `security.txt`.
 |Organization|Reporting|Notes and source|
 |---|---|---|
 |[Beeline](https://www.beeline.ru)|[security.txt](https://beeline.ru/.well-known/security.txt)|The Russian mobile operator gives securitytxt@beeline.ru.<br>[Beeline website](https://moskva.beeline.ru/customers/products/)|
+|[City of Moscow](https://www.mos.ru)|[security.txt](https://www.mos.ru/.well-known/security.txt)|The Moscow city government gives infosec@mos.ru.<br>[Moscow city website](https://www.mos.ru)|
 |[Easyhoster](https://easyhoster.ru)|[security.txt](https://easyhoster.ru/.well-known/security.txt)|The Russian web hosting company gives security@easyhoster.ru.<br>[Easyhoster website](https://easyhoster.ru)|
+|[Infolog24](https://www.infolog24.ru)|[security.txt](https://www.infolog24.ru/.well-known/security.txt)|The Russian service for truck permits and transport documents gives security@infolog24.ru.<br>[Infolog24 website](https://www.infolog24.ru/)|
 |[Krassystem](https://krassystem-service.ru)|[security.txt](https://krassystem-service.ru/.well-known/security.txt)|The IT service company from Krasnogorsk gives security@krassystem-service.ru.<br>[Krassystem website](https://krassystem-service.ru)|
+|[MTS Bank](https://mtsdengi.ru)|[security.txt](https://mtsdengi.ru/security.txt)|The Russian bank gives security-bug@mtsbank.ru on its MTS Money website.<br>[MTS Money website](https://mtsdengi.ru)|
 |[NewsVL.ru](https://www.newsvl.ru)|[security.txt](https://www.newsvl.ru/.well-known/security.txt)|The news site from Vladivostok gives security@newsvl.ru.<br>[NewsVL.ru website](https://www.newsvl.ru/)|
 |[Tensor](https://tensor.ru)|[security.txt](https://tensor.ru/.well-known/security.txt)|The business software company in Yaroslavl, maker of Saby, takes reports at security@tensor.ru. The file says a bug bounty is still being prepared. It expires on 2027-01-30.<br>[Tensor contacts](https://tensor.ru/contacts)|
+|[The Personal](https://thepersonal.ru)|[security.txt](https://thepersonal.ru/.well-known/security.txt)|The Russian online gallery for prints and posters gives security@thepersonal.ru.<br>[The Personal website](https://thepersonal.ru)|
 
 ## Hall of Fame
 

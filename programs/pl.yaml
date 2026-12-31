@@ -175,16 +175,6 @@
   rewards: []
   security_txt: https://home.pl/.well-known/security.txt
 
-- name: IAI
-  url: https://www.idosell.com
-  unit: IdoSell
-  unit_url: https://www.idosell.com
-  platform: none
-  visibility: public
-  type: contact-only
-  rewards: []
-  security_txt: https://iai-sa.com/.well-known/security.txt
-
 - name: InPost
   url: https://inpost.pl
   platform: none

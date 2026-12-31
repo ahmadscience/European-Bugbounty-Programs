@@ -11809,3 +11809,15 @@
   source: https://www.nanocomp.com/?page_id=579
   source_name: Nano-Comp policy
   comment: The German electronics manufacturer takes reports at security@nanocomp.com.
+
+- name: Sixt
+  url: https://www.sixt.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://bugcrowd.com/a22b9798-491e-4d3a-87f3-a69484e02a2f/external/report
+  rewards: []
+  security_txt: https://www.sixt.fr/security.txt
+  source: https://bugcrowd.com/a22b9798-491e-4d3a-87f3-a69484e02a2f/external/report
+  source_name: Sixt vulnerability disclosure policy
+  comment: The German car rental company takes reports through a Bugcrowd form.

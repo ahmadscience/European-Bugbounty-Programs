@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in the Netherlands: 38 bug bounties, 551 disclosure policies and 349 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in the Netherlands: 38 bug bounties, 551 disclosure policies and 350 security contacts, each with a link to its source.
 
-**951 named entries** · 938 active · 9 uncertain · 4 paused
+**952 named entries** · 939 active · 9 uncertain · 4 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (34) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (561) · [Contact only](#contact-only) (349) · [Hall of Fame](#hall-of-fame) (55)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (34) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (561) · [Contact only](#contact-only) (350) · [Hall of Fame](#hall-of-fame) (55)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -939,6 +939,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Tribion](https://www.vpo.nl)|[security.txt](https://www.vpo.nl/.well-known/security.txt)|The Dutch private cloud company gives security@vpo.nl.<br>[Tribion website](https://www.vpo.nl/)|
 |[Triple](https://triple.nl)|[security.txt](https://triple.nl/.well-known/security.txt)|The contact file of the digital agency in Alkmaar gives security@triple.nl. The file expired on 2026-05-10.<br>[GLEIF LEI record](https://api.gleif.org/api/v1/lei-records/7245005AWQF0D9EN7S35)|
 |[Triple Audio](https://tripleaudio.nl/en)|[security.txt](https://tripleaudio.nl/.well-known/security.txt)|The Dutch broadcast engineering company gives security@tripleaudio.nl.<br>[Triple Audio website](https://tripleaudio.nl/en)|
+|[Tripper](https://www.tripper.nl)|[security.txt](https://www.tripper.nl/.well-known/security.txt)|The Dutch deals website gives security@houseoftickets.nl.<br>[Tripper website](https://www.tripper.nl)|
 |[Trybes](https://www.trybes.nl)|[security.txt](https://www.trybes.nl/.well-known/security.txt)|The Dutch digital agency for nonprofits gives security@trybes.nl.<br>[Trybes website](https://www.trybes.nl/)|
 |[Ubeeo](https://ubeeo.nl)|[security.txt](https://ubeeo.nl/.well-known/security.txt)|The Dutch recruitment software company gives security@ubeeo.nl.<br>[Ubeeo website](https://ubeeo.nl)|
 |[Udens College](https://www.udenscollege.nl)|[security.txt](https://www.udenscollege.nl/.well-known/security.txt)|The secondary school in Uden gives cert@udenscollege.nl.<br>[Udens College website](https://www.udenscollege.nl)|

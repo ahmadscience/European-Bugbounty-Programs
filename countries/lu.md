@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Luxembourg: 2 bug bounties, 12 disclosure policies and 5 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Luxembourg: 2 bug bounties, 12 disclosure policies and 6 security contacts, each with a link to its source.
 
-**19 named entries** · 19 active · 0 uncertain · 0 paused
+**20 named entries** · 20 active · 0 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (2) · [Disclosure policies](#disclosure-policies) (12) · [Contact only](#contact-only) (5) · [Hall of Fame](#hall-of-fame) (3)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (2) · [Disclosure policies](#disclosure-policies) (12) · [Contact only](#contact-only) (6) · [Hall of Fame](#hall-of-fame) (3)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -49,6 +49,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Allianz](https://www.allianz.com) - [Allianz Luxembourg](https://www.allianz.lu)|[security.txt](https://www.allianz.lu/.well-known/security.txt)|The insurer's Luxembourg company has its own address for reports, security@allianz.lu. The file expires on 2026-12-31.<br>[Allianz Luxembourg website](https://www.allianz.lu/)|
 |[Cegecom](https://cegecom.lu)|[security.txt](https://cegecom.lu/.well-known/security.txt)|The contact file publishes security@eon.com and expires on 2028-03-31.<br>[Cegecom imprint](https://cegecom.lu/de/impressum)|
 |[Commission de Surveillance du Secteur Financier](https://www.cssf.lu)|[security.txt](https://www.cssf.lu/.well-known/security.txt)|The contact file publishes alert.itsecurity@cssf.lu and expires in 2030.<br>[CSSF contacts](https://www.cssf.lu/en/contacts)|
+|[DNXcorp](https://www.dnxcorp.com)|[security.txt](https://dnxcorp.com/.well-known/security.txt)|The Luxembourg web audience company gives security@dnxcorp.com.<br>[DNXcorp website](https://www.dnxcorp.com)|
 |[POST Luxembourg](https://www.post.lu)|[security.txt](https://www.post.lu/.well-known/security.txt)|The published file directs security reports to the DEEP CSIRT.|
 |[Yet Another Artificial Intelligence Company](https://botzen.lu) - [Botzen.lu](https://botzen.lu)|[security.txt](https://botzen.lu/.well-known/security.txt)|The cleaning company directory takes reports at security@botzen.lu. The file expires on 2026-12-31.<br>[Botzen.lu privacy policy and operator](https://www.botzen.lu/privacy)|
 

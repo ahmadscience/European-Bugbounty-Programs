@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Poland: 16 bug bounties, 33 disclosure policies and 76 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Poland: 16 bug bounties, 33 disclosure policies and 75 security contacts, each with a link to its source.
 
-**129 named entries** · 125 active · 3 uncertain · 1 paused
+**128 named entries** · 124 active · 3 uncertain · 1 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (18) · [Disclosure policies](#disclosure-policies) (34) · [Contact only](#contact-only) (77)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (18) · [Disclosure policies](#disclosure-policies) (34) · [Contact only](#contact-only) (76)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -109,7 +109,6 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Happy Kids Foundation](https://www.happykids.org.pl)|[security.txt](https://www.happykids.org.pl/security.txt)|The contact file of the foster care charity in Łódź gives security@happykids.ngo.<br>[Foundation privacy notice](https://www.happykids.org.pl/polityka-prywatnosci/)|
 |[Helion](https://helion.pl)|[security.txt](https://helion.pl/security.txt)|The contact file of the publisher in Gliwice gives security@helion.pl and has no expiry date.<br>[Helion website](https://helion.pl/)|
 |[home.pl](https://home.pl)|[security.txt](https://home.pl/.well-known/security.txt)|-|
-|[IAI](https://www.idosell.com) - [IdoSell](https://www.idosell.com)|[security.txt](https://iai-sa.com/.well-known/security.txt)|-|
 |[IC Solutions](https://icsolutions.pl)|[security.txt](https://icpen.pl/security.txt)|The contact file of the electronic signature software maker gives security@icsolutions.pl and has no expiry date. The company is registered in Poznań.<br>[KRS court register record](https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000514504?rejestr=P&format=json)|
 |[Idea Makers](https://ideamakers.pl)|[security.txt](https://ideamakers.pl/.well-known/security.txt)|The contact file of the web software company gives security@ideamakers.pl. The company is registered in Katowice.<br>[KRS court register record](https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000972285?rejestr=P&format=json)|
 |[IdoSell](https://www.idosell.com)|[security.txt](https://www.iai-sa.com/.well-known/security.txt)|The contact file of the online store platform in Szczecin gives security@iaisa.com.<br>[IdoSell contact page](https://www.idosell.com/pl/kontakt-idosell/)|

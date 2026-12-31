@@ -2025,3 +2025,158 @@
   source: https://akiyo.fr/fr
   source_name: Akiyo website
   comment: The French web development company gives security@akiyo.fr.
+
+- name: Groupe CEO
+  url: https://groupeceo.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://groupeceo.fr/.well-known/security.txt
+  source: https://groupeceo.fr
+  source_name: Groupe CEO website
+  comment: The telecom and IT company from Montpellier gives security@groupeceo.fr.
+
+- name: TinyMDM
+  url: https://www.tinymdm.fr
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.tinymdm.fr/politique-divulgation-vulnerabilites/
+  rewards: []
+  security_txt: https://www.tinymdm.fr/.well-known/security.txt
+  source: https://www.tinymdm.fr/politique-divulgation-vulnerabilites/
+  source_name: TinyMDM policy
+  comment: The French mobile device management software by Ars Nova Systems takes reports at security@arsnovasystems.com.
+
+- name: Sephora
+  url: https://www.sephora.fr
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://vdp.sephora.fr
+  rewards: []
+  security_txt: https://www.sephora.fr/.well-known/security.txt
+  source: https://vdp.sephora.fr
+  source_name: Sephora vulnerability disclosure page
+  comment: The French beauty retailer takes reports through a disclosure page run with YesWeHack.
+
+- name: Somfy
+  url: https://www.somfy.fr
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://vdp.somfy-group.com
+  rewards: []
+  security_txt: https://www.somfy.fr/.well-known/security.txt
+  source: https://vdp.somfy-group.com
+  source_name: Somfy vulnerability disclosure page
+  comment: The French home automation company takes reports through a disclosure page run with YesWeHack.
+
+- name: ManoMano
+  url: https://www.manomano.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.manomano.fr/.well-known/security.txt
+  source: https://www.manomano.fr
+  source_name: ManoMano website
+  comment: The French DIY marketplace gives security@manomano.com. The HackerOne page named in the file is not public.
+
+- name: BNP Paribas
+  url: https://nickel.eu/fr
+  unit: Nickel
+  unit_url: https://nickel.eu/fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://nickel.eu/.well-known/security.txt
+  source: https://nickel.eu/fr/mentions-legales
+  source_name: Nickel legal notice
+  comment: The French payment account provider gives csirt@nickel.eu.
+
+- name: DigDeo
+  url: https://www.digdeo.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.digdeo.fr/.well-known/security.txt
+  source: https://www.digdeo.fr/mentions-legales
+  source_name: DigDeo legal notice
+  comment: The French web hosting and open source company gives security@digdeo.fr.
+
+- name: L'Opinion
+  url: https://www.lopinion.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.lopinion.fr/.well-known/security.txt
+  source: https://www.lopinion.fr/conditions-generales-d-utilisation
+  source_name: L'Opinion terms of use
+  comment: The French daily newspaper gives security@beymedias.fr, the mailbox of its publisher Bey Médias.
+
+- name: Norauto
+  url: https://www.norauto.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.norauto.fr/.well-known/security.txt
+  source: https://www.norauto.fr
+  source_name: Norauto website
+  comment: The French car service and parts chain takes reports through a Yogosha form that the contact file links.
+
+- name: Infopro Digital
+  url: https://webikeo.fr
+  unit: Webikeo
+  unit_url: https://webikeo.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://webikeo.fr/security.txt
+  source: https://webikeo.fr
+  source_name: Webikeo website
+  comment: The French webinar platform gives ssi@infopro-digital.com, the mailbox of its parent company.
+
+- name: Région Normandie
+  url: https://www.normandie.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.normandiepourlapaix.fr/.well-known/security.txt
+  source: https://www.normandiepourlapaix.fr
+  source_name: Normandie pour la Paix website
+  comment: The regional council gives secu-web@normandie.fr on its event websites.
+
+- name: RCA
+  url: https://mon-expert-en-gestion.fr
+  unit: Mon Expert en Gestion
+  unit_url: https://mon-expert-en-gestion.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://mon-expert-en-gestion.fr/.well-known/security.txt
+  source: https://mon-expert-en-gestion.fr
+  source_name: Mon Expert en Gestion website
+  comment: The French accounting software company gives securite@rca.fr.
+
+- name: ANSSI
+  url: https://hackropole.fr
+  unit: Hackropole
+  unit_url: https://hackropole.fr
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://hackropole.fr/en/faq/
+  rewards: []
+  security_txt: https://hackropole.fr/.well-known/security.txt
+  source: https://hackropole.fr/en/faq/
+  source_name: Hackropole questions and answers
+  comment: The training platform of the French cyber security agency takes reports at hackropole@ssi.gouv.fr.

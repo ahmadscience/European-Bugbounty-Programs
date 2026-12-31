@@ -31,7 +31,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**5819 named entries** in 55 countries · 5654 active · 530 bug bounties · 2481 disclosure policies · 2643 contact only · Last updated 2026-12-31
+**5842 named entries** in 55 countries · 5677 active · 531 bug bounties · 2487 disclosure policies · 2659 contact only · Last updated 2026-12-31
 
 ## Countries
 
@@ -55,9 +55,9 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇪🇪 [Estonia](countries/ee.md) | 8 | 27 | 52 | 87 |
 | 🇫🇴 [Faroe Islands](countries/fo.md) | - | 1 | 23 | 24 |
 | 🇫🇮 [Finland](countries/fi.md) | 10 | 58 | 78 | 146 |
-| 🇫🇷 [France](countries/fr.md) | 33 | 90 | 68 | 191 |
+| 🇫🇷 [France](countries/fr.md) | 33 | 94 | 77 | 204 |
 | 🇬🇪 [Georgia](countries/ge.md) | - | 9 | 6 | 15 |
-| 🇩🇪 [Germany](countries/de.md) | 44 | 398 | 607 | 1049 |
+| 🇩🇪 [Germany](countries/de.md) | 44 | 399 | 607 | 1050 |
 | 🇬🇮 [Gibraltar](countries/gi.md) | - | 4 | 9 | 13 |
 | 🇬🇷 [Greece](countries/gr.md) | 1 | 12 | 11 | 24 |
 | 🇬🇬 [Guernsey](countries/gg.md) | - | 5 | 2 | 7 |
@@ -72,23 +72,23 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇱🇻 [Latvia](countries/lv.md) | 2 | 38 | 5 | 45 |
 | 🇱🇮 [Liechtenstein](countries/li.md) | 4 | 2 | 8 | 14 |
 | 🇱🇹 [Lithuania](countries/lt.md) | 11 | 15 | 11 | 37 |
-| 🇱🇺 [Luxembourg](countries/lu.md) | 2 | 12 | 5 | 19 |
+| 🇱🇺 [Luxembourg](countries/lu.md) | 2 | 12 | 6 | 20 |
 | 🇲🇹 [Malta](countries/mt.md) | 1 | 8 | 6 | 15 |
 | 🇲🇩 [Moldova](countries/md.md) | - | 9 | 19 | 28 |
 | 🇲🇨 [Monaco](countries/mc.md) | - | - | 2 | 2 |
 | 🇲🇪 [Montenegro](countries/me.md) | - | 1 | 7 | 8 |
-| 🇳🇱 [Netherlands](countries/nl.md) | 38 | 551 | 349 | 938 |
+| 🇳🇱 [Netherlands](countries/nl.md) | 38 | 551 | 350 | 939 |
 | 🇲🇰 [North Macedonia](countries/mk.md) | - | 3 | 13 | 16 |
 | 🇳🇴 [Norway](countries/no.md) | 20 | 81 | 85 | 186 |
-| 🇵🇱 [Poland](countries/pl.md) | 16 | 33 | 76 | 125 |
+| 🇵🇱 [Poland](countries/pl.md) | 16 | 33 | 75 | 124 |
 | 🇵🇹 [Portugal](countries/pt.md) | 1 | 16 | 35 | 52 |
 | 🇷🇴 [Romania](countries/ro.md) | 3 | 46 | 61 | 110 |
-| 🇷🇺 [Russia](countries/ru.md) | 123 | 6 | 5 | 134 |
+| 🇷🇺 [Russia](countries/ru.md) | 124 | 7 | 9 | 140 |
 | 🇸🇲 [San Marino](countries/sm.md) | 1 | - | 5 | 6 |
 | 🇷🇸 [Serbia](countries/rs.md) | - | 9 | 5 | 14 |
 | 🇸🇰 [Slovakia](countries/sk.md) | 4 | 31 | 28 | 63 |
 | 🇸🇮 [Slovenia](countries/si.md) | - | 8 | 53 | 61 |
-| 🇪🇸 [Spain](countries/es.md) | 6 | 39 | 18 | 63 |
+| 🇪🇸 [Spain](countries/es.md) | 6 | 39 | 20 | 65 |
 | 🇸🇪 [Sweden](countries/se.md) | 13 | 79 | 119 | 211 |
 | 🇨🇭 [Switzerland](countries/ch.md) | 39 | 139 | 164 | 342 |
 | 🇹🇷 [Türkiye](countries/tr.md) | 1 | 34 | 22 | 57 |
@@ -97,11 +97,11 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇻🇦 Vatican City | - | - | - | - |
 | 🇪🇺 [European Union institutions](countries/eu.md) | - | 4 | - | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 4 | 14 |
-| **Total** | **530** | **2481** | **2643** | **5654** |
+| **Total** | **531** | **2487** | **2659** | **5677** |
 
 ## Public bug bounties with cash rewards
 
-475 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
+476 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -364,6 +364,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Moneybird](https://www.moneybird.com)|🇳🇱 [Netherlands](countries/nl.md)|[HackerOne](https://hackerone.com/moneybird)|<span title="Money">💰</span>|[Moneybird](https://www.moneybird.nl/security/)|
 |[Moneybox](https://www.moneyboxapp.com)|🇬🇧 [United Kingdom](countries/gb.md)|[YesWeHack](https://yeswehack.com/programs/moneybox-bug-bounty)<br>[security.txt](https://moneyboxapp.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|-|
 |[Monzo](https://monzo.com)|🇬🇧 [United Kingdom](countries/gb.md)|[Intigriti](https://app.intigriti.com/programs/monzobank/monzopublicbugbountyprogram/detail)<br>[security.txt](https://monzo.com/.well-known/security.txt)|<span title="Money">💰</span>|The bank's contact file also publishes its security email and encryption keys.<br>[Intigriti public programme announcement](https://www.intigriti.com/blog/customer-stories/monzo-launches-public-bug-bounty-program-to-strengthen-digital-security)|
+|[MoySklad](https://www.moysklad.ru)|🇷🇺 [Russia](countries/ru.md)|[Policy](https://bugbounty.moysklad.ru)<br>[security.txt](https://www.moysklad.ru/security.txt)|<span title="Money">💰</span>|The Russian cloud inventory software company takes reports at security@moysklad.ru. The program pays up to RUB 900,000 for critical flaws.|
 |[MTS Link](https://mts-link.ru)|🇷🇺 [Russia](countries/ru.md)|[Policy](https://bugbounty.mts-link.ru/)|<span title="Money">💰</span>|The self-hosted programme pays RUB 1,000 to RUB 100,000 and accepts reports at security@webinar.ru. The contacts place OOO Webinar Technologies in Moscow.<br>[MTS Link contacts](https://mts-link.ru/contacts)|
 |[N26](https://n26.com)|🇩🇪 [Germany](countries/de.md)|[Policy](https://n26.com/en-eu/bug-bounty-program)|<span title="Money">💰</span>|Cash rewards. The online bank is based in Berlin and takes reports at bugbounty@n26.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900OB0TVCQ6XDEK96)|
 |[NASK](https://nask.pl)|🇵🇱 [Poland](countries/pl.md)|[Policy](https://hack.cert.pl/programs/nask-pib/nask/editions/2/)<br>[security.txt](https://nask.pl/.well-known/security.txt)|<span title="Money">💰</span>|Run in monthly editions on CERT Polska's hack.cert.pl platform. Rewards up to 20,000 PLN.<br>Launched Nov 2026|
