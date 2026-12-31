@@ -2017,3 +2017,15 @@
   source: https://www.drive2.ru/.well-known/security.txt
   source_name: DRIVE2 contact file
   comment: The Russian social network for car owners gives security@drive2.ru.
+
+- name: Rank.ru
+  url: https://rank.ru
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://rank.ru/security
+  rewards: []
+  security_txt: https://rank.ru/.well-known/security.txt
+  source: https://rank.ru/security
+  source_name: Rank.ru security page
+  comment: The Russian website check service takes reports at admin@administrator.ru.

@@ -4,7 +4,7 @@
 
 Every organization in this directory with a published way to report a security vulnerability, in one searchable list.
 
-**5975 entries.** Press Ctrl+F or ⌘F and type a name. The country page has notes, sources and all reward details.
+**5976 entries.** Press Ctrl+F or ⌘F and type a name. The country page has notes, sources and all reward details.
 
 [0-9 and other](#0-9-and-other) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Y](#y) · [Z](#z)
 
@@ -4356,6 +4356,7 @@ Every organization in this directory with a published way to report a security v
 |**Randstad**|🇳🇱 [Netherlands](nl.md)|Policy|[Intigriti](https://www.randstad.com/report-a-security-problem/)|
 |**Randstad** / Randstad Deutschland|🇩🇪 [Germany](de.md)|Policy|[Policy](https://www.randstad.de/ueber-randstad/meldung-von-schwachstellen-der-sicherheit/)|
 |**Rang und Namen**|🇩🇪 [Germany](de.md)|Contact|[security.txt](https://rang-und-namen.de/.well-known/security.txt)|
+|**Rank.ru**|🇷🇺 [Russia](ru.md)|Policy|[Policy](https://rank.ru/security)|
 |**Rankomat**|🇵🇱 [Poland](pl.md)|Contact|[security.txt](https://rankomat.pl/.well-known/security.txt)|
 |**Rappident**|🇨🇭 [Switzerland](ch.md)|Contact|[security.txt](https://rappident.ch/.well-known/security.txt)|
 |**Raptor Supplies**|🇬🇧 [United Kingdom](gb.md)|Contact|[security.txt](https://www.raptorsupplies.co.uk/.well-known/security.txt)|
