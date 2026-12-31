@@ -65,6 +65,7 @@ PLATFORMS = {
     "immunefi": ("Immunefi", "https://immunefi.com"),
     "standoff365": ("Standoff 365", "https://bugbounty.standoff365.com"),
     "bizone": ("BI.ZONE Bug Bounty", "https://bugbounty.bi.zone"),
+    "bugbountyru": ("BugBounty.ru", "https://bugbounty.ru"),
     "qarabug": ("Qarabug", "https://qarabug.az"),
     "huntr": ("huntr", "https://huntr.com"),
     "openbugbounty": ("Open Bug Bounty", "https://www.openbugbounty.org"),

@@ -48,7 +48,7 @@
   rewards: [money]
   source: https://digital.wildberries.ru/info/agreement
   source_name: Wildberries operator agreement
-  comment: The public programme pays up to RUB 500,000. A separate NTE programme is also active. The agreement identifies OOO RVB in Podolsk.
+  comment: The public programme pays up to RUB 500,000. A separate NTE programme is listed too. The agreement identifies OOO RVB in Podolsk.
 
 - name: Cloud.ru
   url: https://cloud.ru
@@ -158,7 +158,7 @@
   rewards: [money]
   source: https://bugbounty.bi.zone/companies/sberbank/group
   source_name: Sber group programme list
-  comment: The public SberBank Online programme pays up to RUB 500,000. The group page lists nine public programmes for PAO Sberbank in Moscow.
+  comment: The public SberBank Online programme pays up to RUB 500,000. The group page lists nine public programmes for PAO Sberbank in Moscow, and the other eight are listed separately.
 
 - name: Beget
   url: https://beget.com
@@ -202,7 +202,7 @@
   rewards: [money]
   source: https://digital.gov.ru/activity/kiberbezopasnost/bagbaunti-minczifry
   source_name: Ministry bug bounty page
-  comment: The Gosuslugi programme pays up to RUB 1,000,000 and covers 12 government systems on BI.ZONE and Standoff 365.
+  comment: The Gosuslugi programme pays up to RUB 1,000,000. The other 11 government systems are listed separately, and the ministry's older Standoff 365 programmes have finished.
 
 - name: Kaspersky
   url: https://www.kaspersky.com
@@ -272,3 +272,1247 @@
   source: https://tensor.ru/contacts
   source_name: Tensor contacts
   comment: The business software company in Yaroslavl, maker of Saby, takes reports at security@tensor.ru. The file says a bug bounty is still being prepared. It expires on 2027-01-30.
+
+- name: VK
+  unit: Dzen
+  url: https://vk.company
+  unit_url: https://dzen.ru
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/dzen_vk
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/dzen/main
+  source_name: BI.ZONE program page
+  comment: The Russian content and news feed platform. The program pays up to RUB 500,000. It also runs on BI.ZONE Bug Bounty.
+
+- name: VK
+  unit: VK Education
+  url: https://vk.company
+  unit_url: https://education.vk.company
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/education_vk
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/vk-education/main
+  source_name: BI.ZONE program page
+  comment: The education service of VK. The program pays up to RUB 500,000. It also runs on BI.ZONE Bug Bounty.
+
+- name: VK
+  unit: VK HR Tek
+  url: https://vk.company
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/hrtek_vk
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/vk-hr-tek/main
+  source_name: BI.ZONE program page
+  comment: The HR document service of VK. The program pays up to RUB 1,000,000. It also runs on BI.ZONE Bug Bounty.
+
+- name: VK
+  unit: Mail.ru
+  url: https://vk.company
+  unit_url: https://mail.ru
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/mail_vk
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/pochta-oblako-i-kalendar-mail-ru/main
+  source_name: BI.ZONE program page
+  comment: Covers Mail.ru mail, cloud storage and calendar. The program pays up to RUB 250,000. It also runs on BI.ZONE Bug Bounty.
+
+- name: VK
+  unit: MAX
+  url: https://vk.company
+  unit_url: https://max.ru
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/max
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/max/main
+  source_name: BI.ZONE program page
+  comment: The Russian messenger by VK. The program pays up to RUB 10,000,000. It also runs on BI.ZONE Bug Bounty.
+
+- name: VK
+  unit: Odnoklassniki
+  url: https://vk.company
+  unit_url: https://ok.ru
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/odnoklassniki_vk
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/odnoklassniki/main
+  source_name: BI.ZONE program page
+  comment: The Russian social network OK. The program pays up to RUB 500,000. It also runs on BI.ZONE Bug Bounty.
+
+- name: VK
+  unit: VK All Cups
+  url: https://vk.company
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/all_cup_vk
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/chempionaty-vk/main
+  source_name: BI.ZONE program page
+  comment: The VK platform for IT contests. The program pays up to RUB 500,000. It also runs on BI.ZONE Bug Bounty.
+
+- name: VK
+  unit: VK Ads
+  url: https://vk.company
+  unit_url: https://ads.vk.com
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/target_vk
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/my-target/main
+  source_name: BI.ZONE program page
+  comment: The advertising platform of VK. The program pays up to RUB 1,000,000. It also runs on BI.ZONE Bug Bounty.
+
+- name: VK
+  unit: TARM
+  url: https://vk.company
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/tarm_vk
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/tarm/main
+  source_name: BI.ZONE program page
+  comment: A service of VK. The program pays up to RUB 250,000. It also runs on BI.ZONE Bug Bounty.
+
+- name: VK
+  unit: VK Cloud
+  url: https://vk.company
+  unit_url: https://cloud.vk.com
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/vk_cs_vk
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/vk-cloud-solutions/main
+  source_name: BI.ZONE program page
+  comment: The cloud platform of VK. The program pays up to RUB 500,000. It also runs on BI.ZONE Bug Bounty.
+
+- name: VK
+  unit: VK Video
+  url: https://vk.company
+  unit_url: https://vkvideo.ru
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/vk_video
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/vk-video/main
+  source_name: BI.ZONE program page
+  comment: The video service of VK. The program pays up to RUB 1,000,000. It also runs on BI.ZONE Bug Bounty.
+
+- name: VK
+  unit: VK Pay
+  url: https://vk.company
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/vkpay_vk
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/vk-pay/main
+  source_name: BI.ZONE program page
+  comment: The payment service of VK. The program pays up to RUB 1,200,000. It also runs on BI.ZONE Bug Bounty.
+
+- name: VK
+  unit: VK Play
+  url: https://vk.company
+  unit_url: https://vkplay.ru
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/vkplay_vk
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/vk-play/main
+  source_name: BI.ZONE program page
+  comment: The gaming platform of VK. The program pays up to RUB 500,000. It also runs on BI.ZONE Bug Bounty.
+
+- name: VK
+  unit: Other products
+  url: https://vk.company
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/other_vk
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/vse-drugoe/main
+  source_name: BI.ZONE program page
+  comment: Covers VK services without a program of their own. The program pays up to RUB 150,000. It also runs on BI.ZONE Bug Bounty.
+
+- name: RuStore
+  url: https://www.rustore.ru
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/rustore
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/rustore/main
+  source_name: BI.ZONE program page
+  comment: The Russian Android app store developed by VK. The program pays up to RUB 1,000,000. It also runs on BI.ZONE Bug Bounty.
+
+- name: T-Bank
+  url: https://bugbounty.standoff365.com/en-US/programs/tbank
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/tbank
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/tbank/main
+  source_name: BI.ZONE program page
+  comment: The Russian online bank formerly called Tinkoff. The program pays up to RUB 1,000,000. It also runs on BI.ZONE Bug Bounty. The link goes to the program page because the operator's own site could not be opened from abroad.
+
+- name: T-Bank
+  unit: Anti-Fraud
+  url: https://bugbounty.standoff365.com/en-US/programs/tbank-fraud
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/tbank-fraud
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/tbank-fraud/main
+  source_name: BI.ZONE program page
+  comment: Pays for reports of fraud schemes against the bank and its customers. The program pays up to RUB 1,000,000. It also runs on BI.ZONE Bug Bounty. The link goes to the program page because the operator's own site could not be opened from abroad.
+
+- name: T-Bank
+  unit: AnyQuery
+  url: https://bugbounty.standoff365.com/en-US/programs/anyquery
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/anyquery
+  rewards: [money]
+  source: https://bugbounty.standoff365.com/en-US/programs/anyquery
+  source_name: Standoff 365 program page
+  comment: The site search service in the T-Bank group. The program pays up to RUB 100,000. The link goes to the program page because the operator's own site could not be opened from abroad.
+
+- name: T-Bank
+  unit: Auto.ru
+  url: https://bugbounty.standoff365.com/en-US/programs/autoru
+  unit_url: https://auto.ru
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/autoru
+  rewards: [money]
+  source: https://bugbounty.standoff365.com/en-US/programs/autoru
+  source_name: Standoff 365 program page
+  comment: The Russian car marketplace in the T-Bank group. The program pays up to RUB 200,000. The link goes to the program page because the operator's own site could not be opened from abroad.
+
+- name: T-Bank
+  unit: Central University
+  url: https://bugbounty.standoff365.com/en-US/programs/cu
+  unit_url: https://cu.ru
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/cu
+  rewards: [money]
+  source: https://bugbounty.standoff365.com/en-US/programs/cu
+  source_name: Standoff 365 program page
+  comment: The Moscow university on the T-Bank program list. The program pays up to RUB 100,000. The link goes to the program page because the operator's own site could not be opened from abroad.
+
+- name: T-Bank
+  unit: Moscow School of Programmers
+  url: https://bugbounty.standoff365.com/en-US/programs/mshp
+  unit_url: https://informatics.ru
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/mshp
+  rewards: [money]
+  source: https://bugbounty.standoff365.com/en-US/programs/mshp
+  source_name: Standoff 365 program page
+  comment: The programming school on the T-Bank program list. The program pays up to RUB 100,000. The link goes to the program page because the operator's own site could not be opened from abroad.
+
+- name: T-Bank
+  unit: ROWI
+  url: https://bugbounty.standoff365.com/en-US/programs/rowi
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/rowi
+  rewards: [money]
+  source: https://bugbounty.standoff365.com/en-US/programs/rowi
+  source_name: Standoff 365 program page
+  comment: The business finance service in the T-Bank group. The program pays up to RUB 100,000. The link goes to the program page because the operator's own site could not be opened from abroad.
+
+- name: T-Bank
+  unit: T-Crypto
+  url: https://bugbounty.standoff365.com/en-US/programs/t-crypto
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/t-crypto
+  rewards: [money]
+  source: https://bugbounty.standoff365.com/en-US/programs/t-crypto
+  source_name: Standoff 365 program page
+  comment: The crypto service of T-Bank. The program pays up to RUB 100,000. The link goes to the program page because the operator's own site could not be opened from abroad.
+
+- name: T-Bank
+  unit: T-BKI
+  url: https://bugbounty.standoff365.com/en-US/programs/tbki
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/tbki
+  rewards: [money]
+  source: https://bugbounty.standoff365.com/en-US/programs/tbki
+  source_name: Standoff 365 program page
+  comment: The credit history bureau of T-Bank. The program pays up to RUB 100,000. The link goes to the program page because the operator's own site could not be opened from abroad.
+
+- name: Positive Technologies
+  url: https://bugbounty.standoff365.com/en-US/programs/ptsecurity
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/ptsecurity
+  rewards: [money]
+  source: https://bugbounty.standoff365.com/en-US/programs/ptsecurity
+  source_name: Standoff 365 program page
+  comment: Covers the websites and services of the Russian security company. The program pays up to RUB 400,000. The link goes to the program page because the operator's own site could not be opened from abroad.
+
+- name: Positive Technologies
+  unit: MaxPatrol 360
+  url: https://bugbounty.standoff365.com/en-US/programs/mx_360
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/mx_360
+  rewards: [money]
+  source: https://bugbounty.standoff365.com/en-US/programs/mx_360
+  source_name: Standoff 365 program page
+  comment: A product of the Russian security company. The program pays up to RUB 500,000. The link goes to the program page because the operator's own site could not be opened from abroad.
+
+- name: Positive Technologies
+  unit: MaxPatrol EDR
+  url: https://bugbounty.standoff365.com/en-US/programs/mx_edr
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/mx_edr
+  rewards: [money]
+  source: https://bugbounty.standoff365.com/en-US/programs/mx_edr
+  source_name: Standoff 365 program page
+  comment: The endpoint protection product of the Russian security company. The program pays up to RUB 500,000. The link goes to the program page because the operator's own site could not be opened from abroad.
+
+- name: Positive Technologies
+  unit: MaxPatrol O2
+  url: https://bugbounty.standoff365.com/en-US/programs/mx_o2
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/mx_o2
+  rewards: [money]
+  source: https://bugbounty.standoff365.com/en-US/programs/mx_o2
+  source_name: Standoff 365 program page
+  comment: A product of the Russian security company. The program pays up to RUB 500,000. The link goes to the program page because the operator's own site could not be opened from abroad.
+
+- name: Positive Technologies
+  unit: MaxPatrol VM
+  url: https://bugbounty.standoff365.com/en-US/programs/mx_vm
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/mx_vm
+  rewards: [money]
+  source: https://bugbounty.standoff365.com/en-US/programs/mx_vm
+  source_name: Standoff 365 program page
+  comment: The vulnerability management product of the Russian security company. The program pays up to RUB 500,000. The link goes to the program page because the operator's own site could not be opened from abroad.
+
+- name: Positive Technologies
+  unit: PT Application Firewall
+  url: https://bugbounty.standoff365.com/en-US/programs/pt_af
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/pt_af
+  rewards: [money]
+  source: https://bugbounty.standoff365.com/en-US/programs/pt_af
+  source_name: Standoff 365 program page
+  comment: The web application firewall of the Russian security company. The program pays up to RUB 500,000. The link goes to the program page because the operator's own site could not be opened from abroad.
+
+- name: Positive Technologies
+  unit: PT Application Inspector
+  url: https://bugbounty.standoff365.com/en-US/programs/pt_ai
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/pt_ai
+  rewards: [money]
+  source: https://bugbounty.standoff365.com/en-US/programs/pt_ai
+  source_name: Standoff 365 program page
+  comment: The code analysis product of the Russian security company. The program pays up to RUB 500,000. The link goes to the program page because the operator's own site could not be opened from abroad.
+
+- name: Positive Technologies
+  unit: PT Container Security
+  url: https://bugbounty.standoff365.com/en-US/programs/pt_cs
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/pt_cs
+  rewards: [money]
+  source: https://bugbounty.standoff365.com/en-US/programs/pt_cs
+  source_name: Standoff 365 program page
+  comment: The container security product of the Russian security company. The program pays up to RUB 500,000. The link goes to the program page because the operator's own site could not be opened from abroad.
+
+- name: Positive Technologies
+  unit: PT Dephaze
+  url: https://bugbounty.standoff365.com/en-US/programs/pt_dephaze
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/pt_dephaze
+  rewards: [money]
+  source: https://bugbounty.standoff365.com/en-US/programs/pt_dephaze
+  source_name: Standoff 365 program page
+  comment: A product of the Russian security company. The program pays up to RUB 500,000. The link goes to the program page because the operator's own site could not be opened from abroad.
+
+- name: Positive Technologies
+  unit: PT Data Security
+  url: https://bugbounty.standoff365.com/en-US/programs/pt_ds
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/pt_ds
+  rewards: [money]
+  source: https://bugbounty.standoff365.com/en-US/programs/pt_ds
+  source_name: Standoff 365 program page
+  comment: The data security product of the Russian security company. The program pays up to RUB 500,000. The link goes to the program page because the operator's own site could not be opened from abroad.
+
+- name: Positive Technologies
+  unit: PT ISIM
+  url: https://bugbounty.standoff365.com/en-US/programs/pt_isim
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/pt_isim
+  rewards: [money]
+  source: https://bugbounty.standoff365.com/en-US/programs/pt_isim
+  source_name: Standoff 365 program page
+  comment: The industrial network monitoring product of the Russian security company. The program pays up to RUB 500,000. The link goes to the program page because the operator's own site could not be opened from abroad.
+
+- name: Positive Technologies
+  unit: PT NAD
+  url: https://bugbounty.standoff365.com/en-US/programs/pt_nad
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/pt_nad
+  rewards: [money]
+  source: https://bugbounty.standoff365.com/en-US/programs/pt_nad
+  source_name: Standoff 365 program page
+  comment: The network traffic analysis product of the Russian security company. The program pays up to RUB 500,000. The link goes to the program page because the operator's own site could not be opened from abroad.
+
+- name: Positive Technologies
+  unit: PT NGFW
+  url: https://bugbounty.standoff365.com/en-US/programs/pt_ngfw
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/pt_ngfw
+  rewards: [money]
+  source: https://bugbounty.standoff365.com/en-US/programs/pt_ngfw
+  source_name: Standoff 365 program page
+  comment: The network firewall of the Russian security company. The program pays up to RUB 500,000. The link goes to the program page because the operator's own site could not be opened from abroad.
+
+- name: Positive Technologies
+  unit: PT Sandbox
+  url: https://bugbounty.standoff365.com/en-US/programs/pt_sandbox
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/pt_sandbox
+  rewards: [money]
+  source: https://bugbounty.standoff365.com/en-US/programs/pt_sandbox
+  source_name: Standoff 365 program page
+  comment: The malware sandbox of the Russian security company. The program pays up to RUB 500,000. The link goes to the program page because the operator's own site could not be opened from abroad.
+
+- name: Positive Technologies
+  unit: MaxPatrol SIEM
+  url: https://bugbounty.standoff365.com/en-US/programs/pt_siem
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/pt_siem
+  rewards: [money]
+  source: https://bugbounty.standoff365.com/en-US/programs/pt_siem
+  source_name: Standoff 365 program page
+  comment: The event monitoring product of the Russian security company. The program pays up to RUB 500,000. The link goes to the program page because the operator's own site could not be opened from abroad.
+
+- name: Positive Technologies
+  unit: PT Cloud
+  url: https://bugbounty.standoff365.com/en-US/programs/ptcloud
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/ptcloud
+  rewards: [money]
+  source: https://bugbounty.standoff365.com/en-US/programs/ptcloud
+  source_name: Standoff 365 program page
+  comment: The cloud service of the Russian security company. The program pays up to RUB 500,000. The link goes to the program page because the operator's own site could not be opened from abroad.
+
+- name: Rambler&Co
+  unit: LiveJournal
+  url: https://rambler-co.ru
+  unit_url: https://www.livejournal.com
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/LiveJournal
+  rewards: [money]
+  source: https://bugbounty.standoff365.com/en-US/programs/LiveJournal
+  source_name: Standoff 365 program page
+  comment: The blogging platform of the Russian media group. The program pays up to RUB 500,000.
+
+- name: Rambler&Co
+  unit: Afisha
+  url: https://rambler-co.ru
+  unit_url: https://www.afisha.ru
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/afisha_ru
+  rewards: [money]
+  source: https://bugbounty.standoff365.com/en-US/programs/afisha_ru
+  source_name: Standoff 365 program page
+  comment: The event and ticket site of the Russian media group. The program pays up to RUB 500,000.
+
+- name: Rambler&Co
+  unit: Rambler portal
+  url: https://rambler-co.ru
+  unit_url: https://www.rambler.ru
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/portal_rambler
+  rewards: [money]
+  source: https://bugbounty.standoff365.com/en-US/programs/portal_rambler
+  source_name: Standoff 365 program page
+  comment: The mail and news portal of the Russian media group. The program pays up to RUB 500,000.
+
+- name: Rambler&Co
+  unit: Media sites
+  url: https://rambler-co.ru
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/rambler_and_co
+  rewards: [money]
+  source: https://bugbounty.standoff365.com/en-US/programs/rambler_and_co
+  source_name: Standoff 365 program page
+  comment: Covers the main media sites of the Russian group. The program pays up to RUB 500,000.
+
+- name: Rambler&Co
+  unit: Sport
+  url: https://rambler-co.ru
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/ramblerco_sport
+  rewards: [money]
+  source: https://bugbounty.standoff365.com/en-US/programs/ramblerco_sport
+  source_name: Standoff 365 program page
+  comment: Covers the sports sites of the Russian media group. The program pays up to RUB 500,000.
+
+- name: Azbuka Vkusa
+  url: https://av.ru
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/av
+  rewards: [money]
+  source: https://bugbounty.standoff365.com/en-US/programs/av
+  source_name: Standoff 365 program page
+  comment: The Russian supermarket chain. The program pays up to RUB 150,000.
+
+- name: BCS
+  unit: BCS World of Investments
+  url: https://bcs.ru
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/bcs
+  rewards: [money]
+  source: https://bugbounty.standoff365.com/en-US/programs/bcs
+  source_name: Standoff 365 program page
+  comment: The Russian brokerage company. The program pays up to RUB 250,000.
+
+- name: Craftum
+  url: https://craftum.com
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/craftum
+  rewards: [money]
+  source: https://bugbounty.standoff365.com/en-US/programs/craftum
+  source_name: Standoff 365 program page
+  comment: The Russian website builder. The program pays up to RUB 7,500.
+
+- name: Craftum
+  unit: MyReviews
+  url: https://craftum.com
+  unit_url: https://myreviews.ru
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/MyReviews
+  rewards: [money]
+  source: https://bugbounty.standoff365.com/en-US/programs/MyReviews
+  source_name: Standoff 365 program page
+  comment: The Russian review management service. The program pays up to RUB 50,000.
+
+- name: Konsol
+  url: https://konsol.pro
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/konsol
+  rewards: [money]
+  source: https://bugbounty.standoff365.com/en-US/programs/konsol
+  source_name: Standoff 365 program page
+  comment: The Russian service for paying contractors. The program pays up to RUB 360,000.
+
+- name: Kuper
+  url: https://kuper.ru
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/kuper
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/kuper/main
+  source_name: BI.ZONE program page
+  comment: The Russian grocery delivery service. The program pays up to RUB 250,000. It also runs on BI.ZONE Bug Bounty.
+
+- name: Okko
+  url: https://okko.tv
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/okko
+  rewards: [money]
+  source: https://bugbounty.standoff365.com/en-US/programs/okko
+  source_name: Standoff 365 program page
+  comment: The Russian streaming service. The program pays up to RUB 500,000.
+
+- name: Samokat
+  url: https://samokat.ru
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/samokat
+  rewards: [money]
+  source: https://bugbounty.standoff365.com/en-US/programs/samokat
+  source_name: Standoff 365 program page
+  comment: The Russian grocery delivery service. The program pays up to RUB 250,000.
+
+- name: Sber2B
+  url: https://sber2b.ru
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/sber2b_edo
+  rewards: [money]
+  source: https://bugbounty.standoff365.com/en-US/programs/sber2b_edo
+  source_name: Standoff 365 program page
+  comment: Covers the electronic document exchange service of the Sber company. The program pays up to RUB 100,000.
+
+- name: SberLogistics
+  url: https://bugbounty.standoff365.com/en-US/programs/sberlogistics
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/sberlogistics
+  rewards: [money]
+  source: https://bugbounty.standoff365.com/en-US/programs/sberlogistics
+  source_name: Standoff 365 program page
+  comment: The Russian delivery company. The program pays up to RUB 250,000. The link goes to the program page because the operator's own site could not be opened from abroad.
+
+- name: Tochka Bank
+  url: https://bugbounty.standoff365.com/en-US/programs/tochka
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/tochka
+  rewards: [money]
+  source: https://bugbounty.standoff365.com/en-US/programs/tochka
+  source_name: Standoff 365 program page
+  comment: The Russian online bank for businesses. The program pays up to RUB 450,000. The link goes to the program page because the operator's own site could not be opened from abroad.
+
+- name: Standoff 365
+  url: https://standoff365.com
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/standoff-365
+  rewards: [money]
+  source: https://bugbounty.standoff365.com/en-US/programs/standoff-365
+  source_name: Standoff 365 program page
+  comment: The Russian bug bounty platform takes reports about its own site. The program pays up to RUB 1,000,000.
+
+- name: hh.ru
+  unit: Setka
+  url: https://hh.ru
+  unit_url: https://setka.ru
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/hh_setka
+  rewards: [money]
+  source: https://bugbounty.standoff365.com/en-US/programs/hh_setka
+  source_name: Standoff 365 program page
+  comment: The professional network of hh.ru. The program pays up to RUB 500,000.
+
+- name: Primorsky Krai
+  url: https://bugbounty.standoff365.com/en-US/programs/primorye
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/primorye
+  rewards: [money]
+  source: https://bugbounty.standoff365.com/en-US/programs/primorye
+  source_name: Standoff 365 program page
+  comment: Covers the online services of the Russian region, for researchers in Russia. The program pays up to RUB 30,000. The link goes to the program page because the operator's own site could not be opened from abroad.
+
+- name: TIMEWEB
+  unit: Timeweb Cloud
+  url: https://timeweb.com
+  unit_url: https://timeweb.cloud
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/timewebcloud
+  rewards: [money]
+  source: https://bugbounty.standoff365.com/en-US/programs/timewebcloud
+  source_name: Standoff 365 program page
+  comment: The cloud service of the Russian hosting company. The program pays up to RUB 500,000.
+
+- name: TIMEWEB
+  unit: TimewebTech
+  url: https://timeweb.com
+  unit_url: https://timeweb.tech
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/timewebtech
+  rewards: [money]
+  source: https://bugbounty.standoff365.com/en-US/programs/timewebtech
+  source_name: Standoff 365 program page
+  comment: A service of the Russian hosting company. The program pays up to RUB 500,000.
+
+- name: Wildberries
+  unit: NTE
+  url: https://www.wildberries.ru
+  platform: standoff365
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.standoff365.com/en-US/programs/wildberries_ns
+  rewards: [money]
+  source: https://bugbounty.standoff365.com/en-US/programs/wildberries_ns
+  source_name: Standoff 365 program page
+  comment: Pays only for non-tolerable events, the most serious attack outcomes. The program pays up to RUB 1,000,000.
+
+- name: Alfa-Bank
+  url: https://bugbounty.bi.zone/companies/alfa-bank/main
+  platform: bizone
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.bi.zone/companies/alfa-bank/main
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/alfa-bank/main
+  source_name: BI.ZONE program page
+  comment: The Russian bank. The program pays up to RUB 1,000,000. The link goes to the program page because the operator's own site could not be opened from abroad.
+
+- name: Credit Bank of Moscow
+  url: https://bugbounty.bi.zone/companies/mkb/main
+  platform: bizone
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.bi.zone/companies/mkb/main
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/mkb/main
+  source_name: BI.ZONE program page
+  comment: The Russian bank. The program pays up to RUB 250,000. The link goes to the program page because the operator's own site could not be opened from abroad.
+
+- name: Sovcombank Technologies
+  url: https://bugbounty.bi.zone/companies/sovcombank/main
+  platform: bizone
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.bi.zone/companies/sovcombank/main
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/sovcombank/main
+  source_name: BI.ZONE program page
+  comment: The technology company of the Russian bank Sovcombank. The program pays up to RUB 120,000. The link goes to the program page because the operator's own site could not be opened from abroad.
+
+- name: SOGAZ
+  url: https://bugbounty.bi.zone/companies/sogaz/main
+  platform: bizone
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.bi.zone/companies/sogaz/main
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/sogaz/main
+  source_name: BI.ZONE program page
+  comment: The Russian insurance company. The program pays up to RUB 200,000. The link goes to the program page because the operator's own site could not be opened from abroad.
+
+- name: SOGAZ
+  unit: SOGAZ Life
+  url: https://bugbounty.bi.zone/companies/sogaz-life/main
+  platform: bizone
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.bi.zone/companies/sogaz-life/main
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/sogaz-life/main
+  source_name: BI.ZONE program page
+  comment: The life insurance company of the Russian group. The program pays up to RUB 70,000. The link goes to the program page because the operator's own site could not be opened from abroad.
+
+- name: Citydrive
+  url: https://bugbounty.bi.zone/companies/citydrive/main
+  platform: bizone
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.bi.zone/companies/citydrive/main
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/citydrive/main
+  source_name: BI.ZONE program page
+  comment: The Russian car sharing service. The program pays up to RUB 150,000. The link goes to the program page because the operator's own site could not be opened from abroad.
+
+- name: Kaspersky
+  unit: Products
+  url: https://www.kaspersky.com
+  platform: bizone
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.bi.zone/companies/kaspersky/main
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/kaspersky/main
+  source_name: BI.ZONE program page
+  comment: Covers the products of the Russian security company. The program pays up to RUB 1,600,000.
+
+- name: SberTech
+  unit: GitVerse
+  url: https://sbertech.ru
+  unit_url: https://gitverse.ru
+  platform: bizone
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.bi.zone/companies/gitverse/main
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/gitverse/main
+  source_name: BI.ZONE program page
+  comment: The Russian code hosting platform. The program pays up to RUB 200,000.
+
+- name: SberTech
+  url: https://sbertech.ru
+  platform: bizone
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.bi.zone/companies/sbertech/main
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/sbertech/main
+  source_name: BI.ZONE program page
+  comment: The software company of the Sber group. The program pays up to RUB 200,000.
+
+- name: Sberbank Leasing
+  url: https://www.sberleasing.ru
+  platform: bizone
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.bi.zone/companies/sberleasing/main
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/sberleasing/main
+  source_name: BI.ZONE program page
+  comment: The leasing company of the Sber group. The program pays up to RUB 220,000.
+
+- name: SberSpasibo
+  url: https://spasibosberbank.ru
+  platform: bizone
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.bi.zone/companies/spasibosberbank/main
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/spasibosberbank/main
+  source_name: BI.ZONE program page
+  comment: The loyalty program of the Sber group. The program pays up to RUB 200,000.
+
+- name: SberMarketing
+  url: https://sbermarketing.ru
+  platform: bizone
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.bi.zone/companies/sbermarketing/main
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/sbermarketing/main
+  source_name: BI.ZONE program page
+  comment: The marketing agency of the Sber group. The program pays up to RUB 80,000.
+
+- name: SberFactoring
+  url: https://sberfactoring.ru
+  platform: bizone
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.bi.zone/companies/sberfactoring/main
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/sberfactoring/main
+  source_name: BI.ZONE program page
+  comment: The factoring company of the Sber group. The program pays up to RUB 80,000.
+
+- name: Sberbank
+  unit: SberAds
+  url: https://sber.ru
+  unit_url: https://ads.sber.ru
+  platform: bizone
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.bi.zone/companies/ads-sber/main
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/ads-sber/main
+  source_name: BI.ZONE program page
+  comment: The advertising platform of Sber. The program pays up to RUB 200,000.
+
+- name: Sberbank
+  unit: HR portals
+  url: https://sber.ru
+  platform: bizone
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.bi.zone/companies/sber-hr/main
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/sber-hr/main
+  source_name: BI.ZONE program page
+  comment: Covers the HR portals of Sber. The program pays up to RUB 200,000.
+
+- name: Sberbank
+  unit: Sber IoT
+  url: https://sber.ru
+  platform: bizone
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.bi.zone/companies/sber-iot/main
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/sber-iot/main
+  source_name: BI.ZONE program page
+  comment: Covers the smart home devices of Sber. The program pays up to RUB 250,000.
+
+- name: Sberbank
+  unit: SberUniversity
+  url: https://sber.ru
+  unit_url: https://sberuniversity.ru
+  platform: bizone
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.bi.zone/companies/sberuniversity/main
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/sberuniversity/main
+  source_name: BI.ZONE program page
+  comment: The corporate university of Sber. The program pays up to RUB 200,000.
+
+- name: Sberbank
+  unit: Anti-Fraud
+  url: https://sber.ru
+  platform: bizone
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.bi.zone/companies/sber-anti-fraud/main
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/sber-anti-fraud/main
+  source_name: BI.ZONE program page
+  comment: Pays for reports of fraud schemes against the bank and its customers. The program pays up to RUB 250,000.
+
+- name: Sberbank
+  unit: SberBusiness
+  url: https://sber.ru
+  platform: bizone
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.bi.zone/companies/sber-business/main
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/sber-business/main
+  source_name: BI.ZONE program page
+  comment: The online bank of Sber for companies. The program pays up to RUB 500,000.
+
+- name: Sberbank
+  unit: SberInvestments
+  url: https://sber.ru
+  platform: bizone
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.bi.zone/companies/sberbank-invest/main
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/sberbank-invest/main
+  source_name: BI.ZONE program page
+  comment: The investment service of Sber. The program pays up to RUB 500,000.
+
+- name: Sberbank
+  unit: Main website
+  url: https://sber.ru
+  platform: bizone
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.bi.zone/companies/sberbank-site/main
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/sberbank-site/main
+  source_name: BI.ZONE program page
+  comment: Covers the public website of Sberbank. The program pays up to RUB 200,000.
+
+- name: Astra Group
+  unit: DCImanager
+  url: https://bugbounty.bi.zone/companies/dci-manager/main
+  unit_url: https://www.ispsystem.com
+  platform: bizone
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.bi.zone/companies/dci-manager/main
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/dci-manager/main
+  source_name: BI.ZONE program page
+  comment: The data centre management software by ISPsystem. The program pays up to RUB 100,000. The link goes to the program page because the operator's own site could not be opened from abroad.
+
+- name: Astra Group
+  unit: BILLmanager
+  url: https://bugbounty.bi.zone/companies/bill-manager/main
+  unit_url: https://www.ispsystem.com
+  platform: bizone
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.bi.zone/companies/bill-manager/main
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/bill-manager/main
+  source_name: BI.ZONE program page
+  comment: The hosting billing software by ISPsystem. The program pays up to RUB 100,000. The link goes to the program page because the operator's own site could not be opened from abroad.
+
+- name: Astra Group
+  unit: VMmanager
+  url: https://bugbounty.bi.zone/companies/ispsystem/main
+  unit_url: https://www.ispsystem.com
+  platform: bizone
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.bi.zone/companies/ispsystem/main
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/ispsystem/main
+  source_name: BI.ZONE program page
+  comment: The virtualization software by ISPsystem. The program pays up to RUB 100,000. The link goes to the program page because the operator's own site could not be opened from abroad.
+
+- name: Astra Group
+  unit: ALD Pro
+  url: https://bugbounty.bi.zone/companies/ald-pro/main
+  platform: bizone
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.bi.zone/companies/ald-pro/main
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/ald-pro/main
+  source_name: BI.ZONE program page
+  comment: The directory service software of the Russian Linux company. The program pays up to RUB 100,000. The link goes to the program page because the operator's own site could not be opened from abroad.
+
+- name: Tyumen Oblast
+  url: https://bugbounty.bi.zone/companies/tyumen/main
+  platform: bizone
+  visibility: public
+  type: vdp
+  program_url: https://bugbounty.bi.zone/companies/tyumen/main
+  rewards: []
+  source: https://bugbounty.bi.zone/companies/tyumen/main
+  source_name: BI.ZONE program page
+  comment: Covers the online services of the Russian region. The program does not pay rewards. The link goes to the program page because the operator's own site could not be opened from abroad.
+
+- name: Tula Oblast
+  url: https://bugbounty.bi.zone/companies/piou-to/main
+  platform: bizone
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.bi.zone/companies/piou-to/main
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/piou-to/main
+  source_name: BI.ZONE program page
+  comment: Covers the online services of the Russian region. The program pays up to RUB 15,000. The link goes to the program page because the operator's own site could not be opened from abroad.
+
+- name: BI.ZONE
+  url: https://bi.zone
+  platform: bizone
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.bi.zone/companies/bi-zone-bug-bounty/main
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/bi-zone-bug-bounty/main
+  source_name: BI.ZONE program page
+  comment: The Russian security company takes reports about its own bug bounty platform. The program pays up to RUB 300,000.
+
+- name: Ministry of Digital Development of Russia
+  unit: Gosuslugi elections
+  url: https://digital.gov.ru
+  platform: bizone
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.bi.zone/companies/epgu-vibory/main
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/epgu-vibory/main
+  source_name: BI.ZONE program page
+  comment: Covers the election services on the Gosuslugi portal. The program pays up to RUB 500,000.
+
+- name: Ministry of Digital Development of Russia
+  unit: FGIS DO
+  url: https://digital.gov.ru
+  platform: bizone
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.bi.zone/companies/fgis-do/main
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/fgis-do/main
+  source_name: BI.ZONE program page
+  comment: The federal system for pre-trial appeals. The program pays up to RUB 500,000.
+
+- name: Ministry of Digital Development of Russia
+  unit: FRGU
+  url: https://digital.gov.ru
+  platform: bizone
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.bi.zone/companies/frgu/main
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/frgu/main
+  source_name: BI.ZONE program page
+  comment: The federal register of public services. The program pays up to RUB 500,000.
+
+- name: Ministry of Digital Development of Russia
+  unit: Gosweb
+  url: https://digital.gov.ru
+  platform: bizone
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.bi.zone/companies/gosweb/main
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/gosweb/main
+  source_name: BI.ZONE program page
+  comment: The platform for websites of Russian public bodies. The program pays up to RUB 500,000.
+
+- name: Ministry of Digital Development of Russia
+  unit: Main certification centre
+  url: https://digital.gov.ru
+  platform: bizone
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.bi.zone/companies/is-guts/main
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/is-guts/main
+  source_name: BI.ZONE program page
+  comment: The main certification centre of the Russian government. The program pays up to RUB 500,000.
+
+- name: Ministry of Digital Development of Russia
+  unit: Unified Biometric System
+  url: https://digital.gov.ru
+  platform: bizone
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.bi.zone/companies/gis-ebs/main
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/gis-ebs/main
+  source_name: BI.ZONE program page
+  comment: The national biometric system of Russia. The program pays up to RUB 1,000,000.
+
+- name: Ministry of Digital Development of Russia
+  unit: NSUD
+  url: https://digital.gov.ru
+  platform: bizone
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.bi.zone/companies/fgis-eip-nsud/main
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/fgis-eip-nsud/main
+  source_name: BI.ZONE program page
+  comment: The national data management system of Russia. The program pays up to RUB 500,000.
+
+- name: Ministry of Digital Development of Russia
+  unit: Feedback platform
+  url: https://digital.gov.ru
+  platform: bizone
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.bi.zone/companies/pos/main
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/pos/main
+  source_name: BI.ZONE program page
+  comment: The Gosuslugi platform for complaints and feedback. The program pays up to RUB 500,000.
+
+- name: Ministry of Digital Development of Russia
+  unit: ESIA
+  url: https://digital.gov.ru
+  platform: bizone
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.bi.zone/companies/fgis-esia/main
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/fgis-esia/main
+  source_name: BI.ZONE program page
+  comment: The login system for Russian public services. The program pays up to RUB 1,000,000.
+
+- name: Ministry of Digital Development of Russia
+  unit: SMEV
+  url: https://digital.gov.ru
+  platform: bizone
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.bi.zone/companies/fgis-smev/main
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/fgis-smev/main
+  source_name: BI.ZONE program page
+  comment: The data exchange system between Russian public bodies. The program pays up to RUB 1,000,000.
+
+- name: Ministry of Digital Development of Russia
+  unit: ESNSI
+  url: https://digital.gov.ru
+  platform: bizone
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.bi.zone/companies/fgis-esnsi/main
+  rewards: [money]
+  source: https://bugbounty.bi.zone/companies/fgis-esnsi/main
+  source_name: BI.ZONE program page
+  comment: The reference data system of the Russian government. The program pays up to RUB 500,000.
+
+- name: Regard
+  url: https://www.regard.ru
+  platform: bugbountyru
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.ru/app/programs/regard
+  rewards: [money]
+  source: https://bugbounty.ru/app/programs/regard
+  source_name: BugBounty.ru program page
+  comment: The Russian computer shop. The program pays up to RUB 70,000.
+
+- name: SECURITM
+  url: https://securitm.ru
+  platform: bugbountyru
+  visibility: public
+  type: bug-bounty
+  program_url: https://bugbounty.ru/app/programs/servis-upravleniia-protsessami-informatsionnoi-bezopasnosti-securitm
+  rewards: [money]
+  source: https://bugbounty.ru/app/programs/servis-upravleniia-protsessami-informatsionnoi-bezopasnosti-securitm
+  source_name: BugBounty.ru program page
+  comment: The Russian security management software. The program pays up to RUB 70,000.
+
+- name: Immortal Regiment
+  unit: Moy Polk
+  url: https://polkrf.ru
+  platform: bugbountyru
+  visibility: public
+  type: vdp
+  program_url: https://bugbounty.ru/app/programs/moi-polk
+  rewards: []
+  source: https://bugbounty.ru/app/programs/moi-polk
+  source_name: BugBounty.ru program page
+  comment: The Russian site of the memorial movement. The program does not pay rewards.
