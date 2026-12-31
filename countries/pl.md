@@ -2,9 +2,9 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Poland: 16 bug bounties, 33 disclosure policies and 75 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Poland: 16 bug bounties, 33 disclosure policies and 74 security contacts, each with a link to its source.
 
-**128 named entries** · 124 active · 3 uncertain · 1 paused
+**128 named entries** · 123 active · 4 uncertain · 1 paused
 
 **Jump to:** [Public bug bounties](#public-bug-bounties) (18) · [Disclosure policies](#disclosure-policies) (34) · [Contact only](#contact-only) (76)
 
@@ -113,7 +113,6 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Idea Makers](https://ideamakers.pl)|[security.txt](https://ideamakers.pl/.well-known/security.txt)|The contact file of the web software company gives security@ideamakers.pl. The company is registered in Katowice.<br>[KRS court register record](https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000972285?rejestr=P&format=json)|
 |[IdoSell](https://www.idosell.com)|[security.txt](https://www.iai-sa.com/.well-known/security.txt)|The contact file of the online store platform in Szczecin gives security@iaisa.com.<br>[IdoSell contact page](https://www.idosell.com/pl/kontakt-idosell/)|
 |[iFirma](https://ifirma.pl)|[security.txt](https://www.ifirma.pl/.well-known/security.txt)|The contact file of the online accounting service gives security@ifirma.pl. The company is registered in Wrocław.<br>[KRS court register record](https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000281947?rejestr=P&format=json)|
-|[iLabs](https://ilabs.dev)|[security.txt](https://ilabs.dev/.well-known/security.txt)|The contact file of the software company gives security@ilabs.dev.<br>[SiteCare contacts](https://sitecare.pl/kontakt/)|
 |[Independent Students' Association](https://nzs.org.pl)|[security.txt](https://nzs.org.pl/.well-known/security.txt)|The contact file of the student association NZS gives security@nzs.org.pl. The company is registered in Warsaw.<br>[KRS court register record](https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000166951?rejestr=P&format=json)|
 |[Infover](https://infover.pl)|[security.txt](https://infover.pl/.well-known/security.txt)|The contact file of the IT services company gives security@infover.pl. The company is registered in Kielce.<br>[KRS court register record](https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000397869?rejestr=P&format=json)|
 |[InsERT](https://insert.com.pl)|[security.txt](https://insert.com.pl/.well-known/security.txt)|The contact file of the accounting and sales software maker gives security@insert.com.pl. The company is registered in Wrocław.<br>[KRS court register record](https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000306888?rejestr=P&format=json)|
@@ -160,6 +159,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[XTB](https://www.xtb.com)|[security.txt](https://www.xtb.com/.well-known/security.txt)|The contact file of the Warsaw broker gives security@xtb.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/259400AVUPSABLEXNT19)|
 |[Żuławski Bank Spółdzielczy](https://zulawskibs.pl)|[security.txt](https://zulawskibs.pl/.well-known/security.txt)|The contact file of the cooperative bank in Nowy Dwór Gdański gives security@zulawskibs.pl.<br>[Bank website](https://zulawskibs.pl/)|
 |[Ceneo](https://www.ceneo.pl) <span title="Uncertain status">⚠️</span>|-|The file uses a nonstandard expiry format and gives 31 January 2023 as its expiry date.<br>[Historical security.txt](https://www.ceneo.pl/.well-known/security.txt)|
+|[iLabs](https://ilabs.dev) <span title="Uncertain status">⚠️</span>|[security.txt](https://ilabs.dev/.well-known/security.txt)|The software company gave security@ilabs.dev in a contact file that returned 404 on 2026-12-31.<br>[SiteCare contacts](https://sitecare.pl/kontakt/)|
 
 Generated from [`programs/pl.yaml`](../programs/pl.yaml). Do not edit this page by hand.
 

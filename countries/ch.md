@@ -2,9 +2,9 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Switzerland: 39 bug bounties, 139 disclosure policies and 164 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Switzerland: 39 bug bounties, 138 disclosure policies and 164 security contacts, each with a link to its source.
 
-**353 named entries** · 342 active · 8 uncertain · 3 paused
+**353 named entries** · 341 active · 9 uncertain · 3 paused
 
 **Jump to:** [Public bug bounties](#public-bug-bounties) (42) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (142) · [Contact only](#contact-only) (168) · [Hall of Fame](#hall-of-fame) (7)
 
@@ -97,7 +97,6 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[BERNMOBIL](https://www.bernmobil.ch)|[Policy](https://www.bernmobil.ch/en/headerfooterquicklinks/vulnerability-disclosure-policy)|-|The public transport company of Bern welcomes reports from security researchers.|
 |[bexio](https://www.bexio.com)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/fdd8a99f-b6ae-403a-9811-80a03e5542e3)<br>[security.txt](https://www.bexio.com/.well-known/security.txt)|-|Launched May 2024|
 |[Bühler Group](https://www.buhlergroup.com)|[Intigriti](https://www.intigriti.com/programs/buhlergroup/buhlergroupvdp/detail)<br>[security.txt](https://www.buhlergroup.com/.well-known/security.txt)|-|-|
-|[Calenso](https://calenso.com)|[Policy](https://app.gobugfree.com/public/engagements/calenso/calenso-vdp)|-|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[Canton of Aargau](https://www.ag.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/c1788598-bb0b-4e93-8812-27f5712d7aaf)<br>[security.txt](https://www.ag.ch/.well-known/security.txt)|-|Launched Apr 2024|
 |[Canton of Geneva](https://www.ge.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/677a659f-ae2d-433c-a533-a320dc2616c6)<br>[security.txt](https://www.ge.ch/.well-known/security.txt)|-|Launched Sep 2024|
 |[Canton of Jura](https://www.jura.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/e9d09507-886e-4a6d-8808-883033d824e9)<br>[security.txt](https://www.jura.ch/.well-known/security.txt)|-|Launched Aug 2024|
@@ -214,6 +213,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[YourStore](https://yourstore.ch)|[Policy](https://yourstore.ch/en/security)<br>[security.txt](https://yourstore.ch/.well-known/security.txt)|-|The unattended shop company takes reports at security@yourstore.ch.|
 |[Zitadel](https://zitadel.com)|[Policy](https://zitadel.com/vulnerability)<br>[security.txt](https://zitadel.com/.well-known/security.txt)|-|The identity software company is based in St. Gallen.<br>[Zitadel terms of service](https://zitadel.com/legal/terms-of-service)|
 |[Zurich Insurance](https://www.zurich.com)|[HackerOne](https://hackerone.com/zurich-insurance)|-|-|
+|[Calenso](https://calenso.com) <span title="Uncertain status">⚠️</span>|[Policy](https://app.gobugfree.com/public/engagements/calenso/calenso-vdp)|-|The policy page on GObugfree, a Swiss bug bounty platform, returned 404 on 2026-12-31.|
 |[Hitachi](https://www.hitachi.com) - [Hitachi Energy](https://www.hitachienergy.com) <span title="Uncertain status">⚠️</span>|[Policy](https://publisher.hitachienergy.com/preview?DocumentID=9AKK107991A7713&LanguageCode=en&DocumentPartId=&Action=Launch)|-|Product reports go to cybersecurity@hitachienergy.com. The policy document needs a script to open, so its text was not read. The company is based in Zurich.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/Hitachi_Energy)|
 |[Roche](https://www.roche.com) <span title="Uncertain status">⚠️</span>|HackerOne|-|security.txt points to a HackerOne policy, but the programme is not in the public HackerOne directory and the file has no Expires.<br>[security.txt](https://www.roche.com/.well-known/security.txt)|
 |[University of Basel](https://www.unibas.ch) <span title="Paused">⏸️</span>|[Intigriti](https://www.intigriti.com/programs/universityofbasel/universityofbaselvdp/detail)|-|Intigriti showed the program as suspended on 2026-12-27.|

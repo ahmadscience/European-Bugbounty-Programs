@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in France: 33 bug bounties, 127 disclosure policies and 138 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in France: 31 bug bounties, 127 disclosure policies and 138 security contacts, each with a link to its source.
 
-**305 named entries** · 298 active · 7 uncertain · 0 paused
+**305 named entries** · 296 active · 9 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (31) · [Private bug bounties](#private-bug-bounties) (5) · [Disclosure policies](#disclosure-policies) (129) · [Contact only](#contact-only) (140) · [Hall of Fame](#hall-of-fame) (25)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (31) · [Private bug bounties](#private-bug-bounties) (5) · [Disclosure policies](#disclosure-policies) (129) · [Contact only](#contact-only) (140) · [Hall of Fame](#hall-of-fame) (23)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -14,7 +14,7 @@ Read the organization's current terms before testing. Neither this list nor a `s
 
 ## Public bug bounties
 
-Active programs with cash rewards · **29**
+Active programs with cash rewards · **27**
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
@@ -23,7 +23,6 @@ Active programs with cash rewards · **29**
 |[Assurance Maladie](https://www.ameli.fr) - [Dossier Médical Partagé](https://www.dmp.fr)|[YesWeHack](https://yeswehack.com/programs/dossier-medical-partage-program)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|-|
 |[Assurance Maladie](https://www.ameli.fr) - [Mon Espace Santé](https://www.monespacesante.fr)|[YesWeHack](https://yeswehack.com/programs/mon-espace-sante-mes)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|-|
 |[BlaBlaCar](https://www.blablacar.com)|[YesWeHack](https://yeswehack.com/programs/bug-bounty-program-blablacar)<br>[security.txt](https://www.blablacar.fr/.well-known/security.txt)|<span title="Money">💰</span>|-|
-|[BoursoBank](https://www.boursobank.com)|[YesWeHack](https://yeswehack.com/programs/boursobank-bug-bounty-program)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|-|
 |[Creativas](https://creativas.io)|[Bugcrowd](https://bugcrowd.com/engagements/creativas)|<span title="Money">💰</span>|Atlassian Marketplace app vendor in Paris. Rewards of up to 1,500 USD on the roster.<br>[Atlassian Marketplace vendor address](https://marketplace.atlassian.com/vendors/1214340)|
 |[Dassault Systèmes](https://www.3ds.com) - [3DS Outscale](https://www.outscale.com)|[YesWeHack](https://yeswehack.com/programs/outscale)|<span title="Money">💰</span>|-|
 |[DataDome](https://datadome.co)|[YesWeHack](https://yeswehack.com/programs/datadome-bug-bounty)|<span title="Money">💰</span>|A separate public Bot Bounty program on YesWeHack rewards bypasses of the bot protection.|
@@ -35,7 +34,6 @@ Active programs with cash rewards · **29**
 |[Gladia](https://www.gladia.io)|[Policy](https://www.gladia.io/bug-bounty)|<span title="Money">💰</span>|Rewards from 50 to 2,000 USD. The speech recognition company is based in Roubaix.<br>[Gladia legal notice](https://www.gladia.io/legal-notice)|
 |[iPaidThat](https://ipaidthat.io)|[Policy](https://help.ipaidthat.io/fr/articles/5170214-vulnerability-disclosure-program)|<span title="Money">💰</span>|The policy has a reward table and mentions a private program on Intigriti. Reports go to security@ipaidthat.io. The accounting software company is based in Paris.<br>[iPaidThat legal notice](https://app.ipaidthat.io/fr/mentions-legales/)|
 |[Ledger](https://www.ledger.com)|[Policy](https://donjon.ledger.com/bounty/)|<span title="Money">💰</span>|Run by the Ledger Donjon security team; covers devices, Ledger Wallet apps and web services.|
-|[Louis Vuitton](https://www.louisvuitton.com)|[YesWeHack](https://yeswehack.com/programs/louis-vuitton-malletier-public-bug-bounty-program)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Louis Vuitton Malletier, part of LVMH.|
 |[Mergify](https://mergify.com)|[HackerOne](https://hackerone.com/mergify)<br>[security.txt](https://mergify.com/.well-known/security.txt)|<span title="Money">💰</span>|-|
 |[OVHcloud](https://www.ovhcloud.com)|[YesWeHack](https://yeswehack.com/programs/ovh)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span> <span title="Swag">👕</span>|-|
 |[Requirement Yogi](https://www.requirementyogi.com)|[Bugcrowd](https://bugcrowd.com/engagements/requirement-yogi)|<span title="Money">💰</span>|Atlassian Marketplace app vendor based in Sophia-Antipolis.|
@@ -49,6 +47,8 @@ Active programs with cash rewards · **29**
 |[VINCI](https://www.vinci.com)|[YesWeHack](https://yeswehack.com/programs/vincisa-public-program)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|-|
 |[YesWeHack](https://www.yeswehack.com)|[YesWeHack](https://yeswehack.com/programs/yes-we-hack)<br>[security.txt](https://yeswehack.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|-|
 |[Zecible](https://www.zecible.fr)|[YesWeHack](https://yeswehack.com/programs/zecible-public-bug-bounty-program)<br>[security.txt](https://zecible.fr/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|-|
+|[BoursoBank](https://www.boursobank.com) <span title="Uncertain status">⚠️</span>|[YesWeHack](https://yeswehack.com/programs/boursobank-bug-bounty-program)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span> ?|On 2026-12-31 the program page returned 404 and the program was missing from the public YesWeHack list. It may have closed or become private.|
+|[Louis Vuitton](https://www.louisvuitton.com) <span title="Uncertain status">⚠️</span>|[YesWeHack](https://yeswehack.com/programs/louis-vuitton-malletier-public-bug-bounty-program)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span> ?|Louis Vuitton Malletier, part of LVMH. On 2026-12-31 the program page returned 404 and the program was missing from the public YesWeHack list. It may have closed or become private.|
 
 ## Private bug bounties
 
@@ -351,7 +351,6 @@ These programs may credit researchers publicly. Terms vary.
 
 - [Assurance Maladie / Dossier Médical Partagé](https://yeswehack.com/programs/dossier-medical-partage-program)
 - [Assurance Maladie / Mon Espace Santé](https://yeswehack.com/programs/mon-espace-sante-mes)
-- [BoursoBank](https://yeswehack.com/programs/boursobank-bug-bounty-program)
 - [Bouygues Telecom](https://app.yogosha.com/cvd/bouygues-telecom/PkK9PX6Iia0Ts5ya8A5dl)
 - [CaenHackYou](https://caenhackyou.fr/security/)
 - [Carrefour](https://www.carrefour.com/disclosure)
@@ -361,7 +360,6 @@ These programs may credit researchers publicly. Terms vary.
 - [ETSI](https://www.etsi.org/standards/coordinated-vulnerability-disclosure/)
 - [FDJ United](https://yeswehack.com/programs/fdj-united-online-betting-gaming-bug-bounty-program)
 - [Gandi](https://www.gandi.net/fr/security-acknowledgements)
-- [Louis Vuitton](https://yeswehack.com/programs/louis-vuitton-malletier-public-bug-bounty-program)
 - [Michelin](https://cert.michelin.com/vulnerability-disclosure-policy)
 - [OVHcloud](https://yeswehack.com/programs/ovh)
 - [RENATER](https://www.renater.fr/hall-of-fame.html)

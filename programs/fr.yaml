@@ -142,6 +142,8 @@
   type: bug-bounty
   program_url: https://yeswehack.com/programs/boursobank-bug-bounty-program
   rewards: [money, hall-of-fame]
+  status: unknown
+  comment: On 2026-12-31 the program page returned 404 and the program was missing from the public YesWeHack list. It may have closed or become private.
 
 - name: Bouygues Telecom
   url: https://www.bouyguestelecom.fr
@@ -538,7 +540,8 @@
   type: bug-bounty
   program_url: https://yeswehack.com/programs/louis-vuitton-malletier-public-bug-bounty-program
   rewards: [money, hall-of-fame]
-  comment: Louis Vuitton Malletier, part of LVMH.
+  status: unknown
+  comment: Louis Vuitton Malletier, part of LVMH. On 2026-12-31 the program page returned 404 and the program was missing from the public YesWeHack list. It may have closed or become private.
 
 - name: LVMH
   url: https://www.lvmh.com

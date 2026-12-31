@@ -1350,7 +1350,8 @@
   security_txt: https://ilabs.dev/.well-known/security.txt
   source: https://sitecare.pl/kontakt/
   source_name: SiteCare contacts
-  comment: The contact file of the software company gives security@ilabs.dev.
+  status: unknown
+  comment: The software company gave security@ilabs.dev in a contact file that returned 404 on 2026-12-31.
 
 - name: SoftwareStudio Group
   url: https://softwarestudio.com.pl

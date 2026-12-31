@@ -31,7 +31,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**5976 named entries** in 55 countries · 5811 active · 532 bug bounties · 2525 disclosure policies · 2754 contact only · Last updated 2026-12-31
+**5976 named entries** in 55 countries · 5807 active · 530 bug bounties · 2524 disclosure policies · 2753 contact only · Last updated 2026-12-31
 
 ## Countries
 
@@ -55,7 +55,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇪🇪 [Estonia](countries/ee.md) | 8 | 27 | 52 | 87 |
 | 🇫🇴 [Faroe Islands](countries/fo.md) | - | 1 | 23 | 24 |
 | 🇫🇮 [Finland](countries/fi.md) | 10 | 58 | 78 | 146 |
-| 🇫🇷 [France](countries/fr.md) | 33 | 127 | 138 | 298 |
+| 🇫🇷 [France](countries/fr.md) | 31 | 127 | 138 | 296 |
 | 🇬🇪 [Georgia](countries/ge.md) | - | 9 | 6 | 15 |
 | 🇩🇪 [Germany](countries/de.md) | 44 | 399 | 608 | 1051 |
 | 🇬🇮 [Gibraltar](countries/gi.md) | - | 4 | 9 | 13 |
@@ -80,7 +80,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇳🇱 [Netherlands](countries/nl.md) | 38 | 551 | 351 | 940 |
 | 🇲🇰 [North Macedonia](countries/mk.md) | - | 3 | 13 | 16 |
 | 🇳🇴 [Norway](countries/no.md) | 20 | 81 | 85 | 186 |
-| 🇵🇱 [Poland](countries/pl.md) | 16 | 33 | 75 | 124 |
+| 🇵🇱 [Poland](countries/pl.md) | 16 | 33 | 74 | 123 |
 | 🇵🇹 [Portugal](countries/pt.md) | 1 | 16 | 35 | 52 |
 | 🇷🇴 [Romania](countries/ro.md) | 3 | 46 | 61 | 110 |
 | 🇷🇺 [Russia](countries/ru.md) | 125 | 10 | 40 | 175 |
@@ -90,18 +90,18 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇸🇮 [Slovenia](countries/si.md) | - | 8 | 53 | 61 |
 | 🇪🇸 [Spain](countries/es.md) | 6 | 39 | 20 | 65 |
 | 🇸🇪 [Sweden](countries/se.md) | 13 | 79 | 119 | 211 |
-| 🇨🇭 [Switzerland](countries/ch.md) | 39 | 139 | 164 | 342 |
+| 🇨🇭 [Switzerland](countries/ch.md) | 39 | 138 | 164 | 341 |
 | 🇹🇷 [Türkiye](countries/tr.md) | 1 | 34 | 22 | 57 |
 | 🇺🇦 [Ukraine](countries/ua.md) | 5 | 9 | 33 | 47 |
 | 🇬🇧 [United Kingdom](countries/gb.md) | 52 | 231 | 142 | 425 |
 | 🇻🇦 Vatican City | - | - | - | - |
 | 🇪🇺 [European Union institutions](countries/eu.md) | - | 4 | - | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 4 | 14 |
-| **Total** | **532** | **2525** | **2754** | **5811** |
+| **Total** | **530** | **2524** | **2753** | **5807** |
 
 ## Public bug bounties with cash rewards
 
-477 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
+475 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -173,7 +173,6 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[BookBeat](https://www.bookbeat.com)|🇸🇪 [Sweden](countries/se.md)|[YesWeHack](https://yeswehack.com/programs/bookbeat)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|-|
 |[Booking.com](https://www.booking.com)|🇳🇱 [Netherlands](countries/nl.md)|[HackerOne](https://hackerone.com/bookingcom)<br>[security.txt](https://www.booking.com/.well-known/security.txt)|<span title="Money">💰</span>|-|
 |[Boozt](https://www.boozt.com)|🇸🇪 [Sweden](countries/se.md)|[HackerOne](https://hackerone.com/boozt)<br>[security.txt](https://www.boozt.com/.well-known/security.txt)|<span title="Money">💰</span>|-|
-|[BoursoBank](https://www.boursobank.com)|🇫🇷 [France](countries/fr.md)|[YesWeHack](https://yeswehack.com/programs/boursobank-bug-bounty-program)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|-|
 |[Brain Payroll](https://www.brainpayroll.co.uk)|🇬🇧 [United Kingdom](countries/gb.md)|[Policy](https://www.brainpayroll.co.uk/responsible-disclosure.html)|<span title="Money">💰</span>|The UK payroll software company takes reports at securityincidents@brainpayroll.co.uk. Bounties range from GBP 25 to GBP 100.|
 |[BrizoIT](https://brizoit.com)|🇺🇦 [Ukraine](countries/ua.md)|[Bugcrowd](https://bugcrowd.com/engagements/brizoit)|<span title="Money">💰</span>|Covers its Atlassian Marketplace apps. The company lists an office in Lviv.|
 |[Broken Build](https://www.brokenbuild.net)|🇬🇧 [United Kingdom](countries/gb.md)|[Bugcrowd](https://bugcrowd.com/engagements/brokenbuild)|<span title="Money">💰</span>|Atlassian Marketplace app vendor in London. Rewards of up to 1,500 USD on the roster.<br>[Atlassian Marketplace vendor address](https://marketplace.atlassian.com/vendors/1210856)|
@@ -334,7 +333,6 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[LiveAgent](https://www.liveagent.com)|🇸🇰 [Slovakia](countries/sk.md)|[Policy](https://www.liveagent.com/bug-bounty-program/)|<span title="Money">💰</span>|The usual reward is 100 US dollars per verified vulnerability, paid to the first reporter. Quality Unit in Bratislava makes the help desk software.|
 |[Livesport](https://www.livesport.eu)|🇨🇿 [Czechia](countries/cz.md)|[Policy](https://bugbounty.livesport.eu/)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Self-hosted program covering Flashscore and other brands. Pays up to 2,000 US dollars for critical findings and keeps a Hall of Fame.<br>[Livesport company details](https://www.livesport.eu/en/)|
 |[Logitech](https://www.logitech.com)|🇨🇭 [Switzerland](countries/ch.md)|[HackerOne](https://hackerone.com/logitech)<br>[security.txt](https://www.logitech.com/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|-|
-|[Louis Vuitton](https://www.louisvuitton.com)|🇫🇷 [France](countries/fr.md)|[YesWeHack](https://yeswehack.com/programs/louis-vuitton-malletier-public-bug-bounty-program)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|Louis Vuitton Malletier, part of LVMH.|
 |[Magic Apps](https://magicapps.io)|🇵🇱 [Poland](countries/pl.md)|[Bugcrowd](https://bugcrowd.com/engagements/magic-apps)|<span title="Money">💰</span>|Atlassian Marketplace app vendor.|
 |[Magnit](https://www.magnit.com)|🇷🇺 [Russia](countries/ru.md)|[Standoff 365](https://bugbounty.standoff365.com/en-US/programs/magnit)|<span title="Money">💰</span>|The public programme pays up to RUB 250,000. The contacts place PAO Magnit in Krasnodar.<br>[Magnit contacts](https://www.magnit.com/ru/contacts)|
 |[Marketplace Expert SL](https://marketplace.atlassian.com/vendors/1210926)|🇪🇸 [Spain](countries/es.md)|[Bugcrowd](https://bugcrowd.com/engagements/marketplaceexpert)|<span title="Money">💰</span>|Madrid-based Atlassian Marketplace vendor, also known as Kintosoft. Covers its Jira apps.|
