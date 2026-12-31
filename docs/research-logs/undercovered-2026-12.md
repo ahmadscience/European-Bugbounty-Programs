@@ -1125,7 +1125,7 @@ The French public bodies come from the [official directory of public services](h
 | Country domain | Domains asked | Contact files found | Refused (403) | TLS, connection or timeout failures |
 |---|---|---|---|---|
 | .fr | 104,059 | 2,228 | 7,357 | 9,625 |
-| .ru | 99,685 | 444 | 5,843 | 18,135 |
+| .ru | 100,000 | 444 | 5,844 | 18,426 |
 | .рф | 20,000 | 30 | 592 | 2,407 |
 
 About 98,000 addresses that looked like policy pages were read: 40,665 French, 55,271 Russian and 2,090 Cyrillic. Parent and contact domains named in the files were asked for their own file.
