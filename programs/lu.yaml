@@ -218,3 +218,14 @@
   source: https://wierk.lu/security
   source_name: Contact page and operator
   comment: The software maker in Eppeldorf reviews every report but does not pay. Reports go to security@wierk.lu.
+
+- name: DNXcorp
+  url: https://www.dnxcorp.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://dnxcorp.com/.well-known/security.txt
+  source: https://www.dnxcorp.com
+  source_name: DNXcorp website
+  comment: The Luxembourg web audience company gives security@dnxcorp.com.

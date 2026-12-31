@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Germany: 44 bug bounties, 398 disclosure policies and 607 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Germany: 44 bug bounties, 399 disclosure policies and 608 security contacts, each with a link to its source.
 
-**1055 named entries** · 1049 active · 3 uncertain · 3 paused
+**1057 named entries** · 1051 active · 3 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (40) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (400) · [Contact only](#contact-only) (608) · [Hall of Fame](#hall-of-fame) (36)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (40) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (401) · [Contact only](#contact-only) (609) · [Hall of Fame](#hall-of-fame) (36)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -383,6 +383,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[SICK](https://www.sick.com)|[Policy](https://www.sick.com/de/de/product-security-incident-response-team-psirt/vulnerability-disclosure-policy/s/psirt-policy)|<span title="Hall of Fame">🏆</span>|The sensor maker takes product reports at psirt@sick.de. It states that it has no bug bounty, and names reporters in its hall of fame on request.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/SICK_AG)|
 |[Siemens](https://www.siemens.com)|[Policy](https://cert-portal.siemens.com/vulnerability-handling-and-disclosure-process/)<br>[security.txt](https://www.siemens.com/.well-known/security.txt)|-|-|
 |[SIKA Dr. Siebert & Kühn](https://www.sika.net)|[Policy](https://www.sika.net/sicherheitsluecke-melden/)<br>[security.txt](https://www.sika.net/.well-known/security.txt)|-|The measuring instrument maker in Kaufungen runs no bug bounty. Reports go to psirt@sika.net for products and csirt@sika.net for its systems.<br>[SIKA imprint](https://www.sika.net/impressum/)|
+|[Sixt](https://www.sixt.de)|[Policy](https://bugcrowd.com/a22b9798-491e-4d3a-87f3-a69484e02a2f/external/report)<br>[security.txt](https://www.sixt.fr/security.txt)|-|The German car rental company takes reports through a Bugcrowd form.|
 |[Skalvar Technologies](https://skalvar.de)|[Policy](https://skalvar.de/sicherheit)|-|The German maker of a reporting service for vulnerabilities takes reports at info@skalvar.de.|
 |[SKOPION](https://skopion.de)|[Policy](https://skopion.de/en/responsible-disclosure)|-|The IT security company from Mönchengladbach takes reports at kontakt@skopion.de.|
 |[SMA Solar Technology](https://www.sma.de)|[Policy](https://www.sma.de/en/cybersecurity/responsible-disclosure)<br>[security.txt](https://www.sma.de/.well-known/security.txt)|-|The coordinated disclosure process covers the products of the solar inverter maker in Niestetal.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900Q6JQHI8X451Q21)|
@@ -982,6 +983,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Storck](https://www.storck.com)|[security.txt](https://www.storck.com/.well-known/security.txt)|The contact file of the confectionery maker in Halle gives it-security@de.storck.com and expires on 2026-12-31.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900YNBT62HCUPRG10)|
 |[STREICHER Group](https://streicher.de)|[security.txt](https://www.streicher.de/.well-known/security.txt)|The contact file of the construction and engineering group in Deggendorf gives it-security@streicher.de. The file expires on 2026-12-31.<br>[STREICHER imprint](https://www.streicher.de/impressum)|
 |[Studierendenwerk OstNiedersachsen](https://stw-on.de)|[security.txt](https://stw-on.de/.well-known/security.txt)|The student services organisation in Lower Saxony takes reports through its website.<br>[Studierendenwerk OstNiedersachsen website](https://stw-on.de)|
+|[supermagnete](https://www.supermagnete.de)|[security.txt](https://www.supermagnete.fr/.well-known/security.txt)|The magnet shop run by Webcraft GmbH in Gottmadingen gives security@webcraft.ch.<br>[supermagnete website](https://www.supermagnete.de/eng/)|
 |[Supratix](https://supratix.com)|[security.txt](https://supratix.com/.well-known/security.txt)|The German digitalisation company gives security@supratix.com.<br>[Supratix website](https://supratix.com/)|
 |[Swiss Life](https://swisslife.de) - [Swiss Life Deutschland](https://www.swisslife.de)|[security.txt](https://www.swisslife.de/.well-known/security.txt)|The German arm of the Swiss insurer gives schwachstelle@swisslife.de.|
 |[SWR](https://www.swr.de)|[security.txt](https://www.swr.de/.well-known/security.txt)|The contact file gives it-sicherheit@swr.de.|

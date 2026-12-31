@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Spain: 6 bug bounties, 39 disclosure policies and 18 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Spain: 6 bug bounties, 39 disclosure policies and 20 security contacts, each with a link to its source.
 
-**68 named entries** · 63 active · 3 uncertain · 2 paused
+**70 named entries** · 65 active · 3 uncertain · 2 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (7) · [Private bug bounties](#private-bug-bounties) (3) · [Disclosure policies](#disclosure-policies) (40) · [Contact only](#contact-only) (18) · [Hall of Fame](#hall-of-fame) (3)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (7) · [Private bug bounties](#private-bug-bounties) (3) · [Disclosure policies](#disclosure-policies) (40) · [Contact only](#contact-only) (20) · [Hall of Fame](#hall-of-fame) (3)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -93,10 +93,12 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Asperis Security](https://asperis.es)|[security.txt](https://www.asperis.es/.well-known/security.txt)|The contact file of the Barcelona penetration testing company gives security@asperis.es.<br>[Asperis legal notice](https://www.asperis.es/aviso-legal)|
 |[Delegas Labs](https://cassette.gg) - [Cassette](https://cassette.gg)|[security.txt](https://cassette.gg/.well-known/security.txt)|The contact file gives info@delegas.com and expires on 2027-10-30. Delegas Labs S.L. in Madrid runs the browser game store.<br>[Cassette legal notice](https://cassette.gg/legal)|
 |[Delivery Hero](https://www.deliveryhero.com) - [Glovo](https://glovoapp.com)|-|Glovo's security.txt lists a security contact and refers to Delivery Hero's group disclosure policy. It has no Expires field.<br>[security.txt](https://glovoapp.com/.well-known/security.txt)|
+|[Factorial](https://factorialhr.com)|[security.txt](https://factorialhr.com/.well-known/security.txt)|The HR software company from Barcelona gives security@factorial.co and links to a HackerOne page.<br>[Factorial website](https://factorialhr.com)|
 |[Government of Andalusia](https://www.juntadeandalucia.es)|[security.txt](https://www.juntadeandalucia.es/.well-known/security.txt)|The contact file of the regional government's response team AndalucíaCERT gives atencion.cert@juntadeandalucia.es and has no expiry date.<br>[GLEIF LEI record](https://api.gleif.org/api/v1/lei-records/959800G42HFTN7MWAY79)|
 |[GuardedBox](https://guardedbox.es)|[security.txt](https://guardedbox.es/.well-known/security.txt)|The contact file of the secure file exchange service in Guadalajara gives security@guardedbox.es and has no expiry date.<br>[GuardedBox legal notice](https://www.guardedbox.es/aviso-legal-y-terminos-de-uso/)|
 |[IA Pamplona](https://ai-squads.es) - [AI-Squads](https://ai-squads.es)|[security.txt](https://ai-squads.es/security.txt)|The contact file of the AI consulting company in Pamplona gives security@ai-squads.es. The file expired on 2024-12-31.<br>[AI-Squads legal notice](https://ai-squads.es/aviso-legal)|
 |[LawActive](https://lawactive.es)|[security.txt](https://lawactive.es/.well-known/security.txt)|The contact file of the lawyer search service in Portugalete gives security@lawactive.es and has no expiry date.<br>[LawActive cookie page](https://lawactive.es/legal/politica-cookies)|
+|[LIFULL](https://www.lifullconnect.com) - [LIFULL Connect](https://www.lifullconnect.com)|[security.txt](https://immobilier.mitula.fr/.well-known/security.txt)|The property search group behind Mitula, Trovit and Nestoria gives bugbounty@lifullconnect.com.<br>[LIFULL Connect legal notice](https://www.lifullconnect.com/legal-notice/)|
 |[Motorflash Ibérica de Negocios](https://apexcrm.es) - [ApexCRM](https://apexcrm.es)|[security.txt](https://apexcrm.es/.well-known/security.txt)|The contact file of the Madrid maker of software for car dealers gives security@apexcrm.es.<br>[ApexCRM legal notice](https://apexcrm.es/aviso-legal)|
 |[PcComponentes](https://www.pccomponentes.com)|[security.txt](https://www.pccomponentes.com/.well-known/security.txt)|-|
 |[Provincial Council of A Coruña](https://dacoruna.gal)|[security.txt](https://dacoruna.gal/.well-known/security.txt)|The contact file of the provincial government gives seguridade@dacoruna.gal.<br>[Council website](https://www.dacoruna.gal/)|

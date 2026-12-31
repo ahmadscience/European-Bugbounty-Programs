@@ -1113,3 +1113,62 @@ These new entries rest on contact files that end within days. Open them again fi
 A few well-known organizations are listed although their contact file has expired, because it names a dedicated security mailbox: Zivver, 1&1, foodsharing, METRO and Universität Paderborn. The comment of each says so.
 
 **Link check.** On 2026-12-30 a full check of 14,772 URLs, run before the last 285 entries, returned 14,128 ok, 633 blocked and 11 dead. Three were new: the Helion and Tresoar links were corrected and NMMN was removed. The other eight are the older entries already known: SNYFT, Verify.ge and the Canton of Jura. The addresses added after that were opened separately, and none was found dead.
+
+## Host-inventory pass · France and Russia · 2026-12-31
+
+**Method.** Two steps. First, every public program on the three Russian bug bounty platforms was compared with the directory: [Standoff 365](https://bugbounty.standoff365.com), [BI.ZONE Bug Bounty](https://bugbounty.bi.zone) and [BugBounty.ru](https://bugbounty.ru). The French programs on YesWeHack, Intigriti, HackerOne and Bugcrowd were already listed. Second, the same pass as for [the Netherlands, the United Kingdom and Germany](#host-inventory-pass--the-netherlands-the-united-kingdom-and-germany--2026-12-30): sites were asked for a contact file, and addresses that looked like policy pages were read with a generic link-checker user agent.
+
+The December Common Crawl index gave 917,046 French, 984,448 Russian (.ru) and 66,669 Cyrillic (.рф) domains. Top-site lists were asked first, then public bodies and policy addresses, then the domains with the most captured pages: about 104,000 for .fr, 100,000 for .ru and 20,000 for .рф. About 1.75 million domains have not been asked.
+
+The French public bodies come from the [official directory of public services](https://api-lannuaire.service-public.gouv.fr/), which lists 93,770 bodies on 22,413 .fr domains. Russia publishes no such list, so 339 government domains were picked by name.
+
+| Country domain | Domains asked | Contact files found | Refused (403) | TLS, connection or timeout failures |
+|---|---|---|---|---|
+| .fr | 104,059 | 2,228 | 7,357 | 9,625 |
+| .ru | 100,000 | 444 | 5,844 | 18,426 |
+| .рф | 20,000 | 30 | 592 | 2,407 |
+
+About 98,000 addresses that looked like policy pages were read: 40,665 French, 55,271 Russian and 2,090 Cyrillic. Parent and contact domains named in the files were asked for their own file.
+
+**Operators.** Each new entry rests on the site's legal notice, terms, privacy page or footer, or on the contact file itself where the organization is plainly the owner. French law requires a legal notice, so most French operators could be confirmed there.
+
+**Programs with published rewards**
+
+- 102 of the new Russian platform programs pay money. The program page on the platform states the amounts.
+- MoySklad pays up to RUB 900,000 on its own page. eSimka pays RUB 3,500 to 300,000.
+- CaenHackYou accepts reports only from students of the University of Caen and thanks them in a hall of fame.
+
+**What was added.** 311 entries: France 151, Russia 150, Germany 2, the Netherlands 2, Spain 2, and one each for Luxembourg, Austria, Belgium and Italy.
+
+**Shared mailboxes.** Atol CD runs the sites of more than 250 French municipalities and names its own mailbox on them. It is listed once, as a company. The same applies to Digdeo, Groupe Cyllene, L'Oréal, Radio France and ABCP, whose contact file appears on many Russian auto parts shops.
+
+**Corrections.** IdoSell was listed twice in Poland. The entry with less information was removed.
+
+**Rejected**
+
+- Supplier mailboxes on customer sites, such as net15, Kosmos, Nuxos, webqam, Be API, e-lixir, group DIS and FeelandClic.
+- Operator outside Europe: Autodesk, Getty Images, Tanium, TechSmith, Teradata, Intel, Zendesk and Daikin.
+- Sole traders, private individuals and hobby sites. In France these are marked EI, entrepreneur individuel or micro-entreprise, in Russia ИП or самозанятый. Examples are C.R.C. Pro, FranceServ, Fichier privé, ResaKing, GUJ and Veloseller.
+- A group of Russian link sites that share one template and one security address pattern, such as impqvdx.ru and ntvk1.ru.
+- Platform programs that are archived, finished or temporary, among them Chuvashia, Tatarstan, Megamarket, K2 Cloud and RED SOFT.
+- A general mailbox only and no policy found: many small agencies and shops.
+
+**Leads left for later**
+
+- Page or file refused: Région Grand Est is listed from its contact file, but its policy page blocks automated reading.
+- Expired files with no readable policy: France Télévisions, Deuxième Avis, Gecina, Les Restos du Coeur, Pôle Léonard de Vinci, Branchet and Taxsee (Maxim).
+- Operator or head office not confirmed: Flowwow, Linemedia (Autoline), dMarketPlace, Voximplant, Debatify, AviaSeek and Oraxio.
+- 3DNews links to a HackerOne page that returns 404. HSE University names a mailbox whose purpose is not stated.
+- Chelyabinsk Oblast: its Standoff 365 program says it was valid until 2025-11-12.
+
+**Recheck soon**
+
+These new entries rest on contact files that end within days. Open them again first, and add a note to the comment if a file was not renewed.
+
+- 2026-12-31: Blago, Burger King France, CTMS, Krassystem, Norauto, Registre numérique by Publilegal and Volgograd State University.
+- 2027-01-01: AGIMA, Alphamosa, BuySellAny, ChapsVision, happn, UGift and Vroomly.
+- 2027-01-30 and 2027-01-31: Monoprix and FarPost.
+
+Three organizations are listed although their contact file has expired, because the site still shows a reporting route: Flus, CHU Brest and CHU de Toulouse. The comment of each says so.
+
+**Link check.** On 2026-12-31 all 671 new addresses of the France and Russia pass were opened: 640 answered, 28 returned 403, av.ru answered 450, vkvideo.ru redirects to a sign-in check, and ingos.ru timed out in that run after answering earlier. None returned 404. The last full check, on 2026-12-30 after the Netherlands, United Kingdom and Germany pass, covered 15,536 URLs: 14,879 ok, 648 blocked and 9 dead. The dead ones are SNYFT, Verify.ge and the Canton of Jura, plus the home page of notebooksbilliger.de, which answers 404 to bots only.

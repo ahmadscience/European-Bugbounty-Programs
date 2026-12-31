@@ -779,3 +779,27 @@
   source: https://www.noxium.es/aviso-legal/
   source_name: Noxium legal notice
   comment: The Seville device maker answers in office hours. It has no paid bounty but thanks reporters publicly. Reports go to security@noxium.es.
+
+- name: Factorial
+  url: https://factorialhr.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://factorialhr.com/.well-known/security.txt
+  source: https://factorialhr.com
+  source_name: Factorial website
+  comment: The HR software company from Barcelona gives security@factorial.co and links to a HackerOne page.
+
+- name: LIFULL
+  url: https://www.lifullconnect.com
+  unit: LIFULL Connect
+  unit_url: https://www.lifullconnect.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://immobilier.mitula.fr/.well-known/security.txt
+  source: https://www.lifullconnect.com/legal-notice/
+  source_name: LIFULL Connect legal notice
+  comment: The property search group behind Mitula, Trovit and Nestoria gives bugbounty@lifullconnect.com.

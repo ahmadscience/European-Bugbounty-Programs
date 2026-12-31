@@ -1230,3 +1230,14 @@
   source: https://docufleet.de/sicherheit/melden
   source_name: DocuFleet disclosure page
   comment: The Austrian fleet management software takes reports through its website.
+
+- name: Zumtobel Group
+  url: https://z.lighting
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.zumtobel.fr/fr-fr/signaler-une-faille-de-s_curit_
+  rewards: []
+  source: https://www.zumtobel.fr/fr-fr/signaler-une-faille-de-s_curit_
+  source_name: Zumtobel vulnerability disclosure policy
+  comment: The Austrian lighting group takes reports at reporting@zumtobelgroup.com, also for Thorn and Tridonic.

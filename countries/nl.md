@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in the Netherlands: 38 bug bounties, 551 disclosure policies and 349 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in the Netherlands: 38 bug bounties, 551 disclosure policies and 351 security contacts, each with a link to its source.
 
-**951 named entries** · 938 active · 9 uncertain · 4 paused
+**953 named entries** · 940 active · 9 uncertain · 4 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (34) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (561) · [Contact only](#contact-only) (349) · [Hall of Fame](#hall-of-fame) (55)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (34) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (561) · [Contact only](#contact-only) (351) · [Hall of Fame](#hall-of-fame) (55)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -786,6 +786,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Groningen Seaports](https://www.groningen-seaports.com)|[security.txt](https://groningen-seaports.com/.well-known/security.txt)|The port authority is based in Delfzijl. Its contact file gives security@groningen-seaports.com and expires on 2026-12-31.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/724500SO0SHESA97LL53)|
 |[Groothandel Direct](https://www.groothandel-direct.nl)|[security.txt](https://groothandel-direct.nl/.well-known/security.txt)|The Dutch workwear wholesaler gives security@groothandel-direct.nl.<br>[Groothandel Direct website](https://www.groothandel-direct.nl)|
 |[Halt](https://www.halt.nl)|[security.txt](https://www.halt.nl/.well-known/security.txt)|The Dutch youth crime prevention organisation gives security@halt.nl.<br>[Halt website](https://www.halt.nl)|
+|[Helloprint](https://www.helloprint.com)|[security.txt](https://www.helloprint.com/.well-known/security.txt)|The online printing company from Rotterdam gives security@helloprint.com.<br>[Helloprint website](https://www.helloprint.com)|
 |[Het Normo](https://hetnormo.nl)|[security.txt](https://hetnormo.nl/.well-known/security.txt)|The Dutch body for data exchange under the Energy Act gives security@hetnormo.nl.<br>[Het Normo website](https://hetnormo.nl)|
 |[Heuff Sound & Vision](https://heuff.nl)|[security.txt](https://heuff.nl/.well-known/security.txt)|The Dutch supplier of audio and hearing equipment gives security@heuff.nl.<br>[Heuff Sound & Vision website](https://heuff.nl)|
 |[Hiflex](https://hiflex.nl)|[security.txt](https://hiflex.nl/.well-known/security.txt)|The Dutch automation technology supplier gives security@hiflex.nl.<br>[Hiflex website](https://hiflex.nl)|
@@ -939,6 +940,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Tribion](https://www.vpo.nl)|[security.txt](https://www.vpo.nl/.well-known/security.txt)|The Dutch private cloud company gives security@vpo.nl.<br>[Tribion website](https://www.vpo.nl/)|
 |[Triple](https://triple.nl)|[security.txt](https://triple.nl/.well-known/security.txt)|The contact file of the digital agency in Alkmaar gives security@triple.nl. The file expired on 2026-05-10.<br>[GLEIF LEI record](https://api.gleif.org/api/v1/lei-records/7245005AWQF0D9EN7S35)|
 |[Triple Audio](https://tripleaudio.nl/en)|[security.txt](https://tripleaudio.nl/.well-known/security.txt)|The Dutch broadcast engineering company gives security@tripleaudio.nl.<br>[Triple Audio website](https://tripleaudio.nl/en)|
+|[Tripper](https://www.tripper.nl)|[security.txt](https://www.tripper.nl/.well-known/security.txt)|The Dutch deals website gives security@houseoftickets.nl.<br>[Tripper website](https://www.tripper.nl)|
 |[Trybes](https://www.trybes.nl)|[security.txt](https://www.trybes.nl/.well-known/security.txt)|The Dutch digital agency for nonprofits gives security@trybes.nl.<br>[Trybes website](https://www.trybes.nl/)|
 |[Ubeeo](https://ubeeo.nl)|[security.txt](https://ubeeo.nl/.well-known/security.txt)|The Dutch recruitment software company gives security@ubeeo.nl.<br>[Ubeeo website](https://ubeeo.nl)|
 |[Udens College](https://www.udenscollege.nl)|[security.txt](https://www.udenscollege.nl/.well-known/security.txt)|The secondary school in Uden gives cert@udenscollege.nl.<br>[Udens College website](https://www.udenscollege.nl)|
