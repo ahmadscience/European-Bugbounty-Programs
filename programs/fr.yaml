@@ -2180,3 +2180,137 @@
   source: https://hackropole.fr/en/faq/
   source_name: Hackropole questions and answers
   comment: The training platform of the French cyber security agency takes reports at hackropole@ssi.gouv.fr.
+
+- name: Silaps
+  url: https://silaps.fr
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://silaps.fr/securite
+  rewards: []
+  security_txt: https://silaps.fr/.well-known/security.txt
+  source: https://silaps.fr/securite
+  source_name: Silaps disclosure policy
+  comment: The French emotional support app by EVAMIA SAS takes reports at contact@silaps.fr.
+
+- name: Advitam
+  url: https://advitam.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://advitam.fr/.well-known/security.txt
+  source: https://advitam.fr
+  source_name: Advitam website
+  comment: The French funeral company gives security@advitam.fr.
+
+- name: Eurêkom
+  url: https://eurekom.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://eurekom.fr/.well-known/security.txt
+  source: https://eurekom.fr
+  source_name: Eurêkom website
+  comment: The network training company from Rennes gives security@eurekom.fr.
+
+- name: Padoa
+  url: https://www.padoa.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.padoa.fr/_functions/securitytxt
+  source: https://www.padoa.fr/
+  source_name: Padoa website
+  comment: The French occupational health software company gives security@padoa-group.com.
+
+- name: Mappy
+  url: https://fr.mappy.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://fr.mappy.com/.well-known/security.txt
+  source: https://fr.mappy.com
+  source_name: Mappy website
+  comment: The French maps and route planner gives security@mappy.com.
+
+- name: AzertyUI
+  url: https://www.azertyui.fr
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.azertyui.fr/fr/securite
+  rewards: []
+  security_txt: https://azertyui.fr/.well-known/security.txt
+  source: https://www.azertyui.fr/fr/securite
+  source_name: AzertyUI policy
+  comment: The French industrial cyber security company takes reports at contact@azertyui.fr.
+
+- name: YorkHost
+  url: https://yorkhost.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://yorkhost.fr/.well-known/security.txt
+  source: https://yorkhost.fr/fr/
+  source_name: YorkHost website
+  comment: The French game and server hosting company gives security@yorkhost.fr.
+
+- name: Gagnac-sur-Garonne
+  url: https://www.gagnac-sur-garonne.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://gagnac-sur-garonne.fr/.well-known/security.txt
+  source: https://www.gagnac-sur-garonne.fr
+  source_name: Gagnac-sur-Garonne website
+  comment: The town near Toulouse gives security@gagnac-sur-garonne.fr.
+
+- name: Le Figaro
+  url: https://www.lefigaro.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.lefigaro.fr/security.txt
+  source: https://www.lefigaro.fr
+  source_name: Le Figaro website
+  comment: The French newspaper gives security-nm@lefigaro.fr.
+
+- name: Agrica
+  url: https://www.agrica.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.agrica.fr/.well-known/security.txt
+  source: https://www.agrica.fr
+  source_name: Agrica website
+  comment: The French social protection group for farming gives ssi-alerte@agrica.fr.
+
+- name: Villejuif
+  url: https://www.villejuif.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://villejuif.fr/.well-known/security.txt
+  source: https://www.villejuif.fr/accueil
+  source_name: Villejuif website
+  comment: The city near Paris gives ssi@villejuif.fr.
+
+- name: Silae
+  url: https://www.silae.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.silae.fr/.well-known/security.txt
+  source: https://www.silae.fr
+  source_name: Silae website
+  comment: The French payroll software company gives security@silae.fr.

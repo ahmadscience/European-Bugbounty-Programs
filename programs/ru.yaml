@@ -1640,3 +1640,48 @@
   source: https://d-extra.ru/security/
   source_name: D-Extra disclosure page
   comment: The clinic software company from Novosibirsk takes reports at post@d-extra.ru.
+
+- name: STORE-SERVER
+  url: https://store-server.ru
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://store-server.ru/.well-known/security.txt
+  source: https://store-server.ru
+  source_name: STORE-SERVER website
+  comment: The server hardware shop from Moscow gives security@store-server.ru.
+
+- name: eSimka
+  url: https://esimka.ru
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://esimka.ru/bug-bounty
+  rewards: [money]
+  security_txt: https://esimka.ru/.well-known/security.txt
+  source: https://esimka.ru/bug-bounty
+  source_name: eSimka policy
+  comment: The Russian travel eSIM shop takes reports at sup@esimka.ru.
+
+- name: Ingosstrakh
+  url: https://www.ingos.ru
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.ingos.ru/.well-known/security.txt
+  source: https://www.ingos.ru
+  source_name: Ingosstrakh website
+  comment: The Russian insurance company gives security@ingos.ru.
+
+- name: Doctor Web
+  url: https://www.drweb.ru
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.drweb.ru/.well-known/security.txt
+  source: https://support.drweb.ru/new/security/
+  source_name: Doctor Web security form
+  comment: The Russian antivirus company takes reports through a security form on its support site.

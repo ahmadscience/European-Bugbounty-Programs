@@ -31,7 +31,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**5842 named entries** in 55 countries · 5677 active · 531 bug bounties · 2487 disclosure policies · 2659 contact only · Last updated 2026-12-31
+**5858 named entries** in 55 countries · 5693 active · 532 bug bounties · 2489 disclosure policies · 2672 contact only · Last updated 2026-12-31
 
 ## Countries
 
@@ -55,7 +55,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇪🇪 [Estonia](countries/ee.md) | 8 | 27 | 52 | 87 |
 | 🇫🇴 [Faroe Islands](countries/fo.md) | - | 1 | 23 | 24 |
 | 🇫🇮 [Finland](countries/fi.md) | 10 | 58 | 78 | 146 |
-| 🇫🇷 [France](countries/fr.md) | 33 | 94 | 77 | 204 |
+| 🇫🇷 [France](countries/fr.md) | 33 | 96 | 87 | 216 |
 | 🇬🇪 [Georgia](countries/ge.md) | - | 9 | 6 | 15 |
 | 🇩🇪 [Germany](countries/de.md) | 44 | 399 | 607 | 1050 |
 | 🇬🇮 [Gibraltar](countries/gi.md) | - | 4 | 9 | 13 |
@@ -83,7 +83,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇵🇱 [Poland](countries/pl.md) | 16 | 33 | 75 | 124 |
 | 🇵🇹 [Portugal](countries/pt.md) | 1 | 16 | 35 | 52 |
 | 🇷🇴 [Romania](countries/ro.md) | 3 | 46 | 61 | 110 |
-| 🇷🇺 [Russia](countries/ru.md) | 124 | 7 | 9 | 140 |
+| 🇷🇺 [Russia](countries/ru.md) | 125 | 7 | 12 | 144 |
 | 🇸🇲 [San Marino](countries/sm.md) | 1 | - | 5 | 6 |
 | 🇷🇸 [Serbia](countries/rs.md) | - | 9 | 5 | 14 |
 | 🇸🇰 [Slovakia](countries/sk.md) | 4 | 31 | 28 | 63 |
@@ -97,11 +97,11 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇻🇦 Vatican City | - | - | - | - |
 | 🇪🇺 [European Union institutions](countries/eu.md) | - | 4 | - | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 4 | 14 |
-| **Total** | **531** | **2487** | **2659** | **5677** |
+| **Total** | **532** | **2489** | **2672** | **5693** |
 
 ## Public bug bounties with cash rewards
 
-476 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
+477 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -255,6 +255,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[elmah.io](https://elmah.io)|🇩🇰 [Denmark](countries/dk.md)|[Policy](https://docs.elmah.io/vulnerability-disclosure-program/)<br>[security.txt](https://elmah.io/.well-known/security.txt)|<span title="Money">💰</span> <span title="Swag">👕</span>|Rewards depend on severity. Reports go to info@elmah.io. The error logging service is based in Laasby.<br>[elmah.io about page](https://elmah.io/about/)|
 |[Entain](https://www.entaingroup.com)|🇬🇧 [United Kingdom](countries/gb.md)|[Bugcrowd](https://bugcrowd.com/engagements/entain-public-mbb-og)|<span title="Money">💰</span>|Covers brands such as Ladbrokes, Coral and partypoker. A separate Bugcrowd engagement covers casino game logic flaws.|
 |[Entain](https://www.entaingroup.com) - [Game logic flaws](https://www.entaingroup.com)|🇬🇧 [United Kingdom](countries/gb.md)|[Bugcrowd](https://bugcrowd.com/engagements/entain-glf-mbb-og)|<span title="Money">💰</span>|A separate program for flaws in casino game logic, with rewards of up to 6,500 USD on the roster.<br>[Entain main program](https://bugcrowd.com/engagements/entain-public-mbb-og)|
+|[eSimka](https://esimka.ru)|🇷🇺 [Russia](countries/ru.md)|[Policy](https://esimka.ru/bug-bounty)<br>[security.txt](https://esimka.ru/.well-known/security.txt)|<span title="Money">💰</span>|The Russian travel eSIM shop takes reports at sup@esimka.ru.|
 |[EURid](https://eurid.eu)|🇧🇪 [Belgium](countries/be.md)|[Intigriti](https://www.intigriti.com/programs/eurid/eurid/detail)|<span title="Money">💰</span>|Registry of the .eu domain, a Belgian non-profit based in Diegem. Its own site blocked automated checks.|
 |[Euronodes](https://euronodes.com)|🇨🇾 [Cyprus](countries/cy.md)|[Policy](https://kb.euronodes.com/bounties/security-bounty/)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|The policy identifies the Limassol operator.|
 |[Excentia](https://www.excentia.es)|🇪🇸 [Spain](countries/es.md)|[Bugcrowd](https://bugcrowd.com/engagements/excentia)|<span title="Money">💰</span>|Atlassian Marketplace bug bounty covering its Jira apps.|

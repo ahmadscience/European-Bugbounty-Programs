@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Russia: 124 bug bounties, 7 disclosure policies and 9 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Russia: 125 bug bounties, 7 disclosure policies and 12 security contacts, each with a link to its source.
 
-**140 named entries** · 140 active · 0 uncertain · 0 paused
+**144 named entries** · 144 active · 0 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (124) · [Disclosure policies](#disclosure-policies) (7) · [Contact only](#contact-only) (9) · [Hall of Fame](#hall-of-fame) (2)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (125) · [Disclosure policies](#disclosure-policies) (7) · [Contact only](#contact-only) (12) · [Hall of Fame](#hall-of-fame) (2)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -14,7 +14,7 @@ Read the organization's current terms before testing. Neither this list nor a `s
 
 ## Public bug bounties
 
-Active programs with cash rewards · **124**
+Active programs with cash rewards · **125**
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
@@ -36,6 +36,7 @@ Active programs with cash rewards · **124**
 |[Craftum](https://craftum.com)|[Standoff 365](https://bugbounty.standoff365.com/en-US/programs/craftum)|<span title="Money">💰</span>|The Russian website builder. The program pays up to RUB 7,500.|
 |[Craftum](https://craftum.com) - [MyReviews](https://myreviews.ru)|[Standoff 365](https://bugbounty.standoff365.com/en-US/programs/MyReviews)|<span title="Money">💰</span>|The Russian review management service. The program pays up to RUB 50,000.|
 |[Credit Bank of Moscow](https://bugbounty.bi.zone/companies/mkb/main)|[BI.ZONE Bug Bounty](https://bugbounty.bi.zone/companies/mkb/main)|<span title="Money">💰</span>|The Russian bank. The program pays up to RUB 250,000. The link goes to the program page because the operator's own site could not be opened from abroad.|
+|[eSimka](https://esimka.ru)|[Policy](https://esimka.ru/bug-bounty)<br>[security.txt](https://esimka.ru/.well-known/security.txt)|<span title="Money">💰</span>|The Russian travel eSIM shop takes reports at sup@esimka.ru.|
 |[hh.ru](https://hh.ru)|[Standoff 365](https://bugbounty.standoff365.com/en-US/programs/hh)|<span title="Money">💰</span>|The public programme pays up to RUB 500,000. The terms place OOO HeadHunter in Moscow.<br>[hh.ru terms and operator](https://hh.ru/terms)|
 |[hh.ru](https://hh.ru) - [Setka](https://setka.ru)|[Standoff 365](https://bugbounty.standoff365.com/en-US/programs/hh_setka)|<span title="Money">💰</span>|The professional network of hh.ru. The program pays up to RUB 500,000.|
 |[Innostage](https://innostage-group.ru)|[Standoff 365](https://bugbounty.standoff365.com/en-US/programs/innostage)|<span title="Money">💰</span>|The platform lists a public monetary programme. The company details place OOO Innostage in Kazan.<br>[Innostage company details](https://innostage-group.ru/company/requisites)|
@@ -165,11 +166,14 @@ Only a reporting channel is documented, such as a `security.txt`.
 |---|---|---|
 |[Beeline](https://www.beeline.ru)|[security.txt](https://beeline.ru/.well-known/security.txt)|The Russian mobile operator gives securitytxt@beeline.ru.<br>[Beeline website](https://moskva.beeline.ru/customers/products/)|
 |[City of Moscow](https://www.mos.ru)|[security.txt](https://www.mos.ru/.well-known/security.txt)|The Moscow city government gives infosec@mos.ru.<br>[Moscow city website](https://www.mos.ru)|
+|[Doctor Web](https://www.drweb.ru)|[security.txt](https://www.drweb.ru/.well-known/security.txt)|The Russian antivirus company takes reports through a security form on its support site.<br>[Doctor Web security form](https://support.drweb.ru/new/security/)|
 |[Easyhoster](https://easyhoster.ru)|[security.txt](https://easyhoster.ru/.well-known/security.txt)|The Russian web hosting company gives security@easyhoster.ru.<br>[Easyhoster website](https://easyhoster.ru)|
 |[Infolog24](https://www.infolog24.ru)|[security.txt](https://www.infolog24.ru/.well-known/security.txt)|The Russian service for truck permits and transport documents gives security@infolog24.ru.<br>[Infolog24 website](https://www.infolog24.ru/)|
+|[Ingosstrakh](https://www.ingos.ru)|[security.txt](https://www.ingos.ru/.well-known/security.txt)|The Russian insurance company gives security@ingos.ru.<br>[Ingosstrakh website](https://www.ingos.ru)|
 |[Krassystem](https://krassystem-service.ru)|[security.txt](https://krassystem-service.ru/.well-known/security.txt)|The IT service company from Krasnogorsk gives security@krassystem-service.ru.<br>[Krassystem website](https://krassystem-service.ru)|
 |[MTS Bank](https://mtsdengi.ru)|[security.txt](https://mtsdengi.ru/security.txt)|The Russian bank gives security-bug@mtsbank.ru on its MTS Money website.<br>[MTS Money website](https://mtsdengi.ru)|
 |[NewsVL.ru](https://www.newsvl.ru)|[security.txt](https://www.newsvl.ru/.well-known/security.txt)|The news site from Vladivostok gives security@newsvl.ru.<br>[NewsVL.ru website](https://www.newsvl.ru/)|
+|[STORE-SERVER](https://store-server.ru)|[security.txt](https://store-server.ru/.well-known/security.txt)|The server hardware shop from Moscow gives security@store-server.ru.<br>[STORE-SERVER website](https://store-server.ru)|
 |[Tensor](https://tensor.ru)|[security.txt](https://tensor.ru/.well-known/security.txt)|The business software company in Yaroslavl, maker of Saby, takes reports at security@tensor.ru. The file says a bug bounty is still being prepared. It expires on 2027-01-30.<br>[Tensor contacts](https://tensor.ru/contacts)|
 |[The Personal](https://thepersonal.ru)|[security.txt](https://thepersonal.ru/.well-known/security.txt)|The Russian online gallery for prints and posters gives security@thepersonal.ru.<br>[The Personal website](https://thepersonal.ru)|
 
