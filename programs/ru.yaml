@@ -1995,3 +1995,25 @@
   source: https://www.rgs.ru/
   source_name: Rosgosstrakh website
   comment: The Russian insurance company gives bugbounty@rgs.ru.
+
+- name: Tutu
+  url: https://www.tutu.ru
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.tutu.ru/security.txt
+  source: https://www.tutu.ru/
+  source_name: Tutu website
+  comment: The Russian travel ticket service gives security@tutu.ru.
+
+- name: DRIVE2
+  url: https://drive2.ru
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.drive2.ru/.well-known/security.txt
+  source: https://www.drive2.ru/.well-known/security.txt
+  source_name: DRIVE2 contact file
+  comment: The Russian social network for car owners gives security@drive2.ru.

@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in France: 33 bug bounties, 126 disclosure policies and 136 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in France: 33 bug bounties, 127 disclosure policies and 138 security contacts, each with a link to its source.
 
-**302 named entries** · 295 active · 7 uncertain · 0 paused
+**305 named entries** · 298 active · 7 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (31) · [Private bug bounties](#private-bug-bounties) (5) · [Disclosure policies](#disclosure-policies) (128) · [Contact only](#contact-only) (138) · [Hall of Fame](#hall-of-fame) (25)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (31) · [Private bug bounties](#private-bug-bounties) (5) · [Disclosure policies](#disclosure-policies) (129) · [Contact only](#contact-only) (140) · [Hall of Fame](#hall-of-fame) (25)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -106,6 +106,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Crédit Mutuel](https://www.creditmutuel.fr)|[Policy](https://www.creditmutuel.fr/cmo/fr/informations-legales/politique-de-divulgation-de-vulnerabilites.html)|-|The French cooperative bank takes reports through its website. The CERT CM-EI team receives them.|
 |[Crouzet](https://www.crouzet.fr)|[Policy](https://www.crouzet.fr/portail-de-support-cybersecurite/)|-|The French maker of controls and switches takes reports on its products through a form.|
 |[CyberHealth](https://cyberhealth.fr)|[Policy](https://cyberhealth.fr/securite)<br>[security.txt](https://cyberhealth.fr/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The Paris cybersecurity business offers optional public acknowledgement.|
+|[CYBERMOOV](https://cybermoov.eu)|[Policy](https://cybermoov.eu/security-policy.html)<br>[security.txt](https://cybermoov.eu/.well-known/security.txt)|-|The French maritime cyber security consultancy takes reports at security@cybermoov.eu.|
 |[Cyberwatch](https://cyberwatch.com)|[Policy](https://security.cyberwatch.com/vulnerability-disclosure-policy/)|-|The policy covers all Cyberwatch products. Reports go to security@cyberwatch.com.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/Cyberwatch)|
 |[Dailymotion](https://www.dailymotion.com)|[Policy](https://faq.dailymotion.com/hc/en-us/p/vulnerability-disclosure)|-|-|
 |[Danone](https://www.danone.com)|[YesWeHack](https://vdp.danone.com/)<br>[security.txt](https://www.danone.com/.well-known/security.txt)|-|-|
@@ -253,6 +254,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Groupe Cyllene](https://groupe-cyllene.com)|[security.txt](https://groupe-cyllene.com/.well-known/security.txt)|The contact file of the hosting company in Nanterre gives website-security@groupe-cyllene.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/9695001FXZ7WL4QZFG81)|
 |[happn](https://www.happn.com)|[security.txt](https://happn.com/.well-known/security.txt)|The French dating app gives security@happn.com.<br>[happn website](https://www.happn.com/)|
 |[Hebeko](https://hebeko.fr)|[security.txt](https://hebeko.fr/.well-known/security.txt)|The French IT company that sets up La Suite numérique and Linux desktops gives security@hebeko.fr.<br>[Hebeko website](https://hebeko.fr)|
+|[HECATE GLOBAL](https://www.hecateglobal.fr)|[security.txt](https://hecateglobal.fr/.well-known/security.txt)|The French security, call centre and telecoms group gives securite@hecateglobal.fr.<br>[HECATE GLOBAL website](https://www.hecateglobal.fr)|
 |[Hello Watt](https://www.hellowatt.fr)|[security.txt](https://www.hellowatt.fr/.well-known/security.txt)|The French energy advice and comparison company gives securite@hellowatt.fr.<br>[Hello Watt website](https://www.hellowatt.fr)|
 |[HiPay](https://www.hipay.com)|[security.txt](https://www.hipay.com/.well-known/security.txt)|-|
 |[Hivebrite](https://hivebrite.com)|[security.txt](https://hivebrite.com/.well-known/security.txt)|The French community platform for alumni networks gives security@hivebrite.com.<br>[Hivebrite website](https://hivebrite.com)|
@@ -320,6 +322,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Sopra Steria](https://www.soprasteria.com)|[security.txt](https://www.soprasteria.com/.well-known/security.txt)|-|
 |[SYLink](https://sylink.fr)|[security.txt](https://sylink.fr/.well-known/security.txt)|The French cyber security company gives security@sylink.fr.<br>[SYLink website](https://sylink.fr)|
 |[SynapxLab](https://synapx.fr)|[security.txt](https://synapx.fr/.well-known/security.txt)|The French developer tools company gives security@synapxlab.com.<br>[SynapxLab website](https://synapx.fr)|
+|[Synopsis](https://www.synopsis.fr)|[security.txt](https://synopsis.fr/.well-known/security.txt)|The French e-commerce hosting company gives security@synopsis.fr.<br>[Synopsis website](https://www.synopsis.fr)|
 |[Thales](https://www.thalesgroup.com)|[security.txt](https://www.thalesgroup.com/.well-known/security.txt)|security.txt names the Thales CERT and links the group PSIRT page.|
 |[Tranquil IT](https://www.tranquil.it)|[security.txt](https://www.tranquil.it/.well-known/security.txt)|The contact file of the software company behind WAPT gives security@tranquil.it. The company is in Saint-Sébastien-sur-Loire.<br>[Tranquil IT website](https://www.tranquil.it/)|
 |[URLR](https://www.urlr.me)|[security.txt](https://www.urlr.me/.well-known/security.txt)|The contact file gives security@urlr-mail.com and expires on 2027-11-26. The company runs the link shortener from Orléans.<br>[URLR legal notice](https://www.urlr.me/en/legal-notices/)|

@@ -3214,3 +3214,37 @@
   source: https://makina-corpus.com
   source_name: Makina Corpus website
   comment: The French open source and mapping software company gives security@makina-corpus.com.
+
+- name: Synopsis
+  url: https://www.synopsis.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://synopsis.fr/.well-known/security.txt
+  source: https://www.synopsis.fr
+  source_name: Synopsis website
+  comment: The French e-commerce hosting company gives security@synopsis.fr.
+
+- name: HECATE GLOBAL
+  url: https://www.hecateglobal.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://hecateglobal.fr/.well-known/security.txt
+  source: https://www.hecateglobal.fr
+  source_name: HECATE GLOBAL website
+  comment: The French security, call centre and telecoms group gives securite@hecateglobal.fr.
+
+- name: CYBERMOOV
+  url: https://cybermoov.eu
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://cybermoov.eu/security-policy.html
+  rewards: []
+  security_txt: https://cybermoov.eu/.well-known/security.txt
+  source: https://cybermoov.eu/security-policy.html
+  source_name: CYBERMOOV disclosure policy
+  comment: The French maritime cyber security consultancy takes reports at security@cybermoov.eu.

@@ -4,7 +4,7 @@
 
 Every organization in this directory with a published way to report a security vulnerability, in one searchable list.
 
-**5970 entries.** Press Ctrl+F or ⌘F and type a name. The country page has notes, sources and all reward details.
+**5975 entries.** Press Ctrl+F or ⌘F and type a name. The country page has notes, sources and all reward details.
 
 [0-9 and other](#0-9-and-other) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Y](#y) · [Z](#z)
 
@@ -1264,6 +1264,7 @@ Every organization in this directory with a published way to report a security v
 |**Cyberinfra** / ScreenJournal|🇮🇲 [Isle of Man](im.md)|Policy|[Policy](https://screenjournal.ai/legal/vulnerability-disclosure)|
 |**CyberKlar**|🇸🇪 [Sweden](se.md)|Contact|[security.txt](https://cyberklar.se/.well-known/security.txt)|
 |**CyberMind**|🇱🇹 [Lithuania](lt.md)|Policy|[Policy](https://cybermind.lt/security/disclosure-policy.html)|
+|**CYBERMOOV**|🇫🇷 [France](fr.md)|Policy|[Policy](https://cybermoov.eu/security-policy.html)|
 |**CyberOps Advisory**|🇨🇭 [Switzerland](ch.md)|Contact|[security.txt](https://cyberops.ch/.well-known/security.txt)|
 |**Cyberprotech**|🇵🇹 [Portugal](pt.md)|Contact|[security.txt](https://cyberprotech.pt/.well-known/security.txt)|
 |**CyberS3c**|🇵🇹 [Portugal](pt.md)|Policy|[Policy](https://www.cybers3c.pt/divulgacao-de-vulnerabilidades)|
@@ -1554,6 +1555,7 @@ Every organization in this directory with a published way to report a security v
 |**Dream Games**|🇹🇷 [Türkiye](tr.md)|Contact|[security.txt](https://dreamgames.com/.well-known/security.txt)|
 |**Dresden International University**|🇩🇪 [Germany](de.md)|Contact|[security.txt](https://www.di-uni.de/.well-known/security.txt)|
 |**Driessen**|🇳🇱 [Netherlands](nl.md)|Policy|[Intigriti](https://www.intigriti.com/programs/driessengroep/driessenvdp/detail)|
+|**DRIVE2**|🇷🇺 [Russia](ru.md)|Contact|[security.txt](https://www.drive2.ru/.well-known/security.txt)|
 |**Driver and Vehicle Standards Agency**|🇬🇧 [United Kingdom](gb.md)|Policy|[HackerOne](https://www.gov.uk/guidance/report-a-vulnerability-on-a-dvsa-system)|
 |**Drone Stars**|🇳🇱 [Netherlands](nl.md)|Policy|[Policy](https://dronestars.nl/cvd)|
 |**DroneFox**|🇭🇺 [Hungary](hu.md)|Contact|[security.txt](https://dronefox.hu/.well-known/security.txt)|
@@ -2408,6 +2410,7 @@ Every organization in this directory with a published way to report a security v
 |**Heart Institute**|🇺🇦 [Ukraine](ua.md)|Contact|[security.txt](https://heart.kyiv.ua/.well-known/security.txt)|
 |**Hebeko**|🇫🇷 [France](fr.md)|Contact|[security.txt](https://hebeko.fr/.well-known/security.txt)|
 |**HEC**|🇩🇪 [Germany](de.md)|Contact|[security.txt](https://hec.de/.well-known/security.txt)|
+|**HECATE GLOBAL**|🇫🇷 [France](fr.md)|Contact|[security.txt](https://hecateglobal.fr/.well-known/security.txt)|
 |**Hecby**|🇧🇾 [Belarus](by.md)|Contact|[security.txt](https://hec.by/.well-known/security.txt)|
 |**Heidelberg Materials**|🇩🇪 [Germany](de.md)|Contact|[security.txt](https://www.heidelbergmaterials.com/.well-known/security.txt)|
 |**Heidenhain**|🇩🇪 [Germany](de.md)|Policy|[Policy](https://www.heidenhain.com/about-us/contact/cyber-security)|
@@ -5130,6 +5133,7 @@ Every organization in this directory with a published way to report a security v
 |**Syncode**|🇧🇦 [Bosnia and Herzegovina](ba.md)|Policy|[Policy](https://www.syncode.ba/security)|
 |**Syncro Soft**|🇷🇴 [Romania](ro.md)|Policy|[Policy](https://www.oxygenxml.com/security/)|
 |**Syncthing**|🇸🇪 [Sweden](se.md)|Policy|[Policy](https://syncthing.net/security/)|
+|**Synopsis**|🇫🇷 [France](fr.md)|Contact|[security.txt](https://synopsis.fr/.well-known/security.txt)|
 |**syracom**|🇩🇪 [Germany](de.md)|Contact|[security.txt](https://www.syracom.de/.well-known/security.txt)|
 |**sys4**|🇩🇪 [Germany](de.md)|Contact|[security.txt](https://sys4.de/.well-known/security.txt)|
 |**SysEleven**|🇩🇪 [Germany](de.md)|Contact|[security.txt](https://www.secunet.cloud/.well-known/security.txt)|
@@ -5448,6 +5452,7 @@ Every organization in this directory with a published way to report a security v
 |**turbopress**|🇩🇪 [Germany](de.md)|Policy|[Policy](https://turbopress.io/sicherheit-melden/)|
 |**turingpoint**|🇩🇪 [Germany](de.md)|Policy|[Policy](https://turingpoint.de/en/advisories/disclosure-policy/)|
 |**TurtleOne**|🇩🇪 [Germany](de.md)|Policy|[Policy](https://turtleone.de/sicherheitsluecke-melden)|
+|**Tutu**|🇷🇺 [Russia](ru.md)|Contact|[security.txt](https://www.tutu.ru/security.txt)|
 |**Tuxis**|🇳🇱 [Netherlands](nl.md)|Policy|[Policy](https://www.tuxis.nl/en/policies)|
 |**TV 2**|🇳🇴 [Norway](no.md)|Policy|[Policy](https://info.tv2.no/info/artikkel/responsible-disclosure-policy)|
 |**TV 2 Danmark**|🇩🇰 [Denmark](dk.md)|Contact|[security.txt](https://tv2.dk/.well-known/security.txt)|

@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Russia: 125 bug bounties, 9 disclosure policies and 38 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Russia: 125 bug bounties, 9 disclosure policies and 40 security contacts, each with a link to its source.
 
-**172 named entries** · 172 active · 0 uncertain · 0 paused
+**174 named entries** · 174 active · 0 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (125) · [Disclosure policies](#disclosure-policies) (9) · [Contact only](#contact-only) (38) · [Hall of Fame](#hall-of-fame) (2)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (125) · [Disclosure policies](#disclosure-policies) (9) · [Contact only](#contact-only) (40) · [Hall of Fame](#hall-of-fame) (2)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -179,6 +179,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Cian](https://www.cian.ru)|[security.txt](https://cian.ru/.well-known/security.txt)|The Russian property listing site gives security@cian.ru.<br>[Cian website](https://www.cian.ru/)|
 |[City of Moscow](https://www.mos.ru)|[security.txt](https://www.mos.ru/.well-known/security.txt)|The Moscow city government gives infosec@mos.ru.<br>[Moscow city website](https://www.mos.ru)|
 |[Doctor Web](https://www.drweb.ru)|[security.txt](https://www.drweb.ru/.well-known/security.txt)|The Russian antivirus company takes reports through a security form on its support site.<br>[Doctor Web security form](https://support.drweb.ru/new/security/)|
+|[DRIVE2](https://drive2.ru)|[security.txt](https://www.drive2.ru/.well-known/security.txt)|The Russian social network for car owners gives security@drive2.ru.|
 |[DVHAB](https://www.dvhab.ru)|[security.txt](https://www.dvhab.ru/.well-known/security.txt)|The city portal of Khabarovsk gives security@dvhab.ru.<br>[DVHAB website](https://www.dvhab.ru/)|
 |[Easyhoster](https://easyhoster.ru)|[security.txt](https://easyhoster.ru/.well-known/security.txt)|The Russian web hosting company gives security@easyhoster.ru.<br>[Easyhoster website](https://easyhoster.ru)|
 |[FarPost](https://www.farpost.ru)|[security.txt](https://farpost.ru/.well-known/security.txt)|The classifieds site from Vladivostok gives security@farpost.com.<br>[FarPost website](https://www.farpost.ru/)|
@@ -199,6 +200,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Tensor](https://tensor.ru)|[security.txt](https://tensor.ru/.well-known/security.txt)|The business software company in Yaroslavl, maker of Saby, takes reports at security@tensor.ru. The file says a bug bounty is still being prepared. It expires on 2027-01-30.<br>[Tensor contacts](https://tensor.ru/contacts)|
 |[The Personal](https://thepersonal.ru)|[security.txt](https://thepersonal.ru/.well-known/security.txt)|The Russian online gallery for prints and posters gives security@thepersonal.ru.<br>[The Personal website](https://thepersonal.ru)|
 |[TruckFuel](https://truckfuel.ru)|[security.txt](https://truckfuel.ru/.well-known/security.txt)|The Russian fuel service for truck fleets gives security@truckfuel.ru.<br>[TruckFuel website](https://truckfuel.ru)|
+|[Tutu](https://www.tutu.ru)|[security.txt](https://www.tutu.ru/security.txt)|The Russian travel ticket service gives security@tutu.ru.<br>[Tutu website](https://www.tutu.ru/)|
 |[UGift](https://ugift.ru)|[security.txt](https://ugift.ru/.well-known/security.txt)|The Russian gift certificate service gives security@ugift.ru.<br>[UGift website](https://ugift.ru)|
 |[United Mentors](https://unimentors.ru)|[security.txt](https://unimentors.ru/.well-known/security.txt)|The Russian business mentoring service gives security@unimentors.ru.<br>[United Mentors website](https://unimentors.ru)|
 |[Unitpay](https://unitpay.ru)|[security.txt](https://unitpay.ru/.well-known/security.txt)|The Russian payment service gives security@unitpay.ru.<br>[Unitpay website](https://unitpay.ru)|
