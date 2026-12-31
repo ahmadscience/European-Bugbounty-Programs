@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in France: 33 bug bounties, 64 disclosure policies and 50 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in France: 33 bug bounties, 90 disclosure policies and 68 security contacts, each with a link to its source.
 
-**154 named entries** · 147 active · 7 uncertain · 0 paused
+**198 named entries** · 191 active · 7 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (31) · [Private bug bounties](#private-bug-bounties) (5) · [Disclosure policies](#disclosure-policies) (66) · [Contact only](#contact-only) (52) · [Hall of Fame](#hall-of-fame) (23)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (31) · [Private bug bounties](#private-bug-bounties) (5) · [Disclosure policies](#disclosure-policies) (92) · [Contact only](#contact-only) (70) · [Hall of Fame](#hall-of-fame) (25)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -69,20 +69,32 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
 |[Accor](https://group.accor.com)|[Policy](https://app.yogosha.com/cvd/accor/4x1VTlxOId9BiSALrGT2vg)<br>[security.txt](https://all.accor.com/.well-known/security.txt)|-|Reports go through a disclosure form hosted on Yogosha, linked from security.txt.|
+|[AEON Systems](https://aeon-systems.fr)|[Policy](https://aeon-systems.fr/securite/)<br>[security.txt](https://aeon-systems.fr/.well-known/security.txt)|-|The French maker of the StrucTime management software takes reports at admin@aeon-systems.fr.|
+|[Agregate](https://agregate.fr)|[Policy](https://agregate.fr/securite.html)<br>[security.txt](https://agregate.fr/.well-known/security.txt)|-|The French maker of short-term rental software takes reports at sas@agregate.fr. It has no reward program and credits finders who want it.|
 |[Air France](https://www.airfrance.com)|[Zerocopter](https://app.zerocopter.com/rd/abb086df-1f96-4912-b046-b3396b4744d7)<br>[security.txt](https://www.airfrance.com/.well-known/security.txt)|-|Responsible disclosure form on Zerocopter, linked from security.txt.|
 |[Airbus](https://www.airbus.com)|[Policy](https://www.airbus.com/en/airbus-contact-us)<br>[security.txt](https://www.airbus.com/.well-known/security.txt)|-|See Vulnerability disclosure guidelines, reports to vuln@airbus.com. Airbus SE is registered in the Netherlands, listed here for its Toulouse head office.|
+|[Alphamosa](https://alphamosa.fr)|[Policy](https://alphamosa.fr/annexes/politique-de-securite)<br>[security.txt](https://alphamosa.fr/.well-known/security.txt)|-|The web agency from Reims takes reports through its website.|
 |[ANSSI](https://cyber.gouv.fr) - [CERT-FR](https://cert.cyber.gouv.fr)|[Policy](https://cert.cyber.gouv.fr/contact/)<br>[security.txt](https://cert.cyber.gouv.fr/.well-known/security.txt)|-|National reporting channel for vulnerabilities in third-party systems, with protection of the reporter's identity.<br>[CERT-FR RFC 2350](https://cert.cyber.gouv.fr/uploads/CERT-FR_RFC2350_EN.pdf)|
 |[ARC Informatique](https://www.pcvue.com)|[Policy](https://www.pcvue.com/policies/vuln_disclosure)|-|The maker of the PcVue control software takes reports at secure@arcinfo.com and aims to confirm them within five business days.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/arcinfo)|
+|[ARX](https://arx.fr)|[Policy](https://arx.fr/security)<br>[security.txt](https://arx.fr/.well-known/security.txt)|-|The French encrypted email network for regulated organisations takes reports at security@arx.fr.|
 |[Assurance Maladie](https://www.ameli.fr)|[YesWeHack](https://assurance-maladie.vulnerability-disclosure.com)|-|VDP run by the CSIRT of the national health insurance fund CNAM.|
+|[Auditeos](https://auditeos.fr)|[Policy](https://auditeos.fr/engagement/securite)<br>[security.txt](https://auditeos.fr/.well-known/security.txt)|-|The French website security scanner by Innosys takes reports at contact@auditeos.fr.|
 |[Bouygues Telecom](https://www.bouyguestelecom.fr)|[Policy](https://app.yogosha.com/cvd/bouygues-telecom/PkK9PX6Iia0Ts5ya8A5dl)<br>[security.txt](https://www.bouyguestelecom.fr/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|Disclosure form hosted on Yogosha; security.txt links an acknowledgements page.|
 |[BPCE](https://www.groupebpce.com)|[Policy](https://app.yogosha.com/cvd/bpce-sa-cert/boYG4zQy7o72BFdpp1Gk1)<br>[security.txt](https://www.banquepopulaire.fr/.well-known/security.txt)|-|Reports go through a disclosure form hosted on Yogosha, linked from the group CERT security.txt on the Banque Populaire and Caisse d'Epargne sites. The copy on groupebpce.com expired on 2025-12-31.|
+|[CaenHackYou](https://caenhackyou.fr)|[Policy](https://caenhackyou.fr/security/)|<span title="Hall of Fame">🏆</span>|The student cyber security association in Caen takes reports at security@caenhackyou.fr. Only students of the University of Caen may take part.|
 |[Caisse des Dépôts](https://www.caissedesdepots.fr)|[YesWeHack](https://vdp.caissedesdepots.fr)|-|-|
 |[Capgemini](https://www.capgemini.com)|[YesWeHack](https://capgemini.vulnerability-disclosure.com/p/Policy)|-|[Publisher reporting instructions](https://www.capgemini.com/security-vulnerability-notification/)|
 |[Carrefour](https://www.carrefour.com)|[Policy](https://www.carrefour.com/disclosure)<br>[security.txt](https://www.carrefour.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
+|[CEA](https://www.cea.fr)|[Policy](https://www.cea.fr/cert)<br>[security.txt](https://www.cea.fr/security.txt)|-|The French atomic and alternative energy research organisation takes reports at cert@cea.fr. It does not pay rewards.|
 |[Centreon](https://www.centreon.com)|[Policy](https://vdp.centreon.com/p/centreon-VDP)|-|The monitoring software maker runs a disclosure portal. Reports can also go to security@centreon.com.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/Centreon)|
+|[CHU Brest](https://www.chu-brest.fr)|[Policy](https://www.chu-brest.fr/vulnerability-disclosure.html)<br>[security.txt](https://www.chu-brest.fr/.well-known/security.txt)|-|The university hospital in Brest takes reports at LD_cyberalerte@chu-brest.fr. The contact file has expired.|
 |[CHU de Lyon](https://www.chu-lyon.fr)|[Policy](https://www.chu-lyon.fr/security-policy.html)|-|Hospices Civils de Lyon. The security.txt expired on 2026-09-01, the policy page is still online.|
+|[CHU Dijon](https://www.chu-dijon.fr)|[Policy](https://www.chu-dijon.fr/security-policy.html)<br>[security.txt](https://www.chu-dijon.fr/.well-known/security.txt)|-|The university hospital in Dijon takes reports at alerte.securite.informatique@ght21-52.fr.|
+|[CIC](https://www.cic.fr)|[Policy](https://www.cic.fr/en/legal-information/vulnerability-disclosure-policy-form.html)|-|The French bank takes reports through its website.|
+|[Co-assist](https://www.co-assist.fr)|[Policy](https://www.co-assist.fr/vulnerabilities-incidents/)|-|The French maker of alarm systems for care homes takes reports at security@co-assist.fr.|
 |[Coesia](https://www.coesia.com) - [Citus Kalix](https://www.citus-kalix.fr)|[Policy](https://www.citus-kalix.fr/en/vulnerability-disclosure)|-|The cosmetics packaging machine maker in Évry-Courcouronnes takes reports on actively exploited flaws and serious incidents in its machines at rpa.support@citus-kalix.fr.<br>[Citus Kalix contact page](https://www.citus-kalix.fr/en/contacts)|
 |[Colas](https://www.colas.com)|[YesWeHack](https://vdp.colas.com)|-|-|
+|[Crédit Mutuel](https://www.creditmutuel.fr)|[Policy](https://www.creditmutuel.fr/cmo/fr/informations-legales/politique-de-divulgation-de-vulnerabilites.html)|-|The French cooperative bank takes reports through its website. The CERT CM-EI team receives them.|
 |[CyberHealth](https://cyberhealth.fr)|[Policy](https://cyberhealth.fr/securite)<br>[security.txt](https://cyberhealth.fr/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The Paris cybersecurity business offers optional public acknowledgement.|
 |[Cyberwatch](https://cyberwatch.com)|[Policy](https://security.cyberwatch.com/vulnerability-disclosure-policy/)|-|The policy covers all Cyberwatch products. Reports go to security@cyberwatch.com.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/Cyberwatch)|
 |[Dailymotion](https://www.dailymotion.com)|[Policy](https://faq.dailymotion.com/hc/en-us/p/vulnerability-disclosure)|-|-|
@@ -93,13 +105,18 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[DraftBot](https://www.draftbot.gg)|[Policy](https://www.draftbot.gg/legal/security)<br>[security.txt](https://www.draftbot.gg/.well-known/security.txt)|-|The contact file gives contact@draftman.fr and is regenerated with a new expiry on each request. The Discord bot is run by an independent French developer. The page explains how to report a flaw and says no bounty is paid.<br>[DraftMan site](https://draftman.fr/)|
 |[Dust](https://dust.tt)|[HackerOne](https://hackerone.com/dust)|-|-|
 |[EDF](https://www.edf.fr)|[YesWeHack](https://vdp.edf.fr)<br>[security.txt](https://www.edf.fr/.well-known/security.txt)|-|-|
+|[Emundus](https://www.emundus.fr)|[Policy](https://www.emundus.fr/securite)<br>[security.txt](https://emundus.fr/.well-known/security.txt)|-|The French application management platform takes reports at securite@emundus.fr.|
 |[ENGIE](https://www.engie.com)|[YesWeHack](https://vdp.engie.com/)<br>[security.txt](https://www.engie.com/.well-known/security.txt)|-|-|
 |[EssilorLuxottica](https://www.essilorluxottica.com)|[YesWeHack](https://essilorluxottica.vulnerability-disclosure.com)<br>[security.txt](https://www.essilorluxottica.com/.well-known/security.txt)|-|-|
 |[ETSI](https://www.etsi.org)|[Policy](https://www.etsi.org/standards/coordinated-vulnerability-disclosure/)|<span title="Hall of Fame">🏆</span>|Covers weaknesses in the telecom standards that ETSI publishes. The standards body is based near Nice.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/969500M27V96MQOI0316)|
 |[Evaneos](https://www.evaneos.com)|[Policy](https://vdp.evaneos.com/)<br>[security.txt](https://evaneos.com/.well-known/security.txt)|-|The policy of the Paris travel company pays no bounties. Reports go to security@evaneos.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/9695002FTFYHBOVBYD65)|
+|[Fidwork](https://www.fidwork.fr)|[Policy](https://www.fidwork.fr/en/security.html)<br>[security.txt](https://www.fidwork.fr/.well-known/security.txt)|-|The French software company for scaffolding and insulation work takes reports at security@fidwork.fr. It does not pay rewards.|
+|[Flus](https://flus.fr)|[Policy](https://flus.fr/securite)<br>[security.txt](https://flus.fr/.well-known/security.txt)|-|The French service for saving and sharing web links takes reports at security@flus.fr. The contact file has expired.|
+|[France Nuage](https://france-nuage.fr)|[Policy](https://france-nuage.fr/documentation/securite/divulgation-responsable)<br>[security.txt](https://france-nuage.fr/.well-known/security.txt)|-|The French cloud hosting company takes reports at security@france-nuage.fr.|
 |[France Travail](https://www.francetravail.fr)|[YesWeHack](https://vdp.francetravail.fr)|-|The security.txt still points to the old vdp.pole-emploi.fr address, which no longer resolves.|
 |[Gandi](https://www.gandi.net)|[Policy](https://www.gandi.net/fr/security-acknowledgements)<br>[security.txt](https://www.gandi.net/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
 |[GitGuardian](https://www.gitguardian.com)|[YesWeHack](https://vdp.gitguardian.com/)|-|The security.txt expired on 2025-12-31, the VDP is still online.|
+|[GTT Marine](https://www.gttmarine.fr)|[Policy](https://www.gttmarine.fr/support/report-a-cybersecurity-vulnerability)|-|The French maritime data company takes reports at cybersecurity@gttmarine.fr.|
 |[Hermès](https://www.hermes.com)|[YesWeHack](https://vdp.hermes.com/)<br>[security.txt](https://www.hermes.com/.well-known/security.txt)|-|-|
 |[IDEMIA Public Security](https://www.idemia.com)|[Policy](https://www.idemia.com/idemia-product-security-incident-response-team-psirt)|-|Product reports go to psirt@ps-idemia.com.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/IDEMIA)|
 |[Iliad](https://www.iliad.fr) - [Free](https://www.free.fr)|[YesWeHack](https://vdp.iliad-free.fr/p/Policy)<br>[security.txt](https://free.fr/.well-known/security.txt)|-|-|
@@ -112,9 +129,14 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Michelin](https://www.michelin.com)|[Policy](https://cert.michelin.com/vulnerability-disclosure-policy)|<span title="Hall of Fame">🏆</span>|Reports go to the Michelin CERT, which credits researchers on its hall of fame.<br>[Michelin CERT hall of fame](https://cert.michelin.com/hall-of-fame)|
 |[Mirakl](https://www.mirakl.com)|[YesWeHack](https://vdp.mirakl.com)|-|-|
 |[Mistral AI](https://mistral.ai)|[HackerOne](https://hackerone.com/58acc269-165e-4d18-a2d8-61f296cdea60/embedded_submissions/new)<br>[security.txt](https://mistral.ai/.well-known/security.txt)|-|Report form hosted on HackerOne, linked as Policy in security.txt.|
+|[Okantis](https://okantis.fr)|[Policy](https://www.okantis.fr/signaler-une-vulnerabilite)<br>[security.txt](https://okantis.fr/security.txt)|-|The public group in Limoges that runs IT for French health bodies takes reports at rssi@okantis.fr.|
 |[Orange](https://www.orange.com) - [Orange Cyberdefense](https://www.orangecyberdefense.com)|[Policy](https://www.orangecyberdefense.com/de/vulnerability-disclosure-policy)|-|No rewards. Reports go to vulnerability@orangecyberdefense.com. The security company is based in Paris La Défense.<br>[Orange Cyberdefense legal notice](https://www.orangecyberdefense.com/global/legal-notice)|
+|[Paylead](https://paylead.fr)|[Policy](https://docs.paylead.fr/program/user-journey/security)|-|The French cashback company takes reports at vulnerabilities@paylead.fr.|
+|[Plateforme de l'inclusion](https://inclusion.gouv.fr)|[Policy](https://inclusion.gouv.fr/.well-known/security-policy.txt)<br>[security.txt](https://inclusion.gouv.fr/.well-known/security.txt)|-|The French government platform for job inclusion services takes reports at security@inclusion.gouv.fr.|
 |[Pluxee](https://www.pluxeegroup.com)|[YesWeHack](https://pluxee.vulnerability-disclosure.com)|-|-|
+|[PRACARTIS](https://pracartis.fr)|[Policy](https://pracartis.fr/securite/)<br>[security.txt](https://pracartis.fr/.well-known/security.txt)|-|The French precision machining company takes reports at it@pracartis.fr.|
 |[Renault Group](https://www.renaultgroup.com)|[Policy](https://www.renaultgroup.com/en/vulnerability-disclosure-policy/)|-|-|
+|[Rix](https://www.rix.fr)|[Policy](https://www.rix.fr/responsible-disclosure/)<br>[security.txt](https://www.rix.fr/.well-known/security.txt)|-|The French hosting company for critical applications takes reports at security@rix.fr.|
 |[Scality](https://www.scality.com)|[Policy](https://www.scality.com/legal/scality-vulnerability-disclosure-policy)|-|The storage software maker takes reports at security@scality.com and aims to confirm them within three business days.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/Scality)|
 |[Schneider Electric](https://www.se.com)|[Policy](https://www.se.com/ww/en/work/support/cybersecurity/vulnerability-policy/)|-|Product reports go to cpcert@se.com. The energy technology group is based near Paris.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/969500A1YF1XUYYXS284)|
 |[Société Générale](https://www.societegenerale.com)|[YesWeHack](https://vdp.societegenerale.com)<br>[security.txt](https://www.societegenerale.com/.well-known/security.txt)|-|-|
@@ -124,9 +146,13 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Swile](https://www.swile.co)|[Policy](https://swile.co/security/disclosure-policy.txt)<br>[security.txt](https://www.swile.co/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
 |[Symfony](https://symfony.com)|[Policy](https://symfony.com/security)|-|Reports about Symfony, Twig and related projects go to security@symfony.com.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/Symfony)|
 |[TotalEnergies](https://totalenergies.com)|[YesWeHack](https://vdp.totalenergies.com)|-|Reporting form of the TotalEnergies CERT. The security.txt expired on 2025-01-01.|
+|[Tu commences demain](https://www.tucommencesdemain.fr)|[Policy](https://www.tucommencesdemain.fr/securite)<br>[security.txt](https://tucommencesdemain.fr/.well-known/security.txt)|-|The French management software for apprentice training centres takes reports at conformite@tucommencesdemain.fr.|
 |[Ubisoft](https://www.ubisoft.com)|[Intigriti](https://www.intigriti.com/programs/ubisoft/ubisoftvdp/detail)|-|-|
 |[University of Strasbourg](https://www.unistra.fr)|[Policy](https://unistra.fr/.well-known/policy.txt)<br>[security.txt](https://www.unistra.fr/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
+|[UnumKey](https://www.unumkey.fr)|[Policy](https://www.unumkey.fr/.well-known/politique-de-divulgation.txt)<br>[security.txt](https://www.unumkey.fr/.well-known/security.txt)|-|The cyber security company from Reims takes reports at contact@unumkey.fr. It pays no reward.|
 |[Veepee](https://www.veepee.fr)|[Policy](https://app.yogosha.com/cvd/veepee/2n0EdN0bx3TyqXwcxWJr40)<br>[security.txt](https://www.veepee.fr/.well-known/security.txt)|-|Disclosure form hosted on Yogosha, linked from security.txt.|
+|[Vitalyn](https://vitalyn.com)|[Policy](https://vitalyn.com/security/)<br>[security.txt](https://vitalyn.com/.well-known/security.txt)|-|The French web agency takes reports through its website.|
+|[Wilder Labs](https://wilderlabs.fr)|[Policy](https://livequest.fr/responsible-disclosure)<br>[security.txt](https://livequest.fr/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The French software company behind the LiveQuest game takes reports at security@wilderlabs.fr.|
 |[Worldline](https://worldline.com)|[Policy](https://worldline.com/en/home/responsible-disclosure-program.html)|-|No bug bounty and no rewards. The payment company is based in Puteaux, near Paris.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/549300CJMQNCA0U4TS33)|
 |[XWiki](https://www.xwiki.com)|[Policy](https://dev.xwiki.org/xwiki/bin/view/Community/SecurityPolicy/)|-|The policy covers all products of the wiki software company. Its contact for security records is cve@xwiki.com.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/XWiki)|
 |[YesWeHack](https://www.yeswehack.com)|[YesWeHack](https://vdp.yeswehack.com)<br>[security.txt](https://yeswehack.com/.well-known/security.txt)|-|-|
@@ -142,9 +168,11 @@ Only a reporting channel is documented, such as a `security.txt`.
 |Organization|Reporting|Notes and source|
 |---|---|---|
 |[AG2R La Mondiale](https://www.ag2rlamondiale.fr)|[security.txt](https://www.aidonslesnotres.fr/.well-known/security.txt)|The security.txt served for ag2rlamondiale.fr names the group CERT.|
+|[Akiyo](https://akiyo.fr)|[security.txt](https://akiyo.fr/.well-known/security.txt)|The French web development company gives security@akiyo.fr.<br>[Akiyo website](https://akiyo.fr/fr)|
 |[Alan](https://alan.com)|[security.txt](https://alan.com/.well-known/security.txt)|-|
 |[alwaysdata](https://www.alwaysdata.com)|[security.txt](https://alwaysdata.com/.well-known/security.txt)|The contact file of the Paris web host sends reports to its own security site. The linked bug bounty page returns an error.<br>[alwaysdata security page](https://security.alwaysdata.com/)|
 |[Arkya Networks](https://arkya.gg)|-|The security page asks for vulnerability reports through the contact form with steps to reproduce. It has no scope or safe harbour. The legal notice names ARKYA NETWORKS SASU in Paris.<br>[Arkya security page](https://arkya.gg/en/security)|
+|[Atol CD](https://www.atolcd.com)|[security.txt](https://atolcd.com/.well-known/security.txt)|The French open source software company gives security@atolcd.com.<br>[Atol CD website](https://www.atolcd.com/)|
 |[Atos](https://atos.net)|[security.txt](https://www.atos.ai/.well-known/security.txt)|security.txt names the Atos CERT; Eviden serves the same file.|
 |[Auchan](https://www.auchan.fr)|[security.txt](https://www.auchan.fr/.well-known/security.txt)|-|
 |[AXA](https://www.axa.com)|[Contact](https://cert.axa/)<br>[security.txt](https://www.axa.fr/.well-known/security.txt)|Reports go to the AXA group CERT.|
@@ -153,22 +181,32 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Bel Group](https://groupe-bel.com)|[security.txt](https://groupe-bel.com/.well-known/security.txt)|The contact file of the cheese maker in Suresnes gives security@groupe-bel.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/5493005GNGE7UFJCIL03)|
 |[Bpifrance](https://www.bpifrance.fr)|[security.txt](https://www.bpifrance.fr/.well-known/security.txt)|-|
 |[Bureau Veritas](https://bureauveritas.com)|[security.txt](https://group.bureauveritas.com/.well-known/security.txt)|The contact file of the testing and certification group in Courbevoie gives security@bureauveritas.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/969500TPU5T3HA5D1F11)|
+|[Butagaz](https://www.butagaz.fr)|[security.txt](https://www.butagaz.fr/security.txt)|The French gas and electricity supplier gives securite.web@butagaz.com.<br>[Butagaz website](https://www.butagaz.fr/)|
 |[Clever Cloud](https://www.clever.cloud)|[security.txt](https://clever.cloud/.well-known/security.txt)|-|
 |[Coface](https://coface.com)|[security.txt](https://coface.com/.well-known/security.txt)|The contact file of the credit insurer in Bois-Colombes gives security-txt@coface.com and expires on 2026-12-31.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/96950025N07LTJYFSN57)|
 |[Crédit Mutuel Arkéa](https://www.cm-arkea.com)|[Contact](https://cert.arkea.com/#contact)|The group CERT publishes its contact and encryption details. Fortuneo directs security reports to the same team.|
 |[Criteo](https://www.criteo.com)|[security.txt](https://criteo.com/.well-known/security.txt)|-|
 |[Cultura](https://www.cultura.com)|[security.txt](https://www.cultura.com/.well-known/security.txt)|-|
+|[Dhala](https://dhala.fr)|[security.txt](https://dhala.fr/.well-known/security.txt)|The cyber security company from Paris gives security@dha.la.<br>[Dhala website](https://dhala.fr)|
 |[Equans](https://www.equans.com)|[security.txt](https://www.equans.com/.well-known/security.txt)|The technical services group in Courbevoie names its security team at csirt@equans.com and gives an encryption key.<br>[GLEIF company record](https://search.gleif.org/#/record/969500YC6ZKE2VXLI756)|
 |[Gameloft](https://www.gameloft.com)|[security.txt](https://www.gameloft.com/.well-known/security.txt)|-|
 |[Grasp](https://grasp.gg)|[security.txt](https://grasp.gg/.well-known/security.txt)|The contact file gives support@grasp.gg and expires on 2027-12-15. Grasp SAS in Tours makes media buying software.<br>[Grasp privacy statement](https://grasp.gg/privacy)|
 |[Groupe Cyllene](https://groupe-cyllene.com)|[security.txt](https://groupe-cyllene.com/.well-known/security.txt)|The contact file of the hosting company in Nanterre gives website-security@groupe-cyllene.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/9695001FXZ7WL4QZFG81)|
+|[Hebeko](https://hebeko.fr)|[security.txt](https://hebeko.fr/.well-known/security.txt)|The French IT company that sets up La Suite numérique and Linux desktops gives security@hebeko.fr.<br>[Hebeko website](https://hebeko.fr)|
 |[HiPay](https://www.hipay.com)|[security.txt](https://www.hipay.com/.well-known/security.txt)|-|
 |[HomeServe France](https://www.homeserve.fr)|[security.txt](https://www.homeserve.fr/.well-known/security.txt)|The home repair company in Lyon gives vulnerability@homeserve.fr.<br>[HomeServe legal notice](https://www.homeserve.fr/mentions-legales)|
+|[Irisio](https://irisio.fr)|[security.txt](https://irisio.fr/security.txt)|The web and communication agency from Prades gives securitytxt@irisio.fr.<br>[Irisio website](https://irisio.fr)|
+|[L'NKBOOT](https://www.lnkboot.fr)|[security.txt](https://lnkboot.fr/.well-known/security.txt)|The French web development company gives securite@lnkboot.fr.<br>[L'NKBOOT website](https://www.lnkboot.fr)|
 |[La Redoute](https://www.laredoute.fr)|[security.txt](https://www.laredoute.fr/.well-known/security.txt)|The contact file of the Roubaix fashion and home shop links to a report form on Yogosha. The file expired on 2025-12-31 and its policy page blocks automated reading.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/969500N8478XR49SLX54)|
 |[Leroy Merlin](https://www.leroymerlin.fr)|[security.txt](https://www.leroymerlin.it/.well-known/security.txt)|The contact file on the Italian site gives the French company's address, csirt@leroymerlin.fr. The home improvement chain is based in Ronchin.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/549300MIFJ37MRBXG431)|
+|[Libriciel](https://www.libriciel.fr)|[security.txt](https://libriciel.fr/.well-known/security.txt)|The French software cooperative for public bodies gives rssi@libriciel.coop.<br>[Libriciel website](https://www.libriciel.fr/)|
+|[Loir-et-Cher](https://www.departement41.fr)|[security.txt](https://www.departement41.fr/.well-known/security.txt)|The French department gives rssi@departement41.fr.<br>[Loir-et-Cher website](https://www.departement41.fr/)|
 |[Lydia Solutions](https://lydia-app.com) - [Sumeria](https://sumeria.eu)|[security.txt](https://lydia-app.com/.well-known/security.txt)|-|
 |[M6 Group](https://www.groupem6.fr)|[security.txt](https://www.m6.fr/.well-known/security.txt)|Contact goes to Bedrock Streaming, the M6 streaming technology company.|
+|[Make IT Safe](https://www.makeitsafe.fr)|[security.txt](https://www.makeitsafe.fr/.well-known/security.txt)|The French compliance software company gives rssi@makeitsafe.fr.<br>[Make IT Safe website](https://www.makeitsafe.fr)|
+|[Médiamétrie](https://www.mediametrie.fr/fr)|[security.txt](https://www.mediametrie.fr/.well-known/security.txt)|The French audience measurement company gives rssi@mediametrie.fr.<br>[Médiamétrie website](https://www.mediametrie.fr/fr)|
 |[Ministry of Justice](https://www.justice.gouv.fr)|[security.txt](https://www.justice.gouv.fr/.well-known/security.txt)|-|
+|[Monoprix](https://www.monoprix.fr)|[security.txt](https://www.monoprix.fr/.well-known/security.txt)|The French supermarket chain gives websecurity@monoprix.fr.<br>[Monoprix website](https://www.monoprix.fr)|
 |[MSA](https://www.msa.fr)|[security.txt](https://www.msa.fr/.well-known/security.txt)|Agricultural social security fund; contact includes the CERT of the social security bodies.|
 |[Neverhack](https://neverhack.com)|[security.txt](https://neverhack.com/.well-known/security.txt)|The contact file of the French cybersecurity company gives security@neverhack.com and expires on 2027-01-01.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/9695007G0F9DPOCJL426)|
 |[Numberly](https://numberly.com)|[security.txt](https://numberly.com/.well-known/security.txt)|The contact file of the marketing company in Paris gives security@numberly.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/9695009UQ3QIRQZAWU89)|
@@ -177,17 +215,23 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Qwant](https://www.qwant.com)|[security.txt](https://www.qwant.com/.well-known/security.txt)|security.txt also links a YesWeHack program that is no longer publicly listed.|
 |[Radio France](https://www.radiofrance.fr)|[security.txt](https://www.radiofrance.fr/.well-known/security.txt)|-|
 |[RENATER](https://www.renater.fr)|[Contact](https://www.renater.fr/hall-of-fame.html)<br>[security.txt](https://www.renater.fr/.well-known/security.txt)|National research and education network.|
+|[ResolvR](https://resolvrapp.fr)|[security.txt](https://resolvrapp.fr/.well-known/security.txt)|The French service that helps people with administrative paperwork gives security@resolvrapp.fr.<br>[ResolvR website](https://resolvrapp.fr)|
 |[Saint-Gobain](https://www.saint-gobain.com)|[security.txt](https://www.saint-gobain.com/.well-known/security.txt)|-|
+|[Sekost](https://sekost.fr)|[security.txt](https://sekost.fr/security.txt)|The French company that offers quick cyber security checks gives security@sekost.fr.<br>[Sekost website](https://sekost.fr)|
 |[Selectra](https://selectra.info)|[security.txt](https://selectra.info/.well-known/security.txt)|The contact file of the Paris energy price comparison service gives security@selectra.info and has no expiry date.<br>[Selectra website](https://selectra.info/)|
 |[Service-Public.fr](https://www.service-public.fr)|[security.txt](https://www.service-public.fr/.well-known/security.txt)|Official public services portal; security.txt points to its bug report form.|
 |[SFR](https://www.sfr.fr)|[security.txt](https://www.sfr.fr/.well-known/security.txt)|-|
 |[Sopra Steria](https://www.soprasteria.com)|[security.txt](https://www.soprasteria.com/.well-known/security.txt)|-|
+|[SYLink](https://sylink.fr)|[security.txt](https://sylink.fr/.well-known/security.txt)|The French cyber security company gives security@sylink.fr.<br>[SYLink website](https://sylink.fr)|
 |[Thales](https://www.thalesgroup.com)|[security.txt](https://www.thalesgroup.com/.well-known/security.txt)|security.txt names the Thales CERT and links the group PSIRT page.|
 |[Tranquil IT](https://www.tranquil.it)|[security.txt](https://www.tranquil.it/.well-known/security.txt)|The contact file of the software company behind WAPT gives security@tranquil.it. The company is in Saint-Sébastien-sur-Loire.<br>[Tranquil IT website](https://www.tranquil.it/)|
 |[URLR](https://www.urlr.me)|[security.txt](https://www.urlr.me/.well-known/security.txt)|The contact file gives security@urlr-mail.com and expires on 2027-11-26. The company runs the link shortener from Orléans.<br>[URLR legal notice](https://www.urlr.me/en/legal-notices/)|
 |[Vestiaire Collective](https://www.vestiairecollective.com)|[security.txt](https://www.vestiairecollective.com/.well-known/security.txt)|-|
+|[Ville d'Albi](https://albi.fr)|[security.txt](https://albi.fr/.well-known/security.txt)|The French city gives dsi-securite@mairie-albi.fr.<br>[Ville d'Albi website](https://albi.fr)|
+|[Ville d'Orléans](https://www.orleans.fr)|[security.txt](https://www.orleans.fr/.well-known/security.txt)|The French city gives security@orleans-metropole.fr.<br>[Ville d'Orléans website](https://www.orleans.fr/)|
 |[VINCI](https://www.vinci.com) - [VINCI Autoroutes](https://www.vinci-autoroutes.com)|[security.txt](https://www.vinci-autoroutes.com/.well-known/security.txt)|-|
 |[VINCI Energies](https://www.vinci-energies.com)|[security.txt](https://www.vinci-energies.com/.well-known/security.txt)|The contact file of the energy and technology services group in Nanterre gives csirt@vinci-energies.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/213800CIE2A3PL24C432)|
+|[Vroomly](https://www.vroomly.com)|[security.txt](https://www.vroomly.com/.well-known/security.txt)|The French garage comparison site gives security@vroomly.com.<br>[Vroomly website](https://www.vroomly.com/)|
 |[Webqam](https://webqam.fr)|[security.txt](https://webqam.fr/.well-known/security.txt)|The contact file of the web agency in Saint-Étienne gives securitytxt@webqam.fr.<br>[Webqam legal notice](https://www.webqam.fr/mentions-legales)|
 |[Yespark](https://www.yespark.fr)|[security.txt](https://www.yespark.es/.well-known/security.txt)|The contact file of the Paris parking rental company gives security@yespark.fr.<br>[Yespark legal notice](https://www.yespark.fr/mentions-legales)|
 |[Zenpark](https://zenpark.com)|[security.txt](https://zenpark.com/.well-known/security.txt)|The contact file of the French parking service gives security@zenpark.com.<br>[Zenpark website](https://zenpark.com/)|
@@ -202,6 +246,7 @@ These programs may credit researchers publicly. Terms vary.
 - [Assurance Maladie / Mon Espace Santé](https://yeswehack.com/programs/mon-espace-sante-mes)
 - [BoursoBank](https://yeswehack.com/programs/boursobank-bug-bounty-program)
 - [Bouygues Telecom](https://app.yogosha.com/cvd/bouygues-telecom/PkK9PX6Iia0Ts5ya8A5dl)
+- [CaenHackYou](https://caenhackyou.fr/security/)
 - [Carrefour](https://www.carrefour.com/disclosure)
 - [CyberHealth](https://cyberhealth.fr/securite)
 - [Decathlon](https://yeswehack.com/programs/decathlon)
@@ -218,6 +263,7 @@ These programs may credit researchers publicly. Terms vary.
 - [TopV](https://topv.gg/.well-known/security.txt)
 - [University of Strasbourg](https://unistra.fr/.well-known/policy.txt)
 - [VINCI](https://yeswehack.com/programs/vincisa-public-program)
+- [Wilder Labs](https://livequest.fr/responsible-disclosure)
 - [YesWeHack](https://yeswehack.com/programs/yes-we-hack)
 - [YesWeHack / Dojo](https://yeswehack.com/programs/dojo)
 - [Zecible](https://yeswehack.com/programs/zecible-public-bug-bounty-program)

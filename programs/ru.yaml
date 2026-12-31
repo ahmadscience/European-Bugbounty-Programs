@@ -1516,3 +1516,59 @@
   source: https://bugbounty.ru/app/programs/moi-polk
   source_name: BugBounty.ru program page
   comment: The Russian site of the memorial movement. The program does not pay rewards.
+
+- name: Beeline
+  url: https://www.beeline.ru
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://beeline.ru/.well-known/security.txt
+  source: https://moskva.beeline.ru/customers/products/
+  source_name: Beeline website
+  comment: The Russian mobile operator gives securitytxt@beeline.ru.
+
+- name: Krassystem
+  url: https://krassystem-service.ru
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://krassystem-service.ru/.well-known/security.txt
+  source: https://krassystem-service.ru
+  source_name: Krassystem website
+  comment: The IT service company from Krasnogorsk gives security@krassystem-service.ru.
+
+- name: NewsVL.ru
+  url: https://www.newsvl.ru
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.newsvl.ru/.well-known/security.txt
+  source: https://www.newsvl.ru/
+  source_name: NewsVL.ru website
+  comment: The news site from Vladivostok gives security@newsvl.ru.
+
+- name: Easyhoster
+  url: https://easyhoster.ru
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://easyhoster.ru/.well-known/security.txt
+  source: https://easyhoster.ru
+  source_name: Easyhoster website
+  comment: The Russian web hosting company gives security@easyhoster.ru.
+
+- name: ABCP
+  url: https://www.abcp.ru
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.abcp.ru/.well-known/security-policy.html
+  rewards: [hall-of-fame]
+  security_txt: https://www.abcp.ru/.well-known/security.txt
+  source: https://www.abcp.ru/.well-known/security-policy.html
+  source_name: ABCP policy
+  comment: The Russian platform for auto parts shops takes reports at infosec@abcp.online. Many shops that run on it show the same contact.
