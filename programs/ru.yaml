@@ -1662,7 +1662,7 @@
   security_txt: https://esimka.ru/.well-known/security.txt
   source: https://esimka.ru/bug-bounty
   source_name: eSimka policy
-  comment: The Russian travel eSIM shop takes reports at sup@esimka.ru.
+  comment: The Russian travel eSIM shop takes reports at sup@esimka.ru. The program pays RUB 3,500 to 300,000.
 
 - name: Ingosstrakh
   url: https://www.ingos.ru

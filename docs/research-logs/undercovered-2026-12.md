@@ -1135,12 +1135,12 @@ About 98,000 addresses that looked like policy pages were read: 40,665 French, 5
 **Programs with published rewards**
 
 - 102 of the new Russian platform programs pay money. The program page on the platform states the amounts.
-- MoySklad pays up to RUB 900,000 on its own page. eSimka runs a paid program without stating an amount.
+- MoySklad pays up to RUB 900,000 on its own page. eSimka pays RUB 3,500 to 300,000.
 - CaenHackYou accepts reports only from students of the University of Caen and thanks them in a hall of fame.
 
 **What was added.** 311 entries: France 151, Russia 150, Germany 2, the Netherlands 2, Spain 2, and one each for Luxembourg, Austria, Belgium and Italy.
 
-**Shared mailboxes.** Atol CD runs the sites of more than 250 French municipalities and names its own mailbox on them. It is listed once, as a company. The same applies to net15, Digdeo, Groupe Cyllene, L'Oréal, Radio France and ABCP, whose contact file appears on many Russian auto parts shops.
+**Shared mailboxes.** Atol CD runs the sites of more than 250 French municipalities and names its own mailbox on them. It is listed once, as a company. The same applies to Digdeo, Groupe Cyllene, L'Oréal, Radio France and ABCP, whose contact file appears on many Russian auto parts shops.
 
 **Corrections.** IdoSell was listed twice in Poland. The entry with less information was removed.
 
