@@ -1972,4 +1972,26 @@
   security_txt: https://buysellanybot.ru/.well-known/security.txt
   source: https://buysellanybot.ru
   source_name: BuySellAny website
-  comment: The classifieds service from Saint Petersburg gives security@buysellanybot.ru.
+  comment: The classifieds service from Saint Petersburg gives security@buysellanybot.com.
+
+- name: Unitpay
+  url: https://unitpay.ru
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://unitpay.ru/.well-known/security.txt
+  source: https://unitpay.ru
+  source_name: Unitpay website
+  comment: The Russian payment service gives security@unitpay.ru.
+
+- name: Rosgosstrakh
+  url: https://www.rgs.ru
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.rgs.ru/security.txt
+  source: https://www.rgs.ru/
+  source_name: Rosgosstrakh website
+  comment: The Russian insurance company gives bugbounty@rgs.ru.

@@ -2008,12 +2008,13 @@
   url: https://www.makeitsafe.fr
   platform: none
   visibility: public
-  type: contact-only
+  type: rdp
+  program_url: https://www.makeitsafe.fr/conditions-generales-utilisation/
   rewards: []
   security_txt: https://www.makeitsafe.fr/.well-known/security.txt
-  source: https://www.makeitsafe.fr
-  source_name: Make IT Safe website
-  comment: The French compliance software company gives rssi@makeitsafe.fr.
+  source: https://www.makeitsafe.fr/conditions-generales-utilisation/
+  source_name: Make IT Safe policy
+  comment: The French compliance software company takes reports at rssi@makeitsafe.fr.
 
 - name: Akiyo
   url: https://akiyo.fr
@@ -3180,3 +3181,36 @@
   source: https://www.ithi.fr/
   source_name: ITHI website
   comment: The IT service company for Paris and Val-d'Oise gives security@ithi.fr.
+
+- name: Sonepar
+  url: https://www.sonepar.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.sonepar.fr/.well-known/security.txt
+  source: https://www.sonepar.fr
+  source_name: Sonepar France website
+  comment: The French electrical equipment distributor gives AppSec@sonepar.com.
+
+- name: Hivebrite
+  url: https://hivebrite.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://hivebrite.com/.well-known/security.txt
+  source: https://hivebrite.com
+  source_name: Hivebrite website
+  comment: The French community platform for alumni networks gives security@hivebrite.com.
+
+- name: Makina Corpus
+  url: https://makina-corpus.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.makina-corpus.com/.well-known/security.txt
+  source: https://makina-corpus.com
+  source_name: Makina Corpus website
+  comment: The French open source and mapping software company gives security@makina-corpus.com.

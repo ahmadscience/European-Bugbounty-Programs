@@ -4,7 +4,7 @@
 
 Every organization in this directory with a published way to report a security vulnerability, in one searchable list.
 
-**5965 entries.** Press Ctrl+F or ⌘F and type a name. The country page has notes, sources and all reward details.
+**5970 entries.** Press Ctrl+F or ⌘F and type a name. The country page has notes, sources and all reward details.
 
 [0-9 and other](#0-9-and-other) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Y](#y) · [Z](#z)
 
@@ -2470,6 +2470,7 @@ Every organization in this directory with a published way to report a security v
 |**HISP Centre at the University of Oslo** / DHIS2|🇳🇴 [Norway](no.md)|Policy|[Policy](https://dhis2.org/security/vulnerability-policy/)|
 |**Hitachi** / Hitachi Energy ⚠️|🇨🇭 [Switzerland](ch.md)|Policy|[Policy](https://publisher.hitachienergy.com/preview?DocumentID=9AKK107991A7713&LanguageCode=en&DocumentPartId=&Action=Launch)|
 |**Hitachi Rail**|🇬🇧 [United Kingdom](gb.md)|Policy|[Policy](https://www.hitachirail.com/media/re0d1h54/coordinated_vulnerability_disclosure_policy.pdf)|
+|**Hivebrite**|🇫🇷 [France](fr.md)|Contact|[security.txt](https://hivebrite.com/.well-known/security.txt)|
 |**hkk Krankenkasse**|🇩🇪 [Germany](de.md)|Contact|[security.txt](https://hkk.de/.well-known/security.txt)|
 |**HLW St. Veit an der Glan**|🇦🇹 [Austria](at.md)|Policy|[Policy](https://www.hlw.at/hlw-sicherheitsluecke-melden/)|
 |**Hoasted**|🇳🇱 [Netherlands](nl.md)|Policy|[Policy](https://www.hoasted.com/over-ons/vulnerability-disclosure-policy/)|
@@ -3310,8 +3311,9 @@ Every organization in this directory with a published way to report a security v
 |**Main-Kinzig-Kreis**|🇩🇪 [Germany](de.md)|Policy|[Policy](https://www.mkk.de/media/resources/pdf/mkk_de_1/sicherheit/CVD-Richtlinie_MKK.pdf)|
 |**Majkosoft**|🇸🇰 [Slovakia](sk.md)|Contact|[security.txt](https://majkosoft.sk/.well-known/security.txt)|
 |**Makay Kiberbiztonsági Kft.**|🇭🇺 [Hungary](hu.md)|Policy|[Policy](https://makay.net/vdp-vulnerability-disclosure-policy)|
-|**Make IT Safe**|🇫🇷 [France](fr.md)|Contact|[security.txt](https://www.makeitsafe.fr/.well-known/security.txt)|
+|**Make IT Safe**|🇫🇷 [France](fr.md)|Policy|[Policy](https://www.makeitsafe.fr/conditions-generales-utilisation/)|
 |**MakeDox**|🇲🇰 [North Macedonia](mk.md)|Contact|[security.txt](https://makedox.mk/.well-known/security.txt)|
+|**Makina Corpus**|🇫🇷 [France](fr.md)|Contact|[security.txt](https://www.makina-corpus.com/.well-known/security.txt)|
 |**MAKOA**|🇨🇭 [Switzerland](ch.md)|Policy|[Policy](https://makoa.ch/security)|
 |**Mälarenergi**|🇸🇪 [Sweden](se.md)|Policy|[Policy](https://www.malarenergi.se/om-webbplatsen/digital-security/)|
 |**Malbork Housing Cooperative**|🇵🇱 [Poland](pl.md)|Contact|[security.txt](https://msm.malbork.pl/.well-known/security.txt)|
@@ -4503,6 +4505,7 @@ Every organization in this directory with a published way to report a security v
 |**Rootsektor**|🇩🇪 [Germany](de.md)|Policy|[Policy](https://www.rootsektor.de/schwachstelle-melden/)|
 |**Ropaži Municipality**|🇱🇻 [Latvia](lv.md)|Policy|[Policy](https://cvd.cert.lv/programs/view/23)|
 |**Rosenberger**|🇩🇪 [Germany](de.md)|Contact|[security.txt](https://rosenberger.business/.well-known/security.txt)|
+|**Rosgosstrakh**|🇷🇺 [Russia](ru.md)|Contact|[security.txt](https://www.rgs.ru/security.txt)|
 |**Rosk'n Roll**|🇫🇮 [Finland](fi.md)|Contact|[security.txt](https://rosknroll.fi/security.txt)|
 |**Rossmann**|🇩🇪 [Germany](de.md)|Contact|[security.txt](https://www.rossmann.pl/.well-known/security.txt)|
 |**Rossum**|🇨🇿 [Czechia](cz.md)|Contact|[security.txt](https://rossum.ai/.well-known/security.txt)|
@@ -4883,6 +4886,7 @@ Every organization in this directory with a published way to report a security v
 |**SonarSource**|🇨🇭 [Switzerland](ch.md)|Policy|[Policy](https://community.sonarsource.com/t/responsible-vulnerability-disclosure/9317)|
 |**Søndre Land kommune** ⚠️|🇳🇴 [Norway](no.md)|Contact|[Expired security.txt](https://www.sondre-land.kommune.no/.well-known/security.txt)|
 |**Sonel**|🇵🇱 [Poland](pl.md)|Contact|[security.txt](https://sonel.pl/.well-known/security.txt)|
+|**Sonepar**|🇫🇷 [France](fr.md)|Contact|[security.txt](https://www.sonepar.fr/.well-known/security.txt)|
 |**Sonimag**|🇦🇩 [Andorra](ad.md)|Contact|[security.txt](https://sonimag.ad/.well-known/security.txt)|
 |**SONK**|🇲🇰 [North Macedonia](mk.md)|Policy|[Policy](https://sonk.org.mk/en/security-policy/)|
 |**Sontex**|🇨🇭 [Switzerland](ch.md)|Policy|[Policy](https://sontex.com/coordinated-vulnerability-disclosure/)|
@@ -5501,6 +5505,7 @@ Every organization in this directory with a published way to report a security v
 |**Unitec**|🇩🇪 [Germany](de.md)|Policy|[Policy](https://unitec.de/sicherheit)|
 |**United Mentors**|🇷🇺 [Russia](ru.md)|Contact|[security.txt](https://unimentors.ru/.well-known/security.txt)|
 |**united-domains**|🇩🇪 [Germany](de.md)|Contact|[security.txt](https://www.united-domains.de/security.txt)|
+|**Unitpay**|🇷🇺 [Russia](ru.md)|Contact|[security.txt](https://unitpay.ru/.well-known/security.txt)|
 |**Univé**|🇳🇱 [Netherlands](nl.md)|Policy|[Policy](https://www.unive.nl/kwetsbaarheid-melden)|
 |**Univention**|🇩🇪 [Germany](de.md)|Policy|[Policy](https://www.univention.com/security-policy/)|
 |**uniVersa**|🇩🇪 [Germany](de.md)|Contact|[security.txt](https://universa.de/.well-known/security.txt)|

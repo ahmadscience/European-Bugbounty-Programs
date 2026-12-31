@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in France: 33 bug bounties, 125 disclosure policies and 134 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in France: 33 bug bounties, 126 disclosure policies and 136 security contacts, each with a link to its source.
 
-**299 named entries** · 292 active · 7 uncertain · 0 paused
+**302 named entries** · 295 active · 7 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (31) · [Private bug bounties](#private-bug-bounties) (5) · [Disclosure policies](#disclosure-policies) (127) · [Contact only](#contact-only) (136) · [Hall of Fame](#hall-of-fame) (25)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (31) · [Private bug bounties](#private-bug-bounties) (5) · [Disclosure policies](#disclosure-policies) (128) · [Contact only](#contact-only) (138) · [Hall of Fame](#hall-of-fame) (25)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -145,6 +145,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Lichess](https://lichess.org)|[Policy](https://github.com/lichess-org/lila/security/policy)<br>[security.txt](https://lichess.org/.well-known/security.txt)|-|No cash bounties. The free chess site is run by a French association.|
 |[LordHosting](https://lordhosting.fr)|[Policy](https://lordhosting.fr/securite)<br>[security.txt](https://lordhosting.fr/.well-known/security.txt)|-|The French server and game hosting company takes reports at security@lordhosting.fr.|
 |[M-KIS](https://m-kis.fr)|[Policy](https://m-kis.fr/security/)<br>[security.txt](https://m-kis.fr/.well-known/security.txt)|-|The IT service company from Nancy takes reports at security@m-kis.fr.|
+|[Make IT Safe](https://www.makeitsafe.fr)|[Policy](https://www.makeitsafe.fr/conditions-generales-utilisation/)<br>[security.txt](https://www.makeitsafe.fr/.well-known/security.txt)|-|The French compliance software company takes reports at rssi@makeitsafe.fr.|
 |[MEDERI CONSULTING](https://mederi-consulting.fr)|[Policy](https://mederi-consulting.fr/security-policy.html)<br>[security.txt](https://mederi-consulting.fr/.well-known/security.txt)|-|The cyber security company from Creil takes reports at security@mederi-consulting.fr.|
 |[Michelin](https://www.michelin.com)|[Policy](https://cert.michelin.com/vulnerability-disclosure-policy)|<span title="Hall of Fame">🏆</span>|Reports go to the Michelin CERT, which credits researchers on its hall of fame.<br>[Michelin CERT hall of fame](https://cert.michelin.com/hall-of-fame)|
 |[Miraca](https://miraca.fr)|[Policy](https://docs.miraca.fr/signaler-une-vulnerabilite/)<br>[security.txt](https://miraca.fr/.well-known/security.txt)|-|The French AI assistant for teams takes reports at security@miraca.fr.|
@@ -254,6 +255,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Hebeko](https://hebeko.fr)|[security.txt](https://hebeko.fr/.well-known/security.txt)|The French IT company that sets up La Suite numérique and Linux desktops gives security@hebeko.fr.<br>[Hebeko website](https://hebeko.fr)|
 |[Hello Watt](https://www.hellowatt.fr)|[security.txt](https://www.hellowatt.fr/.well-known/security.txt)|The French energy advice and comparison company gives securite@hellowatt.fr.<br>[Hello Watt website](https://www.hellowatt.fr)|
 |[HiPay](https://www.hipay.com)|[security.txt](https://www.hipay.com/.well-known/security.txt)|-|
+|[Hivebrite](https://hivebrite.com)|[security.txt](https://hivebrite.com/.well-known/security.txt)|The French community platform for alumni networks gives security@hivebrite.com.<br>[Hivebrite website](https://hivebrite.com)|
 |[HomeServe France](https://www.homeserve.fr)|[security.txt](https://www.homeserve.fr/.well-known/security.txt)|The home repair company in Lyon gives vulnerability@homeserve.fr.<br>[HomeServe legal notice](https://www.homeserve.fr/mentions-legales)|
 |[Honax](https://honax.fr)|[security.txt](https://honax.fr/.well-known/security.txt)|The French AI phone answering service gives security@honax.fr.<br>[Honax website](https://honax.fr/fr)|
 |[Infopro Digital](https://webikeo.fr) - [Webikeo](https://webikeo.fr)|[security.txt](https://webikeo.fr/security.txt)|The French webinar platform gives ssi@infopro-digital.com, the mailbox of its parent company.<br>[Webikeo website](https://webikeo.fr)|
@@ -276,7 +278,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[M6 Group](https://www.groupem6.fr)|[security.txt](https://www.m6.fr/.well-known/security.txt)|Contact goes to Bedrock Streaming, the M6 streaming technology company.|
 |[macompta.fr](https://www.macompta.fr)|[security.txt](https://www.macompta.fr/.well-known/security.txt)|The French online accounting software gives rssi@macompta.fr.<br>[macompta.fr website](https://www.macompta.fr/)|
 |[Mafutureboîte](https://mafutureboite.fr)|[security.txt](https://mafutureboite.fr/.well-known/security.txt)|The French job and brand platform gives security@mafutureboite.com.<br>[Mafutureboîte website](https://mafutureboite.fr)|
-|[Make IT Safe](https://www.makeitsafe.fr)|[security.txt](https://www.makeitsafe.fr/.well-known/security.txt)|The French compliance software company gives rssi@makeitsafe.fr.<br>[Make IT Safe website](https://www.makeitsafe.fr)|
+|[Makina Corpus](https://makina-corpus.com)|[security.txt](https://www.makina-corpus.com/.well-known/security.txt)|The French open source and mapping software company gives security@makina-corpus.com.<br>[Makina Corpus website](https://makina-corpus.com)|
 |[ManoMano](https://www.manomano.fr)|[security.txt](https://www.manomano.fr/.well-known/security.txt)|The French DIY marketplace gives security@manomano.com. The HackerOne page named in the file is not public.<br>[ManoMano website](https://www.manomano.fr)|
 |[Mappy](https://fr.mappy.com)|[security.txt](https://fr.mappy.com/.well-known/security.txt)|The French maps and route planner gives security@mappy.com.<br>[Mappy website](https://fr.mappy.com)|
 |[Mauboussin](https://www.mauboussin.fr/fr/)|[security.txt](https://www.mauboussin.fr/.well-known/security.txt)|The French jeweller gives rssi@mauboussin.com.<br>[Mauboussin website](https://www.mauboussin.fr/fr/)|
@@ -314,6 +316,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[SFR](https://www.sfr.fr)|[security.txt](https://www.sfr.fr/.well-known/security.txt)|-|
 |[Shiva](https://www.shiva.fr)|[security.txt](https://www.shiva.fr/.well-known/security.txt)|The French home cleaning company gives securite@shiva.fr.<br>[Shiva website](https://www.shiva.fr)|
 |[Silae](https://www.silae.fr)|[security.txt](https://www.silae.fr/.well-known/security.txt)|The French payroll software company gives security@silae.fr.<br>[Silae website](https://www.silae.fr)|
+|[Sonepar](https://www.sonepar.fr)|[security.txt](https://www.sonepar.fr/.well-known/security.txt)|The French electrical equipment distributor gives AppSec@sonepar.com.<br>[Sonepar France website](https://www.sonepar.fr)|
 |[Sopra Steria](https://www.soprasteria.com)|[security.txt](https://www.soprasteria.com/.well-known/security.txt)|-|
 |[SYLink](https://sylink.fr)|[security.txt](https://sylink.fr/.well-known/security.txt)|The French cyber security company gives security@sylink.fr.<br>[SYLink website](https://sylink.fr)|
 |[SynapxLab](https://synapx.fr)|[security.txt](https://synapx.fr/.well-known/security.txt)|The French developer tools company gives security@synapxlab.com.<br>[SynapxLab website](https://synapx.fr)|
