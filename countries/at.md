@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Austria: 7 bug bounties, 52 disclosure policies and 55 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Austria: 7 bug bounties, 53 disclosure policies and 55 security contacts, each with a link to its source.
 
-**114 named entries** · 114 active · 0 uncertain · 0 paused
+**115 named entries** · 115 active · 0 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (52) · [Contact only](#contact-only) (55) · [Hall of Fame](#hall-of-fame) (2)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (53) · [Contact only](#contact-only) (55) · [Hall of Fame](#hall-of-fame) (2)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -84,6 +84,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[willhaben](https://www.willhaben.at)|[YesWeHack](https://vdp.willhaben.at)<br>[security.txt](https://www.willhaben.at/.well-known/security.txt)|-|The policy page is a JavaScript form on a VDP portal hosted by YesWeHack; the contact file lists it as the policy.|
 |[World4You](https://www.world4you.com)|[Policy](https://www.world4you.com/unternehmen/it-sicherheit)<br>[security.txt](https://www.world4you.com/.well-known/security.txt)|-|The web host is based in Linz. Its contact file gives security@world4you.com and expires on 2026-12-31.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900AKSYAL7T9CHM52)|
 |[X-Net](https://www.x-net.at)|[Policy](https://technologies.x-net.at/de/vdp)|-|The policy covers X-Net Services and X-Net Technologies in Linz. Reports go to security@x-net.at.<br>[X-Net imprint](https://technologies.x-net.at/de/impressum)|
+|[Zumtobel Group](https://z.lighting)|[Policy](https://www.zumtobel.fr/fr-fr/signaler-une-faille-de-s_curit_)|-|The Austrian lighting group takes reports at reporting@zumtobelgroup.com, also for Thorn and Tridonic.|
 
 ## Contact only
 

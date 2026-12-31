@@ -1685,3 +1685,70 @@
   source: https://support.drweb.ru/new/security/
   source_name: Doctor Web security form
   comment: The Russian antivirus company takes reports through a security form on its support site.
+
+- name: Stackfort
+  url: https://stackfort.ru
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://stackfort.ru/.well-known/security.txt
+  source: https://stackfort.ru
+  source_name: Stackfort website
+  comment: The Russian customer data platform company gives security@stackfort.ru.
+
+- name: UGift
+  url: https://ugift.ru
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ugift.ru/.well-known/security.txt
+  source: https://ugift.ru
+  source_name: UGift website
+  comment: The Russian gift certificate service gives security@ugift.ru.
+
+- name: Trialix
+  url: https://trialix.ru
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://trialix.ru/security
+  rewards: []
+  security_txt: https://trialix.ru/.well-known/security.txt
+  source: https://trialix.ru/security
+  source_name: Trialix disclosure page
+  comment: The Russian business automation platform takes reports at support@trialix.ru.
+
+- name: VL.ru
+  url: https://www.vl.ru
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.vl.ru/.well-known/security.txt
+  source: https://www.vl.ru/
+  source_name: VL.ru website
+  comment: The city portal of Vladivostok gives security@vl.ru.
+
+- name: Chatium
+  url: https://chatium.ru
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://chatium.ru/.well-known/security.txt
+  source: https://chatium.ru
+  source_name: Chatium website
+  comment: The Russian app and workspace platform gives security@chatium.ru.
+
+- name: TruckFuel
+  url: https://truckfuel.ru
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://truckfuel.ru/.well-known/security.txt
+  source: https://truckfuel.ru
+  source_name: TruckFuel website
+  comment: The Russian fuel service for truck fleets gives security@truckfuel.ru.

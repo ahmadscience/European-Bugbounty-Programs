@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Russia: 125 bug bounties, 7 disclosure policies and 12 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Russia: 125 bug bounties, 8 disclosure policies and 17 security contacts, each with a link to its source.
 
-**144 named entries** · 144 active · 0 uncertain · 0 paused
+**150 named entries** · 150 active · 0 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (125) · [Disclosure policies](#disclosure-policies) (7) · [Contact only](#contact-only) (12) · [Hall of Fame](#hall-of-fame) (2)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (125) · [Disclosure policies](#disclosure-policies) (8) · [Contact only](#contact-only) (17) · [Hall of Fame](#hall-of-fame) (2)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -156,6 +156,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Immortal Regiment](https://polkrf.ru) - Moy Polk|[BugBounty.ru](https://bugbounty.ru/app/programs/moi-polk)|-|The Russian site of the memorial movement. The program does not pay rewards.|
 |[RuDesktop](https://rudesktop.ru)|[Policy](https://rudesktop.ru/security/disclosure)<br>[security.txt](https://rudesktop.ru/.well-known/security.txt)|-|The policy gives security@rudesktop.ru, and the contacts place the company in Moscow.<br>[RuDesktop contacts](https://rudesktop.ru/contacts/)|
 |[TeamHero](https://teamhero.ru)|[Policy](https://teamhero.ru/vulnerability-disclosure-policy)<br>[security.txt](https://teamhero.ru/.well-known/security.txt)|-|The policy gives security@teamhero.ru and states that no paid bug bounty is run. The offer places OOO AI Labs in Moscow.<br>[TeamHero offer and operator](https://teamhero.ru/offer)|
+|[Trialix](https://trialix.ru)|[Policy](https://trialix.ru/security)<br>[security.txt](https://trialix.ru/.well-known/security.txt)|-|The Russian business automation platform takes reports at support@trialix.ru.|
 |[Tyumen Oblast](https://bugbounty.bi.zone/companies/tyumen/main)|[BI.ZONE Bug Bounty](https://bugbounty.bi.zone/companies/tyumen/main)|-|Covers the online services of the Russian region. The program does not pay rewards. The link goes to the program page because the operator's own site could not be opened from abroad.|
 
 ## Contact only
@@ -165,6 +166,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |Organization|Reporting|Notes and source|
 |---|---|---|
 |[Beeline](https://www.beeline.ru)|[security.txt](https://beeline.ru/.well-known/security.txt)|The Russian mobile operator gives securitytxt@beeline.ru.<br>[Beeline website](https://moskva.beeline.ru/customers/products/)|
+|[Chatium](https://chatium.ru)|[security.txt](https://chatium.ru/.well-known/security.txt)|The Russian app and workspace platform gives security@chatium.ru.<br>[Chatium website](https://chatium.ru)|
 |[City of Moscow](https://www.mos.ru)|[security.txt](https://www.mos.ru/.well-known/security.txt)|The Moscow city government gives infosec@mos.ru.<br>[Moscow city website](https://www.mos.ru)|
 |[Doctor Web](https://www.drweb.ru)|[security.txt](https://www.drweb.ru/.well-known/security.txt)|The Russian antivirus company takes reports through a security form on its support site.<br>[Doctor Web security form](https://support.drweb.ru/new/security/)|
 |[Easyhoster](https://easyhoster.ru)|[security.txt](https://easyhoster.ru/.well-known/security.txt)|The Russian web hosting company gives security@easyhoster.ru.<br>[Easyhoster website](https://easyhoster.ru)|
@@ -173,9 +175,13 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Krassystem](https://krassystem-service.ru)|[security.txt](https://krassystem-service.ru/.well-known/security.txt)|The IT service company from Krasnogorsk gives security@krassystem-service.ru.<br>[Krassystem website](https://krassystem-service.ru)|
 |[MTS Bank](https://mtsdengi.ru)|[security.txt](https://mtsdengi.ru/security.txt)|The Russian bank gives security-bug@mtsbank.ru on its MTS Money website.<br>[MTS Money website](https://mtsdengi.ru)|
 |[NewsVL.ru](https://www.newsvl.ru)|[security.txt](https://www.newsvl.ru/.well-known/security.txt)|The news site from Vladivostok gives security@newsvl.ru.<br>[NewsVL.ru website](https://www.newsvl.ru/)|
+|[Stackfort](https://stackfort.ru)|[security.txt](https://stackfort.ru/.well-known/security.txt)|The Russian customer data platform company gives security@stackfort.ru.<br>[Stackfort website](https://stackfort.ru)|
 |[STORE-SERVER](https://store-server.ru)|[security.txt](https://store-server.ru/.well-known/security.txt)|The server hardware shop from Moscow gives security@store-server.ru.<br>[STORE-SERVER website](https://store-server.ru)|
 |[Tensor](https://tensor.ru)|[security.txt](https://tensor.ru/.well-known/security.txt)|The business software company in Yaroslavl, maker of Saby, takes reports at security@tensor.ru. The file says a bug bounty is still being prepared. It expires on 2027-01-30.<br>[Tensor contacts](https://tensor.ru/contacts)|
 |[The Personal](https://thepersonal.ru)|[security.txt](https://thepersonal.ru/.well-known/security.txt)|The Russian online gallery for prints and posters gives security@thepersonal.ru.<br>[The Personal website](https://thepersonal.ru)|
+|[TruckFuel](https://truckfuel.ru)|[security.txt](https://truckfuel.ru/.well-known/security.txt)|The Russian fuel service for truck fleets gives security@truckfuel.ru.<br>[TruckFuel website](https://truckfuel.ru)|
+|[UGift](https://ugift.ru)|[security.txt](https://ugift.ru/.well-known/security.txt)|The Russian gift certificate service gives security@ugift.ru.<br>[UGift website](https://ugift.ru)|
+|[VL.ru](https://www.vl.ru)|[security.txt](https://www.vl.ru/.well-known/security.txt)|The city portal of Vladivostok gives security@vl.ru.<br>[VL.ru website](https://www.vl.ru/)|
 
 ## Hall of Fame
 

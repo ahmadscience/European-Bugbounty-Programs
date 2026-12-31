@@ -1941,3 +1941,16 @@
   source: https://jaga.com/ex/
   source_name: Jaga website
   comment: The Belgian maker of radiators gives security@jaga.com.
+
+- name: Espero-Soft
+  url: https://companyfrance.fr/fr/
+  unit: Company France
+  unit_url: https://companyfrance.fr/fr/
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://companyfrance.fr/.well-known/security.txt
+  source: https://companyfrance.fr/fr/mentions-legales
+  source_name: Company France legal notice
+  comment: The French company data and invoicing service, run from Brussels, gives info+security@companyfrance.fr.

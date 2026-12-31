@@ -2314,3 +2314,230 @@
   source: https://www.silae.fr
   source_name: Silae website
   comment: The French payroll software company gives security@silae.fr.
+
+- name: Adservio
+  url: https://adservio.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://adservio.fr/.well-known/security.txt
+  source: https://adservio.fr
+  source_name: Adservio website
+  comment: The French IT consulting company gives securite@adservio.fr.
+
+- name: Prisjakt
+  url: https://ledenicheur.fr
+  unit: leDénicheur
+  unit_url: https://ledenicheur.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ledenicheur.fr/.well-known/security.txt
+  source: https://ledenicheur.fr
+  source_name: Prisjakt website
+  comment: The French version of the price comparison service gives security@ledenicheur.fr.
+
+- name: Teradion
+  url: https://teradion.fr
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://teradion.fr/politique-de-divulgation
+  rewards: []
+  security_txt: https://teradion.fr/.well-known/security.txt
+  source: https://teradion.fr/politique-de-divulgation
+  source_name: Teradion policy
+  comment: The French practice software for accountants takes reports at support@teradion.fr.
+
+- name: Ekwateur
+  url: https://ekwateur.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ekwateur.fr/.well-known/security.txt
+  source: https://ekwateur.fr
+  source_name: Ekwateur website
+  comment: The French green energy supplier gives security@ekwateur.fr.
+
+- name: PEReN
+  url: https://www.peren.gouv.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.peren.gouv.fr/.well-known/security.txt
+  source: https://www.peren.gouv.fr/fr/
+  source_name: PEReN website
+  comment: The French government expert centre for platform regulation gives contact.securite@peren.gouv.fr.
+
+- name: Le Débunk Café
+  url: https://debunkcafe.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://debunkcafe.fr/.well-known/security.txt
+  source: https://debunkcafe.fr
+  source_name: Le Débunk Café website
+  comment: The French media outlet against disinformation gives security@debunkcafe.fr.
+
+- name: Integral System
+  url: https://www.integral-system.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.integral-system.fr/.well-known/security.txt
+  source: https://www.integral-system.fr/fr_FR/
+  source_name: Integral System website
+  comment: The French industrial computer distributor gives security@integral-system.fr.
+
+- name: CSIRT-BFC
+  url: https://www.csirt-bfc.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.csirt-bfc.fr/.well-known/security.txt
+  source: https://www.csirt-bfc.fr
+  source_name: CSIRT-BFC website
+  comment: The regional incident response centre for Bourgogne-Franche-Comté gives csirt@csirt-bfc.fr.
+
+- name: Woxup
+  url: https://woxup.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://woxup.fr/.well-known/security.txt
+  source: https://woxup.fr
+  source_name: Woxup website
+  comment: The French business directory gives security@woxup.fr.
+
+- name: Shiva
+  url: https://www.shiva.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.shiva.fr/.well-known/security.txt
+  source: https://www.shiva.fr
+  source_name: Shiva website
+  comment: The French home cleaning company gives securite@shiva.fr.
+
+- name: IRSAM
+  url: https://www.irsam.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.irsam.fr/.well-known/security.txt
+  source: https://www.irsam.fr
+  source_name: IRSAM website
+  comment: The association from Marseille for people with sensory disabilities gives dsi-securite@irsam.fr.
+
+- name: Vacances Réunion
+  url: https://vacancesreunion.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://vacancesreunion.fr/.well-known/security.txt/
+  source: https://vacancesreunion.fr/
+  source_name: Vacances Réunion website
+  comment: The travel guide for La Réunion gives securite@vacancesreunion.fr.
+
+- name: CHU de Toulouse
+  url: https://www.chu-toulouse.fr
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.chu-toulouse.fr/security-policy.html
+  rewards: []
+  security_txt: https://www.chu-toulouse.fr/.well-known/security.txt
+  source: https://www.chu-toulouse.fr/security-policy.html
+  source_name: CHU de Toulouse policy
+  comment: The university hospital of Toulouse takes reports at dsio-prod-infra-securite@chu-toulouse.fr. The contact file has expired.
+
+- name: Aoria RH
+  url: https://aoriarh.fr
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://aoriarh.fr/cgu/
+  rewards: []
+  security_txt: https://aoriarh.fr/.well-known/security.txt
+  source: https://aoriarh.fr/cgu/
+  source_name: Aoria RH disclosure page
+  comment: The French HR law assistant by Tosika takes reports at hello@aoriarh.fr.
+
+- name: Ripple Motion
+  url: https://ripplemotion.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ripplemotion.fr/.well-known/security.txt
+  source: https://ripplemotion.fr
+  source_name: Ripple Motion website
+  comment: The French software development company gives security@ripplemotion.fr.
+
+- name: Wamiz
+  url: https://wamiz.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://wamiz.com/.well-known/security.txt
+  source: https://wamiz.com/
+  source_name: Wamiz website
+  comment: The French pet information site gives security@wamiz.com.
+
+- name: Geduk
+  url: https://geduk.fr
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://geduk.fr/securite/
+  rewards: []
+  source: https://geduk.fr/securite/
+  source_name: Geduk policy
+  comment: The French learning management system by CVBSP takes reports through its website.
+
+- name: JORYX
+  url: https://joryx.fr
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://joryx.fr/securite/
+  rewards: []
+  source: https://joryx.fr/securite/
+  source_name: JORYX policy
+  comment: The French business management software takes reports at contact@joryx.fr.
+
+- name: Kalixia
+  url: https://www.kalixia.fr
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.kalixia.fr/politique-de-divulgation-des-vulnerabilites/
+  rewards: []
+  source: https://www.kalixia.fr/politique-de-divulgation-des-vulnerabilites/
+  source_name: Kalixia disclosure policy
+  comment: The French health care network takes reports through its contact form.
+
+- name: Thales
+  url: https://www.cert-ist.fr
+  unit: Cert-IST
+  unit_url: https://www.cert-ist.fr
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.cert-ist.fr/public/en/declarerVulnerabilite
+  rewards: []
+  source: https://www.cert-ist.fr/public/en/declarerVulnerabilite
+  source_name: Cert-IST vulnerability report form
+  comment: The incident response team for French industry and services takes reports of software flaws through a form.

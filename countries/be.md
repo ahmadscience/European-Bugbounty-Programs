@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Belgium: 32 bug bounties, 89 disclosure policies and 36 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Belgium: 32 bug bounties, 89 disclosure policies and 37 security contacts, each with a link to its source.
 
-**183 named entries** · 157 active · 9 uncertain · 17 paused
+**184 named entries** · 158 active · 9 uncertain · 17 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (40) · [Private bug bounties](#private-bug-bounties) (6) · [Disclosure policies](#disclosure-policies) (100) · [Contact only](#contact-only) (37) · [Hall of Fame](#hall-of-fame) (12)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (40) · [Private bug bounties](#private-bug-bounties) (6) · [Disclosure policies](#disclosure-policies) (100) · [Contact only](#contact-only) (38) · [Hall of Fame](#hall-of-fame) (12)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -194,6 +194,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Digitaal Vlaanderen](https://www.vlaanderen.be/digitaal-vlaanderen)|[security.txt](https://datavindplaats.api.vlaanderen.be/.well-known/security.txt)|The Flemish digital agency gives ciso.digitaal@vlaanderen.be on its open data service. No file was found on the main vlaanderen.be site.|
 |[Easyfairs](https://www.easyfairs.com)|[security.txt](https://www.easyfairs.com/.well-known/security.txt)|The contact file of the trade fair organizer near Brussels gives security@easyfairs.com and has no expiry date.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/699400A4JGZ5QAH02X75)|
 |[EngiFlex](https://engiflex.be)|[security.txt](https://engiflex.be/.well-known/security.txt)|The engineering and IT staffing company gives security@engiflex.be.<br>[EngiFlex site footer, BE 0792.584.030](https://engiflex.be)|
+|[Espero-Soft](https://companyfrance.fr/fr/) - [Company France](https://companyfrance.fr/fr/)|[security.txt](https://companyfrance.fr/.well-known/security.txt)|The French company data and invoicing service, run from Brussels, gives info+security@companyfrance.fr.<br>[Company France legal notice](https://companyfrance.fr/fr/mentions-legales)|
 |[Federal Planning Bureau](https://www.plan.be)|[security.txt](https://www.plan.be/.well-known/security.txt)|The Belgian government's economic forecasting agency gives security@plan.be and an encryption key.|
 |[FIDEX](https://fidexbru.be)|[security.txt](https://fidexbru.be/.well-known/security.txt)|The Brussels nonprofit federation gives security@fidexbru.be.<br>[FIDEX website](https://fidexbru.be)|
 |[Get Your Way](https://getyourway.be)|[security.txt](https://getyourway.be/.well-known/security.txt)|The company in Awans gives security@getyourway.be.<br>[Get Your Way site footer](https://getyourway.be)|
