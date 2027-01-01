@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Germany: 44 bug bounties, 400 disclosure policies and 610 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Germany: 44 bug bounties, 401 disclosure policies and 610 security contacts, each with a link to its source.
 
-**1060 named entries** · 1054 active · 3 uncertain · 3 paused
+**1061 named entries** · 1055 active · 3 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (40) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (402) · [Contact only](#contact-only) (611) · [Hall of Fame](#hall-of-fame) (36)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (40) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (403) · [Contact only](#contact-only) (611) · [Hall of Fame](#hall-of-fame) (36)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -190,6 +190,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Erwin Hymer Group](https://www.erwinhymergroup.com)|[Policy](https://www.erwinhymergroup.com/product-security)|-|The product security page takes reports on motorhomes, apps and services at product-security@erwinhymergroup.com. The company is based in Bad Waldsee and belongs to Thor Industries.<br>[Erwin Hymer Group imprint](https://www.erwinhymergroup.com/de/impressum)|
 |[esaqa](https://esaqa.com)|[Policy](https://esaqa.com/vulnerability-disclosure-policy)|-|Reports about the company's products go to security@esaqa.com.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/esaqa)|
 |[Esders](https://www.esders.de)|[Policy](https://www.esders.pl/cyberbezpieczenstwo/)|-|The gas measuring device maker in Haselünne asks for the model and serial number. Reports go to edv@esders.de.<br>[Esders imprint](https://www.esders.de/impressum/)|
+|[Everllence](https://www.everllence.com)|[Policy](https://www.everllence.com/cybersecurity)|-|The German engine maker, formerly MAN Energy Solutions, takes reports at cybersecurity@everllence.com and, for products, at cybersecurity-ot@everllence.com.|
 |[EXAKT](https://www.exakt.de)|[Policy](https://www.exakt.de/en/security/)|-|The German maker of three roll mills and lab machines takes reports at info@exakt.de.|
 |[Famedly](https://www.famedly.com)|[Policy](https://www.famedly.com/responsible-vulnerability-disclosure)<br>[security.txt](https://famedly.de/.well-known/security.txt)|-|The German healthcare messenger company takes reports at security@famedly.com.|
 |[Federal Office for Information Security](https://www.bsi.bund.de)|[Policy](https://mip2.bsi.bund.de/de/info-nis2-registrierung/)<br>[security.txt](https://www.bsi.bund.de/static/security/security.txt)|-|Germany's national coordinator. The BSI Portal accepts anonymous vulnerability reports.|

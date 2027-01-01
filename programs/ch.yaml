@@ -3795,3 +3795,25 @@
   source: https://seculynx.com
   source_name: SecuLynx website
   comment: The Swiss cyber security company gives security@seculynx.com.
+
+- name: AISA
+  url: https://www.aisa.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.aisa.com/vulnerability-handling-policy/
+  rewards: []
+  source: https://www.aisa.com/vulnerability-handling-policy/
+  source_name: AISA vulnerability handling policy
+  comment: The Swiss maker of tube packaging machines takes product reports at otcybersecurity@aisa.com.
+
+- name: SEALSQ
+  url: https://www.sealsq.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.sealsq.com/product-security-response-team
+  rewards: []
+  source: https://www.sealsq.com/product-security-response-team
+  source_name: SEALSQ product security page
+  comment: The Swiss chip company, part of WISeKey, takes reports at psirt@sealsq.com.

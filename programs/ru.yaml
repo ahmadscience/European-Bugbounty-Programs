@@ -2051,3 +2051,14 @@
   source: https://sdvor.com
   source_name: Stroitelny Dvor website
   comment: The Russian building materials retailer gives infosec@sdvor.com.
+
+- name: Kodik
+  url: https://kodik.ru
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://kodik.ru/bug-bounty
+  rewards: []
+  source: https://kodik.ru/bug-bounty
+  source_name: Kodik bug bounty page
+  comment: The Russian AI code editor promises a reward for bug reports. Terms and the report form need an account.

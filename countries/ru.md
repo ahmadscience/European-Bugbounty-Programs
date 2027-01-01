@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Russia: 125 bug bounties, 10 disclosure policies and 42 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Russia: 126 bug bounties, 10 disclosure policies and 42 security contacts, each with a link to its source.
 
-**177 named entries** · 177 active · 0 uncertain · 0 paused
+**178 named entries** · 178 active · 0 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (125) · [Disclosure policies](#disclosure-policies) (10) · [Contact only](#contact-only) (42) · [Hall of Fame](#hall-of-fame) (2)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (126) · [Disclosure policies](#disclosure-policies) (10) · [Contact only](#contact-only) (42) · [Hall of Fame](#hall-of-fame) (2)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -43,6 +43,7 @@ Active programs with cash rewards · **125**
 |[Jet Infosystems](https://jet.su)|[Standoff 365](https://bugbounty.standoff365.com/en-US/programs/jetinfosystems)|<span title="Money">💰</span>|The public programme pays up to RUB 500,000. The about page identifies AO Infosystems Jet in Moscow.<br>[Jet Infosystems about page](https://jet.su/about)|
 |[Kaspersky](https://www.kaspersky.com)|[Policy](https://support.kaspersky.com/vulnerability/report-a-vulnerability/12429)|<span title="Money">💰</span>|The policy gives Vulnerability@kaspersky.com and links a paid Yogosha programme with rewards up to USD 100,000. Automated requests to the support article redirect to the regional support home. The legal page places AO Kaspersky Lab in Moscow, and the HackerOne page is not accepting reports.<br>[Kaspersky legal information](https://www.kaspersky.ru/legal)|
 |[Kaspersky](https://www.kaspersky.com) - Products|[BI.ZONE Bug Bounty](https://bugbounty.bi.zone/companies/kaspersky/main)|<span title="Money">💰</span>|Covers the products of the Russian security company. The program pays up to RUB 1,600,000.|
+|[Kodik](https://kodik.ru)|[Policy](https://kodik.ru/bug-bounty)|Unspecified|The Russian AI code editor promises a reward for bug reports. Terms and the report form need an account.|
 |[Konsol](https://konsol.pro)|[Standoff 365](https://bugbounty.standoff365.com/en-US/programs/konsol)|<span title="Money">💰</span>|The Russian service for paying contractors. The program pays up to RUB 360,000.|
 |[Kuper](https://kuper.ru)|[Standoff 365](https://bugbounty.standoff365.com/en-US/programs/kuper)|<span title="Money">💰</span>|The Russian grocery delivery service. The program pays up to RUB 250,000. It also runs on BI.ZONE Bug Bounty.<br>[BI.ZONE program page](https://bugbounty.bi.zone/companies/kuper/main)|
 |[Magnit](https://www.magnit.com)|[Standoff 365](https://bugbounty.standoff365.com/en-US/programs/magnit)|<span title="Money">💰</span>|The public programme pays up to RUB 250,000. The contacts place PAO Magnit in Krasnodar.<br>[Magnit contacts](https://www.magnit.com/ru/contacts)|

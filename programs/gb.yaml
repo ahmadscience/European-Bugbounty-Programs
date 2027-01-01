@@ -4687,3 +4687,25 @@
   source: https://www.xtxmarkets.com
   source_name: XTX Markets website
   comment: The British trading company gives security@xtxmarkets.com.
+
+- name: Checkout.com
+  url: https://www.checkout.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.checkout.com/vulnerability-disclosure
+  rewards: []
+  source: https://www.checkout.com/vulnerability-disclosure
+  source_name: Checkout.com disclosure program
+  comment: The British payment company takes reports through its website.
+
+- name: LivaNova
+  url: https://www.livanova.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.livanova.com/en-us/security
+  rewards: []
+  source: https://www.livanova.com/en-us/security
+  source_name: LivaNova security page
+  comment: The British medical device company takes product reports at productsecurity@livanova.com.

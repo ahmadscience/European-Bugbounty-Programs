@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in the United Kingdom: 52 bug bounties, 231 disclosure policies and 144 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in the United Kingdom: 52 bug bounties, 233 disclosure policies and 144 security contacts, each with a link to its source.
 
-**435 named entries** · 427 active · 5 uncertain · 3 paused
+**437 named entries** · 429 active · 5 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (49) · [Private bug bounties](#private-bug-bounties) (6) · [Disclosure policies](#disclosure-policies) (236) · [Contact only](#contact-only) (144) · [Hall of Fame](#hall-of-fame) (30)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (49) · [Private bug bounties](#private-bug-bounties) (6) · [Disclosure policies](#disclosure-policies) (238) · [Contact only](#contact-only) (144) · [Hall of Fame](#hall-of-fame) (30)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -124,6 +124,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Ceidwad](https://ceidwad.co.uk)|[Policy](https://ceidwad.co.uk/security)|-|The UK cyber security company for schools takes reports at security@ceidwad.co.uk. It pays no rewards.|
 |[Centrica](https://www.centrica.com) - [British Gas](https://www.britishgas.co.uk)|[Policy](https://www.britishgas.co.uk/legal-compliance/responsible-disclosure.html)|-|-|
 |[Centrica](https://www.centrica.com) - [Hive](https://www.hivehome.com)|[Policy](https://www.hivehome.com/security)|-|Covers the Hive smart home products. The company is based in Windsor.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/21380023Y6ICVWEKP561)|
+|[Checkout.com](https://www.checkout.com)|[Policy](https://www.checkout.com/vulnerability-disclosure)|-|The British payment company takes reports through its website.|
 |[Chip](https://www.getchip.uk)|[Policy](https://www.getchip.uk/security/vulnerability-disclosure-policy)<br>[security.txt](https://getchip.uk/.well-known/security.txt)|-|The UK savings app takes reports at security@getchip.uk. It pays no rewards.|
 |[ChurchSuite](https://www.churchsuite.com)|[Policy](https://churchsuite.com/security/vulnerability-disclosure-policy/)<br>[security.txt](https://churchsuite.com/.well-known/security.txt)|-|The UK church management software takes reports at support@churchsuite.com. It pays no rewards.|
 |[City of York Council](https://www.york.gov.uk)|[Policy](https://www.york.gov.uk/security)<br>[security.txt](https://www.york.gov.uk/.well-known/security.txt)|-|-|
@@ -197,6 +198,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Lighting Control](https://lightingcontrol.co.uk)|[Policy](https://lightingcontrol.co.uk/security-policy/)<br>[security.txt](https://lightingcontrol.co.uk/wp-content/uploads/2026/10/security.txt)|-|The UK maker of lighting control software takes reports at security@lightingcontrol.co.uk.|
 |[Linaro](https://www.linaro.org) - [Trusted Firmware](https://www.trustedfirmware.org)|[Policy](https://general.docs.trustedfirmware.org/en/latest/security_center/incident_handling_process.html)|-|The Trusted Firmware process takes reports at security@lists.trustedfirmware.org. Arm runs a separate bounty for the same projects on Intigriti.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/Linaro)|
 |[LINETS](https://linets.gov.uk)|[Policy](https://www.linets.gov.uk/vulnerability-reporting)<br>[security.txt](https://linets.gov.uk/.well-known/security.txt)|-|The legal information network for Scotland takes reports through its website. It pays no rewards. The contact file expired in January 2024.|
+|[LivaNova](https://www.livanova.com)|[Policy](https://www.livanova.com/en-us/security)|-|The British medical device company takes product reports at productsecurity@livanova.com.|
 |[Liverpool Victoria](https://www.lv.com)|[HackerOne](https://hackerone.com/liverpool_victoria)|-|-|
 |[Logiq Consulting](https://www.logiq.co.uk)|[Policy](https://www.logiq.co.uk/security-policy/)<br>[security.txt](https://logiq.co.uk/.well-known/security.txt)|-|The UK cyber security consultancy takes reports at security@logiq.co.uk. The contact file expired in October 2026.|
 |[London Metropolitan University](https://www.londonmet.ac.uk)|[Policy](https://www.londonmet.ac.uk/.well-known/svr.html)<br>[security.txt](https://www.londonmet.ac.uk/.well-known/security.txt)|-|The UK university takes reports at security@londonmet.ac.uk. It pays no rewards.|

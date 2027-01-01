@@ -11866,3 +11866,14 @@
   source: https://www.ksb.com/en-global/product-security
   source_name: KSB product security page
   comment: The German pump and valve maker takes reports at product_security@ksb.com.
+
+- name: Everllence
+  url: https://www.everllence.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.everllence.com/cybersecurity
+  rewards: []
+  source: https://www.everllence.com/cybersecurity
+  source_name: Everllence cyber security page
+  comment: The German engine maker, formerly MAN Energy Solutions, takes reports at cybersecurity@everllence.com and, for products, at cybersecurity-ot@everllence.com.

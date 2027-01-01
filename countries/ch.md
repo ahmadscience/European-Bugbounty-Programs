@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Switzerland: 39 bug bounties, 139 disclosure policies and 165 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Switzerland: 39 bug bounties, 141 disclosure policies and 165 security contacts, each with a link to its source.
 
-**355 named entries** · 343 active · 9 uncertain · 3 paused
+**357 named entries** · 345 active · 9 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (42) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (143) · [Contact only](#contact-only) (169) · [Hall of Fame](#hall-of-fame) (7)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (42) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (145) · [Contact only](#contact-only) (169) · [Hall of Fame](#hall-of-fame) (7)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -83,6 +83,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Aequivalent](https://www.aequivalent.ch)|[Policy](https://app.gobugfree.com/public/engagements/aequivalent/aequivalent-vdp-eqht2f0ueamoia)<br>[security.txt](https://www.aequivalent.ch/.well-known/security.txt)|-|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[Agenticsis](https://agenticsis.ch)|[Policy](https://agenticsis.ch/security-policy/)<br>[security.txt](https://agenticsis.ch/.well-known/security.txt)|-|The AI consultancy in Zurich takes reports at info@agenticsis.ch with Security in the subject.<br>[Agenticsis website](https://agenticsis.ch)|
 |[AIAgens](https://aiagens.ch)|[Policy](https://aiagens.ch/vulnerability-disclosure)<br>[security.txt](https://aiagens.ch/.well-known/security.txt)|-|Exatoshi AG runs the service and takes reports in Italian, English, German or French. Reports go to security@aiagens.ch.|
+|[AISA](https://www.aisa.com)|[Policy](https://www.aisa.com/vulnerability-handling-policy/)|-|The Swiss maker of tube packaging machines takes product reports at otcybersecurity@aisa.com.|
 |[Aivie](https://aivie.ch)|[Policy](https://aivie.ch/en/security/)<br>[security.txt](https://aivie.ch/.well-known/security.txt)|-|The marketing software company may pay voluntary rewards at its own discretion. It says this is not a bug bounty with guaranteed payouts.|
 |[Alohi](https://www.alohi.com)|[HackerOne](https://hackerone.com/alohi)|-|Maker of Fax.Plus and Sign.Plus.|
 |[Alters- und Pflegeheime Binningen](https://aph-binningen.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/d4996d43-20c3-4ad8-8702-14c62e507cb5)<br>[security.txt](https://www.aph-binningen.ch/.well-known/security.txt)|-|Launched Oct 2026|
@@ -175,6 +176,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Schmid Elektronik](https://schmid-elektronik.ch)|[Policy](https://schmid-elektronik.ch/vulnerability-disclosure-policy-en/)<br>[security.txt](https://schmid-elektronik.ch/.well-known/security.txt)|-|The electronics company in Münchwilen takes product reports by form.|
 |[Schmidiger](https://www.schmidiger.ch)|[Policy](https://www.schmidiger.ch/unternehmen/schwachstellen-meldung)|-|Schmidiger GmbH makes radio systems. The policy covers its hardware, software and services.|
 |[Schwyzer Kantonalbank](https://www.szkb.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/8e0b15d5-9916-497d-ae1f-639e78a772fd)<br>[security.txt](https://www.szkb.ch/.well-known/security.txt)|-|Also covers the cantonal pension fund of Schwyz.<br>Launched Apr 2024|
+|[SEALSQ](https://www.sealsq.com)|[Policy](https://www.sealsq.com/product-security-response-team)|-|The Swiss chip company, part of WISeKey, takes reports at psirt@sealsq.com.|
 |[seantis](https://www.seantis.ch)|[Policy](https://www.seantis.ch/security/)<br>[security.txt](https://www.seantis.ch/.well-known/security.txt)|-|The Lucerne software company acknowledges reporters in public if they wish. Reports go to security@seantis.ch.|
 |[Sensirion](https://sensirion.com)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/1783d3b1-7d98-4971-8dd0-0754c08b053a)|-|Launched Sep 2026|
 |[SignalFisher](https://signalfisher.com)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/de64822a-60a2-45be-96ba-cd24a48bca24)<br>[security.txt](https://signalfisher.com/.well-known/security.txt)|-|Formerly Bug Bounty Switzerland.<br>Launched Jan 2023|
