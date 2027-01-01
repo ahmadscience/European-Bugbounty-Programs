@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Germany: 44 bug bounties, 403 disclosure policies and 610 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Germany: 44 bug bounties, 406 disclosure policies and 610 security contacts, each with a link to its source.
 
-**1063 named entries** · 1057 active · 3 uncertain · 3 paused
+**1066 named entries** · 1060 active · 3 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (40) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (405) · [Contact only](#contact-only) (611) · [Hall of Fame](#hall-of-fame) (36)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (40) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (408) · [Contact only](#contact-only) (611) · [Hall of Fame](#hall-of-fame) (36)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -124,6 +124,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Blackfort Technology](https://blackfort-tec.de)|[Policy](https://blackfort-tec.de/schwachstelle-melden)<br>[security.txt](https://blackfort-tec.de/.well-known/security.txt)|-|The German information security company takes reports at security@blackfort-tec.de.|
 |[bonify](https://www.bonify.de)|[Policy](https://www.bonify.de/responsible-disclosure)<br>[security.txt](https://www.bonify.de/security.txt)|-|The German credit score app of Forteil takes reports through its website.|
 |[Bosch](https://www.bosch.com)|[Policy](https://psirt.bosch.com/bosch-responsible-disclosure-policy/)<br>[security.txt](https://www.bosch.com/.well-known/security.txt)|-|-|
+|[Bosch](https://www.bosch.com) - [BSH Home Appliances](https://www.bosch-home.fr)|[Policy](https://www.bosch-home.fr/juridique/mentions-legales/signaler-faille-securite)|-|The home appliance unit of Bosch takes product reports through its own page.|
 |[BRUNNER](https://www.brunner.de)|[Policy](https://www.brunner.de/cra-security/)<br>[security.txt](https://www.brunner.de/security.txt)|-|The German maker of stoves and heating systems takes reports at crasecurity@brunner.de.|
 |[Bundesamt für Sicherheit in der Informationstechnik](https://www.bsi.bund.de)|[Policy](https://www.bsi.bund.de/DE/IT-Sicherheitsvorfall/IT-Schwachstellen/it-schwachstellen_node.html)<br>[security.txt](https://www.bsi.bund.de/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The German federal cyber security agency takes reports at vulnerability@bsi.bund.de. Its policy also covers the systems of the federal administration.|
 |[Bundesdruckerei](https://www.bundesdruckerei.de/de)|[Policy](https://www.bundesdruckerei.de/en/vulnerability-policy)<br>[security.txt](https://www.bundesdruckerei.de/.well-known/security.txt)|-|The German federal printing and identity company takes reports at security@bdr.de.|
@@ -158,6 +159,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[DENIC](https://www.denic.de)|[Policy](https://www.denic.de/reporting-a-vulnerability/)<br>[security.txt](https://www.denic.de/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The registry publishes a reporting policy and a Hall of Fame for researchers.|
 |[Deutsche Bank](https://www.db.com)|[Policy](https://www.db.com/security-disclosure)<br>[security.txt](https://www.db.com/.well-known/security.txt)|-|The bank's responsible disclosure process accepts reports; no reward is listed.|
 |[Deutscher Fußball-Bund](https://www.dfb.de)|[Policy](https://www.dfb.de/richtlinie-koordinierte-schwachstellenoffenlegung)<br>[security.txt](https://www.dfb.de/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The German football association takes reports at security@dfb.de.|
+|[devolo](https://www.devolo.de)|[Policy](https://www.devolo.fr/fr/cyber-sicherheit-168)|-|The German maker of powerline and Wi-Fi adapters takes reports at product-security@devolo.de.|
 |[DHL Group](https://www.dhl.com)|[Intigriti](https://www.intigriti.com/programs/dhlgroup/dhlvdp/detail)|-|The Intigriti VDP lists DHL Group domains such as dhl.com, deutschepost.de and dpdhl.com with no bounties.|
 |[DIAL](https://www.dial.de/de-DE/)|[Policy](https://security.dial.de/de/cvd-policy.html)<br>[security.txt](https://security.dial.de/.well-known/security.txt)|-|The German lighting design software company, maker of DIALux takes reports at psirt@dial.de.|
 |[diconium](https://diconium.com)|[Policy](https://diconium.com/en/more/vulnerability-disclosure-rules)<br>[security.txt](https://diconium.com/hubfs/.well-known/security.txt)|-|The disclosure rules cover the IT systems and digital services of the Stuttgart consultancy. Reports go to security@diconium.com.<br>[diconium imprint](https://diconium.com/en/more/imprint)|
@@ -412,6 +414,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Stadtwerke Düsseldorf](https://www.swd-ag.de)|[Policy](https://www.swd-ag.de/media/swd-policy_de-en.pdf)<br>[security.txt](https://www.swd-ag.de/.well-known/security.txt)|-|The utility company of Düsseldorf takes reports at security@swd-ag.de.|
 |[Stadtwerke Hemau](https://www.stadtwerke-hemau.de/home)|[Policy](https://stadtwerke-hemau.de/sicherheitsluecke-melden)<br>[security.txt](https://stadtwerke-hemau.de/.well-known/security.txt)|-|The utility company of Hemau takes reports at security@stadtwerke-hemau.de.|
 |[Startup Business Cockpit](https://startup-business-cockpit.de)|[Policy](https://startup-business-cockpit.de/security)<br>[security.txt](https://startup-business-cockpit.de/.well-known/security.txt)|-|The German startup software of OPC On Promise Cloud takes reports at security@cs.startup-business-cockpit.de.|
+|[Stiebel Eltron](https://www.stiebel-eltron.com)|[Policy](https://www.stiebel-eltron.com/en/home/company/Compliance/cybersecurity.html)<br>[security.txt](https://www.stiebel-eltron.com/.well-known/security.txt)|-|The German maker of heat pumps and water heaters takes reports at security@stiebel-eltron.com.|
 |[STIHL](https://www.stihl.com)|[YesWeHack](https://vdp.stihl.com/p/Policy)<br>[security.txt](https://www.stihl.com/.well-known/security.txt)|-|The VDP portal is hosted by YesWeHack and the contact file gives security@stihl.com.|
 |[Strama-MPS](https://www.strama-mps.de)|[Policy](https://www.strama-mps.de/en/security)<br>[security.txt](https://www.strama-mps.de/.well-known/security.txt)|-|The German maker of assembly and test machines takes reports at security@strama-mps.de.|
 |[STRATO](https://www.strato.de)|[Policy](https://www.strato.de/it-security)<br>[security.txt](https://strato.de/.well-known/security.txt)|-|Reports go to security@strato.de. The web host is based in Berlin.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/391200NI7XX02EZ49K32)|

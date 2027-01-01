@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Russia: 128 bug bounties, 12 disclosure policies and 42 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Russia: 130 bug bounties, 13 disclosure policies and 43 security contacts, each with a link to its source.
 
-**182 named entries** · 182 active · 0 uncertain · 0 paused
+**187 named entries** · 186 active · 0 uncertain · 1 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (128) · [Disclosure policies](#disclosure-policies) (12) · [Contact only](#contact-only) (42) · [Hall of Fame](#hall-of-fame) (2)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (131) · [Disclosure policies](#disclosure-policies) (13) · [Contact only](#contact-only) (43) · [Hall of Fame](#hall-of-fame) (2)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -14,7 +14,7 @@ Read the organization's current terms before testing. Neither this list nor a `s
 
 ## Public bug bounties
 
-Active programs with cash rewards · **126**
+Active programs with cash rewards · **128**
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
@@ -22,6 +22,7 @@ Active programs with cash rewards · **126**
 |[Astra Group](https://bugbounty.bi.zone/companies/ald-pro/main) - ALD Pro|[BI.ZONE Bug Bounty](https://bugbounty.bi.zone/companies/ald-pro/main)|<span title="Money">💰</span>|The directory service software of the Russian Linux company. The program pays up to RUB 100,000. The link goes to the program page because the operator's own site could not be opened from abroad.|
 |[Astra Group](https://bugbounty.bi.zone/companies/bill-manager/main) - [BILLmanager](https://www.ispsystem.com)|[BI.ZONE Bug Bounty](https://bugbounty.bi.zone/companies/bill-manager/main)|<span title="Money">💰</span>|The hosting billing software by ISPsystem. The program pays up to RUB 100,000. The link goes to the program page because the operator's own site could not be opened from abroad.|
 |[Astra Group](https://bugbounty.bi.zone/companies/dci-manager/main) - [DCImanager](https://www.ispsystem.com)|[BI.ZONE Bug Bounty](https://bugbounty.bi.zone/companies/dci-manager/main)|<span title="Money">💰</span>|The data centre management software by ISPsystem. The program pays up to RUB 100,000. The link goes to the program page because the operator's own site could not be opened from abroad.|
+|[Astra Group](https://www.ispsystem.ru) - [ISPsystem](https://www.ispsystem.ru)|[Policy](https://www.ispsystem.ru/bug-bounty)|<span title="Money">💰</span>|The server management software company runs its own program and states amounts from RUB 15,000. VMmanager also has a program on BI.ZONE.|
 |[Astra Group](https://bugbounty.bi.zone/companies/ispsystem/main) - [VMmanager](https://www.ispsystem.com)|[BI.ZONE Bug Bounty](https://bugbounty.bi.zone/companies/ispsystem/main)|<span title="Money">💰</span>|The virtualization software by ISPsystem. The program pays up to RUB 100,000. The link goes to the program page because the operator's own site could not be opened from abroad.|
 |[ATI.SU](https://ati.su)|[Standoff 365](https://bugbounty.standoff365.com/en-US/programs/ati_su)|<span title="Money">💰</span>|The public programme pays up to RUB 250,000. The company details place OOO ATI.SU in Saint Petersburg.<br>[ATI.SU company details](https://ati.su/policies/requisites)|
 |[Avito](https://www.avito.ru)|[BI.ZONE Bug Bounty](https://bugbounty.bi.zone/companies/avito/main)|<span title="Money">💰</span>|The public BI.ZONE programme pays up to RUB 1,000,000. The legal contacts place OOO KEH Ecommerce in Moscow.<br>[Avito legal contacts](https://www.avito.ru/legal/contacts)|
@@ -38,6 +39,7 @@ Active programs with cash rewards · **126**
 |[Craftum](https://craftum.com) - [MyReviews](https://myreviews.ru)|[Standoff 365](https://bugbounty.standoff365.com/en-US/programs/MyReviews)|<span title="Money">💰</span>|The Russian review management service. The program pays up to RUB 50,000.|
 |[Credit Bank of Moscow](https://bugbounty.bi.zone/companies/mkb/main)|[BI.ZONE Bug Bounty](https://bugbounty.bi.zone/companies/mkb/main)|<span title="Money">💰</span>|The Russian bank. The program pays up to RUB 250,000. The link goes to the program page because the operator's own site could not be opened from abroad.|
 |[eSimka](https://esimka.ru)|[Policy](https://esimka.ru/bug-bounty)<br>[security.txt](https://esimka.ru/.well-known/security.txt)|<span title="Money">💰</span>|The Russian travel eSIM shop takes reports at sup@esimka.ru. The program pays RUB 3,500 to 300,000.|
+|[FirstByte](https://firstbyte.ru)|[Policy](https://firstbyte.ru/bug-bounty/)<br>[security.txt](https://firstbyte.ru/.well-known/security.txt)|<span title="Money">💰</span>|The Russian hosting company pays USD 100 to 1,500.|
 |[hh.ru](https://hh.ru)|[Standoff 365](https://bugbounty.standoff365.com/en-US/programs/hh)|<span title="Money">💰</span>|The public programme pays up to RUB 500,000. The terms place OOO HeadHunter in Moscow.<br>[hh.ru terms and operator](https://hh.ru/terms)|
 |[hh.ru](https://hh.ru) - [Setka](https://setka.ru)|[Standoff 365](https://bugbounty.standoff365.com/en-US/programs/hh_setka)|<span title="Money">💰</span>|The professional network of hh.ru. The program pays up to RUB 500,000.|
 |[Innostage](https://innostage-group.ru)|[Standoff 365](https://bugbounty.standoff365.com/en-US/programs/innostage)|<span title="Money">💰</span>|The platform lists a public monetary programme. The company details place OOO Innostage in Kazan.<br>[Innostage company details](https://innostage-group.ru/company/requisites)|
@@ -146,6 +148,7 @@ Active programs with cash rewards · **126**
 |[Wildberries](https://www.wildberries.ru) - NTE|[Standoff 365](https://bugbounty.standoff365.com/en-US/programs/wildberries_ns)|<span title="Money">💰</span>|Pays only for non-tolerable events, the most serious attack outcomes. The program pays up to RUB 1,000,000.|
 |[Yandex](https://yandex.com)|[Policy](https://yandex.com/bugbounty/)|<span title="Money">💰</span>|-|
 |[YooMoney](https://yoomoney.ru)|[Standoff 365](https://bugbounty.standoff365.com/en-US/programs/yoomoney)|<span title="Money">💰</span>|The public programme pays up to RUB 400,000. The legal details page identifies OOO NKO YooMoney at Sadovnicheskaya 82 in Moscow.<br>[YooMoney legal details](https://yoomoney.ru/document/rekviziti-ooo-nko-yoomoney?lang=ru)|
+|[ispmanager](https://www.ispmanager.ru) <span title="Paused">⏸️</span>|[Policy](https://www.ispmanager.ru/bug-bounty)|Unspecified|The Russian hosting control panel takes no new reports until 1 March.|
 
 ## Disclosure policies
 
@@ -155,6 +158,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |---|---|---|---|
 |[ABCP](https://www.abcp.ru)|[Policy](https://www.abcp.ru/.well-known/security-policy.html)<br>[security.txt](https://www.abcp.ru/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The Russian platform for auto parts shops takes reports at infosec@abcp.online. Many shops that run on it show the same contact.|
 |[D-Extra](https://d-extra.ru)|[Policy](https://d-extra.ru/security/)<br>[security.txt](https://d-extra.ru/.well-known/security.txt)|-|The clinic software company from Novosibirsk takes reports at post@d-extra.ru.|
+|[Decker](https://deckerapp.ru)|[Policy](https://deckerapp.ru/security/)|-|The Russian app builder takes reports at support@deckerapp.ru.|
 |[Domodedovo Airport](https://dme.ru)|[Policy](https://dme.ru/security/disclosure-policy/)<br>[security.txt](https://dme.ru/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The policy gives security@dme.ru and optional public recognition by agreement. The group page places OOO Domodedovo International Airport in Moscow Oblast.<br>[Domodedovo group information](https://business.dme.ru/company/group/daf)|
 |[Immortal Regiment](https://polkrf.ru) - Moy Polk|[BugBounty.ru](https://bugbounty.ru/app/programs/moi-polk)|-|The Russian site of the memorial movement. The program does not pay rewards.|
 |[Intelbit](https://intelbit.ru)|[Policy](https://intelbit.ru/company/trust/)<br>[security.txt](https://intelbit.ru/.well-known/security.txt)|-|The Russian software development company takes reports at security@intelbit.ru.|
@@ -176,6 +180,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Admitad](https://www.admitad.ru)|[security.txt](https://admitad.ru/.well-known/security.txt)|The Russian affiliate marketing platform gives infosecurity@admitad.ru.<br>[Admitad website](https://www.admitad.ru/)|
 |[AGIMA](https://www.agima.ru)|[security.txt](https://www.agima.ru/.well-known/security.txt)|The Russian digital agency gives security@agima.ru.<br>[AGIMA website](https://www.agima.ru)|
 |[Arcsinus](https://arcsinus.ru)|[security.txt](https://arcsinus.ru/.well-known/security.txt)|The Russian IT development company gives security@arcsinus.ru.<br>[Arcsinus website](https://arcsinus.ru)|
+|[Aviakor](https://aviacor.ru)|[security.txt](https://aviacor.ru/.well-known/security.txt)|The aircraft plant in Samara gives the mailbox of its information security department, oib@aviacor.ru.<br>[Aviakor website](https://aviacor.ru)|
 |[Baltika](https://baltika.ru)|[security.txt](https://www.baltika.ru/.well-known/security.txt)|The Russian brewery gives itsecurity@baltika.com.|
 |[Beeline](https://www.beeline.ru)|[security.txt](https://beeline.ru/.well-known/security.txt)|The Russian mobile operator gives securitytxt@beeline.ru.<br>[Beeline website](https://moskva.beeline.ru/customers/products/)|
 |[Blago](https://gcblago.ru)|[security.txt](https://gcblago.ru/.well-known/security.txt)|The Russian vegetable oil producer gives it_security@gcblago.ru.<br>[Blago website](https://gcblago.ru)|

@@ -31,7 +31,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**6132 named entries** in 55 countries · 5961 active · 534 bug bounties · 2611 disclosure policies · 2816 contact only · Last updated 2027-01-01
+**6145 named entries** in 55 countries · 5973 active · 536 bug bounties · 2620 disclosure policies · 2817 contact only · Last updated 2027-01-01
 
 ## Countries
 
@@ -45,7 +45,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇦🇹 [Austria](countries/at.md) | 7 | 53 | 55 | 115 |
 | 🇦🇿 [Azerbaijan](countries/az.md) | 2 | 3 | 21 | 26 |
 | 🇧🇾 [Belarus](countries/by.md) | - | 3 | 36 | 39 |
-| 🇧🇪 [Belgium](countries/be.md) | 32 | 89 | 37 | 158 |
+| 🇧🇪 [Belgium](countries/be.md) | 32 | 90 | 37 | 159 |
 | 🇧🇦 [Bosnia and Herzegovina](countries/ba.md) | - | 3 | 17 | 20 |
 | 🇧🇬 [Bulgaria](countries/bg.md) | 5 | 15 | 9 | 29 |
 | 🇭🇷 [Croatia](countries/hr.md) | 1 | 11 | 23 | 35 |
@@ -55,9 +55,9 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇪🇪 [Estonia](countries/ee.md) | 8 | 27 | 52 | 87 |
 | 🇫🇴 [Faroe Islands](countries/fo.md) | - | 1 | 23 | 24 |
 | 🇫🇮 [Finland](countries/fi.md) | 10 | 58 | 78 | 146 |
-| 🇫🇷 [France](countries/fr.md) | 32 | 199 | 192 | 423 |
+| 🇫🇷 [France](countries/fr.md) | 32 | 203 | 192 | 427 |
 | 🇬🇪 [Georgia](countries/ge.md) | - | 9 | 6 | 15 |
-| 🇩🇪 [Germany](countries/de.md) | 44 | 403 | 610 | 1057 |
+| 🇩🇪 [Germany](countries/de.md) | 44 | 406 | 610 | 1060 |
 | 🇬🇮 [Gibraltar](countries/gi.md) | - | 4 | 9 | 13 |
 | 🇬🇷 [Greece](countries/gr.md) | 1 | 12 | 11 | 24 |
 | 🇬🇬 [Guernsey](countries/gg.md) | - | 5 | 2 | 7 |
@@ -83,7 +83,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇵🇱 [Poland](countries/pl.md) | 16 | 33 | 74 | 123 |
 | 🇵🇹 [Portugal](countries/pt.md) | 1 | 16 | 35 | 52 |
 | 🇷🇴 [Romania](countries/ro.md) | 3 | 46 | 61 | 110 |
-| 🇷🇺 [Russia](countries/ru.md) | 128 | 12 | 42 | 182 |
+| 🇷🇺 [Russia](countries/ru.md) | 130 | 13 | 43 | 186 |
 | 🇸🇲 [San Marino](countries/sm.md) | 1 | - | 5 | 6 |
 | 🇷🇸 [Serbia](countries/rs.md) | - | 9 | 5 | 14 |
 | 🇸🇰 [Slovakia](countries/sk.md) | 4 | 31 | 28 | 63 |
@@ -97,11 +97,11 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇻🇦 Vatican City | - | - | - | - |
 | 🇪🇺 [European Union institutions](countries/eu.md) | - | 4 | - | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 4 | 14 |
-| **Total** | **534** | **2611** | **2816** | **5961** |
+| **Total** | **536** | **2620** | **2817** | **5973** |
 
 ## Public bug bounties with cash rewards
 
-477 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
+479 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -140,6 +140,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Astra Group](https://bugbounty.bi.zone/companies/ald-pro/main) - ALD Pro|🇷🇺 [Russia](countries/ru.md)|[BI.ZONE Bug Bounty](https://bugbounty.bi.zone/companies/ald-pro/main)|<span title="Money">💰</span>|The directory service software of the Russian Linux company. The program pays up to RUB 100,000. The link goes to the program page because the operator's own site could not be opened from abroad.|
 |[Astra Group](https://bugbounty.bi.zone/companies/bill-manager/main) - [BILLmanager](https://www.ispsystem.com)|🇷🇺 [Russia](countries/ru.md)|[BI.ZONE Bug Bounty](https://bugbounty.bi.zone/companies/bill-manager/main)|<span title="Money">💰</span>|The hosting billing software by ISPsystem. The program pays up to RUB 100,000. The link goes to the program page because the operator's own site could not be opened from abroad.|
 |[Astra Group](https://bugbounty.bi.zone/companies/dci-manager/main) - [DCImanager](https://www.ispsystem.com)|🇷🇺 [Russia](countries/ru.md)|[BI.ZONE Bug Bounty](https://bugbounty.bi.zone/companies/dci-manager/main)|<span title="Money">💰</span>|The data centre management software by ISPsystem. The program pays up to RUB 100,000. The link goes to the program page because the operator's own site could not be opened from abroad.|
+|[Astra Group](https://www.ispsystem.ru) - [ISPsystem](https://www.ispsystem.ru)|🇷🇺 [Russia](countries/ru.md)|[Policy](https://www.ispsystem.ru/bug-bounty)|<span title="Money">💰</span>|The server management software company runs its own program and states amounts from RUB 15,000. VMmanager also has a program on BI.ZONE.|
 |[Astra Group](https://bugbounty.bi.zone/companies/ispsystem/main) - [VMmanager](https://www.ispsystem.com)|🇷🇺 [Russia](countries/ru.md)|[BI.ZONE Bug Bounty](https://bugbounty.bi.zone/companies/ispsystem/main)|<span title="Money">💰</span>|The virtualization software by ISPsystem. The program pays up to RUB 100,000. The link goes to the program page because the operator's own site could not be opened from abroad.|
 |[ATG](https://www.atg.se)|🇸🇪 [Sweden](countries/se.md)|[YesWeHack](https://yeswehack.com/programs/atg-public-bug-bounty-program)<br>[security.txt](https://www.atg.se/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|KYC verification on YesWeHack is required.|
 |[ATI.SU](https://ati.su)|🇷🇺 [Russia](countries/ru.md)|[Standoff 365](https://bugbounty.standoff365.com/en-US/programs/ati_su)|<span title="Money">💰</span>|The public programme pays up to RUB 250,000. The company details place OOO ATI.SU in Saint Petersburg.<br>[ATI.SU company details](https://ati.su/policies/requisites)|
@@ -266,6 +267,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[fidentity](https://fidentity.ch)|🇨🇭 [Switzerland](countries/ch.md)|[Policy](https://app.gobugfree.com/public/engagements/fidentity-org/fidentity)<br>[security.txt](https://www.fidentity.ch/.well-known/security.txt)|<span title="Money">💰</span>|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[finanzen.net](https://www.finanzen.net)|🇩🇪 [Germany](countries/de.md)|[Policy](https://www.finanzen.net/.well-known/bugbounty.txt)<br>[security.txt](https://www.finanzen.net/.well-known/security.txt)|<span title="Money">💰</span>|The finance portal pays EUR 25 to 1,200, at its own discretion. The scope includes finanzen.net, finanzen.at and the mobile app.<br>[finanzen.net imprint](https://www.finanzen.net/impressum)|
 |[FindOut InfoVis](https://dependency-map.com)|🇸🇪 [Sweden](countries/se.md)|[Bugcrowd](https://bugcrowd.com/engagements/FindOut-infovis)|<span title="Money">💰</span>|Atlassian Marketplace apps such as Dependency Map for Jira.|
+|[FirstByte](https://firstbyte.ru)|🇷🇺 [Russia](countries/ru.md)|[Policy](https://firstbyte.ru/bug-bounty/)<br>[security.txt](https://firstbyte.ru/.well-known/security.txt)|<span title="Money">💰</span>|The Russian hosting company pays USD 100 to 1,500.|
 |[Flenio](https://flenio.ch)|🇨🇭 [Switzerland](countries/ch.md)|[Policy](https://flenio.ch/fr/securite)<br>[security.txt](https://flenio.ch/.well-known/security.txt)|<span title="Money">💰</span>|The Zug company credits reporters on request and gives CHF 100 or a year of its Team plan. Reports go to security@flenio.ch.<br>[Flenio legal notice, CHE-219.727.921](https://flenio.ch/fr/mentions-legales)|
 |[Flipdish](https://www.flipdish.com)|🇮🇪 [Ireland](countries/ie.md)|[Policy](https://www.flipdish.com/security)<br>[security.txt](https://flipdish.com/.well-known/security.txt)|<span title="Money">💰</span>|The contact file gives security@flipdish.com and expires on 2027-09-07. The policy pays for reports that qualify and offers safe harbour. The restaurant ordering company is based in Dublin.<br>[Irish companies register](https://opendata.cro.ie/api/3/action/datastore_search?resource_id=3fef41bc-b8f4-4b10-8434-ce51c29b1bba&limit=1&filters=%7B%22company_num%22%3A555703%7D)|
 |[Flo Health](https://flo.health)|🇬🇧 [United Kingdom](countries/gb.md)|[Policy](https://flo.health/responsible-vulnerability-disclosure-program)<br>[security.txt](https://flo.health/.well-known/security.txt)|<span title="Money">💰</span>|Rewards are only paid through HackerOne. The contact file gives security@flo.health and expires on 2027-03-18. The app company's British arm is based in London.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/894500FQ02UEOUJCS475)|

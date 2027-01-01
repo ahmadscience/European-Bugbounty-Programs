@@ -11899,3 +11899,39 @@
   source: https://www.tii-group.com/fr/securite/politique-de-divulgation
   source_name: TII Group disclosure policy
   comment: The German maker of heavy transport vehicles, which owns Nicolas and Scheuerle, takes product reports at psirt@tii-group.com.
+
+- name: devolo
+  url: https://www.devolo.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.devolo.fr/fr/cyber-sicherheit-168
+  rewards: []
+  source: https://www.devolo.fr/fr/cyber-sicherheit-168
+  source_name: devolo security page
+  comment: The German maker of powerline and Wi-Fi adapters takes reports at product-security@devolo.de.
+
+- name: Stiebel Eltron
+  url: https://www.stiebel-eltron.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.stiebel-eltron.com/en/home/company/Compliance/cybersecurity.html
+  rewards: []
+  security_txt: https://www.stiebel-eltron.com/.well-known/security.txt
+  source: https://www.stiebel-eltron.com/en/home/company/Compliance/cybersecurity.html
+  source_name: Stiebel Eltron security page
+  comment: The German maker of heat pumps and water heaters takes reports at security@stiebel-eltron.com.
+
+- name: Bosch
+  url: https://www.bosch.com
+  unit: BSH Home Appliances
+  unit_url: https://www.bosch-home.fr
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.bosch-home.fr/juridique/mentions-legales/signaler-faille-securite
+  rewards: []
+  source: https://www.bosch-home.fr/juridique/mentions-legales/signaler-faille-securite
+  source_name: Bosch home appliances reporting page
+  comment: The home appliance unit of Bosch takes product reports through its own page.

@@ -1954,3 +1954,15 @@
   source: https://companyfrance.fr/fr/mentions-legales
   source_name: Company France legal notice
   comment: The French company data and invoicing service, run from Brussels, gives info+security@companyfrance.fr.
+
+- name: PVS
+  url: https://pvs.global
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://pvs.global/legality/coordinated-vulnerability-disclosure-policy
+  rewards: []
+  security_txt: https://pvs.global/.well-known/security.txt
+  source: https://pvs.global/legality/coordinated-vulnerability-disclosure-policy
+  source_name: PVS disclosure policy
+  comment: The Belgian audio equipment group behind AUDAC publishes a coordinated disclosure policy.

@@ -4729,3 +4729,47 @@
   source: https://www.ringly.fr/securite
   source_name: Ringly security page
   comment: The French AI consultancy takes reports at contact@ringly.fr.
+
+- name: Nitram
+  url: https://www.nitram.fr
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.nitram.fr/fr/fr/product-security
+  rewards: []
+  source: https://www.nitram.fr/fr/fr/product-security
+  source_name: Nitram product security page
+  comment: The French power supply company, part of CyberPower, takes product reports through its website.
+
+- name: Planzone
+  url: https://www.planzone.fr
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.planzone.fr/infos/securite
+  rewards: []
+  source: https://www.planzone.fr/infos/securite
+  source_name: Planzone security page
+  comment: The French project management software takes reports at support@planzone.com.
+
+- name: Mikura
+  url: https://mikura.fr
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://mikura.fr/securite
+  rewards: []
+  source: https://mikura.fr/securite
+  source_name: Mikura security page
+  comment: The French document management service takes reports at contact@mikura.fr and promises not to pursue reports made in good faith.
+
+- name: Shine
+  url: https://www.shine.fr
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://vdp.shine.co
+  rewards: []
+  source: https://vdp.shine.co
+  source_name: Shine disclosure policy
+  comment: The French business account provider takes reports through its form. It may pay a reward but does not promise one.

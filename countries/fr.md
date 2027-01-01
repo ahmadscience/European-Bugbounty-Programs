@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in France: 32 bug bounties, 199 disclosure policies and 192 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in France: 32 bug bounties, 203 disclosure policies and 192 security contacts, each with a link to its source.
 
-**434 named entries** · 423 active · 9 uncertain · 2 paused
+**438 named entries** · 427 active · 9 uncertain · 2 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (34) · [Private bug bounties](#private-bug-bounties) (5) · [Disclosure policies](#disclosure-policies) (201) · [Contact only](#contact-only) (194) · [Hall of Fame](#hall-of-fame) (26)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (34) · [Private bug bounties](#private-bug-bounties) (5) · [Disclosure policies](#disclosure-policies) (205) · [Contact only](#contact-only) (194) · [Hall of Fame](#hall-of-fame) (26)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -191,6 +191,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[MEDERI CONSULTING](https://mederi-consulting.fr)|[Policy](https://mederi-consulting.fr/security-policy.html)<br>[security.txt](https://mederi-consulting.fr/.well-known/security.txt)|-|The cyber security company from Creil takes reports at security@mederi-consulting.fr.|
 |[Medulla](https://medulla-tech.io)|[Policy](https://github.com/medulla-tech/.github/blob/main/SECURITY.md)<br>[security.txt](https://medulla-tech.io/.well-known/security.txt)|-|The French device management software takes reports at security@medulla-tech.io.<br>[Medulla website](https://medulla-tech.io)|
 |[Michelin](https://www.michelin.com)|[Policy](https://cert.michelin.com/vulnerability-disclosure-policy)|<span title="Hall of Fame">🏆</span>|Reports go to the Michelin CERT, which credits researchers on its hall of fame.<br>[Michelin CERT hall of fame](https://cert.michelin.com/hall-of-fame)|
+|[Mikura](https://mikura.fr)|[Policy](https://mikura.fr/securite)|-|The French document management service takes reports at contact@mikura.fr and promises not to pursue reports made in good faith.|
 |[Milvue](https://www.milvue.com)|[Policy](https://www.milvue.com/us/cvd/)<br>[security.txt](https://www.milvue.com/.well-known/security.txt)|-|The French radiology software company takes reports at support@milvue.com.|
 |[Mindlapse](https://www.mindlapse.ai)|[Policy](https://www.mindlapse.ai/security/)<br>[security.txt](https://www.mindlapse.ai/.well-known/security.txt)|-|The French cyber risk software company takes reports at security@mindlapse.ai.|
 |[Miraca](https://miraca.fr)|[Policy](https://docs.miraca.fr/signaler-une-vulnerabilite/)<br>[security.txt](https://miraca.fr/.well-known/security.txt)|-|The French AI assistant for teams takes reports at security@miraca.fr.|
@@ -199,6 +200,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Myreklam](https://www.myreklam.fr)|[Policy](https://www.myreklam.fr/securite)|-|The French deals and referral community takes reports through its contact form.|
 |[Naïo Technologies](https://www.naio-technologies.com)|[Policy](https://www.naio-technologies.com/en/cvd)<br>[security.txt](https://naio-technologies.com/.well-known/security.txt)|-|The French farm robot maker takes reports at cyber@naio-technologies.com.|
 |[Nameshield](https://www.nameshield.com)|[Policy](https://www.nameshield.com/policy.html)<br>[security.txt](https://nameshield.com/.well-known/security.txt)|-|The French domain name registrar takes reports at cert@nameshield.net.|
+|[Nitram](https://www.nitram.fr)|[Policy](https://www.nitram.fr/fr/fr/product-security)|-|The French power supply company, part of CyberPower, takes product reports through its website.|
 |[Nown](https://nown.co)|[Policy](https://nown.co/security)<br>[security.txt](https://nown.co/.well-known/security.txt)|-|The French guest data company for hotels takes reports at security@nown.co.|
 |[Okantis](https://okantis.fr)|[Policy](https://www.okantis.fr/signaler-une-vulnerabilite)<br>[security.txt](https://okantis.fr/security.txt)|-|The public group in Limoges that runs IT for French health bodies takes reports at rssi@okantis.fr.|
 |[Orange](https://www.orange.com) - [Orange Cyberdefense](https://www.orangecyberdefense.com)|[Policy](https://www.orangecyberdefense.com/de/vulnerability-disclosure-policy)|-|No rewards. Reports go to vulnerability@orangecyberdefense.com. The security company is based in Paris La Défense.<br>[Orange Cyberdefense legal notice](https://www.orangecyberdefense.com/global/legal-notice)|
@@ -207,6 +209,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[own2pwn](https://own2pwn.fr)|[Policy](https://own2pwn.fr/legal/divulgation-vulnerabilites)<br>[security.txt](https://own2pwn.fr/.well-known/security.txt)|-|The French security testing company takes reports at security@own2pwn.fr.|
 |[Paylead](https://paylead.fr)|[Policy](https://docs.paylead.fr/program/user-journey/security)|-|The French cashback company takes reports at vulnerabilities@paylead.fr.|
 |[Pellenc ST](https://www.pellencst.com)|[Policy](https://www.pellencst.com/security/vulnerability-disclosure-policy)<br>[security.txt](https://pellencst.com/.well-known/security.txt)|-|The French maker of waste sorting machines takes reports at security@pellencst.com.|
+|[Planzone](https://www.planzone.fr)|[Policy](https://www.planzone.fr/infos/securite)|-|The French project management software takes reports at support@planzone.com.|
 |[Plateforme de l'inclusion](https://inclusion.gouv.fr)|[Policy](https://inclusion.gouv.fr/.well-known/security-policy.txt)<br>[security.txt](https://inclusion.gouv.fr/.well-known/security.txt)|-|The French government platform for job inclusion services takes reports at security@inclusion.gouv.fr.|
 |[Pluxee](https://www.pluxeegroup.com)|[YesWeHack](https://pluxee.vulnerability-disclosure.com)|-|-|
 |[Poclain](https://poclain.com)|[Policy](https://poclain.com/fr/poclain-psirt)|-|The French maker of hydraulic motors takes reports at product.security@poclain.com.|
@@ -226,6 +229,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Schneider Electric](https://www.se.com)|[Policy](https://www.se.com/ww/en/work/support/cybersecurity/vulnerability-policy/)|-|Product reports go to cpcert@se.com. The energy technology group is based near Paris.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/969500A1YF1XUYYXS284)|
 |[SealTrust](https://sealtrust.io)|[Policy](https://sealtrust.io/en/security)<br>[security.txt](https://sealtrust.io/.well-known/security.txt)|-|The French digital product passport company takes reports at contact@sealtrust.io.|
 |[Sephora](https://www.sephora.fr)|[Policy](https://vdp.sephora.fr)<br>[security.txt](https://www.sephora.fr/.well-known/security.txt)|-|The French beauty retailer takes reports through a disclosure page run with YesWeHack.|
+|[Shine](https://www.shine.fr)|[Policy](https://vdp.shine.co)|-|The French business account provider takes reports through its form. It may pay a reward but does not promise one.|
 |[Silaps](https://silaps.fr)|[Policy](https://silaps.fr/securite)<br>[security.txt](https://silaps.fr/.well-known/security.txt)|-|The French emotional support app by EVAMIA SAS takes reports at contact@silaps.fr.|
 |[Skaleet](https://skaleet.com)|[Policy](https://skaleet.com/politique-de-divulgation-coordonnee-vulnerabilites)|-|The French core banking software company, formerly TagPay, takes reports at security@skaleet.com.|
 |[Société Générale](https://www.societegenerale.com)|[YesWeHack](https://vdp.societegenerale.com)<br>[security.txt](https://www.societegenerale.com/.well-known/security.txt)|-|-|

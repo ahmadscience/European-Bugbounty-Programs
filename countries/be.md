@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Belgium: 32 bug bounties, 89 disclosure policies and 37 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Belgium: 32 bug bounties, 90 disclosure policies and 37 security contacts, each with a link to its source.
 
-**184 named entries** · 158 active · 9 uncertain · 17 paused
+**185 named entries** · 159 active · 9 uncertain · 17 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (40) · [Private bug bounties](#private-bug-bounties) (6) · [Disclosure policies](#disclosure-policies) (100) · [Contact only](#contact-only) (38) · [Hall of Fame](#hall-of-fame) (12)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (40) · [Private bug bounties](#private-bug-bounties) (6) · [Disclosure policies](#disclosure-policies) (101) · [Contact only](#contact-only) (38) · [Hall of Fame](#hall-of-fame) (12)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -149,6 +149,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Plopsa](https://www.plopsa.com)|[Policy](https://www.plopsa.com/en/responsible-disclosure-policy)<br>[security.txt](https://www.plopsa.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The theme park group offers a hall of fame listing and no other reward. Reports go through a web form.|
 |[Port of Antwerp-Bruges](https://www.portofantwerpbruges.com) - [NxtPort](https://www.nxtport.com)|[Intigriti](https://www.intigriti.com/programs/portofantwerp/nxtportvdp/detail)<br>[security.txt](https://portofantwerpbruges.com/.well-known/security.txt)|-|-|
 |[Pretera](https://www.pretera.com)|[Policy](https://www.pretera.com/vulnerability-disclosure/)|-|[Operator and registered address](https://www.pretera.com/terms-and-conditions/)|
+|[PVS](https://pvs.global)|[Policy](https://pvs.global/legality/coordinated-vulnerability-disclosure-policy)<br>[security.txt](https://pvs.global/.well-known/security.txt)|-|The Belgian audio equipment group behind AUDAC publishes a coordinated disclosure policy.|
 |[Qity](https://www.qity.be)|[Policy](https://www.qity.be/trust-vulnerabilities.html)<br>[security.txt](https://qity.be/.well-known/security.txt)|-|Good-faith reports bring no legal action. There is no bug bounty. Reports go to security@qity.be.|
 |[Recruit Holdings](https://recruit-holdings.com) - [RGF Staffing Belgium](https://www.startpeople.be)|[Intigriti](https://www.intigriti.com/programs/rgfstaffing/rgfbe-vdp/detail)|-|Belgian staffing subsidiary running its own VDP, covering Start People, Unique and other brands.|
 |[RIZIV-INAMI](https://www.riziv.fgov.be)|[Policy](https://www.inami.fgov.be/.well-known/responsible-disclosure/index.html)<br>[security.txt](https://riziv.fgov.be/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|National Institute for Health and Disability Insurance. The security.txt has no Expires field.|

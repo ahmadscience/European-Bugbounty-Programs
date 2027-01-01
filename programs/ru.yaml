@@ -2106,3 +2106,62 @@
   source: https://mindbox.ru/security/
   source_name: Mindbox security page
   comment: The Russian marketing platform takes reports at dpo@mindbox.ru.
+
+- name: FirstByte
+  url: https://firstbyte.ru
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://firstbyte.ru/bug-bounty/
+  rewards: [money]
+  security_txt: https://firstbyte.ru/.well-known/security.txt
+  source: https://firstbyte.ru/bug-bounty/
+  source_name: FirstByte bug bounty page
+  comment: The Russian hosting company pays USD 100 to 1,500.
+
+- name: Astra Group
+  url: https://www.ispsystem.ru
+  unit: ISPsystem
+  unit_url: https://www.ispsystem.ru
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.ispsystem.ru/bug-bounty
+  rewards: [money]
+  source: https://www.ispsystem.ru/bug-bounty
+  source_name: ISPsystem bug bounty page
+  comment: The server management software company runs its own program and states amounts from RUB 15,000. VMmanager also has a program on BI.ZONE.
+
+- name: ispmanager
+  url: https://www.ispmanager.ru
+  platform: none
+  visibility: public
+  type: bug-bounty
+  status: paused
+  program_url: https://www.ispmanager.ru/bug-bounty
+  rewards: []
+  source: https://www.ispmanager.ru/bug-bounty
+  source_name: ispmanager bug bounty page
+  comment: The Russian hosting control panel takes no new reports until 1 March.
+
+- name: Decker
+  url: https://deckerapp.ru
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://deckerapp.ru/security/
+  rewards: []
+  source: https://deckerapp.ru/security/
+  source_name: Decker security page
+  comment: The Russian app builder takes reports at support@deckerapp.ru.
+
+- name: Aviakor
+  url: https://aviacor.ru
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://aviacor.ru/.well-known/security.txt
+  source: https://aviacor.ru
+  source_name: Aviakor website
+  comment: The aircraft plant in Samara gives the mailbox of its information security department, oib@aviacor.ru.
