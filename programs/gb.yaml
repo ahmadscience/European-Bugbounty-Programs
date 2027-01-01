@@ -4720,3 +4720,14 @@
   source: https://www.ihg.com/.well-known/security.txt
   source_name: IHG contact file
   comment: The British hotel group gives responsibledisclosure@ihg.com. Its policy page blocks automated reading.
+
+- name: IG Group
+  url: https://www.ig.com
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://www.ig.com/uk/vdp
+  rewards: []
+  source: https://vdp.ig.com/p/Policy
+  source_name: IG disclosure portal
+  comment: The British trading company also covers tastytrade. Reports go through its portal at vdp.ig.com.

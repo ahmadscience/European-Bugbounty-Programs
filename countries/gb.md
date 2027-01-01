@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in the United Kingdom: 52 bug bounties, 233 disclosure policies and 145 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in the United Kingdom: 52 bug bounties, 234 disclosure policies and 145 security contacts, each with a link to its source.
 
-**438 named entries** · 430 active · 5 uncertain · 3 paused
+**439 named entries** · 431 active · 5 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (49) · [Private bug bounties](#private-bug-bounties) (6) · [Disclosure policies](#disclosure-policies) (238) · [Contact only](#contact-only) (145) · [Hall of Fame](#hall-of-fame) (30)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (49) · [Private bug bounties](#private-bug-bounties) (6) · [Disclosure policies](#disclosure-policies) (239) · [Contact only](#contact-only) (145) · [Hall of Fame](#hall-of-fame) (30)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -178,6 +178,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Hitachi Rail](https://www.hitachirail.com)|[Policy](https://www.hitachirail.com/media/re0d1h54/coordinated_vulnerability_disclosure_policy.pdf)<br>[security.txt](https://hitachirail.com/.well-known/security.txt)|-|The coordinated disclosure policy of the London-based rail company takes reports at cert@hitachirail.com. Its parent is Hitachi in Japan.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/213800LPXQQUVDXSN309)|
 |[Home Group](https://www.homegroup.org.uk)|[Policy](https://www.homegroup.org.uk/about-us/corporate/transparency/security-disclosure-policy)<br>[security.txt](https://homegroup.org.uk/.well-known/security.txt)|-|The UK housing association takes reports at securitydisclosure@homegroup.org.uk.|
 |[HoyCall](https://hoycall.co.uk)|[Policy](https://hoycall.co.uk/security)<br>[security.txt](https://hoycall.no/.well-known/security.txt)|-|The phone assistant company confirms reports within 5 working days. Reports go to security@hoycall.com.<br>[HoyCall privacy policy](https://hoycall.no/privacy)|
+|[IG Group](https://www.ig.com)|[YesWeHack](https://www.ig.com/uk/vdp)|-|The British trading company also covers tastytrade. Reports go through its portal at vdp.ig.com.<br>[IG disclosure portal](https://vdp.ig.com/p/Policy)|
 |[Imagination Technologies](https://www.imaginationtech.com)|[Policy](https://www.imaginationtech.com/product-security-policy/)|-|The chip designer takes reports at product.security@imgtec.com and has no product bug bounty.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/imaginationtech)|
 |[Immediate](https://www.immediate.co.uk)|[Policy](https://www.immediate.co.uk/security-disclosure-policy/)|-|The UK magazine publisher takes reports at digital-security@immediate.co.uk. It has no paid bug bounty.|
 |[Imperial War Museums](https://www.iwm.org.uk)|[Policy](https://www.iwm.org.uk/corporate/policies/vulnerability-reporting)<br>[security.txt](https://www.iwm.org.uk/.well-known/security.txt)|-|The UK museum group takes reports through its website. The contact file expired in February 2026.|

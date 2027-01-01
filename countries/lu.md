@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Luxembourg: 2 bug bounties, 13 disclosure policies and 6 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Luxembourg: 2 bug bounties, 14 disclosure policies and 6 security contacts, each with a link to its source.
 
-**21 named entries** · 21 active · 0 uncertain · 0 paused
+**22 named entries** · 22 active · 0 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (2) · [Disclosure policies](#disclosure-policies) (13) · [Contact only](#contact-only) (6) · [Hall of Fame](#hall-of-fame) (4)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (2) · [Disclosure policies](#disclosure-policies) (14) · [Contact only](#contact-only) (6) · [Hall of Fame](#hall-of-fame) (4)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -36,6 +36,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Eurofins](https://www.eurofins.com)|[Policy](https://www.eurofins.com/report-a-security-vulnerability/)<br>[security.txt](https://www.eurofins.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The laboratory group, based in Luxembourg, takes reports at csirt@eurofins.com.|
 |[Ferrero](https://www.ferrero.com)|[HackerOne](https://hackerone.com/ferrero)|<span title="Hall of Fame">🏆</span>|The public HackerOne VDP offers public thanks and no cash. The group Binding Corporate Rules place Ferrero International S.A. in Senningerberg, Luxembourg.<br>[Ferrero Binding Corporate Rules](https://www.ferrero.com/int/sites/ferrero_int/files/2026-09/ferrero-bcr-website-version.pdf)|
 |[GOVCERT.LU](https://govcert.lu)|[Policy](https://govcert.lu/report/)<br>[security.txt](https://govcert.lu/.well-known/security.txt)|-|[GOVCERT.LU responsible disclosure policy](https://govcert.lu/docs/POL226_Responsible_Disclosure_Policy_%28Public%29_4.0.pdf)|
+|[L'Occitane](https://group.loccitane.com)|[YesWeHack](https://vdp.loccitane.com/p/Welcome)|-|The cosmetics group has its registered head office in Luxembourg.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/549300TLZP9DZV3ROI47)|
 |[Luxembourg Institute of Science and Technology](https://www.list.lu)|[Policy](https://www.list.lu/vulnerability-and-disclosure)|-|The institute publishes its own vulnerability disclosure policy.|
 |[National Cybersecurity Competence Center](https://nc3.lu) - [MONARC](https://www.monarc.lu)|[Policy](https://www.monarc.lu/community/vulnerability-disclosure)|<span title="Hall of Fame">🏆</span>|The disclosure policy offers public credit for reports about MONARC.<br>[NC3 terms and conditions](https://nc3.lu/terms-and-conditions)|
 |[Proximus](https://www.proximus.be) - [Proximus Luxembourg](https://www.proximusnxt.lu)|[Policy](https://www.proximusnxt.lu/en/csirt)|-|The Luxembourg subsidiary publishes its own CSIRT reporting page alongside the group policy listed under Belgium.<br>[Proximus Luxembourg legal notice](https://www.proximusnxt.lu/en/legal)|

@@ -1179,3 +1179,63 @@ Three organizations are listed although their contact file has expired, because 
 - Calenso: the GObugfree policy page returns 404. Now `unknown`.
 - iLabs: the contact file returns 404 while the site answers. Now `unknown`.
 - Actief De Wolden and IT-Dock: the site certificates have expired. Both stay active until the January recheck.
+
+## Wikidata and home-page pass · France and Russia · 2027-01-01
+
+**Method.** The [pass of 2026-12-31](#host-inventory-pass--france-and-russia--2026-12-31) asked .fr, .ru and .рф domains only, so it could not see an organization that uses .com, .org or another ending. This pass starts from [Wikidata](https://www.wikidata.org): every item whose country or head office is in France or Russia and that has an official website. The query gave about 80,000 hosts for France and 24,000 for Russia.
+
+1. Each site outside .fr, .ru and .рф was asked for a contact file.
+2. The same was done for more .fr and .ru domains: first those on Wikidata, then the next ones by number of captured pages in the December Common Crawl index.
+3. The home page of each site outside .fr and .ru, and of the better-known .fr and .ru sites, was read for links that mention vulnerabilities, security reports or a bug bounty. Each linked page was opened and read before an entry was written.
+4. For the same sites, the address `vdp.DOMAIN` was looked up in DNS over HTTPS. YesWeHack hosts disclosure portals there, and each one points to zerodisclo.com. Names that also answer for a random label were ignored. Each portal was then opened and read.
+
+| Sites asked for a contact file | Asked | Contact files found | Refused (403) | TLS, connection or timeout failures |
+|---|---|---|---|---|
+| France, outside .fr | 24,398 | 588 | 1,524 | 4,086 |
+| Russia, outside .ru and .рф | 2,775 | 33 | 203 | 853 |
+| .fr, not asked before | 60,000 | 636 | 2,694 | 6,139 |
+| .ru, not asked before | 20,000 | 38 | 1,089 | 4,465 |
+
+About 118,000 home pages were asked: 78,961 answered, 6,373 refused (403) and most of the rest have no working site. 410 linked pages mentioned vulnerability reports. The DNS lookup covered 117,934 sites without an error, and 54 of them point to zerodisclo.com.
+
+**How complete is this?** The pass was tested on entries already in the directory. Of 34 listed French contact files on sites it asked again, it found 29. Of 36 listed policy pages on sites whose home page it read, it found only 12. Most of the missed companies do not link the policy from the home page, or build the page with JavaScript. So a missing home-page link does not show that a company has no policy.
+
+**What this shows.** Sites outside .fr named in Wikidata publish a contact file more than twice as often as the long tail of .fr domains. Home pages gave fewer hits but better ones: published policies of large organizations that have no contact file, such as Amundi, bioMérieux, Chronopost, Groupe SEB and Malakoff Humanis. The DNS lookup was the cheapest step and gave the best-known names: CMA CGM, Allianz France, Cegid, Compagnie des Alpes, Coopérative U, Eurostar, Gecina, Groupe Rocher, Groupe Roullier, IG Group, L'Occitane, La France Mutualiste, Lifen, Radiance Mutuelle and the city of Marseille.
+
+**Operators.** Each new entry rests on the site's legal notice, terms, privacy page or footer, or on the policy page itself. Wikidata served only to find sites, never as evidence for an entry.
+
+**Programs with published rewards**
+
+- Zama pays up to USD 250,000 through Immunefi.
+- FirstByte pays USD 100 to 1,500, Cloud4U pays USD 30 to 1,000, and ISPsystem states amounts from RUB 15,000, each on its own page. LeaderTask gives Premium subscriptions.
+- Kodik promises a reward, but its terms and form need an account. Leocare, PrestaShop and ispmanager have paused their programs. Shine and AssoConnect say that they may pay.
+
+**What was added.** 185 entries: France 146, Russia 12, Germany 9, the United Kingdom 6, Switzerland 4, the Netherlands 3, Luxembourg 2, Belgium 2 and Denmark 1.
+
+**Corrections.** Arturia, Criteo and Bel Group now point to their reporting page or hall of fame. Unibet France now points to its disclosure portal.
+
+**One policy, many sites.** Crédit Mutuel, CIC and their subsidiaries publish the same policy of Euro-Information on separate sites. Euro-Information is listed once, and only subsidiaries found as separate publishers before it have their own entry. CIC Épargne Retraite Entreprises and Crédit Mutuel Real Estate Lease were left out for that reason. Kering's policy also covers Boucheron, Saint Laurent and Balenciaga.
+
+**Rejected**
+
+- Supplier mailboxes on customer sites, such as net15, group DIS, Be API, Nuxos, Cargo Services, Havas Digital Factory, e-lixir, webqam, Digdeo, Webador, Synopsis, Medialight, FeelandClic, Wishibam, Archimed and lautre.net.
+- Operator outside Europe: Wix, Intel, HP, HCL, GE Vernova, Huawei, Perplexity, Binance, Crunchbase, Dow, Johnson & Johnson, Bruker, Qualcomm, Zimmer Biomet, DFS, Xerox, Honeywell, Baxter, Itron, Vercel, Webflow, Kayak, Tricentis, Hasbro and Amisgest.
+- Sole traders: Styly, TinyLink, Fichier PDF and Tolstoy Comments.
+- A general mailbox only and no policy found: many small agencies, shops and associations.
+
+**Leads left for later**
+
+- Head office or operator not confirmed: Kestra, Dataiku, LoliLand (own bug bounty at loliland.ru), TenderDozor, SERVER-PRICE, Gigoter, Kinorium and Tilda (bug bounty page, head office unclear).
+- Expired files with no readable policy: Infologic, Lutte ouvrière, Grolleau, Keyyo and Celine. Porsolt names only a web administration mailbox.
+- Policy on a page that needs more checking: Lyf (a PDF), Qanswer, Aircall (bug bounty, but its contact file has no contact line) and Saria.
+- Mailbox on another domain: Elephant Games and Kosmos Éducation.
+- A portal address exists but shows no policy: Skeepers, Solocal, Terrena (contact file expired), Smallable and Prévifrance. Bouygues Energies & Services now names the team of Equans, which is listed.
+- Huntflow has a link for vulnerability reports in its footer that needs a browser. Tatnet mentions a disclosure program but gives no address. Neuflize OBC asks to be contacted about flaws but names no route.
+
+**Recheck soon**
+
+- 2027-02-08: Métropole de Lyon.
+
+Listed although the contact file has expired, because the site still shows a reporting route: Expleo, intuitem and GEODIS. The comment of each says so.
+
+**Link check.** On 2027-01-01 every new address of this pass was opened: none returned 404, and the few that refused the checker (403) are large sites such as Eurotunnel, IHG, CMA CGM, Air Austral and JCB. Four contact files had first been written down under the wrong path and were corrected. Every contact file was also read again to confirm that it has a contact line.

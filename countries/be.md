@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Belgium: 32 bug bounties, 90 disclosure policies and 37 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Belgium: 32 bug bounties, 91 disclosure policies and 37 security contacts, each with a link to its source.
 
-**185 named entries** · 159 active · 9 uncertain · 17 paused
+**186 named entries** · 160 active · 9 uncertain · 17 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (40) · [Private bug bounties](#private-bug-bounties) (6) · [Disclosure policies](#disclosure-policies) (101) · [Contact only](#contact-only) (38) · [Hall of Fame](#hall-of-fame) (12)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (40) · [Private bug bounties](#private-bug-bounties) (6) · [Disclosure policies](#disclosure-policies) (102) · [Contact only](#contact-only) (38) · [Hall of Fame](#hall-of-fame) (12)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -116,6 +116,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Emmaüs](https://www.emmaus.be)|[Policy](https://www.emmaus.be/responsible-disclosure)|-|The care organization in Mechelen pays no rewards. Its member UPC Duffel publishes the same policy.|
 |[Encode Labs](https://encodelabs.be)|[Policy](https://encodelabs.be/security)<br>[security.txt](https://encodelabs.be/.well-known/security.txt)|-|The policy gives safe harbor and 90 days for coordinated disclosure. There is no paid bounty. Reports go to security@encodelabs.be.|
 |[EURid](https://eurid.eu)|[Policy](https://eurid.eu/en/eurid-responsible-disclosure-policy/)|-|Direct disclosure channel separate from EURid's Intigriti bounty.|
+|[Eurostar](https://www.eurostar.com)|[YesWeHack](https://vdp.eurostar.com/p/Policy)|-|The high-speed train operator has its head office in Brussels.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/213800ZAU9LG8CLO1B90)|
 |[EventPay](https://eventpay.be)|[Policy](https://eventpay.be/en/responsible-disclosure/)|<span title="Hall of Fame">🏆</span>|The event payment company in Merchtem runs no paid bug bounty but names reporters in its hall of fame.|
 |[Fixsus](https://fixsus.be)|[Policy](https://fixsus.be/en/contact/vulnerability-report/)|-|The building management system maker in Evergem has a step-by-step reporting form.|
 |[GBS De Plataan](https://www.gbsdestelbergen.be)|[Policy](https://www.gbsdestelbergen.be/responsible-disclosure-ethische-veiligheidsmelding/)|<span title="Hall of Fame">🏆</span>|The municipal primary school in Destelbergen offers a hall of fame mention. Reports go to ictco@gbsdestelbergen.be.|

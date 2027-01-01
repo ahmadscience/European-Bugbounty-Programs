@@ -2848,14 +2848,15 @@
   url: https://www.unibet.fr
   unit: Unibet France
   unit_url: https://www.unibet.fr
-  platform: none
+  platform: yeswehack
   visibility: public
-  type: contact-only
+  type: vdp
+  program_url: https://vdp.unibet.fr/p/Policy
   rewards: []
   security_txt: https://www.unibet.fr/.well-known/security.txt
   source: https://www.unibet.fr
   source_name: Unibet France website
-  comment: The French betting sites Unibet and ZEturf give csirt@kindredgroup.com.
+  comment: The French betting sites Unibet and ZEturf give csirt@kindredgroup.com. The policy of FDJ United applies.
 
 - name: Generali France
   url: https://www.generali.fr
@@ -4548,7 +4549,7 @@
 
 - name: GEODIS
   url: https://geodis.com
-  platform: none
+  platform: yeswehack
   visibility: public
   type: vdp
   program_url: https://vdp.geodis.com/p/Policy
@@ -4773,3 +4774,140 @@
   source: https://vdp.shine.co
   source_name: Shine disclosure policy
   comment: The French business account provider takes reports through its form. It may pay a reward but does not promise one.
+
+- name: Axway
+  url: https://www.axway.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://trust.axway.com/
+  rewards: []
+  source: https://trust.axway.com/
+  source_name: Axway trust center
+  comment: The French integration software company, part of 74Software, takes reports through its trust center.
+
+- name: Allianz
+  unit: Allianz France
+  url: https://www.allianz.com
+  unit_url: https://www.allianz.fr
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.allianz.fr/p/Policy
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/9695007ZVIE64Z3JZ416
+  source_name: LEI register record
+  comment: The French unit of the insurer runs its own disclosure portal.
+
+- name: CMA CGM
+  url: https://www.cma-cgm.com
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.cma-cgm.com/p/Policy
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/969500BZJ49IICIBZZ08
+  source_name: LEI register record
+  comment: The shipping and logistics group in Marseille.
+
+- name: Groupe Rocher
+  url: https://groupe-rocher.com
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.groupe-rocher.com/p/Policy
+  rewards: []
+  comment: The French cosmetics group behind Yves Rocher.
+
+- name: Cegid
+  url: https://www.cegid.com
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.cegid.com/p/Policy
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/969500P65RIUGCL3D981
+  source_name: LEI register record
+  comment: The business software company in Lyon.
+
+- name: Compagnie des Alpes
+  url: https://www.compagniedesalpes.com
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.compagniedesalpes.com/p/Policy
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/96950029IN3GW457GG90
+  source_name: LEI register record
+  comment: Covers the whole group, such as Futuroscope, Parc Astérix, Grévin, Walibi, France Miniature, MMV and the Grand Massif and Paradiski ski areas.
+
+- name: Gecina
+  url: https://www.gecina.fr
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.gecina.fr/p/Policy
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/9695003E4MMA10IBTR26
+  source_name: LEI register record
+  comment: The property company in Paris.
+
+- name: La France Mutualiste
+  url: https://www.la-france-mutualiste.fr
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.la-france-mutualiste.fr/p/Politique-divulgation-vulnerabilites
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/96950033OQXKUHSAFU61
+  source_name: LEI register record
+  comment: The French mutual insurer for savings and pensions.
+
+- name: Radiance Mutuelle
+  url: https://www.radiance.fr
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.radiance.fr/p/Politique-divulgation-vulnerabilites
+  rewards: []
+  comment: The French health insurance mutual.
+
+- name: Groupe Roullier
+  url: https://www.roullier.com
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.roullier.com/p/Policy
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/969500MCSA1PVSLEUF05
+  source_name: LEI register record
+  comment: The fertilizer and animal nutrition group in Saint-Malo.
+
+- name: Coopérative U
+  url: https://www.magasins-u.com
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.magasins-u.com/p/Policy
+  rewards: []
+  comment: The French supermarket cooperative behind Super U and Hyper U.
+
+- name: Lifen
+  url: https://www.lifen.fr
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.lifen.fr/p/index
+  rewards: []
+  comment: The French health data exchange company.
+
+- name: Ville de Marseille
+  url: https://www.marseille.fr
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.mairie-marseille.fr/p/Policy
+  rewards: []
+  source: https://vdp.mairie-marseille.fr/p/Policy
+  source_name: Ville de Marseille disclosure policy
+  comment: The city of Marseille runs its own disclosure portal.

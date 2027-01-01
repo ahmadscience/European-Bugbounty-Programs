@@ -1966,3 +1966,14 @@
   source: https://pvs.global/legality/coordinated-vulnerability-disclosure-policy
   source_name: PVS disclosure policy
   comment: The Belgian audio equipment group behind AUDAC publishes a coordinated disclosure policy.
+
+- name: Eurostar
+  url: https://www.eurostar.com
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.eurostar.com/p/Policy
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/213800ZAU9LG8CLO1B90
+  source_name: LEI register record
+  comment: The high-speed train operator has its head office in Brussels.
