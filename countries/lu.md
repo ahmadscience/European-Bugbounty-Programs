@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Luxembourg: 2 bug bounties, 12 disclosure policies and 6 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Luxembourg: 2 bug bounties, 13 disclosure policies and 6 security contacts, each with a link to its source.
 
-**20 named entries** · 20 active · 0 uncertain · 0 paused
+**21 named entries** · 21 active · 0 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (2) · [Disclosure policies](#disclosure-policies) (12) · [Contact only](#contact-only) (6) · [Hall of Fame](#hall-of-fame) (3)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (2) · [Disclosure policies](#disclosure-policies) (13) · [Contact only](#contact-only) (6) · [Hall of Fame](#hall-of-fame) (4)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -33,6 +33,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[CTI Systems](https://www.ctisystems.com)|[Policy](https://www.ctisystems.com/documents/security/)<br>[security.txt](https://www.ctisystems.com/.well-known/security.txt)|-|The security page accepts reports at productsecurity@ctisystems.com. The contact file expires on 2028-01-05.<br>[CTI Systems contact page](https://www.ctisystems.com/contact/)|
 |[Cyber Solutions](https://cybersolutions.lu)|[Policy](https://cybersolutions.lu/legal/)<br>[security.txt](https://cybersolutions.lu/.well-known/security.txt)|-|The consultancy has a security disclosure section on its legal page. Reports go to contact@cybersolutions.lu.|
 |[Emily Schmit Solutions](https://otem.lu) - Otem|[Policy](https://otem.lu/security/)<br>[security.txt](https://otem.lu/.well-known/security.txt)|-|The Luxembourg operator publishes coordinated reporting instructions and a canonical contact file.|
+|[Eurofins](https://www.eurofins.com)|[Policy](https://www.eurofins.com/report-a-security-vulnerability/)<br>[security.txt](https://www.eurofins.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The laboratory group, based in Luxembourg, takes reports at csirt@eurofins.com.|
 |[Ferrero](https://www.ferrero.com)|[HackerOne](https://hackerone.com/ferrero)|<span title="Hall of Fame">🏆</span>|The public HackerOne VDP offers public thanks and no cash. The group Binding Corporate Rules place Ferrero International S.A. in Senningerberg, Luxembourg.<br>[Ferrero Binding Corporate Rules](https://www.ferrero.com/int/sites/ferrero_int/files/2026-09/ferrero-bcr-website-version.pdf)|
 |[GOVCERT.LU](https://govcert.lu)|[Policy](https://govcert.lu/report/)<br>[security.txt](https://govcert.lu/.well-known/security.txt)|-|[GOVCERT.LU responsible disclosure policy](https://govcert.lu/docs/POL226_Responsible_Disclosure_Policy_%28Public%29_4.0.pdf)|
 |[Luxembourg Institute of Science and Technology](https://www.list.lu)|[Policy](https://www.list.lu/vulnerability-and-disclosure)|-|The institute publishes its own vulnerability disclosure policy.|
@@ -58,6 +59,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 These programs may credit researchers publicly. Terms vary.
 
 - [AcceLUX](https://accelux.ai/security)
+- [Eurofins](https://www.eurofins.com/report-a-security-vulnerability/)
 - [Ferrero](https://hackerone.com/ferrero)
 - [National Cybersecurity Competence Center / MONARC](https://www.monarc.lu/community/vulnerability-disclosure)
 

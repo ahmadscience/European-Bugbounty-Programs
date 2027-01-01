@@ -4676,3 +4676,14 @@
   source: https://www.jcb.com/.well-known/security.txt
   source_name: JCB contact file
   comment: The British maker of construction machinery gives psirt@jcb.com and security-report@jcb.com.
+
+- name: XTX Markets
+  url: https://www.xtxmarkets.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.xtxmarkets.com/.well-known/security.txt
+  source: https://www.xtxmarkets.com
+  source_name: XTX Markets website
+  comment: The British trading company gives security@xtxmarkets.com.

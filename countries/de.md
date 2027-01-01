@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Germany: 44 bug bounties, 399 disclosure policies and 609 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Germany: 44 bug bounties, 400 disclosure policies and 610 security contacts, each with a link to its source.
 
-**1058 named entries** · 1052 active · 3 uncertain · 3 paused
+**1060 named entries** · 1054 active · 3 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (40) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (401) · [Contact only](#contact-only) (610) · [Hall of Fame](#hall-of-fame) (36)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (40) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (402) · [Contact only](#contact-only) (611) · [Hall of Fame](#hall-of-fame) (36)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -266,6 +266,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[komoot](https://www.komoot.com)|[Policy](https://www.komoot.com/security/bug-bounty)<br>[security.txt](https://www.komoot.com/.well-known/security.txt)|-|The outdoor route app in Schönefeld calls its page a reward program. Reports go to the address on the page. The contact file expired in 2022.<br>[komoot imprint](https://www.komoot.com/imprint)|
 |[KonfiApp](https://konfiapp.de)|[Policy](https://konfiapp.de/sicherheit/responsible-disclosure/)<br>[security.txt](https://konfiapp.de/.well-known/security.txt)|-|The German app for church confirmation groups takes reports at security@konfiapp.de.|
 |[Kreuzmich](https://kreuzmich.de)|[Policy](https://www.kreuzmich.de/sicherheit)<br>[security.txt](https://kreuzmich.de/.well-known/security.txt)|-|The German learning platform for medical students takes reports at mail@fornix.de.|
+|[KSB](https://www.ksb.com)|[Policy](https://www.ksb.com/en-global/product-security)<br>[security.txt](https://www.ksb.com/.well-known/security.txt)|-|The German pump and valve maker takes reports at product_security@ksb.com.|
 |[Kufer Software](https://www.kufer.de)|[Policy](https://www.kufer.de/security)<br>[security.txt](https://www.kufer.de/.well-known/security.txt)|-|The German course management software company takes reports at security@kufer.de.|
 |[Lagetisch](https://lagetisch.de)|[Policy](https://lagetisch.de/sicherheit)|-|The German situation map software takes reports at security@lagetisch.de.|
 |[Landeshauptstadt Mainz](https://mainz.de)|[Policy](https://mainz.de/cvd)<br>[security.txt](https://mainz.de/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The capital of Rhineland-Palatinate takes reports at cvd@stadt.mainz.de.|
@@ -1018,6 +1019,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Thomas Group](https://thomas-gruppe.de)|[security.txt](https://www.thomas-gruppe.de/.well-known/security.txt)|The contact file of the concrete and logistics group in Simmern gives it-security@thomas-gruppe.de.<br>[Thomas imprint](https://www.thomas-gruppe.de/impressum)|
 |[TM Services](https://thai-massage.de/de)|[security.txt](https://thai-massage.de/.well-known/security.txt)|The German booking system for Thai massage studios gives security@thai-massage.de.<br>[TM Services website](https://thai-massage.de/de)|
 |[total10](https://t10.de)|[security.txt](https://t10.de/.well-known/security.txt)|The German software company for online shops and pharma gives security@t10.de.<br>[total10 website](https://t10.de)|
+|[Trade Republic](https://traderepublic.com)|[security.txt](https://traderepublic.com/.well-known/security.txt)|The German broker and bank gives security@traderepublic.com.<br>[Trade Republic website](https://traderepublic.com)|
 |[Träwelling](https://traewelling.de)|[security.txt](https://traewelling.de/security.txt)|The German travel check-in service gives security@traewelling.de.<br>[Träwelling website](https://traewelling.de)|
 |[TROESTER](https://www.troester.de)|[security.txt](https://www.troester.de/.well-known/security.txt)|The German maker of extrusion machines takes reports through its website.<br>[TROESTER website](https://www.troester.de/)|
 |[TRUMPF](https://www.trumpf.com)|[security.txt](https://www.trumpf.com/.well-known/security.txt)|The contact file gives security@trumpf.com.|

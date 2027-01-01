@@ -3784,3 +3784,14 @@
   source: https://swissborg.com/legal/vulnerability-disclosure-policy
   source_name: SwissBorg disclosure policy
   comment: The Swiss crypto company takes reports at security@swissborg.com. It may pay for a serious issue but promises no reward.
+
+- name: SecuLynx
+  url: https://seculynx.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://seculynx.com/.well-known/security.txt
+  source: https://seculynx.com
+  source_name: SecuLynx website
+  comment: The Swiss cyber security company gives security@seculynx.com.

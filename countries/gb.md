@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in the United Kingdom: 52 bug bounties, 231 disclosure policies and 143 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in the United Kingdom: 52 bug bounties, 231 disclosure policies and 144 security contacts, each with a link to its source.
 
-**434 named entries** · 426 active · 5 uncertain · 3 paused
+**435 named entries** · 427 active · 5 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (49) · [Private bug bounties](#private-bug-bounties) (6) · [Disclosure policies](#disclosure-policies) (236) · [Contact only](#contact-only) (143) · [Hall of Fame](#hall-of-fame) (30)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (49) · [Private bug bounties](#private-bug-bounties) (6) · [Disclosure policies](#disclosure-policies) (236) · [Contact only](#contact-only) (144) · [Hall of Fame](#hall-of-fame) (30)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -470,6 +470,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Westminster Adult Education Service](https://www.waes.ac.uk)|[security.txt](https://waes.ac.uk/.well-known/security.txt)|The adult education college in London gives security@waes.ac.uk.<br>[Westminster Adult Education Service website](https://www.waes.ac.uk/)|
 |[Which?](https://www.which.co.uk)|[security.txt](https://www.which.co.uk/.well-known/security.txt)|-|
 |[WWT](https://www.wwt.org.uk)|[security.txt](https://www.wwt.org.uk/.well-known/security.txt)|The UK wetland conservation charity gives security@wwt.org.uk.<br>[WWT website](https://www.wwt.org.uk)|
+|[XTX Markets](https://www.xtxmarkets.com)|[security.txt](https://www.xtxmarkets.com/.well-known/security.txt)|The British trading company gives security@xtxmarkets.com.<br>[XTX Markets website](https://www.xtxmarkets.com)|
 |[Yopa](https://www.yopa.co.uk)|[security.txt](https://www.yopa.co.uk/.well-known/security.txt)|The UK estate agent gives security@yopa.co.uk.<br>[Yopa website](https://www.yopa.co.uk)|
 |[Zen Internet](https://www.zen.co.uk)|[security.txt](https://www.zen.co.uk/.well-known/security.txt)|-|
 |[Zilch](https://www.zilch.com)|[security.txt](https://www.zilch.com/.well-known/security.txt)|-|

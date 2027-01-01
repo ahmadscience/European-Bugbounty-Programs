@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Switzerland: 39 bug bounties, 139 disclosure policies and 164 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Switzerland: 39 bug bounties, 139 disclosure policies and 165 security contacts, each with a link to its source.
 
-**354 named entries** · 342 active · 9 uncertain · 3 paused
+**355 named entries** · 343 active · 9 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (42) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (143) · [Contact only](#contact-only) (168) · [Hall of Fame](#hall-of-fame) (7)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (42) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (143) · [Contact only](#contact-only) (169) · [Hall of Fame](#hall-of-fame) (7)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -340,6 +340,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[RomandIX](https://romandix.ch)|[security.txt](https://romandix.ch/.well-known/security.txt)|The internet exchange gives security@romandix.ch.<br>[RomandIX website](https://romandix.ch)|
 |[Schaffhauser Kantonalbank](https://www.shkb.ch)|[security.txt](https://www.shkb.ch/.well-known/security.txt)|The cantonal bank gives security@shkb.ch.<br>[Schaffhauser Kantonalbank website](https://www.shkb.ch)|
 |[SCMC](https://www.scmc.ch)|[security.txt](https://scmc.ch/.well-known/security.txt)|SCMC Swiss Cybersecurity Management Center GmbH gives security@scmc.ch.<br>[SCMC privacy statement](https://www.scmc.ch/privacy)|
+|[SecuLynx](https://seculynx.com)|[security.txt](https://seculynx.com/.well-known/security.txt)|The Swiss cyber security company gives security@seculynx.com.<br>[SecuLynx website](https://seculynx.com)|
 |[SEPPmail](https://www.seppmail.com)|[security.txt](https://seppmail.ch/.well-known/security.txt)|The email encryption company gives security@seppmail.io. Its policy page did not open for us, so its terms are not confirmed.|
 |[Sidarion](https://sidarion.ch)|[security.txt](https://sidarion.ch/.well-known/security.txt)|The security and network company gives security@sidarion.ch.<br>[Sidarion website](https://sidarion.ch/)|
 |[SmartIT Services](https://www.smartit.ch)|[security.txt](https://smartit.ch/.well-known/security.txt)|The IT services company in Bern gives security@smartit.ch.<br>[SmartIT website](https://www.smartit.ch)|

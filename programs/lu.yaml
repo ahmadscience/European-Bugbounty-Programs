@@ -229,3 +229,15 @@
   source: https://www.dnxcorp.com
   source_name: DNXcorp website
   comment: The Luxembourg web audience company gives security@dnxcorp.com.
+
+- name: Eurofins
+  url: https://www.eurofins.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.eurofins.com/report-a-security-vulnerability/
+  rewards: [hall-of-fame]
+  security_txt: https://www.eurofins.com/.well-known/security.txt
+  source: https://www.eurofins.com/report-a-security-vulnerability/
+  source_name: Eurofins disclosure page
+  comment: The laboratory group, based in Luxembourg, takes reports at csirt@eurofins.com.
