@@ -11888,3 +11888,14 @@
   source: https://hagergroup.com/fr/politique-de-divulgation-des-vulnerabilites
   source_name: Hager Group disclosure policy
   comment: The electrical equipment maker based in Blieskastel takes reports through the process on its policy page and pays no rewards.
+
+- name: TII Group
+  url: https://www.tii-group.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.tii-group.com/fr/securite/politique-de-divulgation
+  rewards: []
+  source: https://www.tii-group.com/fr/securite/politique-de-divulgation
+  source_name: TII Group disclosure policy
+  comment: The German maker of heavy transport vehicles, which owns Nicolas and Scheuerle, takes product reports at psirt@tii-group.com.

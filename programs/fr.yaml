@@ -3328,7 +3328,7 @@
   visibility: public
   type: contact-only
   rewards: []
-  security_txt: https://vins-castel.wine/.well-known/security.txt
+  security_txt: https://www.vins-castel.wine/security.txt
   source: https://vins-castel.wine
   source_name: Castel Vins website
   comment: The French wine group gives security@vins-castel.wine.
@@ -3339,7 +3339,7 @@
   visibility: public
   type: contact-only
   rewards: []
-  security_txt: https://www.eramet.com/.well-known/security.txt
+  security_txt: https://www.eramet.com/security.txt
   source: https://www.eramet.com
   source_name: Eramet website
   comment: The French mining and metals group gives security@eramet.com.
@@ -3394,7 +3394,7 @@
   visibility: public
   type: contact-only
   rewards: []
-  security_txt: https://www.generixgroup.com/.well-known/security.txt
+  security_txt: https://www.generixgroup.com/security.txt
   source: https://www.generixgroup.com
   source_name: Generix Group website
   comment: The French supply chain software company gives blue_team@generixgroup.com.
@@ -4160,8 +4160,8 @@
   visibility: public
   type: contact-only
   rewards: []
-  security_txt: https://ch-salon.fr/.well-known/security.txt
-  source: https://ch-salon.fr
+  security_txt: https://www.ch-salon.fr/.well-known/security.txt
+  source: https://www.ch-salon.fr
   source_name: Hospital website
   comment: The public hospital in Salon-de-Provence gives security@ch-salon.fr.
 
@@ -4651,3 +4651,48 @@
   source: https://www.itdot.fr
   source_name: ITDot website
   comment: The French IT hardware distributor gives security@itdot.fr.
+
+- name: Chronopost
+  url: https://www.chronopost.fr
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.chronopost.fr/fr/divulgation-de-vulnerabilites
+  rewards: [hall-of-fame]
+  source: https://www.chronopost.fr/fr/divulgation-de-vulnerabilites
+  source_name: Chronopost disclosure page
+  comment: The French parcel carrier, part of La Poste, takes reports through its form and thanks reporters by name.
+
+- name: Flytel
+  url: https://flytel.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://flytel.fr/.well-known/security.txt
+  source: https://flytel.fr
+  source_name: Flytel website
+  comment: The French mobile operator for cross-border workers gives securite@flytel.fr.
+
+- name: bioMérieux
+  url: https://www.biomerieux.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.biomerieux.com/fr/fr/notre-offre/cybersecurite/vulnerability-disclosure-.html
+  rewards: []
+  source: https://www.biomerieux.com/fr/fr/notre-offre/cybersecurite/vulnerability-disclosure-.html
+  source_name: bioMérieux disclosure policy
+  comment: The French medical testing company takes reports at disclosure-program@biomerieux.com.
+
+- name: USTS
+  url: https://usts.ai
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://usts.ai/cybersecurite/
+  rewards: []
+  security_txt: https://usts.ai/security.txt
+  source: https://usts.ai/cybersecurite/
+  source_name: USTS security page
+  comment: The French AI services company takes reports at contact@usts.ai.

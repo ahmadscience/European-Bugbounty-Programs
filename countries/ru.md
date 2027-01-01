@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Russia: 126 bug bounties, 11 disclosure policies and 42 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Russia: 128 bug bounties, 12 disclosure policies and 42 security contacts, each with a link to its source.
 
-**179 named entries** · 179 active · 0 uncertain · 0 paused
+**182 named entries** · 182 active · 0 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (126) · [Disclosure policies](#disclosure-policies) (11) · [Contact only](#contact-only) (42) · [Hall of Fame](#hall-of-fame) (2)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (128) · [Disclosure policies](#disclosure-policies) (12) · [Contact only](#contact-only) (42) · [Hall of Fame](#hall-of-fame) (2)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -14,7 +14,7 @@ Read the organization's current terms before testing. Neither this list nor a `s
 
 ## Public bug bounties
 
-Active programs with cash rewards · **125**
+Active programs with cash rewards · **126**
 
 |Organization|Reporting|Rewards|Notes and source|
 |---|---|---|---|
@@ -32,6 +32,7 @@ Active programs with cash rewards · **125**
 |[BI.ZONE](https://bi.zone)|[BI.ZONE Bug Bounty](https://bugbounty.bi.zone/companies/bi-zone-bug-bounty/main)|<span title="Money">💰</span>|The Russian security company takes reports about its own bug bounty platform. The program pays up to RUB 300,000.|
 |[Citydrive](https://bugbounty.bi.zone/companies/citydrive/main)|[BI.ZONE Bug Bounty](https://bugbounty.bi.zone/companies/citydrive/main)|<span title="Money">💰</span>|The Russian car sharing service. The program pays up to RUB 150,000. The link goes to the program page because the operator's own site could not be opened from abroad.|
 |[Cloud.ru](https://cloud.ru)|[Standoff 365](https://bugbounty.standoff365.com/en-US/programs/cloud_ru)|<span title="Money">💰</span>|The public programme pays up to RUB 400,000. The contacts place OOO Cloud Technologies in Moscow.<br>[Cloud.ru contacts](https://cloud.ru/contacts)|
+|[Cloud4U](https://www.cloud4u.ru)|[Policy](https://www.cloud4u.ru/cloud-services/bugbounty/)|<span title="Money">💰</span>|The Russian cloud company, formerly Cloud4Y, pays USD 30 to 1,000 for flaws on its main site.|
 |[CloudPayments](https://cloudpayments.ru)|[BI.ZONE Bug Bounty](https://bugbounty.bi.zone/companies/cloudpayments/main)|<span title="Money">💰</span>|The public programme pays up to RUB 600,000. The contacts place OOO CloudPayments in Moscow.<br>[CloudPayments contacts](https://cloudpayments.ru/contacts)|
 |[Craftum](https://craftum.com)|[Standoff 365](https://bugbounty.standoff365.com/en-US/programs/craftum)|<span title="Money">💰</span>|The Russian website builder. The program pays up to RUB 7,500.|
 |[Craftum](https://craftum.com) - [MyReviews](https://myreviews.ru)|[Standoff 365](https://bugbounty.standoff365.com/en-US/programs/MyReviews)|<span title="Money">💰</span>|The Russian review management service. The program pays up to RUB 50,000.|
@@ -46,6 +47,7 @@ Active programs with cash rewards · **125**
 |[Kodik](https://kodik.ru)|[Policy](https://kodik.ru/bug-bounty)|Unspecified|The Russian AI code editor promises a reward for bug reports. Terms and the report form need an account.|
 |[Konsol](https://konsol.pro)|[Standoff 365](https://bugbounty.standoff365.com/en-US/programs/konsol)|<span title="Money">💰</span>|The Russian service for paying contractors. The program pays up to RUB 360,000.|
 |[Kuper](https://kuper.ru)|[Standoff 365](https://bugbounty.standoff365.com/en-US/programs/kuper)|<span title="Money">💰</span>|The Russian grocery delivery service. The program pays up to RUB 250,000. It also runs on BI.ZONE Bug Bounty.<br>[BI.ZONE program page](https://bugbounty.bi.zone/companies/kuper/main)|
+|[LeaderTask](https://www.leadertask.ru)|[Policy](https://www.leadertask.ru/bugbounty)|<span title="Swag">👕</span>|The Russian task planner gives Premium subscriptions for reports.|
 |[Magnit](https://www.magnit.com)|[Standoff 365](https://bugbounty.standoff365.com/en-US/programs/magnit)|<span title="Money">💰</span>|The public programme pays up to RUB 250,000. The contacts place PAO Magnit in Krasnodar.<br>[Magnit contacts](https://www.magnit.com/ru/contacts)|
 |[Ministry of Digital Development of Russia](https://digital.gov.ru)|[BI.ZONE Bug Bounty](https://bugbounty.bi.zone/companies/fgis-epgu/main)|<span title="Money">💰</span>|The Gosuslugi programme pays up to RUB 1,000,000. The other 11 government systems are listed separately, and the ministry's older Standoff 365 programmes have finished.<br>[Ministry bug bounty page](https://digital.gov.ru/activity/kiberbezopasnost/bagbaunti-minczifry)|
 |[Ministry of Digital Development of Russia](https://digital.gov.ru) - ESIA|[BI.ZONE Bug Bounty](https://bugbounty.bi.zone/companies/fgis-esia/main)|<span title="Money">💰</span>|The login system for Russian public services. The program pays up to RUB 1,000,000.|
@@ -156,6 +158,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Domodedovo Airport](https://dme.ru)|[Policy](https://dme.ru/security/disclosure-policy/)<br>[security.txt](https://dme.ru/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The policy gives security@dme.ru and optional public recognition by agreement. The group page places OOO Domodedovo International Airport in Moscow Oblast.<br>[Domodedovo group information](https://business.dme.ru/company/group/daf)|
 |[Immortal Regiment](https://polkrf.ru) - Moy Polk|[BugBounty.ru](https://bugbounty.ru/app/programs/moi-polk)|-|The Russian site of the memorial movement. The program does not pay rewards.|
 |[Intelbit](https://intelbit.ru)|[Policy](https://intelbit.ru/company/trust/)<br>[security.txt](https://intelbit.ru/.well-known/security.txt)|-|The Russian software development company takes reports at security@intelbit.ru.|
+|[Mindbox](https://mindbox.ru)|[Policy](https://mindbox.ru/security/)|-|The Russian marketing platform takes reports at dpo@mindbox.ru.|
 |[Rank.ru](https://rank.ru)|[Policy](https://rank.ru/security)<br>[security.txt](https://rank.ru/.well-known/security.txt)|-|The Russian website check service takes reports at admin@administrator.ru.|
 |[RuDesktop](https://rudesktop.ru)|[Policy](https://rudesktop.ru/security/disclosure)<br>[security.txt](https://rudesktop.ru/.well-known/security.txt)|-|The policy gives security@rudesktop.ru, and the contacts place the company in Moscow.<br>[RuDesktop contacts](https://rudesktop.ru/contacts/)|
 |[Selectel](https://selectel.ru)|[Policy](https://selectel.ru/about/security/)|-|The Russian cloud and data centre company takes reports at bugbounty@selectel.ru.|

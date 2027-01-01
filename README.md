@@ -31,7 +31,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**6120 named entries** in 55 countries · 5949 active · 532 bug bounties · 2603 disclosure policies · 2814 contact only · Last updated 2027-01-01
+**6128 named entries** in 55 countries · 5957 active · 534 bug bounties · 2608 disclosure policies · 2815 contact only · Last updated 2027-01-01
 
 ## Countries
 
@@ -55,9 +55,9 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇪🇪 [Estonia](countries/ee.md) | 8 | 27 | 52 | 87 |
 | 🇫🇴 [Faroe Islands](countries/fo.md) | - | 1 | 23 | 24 |
 | 🇫🇮 [Finland](countries/fi.md) | 10 | 58 | 78 | 146 |
-| 🇫🇷 [France](countries/fr.md) | 32 | 193 | 191 | 416 |
+| 🇫🇷 [France](countries/fr.md) | 32 | 196 | 192 | 420 |
 | 🇬🇪 [Georgia](countries/ge.md) | - | 9 | 6 | 15 |
-| 🇩🇪 [Germany](countries/de.md) | 44 | 402 | 610 | 1056 |
+| 🇩🇪 [Germany](countries/de.md) | 44 | 403 | 610 | 1057 |
 | 🇬🇮 [Gibraltar](countries/gi.md) | - | 4 | 9 | 13 |
 | 🇬🇷 [Greece](countries/gr.md) | 1 | 12 | 11 | 24 |
 | 🇬🇬 [Guernsey](countries/gg.md) | - | 5 | 2 | 7 |
@@ -83,7 +83,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇵🇱 [Poland](countries/pl.md) | 16 | 33 | 74 | 123 |
 | 🇵🇹 [Portugal](countries/pt.md) | 1 | 16 | 35 | 52 |
 | 🇷🇴 [Romania](countries/ro.md) | 3 | 46 | 61 | 110 |
-| 🇷🇺 [Russia](countries/ru.md) | 126 | 11 | 42 | 179 |
+| 🇷🇺 [Russia](countries/ru.md) | 128 | 12 | 42 | 182 |
 | 🇸🇲 [San Marino](countries/sm.md) | 1 | - | 5 | 6 |
 | 🇷🇸 [Serbia](countries/rs.md) | - | 9 | 5 | 14 |
 | 🇸🇰 [Slovakia](countries/sk.md) | 4 | 31 | 28 | 63 |
@@ -97,11 +97,11 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇻🇦 Vatican City | - | - | - | - |
 | 🇪🇺 [European Union institutions](countries/eu.md) | - | 4 | - | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 4 | 14 |
-| **Total** | **532** | **2603** | **2814** | **5949** |
+| **Total** | **534** | **2608** | **2815** | **5957** |
 
 ## Public bug bounties with cash rewards
 
-476 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
+477 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -193,6 +193,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[City of Vienna](https://www.wien.gv.at)|🇦🇹 [Austria](countries/at.md)|[Bugcrowd](https://bugcrowd.com/engagements/city-of-vienna-mbb-og)<br>[security.txt](https://www.wien.gv.at/.well-known/security.txt)|<span title="Money">💰</span>|The public managed bug bounty pays USD 200 to USD 3,500 by priority and covers wien.gv.at, the city health group and city apps.|
 |[Citydrive](https://bugbounty.bi.zone/companies/citydrive/main)|🇷🇺 [Russia](countries/ru.md)|[BI.ZONE Bug Bounty](https://bugbounty.bi.zone/companies/citydrive/main)|<span title="Money">💰</span>|The Russian car sharing service. The program pays up to RUB 150,000. The link goes to the program page because the operator's own site could not be opened from abroad.|
 |[Cloud.ru](https://cloud.ru)|🇷🇺 [Russia](countries/ru.md)|[Standoff 365](https://bugbounty.standoff365.com/en-US/programs/cloud_ru)|<span title="Money">💰</span>|The public programme pays up to RUB 400,000. The contacts place OOO Cloud Technologies in Moscow.<br>[Cloud.ru contacts](https://cloud.ru/contacts)|
+|[Cloud4U](https://www.cloud4u.ru)|🇷🇺 [Russia](countries/ru.md)|[Policy](https://www.cloud4u.ru/cloud-services/bugbounty/)|<span title="Money">💰</span>|The Russian cloud company, formerly Cloud4Y, pays USD 30 to 1,000 for flaws on its main site.|
 |[CloudPayments](https://cloudpayments.ru)|🇷🇺 [Russia](countries/ru.md)|[BI.ZONE Bug Bounty](https://bugbounty.bi.zone/companies/cloudpayments/main)|<span title="Money">💰</span>|The public programme pays up to RUB 600,000. The contacts place OOO CloudPayments in Moscow.<br>[CloudPayments contacts](https://cloudpayments.ru/contacts)|
 |[Cloudsmith](https://cloudsmith.com)|🇬🇧 [United Kingdom](countries/gb.md)|[Policy](https://docs.cloudsmith.com/resources/bug-bounty-program)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|The programme covers the web app, API and main website, and may pay a reward. The package hosting company is based in Belfast.<br>[Cloudsmith about page](https://cloudsmith.com/company/about)|
 |[CM.com](https://www.cm.com)|🇳🇱 [Netherlands](countries/nl.md)|[Intigriti](https://www.intigriti.com/programs/cmcom/cmcom/detail)<br>[security.txt](https://www.cm.com/.well-known/security.txt)|<span title="Money">💰</span>|[CM.com](https://www.cm.com/responsible-disclosure-policy/)|

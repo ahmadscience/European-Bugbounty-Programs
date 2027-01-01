@@ -2073,3 +2073,36 @@
   source: https://selectel.ru/about/security/
   source_name: Selectel security page
   comment: The Russian cloud and data centre company takes reports at bugbounty@selectel.ru.
+
+- name: Cloud4U
+  url: https://www.cloud4u.ru
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.cloud4u.ru/cloud-services/bugbounty/
+  rewards: [money]
+  source: https://www.cloud4u.ru/cloud-services/bugbounty/
+  source_name: Cloud4U bug bounty page
+  comment: The Russian cloud company, formerly Cloud4Y, pays USD 30 to 1,000 for flaws on its main site.
+
+- name: LeaderTask
+  url: https://www.leadertask.ru
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.leadertask.ru/bugbounty
+  rewards: [swag]
+  source: https://www.leadertask.ru/bugbounty
+  source_name: LeaderTask bug bounty page
+  comment: The Russian task planner gives Premium subscriptions for reports.
+
+- name: Mindbox
+  url: https://mindbox.ru
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://mindbox.ru/security/
+  rewards: []
+  source: https://mindbox.ru/security/
+  source_name: Mindbox security page
+  comment: The Russian marketing platform takes reports at dpo@mindbox.ru.

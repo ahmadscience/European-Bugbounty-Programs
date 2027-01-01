@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Germany: 44 bug bounties, 402 disclosure policies and 610 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Germany: 44 bug bounties, 403 disclosure policies and 610 security contacts, each with a link to its source.
 
-**1062 named entries** · 1056 active · 3 uncertain · 3 paused
+**1063 named entries** · 1057 active · 3 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (40) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (404) · [Contact only](#contact-only) (611) · [Hall of Fame](#hall-of-fame) (36)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (40) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (405) · [Contact only](#contact-only) (611) · [Hall of Fame](#hall-of-fame) (36)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -426,6 +426,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[technotrans](https://www.technotrans.de/home)|[Policy](https://www.technotrans.de/service/cyber-security)<br>[security.txt](https://www.technotrans.de/.well-known/security.txt)|-|The German maker of cooling systems takes reports through its website.|
 |[Thermokon](https://www.thermokon.de)|[Policy](https://www.thermokon.de/unternehmen/corporate-social-responsibility/it-sicherheit-/-cra)<br>[security.txt](https://www.thermokon.de/security.txt)|-|The German maker of building sensors takes reports at product-security@thermokon.de.|
 |[Tiefel Gartengeräte](https://www.tiefel-gartengeraete.de)|[Policy](https://www.tiefel-gartengeraete.de/sicherheitsluecken-melden/)|-|The German garden equipment shop takes reports at info@tiefel-gartengeraete.de.|
+|[TII Group](https://www.tii-group.com)|[Policy](https://www.tii-group.com/fr/securite/politique-de-divulgation)|-|The German maker of heavy transport vehicles, which owns Nicolas and Scheuerle, takes product reports at psirt@tii-group.com.|
 |[Traeger](https://www.traeger.de)|[Policy](https://www.traeger.de/security/cvd-policy)<br>[security.txt](https://www.traeger.de/.well-known/security.txt)|-|The German maker of industrial data software takes reports at psirt@traeger.de.|
 |[Transloadit](https://transloadit.com)|[Policy](https://transloadit.com/security/)|<span title="Hall of Fame">🏆</span> <span title="Swag">👕</span>|Swag for severe cases. The file processing service is based in Berlin.<br>[Transloadit imprint](https://transloadit.com/legal/imprint/)|
 |[trivago](https://www.trivago.com)|[Policy](https://trivago.vulnerability-disclosure.com)|-|The hotel search company in Düsseldorf runs a disclosure portal, linked from its cyber security page at trivago.com/cyber-security.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/391200MJ56OU7D3JM080)|
