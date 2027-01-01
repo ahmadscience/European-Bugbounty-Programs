@@ -4665,3 +4665,69 @@
   source: https://www.westsuffolk.gov.uk/vulnerability-reporting.cfm
   source_name: West Suffolk Council disclosure page
   comment: The UK district council takes reports at cyber.security@westsuffolk.gov.uk.
+
+- name: JCB
+  url: https://www.jcb.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.jcb.com/.well-known/security.txt
+  source: https://www.jcb.com/.well-known/security.txt
+  source_name: JCB contact file
+  comment: The British maker of construction machinery gives psirt@jcb.com and security-report@jcb.com.
+
+- name: XTX Markets
+  url: https://www.xtxmarkets.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.xtxmarkets.com/.well-known/security.txt
+  source: https://www.xtxmarkets.com
+  source_name: XTX Markets website
+  comment: The British trading company gives security@xtxmarkets.com.
+
+- name: Checkout.com
+  url: https://www.checkout.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.checkout.com/vulnerability-disclosure
+  rewards: []
+  source: https://www.checkout.com/vulnerability-disclosure
+  source_name: Checkout.com disclosure program
+  comment: The British payment company takes reports through its website.
+
+- name: LivaNova
+  url: https://www.livanova.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.livanova.com/en-us/security
+  rewards: []
+  source: https://www.livanova.com/en-us/security
+  source_name: LivaNova security page
+  comment: The British medical device company takes product reports at productsecurity@livanova.com.
+
+- name: IHG Hotels & Resorts
+  url: https://www.ihg.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.ihg.com/.well-known/security.txt
+  source: https://www.ihg.com/.well-known/security.txt
+  source_name: IHG contact file
+  comment: The British hotel group gives responsibledisclosure@ihg.com. Its policy page blocks automated reading.
+
+- name: IG Group
+  url: https://www.ig.com
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://www.ig.com/uk/vdp
+  rewards: []
+  source: https://vdp.ig.com/p/Policy
+  source_name: IG disclosure portal
+  comment: The British trading company also covers tastytrade. Reports go through its portal at vdp.ig.com.

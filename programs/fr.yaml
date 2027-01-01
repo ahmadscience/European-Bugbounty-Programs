@@ -240,9 +240,11 @@
   url: https://www.criteo.com
   platform: none
   visibility: public
-  type: contact-only
+  type: rdp
+  program_url: https://www.criteo.com/trust-center/security/
   rewards: []
   security_txt: https://criteo.com/.well-known/security.txt
+  comment: The security page gives security@criteo.com. Its bug bounty is private and by invitation.
 
 - name: Crédit Mutuel Arkéa
   url: https://www.cm-arkea.com
@@ -1241,11 +1243,11 @@
   platform: none
   visibility: public
   type: contact-only
-  rewards: []
+  rewards: [hall-of-fame]
   security_txt: https://groupe-bel.com/.well-known/security.txt
   source: https://api.gleif.org/api/v1/lei-records/5493005GNGE7UFJCIL03
   source_name: LEI register record
-  comment: The contact file of the cheese maker in Suresnes gives security@groupe-bel.com.
+  comment: The contact file of the cheese maker in Suresnes gives security@groupe-bel.com and links a hall of fame.
 
 - name: Be API
   url: https://beapi.fr
@@ -2846,14 +2848,15 @@
   url: https://www.unibet.fr
   unit: Unibet France
   unit_url: https://www.unibet.fr
-  platform: none
+  platform: yeswehack
   visibility: public
-  type: contact-only
+  type: vdp
+  program_url: https://vdp.unibet.fr/p/Policy
   rewards: []
   security_txt: https://www.unibet.fr/.well-known/security.txt
   source: https://www.unibet.fr
   source_name: Unibet France website
-  comment: The French betting sites Unibet and ZEturf give csirt@kindredgroup.com.
+  comment: The French betting sites Unibet and ZEturf give csirt@kindredgroup.com. The policy of FDJ United applies.
 
 - name: Generali France
   url: https://www.generali.fr
@@ -3251,3 +3254,1660 @@
   source: https://cybermoov.eu/security-policy.html
   source_name: CYBERMOOV disclosure policy
   comment: The French maritime cyber security consultancy takes reports at security@cybermoov.eu.
+
+- name: AssoConnect
+  url: https://www.assoconnect.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://assoconnect.notion.site/Vulnerability-Reward-Policy-67c26374d35e47cc969121e14bc05e87
+  rewards: []
+  security_txt: https://www.assoconnect.com/.well-known/security.txt
+  source: https://www.assoconnect.com
+  source_name: AssoConnect website
+  comment: The French software for associations takes reports at security@assoconnect.com. It has no public reward program but may pay for valid reports.
+
+- name: Affluences
+  url: https://affluences.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://affluences.com/.well-known/security.txt
+  source: https://affluences.com
+  source_name: Affluences website
+  comment: The French service for live visitor numbers gives security@affluences.com.
+
+- name: Mailinblack
+  url: https://www.mailinblack.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.mailinblack.com/.well-known/security.txt
+  source: https://www.mailinblack.com
+  source_name: Mailinblack website
+  comment: The French email security company gives securite@mailinblack.com.
+
+- name: Brief.me
+  url: https://www.brief.me
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.brief.me/.well-known/security.txt
+  source: https://www.brief.me/mentions-legales/
+  source_name: Brief.me legal notice
+  comment: The French news service gives security@brief.me.
+
+- name: CyberVadis
+  url: https://cybervadis.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://cybervadis.com/.well-known/security.txt
+  source: https://cybervadis.com
+  source_name: CyberVadis website
+  comment: The French supplier cyber risk assessment company gives security@cybervadis.com.
+
+- name: Nown
+  url: https://nown.co
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://nown.co/security
+  rewards: []
+  security_txt: https://nown.co/.well-known/security.txt
+  source: https://nown.co/security
+  source_name: Nown disclosure page
+  comment: The French guest data company for hotels takes reports at security@nown.co.
+
+- name: Castel Vins
+  url: https://vins-castel.wine
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.vins-castel.wine/security.txt
+  source: https://vins-castel.wine
+  source_name: Castel Vins website
+  comment: The French wine group gives security@vins-castel.wine.
+
+- name: Eramet
+  url: https://www.eramet.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.eramet.com/security.txt
+  source: https://www.eramet.com
+  source_name: Eramet website
+  comment: The French mining and metals group gives security@eramet.com.
+
+- name: Rothschild & Co
+  url: https://www.rothschildandco.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.rothschildandco.com/.well-known/security.txt
+  source: https://www.rothschildandco.com
+  source_name: Rothschild & Co website
+  comment: The French financial advisory group gives Information.Security@rothschildandco.com.
+
+- name: NetZero
+  url: https://netzero.green
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://netzero.green/.well-known/security.txt
+  source: https://netzero.green
+  source_name: NetZero website
+  comment: The French biochar company gives security@netzero.green.
+
+- name: Vantiva
+  url: https://www.vantiva.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.vantiva.com/.well-known/security.txt
+  source: https://www.vantiva.com
+  source_name: Vantiva website
+  comment: The French maker of broadband and video devices gives security@vantiva.com.
+
+- name: PONANT
+  url: https://www.ponant.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.ponant.com/.well-known/security.txt
+  source: https://www.ponant.com
+  source_name: PONANT website
+  comment: The French cruise company gives csirt@ponant.com.
+
+- name: Generix Group
+  url: https://www.generixgroup.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.generixgroup.com/security.txt
+  source: https://www.generixgroup.com
+  source_name: Generix Group website
+  comment: The French supply chain software company gives blue_team@generixgroup.com.
+
+- name: Actual Group
+  url: https://www.actualgroup.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://groupeactual.eu/.well-known/security.txt
+  source: https://www.actualgroup.com
+  source_name: Actual Group website
+  comment: The French employment and training group gives security@actualgroup.com.
+
+- name: Alptis
+  url: https://www.alptis.org
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.alptis.org/.well-known/security.txt
+  source: https://www.alptis.org
+  source_name: Alptis website
+  comment: The French health insurance association gives security@alptis.fr.
+
+- name: Swello
+  url: https://swello.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://swello.com/.well-known/security.txt
+  source: https://swello.com
+  source_name: Swello website
+  comment: The French social media management tool gives security@swello.com.
+
+- name: Veesion
+  url: https://veesion.io
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://veesion.io/en/report-a-vulnerability/
+  rewards: []
+  security_txt: https://veesion.io/.well-known/security.txt
+  source: https://veesion.io/en/report-a-vulnerability/
+  source_name: Veesion disclosure page
+  comment: The French shoplifting detection company takes reports at security@veesion.com.
+
+- name: Quatrième Groupe
+  url: https://www.quatrieme-groupe.org
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.quatrieme-groupe.org/.well-known/security.txt
+  source: https://www.quatrieme-groupe.org
+  source_name: Quatrième Groupe website
+  comment: The French psychoanalytic society gives security@quatrieme-groupe.org.
+
+- name: Air Austral
+  url: https://www.air-austral.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.air-austral.com/.well-known/security_disclosure_policy.txt
+  rewards: []
+  security_txt: https://www.air-austral.com/.well-known/security.txt
+  source: https://www.air-austral.com/.well-known/security_disclosure_policy.txt
+  source_name: Air Austral disclosure policy
+  comment: The airline of the French island of Réunion takes reports at dsi@air-austral.com.
+
+- name: Equasens
+  url: https://equasens.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.equasens.com/vdp.pdf
+  rewards: []
+  security_txt: https://equasens.com/.well-known/security.txt
+  source: https://www.equasens.com/vdp.pdf
+  source_name: Equasens disclosure policy
+  comment: The French health software group, which includes Pharmagest, takes reports at csirt@equasens.com.
+
+- name: Youtrust
+  url: https://youtrust.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://youtrust.com/security
+  rewards: []
+  security_txt: https://youtrust.com/.well-known/security.txt
+  source: https://youtrust.com/security
+  source_name: Youtrust security page
+  comment: The French electronic signature company, formerly Yousign, takes reports at security@youtrust.com. The page mentions a bug bounty but gives no terms.
+
+- name: Webedia
+  url: https://webedia-group.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://webedia-group.com/.well-known/security.txt
+  source: https://webedia-group.com
+  source_name: Webedia website
+  comment: The French online media group gives security@webedia-group.com.
+
+- name: pSeven
+  url: https://www.pseven.io
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.pseven.io/security/
+  rewards: []
+  security_txt: https://pseven.io/.well-known/security.txt
+  source: https://www.pseven.io/security/
+  source_name: pSeven security page
+  comment: The French engineering software company takes reports at security@pseven.io.
+
+- name: ViaLunch
+  url: https://vialunch.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://vialunch.com/security
+  rewards: []
+  security_txt: https://vialunch.com/.well-known/security.txt
+  source: https://vialunch.com/security
+  source_name: ViaLunch security page
+  comment: The French lunch ordering service takes reports at contact@vialunch.com.
+
+- name: Expleo
+  url: https://expleo.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://expleo.com/.well-known/E2279-vulnerability-disclosure-policy.pdf
+  rewards: []
+  security_txt: https://expleo.com/.well-known/security.txt
+  source: https://expleo.com
+  source_name: Expleo website
+  comment: The French engineering and consulting group takes reports at csirt@expleogroup.com and pays no rewards. The contact file has expired.
+
+- name: Arturia
+  url: https://www.arturia.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.arturia.com/support/security
+  rewards: []
+  security_txt: https://www.arturia.com/.well-known/security.txt
+  source: https://www.arturia.com/support/security
+  source_name: Arturia disclosure policy
+  comment: The French maker of music hardware and software takes reports at security@arturia.com.
+
+- name: Mindlapse
+  url: https://www.mindlapse.ai
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.mindlapse.ai/security/
+  rewards: []
+  security_txt: https://www.mindlapse.ai/.well-known/security.txt
+  source: https://www.mindlapse.ai/security/
+  source_name: Mindlapse security page
+  comment: The French cyber risk software company takes reports at security@mindlapse.ai.
+
+- name: ENENSYS
+  url: https://www.enensys.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.enensys.com/.well-known/security.txt
+  source: https://www.enensys.com
+  source_name: ENENSYS website
+  comment: The French broadcasting technology company gives security@enensys.com.
+
+- name: Private Corner
+  url: https://www.private-corner.eu
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.private-corner.eu/.well-known/security.txt
+  source: https://www.private-corner.eu
+  source_name: Private Corner website
+  comment: The French private equity manager gives security@private-corner.eu.
+
+- name: Natalia
+  url: https://getnatalia.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://getnatalia.com/.well-known/security.txt
+  source: https://getnatalia.com
+  source_name: Natalia website
+  comment: The French AI phone and message assistant gives security@getnatalia.com.
+
+- name: Upsun
+  url: https://upsun.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://upsun.com/trust-center/security/responsible-disclosure/
+  rewards: []
+  security_txt: https://upsun.com/.well-known/security.txt
+  source: https://upsun.com/trust-center/security/responsible-disclosure/
+  source_name: Upsun disclosure policy
+  comment: The French cloud platform, formerly Platform.sh, takes reports at security@upsun.com. Good reports can lead to an invitation to its private bug bounty.
+
+- name: Nameshield
+  url: https://www.nameshield.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.nameshield.com/policy.html
+  rewards: []
+  security_txt: https://nameshield.com/.well-known/security.txt
+  source: https://www.nameshield.com/policy.html
+  source_name: Nameshield disclosure policy
+  comment: The French domain name registrar takes reports at cert@nameshield.net.
+
+- name: SANTVIA
+  url: https://santvia.eu
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://santvia.eu/securite.html
+  rewards: []
+  security_txt: https://santvia.eu/.well-known/security.txt
+  source: https://santvia.eu/securite.html
+  source_name: SANTVIA disclosure policy
+  comment: The French software company takes reports at contact@santvia.eu and pays no rewards.
+
+- name: VeriQloud
+  url: https://veriqloud.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://veriqloud.com/vulnerability_disclosure_policy.md
+  rewards: []
+  security_txt: https://veriqloud.com/.well-known/security.txt
+  source: https://veriqloud.com/vulnerability_disclosure_policy.md
+  source_name: VeriQloud disclosure policy
+  comment: The French quantum networking company takes reports at sysadmin@veriqloud.fr and pays no rewards.
+
+- name: Regorus
+  url: https://regorus.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://regorus.com/confiance
+  rewards: []
+  security_txt: https://regorus.com/.well-known/security.txt
+  source: https://regorus.com/confiance
+  source_name: Regorus trust page
+  comment: The French software for notaries takes reports at contact@regorus.com.
+
+- name: Greenweez
+  url: https://www.greenweez.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.greenweez.com/.well-known/security.txt
+  source: https://www.greenweez.com/.well-known/security.txt
+  source_name: Greenweez contact file
+  comment: The French online organic shop gives security@greenweez.com.
+
+- name: Finary
+  url: https://finary.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://finary.com/en/security
+  rewards: []
+  security_txt: https://finary.com/.well-known/security.txt
+  source: https://finary.com/en/security
+  source_name: Finary security page
+  comment: The French wealth tracking app takes reports at bugbounty@finary.com. Qualifying reporters are invited to its private bug bounty on YesWeHack.
+
+- name: Sagemcom
+  url: https://www.sagemcom.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.sagemcom.com/fr/sagemcom-csirt
+  rewards: []
+  security_txt: https://www.sagemcom.com/.well-known/security.txt
+  source: https://www.sagemcom.com/fr/sagemcom-csirt
+  source_name: Sagemcom CSIRT page
+  comment: The French maker of broadband devices and smart meters takes reports at csirt@sagemcom.com.
+
+- name: Deltablot
+  url: https://www.deltablot.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.deltablot.com/security/
+  rewards: []
+  security_txt: https://www.elabftw.net/.well-known/security.txt
+  source: https://www.deltablot.com/security/
+  source_name: Deltablot disclosure policy
+  comment: The French company behind the eLabFTW lab notebook takes reports at security@deltablot.email. It no longer pays rewards.
+
+- name: Medulla
+  url: https://medulla-tech.io
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://github.com/medulla-tech/.github/blob/main/SECURITY.md
+  rewards: []
+  security_txt: https://medulla-tech.io/.well-known/security.txt
+  source: https://medulla-tech.io
+  source_name: Medulla website
+  comment: The French device management software takes reports at security@medulla-tech.io.
+
+- name: Syniaps
+  url: https://syniaps.fr
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://syniaps.fr/securite
+  rewards: []
+  security_txt: https://syniaps.fr/.well-known/security.txt
+  source: https://syniaps.fr/securite
+  source_name: Syniaps disclosure policy
+  comment: The French AI agent company takes reports at security@syniaps.fr and pays no rewards.
+
+- name: Transacts
+  url: https://www.transacts.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.transacts.fr/.well-known/security.txt
+  source: https://www.transacts.fr
+  source_name: Transacts website
+  comment: The French digital agency gives security@transacts.fr.
+
+- name: Crédit Agricole
+  url: https://www.credit-agricole.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.credit-agricole.com/fr/politique-de-divulgation-des-vulnerabilites
+  rewards: []
+  source: https://www.credit-agricole.com/fr/politique-de-divulgation-des-vulnerabilites
+  source_name: Crédit Agricole disclosure policy
+  comment: The French banking group takes reports through the process on its policy page.
+
+- name: Crédit Mutuel
+  url: https://www.creditmutuel.fr
+  unit: Banque Transatlantique
+  unit_url: https://www.banquetransatlantique.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.banquetransatlantique.com/fr/informations-reglementaires/politique-de-divulgation-des-vulnerabilites.html
+  rewards: []
+  source: https://www.banquetransatlantique.com/fr/informations-reglementaires/politique-de-divulgation-des-vulnerabilites.html
+  source_name: Banque Transatlantique disclosure policy
+  comment: The French private bank takes reports through the process on its policy page.
+
+- name: Crédit Mutuel
+  url: https://www.creditmutuel.fr
+  unit: Monabanq
+  unit_url: https://www.monabanq.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.monabanq.com/fr/politique-de-divulgation-de-vulnerabilites.html
+  rewards: []
+  source: https://www.monabanq.com/fr/politique-de-divulgation-de-vulnerabilites.html
+  source_name: Monabanq disclosure policy
+  comment: The French online bank takes reports through the group's IT company, Euro-Information.
+
+- name: Bubendorff
+  url: https://www.bubendorff.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.bubendorff.com/psirt/
+  rewards: []
+  source: https://www.bubendorff.com/psirt/
+  source_name: Bubendorff disclosure policy
+  comment: The French maker of roller shutters takes reports through its website and pays no rewards.
+
+- name: Whaller
+  url: https://whaller.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://whaller.com/fr/csirt
+  rewards: []
+  source: https://whaller.com/fr/csirt
+  source_name: Whaller CSIRT page
+  comment: The French collaboration platform takes reports at vdp.whaller.com and mentions a bug bounty without public terms.
+
+- name: Atos
+  url: https://atos.net
+  unit: Eviden
+  unit_url: https://eviden.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://eviden.com/en/product-security
+  rewards: []
+  security_txt: https://eviden.com/.well-known/security.txt
+  source: https://eviden.com/en/product-security
+  source_name: Eviden product security page
+  comment: The French technology company takes reports at cert@atos.net and pays no rewards.
+
+- name: Zama
+  url: https://www.zama.org
+  platform: immunefi
+  visibility: public
+  type: bug-bounty
+  program_url: https://immunefi.com/bug-bounty/zama/scope/
+  rewards: [money]
+  source: https://www.zama.org/security
+  source_name: Zama disclosure policy
+  comment: The French encryption company pays up to USD 250,000 for some smart contracts. Other reports go through GitHub.
+
+- name: Altares
+  url: https://www.altares.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.altares.com/.well-known/security.txt
+  source: https://www.altares.com
+  source_name: Altares website
+  comment: The French business data company gives security.alert@altares.com.
+
+- name: Heelio
+  url: https://heelio.io
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://heelio.io/securite
+  rewards: []
+  security_txt: https://heelio.io/.well-known/security.txt
+  source: https://heelio.io/securite
+  source_name: Heelio security page
+  comment: The French finance software takes reports at contact@heelio.io.
+
+- name: By-Hoster
+  url: https://by-hoster.net
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://by-hoster.net/.well-known/security.txt
+  source: https://by-hoster.net
+  source_name: By-Hoster website
+  comment: The French non-profit web host gives security@by-hoster.com.
+
+- name: Getlink
+  url: https://www.getlinkgroup.com
+  unit: Eurotunnel
+  unit_url: https://www.eurotunnel.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.eurotunnel.com/.well-known/security.txt
+  source: https://www.getlinkgroup.com
+  source_name: Getlink website
+  comment: The Channel Tunnel operator gives alerte-cybersecurity@eurotunnel.com.
+
+- name: ITESOFT
+  url: https://www.itesoft.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.itesoft.com/.well-known/security.txt
+  source: https://www.itesoft.com
+  source_name: ITESOFT website
+  comment: The French document automation company gives security@itesoft.com.
+
+- name: Ivalua
+  url: https://www.ivalua.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.ivalua.com/.well-known/security.txt
+  source: https://www.ivalua.com
+  source_name: Ivalua website
+  comment: The French purchasing software company gives security@ivalua.com.
+
+- name: Diviant Studio
+  url: https://diviant.studio
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://diviant.studio/.well-known/security.txt
+  source: https://diviant.studio
+  source_name: Diviant Studio website
+  comment: The French web studio gives security@diviant.studio.
+
+- name: Inspeere
+  url: https://inspeere.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://inspeere.com/.well-known/security.txt
+  source: https://inspeere.com
+  source_name: Inspeere website
+  comment: The French data backup company gives security@inspeere.com.
+
+- name: Mapado
+  url: https://www.mapado.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.mapado.com/security/
+  rewards: []
+  security_txt: https://mapado.com/.well-known/security.txt
+  source: https://www.mapado.com/security/
+  source_name: Mapado disclosure page
+  comment: The French ticketing software company takes reports at security@mapado.com and pays no rewards.
+
+- name: ElectroniSafe
+  url: https://electronisafe.cloud
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://electronisafe.cloud/securite.html
+  rewards: []
+  security_txt: https://electronisafe.cloud/.well-known/security.txt
+  source: https://electronisafe.cloud/securite.html
+  source_name: ElectroniSafe disclosure page
+  comment: The French camera intelligence company takes reports at security@electronisafe.fr and pays no rewards.
+
+- name: Ornikar
+  url: https://www.ornikar.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://vdp.ornikar.com
+  rewards: []
+  security_txt: https://www.ornikar.com/.well-known/security.txt
+  source: https://www.ornikar.com/.well-known/security.txt
+  source_name: Ornikar contact file
+  comment: The French online driving school takes reports through its disclosure site or at security@ornikar.com.
+
+- name: Milvue
+  url: https://www.milvue.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.milvue.com/us/cvd/
+  rewards: []
+  security_txt: https://www.milvue.com/.well-known/security.txt
+  source: https://www.milvue.com/us/cvd/
+  source_name: Milvue disclosure policy
+  comment: The French radiology software company takes reports at support@milvue.com.
+
+- name: Swily
+  url: https://swily.io
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://swily.io/securite
+  rewards: []
+  security_txt: https://swily.io/.well-known/security.txt
+  source: https://swily.io/securite
+  source_name: Swily security page
+  comment: The French software for home nurses takes reports at contact@swily.io.
+
+- name: Spiko
+  url: https://www.spiko.io
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.spiko.io/.well-known/security.txt
+  source: https://www.spiko.io
+  source_name: Spiko website
+  comment: The French cash investment company gives security@spiko.io.
+
+- name: SpecStream
+  url: https://specstream.ai
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://specstream.ai/security
+  rewards: []
+  security_txt: https://specstream.ai/.well-known/security.txt
+  source: https://specstream.ai/security
+  source_name: SpecStream security page
+  comment: The French web data company takes reports at support@specstream.ai and pays no rewards.
+
+- name: Wiki Valley
+  url: https://wiki-valley.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://wiki-valley.com/.well-known/security.txt
+  source: https://wiki-valley.com
+  source_name: Wiki Valley website
+  comment: The French wiki hosting company gives security20280101@wiki-valley.com. The address changes with the expiry date of the contact file.
+
+- name: ReefTox
+  url: https://reeftox.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://reeftox.com/.well-known/security.txt
+  source: https://reeftox.com
+  source_name: ReefTox website
+  comment: The French coral toxicity testing company gives security@reeftox.com.
+
+- name: SealTrust
+  url: https://sealtrust.io
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://sealtrust.io/en/security
+  rewards: []
+  security_txt: https://sealtrust.io/.well-known/security.txt
+  source: https://sealtrust.io/en/security
+  source_name: SealTrust security page
+  comment: The French digital product passport company takes reports at contact@sealtrust.io.
+
+- name: Pellenc ST
+  url: https://www.pellencst.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.pellencst.com/security/vulnerability-disclosure-policy
+  rewards: []
+  security_txt: https://pellencst.com/.well-known/security.txt
+  source: https://www.pellencst.com/security/vulnerability-disclosure-policy
+  source_name: Pellenc ST disclosure policy
+  comment: The French maker of waste sorting machines takes reports at security@pellencst.com.
+
+- name: Tolteck
+  url: https://www.tolteck.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.tolteck.com/.well-known/security.txt
+  source: https://www.tolteck.com
+  source_name: Tolteck website
+  comment: The French quote and invoice software gives security@tolteck.com.
+
+- name: Reporters Without Borders
+  url: https://rsf.org
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://rsf.org/.well-known/security.txt
+  source: https://rsf.org
+  source_name: Reporters Without Borders website
+  comment: The press freedom organization, based in Paris, gives infosec@rsf.org.
+
+- name: Sculpteo
+  url: https://www.sculpteo.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.sculpteo.com/.well-known/security.txt
+  source: https://www.sculpteo.com
+  source_name: Sculpteo website
+  comment: The French 3D printing service gives security@sculpteo.com.
+
+- name: Cozymasque
+  url: https://cozymasque.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://cozymasque.fr/.well-known/security.txt
+  source: https://cozymasque.fr
+  source_name: Cozymasque website
+  comment: The French sleep mask shop gives security@cozymasque.fr.
+
+- name: Bleam
+  url: https://bleam.app
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://bleam.app/fr/security
+  rewards: []
+  security_txt: https://bleam.app/.well-known/security.txt
+  source: https://bleam.app/fr/security
+  source_name: Bleam disclosure page
+  comment: The French browser extension for resale sites takes reports through its security page. It pays no rewards but thanks reporters by name.
+
+- name: HarfangLab
+  url: https://harfanglab.io
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://harfanglab.io/security/
+  rewards: []
+  security_txt: https://harfanglab.io/.well-known/security.txt
+  source: https://harfanglab.io/security/
+  source_name: HarfangLab disclosure page
+  comment: The French endpoint security company takes reports at security@harfanglab.io.
+
+- name: Naïo Technologies
+  url: https://www.naio-technologies.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.naio-technologies.com/en/cvd
+  rewards: []
+  security_txt: https://naio-technologies.com/.well-known/security.txt
+  source: https://www.naio-technologies.com/en/cvd
+  source_name: Naïo Technologies disclosure policy
+  comment: The French farm robot maker takes reports at cyber@naio-technologies.com.
+
+- name: Greenway
+  url: https://greenway.care
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://greenway.care/.well-known/security.txt
+  source: https://greenway.care
+  source_name: Greenway website
+  comment: The French payment card company for businesses gives security@greenway.care.
+
+- name: France Industrie
+  url: https://www.franceindustrie.org
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.franceindustrie.org/.well-known/security.txt
+  source: https://www.franceindustrie.org
+  source_name: France Industrie website
+  comment: The French industry association gives security@franceindustrie.org.
+
+- name: Métropole de Lyon
+  url: https://www.grandlyon.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.grandlyon.com/security.txt
+  source: https://www.grandlyon.com
+  source_name: Métropole de Lyon website
+  comment: The Lyon metropolitan authority gives ssi@grandlyon.com.
+
+- name: Hôpital du Pays Salonais
+  url: https://www.ch-salon.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.ch-salon.fr/.well-known/security.txt
+  source: https://www.ch-salon.fr
+  source_name: Hospital website
+  comment: The public hospital in Salon-de-Provence gives security@ch-salon.fr.
+
+- name: Desoutter
+  url: https://www.desouttertools.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.desouttertools.com/en/legal/vulnerability-incident-reporting
+  rewards: []
+  source: https://www.desouttertools.com/en/legal/vulnerability-incident-reporting
+  source_name: Desoutter reporting page
+  comment: The French maker of industrial assembly tools, part of Atlas Copco, takes reports through its website.
+
+- name: Euro-Information
+  url: https://www.e-i.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.e-i.com/fr/informations-reglementaires/politique-de-divulgation-de-vulnerabilites.html
+  rewards: []
+  source: https://www.e-i.com/fr/informations-reglementaires/politique-de-divulgation-de-vulnerabilites.html
+  source_name: Euro-Information disclosure policy
+  comment: The IT company of the French bank Crédit Mutuel takes reports through the process on its policy page.
+
+- name: Urna
+  url: https://geturna.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://geturna.com/security
+  rewards: []
+  source: https://geturna.com/security
+  source_name: Urna security page
+  comment: The French render service for Blender takes reports at security@geturna.com.
+
+- name: Idun Group
+  url: https://idun-group.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://idun-group.com/fr/trust-center
+  rewards: []
+  source: https://idun-group.com/fr/trust-center
+  source_name: Idun Group trust page
+  comment: The French AI software company takes reports at dpo@idun-group.com.
+
+- name: intuitem
+  url: https://intuitem.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://intuitem.com/security
+  rewards: []
+  security_txt: https://intuitem.com/.well-known/security.txt
+  source: https://intuitem.com/security
+  source_name: intuitem security page
+  comment: The French maker of CISO Assistant takes reports at security@intuitem.com. The contact file has expired.
+
+- name: Leocare
+  url: https://leocare.eu
+  platform: none
+  visibility: public
+  type: bug-bounty
+  status: paused
+  program_url: https://leocare.eu/fr/bug-bounty/
+  rewards: []
+  source: https://leocare.eu/fr/bug-bounty/
+  source_name: Leocare bug bounty page
+  comment: The French insurance company runs its own bug bounty, which is on hold while it is reworked.
+
+- name: United Heroes
+  url: https://www.united-heroes.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.united-heroes.com/security
+  rewards: []
+  source: https://www.united-heroes.com/security
+  source_name: United Heroes security page
+  comment: The French wellbeing app for companies links its disclosure policy from this page.
+
+- name: AXYS Consultants
+  url: https://www.axys-consultants.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.axys-consultants.com/.well-known/security.txt
+  source: https://www.axys-consultants.com
+  source_name: AXYS Consultants website
+  comment: The French consulting company gives cybersecurite@axys-consultants.com.
+
+- name: Tivoly
+  url: https://www.tivoly.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.tivoly.com/.well-known/security.txt
+  source: https://www.tivoly.com
+  source_name: Tivoly website
+  comment: The French cutting tool maker gives security@tivoly.com.
+
+- name: Diabet'
+  url: https://diabet.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://diabet.fr/.well-known/security.txt
+  source: https://diabet.fr
+  source_name: Diabet' website
+  comment: The French diabetes clinic gives security@diabet.fr.
+
+- name: Logisteasy
+  url: https://logisteasy.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://logisteasy.fr/.well-known/security.txt
+  source: https://logisteasy.fr
+  source_name: Logisteasy website
+  comment: The French customs and import company gives security@logisteasy.fr.
+
+- name: Forhia
+  url: https://forhia.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://forhia.fr/.well-known/security.txt
+  source: https://forhia.fr
+  source_name: Forhia website
+  comment: The French employer brand platform gives security@forhia.fr.
+
+- name: Kameo
+  url: https://agence-kameo.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://agence-kameo.fr/.well-known/security.txt
+  source: https://agence-kameo.fr
+  source_name: Kameo website
+  comment: The French web agency gives security@agence-kameo.fr.
+
+- name: PrestaShop
+  url: https://prestashop.com
+  platform: yeswehack
+  visibility: public
+  type: bug-bounty
+  status: paused
+  program_url: https://www.prestashop-project.org/security/bug-bounty/
+  rewards: []
+  source: https://www.prestashop-project.org/security/security-policy/
+  source_name: PrestaShop security policy
+  comment: The bug bounty of the French online shop software is paused. Reports still go to its security address by email.
+
+- name: Cloud-IAM
+  url: https://www.cloud-iam.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.cloud-iam.com/security
+  rewards: []
+  security_txt: https://www.cloud-iam.com/.well-known/security.txt
+  source: https://www.cloud-iam.com/security
+  source_name: Cloud-IAM security page
+  comment: The French login management service takes reports at security@support.cloud-iam.com. It gives details of its bug bounty only on request.
+
+- name: Crédit Mutuel
+  url: https://www.creditmutuel.fr
+  unit: Crédit Mutuel Factoring
+  unit_url: https://www.creditmutuel-factoring.eu
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.creditmutuel-factoring.eu/fr/politique-de-divulgation-de-vulnerabilites.html
+  rewards: []
+  source: https://www.creditmutuel-factoring.eu/fr/politique-de-divulgation-de-vulnerabilites.html
+  source_name: Crédit Mutuel Factoring disclosure policy
+  comment: The French invoice finance company takes reports through the process on its policy page.
+
+- name: Groupe SEB
+  url: https://www.groupeseb.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.groupeseb.com/fr/page-securite
+  rewards: []
+  source: https://www.groupeseb.com/fr/page-securite
+  source_name: Groupe SEB security page
+  comment: The French maker of Tefal and Moulinex appliances takes reports through its security page.
+
+- name: Heetch
+  url: https://www.heetch.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.heetch.com/security
+  rewards: []
+  source: https://www.heetch.com/security
+  source_name: Heetch disclosure policy
+  comment: The French ride service takes reports at security@heetch.com. It pays no rewards but may thank reporters in public.
+
+- name: Marvin
+  url: https://marvins.ai
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://marvins.ai/securite
+  rewards: []
+  source: https://marvins.ai/securite
+  source_name: Marvin security page
+  comment: The French recruiting software company takes reports at contact@marvinrecruiter.com.
+
+- name: Huwise
+  url: https://www.huwise.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.huwise.com/en/security/
+  rewards: []
+  source: https://www.huwise.com/en/security/
+  source_name: Huwise security page
+  comment: The French data platform, formerly Opendatasoft, takes reports at security@huwise.com.
+
+- name: Transatel
+  url: https://www.transatel.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.transatel.com/responsible-disclosure-policy/
+  rewards: []
+  source: https://www.transatel.com/responsible-disclosure-policy/
+  source_name: Transatel disclosure policy
+  comment: The French mobile connectivity company, part of NTT, takes reports at security-disclosure@transatel.com.
+
+- name: Voltalis
+  url: https://www.voltalis.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.voltalis.com/securite
+  rewards: []
+  source: https://www.voltalis.com/securite
+  source_name: Voltalis security page
+  comment: The French energy saving company takes reports at security@voltalis.com.
+
+- name: Diaposi
+  url: https://diaposi.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://diaposi.com/fr/legal/security
+  rewards: []
+  source: https://diaposi.com/fr/legal/security
+  source_name: Diaposi security page
+  comment: The French slide conversion service takes reports at contact@diaposi.com and pays no rewards.
+
+- name: Credissimmo
+  url: https://credissimmo.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://credissimmo.fr/.well-known/security.txt
+  source: https://credissimmo.fr
+  source_name: Credissimmo website
+  comment: The French loan broker gives securite@credissimmo.fr.
+
+- name: UniSOC
+  url: https://unisoc.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://unisoc.fr/.well-known/security.txt
+  source: https://unisoc.fr
+  source_name: UniSOC website
+  comment: The French security monitoring company gives security@unisoc.fr.
+
+- name: Amundi
+  url: https://www.amundi.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://about.amundi.com/vulnerability-disclosure-policy
+  rewards: []
+  source: https://about.amundi.com/vulnerability-disclosure-policy
+  source_name: Amundi disclosure policy
+  comment: The French asset manager takes reports through the process on its policy page.
+
+- name: Genymobile
+  url: https://www.genymotion.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.genymotion.com/vulnerability-disclosure-policy-special-thanks/
+  rewards: [hall-of-fame]
+  source: https://www.genymotion.com/vulnerability-disclosure-policy-special-thanks/
+  source_name: Genymobile disclosure policy
+  comment: The French maker of the Genymotion Android emulator thanks reporters on its policy page.
+
+- name: Malakoff Humanis
+  url: https://www.malakoffhumanis.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.malakoffhumanis.com/politique-divulgation-vulnerabilites/
+  rewards: []
+  source: https://www.malakoffhumanis.com/politique-divulgation-vulnerabilites/
+  source_name: Malakoff Humanis disclosure policy
+  comment: The French health insurance and pension group takes reports through the process on its policy page.
+
+- name: Jayd
+  url: https://www.jayd.ai
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.jayd.ai/securite
+  rewards: []
+  security_txt: https://www.jayd.ai/.well-known/security.txt
+  source: https://www.jayd.ai/securite
+  source_name: Jayd security page
+  comment: The French AI company takes reports at contact@jayd.ai.
+
+- name: Poclain
+  url: https://poclain.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://poclain.com/fr/poclain-psirt
+  rewards: []
+  source: https://poclain.com/fr/poclain-psirt
+  source_name: Poclain PSIRT page
+  comment: The French maker of hydraulic motors takes reports at product.security@poclain.com.
+
+- name: VideoLAN
+  url: https://www.videolan.org
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.videolan.org/security/
+  rewards: []
+  source: https://www.videolan.org/security/
+  source_name: VideoLAN security page
+  comment: The French non-profit behind VLC media player takes reports at the address on its security page.
+
+- name: PROTYS
+  url: https://protys.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://protys.fr/.well-known/security.txt
+  source: https://protys.fr
+  source_name: PROTYS website
+  comment: The French worksite safety software gives rssi@protys.fr.
+
+- name: Firecell
+  url: https://firecell.io
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://firecell.io/.well-known/security.txt
+  source: https://firecell.io
+  source_name: Firecell website
+  comment: The French private 5G company takes reports through its service desk.
+
+- name: Corsair
+  url: https://www.flycorsair.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.flycorsair.com/.well-known/security.txt
+  source: https://www.flycorsair.com
+  source_name: Corsair website
+  comment: The French airline gives itsecurity@corsair.fr.
+
+- name: GEODIS
+  url: https://geodis.com
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.geodis.com/p/Policy
+  rewards: []
+  security_txt: https://geodis.com/.well-known/security.txt
+  source: https://vdp.geodis.com/p/Policy
+  source_name: GEODIS disclosure policy
+  comment: The French logistics company, part of SNCF, takes reports through its own form. The contact file has expired.
+
+- name: Verisure
+  url: https://www.verisure.fr
+  unit: Verisure France
+  unit_url: https://www.verisure.fr
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.verisure.fr/politique-de-divulgation-responsable
+  rewards: []
+  source: https://www.verisure.fr/politique-de-divulgation-responsable
+  source_name: Verisure disclosure policy
+  comment: The French unit of the alarm company takes reports through its form and pays no rewards.
+
+- name: Qwarks
+  url: https://www.qwarks.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.qwarks.fr/.well-known/security.txt
+  source: https://www.qwarks.fr
+  source_name: Qwarks website
+  comment: The French crypto asset service provider gives security@qwarks.fr.
+
+- name: Keleo
+  url: https://www.keleo.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.keleo.fr/.well-known/security.txt
+  source: https://www.keleo.fr
+  source_name: Keleo website
+  comment: The French IT services company gives security@keleo.fr.
+
+- name: Cashlab
+  url: https://cashlab.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://cashlab.fr/.well-known/security.txt
+  source: https://cashlab.fr
+  source_name: Cashlab website
+  comment: The French cash planning software gives security@cashlab.fr.
+
+- name: Orchestra Intelligence
+  url: https://www.orchestraintelligence.fr
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.orchestraintelligence.fr/trust-center
+  rewards: []
+  source: https://www.orchestraintelligence.fr/trust-center
+  source_name: Orchestra Intelligence trust page
+  comment: The French AI services company takes reports at sales@orchestraintelligence.fr.
+
+- name: Domino's Pizza
+  url: https://www.dominos.fr
+  unit: Domino's Pizza France
+  unit_url: https://www.dominos.fr
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.dominos.fr/nous-contacter/politique-de-divulgation-responsable/
+  rewards: []
+  source: https://www.dominos.fr/nous-contacter/politique-de-divulgation-responsable/
+  source_name: Domino's Pizza France disclosure policy
+  comment: The French unit publishes its own policy and takes reports at vulnerability@dominos.com.au.
+
+- name: Randstad
+  url: https://www.randstad.com
+  unit: Randstad France
+  unit_url: https://www.randstad.fr
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.randstad.fr/signaler-une-faille-securite/
+  rewards: []
+  source: https://www.randstad.fr/signaler-une-faille-securite/
+  source_name: Randstad France disclosure page
+  comment: The French unit of the staffing company takes reports through its own page.
+
+- name: ITDot
+  url: https://www.itdot.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.itdot.fr/.well-known/security.txt
+  source: https://www.itdot.fr
+  source_name: ITDot website
+  comment: The French IT hardware distributor gives security@itdot.fr.
+
+- name: Chronopost
+  url: https://www.chronopost.fr
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.chronopost.fr/fr/divulgation-de-vulnerabilites
+  rewards: [hall-of-fame]
+  source: https://www.chronopost.fr/fr/divulgation-de-vulnerabilites
+  source_name: Chronopost disclosure page
+  comment: The French parcel carrier, part of La Poste, takes reports through its form and thanks reporters by name.
+
+- name: Flytel
+  url: https://flytel.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://flytel.fr/.well-known/security.txt
+  source: https://flytel.fr
+  source_name: Flytel website
+  comment: The French mobile operator for cross-border workers gives securite@flytel.fr.
+
+- name: bioMérieux
+  url: https://www.biomerieux.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.biomerieux.com/fr/fr/notre-offre/cybersecurite/vulnerability-disclosure-.html
+  rewards: []
+  source: https://www.biomerieux.com/fr/fr/notre-offre/cybersecurite/vulnerability-disclosure-.html
+  source_name: bioMérieux disclosure policy
+  comment: The French medical testing company takes reports at disclosure-program@biomerieux.com.
+
+- name: USTS
+  url: https://usts.ai
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://usts.ai/cybersecurite/
+  rewards: []
+  security_txt: https://usts.ai/security.txt
+  source: https://usts.ai/cybersecurite/
+  source_name: USTS security page
+  comment: The French AI services company takes reports at contact@usts.ai.
+
+- name: Kerlink
+  url: https://www.kerlink.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.kerlink.com/vulnerabilities-and-incidents/
+  rewards: []
+  source: https://www.kerlink.com/vulnerabilities-and-incidents/
+  source_name: Kerlink disclosure policy
+  comment: The French maker of LoRa gateways takes product reports through the process on its policy page.
+
+- name: Skaleet
+  url: https://skaleet.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://skaleet.com/politique-de-divulgation-coordonnee-vulnerabilites
+  rewards: []
+  source: https://skaleet.com/politique-de-divulgation-coordonnee-vulnerabilites
+  source_name: Skaleet disclosure policy
+  comment: The French core banking software company, formerly TagPay, takes reports at security@skaleet.com.
+
+- name: Ringly
+  url: https://www.ringly.fr
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.ringly.fr/securite
+  rewards: []
+  source: https://www.ringly.fr/securite
+  source_name: Ringly security page
+  comment: The French AI consultancy takes reports at contact@ringly.fr.
+
+- name: Nitram
+  url: https://www.nitram.fr
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.nitram.fr/fr/fr/product-security
+  rewards: []
+  source: https://www.nitram.fr/fr/fr/product-security
+  source_name: Nitram product security page
+  comment: The French power supply company, part of CyberPower, takes product reports through its website.
+
+- name: Planzone
+  url: https://www.planzone.fr
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.planzone.fr/infos/securite
+  rewards: []
+  source: https://www.planzone.fr/infos/securite
+  source_name: Planzone security page
+  comment: The French project management software takes reports at support@planzone.com.
+
+- name: Mikura
+  url: https://mikura.fr
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://mikura.fr/securite
+  rewards: []
+  source: https://mikura.fr/securite
+  source_name: Mikura security page
+  comment: The French document management service takes reports at contact@mikura.fr and promises not to pursue reports made in good faith.
+
+- name: Shine
+  url: https://www.shine.fr
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://vdp.shine.co
+  rewards: []
+  source: https://vdp.shine.co
+  source_name: Shine disclosure policy
+  comment: The French business account provider takes reports through its form. It may pay a reward but does not promise one.
+
+- name: Axway
+  url: https://www.axway.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://trust.axway.com/
+  rewards: []
+  source: https://trust.axway.com/
+  source_name: Axway trust center
+  comment: The French integration software company, part of 74Software, takes reports through its trust center.
+
+- name: Allianz
+  unit: Allianz France
+  url: https://www.allianz.com
+  unit_url: https://www.allianz.fr
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.allianz.fr/p/Policy
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/9695007ZVIE64Z3JZ416
+  source_name: LEI register record
+  comment: The French unit of the insurer runs its own disclosure portal.
+
+- name: CMA CGM
+  url: https://www.cma-cgm.com
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.cma-cgm.com/p/Policy
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/969500BZJ49IICIBZZ08
+  source_name: LEI register record
+  comment: The shipping and logistics group in Marseille.
+
+- name: Groupe Rocher
+  url: https://groupe-rocher.com
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.groupe-rocher.com/p/Policy
+  rewards: []
+  comment: The French cosmetics group behind Yves Rocher.
+
+- name: Cegid
+  url: https://www.cegid.com
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.cegid.com/p/Policy
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/969500P65RIUGCL3D981
+  source_name: LEI register record
+  comment: The business software company in Lyon.
+
+- name: Compagnie des Alpes
+  url: https://www.compagniedesalpes.com
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.compagniedesalpes.com/p/Policy
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/96950029IN3GW457GG90
+  source_name: LEI register record
+  comment: Covers the whole group, such as Futuroscope, Parc Astérix, Grévin, Walibi, France Miniature, MMV and the Grand Massif and Paradiski ski areas.
+
+- name: Gecina
+  url: https://www.gecina.fr
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.gecina.fr/p/Policy
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/9695003E4MMA10IBTR26
+  source_name: LEI register record
+  comment: The property company in Paris.
+
+- name: La France Mutualiste
+  url: https://www.la-france-mutualiste.fr
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.la-france-mutualiste.fr/p/Politique-divulgation-vulnerabilites
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/96950033OQXKUHSAFU61
+  source_name: LEI register record
+  comment: The French mutual insurer for savings and pensions.
+
+- name: Radiance Mutuelle
+  url: https://www.radiance.fr
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.radiance.fr/p/Politique-divulgation-vulnerabilites
+  rewards: []
+  comment: The French health insurance mutual.
+
+- name: Groupe Roullier
+  url: https://www.roullier.com
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.roullier.com/p/Policy
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/969500MCSA1PVSLEUF05
+  source_name: LEI register record
+  comment: The fertilizer and animal nutrition group in Saint-Malo.
+
+- name: Coopérative U
+  url: https://www.magasins-u.com
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.magasins-u.com/p/Policy
+  rewards: []
+  comment: The French supermarket cooperative behind Super U and Hyper U.
+
+- name: Lifen
+  url: https://www.lifen.fr
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.lifen.fr/p/index
+  rewards: []
+  comment: The French health data exchange company.
+
+- name: Ville de Marseille
+  url: https://www.marseille.fr
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.mairie-marseille.fr/p/Policy
+  rewards: []
+  source: https://vdp.mairie-marseille.fr/p/Policy
+  source_name: Ville de Marseille disclosure policy
+  comment: The city of Marseille runs its own disclosure portal.

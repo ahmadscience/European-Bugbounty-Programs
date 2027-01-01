@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in the United Kingdom: 52 bug bounties, 231 disclosure policies and 142 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in the United Kingdom: 52 bug bounties, 234 disclosure policies and 145 security contacts, each with a link to its source.
 
-**433 named entries** · 425 active · 5 uncertain · 3 paused
+**439 named entries** · 431 active · 5 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (49) · [Private bug bounties](#private-bug-bounties) (6) · [Disclosure policies](#disclosure-policies) (236) · [Contact only](#contact-only) (142) · [Hall of Fame](#hall-of-fame) (30)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (49) · [Private bug bounties](#private-bug-bounties) (6) · [Disclosure policies](#disclosure-policies) (239) · [Contact only](#contact-only) (145) · [Hall of Fame](#hall-of-fame) (30)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -124,6 +124,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Ceidwad](https://ceidwad.co.uk)|[Policy](https://ceidwad.co.uk/security)|-|The UK cyber security company for schools takes reports at security@ceidwad.co.uk. It pays no rewards.|
 |[Centrica](https://www.centrica.com) - [British Gas](https://www.britishgas.co.uk)|[Policy](https://www.britishgas.co.uk/legal-compliance/responsible-disclosure.html)|-|-|
 |[Centrica](https://www.centrica.com) - [Hive](https://www.hivehome.com)|[Policy](https://www.hivehome.com/security)|-|Covers the Hive smart home products. The company is based in Windsor.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/21380023Y6ICVWEKP561)|
+|[Checkout.com](https://www.checkout.com)|[Policy](https://www.checkout.com/vulnerability-disclosure)|-|The British payment company takes reports through its website.|
 |[Chip](https://www.getchip.uk)|[Policy](https://www.getchip.uk/security/vulnerability-disclosure-policy)<br>[security.txt](https://getchip.uk/.well-known/security.txt)|-|The UK savings app takes reports at security@getchip.uk. It pays no rewards.|
 |[ChurchSuite](https://www.churchsuite.com)|[Policy](https://churchsuite.com/security/vulnerability-disclosure-policy/)<br>[security.txt](https://churchsuite.com/.well-known/security.txt)|-|The UK church management software takes reports at support@churchsuite.com. It pays no rewards.|
 |[City of York Council](https://www.york.gov.uk)|[Policy](https://www.york.gov.uk/security)<br>[security.txt](https://www.york.gov.uk/.well-known/security.txt)|-|-|
@@ -177,6 +178,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Hitachi Rail](https://www.hitachirail.com)|[Policy](https://www.hitachirail.com/media/re0d1h54/coordinated_vulnerability_disclosure_policy.pdf)<br>[security.txt](https://hitachirail.com/.well-known/security.txt)|-|The coordinated disclosure policy of the London-based rail company takes reports at cert@hitachirail.com. Its parent is Hitachi in Japan.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/213800LPXQQUVDXSN309)|
 |[Home Group](https://www.homegroup.org.uk)|[Policy](https://www.homegroup.org.uk/about-us/corporate/transparency/security-disclosure-policy)<br>[security.txt](https://homegroup.org.uk/.well-known/security.txt)|-|The UK housing association takes reports at securitydisclosure@homegroup.org.uk.|
 |[HoyCall](https://hoycall.co.uk)|[Policy](https://hoycall.co.uk/security)<br>[security.txt](https://hoycall.no/.well-known/security.txt)|-|The phone assistant company confirms reports within 5 working days. Reports go to security@hoycall.com.<br>[HoyCall privacy policy](https://hoycall.no/privacy)|
+|[IG Group](https://www.ig.com)|[YesWeHack](https://www.ig.com/uk/vdp)|-|The British trading company also covers tastytrade. Reports go through its portal at vdp.ig.com.<br>[IG disclosure portal](https://vdp.ig.com/p/Policy)|
 |[Imagination Technologies](https://www.imaginationtech.com)|[Policy](https://www.imaginationtech.com/product-security-policy/)|-|The chip designer takes reports at product.security@imgtec.com and has no product bug bounty.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/imaginationtech)|
 |[Immediate](https://www.immediate.co.uk)|[Policy](https://www.immediate.co.uk/security-disclosure-policy/)|-|The UK magazine publisher takes reports at digital-security@immediate.co.uk. It has no paid bug bounty.|
 |[Imperial War Museums](https://www.iwm.org.uk)|[Policy](https://www.iwm.org.uk/corporate/policies/vulnerability-reporting)<br>[security.txt](https://www.iwm.org.uk/.well-known/security.txt)|-|The UK museum group takes reports through its website. The contact file expired in February 2026.|
@@ -197,6 +199,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Lighting Control](https://lightingcontrol.co.uk)|[Policy](https://lightingcontrol.co.uk/security-policy/)<br>[security.txt](https://lightingcontrol.co.uk/wp-content/uploads/2026/10/security.txt)|-|The UK maker of lighting control software takes reports at security@lightingcontrol.co.uk.|
 |[Linaro](https://www.linaro.org) - [Trusted Firmware](https://www.trustedfirmware.org)|[Policy](https://general.docs.trustedfirmware.org/en/latest/security_center/incident_handling_process.html)|-|The Trusted Firmware process takes reports at security@lists.trustedfirmware.org. Arm runs a separate bounty for the same projects on Intigriti.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/Linaro)|
 |[LINETS](https://linets.gov.uk)|[Policy](https://www.linets.gov.uk/vulnerability-reporting)<br>[security.txt](https://linets.gov.uk/.well-known/security.txt)|-|The legal information network for Scotland takes reports through its website. It pays no rewards. The contact file expired in January 2024.|
+|[LivaNova](https://www.livanova.com)|[Policy](https://www.livanova.com/en-us/security)|-|The British medical device company takes product reports at productsecurity@livanova.com.|
 |[Liverpool Victoria](https://www.lv.com)|[HackerOne](https://hackerone.com/liverpool_victoria)|-|-|
 |[Logiq Consulting](https://www.logiq.co.uk)|[Policy](https://www.logiq.co.uk/security-policy/)<br>[security.txt](https://logiq.co.uk/.well-known/security.txt)|-|The UK cyber security consultancy takes reports at security@logiq.co.uk. The contact file expired in October 2026.|
 |[London Metropolitan University](https://www.londonmet.ac.uk)|[Policy](https://www.londonmet.ac.uk/.well-known/svr.html)<br>[security.txt](https://www.londonmet.ac.uk/.well-known/security.txt)|-|The UK university takes reports at security@londonmet.ac.uk. It pays no rewards.|
@@ -387,8 +390,10 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Hargreaves Lansdown](https://www.hl.co.uk)|[security.txt](https://www.hl.co.uk/.well-known/security.txt)|The security.txt points to a hosted vulnerability disclosure portal.|
 |[Harlow Council](https://www.harlow.gov.uk)|[security.txt](https://www.harlow.gov.uk/.well-known/security.txt)|The district council in Essex gives it.security@harlow.gov.uk.<br>[Harlow Council website](https://www.harlow.gov.uk)|
 |[Honest Burgers](https://www.honestburgers.co.uk)|[security.txt](https://well-known.honestburgers.co.uk/.well-known/security.txt)|The UK burger restaurant chain gives security@honestburgers.co.uk.<br>[Honest Burgers website](https://www.honestburgers.co.uk)|
+|[IHG Hotels & Resorts](https://www.ihg.com)|[security.txt](https://www.ihg.com/.well-known/security.txt)|The British hotel group gives responsibledisclosure@ihg.com. Its policy page blocks automated reading.|
 |[InstaVolt](https://instavolt.com)|[security.txt](https://instavolt.com/.well-known/security.txt)|The contact file of the car charging network in Basingstoke gives security@instavolt.com and expires on 2027-01-01.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/2594005108LP4UC3Z379)|
 |[Islington Council](https://www.islington.gov.uk)|[security.txt](https://www.islington.gov.uk/.well-known/security.txt)|The London borough council gives cybersecurity@islington.gov.uk.<br>[Islington Council website](https://www.islington.gov.uk)|
+|[JCB](https://www.jcb.com)|[security.txt](https://www.jcb.com/.well-known/security.txt)|The British maker of construction machinery gives psirt@jcb.com and security-report@jcb.com.|
 |[JobStaq](https://jobstaq.co.uk)|[security.txt](https://jobstaq.co.uk/.well-known/security.txt)|The UK field service software gives security@jobstaq.co.uk.<br>[JobStaq website](https://jobstaq.co.uk)|
 |[Kedos Consulting](https://www.kedos.co.uk)|[security.txt](https://kedos.co.uk/.well-known/security.txt)|The UK technical consultancy gives security@kedos.co.uk.<br>[Kedos Consulting website](https://www.kedos.co.uk/)|
 |[Keen Property 1](https://planningportal.im) - [Planning Portal IoM](https://planningportal.im)|[security.txt](https://planningportal.im/.well-known/security.txt)|The contact file gives contact@planningportal.im and expires on 2027-12-01. Keen Property 1 Ltd in London runs the independent planning data site for the Isle of Man.<br>[Planning Portal IoM about page](https://planningportal.im/about)|
@@ -469,6 +474,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Westminster Adult Education Service](https://www.waes.ac.uk)|[security.txt](https://waes.ac.uk/.well-known/security.txt)|The adult education college in London gives security@waes.ac.uk.<br>[Westminster Adult Education Service website](https://www.waes.ac.uk/)|
 |[Which?](https://www.which.co.uk)|[security.txt](https://www.which.co.uk/.well-known/security.txt)|-|
 |[WWT](https://www.wwt.org.uk)|[security.txt](https://www.wwt.org.uk/.well-known/security.txt)|The UK wetland conservation charity gives security@wwt.org.uk.<br>[WWT website](https://www.wwt.org.uk)|
+|[XTX Markets](https://www.xtxmarkets.com)|[security.txt](https://www.xtxmarkets.com/.well-known/security.txt)|The British trading company gives security@xtxmarkets.com.<br>[XTX Markets website](https://www.xtxmarkets.com)|
 |[Yopa](https://www.yopa.co.uk)|[security.txt](https://www.yopa.co.uk/.well-known/security.txt)|The UK estate agent gives security@yopa.co.uk.<br>[Yopa website](https://www.yopa.co.uk)|
 |[Zen Internet](https://www.zen.co.uk)|[security.txt](https://www.zen.co.uk/.well-known/security.txt)|-|
 |[Zilch](https://www.zilch.com)|[security.txt](https://www.zilch.com/.well-known/security.txt)|-|

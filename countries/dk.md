@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Denmark: 3 bug bounties, 44 disclosure policies and 49 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Denmark: 3 bug bounties, 44 disclosure policies and 50 security contacts, each with a link to its source.
 
-**101 named entries** · 96 active · 5 uncertain · 0 paused
+**102 named entries** · 97 active · 5 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (3) · [Disclosure policies](#disclosure-policies) (46) · [Contact only](#contact-only) (52) · [Hall of Fame](#hall-of-fame) (3)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (3) · [Disclosure policies](#disclosure-policies) (46) · [Contact only](#contact-only) (53) · [Hall of Fame](#hall-of-fame) (3)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -105,6 +105,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Grundejernes Investeringsfond](https://gi.dk)|[security.txt](https://gi.dk/.well-known/security.txt)|The Copenhagen fund for rental property owners gives security@gi.dk.<br>[GI site footer, CVR 26092515](https://gi.dk)|
 |[HOODI](https://hoodi.dk)|[security.txt](https://hoodi.dk/.well-known/security.txt)|The software company for homeowners' associations in Hillerød gives security@hoodi.dk.<br>[HOODI site footer, CVR 43993283](https://hoodi.dk)|
 |[iMusic](https://imusic.dk)|[security.txt](https://imusic.es/security.txt)|The contact file of the music shop near Aarhus gives security@imusic.dk and has no expiry date.<br>[iMusic contact page](https://imusic.dk/page/contact)|
+|[INVISIO](https://invisio.com)|[security.txt](https://invisio.com/.well-known/security.txt)|The Danish maker of tactical headsets gives product-security@invisio.com.<br>[INVISIO contact page](https://invisio.com/contact/)|
 |[JYSK](https://www.jysk.com)|[security.txt](https://www.jysk.com/.well-known/security.txt)|-|
 |[Københavns Kommune](https://www.kk.dk)|[security.txt](https://www.kk.dk/.well-known/security.txt)|City of Copenhagen.|
 |[Købersmægler](https://koebersmaegler.dk)|[security.txt](https://koebersmaegler.dk/.well-known/security.txt)|The home buyer advisory company in Copenhagen gives security@koebersmaegler.dk.<br>[Købersmægler site footer, CVR 36391030](https://koebersmaegler.dk)|

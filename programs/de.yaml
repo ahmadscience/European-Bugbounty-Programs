@@ -11832,3 +11832,106 @@
   source: https://www.supermagnete.de/eng/
   source_name: supermagnete website
   comment: The magnet shop run by Webcraft GmbH in Gottmadingen gives security@webcraft.ch.
+
+- name: Diehl
+  url: https://www.diehl.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.diehl.com/security.txt
+  source: https://www.diehl.com
+  source_name: Diehl website
+  comment: The German industrial group gives cybersecurity@diehl.com.
+
+- name: Trade Republic
+  url: https://traderepublic.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://traderepublic.com/.well-known/security.txt
+  source: https://traderepublic.com
+  source_name: Trade Republic website
+  comment: The German broker and bank gives security@traderepublic.com.
+
+- name: KSB
+  url: https://www.ksb.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.ksb.com/en-global/product-security
+  rewards: []
+  security_txt: https://www.ksb.com/.well-known/security.txt
+  source: https://www.ksb.com/en-global/product-security
+  source_name: KSB product security page
+  comment: The German pump and valve maker takes reports at product_security@ksb.com.
+
+- name: Everllence
+  url: https://www.everllence.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.everllence.com/cybersecurity
+  rewards: []
+  source: https://www.everllence.com/cybersecurity
+  source_name: Everllence cyber security page
+  comment: The German engine maker, formerly MAN Energy Solutions, takes reports at cybersecurity@everllence.com and, for products, at cybersecurity-ot@everllence.com.
+
+- name: Hager Group
+  url: https://hagergroup.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://hagergroup.com/fr/politique-de-divulgation-des-vulnerabilites
+  rewards: []
+  source: https://hagergroup.com/fr/politique-de-divulgation-des-vulnerabilites
+  source_name: Hager Group disclosure policy
+  comment: The electrical equipment maker based in Blieskastel takes reports through the process on its policy page and pays no rewards.
+
+- name: TII Group
+  url: https://www.tii-group.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.tii-group.com/fr/securite/politique-de-divulgation
+  rewards: []
+  source: https://www.tii-group.com/fr/securite/politique-de-divulgation
+  source_name: TII Group disclosure policy
+  comment: The German maker of heavy transport vehicles, which owns Nicolas and Scheuerle, takes product reports at psirt@tii-group.com.
+
+- name: devolo
+  url: https://www.devolo.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.devolo.fr/fr/cyber-sicherheit-168
+  rewards: []
+  source: https://www.devolo.fr/fr/cyber-sicherheit-168
+  source_name: devolo security page
+  comment: The German maker of powerline and Wi-Fi adapters takes reports at product-security@devolo.de.
+
+- name: Stiebel Eltron
+  url: https://www.stiebel-eltron.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.stiebel-eltron.com/en/home/company/Compliance/cybersecurity.html
+  rewards: []
+  security_txt: https://www.stiebel-eltron.com/.well-known/security.txt
+  source: https://www.stiebel-eltron.com/en/home/company/Compliance/cybersecurity.html
+  source_name: Stiebel Eltron security page
+  comment: The German maker of heat pumps and water heaters takes reports at security@stiebel-eltron.com.
+
+- name: Bosch
+  url: https://www.bosch.com
+  unit: BSH Home Appliances
+  unit_url: https://www.bosch-home.fr
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.bosch-home.fr/juridique/mentions-legales/signaler-faille-securite
+  rewards: []
+  source: https://www.bosch-home.fr/juridique/mentions-legales/signaler-faille-securite
+  source_name: Bosch home appliances reporting page
+  comment: The home appliance unit of Bosch takes product reports through its own page.

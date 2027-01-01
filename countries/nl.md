@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in the Netherlands: 38 bug bounties, 551 disclosure policies and 351 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in the Netherlands: 38 bug bounties, 554 disclosure policies and 351 security contacts, each with a link to its source.
 
-**953 named entries** · 940 active · 9 uncertain · 4 paused
+**956 named entries** · 943 active · 9 uncertain · 4 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (34) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (561) · [Contact only](#contact-only) (351) · [Hall of Fame](#hall-of-fame) (55)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (34) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (564) · [Contact only](#contact-only) (351) · [Hall of Fame](#hall-of-fame) (56)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -119,6 +119,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[BIT](https://www.bit.nl)|[Policy](https://www.bit.nl/en/about-bit/terms-and-policies/responsible-disclosure-en)<br>[security.txt](https://www.bit.nl/.well-known/security.txt)|-|The data centre and internet provider in Ede publishes a full policy and an encryption key. Reports go to cert@bit.nl.<br>[BIT contacts](https://www.bit.nl/contact)|
 |[Bits of Freedom](https://www.bitsoffreedom.nl)|[Policy](https://www.bitsoffreedom.nl/coordinated-vulnerability-disclosure/)|-|-|
 |[Bitvavo](https://bitvavo.com)|[Intigriti](https://www.intigriti.com/programs/bitvavo/bitvavovdp/detail)|-|-|
+|[Bizzdesign](https://bizzdesign.com)|[Policy](https://bizzdesign.com/policies/vulnerability-disclosure-policy)<br>[security.txt](https://bizzdesign.com/.well-known/security.txt)|-|The Dutch enterprise architecture software company takes reports at security@bizzdesign.com.|
 |[BlackFigures](https://www.blackfigures.nl)|[Policy](https://www.blackfigures.nl/legal/veiligheid)<br>[security.txt](https://www.blackfigures.nl/.well-known/security.txt)|-|The Dutch budgeting software for care organisations takes reports at security@blackfigures.nl.|
 |[BlackGATE](https://blackgate.nl)|[Policy](https://blackgate.nl/responsible-disclosure)|<span title="Swag">👕</span>|The Dutch data centre and hosting company takes reports at support@blackgate.nl. The minimum reward is a gift card of EUR 50.|
 |[Blender](https://www.blender.org)|[Policy](https://developer.blender.org/docs/handbook/bug_reports/vulnerability_reports/)<br>[security.txt](https://blender.org/.well-known/security.txt)|-|No bug bounty. The makers of the free 3D software take reports at security@blender.org. The Blender Institute is based in Amsterdam.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/894500AERMUVTYPA4758)|
@@ -455,6 +456,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Open State Foundation](https://openstate.eu)|[Policy](https://openstate.eu/responsible-disclosure/)<br>[security.txt](https://openstate.eu/.well-known/security.txt)|-|The Dutch open data foundation takes reports at developers@openstate.eu.|
 |[Openworx](https://www.openworx.nl)|[Policy](https://www.openworx.nl/responsible-disclosure-en)<br>[security.txt](https://www.openworx.nl/.well-known/security.txt)|-|The Dutch Odoo software company from Weert takes reports at info@openworx.nl.|
 |[OpGroen](https://opgroen.nl)|[Policy](https://opgroen.nl/service-en-contact/kwetsbaarheid-melden)<br>[security.txt](https://opgroen.nl/.well-known/security.txt)|-|The Dutch online insurance broker takes reports at rdn@opgroen.nl.|
+|[ORTEC](https://ortec.com)|[Policy](https://ortec.com/about/responsible-disclosure)|<span title="Hall of Fame">🏆</span>|The Dutch planning software company lists helpful reporters in its hall of fame.|
 |[OTseqr](https://www.otseqr.nl)|[Policy](https://www.otseqr.nl/coordinated-vulnerability-disclosure/)|-|The Dutch industrial security company takes reports at info@itseqr.nl.|
 |[OZHW](https://www.ozhw.nl)|[Policy](https://maximacollege.nl/responsible-disclosure/)|-|The Dutch school group near Rotterdam takes reports at privacy@ozhw.nl.|
 |[Palliaweb](https://netwerk-noordhollandzuid.palliaweb.nl)|[Policy](https://netwerk-noordhollandzuid.palliaweb.nl/beveiligingskwetsbaarheid-melden)|-|The Dutch palliative care platform takes reports at palliaweb@pznl.nl.|
@@ -544,6 +546,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Sovereign AI Grid](https://sovereignaigrid.nl)|[Policy](https://sovereignaigrid.nl/de/responsible-disclosure/)|-|The Dutch AI hosting service of Nixpay takes reports at security@sovereignaigrid.nl. It has no paid bug bounty.|
 |[Sowmedia](https://www.sowmedia.nl)|[Policy](https://www.sowmedia.nl/coordinated-vulnerability-disclosure)<br>[security.txt](https://sowmedia.nl/.well-known/security.txt)|-|The WordPress agency from Rotterdam takes reports at info@sowmedia.nl.|
 |[Speakap](https://www.speakap.com)|[Intigriti](https://www.intigriti.com/programs/speakap/speakapresponsibledisclosure/detail)|-|-|
+|[Speakers Academy](https://www.speakersacademy.com)|[Policy](https://www.speakersacademy.com/en/responsible-disclosure/)|-|The Dutch speaker agency takes reports through its website.|
 |[speakup](https://speakup.nl)|[Policy](https://speakup.nl/responsible-disclosure/)<br>[security.txt](https://speakup.nl/.well-known/security.txt)|-|The Dutch business telephony provider takes reports at cert@speakup.nl. It gives a reward that depends on the severity and the quality of the report.|
 |[SSC DeSom](https://www.sscdesom.nl)|[Policy](https://www.sscdesom.nl/cvd/)<br>[security.txt](https://www.sscdesom.nl/.well-known/security.txt)|-|The shared service centre of municipalities in West Friesland takes reports at security@sscdesom.nl. The contact file expired in November 2026. It may give a reward.|
 |[STKKR](https://stkkr.nl)|[Policy](https://stkkr.nl/responsible-disclosure/)|<span title="Hall of Fame">🏆</span>|The Dutch add-on for AFAS software takes reports at support@stkkr.nl.|
@@ -1032,6 +1035,7 @@ These programs may credit researchers publicly. Terms vary.
 - [Noordelijk Belastingkantoor](https://noordelijkbelastingkantoor.nl/responsible-disclosure/)
 - [NOS](https://over.nos.nl/organisatie/melden-zwakke-ict-plekken/)
 - [NPO](https://npo.nl/overnpo/privacy-en-security/responsible-disclosure)
+- [ORTEC](https://ortec.com/about/responsible-disclosure)
 - [Philips](https://www.philips.com/a-w/security/coordinated-vulnerability-disclosure.html)
 - [Pixelbar](https://pixelbar.nl/responsibledisclosure/)
 - [Port of Rotterdam](https://www.portofrotterdam.com/en/responsible-disclosure)

@@ -10635,3 +10635,37 @@
   source: https://www.helloprint.com
   source_name: Helloprint website
   comment: The online printing company from Rotterdam gives security@helloprint.com.
+
+- name: ORTEC
+  url: https://ortec.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://ortec.com/about/responsible-disclosure
+  rewards: [hall-of-fame]
+  source: https://ortec.com/about/responsible-disclosure
+  source_name: ORTEC disclosure page
+  comment: The Dutch planning software company lists helpful reporters in its hall of fame.
+
+- name: Speakers Academy
+  url: https://www.speakersacademy.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.speakersacademy.com/en/responsible-disclosure/
+  rewards: []
+  source: https://www.speakersacademy.com/en/responsible-disclosure/
+  source_name: Speakers Academy disclosure page
+  comment: The Dutch speaker agency takes reports through its website.
+
+- name: Bizzdesign
+  url: https://bizzdesign.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://bizzdesign.com/policies/vulnerability-disclosure-policy
+  rewards: []
+  security_txt: https://bizzdesign.com/.well-known/security.txt
+  source: https://bizzdesign.com/policies/vulnerability-disclosure-policy
+  source_name: Bizzdesign disclosure policy
+  comment: The Dutch enterprise architecture software company takes reports at security@bizzdesign.com.

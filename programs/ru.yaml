@@ -2029,3 +2029,139 @@
   source: https://rank.ru/security
   source_name: Rank.ru security page
   comment: The Russian website check service takes reports at admin@administrator.ru.
+
+- name: Severstal
+  url: https://severstal.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://severstal.com/.well-known/security.txt
+  source: https://severstal.com
+  source_name: Severstal website
+  comment: The Russian steel and mining company gives ib@severstal.com.
+
+- name: Stroitelny Dvor
+  url: https://sdvor.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://sdvor.com/.well-known/security.txt
+  source: https://sdvor.com
+  source_name: Stroitelny Dvor website
+  comment: The Russian building materials retailer gives infosec@sdvor.com.
+
+- name: Kodik
+  url: https://kodik.ru
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://kodik.ru/bug-bounty
+  rewards: []
+  source: https://kodik.ru/bug-bounty
+  source_name: Kodik bug bounty page
+  comment: The Russian AI code editor promises a reward for bug reports. Terms and the report form need an account.
+
+- name: Selectel
+  url: https://selectel.ru
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://selectel.ru/about/security/
+  rewards: []
+  source: https://selectel.ru/about/security/
+  source_name: Selectel security page
+  comment: The Russian cloud and data centre company takes reports at bugbounty@selectel.ru.
+
+- name: Cloud4U
+  url: https://www.cloud4u.ru
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.cloud4u.ru/cloud-services/bugbounty/
+  rewards: [money]
+  source: https://www.cloud4u.ru/cloud-services/bugbounty/
+  source_name: Cloud4U bug bounty page
+  comment: The Russian cloud company, formerly Cloud4Y, pays USD 30 to 1,000 for flaws on its main site.
+
+- name: LeaderTask
+  url: https://www.leadertask.ru
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.leadertask.ru/bugbounty
+  rewards: [swag]
+  source: https://www.leadertask.ru/bugbounty
+  source_name: LeaderTask bug bounty page
+  comment: The Russian task planner gives Premium subscriptions for reports.
+
+- name: Mindbox
+  url: https://mindbox.ru
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://mindbox.ru/security/
+  rewards: []
+  source: https://mindbox.ru/security/
+  source_name: Mindbox security page
+  comment: The Russian marketing platform takes reports at dpo@mindbox.ru.
+
+- name: FirstByte
+  url: https://firstbyte.ru
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://firstbyte.ru/bug-bounty/
+  rewards: [money]
+  security_txt: https://firstbyte.ru/.well-known/security.txt
+  source: https://firstbyte.ru/bug-bounty/
+  source_name: FirstByte bug bounty page
+  comment: The Russian hosting company pays USD 100 to 1,500.
+
+- name: Astra Group
+  url: https://www.ispsystem.ru
+  unit: ISPsystem
+  unit_url: https://www.ispsystem.ru
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.ispsystem.ru/bug-bounty
+  rewards: [money]
+  source: https://www.ispsystem.ru/bug-bounty
+  source_name: ISPsystem bug bounty page
+  comment: The server management software company runs its own program and states amounts from RUB 15,000. VMmanager also has a program on BI.ZONE.
+
+- name: ispmanager
+  url: https://www.ispmanager.ru
+  platform: none
+  visibility: public
+  type: bug-bounty
+  status: paused
+  program_url: https://www.ispmanager.ru/bug-bounty
+  rewards: []
+  source: https://www.ispmanager.ru/bug-bounty
+  source_name: ispmanager bug bounty page
+  comment: The Russian hosting control panel takes no new reports until 1 March.
+
+- name: Decker
+  url: https://deckerapp.ru
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://deckerapp.ru/security/
+  rewards: []
+  source: https://deckerapp.ru/security/
+  source_name: Decker security page
+  comment: The Russian app builder takes reports at support@deckerapp.ru.
+
+- name: Aviakor
+  url: https://aviacor.ru
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://aviacor.ru/.well-known/security.txt
+  source: https://aviacor.ru
+  source_name: Aviakor website
+  comment: The aircraft plant in Samara gives the mailbox of its information security department, oib@aviacor.ru.

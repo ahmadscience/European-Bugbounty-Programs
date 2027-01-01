@@ -31,7 +31,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**5976 named entries** in 55 countries · 5807 active · 530 bug bounties · 2524 disclosure policies · 2753 contact only · Last updated 2026-12-31
+**6161 named entries** in 55 countries · 5989 active · 536 bug bounties · 2637 disclosure policies · 2816 contact only · Last updated 2027-01-01
 
 ## Countries
 
@@ -45,19 +45,19 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇦🇹 [Austria](countries/at.md) | 7 | 53 | 55 | 115 |
 | 🇦🇿 [Azerbaijan](countries/az.md) | 2 | 3 | 21 | 26 |
 | 🇧🇾 [Belarus](countries/by.md) | - | 3 | 36 | 39 |
-| 🇧🇪 [Belgium](countries/be.md) | 32 | 89 | 37 | 158 |
+| 🇧🇪 [Belgium](countries/be.md) | 32 | 91 | 37 | 160 |
 | 🇧🇦 [Bosnia and Herzegovina](countries/ba.md) | - | 3 | 17 | 20 |
 | 🇧🇬 [Bulgaria](countries/bg.md) | 5 | 15 | 9 | 29 |
 | 🇭🇷 [Croatia](countries/hr.md) | 1 | 11 | 23 | 35 |
 | 🇨🇾 [Cyprus](countries/cy.md) | 8 | 13 | 4 | 25 |
 | 🇨🇿 [Czechia](countries/cz.md) | 10 | 41 | 111 | 162 |
-| 🇩🇰 [Denmark](countries/dk.md) | 3 | 44 | 49 | 96 |
+| 🇩🇰 [Denmark](countries/dk.md) | 3 | 44 | 50 | 97 |
 | 🇪🇪 [Estonia](countries/ee.md) | 8 | 27 | 52 | 87 |
 | 🇫🇴 [Faroe Islands](countries/fo.md) | - | 1 | 23 | 24 |
 | 🇫🇮 [Finland](countries/fi.md) | 10 | 58 | 78 | 146 |
-| 🇫🇷 [France](countries/fr.md) | 31 | 127 | 138 | 296 |
+| 🇫🇷 [France](countries/fr.md) | 32 | 217 | 191 | 440 |
 | 🇬🇪 [Georgia](countries/ge.md) | - | 9 | 6 | 15 |
-| 🇩🇪 [Germany](countries/de.md) | 44 | 399 | 608 | 1051 |
+| 🇩🇪 [Germany](countries/de.md) | 44 | 406 | 610 | 1060 |
 | 🇬🇮 [Gibraltar](countries/gi.md) | - | 4 | 9 | 13 |
 | 🇬🇷 [Greece](countries/gr.md) | 1 | 12 | 11 | 24 |
 | 🇬🇬 [Guernsey](countries/gg.md) | - | 5 | 2 | 7 |
@@ -72,36 +72,36 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇱🇻 [Latvia](countries/lv.md) | 2 | 38 | 5 | 45 |
 | 🇱🇮 [Liechtenstein](countries/li.md) | 4 | 2 | 8 | 14 |
 | 🇱🇹 [Lithuania](countries/lt.md) | 11 | 15 | 11 | 37 |
-| 🇱🇺 [Luxembourg](countries/lu.md) | 2 | 12 | 6 | 20 |
+| 🇱🇺 [Luxembourg](countries/lu.md) | 2 | 14 | 6 | 22 |
 | 🇲🇹 [Malta](countries/mt.md) | 1 | 8 | 6 | 15 |
 | 🇲🇩 [Moldova](countries/md.md) | - | 9 | 19 | 28 |
 | 🇲🇨 [Monaco](countries/mc.md) | - | - | 2 | 2 |
 | 🇲🇪 [Montenegro](countries/me.md) | - | 1 | 7 | 8 |
-| 🇳🇱 [Netherlands](countries/nl.md) | 38 | 551 | 351 | 940 |
+| 🇳🇱 [Netherlands](countries/nl.md) | 38 | 554 | 351 | 943 |
 | 🇲🇰 [North Macedonia](countries/mk.md) | - | 3 | 13 | 16 |
 | 🇳🇴 [Norway](countries/no.md) | 20 | 81 | 85 | 186 |
 | 🇵🇱 [Poland](countries/pl.md) | 16 | 33 | 74 | 123 |
 | 🇵🇹 [Portugal](countries/pt.md) | 1 | 16 | 35 | 52 |
 | 🇷🇴 [Romania](countries/ro.md) | 3 | 46 | 61 | 110 |
-| 🇷🇺 [Russia](countries/ru.md) | 125 | 10 | 40 | 175 |
+| 🇷🇺 [Russia](countries/ru.md) | 130 | 13 | 43 | 186 |
 | 🇸🇲 [San Marino](countries/sm.md) | 1 | - | 5 | 6 |
 | 🇷🇸 [Serbia](countries/rs.md) | - | 9 | 5 | 14 |
 | 🇸🇰 [Slovakia](countries/sk.md) | 4 | 31 | 28 | 63 |
 | 🇸🇮 [Slovenia](countries/si.md) | - | 8 | 53 | 61 |
 | 🇪🇸 [Spain](countries/es.md) | 6 | 39 | 20 | 65 |
 | 🇸🇪 [Sweden](countries/se.md) | 13 | 79 | 119 | 211 |
-| 🇨🇭 [Switzerland](countries/ch.md) | 39 | 138 | 164 | 341 |
+| 🇨🇭 [Switzerland](countries/ch.md) | 39 | 141 | 165 | 345 |
 | 🇹🇷 [Türkiye](countries/tr.md) | 1 | 34 | 22 | 57 |
 | 🇺🇦 [Ukraine](countries/ua.md) | 5 | 9 | 33 | 47 |
-| 🇬🇧 [United Kingdom](countries/gb.md) | 52 | 231 | 142 | 425 |
+| 🇬🇧 [United Kingdom](countries/gb.md) | 52 | 234 | 145 | 431 |
 | 🇻🇦 Vatican City | - | - | - | - |
 | 🇪🇺 [European Union institutions](countries/eu.md) | - | 4 | - | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 4 | 14 |
-| **Total** | **530** | **2524** | **2753** | **5807** |
+| **Total** | **536** | **2637** | **2816** | **5989** |
 
 ## Public bug bounties with cash rewards
 
-475 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
+479 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -140,6 +140,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[Astra Group](https://bugbounty.bi.zone/companies/ald-pro/main) - ALD Pro|🇷🇺 [Russia](countries/ru.md)|[BI.ZONE Bug Bounty](https://bugbounty.bi.zone/companies/ald-pro/main)|<span title="Money">💰</span>|The directory service software of the Russian Linux company. The program pays up to RUB 100,000. The link goes to the program page because the operator's own site could not be opened from abroad.|
 |[Astra Group](https://bugbounty.bi.zone/companies/bill-manager/main) - [BILLmanager](https://www.ispsystem.com)|🇷🇺 [Russia](countries/ru.md)|[BI.ZONE Bug Bounty](https://bugbounty.bi.zone/companies/bill-manager/main)|<span title="Money">💰</span>|The hosting billing software by ISPsystem. The program pays up to RUB 100,000. The link goes to the program page because the operator's own site could not be opened from abroad.|
 |[Astra Group](https://bugbounty.bi.zone/companies/dci-manager/main) - [DCImanager](https://www.ispsystem.com)|🇷🇺 [Russia](countries/ru.md)|[BI.ZONE Bug Bounty](https://bugbounty.bi.zone/companies/dci-manager/main)|<span title="Money">💰</span>|The data centre management software by ISPsystem. The program pays up to RUB 100,000. The link goes to the program page because the operator's own site could not be opened from abroad.|
+|[Astra Group](https://www.ispsystem.ru) - [ISPsystem](https://www.ispsystem.ru)|🇷🇺 [Russia](countries/ru.md)|[Policy](https://www.ispsystem.ru/bug-bounty)|<span title="Money">💰</span>|The server management software company runs its own program and states amounts from RUB 15,000. VMmanager also has a program on BI.ZONE.|
 |[Astra Group](https://bugbounty.bi.zone/companies/ispsystem/main) - [VMmanager](https://www.ispsystem.com)|🇷🇺 [Russia](countries/ru.md)|[BI.ZONE Bug Bounty](https://bugbounty.bi.zone/companies/ispsystem/main)|<span title="Money">💰</span>|The virtualization software by ISPsystem. The program pays up to RUB 100,000. The link goes to the program page because the operator's own site could not be opened from abroad.|
 |[ATG](https://www.atg.se)|🇸🇪 [Sweden](countries/se.md)|[YesWeHack](https://yeswehack.com/programs/atg-public-bug-bounty-program)<br>[security.txt](https://www.atg.se/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|KYC verification on YesWeHack is required.|
 |[ATI.SU](https://ati.su)|🇷🇺 [Russia](countries/ru.md)|[Standoff 365](https://bugbounty.standoff365.com/en-US/programs/ati_su)|<span title="Money">💰</span>|The public programme pays up to RUB 250,000. The company details place OOO ATI.SU in Saint Petersburg.<br>[ATI.SU company details](https://ati.su/policies/requisites)|
@@ -193,6 +194,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[City of Vienna](https://www.wien.gv.at)|🇦🇹 [Austria](countries/at.md)|[Bugcrowd](https://bugcrowd.com/engagements/city-of-vienna-mbb-og)<br>[security.txt](https://www.wien.gv.at/.well-known/security.txt)|<span title="Money">💰</span>|The public managed bug bounty pays USD 200 to USD 3,500 by priority and covers wien.gv.at, the city health group and city apps.|
 |[Citydrive](https://bugbounty.bi.zone/companies/citydrive/main)|🇷🇺 [Russia](countries/ru.md)|[BI.ZONE Bug Bounty](https://bugbounty.bi.zone/companies/citydrive/main)|<span title="Money">💰</span>|The Russian car sharing service. The program pays up to RUB 150,000. The link goes to the program page because the operator's own site could not be opened from abroad.|
 |[Cloud.ru](https://cloud.ru)|🇷🇺 [Russia](countries/ru.md)|[Standoff 365](https://bugbounty.standoff365.com/en-US/programs/cloud_ru)|<span title="Money">💰</span>|The public programme pays up to RUB 400,000. The contacts place OOO Cloud Technologies in Moscow.<br>[Cloud.ru contacts](https://cloud.ru/contacts)|
+|[Cloud4U](https://www.cloud4u.ru)|🇷🇺 [Russia](countries/ru.md)|[Policy](https://www.cloud4u.ru/cloud-services/bugbounty/)|<span title="Money">💰</span>|The Russian cloud company, formerly Cloud4Y, pays USD 30 to 1,000 for flaws on its main site.|
 |[CloudPayments](https://cloudpayments.ru)|🇷🇺 [Russia](countries/ru.md)|[BI.ZONE Bug Bounty](https://bugbounty.bi.zone/companies/cloudpayments/main)|<span title="Money">💰</span>|The public programme pays up to RUB 600,000. The contacts place OOO CloudPayments in Moscow.<br>[CloudPayments contacts](https://cloudpayments.ru/contacts)|
 |[Cloudsmith](https://cloudsmith.com)|🇬🇧 [United Kingdom](countries/gb.md)|[Policy](https://docs.cloudsmith.com/resources/bug-bounty-program)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|The programme covers the web app, API and main website, and may pay a reward. The package hosting company is based in Belfast.<br>[Cloudsmith about page](https://cloudsmith.com/company/about)|
 |[CM.com](https://www.cm.com)|🇳🇱 [Netherlands](countries/nl.md)|[Intigriti](https://www.intigriti.com/programs/cmcom/cmcom/detail)<br>[security.txt](https://www.cm.com/.well-known/security.txt)|<span title="Money">💰</span>|[CM.com](https://www.cm.com/responsible-disclosure-policy/)|
@@ -265,6 +267,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[fidentity](https://fidentity.ch)|🇨🇭 [Switzerland](countries/ch.md)|[Policy](https://app.gobugfree.com/public/engagements/fidentity-org/fidentity)<br>[security.txt](https://www.fidentity.ch/.well-known/security.txt)|<span title="Money">💰</span>|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[finanzen.net](https://www.finanzen.net)|🇩🇪 [Germany](countries/de.md)|[Policy](https://www.finanzen.net/.well-known/bugbounty.txt)<br>[security.txt](https://www.finanzen.net/.well-known/security.txt)|<span title="Money">💰</span>|The finance portal pays EUR 25 to 1,200, at its own discretion. The scope includes finanzen.net, finanzen.at and the mobile app.<br>[finanzen.net imprint](https://www.finanzen.net/impressum)|
 |[FindOut InfoVis](https://dependency-map.com)|🇸🇪 [Sweden](countries/se.md)|[Bugcrowd](https://bugcrowd.com/engagements/FindOut-infovis)|<span title="Money">💰</span>|Atlassian Marketplace apps such as Dependency Map for Jira.|
+|[FirstByte](https://firstbyte.ru)|🇷🇺 [Russia](countries/ru.md)|[Policy](https://firstbyte.ru/bug-bounty/)<br>[security.txt](https://firstbyte.ru/.well-known/security.txt)|<span title="Money">💰</span>|The Russian hosting company pays USD 100 to 1,500.|
 |[Flenio](https://flenio.ch)|🇨🇭 [Switzerland](countries/ch.md)|[Policy](https://flenio.ch/fr/securite)<br>[security.txt](https://flenio.ch/.well-known/security.txt)|<span title="Money">💰</span>|The Zug company credits reporters on request and gives CHF 100 or a year of its Team plan. Reports go to security@flenio.ch.<br>[Flenio legal notice, CHE-219.727.921](https://flenio.ch/fr/mentions-legales)|
 |[Flipdish](https://www.flipdish.com)|🇮🇪 [Ireland](countries/ie.md)|[Policy](https://www.flipdish.com/security)<br>[security.txt](https://flipdish.com/.well-known/security.txt)|<span title="Money">💰</span>|The contact file gives security@flipdish.com and expires on 2027-09-07. The policy pays for reports that qualify and offers safe harbour. The restaurant ordering company is based in Dublin.<br>[Irish companies register](https://opendata.cro.ie/api/3/action/datastore_search?resource_id=3fef41bc-b8f4-4b10-8434-ce51c29b1bba&limit=1&filters=%7B%22company_num%22%3A555703%7D)|
 |[Flo Health](https://flo.health)|🇬🇧 [United Kingdom](countries/gb.md)|[Policy](https://flo.health/responsible-vulnerability-disclosure-program)<br>[security.txt](https://flo.health/.well-known/security.txt)|<span title="Money">💰</span>|Rewards are only paid through HackerOne. The contact file gives security@flo.health and expires on 2027-03-18. The app company's British arm is based in London.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/894500FQ02UEOUJCS475)|
@@ -578,6 +581,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[YooMoney](https://yoomoney.ru)|🇷🇺 [Russia](countries/ru.md)|[Standoff 365](https://bugbounty.standoff365.com/en-US/programs/yoomoney)|<span title="Money">💰</span>|The public programme pays up to RUB 400,000. The legal details page identifies OOO NKO YooMoney at Sadovnicheskaya 82 in Moscow.<br>[YooMoney legal details](https://yoomoney.ru/document/rekviziti-ooo-nko-yoomoney?lang=ru)|
 |[Yoti](https://www.yoti.com)|🇬🇧 [United Kingdom](countries/gb.md)|[HackerOne](https://hackerone.com/yoti)|<span title="Money">💰</span>|-|
 |[Zabbix](https://www.zabbix.com)|🇱🇻 [Latvia](countries/lv.md)|[HackerOne](https://www.zabbix.com/zabbix_security_policy)|<span title="Money">💰</span>|The monitoring software maker runs a bug bounty with HackerOne that pays up to 3,000 USD. The policy page also explains how to report without it.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/Zabbix)|
+|[Zama](https://www.zama.org)|🇫🇷 [France](countries/fr.md)|[Immunefi](https://immunefi.com/bug-bounty/zama/scope/)|<span title="Money">💰</span>|The French encryption company pays up to USD 250,000 for some smart contracts. Other reports go through GitHub.<br>[Zama disclosure policy](https://www.zama.org/security)|
 |[Zecible](https://www.zecible.fr)|🇫🇷 [France](countries/fr.md)|[YesWeHack](https://yeswehack.com/programs/zecible-public-bug-bounty-program)<br>[security.txt](https://zecible.fr/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|-|
 |[zooplus](https://www.zooplus.com)|🇩🇪 [Germany](countries/de.md)|[HackerOne](https://hackerone.com/zooplus)|<span title="Money">💰</span>|The Munich retailer pays bounties from USD 500 to USD 5,000 by severity on HackerOne.|
 |[ZOZO](https://corp.zozo.com) - [Lyst](https://www.lyst.com)|🇬🇧 [United Kingdom](countries/gb.md)|[HackerOne](https://hackerone.com/lyst)|<span title="Money">💰</span>|Lyst is a London-based subsidiary of the Japanese ZOZO group since 2025.|
