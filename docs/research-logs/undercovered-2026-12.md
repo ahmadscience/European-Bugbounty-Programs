@@ -1238,4 +1238,4 @@ About 118,000 home pages were asked: 78,961 answered, 6,373 refused (403) and mo
 
 Listed although the contact file has expired, because the site still shows a reporting route: Expleo, intuitem and GEODIS. The comment of each says so.
 
-**Link check.** On 2027-01-01 every new address of this pass was opened: none returned 404, and the few that refused the checker (403) are large sites such as Eurotunnel, IHG, CMA CGM, Air Austral and JCB. Four contact files had first been written down under the wrong path and were corrected. Every contact file was also read again to confirm that it has a contact line.
+**Link check.** On 2027-01-01 every new address of this pass was opened: none returned 404, and the few that refused the checker (403) are large sites such as Eurotunnel, IHG, CMA CGM, Air Austral and JCB. Four contact files had first been written down under the wrong path and were corrected. The 111 contact files were also read again: 109 have a contact line, and Eurotunnel and IHG refuse the checker.
