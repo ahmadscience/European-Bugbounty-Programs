@@ -31,7 +31,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**5976 named entries** in 55 countries · 5807 active · 530 bug bounties · 2524 disclosure policies · 2753 contact only · Last updated 2026-12-31
+**6031 named entries** in 55 countries · 5862 active · 531 bug bounties · 2553 disclosure policies · 2778 contact only · Last updated 2026-12-31
 
 ## Countries
 
@@ -51,13 +51,13 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇭🇷 [Croatia](countries/hr.md) | 1 | 11 | 23 | 35 |
 | 🇨🇾 [Cyprus](countries/cy.md) | 8 | 13 | 4 | 25 |
 | 🇨🇿 [Czechia](countries/cz.md) | 10 | 41 | 111 | 162 |
-| 🇩🇰 [Denmark](countries/dk.md) | 3 | 44 | 49 | 96 |
+| 🇩🇰 [Denmark](countries/dk.md) | 3 | 44 | 50 | 97 |
 | 🇪🇪 [Estonia](countries/ee.md) | 8 | 27 | 52 | 87 |
 | 🇫🇴 [Faroe Islands](countries/fo.md) | - | 1 | 23 | 24 |
 | 🇫🇮 [Finland](countries/fi.md) | 10 | 58 | 78 | 146 |
-| 🇫🇷 [France](countries/fr.md) | 31 | 127 | 138 | 296 |
+| 🇫🇷 [France](countries/fr.md) | 32 | 155 | 158 | 345 |
 | 🇬🇪 [Georgia](countries/ge.md) | - | 9 | 6 | 15 |
-| 🇩🇪 [Germany](countries/de.md) | 44 | 399 | 608 | 1051 |
+| 🇩🇪 [Germany](countries/de.md) | 44 | 399 | 609 | 1052 |
 | 🇬🇮 [Gibraltar](countries/gi.md) | - | 4 | 9 | 13 |
 | 🇬🇷 [Greece](countries/gr.md) | 1 | 12 | 11 | 24 |
 | 🇬🇬 [Guernsey](countries/gg.md) | - | 5 | 2 | 7 |
@@ -83,25 +83,25 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇵🇱 [Poland](countries/pl.md) | 16 | 33 | 74 | 123 |
 | 🇵🇹 [Portugal](countries/pt.md) | 1 | 16 | 35 | 52 |
 | 🇷🇴 [Romania](countries/ro.md) | 3 | 46 | 61 | 110 |
-| 🇷🇺 [Russia](countries/ru.md) | 125 | 10 | 40 | 175 |
+| 🇷🇺 [Russia](countries/ru.md) | 125 | 10 | 42 | 177 |
 | 🇸🇲 [San Marino](countries/sm.md) | 1 | - | 5 | 6 |
 | 🇷🇸 [Serbia](countries/rs.md) | - | 9 | 5 | 14 |
 | 🇸🇰 [Slovakia](countries/sk.md) | 4 | 31 | 28 | 63 |
 | 🇸🇮 [Slovenia](countries/si.md) | - | 8 | 53 | 61 |
 | 🇪🇸 [Spain](countries/es.md) | 6 | 39 | 20 | 65 |
 | 🇸🇪 [Sweden](countries/se.md) | 13 | 79 | 119 | 211 |
-| 🇨🇭 [Switzerland](countries/ch.md) | 39 | 138 | 164 | 341 |
+| 🇨🇭 [Switzerland](countries/ch.md) | 39 | 139 | 164 | 342 |
 | 🇹🇷 [Türkiye](countries/tr.md) | 1 | 34 | 22 | 57 |
 | 🇺🇦 [Ukraine](countries/ua.md) | 5 | 9 | 33 | 47 |
-| 🇬🇧 [United Kingdom](countries/gb.md) | 52 | 231 | 142 | 425 |
+| 🇬🇧 [United Kingdom](countries/gb.md) | 52 | 231 | 143 | 426 |
 | 🇻🇦 Vatican City | - | - | - | - |
 | 🇪🇺 [European Union institutions](countries/eu.md) | - | 4 | - | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 4 | 14 |
-| **Total** | **530** | **2524** | **2753** | **5807** |
+| **Total** | **531** | **2553** | **2778** | **5862** |
 
 ## Public bug bounties with cash rewards
 
-475 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
+476 active public programs across Europe. Each country page also lists private programs, disclosure policies and contacts.
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -578,6 +578,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 |[YooMoney](https://yoomoney.ru)|🇷🇺 [Russia](countries/ru.md)|[Standoff 365](https://bugbounty.standoff365.com/en-US/programs/yoomoney)|<span title="Money">💰</span>|The public programme pays up to RUB 400,000. The legal details page identifies OOO NKO YooMoney at Sadovnicheskaya 82 in Moscow.<br>[YooMoney legal details](https://yoomoney.ru/document/rekviziti-ooo-nko-yoomoney?lang=ru)|
 |[Yoti](https://www.yoti.com)|🇬🇧 [United Kingdom](countries/gb.md)|[HackerOne](https://hackerone.com/yoti)|<span title="Money">💰</span>|-|
 |[Zabbix](https://www.zabbix.com)|🇱🇻 [Latvia](countries/lv.md)|[HackerOne](https://www.zabbix.com/zabbix_security_policy)|<span title="Money">💰</span>|The monitoring software maker runs a bug bounty with HackerOne that pays up to 3,000 USD. The policy page also explains how to report without it.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/Zabbix)|
+|[Zama](https://www.zama.org)|🇫🇷 [France](countries/fr.md)|[Immunefi](https://immunefi.com/bug-bounty/zama/scope/)|<span title="Money">💰</span>|The French encryption company pays up to USD 250,000 for some smart contracts. Other reports go through GitHub.<br>[Zama disclosure policy](https://www.zama.org/security)|
 |[Zecible](https://www.zecible.fr)|🇫🇷 [France](countries/fr.md)|[YesWeHack](https://yeswehack.com/programs/zecible-public-bug-bounty-program)<br>[security.txt](https://zecible.fr/.well-known/security.txt)|<span title="Money">💰</span> <span title="Hall of Fame">🏆</span>|-|
 |[zooplus](https://www.zooplus.com)|🇩🇪 [Germany](countries/de.md)|[HackerOne](https://hackerone.com/zooplus)|<span title="Money">💰</span>|The Munich retailer pays bounties from USD 500 to USD 5,000 by severity on HackerOne.|
 |[ZOZO](https://corp.zozo.com) - [Lyst](https://www.lyst.com)|🇬🇧 [United Kingdom](countries/gb.md)|[HackerOne](https://hackerone.com/lyst)|<span title="Money">💰</span>|Lyst is a London-based subsidiary of the Japanese ZOZO group since 2025.|

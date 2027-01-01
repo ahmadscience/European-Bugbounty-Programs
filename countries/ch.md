@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Switzerland: 39 bug bounties, 138 disclosure policies and 164 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Switzerland: 39 bug bounties, 139 disclosure policies and 164 security contacts, each with a link to its source.
 
-**353 named entries** · 341 active · 9 uncertain · 3 paused
+**354 named entries** · 342 active · 9 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (42) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (142) · [Contact only](#contact-only) (168) · [Hall of Fame](#hall-of-fame) (7)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (42) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (143) · [Contact only](#contact-only) (168) · [Hall of Fame](#hall-of-fame) (7)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -190,6 +190,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Swiss Marketplace Group](https://swissmarketplace.group)|[Policy](https://swissmarketplace.group/vulnerability-disclosure-program/)<br>[security.txt](https://www.homegate.ch/.well-known/security.txt)|-|Covers Homegate, ImmoScout24 and other SMG marketplaces.|
 |[Swiss National Bank](https://www.snb.ch)|[Policy](https://www.snb.ch/en/particular/vdp)<br>[security.txt](https://www.snb.ch/.well-known/security.txt)|-|The central bank lists what is out of scope and how to report. The policy page gives the reporting address.|
 |[Swiss Post](https://www.post.ch)|[Policy](https://vdp.post.ch/p/Information-Security)<br>[security.txt](https://www.post.ch/.well-known/security.txt)|-|-|
+|[SwissBorg](https://swissborg.com)|[Policy](https://swissborg.com/legal/vulnerability-disclosure-policy)<br>[security.txt](https://swissborg.com/.well-known/security.txt)|-|The Swiss crypto company takes reports at security@swissborg.com. It may pay for a serious issue but promises no reward.|
 |[Talus Informatik](https://www.talus.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/4311aa09-78ed-44f4-8005-f4dc6a0e4e3d)<br>[security.txt](https://www.talus.ch/.well-known/security.txt)|-|Launched Mar 2024|
 |[TaxWize](https://taxwize.ch)|[Policy](https://taxwize.ch/en/security)<br>[security.txt](https://taxwize.ch/.well-known/security.txt)|-|The tax software company in Aargau takes reports at security@taxwize.ch.<br>[TaxWize imprint, CHE-289.567.114](https://taxwize.ch/en/imprint)|
 |[Techway](https://www.techway.ch)|[Policy](https://www.techway.ch/responsible-disclosure/)<br>[security.txt](https://techway.ch/.well-known/security.txt)|-|The Zurich company takes reports at security@techway.ch.|

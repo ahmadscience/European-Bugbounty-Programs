@@ -11832,3 +11832,14 @@
   source: https://www.supermagnete.de/eng/
   source_name: supermagnete website
   comment: The magnet shop run by Webcraft GmbH in Gottmadingen gives security@webcraft.ch.
+
+- name: Diehl
+  url: https://www.diehl.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.diehl.com/.well-known/security.txt
+  source: https://www.diehl.com
+  source_name: Diehl website
+  comment: The German industrial group gives cybersecurity@diehl.com.

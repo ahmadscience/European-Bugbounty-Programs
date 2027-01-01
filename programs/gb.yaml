@@ -4665,3 +4665,14 @@
   source: https://www.westsuffolk.gov.uk/vulnerability-reporting.cfm
   source_name: West Suffolk Council disclosure page
   comment: The UK district council takes reports at cyber.security@westsuffolk.gov.uk.
+
+- name: JCB
+  url: https://www.jcb.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.jcb.com/.well-known/security.txt
+  source: https://www.jcb.com/.well-known/security.txt
+  source_name: JCB contact file
+  comment: The British maker of construction machinery gives psirt@jcb.com and security-report@jcb.com.

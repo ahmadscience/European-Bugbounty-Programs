@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Russia: 125 bug bounties, 10 disclosure policies and 40 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Russia: 125 bug bounties, 10 disclosure policies and 42 security contacts, each with a link to its source.
 
-**175 named entries** · 175 active · 0 uncertain · 0 paused
+**177 named entries** · 177 active · 0 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (125) · [Disclosure policies](#disclosure-policies) (10) · [Contact only](#contact-only) (40) · [Hall of Fame](#hall-of-fame) (2)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (125) · [Disclosure policies](#disclosure-policies) (10) · [Contact only](#contact-only) (42) · [Hall of Fame](#hall-of-fame) (2)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -196,8 +196,10 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[NewsVL.ru](https://www.newsvl.ru)|[security.txt](https://www.newsvl.ru/.well-known/security.txt)|The news site from Vladivostok gives security@newsvl.ru.<br>[NewsVL.ru website](https://www.newsvl.ru/)|
 |[NSPK](https://privetmir.ru)|[security.txt](https://privetmir.ru/.well-known/security.txt)|The operator of the Mir payment system gives sec_alert@nspk.ru.<br>[Privet Mir website](https://privetmir.ru)|
 |[Rosgosstrakh](https://www.rgs.ru)|[security.txt](https://www.rgs.ru/security.txt)|The Russian insurance company gives bugbounty@rgs.ru.<br>[Rosgosstrakh website](https://www.rgs.ru/)|
+|[Severstal](https://severstal.com)|[security.txt](https://severstal.com/.well-known/security.txt)|The Russian steel and mining company gives ib@severstal.com.<br>[Severstal website](https://severstal.com)|
 |[Stackfort](https://stackfort.ru)|[security.txt](https://stackfort.ru/.well-known/security.txt)|The Russian customer data platform company gives security@stackfort.ru.<br>[Stackfort website](https://stackfort.ru)|
 |[STORE-SERVER](https://store-server.ru)|[security.txt](https://store-server.ru/.well-known/security.txt)|The server hardware shop from Moscow gives security@store-server.ru.<br>[STORE-SERVER website](https://store-server.ru)|
+|[Stroitelny Dvor](https://sdvor.com)|[security.txt](https://sdvor.com/.well-known/security.txt)|The Russian building materials retailer gives infosec@sdvor.com.<br>[Stroitelny Dvor website](https://sdvor.com)|
 |[Tensor](https://tensor.ru)|[security.txt](https://tensor.ru/.well-known/security.txt)|The business software company in Yaroslavl, maker of Saby, takes reports at security@tensor.ru. The file says a bug bounty is still being prepared. It expires on 2027-01-30.<br>[Tensor contacts](https://tensor.ru/contacts)|
 |[The Personal](https://thepersonal.ru)|[security.txt](https://thepersonal.ru/.well-known/security.txt)|The Russian online gallery for prints and posters gives security@thepersonal.ru.<br>[The Personal website](https://thepersonal.ru)|
 |[TruckFuel](https://truckfuel.ru)|[security.txt](https://truckfuel.ru/.well-known/security.txt)|The Russian fuel service for truck fleets gives security@truckfuel.ru.<br>[TruckFuel website](https://truckfuel.ru)|

@@ -1076,3 +1076,14 @@
   source: https://class-booking.com
   source_name: Class Booking site footer, CVR 45880583
   comment: Nahbo ApS makes the booking software. The file gives security@class-booking.com.
+
+- name: INVISIO
+  url: https://invisio.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://invisio.com/.well-known/security.txt
+  source: https://invisio.com/contact/
+  source_name: INVISIO contact page
+  comment: The Danish maker of tactical headsets gives product-security@invisio.com.

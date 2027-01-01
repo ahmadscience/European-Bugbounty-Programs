@@ -2029,3 +2029,25 @@
   source: https://rank.ru/security
   source_name: Rank.ru security page
   comment: The Russian website check service takes reports at admin@administrator.ru.
+
+- name: Severstal
+  url: https://severstal.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://severstal.com/.well-known/security.txt
+  source: https://severstal.com
+  source_name: Severstal website
+  comment: The Russian steel and mining company gives ib@severstal.com.
+
+- name: Stroitelny Dvor
+  url: https://sdvor.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://sdvor.com/.well-known/security.txt
+  source: https://sdvor.com
+  source_name: Stroitelny Dvor website
+  comment: The Russian building materials retailer gives infosec@sdvor.com.

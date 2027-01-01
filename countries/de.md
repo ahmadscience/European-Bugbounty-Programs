@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Germany: 44 bug bounties, 399 disclosure policies and 608 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Germany: 44 bug bounties, 399 disclosure policies and 609 security contacts, each with a link to its source.
 
-**1057 named entries** · 1051 active · 3 uncertain · 3 paused
+**1058 named entries** · 1052 active · 3 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (40) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (401) · [Contact only](#contact-only) (609) · [Hall of Fame](#hall-of-fame) (36)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (40) · [Private bug bounties](#private-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (401) · [Contact only](#contact-only) (610) · [Hall of Fame](#hall-of-fame) (36)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -615,6 +615,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Diakonissen Speyer](https://www.diakonissen.de)|[security.txt](https://diakonissen.de/.well-known/security.txt)|The German hospital and care group gives it-sicherheit@diakonissen.de.<br>[Diakonissen Speyer website](https://www.diakonissen.de/)|
 |[Diamant Software](https://www.diamant-software.de)|[security.txt](https://www.diamant-software.de/.well-known/security.txt)|The German accounting software company gives it-security@diamant-software.de.<br>[Diamant Software website](https://www.diamant-software.de/)|
 |[Die Zieglerschen](https://www.zieglersche.de)|[security.txt](https://zieglersche.de/.well-known/security.txt)|The German social care organisation gives ITSecurity@zieglersche.de.<br>[Die Zieglerschen website](https://www.zieglersche.de)|
+|[Diehl](https://www.diehl.com)|[security.txt](https://www.diehl.com/.well-known/security.txt)|The German industrial group gives cybersecurity@diehl.com.<br>[Diehl website](https://www.diehl.com)|
 |[Digineo](https://www.digineo.de)|[security.txt](https://www.digineo.de/.well-known/security.txt)|The software company from Bremen gives security@digineo.de.<br>[Digineo website](https://www.digineo.de)|
 |[DigiOnline](https://www.digionline.de)|[security.txt](https://digionline.de/.well-known/security.txt)|The German education software company from Cologne gives security@digionline.de.<br>[DigiOnline website](https://www.digionline.de/)|
 |[DIHK](https://www.dihk.de)|[security.txt](https://www.dihk.de/.well-known/security.txt)|The contact file of the national chamber of commerce and industry in Berlin gives security@dihk.de.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/391200XWZOWZRB5EP364)|
