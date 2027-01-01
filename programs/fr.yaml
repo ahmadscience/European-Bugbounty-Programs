@@ -4130,7 +4130,7 @@
   security_txt: https://greenway.care/.well-known/security.txt
   source: https://greenway.care
   source_name: Greenway website
-  comment: The French health software company gives security@greenway.care.
+  comment: The French payment card company for businesses gives security@greenway.care.
 
 - name: France Industrie
   url: https://www.franceindustrie.org
@@ -4545,3 +4545,109 @@
   source: https://www.flycorsair.com
   source_name: Corsair website
   comment: The French airline gives itsecurity@corsair.fr.
+
+- name: GEODIS
+  url: https://geodis.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://vdp.geodis.com/p/Policy
+  rewards: []
+  security_txt: https://geodis.com/.well-known/security.txt
+  source: https://vdp.geodis.com/p/Policy
+  source_name: GEODIS disclosure policy
+  comment: The French logistics company, part of SNCF, takes reports through its own form. The contact file has expired.
+
+- name: Verisure
+  url: https://www.verisure.fr
+  unit: Verisure France
+  unit_url: https://www.verisure.fr
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.verisure.fr/politique-de-divulgation-responsable
+  rewards: []
+  source: https://www.verisure.fr/politique-de-divulgation-responsable
+  source_name: Verisure disclosure policy
+  comment: The French unit of the alarm company takes reports through its form and pays no rewards.
+
+- name: Qwarks
+  url: https://www.qwarks.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.qwarks.fr/.well-known/security.txt
+  source: https://www.qwarks.fr
+  source_name: Qwarks website
+  comment: The French crypto asset service provider gives security@qwarks.fr.
+
+- name: Keleo
+  url: https://www.keleo.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.keleo.fr/.well-known/security.txt
+  source: https://www.keleo.fr
+  source_name: Keleo website
+  comment: The French IT services company gives security@keleo.fr.
+
+- name: Cashlab
+  url: https://cashlab.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://cashlab.fr/.well-known/security.txt
+  source: https://cashlab.fr
+  source_name: Cashlab website
+  comment: The French cash planning software gives security@cashlab.fr.
+
+- name: Orchestra Intelligence
+  url: https://www.orchestraintelligence.fr
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.orchestraintelligence.fr/trust-center
+  rewards: []
+  source: https://www.orchestraintelligence.fr/trust-center
+  source_name: Orchestra Intelligence trust page
+  comment: The French AI services company takes reports at sales@orchestraintelligence.fr.
+
+- name: Domino's Pizza
+  url: https://www.dominos.fr
+  unit: Domino's Pizza France
+  unit_url: https://www.dominos.fr
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.dominos.fr/nous-contacter/politique-de-divulgation-responsable/
+  rewards: []
+  source: https://www.dominos.fr/nous-contacter/politique-de-divulgation-responsable/
+  source_name: Domino's Pizza France disclosure policy
+  comment: The French unit publishes its own policy and takes reports at vulnerability@dominos.com.au.
+
+- name: Randstad
+  url: https://www.randstad.com
+  unit: Randstad France
+  unit_url: https://www.randstad.fr
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.randstad.fr/signaler-une-faille-securite/
+  rewards: []
+  source: https://www.randstad.fr/signaler-une-faille-securite/
+  source_name: Randstad France disclosure page
+  comment: The French unit of the staffing company takes reports through its own page.
+
+- name: ITDot
+  url: https://www.itdot.fr
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.itdot.fr/.well-known/security.txt
+  source: https://www.itdot.fr
+  source_name: ITDot website
+  comment: The French IT hardware distributor gives security@itdot.fr.

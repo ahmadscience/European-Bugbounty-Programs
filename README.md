@@ -31,7 +31,7 @@ An organization is listed under the country where the entity running the program
 </details>
 
 <!-- programs:start -->
-**6109 named entries** in 55 countries · 5938 active · 532 bug bounties · 2596 disclosure policies · 2810 contact only · Last updated 2027-01-01
+**6120 named entries** in 55 countries · 5949 active · 532 bug bounties · 2603 disclosure policies · 2814 contact only · Last updated 2027-01-01
 
 ## Countries
 
@@ -55,9 +55,9 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇪🇪 [Estonia](countries/ee.md) | 8 | 27 | 52 | 87 |
 | 🇫🇴 [Faroe Islands](countries/fo.md) | - | 1 | 23 | 24 |
 | 🇫🇮 [Finland](countries/fi.md) | 10 | 58 | 78 | 146 |
-| 🇫🇷 [France](countries/fr.md) | 32 | 188 | 187 | 407 |
+| 🇫🇷 [France](countries/fr.md) | 32 | 193 | 191 | 416 |
 | 🇬🇪 [Georgia](countries/ge.md) | - | 9 | 6 | 15 |
-| 🇩🇪 [Germany](countries/de.md) | 44 | 401 | 610 | 1055 |
+| 🇩🇪 [Germany](countries/de.md) | 44 | 402 | 610 | 1056 |
 | 🇬🇮 [Gibraltar](countries/gi.md) | - | 4 | 9 | 13 |
 | 🇬🇷 [Greece](countries/gr.md) | 1 | 12 | 11 | 24 |
 | 🇬🇬 [Guernsey](countries/gg.md) | - | 5 | 2 | 7 |
@@ -83,7 +83,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇵🇱 [Poland](countries/pl.md) | 16 | 33 | 74 | 123 |
 | 🇵🇹 [Portugal](countries/pt.md) | 1 | 16 | 35 | 52 |
 | 🇷🇴 [Romania](countries/ro.md) | 3 | 46 | 61 | 110 |
-| 🇷🇺 [Russia](countries/ru.md) | 126 | 10 | 42 | 178 |
+| 🇷🇺 [Russia](countries/ru.md) | 126 | 11 | 42 | 179 |
 | 🇸🇲 [San Marino](countries/sm.md) | 1 | - | 5 | 6 |
 | 🇷🇸 [Serbia](countries/rs.md) | - | 9 | 5 | 14 |
 | 🇸🇰 [Slovakia](countries/sk.md) | 4 | 31 | 28 | 63 |
@@ -97,7 +97,7 @@ Counts include active entries only. A dash means nothing is listed yet, not that
 | 🇻🇦 Vatican City | - | - | - | - |
 | 🇪🇺 [European Union institutions](countries/eu.md) | - | 4 | - | 4 |
 | 🌐 [International organisations](countries/int.md) | 1 | 9 | 4 | 14 |
-| **Total** | **532** | **2596** | **2810** | **5938** |
+| **Total** | **532** | **2603** | **2814** | **5949** |
 
 ## Public bug bounties with cash rewards
 

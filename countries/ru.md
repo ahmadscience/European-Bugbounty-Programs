@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Russia: 126 bug bounties, 10 disclosure policies and 42 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Russia: 126 bug bounties, 11 disclosure policies and 42 security contacts, each with a link to its source.
 
-**178 named entries** · 178 active · 0 uncertain · 0 paused
+**179 named entries** · 179 active · 0 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (126) · [Disclosure policies](#disclosure-policies) (10) · [Contact only](#contact-only) (42) · [Hall of Fame](#hall-of-fame) (2)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (126) · [Disclosure policies](#disclosure-policies) (11) · [Contact only](#contact-only) (42) · [Hall of Fame](#hall-of-fame) (2)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -158,6 +158,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Intelbit](https://intelbit.ru)|[Policy](https://intelbit.ru/company/trust/)<br>[security.txt](https://intelbit.ru/.well-known/security.txt)|-|The Russian software development company takes reports at security@intelbit.ru.|
 |[Rank.ru](https://rank.ru)|[Policy](https://rank.ru/security)<br>[security.txt](https://rank.ru/.well-known/security.txt)|-|The Russian website check service takes reports at admin@administrator.ru.|
 |[RuDesktop](https://rudesktop.ru)|[Policy](https://rudesktop.ru/security/disclosure)<br>[security.txt](https://rudesktop.ru/.well-known/security.txt)|-|The policy gives security@rudesktop.ru, and the contacts place the company in Moscow.<br>[RuDesktop contacts](https://rudesktop.ru/contacts/)|
+|[Selectel](https://selectel.ru)|[Policy](https://selectel.ru/about/security/)|-|The Russian cloud and data centre company takes reports at bugbounty@selectel.ru.|
 |[TeamHero](https://teamhero.ru)|[Policy](https://teamhero.ru/vulnerability-disclosure-policy)<br>[security.txt](https://teamhero.ru/.well-known/security.txt)|-|The policy gives security@teamhero.ru and states that no paid bug bounty is run. The offer places OOO AI Labs in Moscow.<br>[TeamHero offer and operator](https://teamhero.ru/offer)|
 |[Trialix](https://trialix.ru)|[Policy](https://trialix.ru/security)<br>[security.txt](https://trialix.ru/.well-known/security.txt)|-|The Russian business automation platform takes reports at support@trialix.ru.|
 |[Tyumen Oblast](https://bugbounty.bi.zone/companies/tyumen/main)|[BI.ZONE Bug Bounty](https://bugbounty.bi.zone/companies/tyumen/main)|-|Covers the online services of the Russian region. The program does not pay rewards. The link goes to the program page because the operator's own site could not be opened from abroad.|

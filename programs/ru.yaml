@@ -2062,3 +2062,14 @@
   source: https://kodik.ru/bug-bounty
   source_name: Kodik bug bounty page
   comment: The Russian AI code editor promises a reward for bug reports. Terms and the report form need an account.
+
+- name: Selectel
+  url: https://selectel.ru
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://selectel.ru/about/security/
+  rewards: []
+  source: https://selectel.ru/about/security/
+  source_name: Selectel security page
+  comment: The Russian cloud and data centre company takes reports at bugbounty@selectel.ru.
