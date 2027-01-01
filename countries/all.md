@@ -4,7 +4,7 @@
 
 Every organization in this directory with a published way to report a security vulnerability, in one searchable list.
 
-**6128 entries.** Press Ctrl+F or ⌘F and type a name. The country page has notes, sources and all reward details.
+**6132 entries.** Press Ctrl+F or ⌘F and type a name. The country page has notes, sources and all reward details.
 
 [0-9 and other](#0-9-and-other) · [A](#a) · [B](#b) · [C](#c) · [D](#d) · [E](#e) · [F](#f) · [G](#g) · [H](#h) · [I](#i) · [J](#j) · [K](#k) · [L](#l) · [M](#m) · [N](#n) · [O](#o) · [P](#p) · [Q](#q) · [R](#r) · [S](#s) · [T](#t) · [U](#u) · [V](#v) · [W](#w) · [X](#x) · [Y](#y) · [Z](#z)
 
@@ -2660,6 +2660,7 @@ Every organization in this directory with a published way to report a security v
 |**Ignitis**|🇱🇹 [Lithuania](lt.md)|Contact|[Contact](https://ignitis.lt/security.txt)|
 |**IGRETEC**|🇧🇪 [Belgium](be.md)|Contact|[security.txt](https://igretec.com/.well-known/security.txt)|
 |**igus**|🇩🇪 [Germany](de.md)|Contact|[security.txt](https://www.igus.de/.well-known/security.txt)|
+|**IHG Hotels & Resorts**|🇬🇧 [United Kingdom](gb.md)|Contact|[security.txt](https://www.ihg.com/.well-known/security.txt)|
 |**IHK**|🇩🇪 [Germany](de.md)|Contact|[security.txt](https://www.ihk.de/blueprint/servlet/resource/blob/5577166/625486e86b45e14abf392e63719d3dff/security-data.txt?shortUrl=/.well-known/security.txt)|
 |**IHK Gesellschaft für Digitalisierung**|🇩🇪 [Germany](de.md)|Contact|[security.txt](https://ihkgdi.de/blueprint/servlet/resource/blob/7033498/cce0d4e47384c9558a3e86611047302e/security-data.txt)|
 |**İhlas Haber Ajansı**|🇹🇷 [Türkiye](tr.md)|Contact|[security.txt](https://iha.com.tr/.well-known/security.txt)|
@@ -3020,6 +3021,7 @@ Every organization in this directory with a published way to report a security v
 |**Keppniskerfi**|🇮🇸 [Iceland](is.md)|Policy|[Policy](https://www.keppniskerfi.is/security)|
 |**KERI.AM**|🇦🇲 [Armenia](am.md)|Policy|[Policy](https://keri.am/en/security)|
 |**Kering**|🇫🇷 [France](fr.md)|Policy|[YesWeHack](https://vdp.kering.com)|
+|**Kerlink**|🇫🇷 [France](fr.md)|Policy|[Policy](https://www.kerlink.com/vulnerabilities-and-incidents/)|
 |**kernel concepts**|🇩🇪 [Germany](de.md)|Contact|[security.txt](https://www.kernelconcepts.de/.well-known/security.txt)|
 |**Kersten Hulpmiddelen**|🇳🇱 [Netherlands](nl.md)|Contact|[security.txt](https://kerstenhulpmiddelen.nl/.well-known/security.txt)|
 |**Kesko**|🇫🇮 [Finland](fi.md)|Contact|[security.txt](https://www.k-citymarket.fi/.well-known/security.txt)|
@@ -4582,6 +4584,7 @@ Every organization in this directory with a published way to report a security v
 |**RIMATEC**|🇨🇿 [Czechia](cz.md)|Contact|[security.txt](https://rimatec.cz/.well-known/security.txt)|
 |**Rimtell**|🇸🇪 [Sweden](se.md)|Policy|[Policy](https://www.rimtell.se/en/security/)|
 |**Ringerike kommune** ⚠️|🇳🇴 [Norway](no.md)|Contact|[Expired security.txt](https://www.ringerike.kommune.no/.well-known/security.txt)|
+|**Ringly**|🇫🇷 [France](fr.md)|Policy|[Policy](https://www.ringly.fr/securite)|
 |**RINIS**|🇳🇱 [Netherlands](nl.md)|Policy|[Policy](https://www.rinis.nl/nl/meldpunt-kwetsbaarheden/)|
 |**Rinko**|🇷🇴 [Romania](ro.md)|Contact|[security.txt](https://rinko.ro/.well-known/security.txt)|
 |**RIPE NCC**|🌐 [International organisations](int.md)|Bug bounty 💰|[Intigriti](https://www.intigriti.com/programs/ripencc/ripencc/detail)|
@@ -4917,6 +4920,7 @@ Every organization in this directory with a published way to report a security v
 |**Siza**|🇳🇱 [Netherlands](nl.md)|Contact|[security.txt](https://www.siza.nl/.well-known/security.txt)|
 |**Sjukrahusverkið**|🇫🇴 [Faroe Islands](fo.md)|Contact|[security.txt](https://ls.fo/.well-known/security.txt)|
 |**SK-CERT**|🇸🇰 [Slovakia](sk.md)|Policy|[Policy](https://www.sk-cert.sk/sk/rady-a-navody/oznamovanie-zranitelnosti/index.html)|
+|**Skaleet**|🇫🇷 [France](fr.md)|Policy|[Policy](https://skaleet.com/politique-de-divulgation-coordonnee-vulnerabilites)|
 |**Skalvar Technologies**|🇩🇪 [Germany](de.md)|Policy|[Policy](https://skalvar.de/sicherheit)|
 |**Skandia**|🇸🇪 [Sweden](se.md)|Policy|[Policy](https://www.skandia.se/responsible-disclosure/)|
 |**Skatteetaten**|🇳🇴 [Norway](no.md)|Contact|[security.txt](https://www.skatteetaten.no/.well-known/security.txt)|

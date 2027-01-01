@@ -4696,3 +4696,36 @@
   source: https://usts.ai/cybersecurite/
   source_name: USTS security page
   comment: The French AI services company takes reports at contact@usts.ai.
+
+- name: Kerlink
+  url: https://www.kerlink.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.kerlink.com/vulnerabilities-and-incidents/
+  rewards: []
+  source: https://www.kerlink.com/vulnerabilities-and-incidents/
+  source_name: Kerlink disclosure policy
+  comment: The French maker of LoRa gateways takes product reports through the process on its policy page.
+
+- name: Skaleet
+  url: https://skaleet.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://skaleet.com/politique-de-divulgation-coordonnee-vulnerabilites
+  rewards: []
+  source: https://skaleet.com/politique-de-divulgation-coordonnee-vulnerabilites
+  source_name: Skaleet disclosure policy
+  comment: The French core banking software company, formerly TagPay, takes reports at security@skaleet.com.
+
+- name: Ringly
+  url: https://www.ringly.fr
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.ringly.fr/securite
+  rewards: []
+  source: https://www.ringly.fr/securite
+  source_name: Ringly security page
+  comment: The French AI consultancy takes reports at contact@ringly.fr.

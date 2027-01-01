@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in France: 32 bug bounties, 196 disclosure policies and 192 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in France: 32 bug bounties, 199 disclosure policies and 192 security contacts, each with a link to its source.
 
-**431 named entries** · 420 active · 9 uncertain · 2 paused
+**434 named entries** · 423 active · 9 uncertain · 2 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (34) · [Private bug bounties](#private-bug-bounties) (5) · [Disclosure policies](#disclosure-policies) (198) · [Contact only](#contact-only) (194) · [Hall of Fame](#hall-of-fame) (26)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (34) · [Private bug bounties](#private-bug-bounties) (5) · [Disclosure policies](#disclosure-policies) (201) · [Contact only](#contact-only) (194) · [Hall of Fame](#hall-of-fame) (26)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -175,6 +175,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[JORYX](https://joryx.fr)|[Policy](https://joryx.fr/securite/)|-|The French business management software takes reports at contact@joryx.fr.|
 |[Kalixia](https://www.kalixia.fr)|[Policy](https://www.kalixia.fr/politique-de-divulgation-des-vulnerabilites/)|-|The French health care network takes reports through its contact form.|
 |[Kering](https://www.kering.com)|[YesWeHack](https://vdp.kering.com)|-|Covers Kering and all brands of the group.|
+|[Kerlink](https://www.kerlink.com)|[Policy](https://www.kerlink.com/vulnerabilities-and-incidents/)|-|The French maker of LoRa gateways takes product reports through the process on its policy page.|
 |[Kreezalid](https://www.kreezalid.com)|[Policy](https://www.kreezalid.com/trust/responsible-disclosure)<br>[security.txt](https://kreezalid.com/.well-known/security.txt)|-|The marketplace software company in Montmorency thanks reporters but pays no bounty.|
 |[L'Oréal](https://www.loreal.com)|[YesWeHack](https://vdp.loreal.com)<br>[security.txt](https://loreal.com/.well-known/security.txt)|-|-|
 |[La Poste](https://www.lapostegroupe.com)|[YesWeHack](https://vdp.laposte.fr/p/Security-Information)<br>[security.txt](https://laposte.fr/.well-known/security.txt)|-|Covers La Poste S.A. and its subsidiaries, incl. La Banque Postale.|
@@ -217,6 +218,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Regorus](https://regorus.com)|[Policy](https://regorus.com/confiance)<br>[security.txt](https://regorus.com/.well-known/security.txt)|-|The French software for notaries takes reports at contact@regorus.com.|
 |[Renault Group](https://www.renaultgroup.com)|[Policy](https://www.renaultgroup.com/en/vulnerability-disclosure-policy/)|-|-|
 |[RésoSports](https://resosports.fr)|[Policy](https://resosports.fr/securite)<br>[security.txt](https://resosports.fr/.well-known/security.txt)|-|The French sports prediction game takes reports at contact@resosports.fr.|
+|[Ringly](https://www.ringly.fr)|[Policy](https://www.ringly.fr/securite)|-|The French AI consultancy takes reports at contact@ringly.fr.|
 |[Rix](https://www.rix.fr)|[Policy](https://www.rix.fr/responsible-disclosure/)<br>[security.txt](https://www.rix.fr/.well-known/security.txt)|-|The French hosting company for critical applications takes reports at security@rix.fr.|
 |[Sagemcom](https://www.sagemcom.com)|[Policy](https://www.sagemcom.com/fr/sagemcom-csirt)<br>[security.txt](https://www.sagemcom.com/.well-known/security.txt)|-|The French maker of broadband devices and smart meters takes reports at csirt@sagemcom.com.|
 |[SANTVIA](https://santvia.eu)|[Policy](https://santvia.eu/securite.html)<br>[security.txt](https://santvia.eu/.well-known/security.txt)|-|The French software company takes reports at contact@santvia.eu and pays no rewards.|
@@ -225,6 +227,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[SealTrust](https://sealtrust.io)|[Policy](https://sealtrust.io/en/security)<br>[security.txt](https://sealtrust.io/.well-known/security.txt)|-|The French digital product passport company takes reports at contact@sealtrust.io.|
 |[Sephora](https://www.sephora.fr)|[Policy](https://vdp.sephora.fr)<br>[security.txt](https://www.sephora.fr/.well-known/security.txt)|-|The French beauty retailer takes reports through a disclosure page run with YesWeHack.|
 |[Silaps](https://silaps.fr)|[Policy](https://silaps.fr/securite)<br>[security.txt](https://silaps.fr/.well-known/security.txt)|-|The French emotional support app by EVAMIA SAS takes reports at contact@silaps.fr.|
+|[Skaleet](https://skaleet.com)|[Policy](https://skaleet.com/politique-de-divulgation-coordonnee-vulnerabilites)|-|The French core banking software company, formerly TagPay, takes reports at security@skaleet.com.|
 |[Société Générale](https://www.societegenerale.com)|[YesWeHack](https://vdp.societegenerale.com)<br>[security.txt](https://www.societegenerale.com/.well-known/security.txt)|-|-|
 |[Sodexo](https://www.sodexo.com)|[YesWeHack](https://vdp.sodexo.com)|-|The security.txt expired on 2026-01-01, the VDP is still online.|
 |[Somfy](https://www.somfy.fr)|[Policy](https://vdp.somfy-group.com)<br>[security.txt](https://www.somfy.fr/.well-known/security.txt)|-|The French home automation company takes reports through a disclosure page run with YesWeHack.|

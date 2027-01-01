@@ -4709,3 +4709,14 @@
   source: https://www.livanova.com/en-us/security
   source_name: LivaNova security page
   comment: The British medical device company takes product reports at productsecurity@livanova.com.
+
+- name: IHG Hotels & Resorts
+  url: https://www.ihg.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.ihg.com/.well-known/security.txt
+  source: https://www.ihg.com/.well-known/security.txt
+  source_name: IHG contact file
+  comment: The British hotel group gives responsibledisclosure@ihg.com. Its policy page blocks automated reading.

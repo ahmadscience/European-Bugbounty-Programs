@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in the United Kingdom: 52 bug bounties, 233 disclosure policies and 144 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in the United Kingdom: 52 bug bounties, 233 disclosure policies and 145 security contacts, each with a link to its source.
 
-**437 named entries** · 429 active · 5 uncertain · 3 paused
+**438 named entries** · 430 active · 5 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (49) · [Private bug bounties](#private-bug-bounties) (6) · [Disclosure policies](#disclosure-policies) (238) · [Contact only](#contact-only) (144) · [Hall of Fame](#hall-of-fame) (30)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (49) · [Private bug bounties](#private-bug-bounties) (6) · [Disclosure policies](#disclosure-policies) (238) · [Contact only](#contact-only) (145) · [Hall of Fame](#hall-of-fame) (30)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -389,6 +389,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Hargreaves Lansdown](https://www.hl.co.uk)|[security.txt](https://www.hl.co.uk/.well-known/security.txt)|The security.txt points to a hosted vulnerability disclosure portal.|
 |[Harlow Council](https://www.harlow.gov.uk)|[security.txt](https://www.harlow.gov.uk/.well-known/security.txt)|The district council in Essex gives it.security@harlow.gov.uk.<br>[Harlow Council website](https://www.harlow.gov.uk)|
 |[Honest Burgers](https://www.honestburgers.co.uk)|[security.txt](https://well-known.honestburgers.co.uk/.well-known/security.txt)|The UK burger restaurant chain gives security@honestburgers.co.uk.<br>[Honest Burgers website](https://www.honestburgers.co.uk)|
+|[IHG Hotels & Resorts](https://www.ihg.com)|[security.txt](https://www.ihg.com/.well-known/security.txt)|The British hotel group gives responsibledisclosure@ihg.com. Its policy page blocks automated reading.|
 |[InstaVolt](https://instavolt.com)|[security.txt](https://instavolt.com/.well-known/security.txt)|The contact file of the car charging network in Basingstoke gives security@instavolt.com and expires on 2027-01-01.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/2594005108LP4UC3Z379)|
 |[Islington Council](https://www.islington.gov.uk)|[security.txt](https://www.islington.gov.uk/.well-known/security.txt)|The London borough council gives cybersecurity@islington.gov.uk.<br>[Islington Council website](https://www.islington.gov.uk)|
 |[JCB](https://www.jcb.com)|[security.txt](https://www.jcb.com/.well-known/security.txt)|The British maker of construction machinery gives psirt@jcb.com and security-report@jcb.com.|
