@@ -2693,14 +2693,15 @@
 
 - name: Rossmann
   url: https://www.rossmann.de
-  platform: none
+  platform: yeswehack
   visibility: public
-  type: contact-only
+  type: vdp
+  program_url: https://vdp.rossmann.de/p/Policy
   rewards: []
   security_txt: https://www.rossmann.pl/.well-known/security.txt
   source: https://api.gleif.org/api/v1/lei-records/529900X331QLHQ7RN239
   source_name: GLEIF record
-  comment: The contact file of the drugstore chain in Burgwedel gives security@rossmann.de. The file expires on 2026-12-31.
+  comment: The drugstore chain in Burgwedel covers the whole Dirk Rossmann group. Its contact file gives security@rossmann.de.
 
 - name: WILKA
   url: https://www.wilka.de
@@ -2969,14 +2970,15 @@
 
 - name: sevDesk
   url: https://sevdesk.de
-  platform: none
+  platform: bugcrowd
   visibility: public
-  type: contact-only
+  type: vdp
+  program_url: https://vdp.sevdesk.de
   rewards: []
   security_txt: https://sevdesk.de/.well-known/security.txt
   source: https://sevdesk.de/impressum
   source_name: sevDesk imprint
-  comment: The accounting software company in Offenburg gives security@sevdesk.de.
+  comment: The accounting software company in Offenburg is covered by the policy of Shine, which handles the reports. Shine may pay a reward but does not promise one.
 
 - name: wbv Media
   url: https://www.wbv.de
@@ -4400,14 +4402,15 @@
 
 - name: Lekkerland
   url: https://www.lekkerland.de
-  platform: none
+  platform: yeswehack
   visibility: public
-  type: contact-only
+  type: vdp
+  program_url: https://vdp.lekkerland.com/p/Policy
   rewards: []
   security_txt: https://www.lekkerland.de/.well-known/security.txt
   source: https://www.lekkerland.de/
   source_name: Lekkerland website
-  comment: The German convenience wholesaler gives it-security@lekkerland.com.
+  comment: The German convenience wholesaler also gives it-security@lekkerland.com in its contact file.
 
 - name: ORBIT
   url: https://www.orbit.de
@@ -11935,3 +11938,124 @@
   source: https://www.bosch-home.fr/juridique/mentions-legales/signaler-faille-securite
   source_name: Bosch home appliances reporting page
   comment: The home appliance unit of Bosch takes product reports through its own page.
+
+- name: Springer Nature
+  url: https://www.springernature.com
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.springernature.com/p/Policy
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/549300UMNC43HQB3JA96
+  source_name: LEI register record
+  comment: The science publisher has its head office in Berlin.
+
+- name: PUMA
+  url: https://www.puma.com
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.puma.com/p/Policy
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/529900GRZ2BQY5ZM9N49
+  source_name: LEI register record
+  comment: The sportswear company in Herzogenaurach.
+
+- name: Schüco
+  url: https://www.schueco.com
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.schueco.com/p/Policy
+  rewards: [hall-of-fame]
+  source: https://api.gleif.org/api/v1/lei-records/529900TL1LMLB56HHD21
+  source_name: LEI register record
+  comment: The maker of windows, doors and facades in Bielefeld pays no rewards but may name reporters.
+
+- name: BRITA
+  url: https://www.brita.net
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.brita.net/p/VDP
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/529900371VDJJIG22X52
+  source_name: LEI register record
+  comment: The water filter maker in Taunusstein covers its connected products and pays no rewards.
+
+- name: OBI
+  url: https://www.obi.de
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.obi.de/p/Policy
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/529900GPSHA3B7WHR331
+  source_name: LEI register record
+  comment: The DIY store chain in Wermelskirchen. The same policy covers its shops in Austria, Switzerland, Italy, Czechia, Slovakia, Hungary and Poland.
+
+- name: flaconi
+  url: https://www.flaconi.de
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.flaconi.de/p/Policy
+  rewards: []
+  source: https://vdp.flaconi.de/p/Policy
+  source_name: Operator page
+  comment: The German online perfume shop.
+
+- name: LIQID
+  url: https://www.liqid.de
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.liqid.de/p/welcome
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/98450004P364AF5E7A52
+  source_name: LEI register record
+  comment: The wealth management company in Berlin.
+
+- name: Meister
+  url: https://www.meisterlabs.com
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.meisterlabs.com/p/report-a-vulnerability
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/8945004PCX5QF4Y9O610
+  source_name: LEI register record
+  comment: The maker of MeisterTask and MindMeister.
+
+- name: Kontist
+  url: https://kontist.com
+  platform: bugcrowd
+  visibility: public
+  type: vdp
+  program_url: https://vdp.kontist.com
+  rewards: []
+  source: https://vdp.kontist.com
+  source_name: Operator page
+  comment: The German business account is covered by the policy of Shine, which handles the reports. Shine may pay a reward but does not promise one.
+
+- name: toom Baumarkt
+  url: https://toom.de
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.toom.de/p/Policy
+  rewards: []
+  source: https://vdp.toom.de/p/Policy
+  source_name: Operator page
+  comment: Disclosure portal that runs next to the bug bounty.
+
+- name: MediaMarktSaturn
+  url: https://mediamarktsaturn.com
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.mediamarktsaturn.com/p/Startpage
+  rewards: []
+  source: https://vdp.mediamarktsaturn.com/p/Startpage
+  source_name: Operator page
+  comment: Disclosure portal that runs next to the bug bounty.

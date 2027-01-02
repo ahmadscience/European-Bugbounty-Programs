@@ -602,13 +602,12 @@
 
 - name: Stad Gent
   url: https://stad.gent
-  platform: none
+  platform: yeswehack
   visibility: public
-  type: rdp
-  status: unknown
-  program_url: https://stad.gent/en/responsible-disclosure
-  rewards: []
-  comment: City of Ghent. The page blocked automated checks.
+  type: vdp
+  program_url: https://vdp.stad.gent/p/Policy
+  rewards: [hall-of-fame]
+  comment: The city of Ghent and its IT company District09 thank reporters in a hall of fame.
 
 - name: SWIFT
   url: https://www.swift.com

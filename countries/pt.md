@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Portugal: 1 bug bounty, 16 disclosure policies and 35 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Portugal: 1 bug bounty, 17 disclosure policies and 35 security contacts, each with a link to its source.
 
-**52 named entries** · 52 active · 0 uncertain · 0 paused
+**53 named entries** · 53 active · 0 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (16) · [Contact only](#contact-only) (35) · [Hall of Fame](#hall-of-fame) (5)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (17) · [Contact only](#contact-only) (35) · [Hall of Fame](#hall-of-fame) (5)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -41,6 +41,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Smiling Atmosphere](https://smilingatmosphere.pt)|[Policy](https://smilingatmosphere.pt/arthome-crm/security/)|-|The security page of ArtHome CRM asks for vulnerability reports at admin@smilingatmosphere.pt. The software company is based in Azeitão, Setúbal.<br>[Smiling Atmosphere website](https://smilingatmosphere.pt)|
 |[Sonae](https://www.sonae.pt) - [Worten](https://www.worten.pt)|[Policy](https://institucional.worten.pt/divulgacao-responsavel-de-vulnerabilidades/)<br>[security.txt](https://www.worten.pt/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
 |[Take The Wind](https://takethewind.com)|[Policy](https://takethewind.com/vulnerability-disclosure/)<br>[security.txt](https://takethewind.com/.well-known/security.txt)|-|The medical simulation company in Coimbra accepts good-faith reports at security@takethewind.com and offers no reward or public credit.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/967600GPTGXJL9RMK540)|
+|[TAP Air Portugal](https://www.flytap.com)|[YesWeHack](https://vdp.flytap.com/p/Policy)|-|The Portuguese airline in Lisbon.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/213800XBTDYWRYHKH878)|
 |[Wedeli](https://wede.pt)|[Policy](https://docs.wede.pt/concepts/security)|-|The security page of the wede platform asks for vulnerability reports at security@wede.pt. Wedeli is based in Évora.<br>[wede website](https://wede.pt)|
 
 ## Contact only

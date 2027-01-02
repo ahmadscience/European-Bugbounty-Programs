@@ -1241,3 +1241,14 @@
   source: https://www.zumtobel.fr/fr-fr/signaler-une-faille-de-s_curit_
   source_name: Zumtobel vulnerability disclosure policy
   comment: The Austrian lighting group takes reports at reporting@zumtobelgroup.com, also for Thorn and Tridonic.
+
+- name: PALFINGER
+  url: https://www.palfinger.com
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.palfinger.com/p/Vulnerability-Disclosure-Policy
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/529900IFAV83BX8O1O91
+  source_name: LEI register record
+  comment: The crane and lifting equipment maker in Bergheim near Salzburg.

@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Austria: 7 bug bounties, 53 disclosure policies and 55 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Austria: 7 bug bounties, 54 disclosure policies and 55 security contacts, each with a link to its source.
 
-**115 named entries** · 115 active · 0 uncertain · 0 paused
+**116 named entries** · 116 active · 0 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (53) · [Contact only](#contact-only) (55) · [Hall of Fame](#hall-of-fame) (2)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (54) · [Contact only](#contact-only) (55) · [Hall of Fame](#hall-of-fame) (2)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -67,6 +67,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Offisy](https://offisy.at)|[Policy](https://offisy.at/security)<br>[security.txt](https://offisy.at/.well-known/security.txt)|-|The practice and booking software company in Leonding pays no rewards. Reports go to security@offisy.at.<br>[Offisy imprint](https://offisy.at/impressum)|
 |[ORF](https://orf.at)|[Policy](https://der.orf.at/vdp100.html)<br>[security.txt](https://orf.at/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The policy states that ORF cannot pay a bounty because of its funding structure, but thanks reporters in a Hall of Fame and offers a token of appreciation.|
 |[Österreichische Staatsdruckerei](https://www.staatsdruckerei.at)|[Policy](https://www.staatsdruckerei.at/responsible-vulnerability/)|-|The Austrian state printing house pays no bug bounty. Reports go to csirt@staatsdruckerei.at.<br>[Staatsdruckerei imprint](https://www.staatsdruckerei.at/impressum/)|
+|[PALFINGER](https://www.palfinger.com)|[YesWeHack](https://vdp.palfinger.com/p/Vulnerability-Disclosure-Policy)|-|The crane and lifting equipment maker in Bergheim near Salzburg.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900IFAV83BX8O1O91)|
 |[Porsche Informatik](https://porscheinformatik.com)|[Policy](https://security-report.porscheinformatik.com/security-reporting-policy/)<br>[security.txt](https://security-report.porscheinformatik.com/security.txt)|-|The policy covers the software and digital services of the car trade IT company in Salzburg. The contact file expires on 2026-12-31.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900I6GX6MT28MJA80)|
 |[PROMAN Software](https://www.promansoftware.com)|[Policy](https://www.promansoftware.com/security-policy/)<br>[security.txt](https://www.promansoftware.com/security.txt)|-|The Vienna software company thanks reporters on its acknowledgements page. Reports go to security@proman.at.|
 |[Proxmox](https://www.proxmox.com)|[Policy](https://pve.proxmox.com/wiki/Security_Reporting)<br>[security.txt](https://proxmox.com/.well-known/security.txt)|-|No bounties. Reports go to security@proxmox.com. The maker of the virtualization software is based in Vienna.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/984500A5EF393ADD6C85)|

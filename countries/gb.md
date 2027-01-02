@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in the United Kingdom: 52 bug bounties, 234 disclosure policies and 145 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in the United Kingdom: 52 bug bounties, 239 disclosure policies and 145 security contacts, each with a link to its source.
 
-**439 named entries** · 431 active · 5 uncertain · 3 paused
+**444 named entries** · 436 active · 5 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (49) · [Private bug bounties](#private-bug-bounties) (6) · [Disclosure policies](#disclosure-policies) (239) · [Contact only](#contact-only) (145) · [Hall of Fame](#hall-of-fame) (30)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (49) · [Private bug bounties](#private-bug-bounties) (6) · [Disclosure policies](#disclosure-policies) (244) · [Contact only](#contact-only) (145) · [Hall of Fame](#hall-of-fame) (31)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -149,6 +149,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Danaher](https://www.danaher.com) - [IDBS](https://www.idbs.com)|[Policy](https://www.idbs.com/about/coordinated-vulnerability-disclosure/)|-|The laboratory software maker takes product reports through the form linked from its disclosure policy.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/IDBS)|
 |[Darktrace](https://www.darktrace.com)|[Policy](https://www.darktrace.com/legal/vulnerability-disclosure-policy)|-|-|
 |[DemoSoft](https://demosoft.uk)|[Policy](https://demosoft.uk/security)|-|The UK software company takes reports at sales@demosoft.uk. It has no paid program.|
+|[Department for Education](https://www.gov.uk/government/organisations/department-for-education)|[HackerOne](https://www.gov.uk/guidance/report-a-vulnerability-on-a-department-for-education-system)|<span title="Hall of Fame">🏆</span>|The ministry of education for England takes reports through HackerOne and thanks reporters on its page.<br>[Operator page](https://vdp.security.education.gov.uk/.well-known/security.txt)|
 |[Department of Finance Northern Ireland](https://www.finance-ni.gov.uk)|[HackerOne](https://www.finance-ni.gov.uk/articles/vulnerability-disclosure)<br>[security.txt](https://www.nidirect.gov.uk/.well-known/security.txt)|-|Covers nidirect.|
 |[Digital Dexterity](https://www.digitaldexterity.co.uk)|[Policy](https://www.digitaldexterity.co.uk/security/Security/)|-|The web agency from Glasgow takes reports through its website.|
 |[DormantFile](https://dormantfile.co.uk)|[Policy](https://dormantfile.co.uk/security)<br>[security.txt](https://dormantfile.co.uk/.well-known/security.txt)|-|The UK filing service for dormant companies takes reports at hello@dormantfile.co.uk.|
@@ -159,6 +160,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[eNurture](https://www.enurture.co.uk)|[Policy](https://www.enurture.co.uk/security/)|-|The UK digital health company takes reports at infosec@enurture.co.uk.|
 |[Esani](https://esani.co.uk)|[Policy](https://esani.co.uk/responsible-disclosure/)|-|The UK Microsoft 365 consultancy takes reports at security@esani.co.uk.|
 |[Evri](https://www.evri.com)|[Policy](https://www.evri.com/responsible-disclosure-policy)|<span title="Hall of Fame">🏆</span>|No paid bounty; a token of appreciation may be offered at its discretion.|
+|[Exclaimer](https://exclaimer.com)|[YesWeHack](https://vdp.exclaimer.com/p/Welcome)|-|The email signature software company in Farnborough.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/2138008VN1M614MYVS90)|
 |[FCDO Services](https://fcdoservices.gov.uk)|[Policy](https://www.fcdoservices.gov.uk/vulnerability-reporting/)<br>[security.txt](https://fcdoservices.gov.uk/.well-known/security.txt)|-|The UK government service for diplomatic security and technology takes reports at fcdoservices.cirt@fcdo.gov.uk. It pays no rewards.|
 |[Fig Group](https://www.figgroup.co.uk)|[Policy](https://www.figgroup.co.uk/responsible-disclosure)<br>[security.txt](https://www.figgroup.co.uk/.well-known/security.txt)|-|The UK cyber security platform and Cyber Essentials company takes reports at security@figgroup.co.uk.|
 |[FormHam](https://formham.co.uk)|[Policy](https://formham.co.uk/security)<br>[security.txt](https://formham.co.uk/.well-known/security.txt)|-|The UK contact form service of TGF Digital takes reports at security@formham.co.uk.|
@@ -176,6 +178,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[HexVault](https://hexvault.co.uk)|[Policy](https://hexvault.co.uk/security)|-|The UK password vault service takes reports at security@hexvault.co.uk.|
 |[HGV247](https://hgv247.co.uk)|[Policy](https://hgv247.co.uk/security)|-|The UK lorry services platform of Fleeta takes reports at security@hgv247.co.uk. It promises no bounty.|
 |[Hitachi Rail](https://www.hitachirail.com)|[Policy](https://www.hitachirail.com/media/re0d1h54/coordinated_vulnerability_disclosure_policy.pdf)<br>[security.txt](https://hitachirail.com/.well-known/security.txt)|-|The coordinated disclosure policy of the London-based rail company takes reports at cert@hitachirail.com. Its parent is Hitachi in Japan.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/213800LPXQQUVDXSN309)|
+|[Holland & Barrett](https://www.hollandandbarrett.com)|[Bugcrowd](https://vdp.hollandandbarrett.com)|-|The British health food chain takes reports through a form run by Bugcrowd.|
 |[Home Group](https://www.homegroup.org.uk)|[Policy](https://www.homegroup.org.uk/about-us/corporate/transparency/security-disclosure-policy)<br>[security.txt](https://homegroup.org.uk/.well-known/security.txt)|-|The UK housing association takes reports at securitydisclosure@homegroup.org.uk.|
 |[HoyCall](https://hoycall.co.uk)|[Policy](https://hoycall.co.uk/security)<br>[security.txt](https://hoycall.no/.well-known/security.txt)|-|The phone assistant company confirms reports within 5 working days. Reports go to security@hoycall.com.<br>[HoyCall privacy policy](https://hoycall.no/privacy)|
 |[IG Group](https://www.ig.com)|[YesWeHack](https://www.ig.com/uk/vdp)|-|The British trading company also covers tastytrade. Reports go through its portal at vdp.ig.com.<br>[IG disclosure portal](https://vdp.ig.com/p/Policy)|
@@ -243,6 +246,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Paddle](https://www.paddle.com)|[Policy](https://www.paddle.com/vulnerability-disclosure-policy)<br>[security.txt](https://www.paddle.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
 |[Payara](https://www.payara.fish)|[Policy](https://docs.payara.fish/community/docs/Security/Overview.html)|-|Reports about the Payara Platform go to security@payara.fish.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/Payara)|
 |[Payhawk](https://payhawk.com)|[Policy](https://payhawk.com/security/disclosure)<br>[security.txt](https://payhawk.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|Payhawk Limited in London offers no paid bounty, but lists qualifying reporters on its acknowledgments page.|
+|[PayPoint](https://www.paypoint.com)|[YesWeHack](https://vdp.paypoint.com/p/Policy)|-|The payment company in Welwyn Garden City.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/5493004YKWI8U0GDD138)|
 |[Peter Symonds College](https://psc.ac.uk)|[Policy](https://psc.ac.uk/security-disclosure-policy)<br>[security.txt](https://psc.ac.uk/.well-known/security.txt)|-|The sixth form college in Winchester takes reports at webservices@psc.ac.uk. It pays no rewards. The contact file expired in September 2026.|
 |[PIB Group](https://www.pibgroup.co.uk)|[Policy](https://www.pibgroup.co.uk/responsible-disclosure)<br>[security.txt](https://www.pib-insurance.com/.well-known/security.txt)|-|The insurance broker takes reports at security@pib-insurance.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/9845006F9I7B3RXDE367)|
 |[Pitchero](https://www.pitchero.com)|[Policy](https://www.pitchero.com/security-policy)<br>[security.txt](https://pitchero.com/.well-known/security.txt)|-|No formal bug bounty, but serious reports sometimes earn a payment. Reports go to security@pitchero.com. Run by the English company Pitch Hero Ltd.|
@@ -315,6 +319,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Vodafone Group](https://www.vodafone.com)|[HackerOne](https://hackerone.com/vodafone)|-|-|
 |[Voucher Magpie](https://vouchermagpie.co.uk)|[Policy](https://vouchermagpie.co.uk/vulnerability-disclosure)|-|The UK charity shopping site of Digital Gnome takes reports at hello@vouchermagpie.co.uk.|
 |[Vupiy](https://vupiy.co.uk)|[Policy](https://vupiy.co.uk/security/disclosure-policy.html)<br>[security.txt](https://vupiy.co.uk/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The UK invoicing software of Global Global takes reports at security@vupiy.co.uk.|
+|[Water Plus](https://www.water-plus.co.uk)|[YesWeHack](https://vdp.water-plus.co.uk/p/Policy)|-|The British water retailer for businesses.|
 |[Weldon Web](https://www.weldonweb.co.uk)|[Policy](https://www.weldonweb.co.uk/security)|-|The UK web agency takes reports at security@weldonweb.co.uk.|
 |[West Suffolk Council](https://www.westsuffolk.gov.uk)|[Policy](https://www.westsuffolk.gov.uk/vulnerability-reporting.cfm)<br>[security.txt](https://www.westsuffolk.gov.uk/.well-known/security.txt)|-|The UK district council takes reports at cyber.security@westsuffolk.gov.uk.|
 |[WJEC](https://www.wjec.co.uk)|[Policy](https://www.wjec.co.uk/home/cyber-security-disclosure-statement/)<br>[security.txt](https://www.wjec.co.uk/.well-known/security.txt)|-|The Welsh exam board takes reports at security@wjec.co.uk. It has no bug bounty.|
@@ -491,6 +496,7 @@ These programs may credit researchers publicly. Terms vary.
 - [Childcare.co.uk](https://www.childcare.co.uk/responsible-disclosure-policy)
 - [Claromentis](https://www.claromentis.com/responsible-disclosure-policy)
 - [Cloudsmith](https://docs.cloudsmith.com/resources/bug-bounty-program)
+- [Department for Education](https://www.gov.uk/guidance/report-a-vulnerability-on-a-department-for-education-system)
 - [Element](https://element.io/en/security/security-disclosure-policy)
 - [Evri](https://www.evri.com/responsible-disclosure-policy)
 - [Kape Technologies / CyberGhost](https://yeswehack.com/programs/cyberghost-bug-bounty-program)

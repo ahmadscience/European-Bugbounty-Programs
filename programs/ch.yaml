@@ -3817,3 +3817,14 @@
   source: https://www.sealsq.com/product-security-response-team
   source_name: SEALSQ product security page
   comment: The Swiss chip company, part of WISeKey, takes reports at psirt@sealsq.com.
+
+- name: VFS Global
+  url: https://www.vfsglobal.com
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.vfsglobal.com/p/Policy
+  rewards: []
+  source: https://vdp.vfsglobal.com/p/Policy
+  source_name: Operator page
+  comment: Disclosure portal that runs next to the bug bounty.

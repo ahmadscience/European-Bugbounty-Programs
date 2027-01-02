@@ -2190,3 +2190,14 @@
   source: https://infohub.no/personvern
   source_name: Infohub privacy statement, org. no. 998 885 124
   comment: The internal communication software company gives sikkerhet@infohub.no.
+
+- name: DNV
+  url: https://www.dnv.com
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.dnv.com/p/Policy
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/549300PTOBLL508Z5444
+  source_name: LEI register record
+  comment: The certification and risk management company in Høvik answers within five business days.

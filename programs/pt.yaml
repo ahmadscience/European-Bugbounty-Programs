@@ -548,3 +548,14 @@
   source: https://refleczo.eu/
   source_name: Refleczo website
   comment: The contact file of the sunglasses brand in Lourinhã gives security@refleczo.eu.
+
+- name: TAP Air Portugal
+  url: https://www.flytap.com
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.flytap.com/p/Policy
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/213800XBTDYWRYHKH878
+  source_name: LEI register record
+  comment: The Portuguese airline in Lisbon.

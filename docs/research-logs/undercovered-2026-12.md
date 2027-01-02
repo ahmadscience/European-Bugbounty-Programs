@@ -1239,3 +1239,38 @@ About 118,000 home pages were asked: 78,961 answered, 6,373 refused (403) and mo
 Listed although the contact file has expired, because the site still shows a reporting route: Expleo, intuitem and GEODIS. The comment of each says so.
 
 **Link check.** On 2027-01-01 every new address of this pass was opened: none returned 404, and the few that refused the checker (403) are large sites such as Eurotunnel, IHG, CMA CGM, Air Austral and JCB. Four contact files had first been written down under the wrong path and were corrected. The 111 contact files were also read again: 109 have a contact line, and Eurotunnel and IHG refuse the checker.
+
+## Disclosure portal lookup · all countries · 2027-01-02
+
+**What was done.** YesWeHack hosts disclosure portals for its customers at vdp.DOMAIN. The address vdp.DOMAIN was looked up in DNS for 1,778,661 sites: the sites in this directory, the websites Wikidata gives for organizations in every European country, and the Tranco, Majestic and Umbrella lists of well-known sites. French and Russian sites were looked up on 2027-01-01 and were not asked again. A random name was looked up next to each hit, so domains that answer to every name were dropped. Certificate logs gave 130 more names. Every European portal found was then opened in a browser and its policy read.
+
+**How complete is this?** One lookup failed. 64 of the 67 portals of this kind already listed were asked for and all 64 were found. That shows the lookup works, not that the site list is complete, because listed sites were part of it. The 311,697 extra Wikidata sites that were looked up last gave only two more portals, so little is left to find this way among known sites. Portals at NAME.vulnerability-disclosure.com cannot be found by DNS, because that domain answers to every name.
+
+**What was added.** 25 entries: Germany 11, the United Kingdom 5, France 4, and one each for Austria, Denmark, Norway, Portugal and Switzerland. Among them are BRITA, DNV, Holland & Barrett, OBI, PALFINGER, PUMA, Schüco, Springer Nature, Stormshield, TAP Air Portugal, TDC NET and the Department for Education in England.
+
+**What was corrected.** The city of Ghent had status unknown and now points to its portal. Rossmann, Lekkerland and sevDesk were listed with a mailbox only and now point to their policy.
+
+**Operators.** Head offices come from the LEI register where the company has a record, otherwise from the policy page or the company's own site.
+
+**One policy, many sites**
+
+- TUI UK and Colas Rail Polska show the policy of their group, which is listed.
+- Compagnie des Alpes covers Bellewaerde, Walibi Belgium, Chaplin's World, Familypark, Travelski, Evolution 2, Les Arcs, Méribel and Tignes.
+- Kering covers Alexander McQueen, Bottega Veneta, Brioni, Dodo, Lindberg, Pomellato and Qeelin.
+- Lotto.de and Bingo Umweltlotterie show the policy of Lotto Niedersachsen. Kindred shows that of FDJ United.
+- The Icelandic portals at vdp.hackpod.com are already listed.
+
+**Rejected**
+
+- Operator outside Europe: AIA, AirAsia, Bolttech, Changi Airport, DBS, DP World, Entrust, Gong, Klook, Niantic, OCBC, Ooredoo, Petronas, Signet, Singapore Airlines, Singtel, StarHub, Tiffany, UOB, Zello and others.
+- NielsenIQ, which also runs the GfK portal: the parent is registered in Dublin but managed from Chicago.
+- The name vdp is also used for car pages, logins and test systems, for example at Inditex, Ippen Media, the canton of Zürich and Van Oord.
+
+**Leads left for later**
+
+- The DNS name exists but the portal did not open: Agence du Numérique en Santé, ForexTime, OSM, Repsol, Virgin Active and Yara.
+- The portal was switched off: Beryl, Creative Fabrica, Echobox, OneDoc, Pass Culture and Vicat.
+- Head office or operator not confirmed: Memento Blockchain, Feelunique and WCIS. Lokalise has a policy, but its LEI record gives a head office in the United States.
+- The portal of Amadeus opens as an empty page.
+
+**Link check.** On 2027-01-02 every new address of the portal lookup was opened. All policy pages opened. The home pages of TDC NET, flaconi and PUMA refuse the checker (403), and those of OBI and Springer Nature answer it with 404, so the link job will report these two as dead. obi-group.com is a parked domain and not an address of OBI.
