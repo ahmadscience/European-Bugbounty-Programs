@@ -255,3 +255,14 @@
   source: https://gki.is/
   source_name: Competition website and operator
   comment: The nonprofit behind Iceland's AI competition for students takes reports at security@gki.is.
+
+- name: Alvotech
+  url: https://www.alvotech.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.alvotech.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/6488R2H1NLC92Z10R566
+  source_name: LEI register record
+  comment: The Icelandic biosimilar drug maker gives infosec@alvotech.com for security reports.

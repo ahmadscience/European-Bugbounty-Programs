@@ -1252,3 +1252,49 @@
   source: https://api.gleif.org/api/v1/lei-records/529900IFAV83BX8O1O91
   source_name: LEI register record
   comment: The crane and lifting equipment maker in Bergheim near Salzburg.
+
+- name: Tributech
+  url: https://www.tributech.io
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.tributech.io/security
+  rewards: []
+  security_txt: https://www.tributech.io/.well-known/security.txt
+  source: https://www.tributech.io/imprint
+  source_name: Legal page
+  comment: The Austrian maker of security software for industrial devices takes reports at security@tributech.io.
+
+- name: ams OSRAM
+  url: https://ams-osram.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ams-osram.com/.well-known/security.txt
+  source: https://ams-osram.com/imprint
+  source_name: Legal page
+  comment: The Austrian maker of light and sensor chips gives security@ams-osram.com for security reports.
+
+- name: Maptoolkit
+  url: https://www.maptoolkit.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://maptoolkit.com/.well-known/security.txt
+  source: https://www.maptoolkit.com/legal/privacy/
+  source_name: Legal page
+  comment: The Austrian maps company gives security@maptoolkit.com for security reports.
+
+- name: Audio Tuning
+  url: https://musicalfidelity.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.musicalfidelity.com/about-us/cvd
+  rewards: []
+  security_txt: https://musicalfidelity.com/.well-known/security.txt
+  source: https://musicalfidelity.com
+  source_name: Contact page
+  comment: The hi-fi brand of Audio Tuning in Austria takes reports at info@musicalfidelity.com.

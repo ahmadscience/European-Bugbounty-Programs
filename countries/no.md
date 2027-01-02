@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Norway: 20 bug bounties, 82 disclosure policies and 85 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Norway: 20 bug bounties, 82 disclosure policies and 86 security contacts, each with a link to its source.
 
-**206 named entries** · 187 active · 16 uncertain · 3 paused
+**207 named entries** · 188 active · 16 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (10) · [Private bug bounties](#private-bug-bounties) (13) · [Disclosure policies](#disclosure-policies) (93) · [Contact only](#contact-only) (90) · [Hall of Fame](#hall-of-fame) (24)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (10) · [Private bug bounties](#private-bug-bounties) (13) · [Disclosure policies](#disclosure-policies) (93) · [Contact only](#contact-only) (91) · [Hall of Fame](#hall-of-fame) (24)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -212,6 +212,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Norges Bank](https://www.norges-bank.no)|[security.txt](https://www.norges-bank.no/.well-known/security.txt)|Norway's central bank gives security@norges-bank.no.|
 |[Norkart](https://www.norkart.no)|[security.txt](https://www.norkart.no/.well-known/security.txt)|-|
 |[NORSAR](https://www.norsar.no)|[security.txt](https://norsar.no/.well-known/security.txt)|The seismology research foundation gives security@norsar.no.|
+|[Norse Atlantic Airways](https://flynorse.com)|[security.txt](https://flynorse.com/.well-known/security.txt)|The Norwegian airline gives cybersec@flynorse.com for security reports.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/2549005L89XROAXLSN50)|
 |[Norsk Tele og Data](https://norskteleogdata.no)|[security.txt](https://norskteleogdata.no/.well-known/security.txt)|The IT and telecom company in Skedsmokorset gives soc@norskteleogdata.no.<br>[Norsk Tele og Data site footer, org. no. 985 619 271](https://norskteleogdata.no)|
 |[Norwegian Meteorological Institute](https://www.met.no)|[security.txt](https://met.no/.well-known/security.txt)|The institute behind Yr gives vulnerabilities@met.no.|
 |[NSM](https://nsm.no)|[security.txt](https://nsm.no/.well-known/security.txt)|The Norwegian National Security Authority gives cert@ncsc.no, the mailbox of the national cyber security centre.|

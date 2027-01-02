@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Iceland: 1 bug bounty, 11 disclosure policies and 11 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Iceland: 1 bug bounty, 11 disclosure policies and 12 security contacts, each with a link to its source.
 
-**23 named entries** · 23 active · 0 uncertain · 0 paused
+**24 named entries** · 24 active · 0 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (11) · [Contact only](#contact-only) (11) · [Hall of Fame](#hall-of-fame) (3)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (11) · [Contact only](#contact-only) (12) · [Hall of Fame](#hall-of-fame) (3)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -44,6 +44,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 
 |Organization|Reporting|Notes and source|
 |---|---|---|
+|[Alvotech](https://www.alvotech.com)|[security.txt](https://www.alvotech.com/.well-known/security.txt)|The Icelandic biosimilar drug maker gives infosec@alvotech.com for security reports.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/6488R2H1NLC92Z10R566)|
 |[Ambaga](https://ambaga.is)|[security.txt](https://ambaga.is/.well-known/security.txt)|The Reykjavík company takes reports at security@ambaga.is.<br>[Ambaga website and operator](https://ambaga.is/)|
 |[Controlant](https://www.controlant.com)|[security.txt](https://www.controlant.com/.well-known/security.txt)|The security contact file publishes security@controlant.com and expires on 2027-09-19. The terms identify Controlant hf. as a company incorporated in Iceland.<br>[Terms of use with Icelandic operator](https://www.controlant.com/terms-of-use)|
 |[FlokiNET](https://flokinet.is)|[security.txt](https://flokinet.is/.well-known/security.txt)|The web host in Reykjavík takes reports at security@flokinet.is. The file has no expiry date.<br>[FlokiNET contacts and operator](https://flokinet.is/contact)|

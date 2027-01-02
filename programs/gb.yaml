@@ -4786,3 +4786,1428 @@
   source: https://vdp.security.education.gov.uk/.well-known/security.txt
   source_name: Operator page
   comment: The ministry of education for England takes reports through HackerOne and thanks reporters on its page.
+
+- name: The Royal Mint
+  url: https://www.royalmint.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.royalmint.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/213800HLFL9G8P7E2E55
+  source_name: LEI register record
+  comment: The UK state coin maker gives Cyber-security-disclosures@royalmint.com for security reports.
+
+- name: dunnhumby
+  url: https://www.dunnhumby.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.dunnhumby.com/security.txt
+  source: https://www.dunnhumby.com/terms-and-conditions/
+  source_name: Legal page
+  comment: The UK retail data company gives security@dunnhumby.com for security reports.
+
+- name: Oakbrook Finance
+  url: https://oakbrook.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://oakbrook.com/security-disclosure-policy
+  rewards: []
+  security_txt: https://oakbrook.com/.well-known/security.txt
+  source: https://oakbrook.com/terms-of-use
+  source_name: Legal page
+  comment: The UK consumer lender takes reports at security.alerts@oakbrookfinance.com.
+
+- name: LMAX Group
+  url: https://www.lmax.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.lmax.com/.well-known/security.txt
+  comment: The UK trading venue operator gives security@lmax.com for security reports.
+
+- name: Omniscient Innovations
+  url: https://omniscient.co.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://omniscient.co.uk/security
+  rewards: []
+  security_txt: https://omniscient.co.uk/.well-known/security.txt
+  source: https://omniscient.co.uk/terms
+  source_name: Legal page
+  comment: The UK configuration software company takes reports at security@omniscient.co.uk.
+
+- name: Electromagnetic Field
+  url: https://www.emfcamp.org
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.emfcamp.org/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/9845002FBVBC5B7BP104
+  source_name: LEI register record
+  comment: The UK non-profit behind the camping festival for makers gives security@emfcamp.org for security reports.
+
+- name: Global Banking & Finance Review
+  url: https://www.globalbankingandfinance.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://globalbankingandfinance.com/.well-known/security.txt
+  source: https://www.globalbankingandfinance.com/terms-of-use/
+  source_name: Legal page
+  comment: The UK finance news site run by GBAF Publications gives security@gbafmag.com for security reports.
+
+- name: CrownSync
+  url: https://crownsync.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://crownsync.uk/trust
+  rewards: []
+  security_txt: https://crownsync.uk/.well-known/security.txt
+  source: https://crownsync.uk/terms
+  source_name: Legal page
+  comment: The UK IT security company takes reports at security@crownsync.uk.
+
+- name: Lane Clark & Peacock
+  url: https://www.lcp.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.lcp.com/.well-known/security.txt
+  comment: The UK pensions and actuarial consultancy gives security@lcp.com for security reports.
+
+- name: Malvern Panalytical
+  url: https://www.malvernpanalytical.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.malvernpanalytical.com/en/about-us/vulnerability-disclosure-reporting
+  rewards: []
+  security_txt: https://www.malvernpanalytical.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/2138001HNP23CQVBP804
+  source_name: LEI register record
+  comment: The UK maker of analytical instruments takes reports at security@malvernpanalytical.com.
+
+- name: RSJ Software
+  url: https://www.rsjsoftware.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://rsjsoftware.com/.well-known/security.txt
+  source: https://www.rsjsoftware.com/privacy
+  source_name: Legal page
+  comment: The UK maker of self-hosted software gives security@rsjsoftware.com for security reports.
+
+- name: Mountain Warehouse
+  url: https://www.mountainwarehouse.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.mountainwarehouse.com/.well-known/security.txt
+  source: https://www.mountainwarehouse.com/privacy-and-security/
+  source_name: Legal page
+  comment: The UK outdoor clothing chain gives websitesecurity@mountainwarehouse.com for security reports.
+
+- name: Kleeneze
+  url: https://kleeneze.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://kleeneze.com/vulnerability-disclosure-policy-form/
+  rewards: []
+  security_txt: https://kleeneze.com/.well-known/security.txt
+  comment: The UK household goods brand explains on its page how to report a vulnerability. The contact file has expired.
+
+- name: Raspberry Pi Foundation
+  url: https://www.raspberrypi.org
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.raspberrypi.org/contact/security/
+  rewards: []
+  security_txt: https://www.raspberrypi.org/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/213800UWQFYNSAC5YH87
+  source_name: LEI register record
+  comment: The UK computing education charity takes reports at security@raspberrypi.org.
+
+- name: Mapsoft
+  url: https://mapsoft.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://mapsoft.com/.well-known/security.txt
+  source: https://mapsoft.com/legal/imprint.html
+  source_name: Legal page
+  comment: The UK maker of Acrobat plug-ins gives security@mapsoft.com for security reports.
+
+- name: CloudiQS
+  url: https://cloudiqs.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://cloudiqs.com/security-disclosure.html
+  rewards: []
+  security_txt: https://cloudiqs.com/.well-known/security.txt
+  comment: The UK cloud services company takes reports at hello@cloudiqs.com.
+
+- name: Softgen
+  url: https://softgen.co.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://softgen.co.uk/trust
+  rewards: []
+  security_txt: https://softgen.co.uk/.well-known/security.txt
+  source: https://softgen.co.uk/terms
+  source_name: Legal page
+  comment: The UK software development company takes reports at hello@softgen.co.uk.
+
+- name: Slaughter and May
+  url: https://www.slaughterandmay.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.slaughterandmay.com/disclosure-policy.txt
+  rewards: []
+  security_txt: https://www.slaughterandmay.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/213800AYYPQ9NLUOP848
+  source_name: LEI register record
+  comment: The UK law firm takes reports at cybersecurityteam@slaughterandmay.com.
+
+- name: Man Group
+  url: https://www.man.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.man.com/security
+  rewards: []
+  security_txt: https://www.man.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/5493008DK8RTOTIUZN73
+  source_name: LEI register record
+  comment: The UK investment manager takes reports at infosec@man.com.
+
+- name: Bloxham School
+  url: https://bloxhamschool.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://bloxhamschool.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/2138005Z8BMP5EZAMW95
+  source_name: LEI register record
+  comment: The English independent school gives security@bloxhamschool.com for security reports.
+
+- name: Housekeep
+  url: https://housekeep.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://housekeep.com/.well-known/security.txt
+  source: https://housekeep.com/footer/terms-conditions/
+  source_name: Legal page
+  comment: The UK home cleaning service gives security@housekeep.com for security reports.
+
+- name: easyHotel
+  url: https://easyhotel.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.easyhotel.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/213800B35EIIHXVVSA50
+  source_name: LEI register record
+  comment: The UK budget hotel chain gives security@easyhotel.com for security reports.
+
+- name: FreeAgent
+  url: https://www.freeagent.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.freeagent.com/features/security/
+  rewards: []
+  security_txt: https://www.freeagent.com/.well-known/security.txt
+  source: https://www.freeagent.com/company/terms/
+  source_name: Legal page
+  comment: The UK accounting software company takes reports at security@freeagent.com.
+
+- name: JustPark
+  url: https://www.justpark.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://uploads.justpark.com/documents/vulnerability-disclosure-policy.pdf
+  rewards: []
+  security_txt: https://justpark.com/.well-known/security.txt
+  source: https://www.justpark.com/terms-and-conditions
+  source_name: Legal page
+  comment: The UK parking app company takes reports at security@justpark.com. The contact file has expired.
+
+- name: VoxisLive
+  url: https://voxislive.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://voxislive.com/trust-center
+  rewards: []
+  security_txt: https://voxislive.com/.well-known/security.txt
+  source: https://voxislive.com/terms
+  source_name: Legal page
+  comment: The UK translation software company takes reports at support@voxislive.com.
+
+- name: VisitBritain
+  url: https://www.visitbritain.org
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://visitbritain.org/vulnerability-reporting
+  rewards: []
+  security_txt: https://www.visitbritain.org/.well-known/security.txt
+  source: https://www.visitbritain.org/news-and-media/contact-us
+  source_name: Legal page
+  comment: The UK national tourism agency takes reports through a form run by HackerOne.
+
+- name: Sociality.io
+  url: https://sociality.io
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://sociality.io/security
+  rewards: [swag]
+  security_txt: https://sociality.io/.well-known/security.txt
+  source: https://sociality.io/legal
+  source_name: Legal page
+  comment: The UK social media software company takes reports at security@sociality.io. It rewards valid reports with credit for its own plans.
+
+- name: booteek AI
+  url: https://booteek.ai
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://booteek.ai/.well-known/security.txt
+  source: https://booteek.ai/terms
+  source_name: Legal page
+  comment: The UK restaurant software company gives security@booteek.ai for security reports.
+
+- name: Kowalah
+  url: https://kowalah.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://kowalah.com/.well-known/security.txt
+  source: https://kowalah.com/legal/privacy-policy
+  source_name: Legal page
+  comment: The UK software company gives security@kowalah.com for security reports.
+
+- name: Carna Labs
+  url: https://carna.ai
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://carna.ai/.well-known/security.txt
+  source: https://carna.ai/en/terms/
+  source_name: Legal page
+  comment: The UK language learning app company gives security@carna.app for security reports.
+
+- name: CV Global
+  url: https://www.cvglobal.co
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://cvglobal.co/.well-known/security.txt
+  source: https://www.cvglobal.co/en/terms
+  source_name: Legal page
+  comment: The UK Christian charity gives security@cvglobal.co for security reports.
+
+- name: CycleSite
+  url: https://www.cyclesite.co.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.cyclesite.co.uk/legal/security-policy
+  rewards: []
+  security_txt: https://www.cyclesite.co.uk/.well-known/security.txt
+  source: https://www.cyclesite.co.uk/legal/terms
+  source_name: Legal page
+  comment: The UK marketplace for used bikes takes reports at support@cyclesite.co.uk.
+
+- name: White Stuff
+  url: https://www.whitestuff.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.whitestuff.com/security.txt
+  source: https://www.whitestuff.com/competition-terms
+  source_name: Legal page
+  comment: The UK clothing retailer gives websecurity@whitestuff.com for security reports.
+
+- name: Vortex IQ
+  url: https://www.vortexiq.ai
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.vortexiq.ai/trust/trust-center
+  rewards: []
+  security_txt: https://www.vortexiq.ai/.well-known/security.txt
+  source: https://www.vortexiq.ai/terms-of-service
+  source_name: Legal page
+  comment: The UK e-commerce software company takes reports at security@vortexiq.ai.
+
+- name: ASOS
+  url: https://www.asos.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.asos.com/.well-known/security.txt
+  source: https://www.asos.com/terms-and-conditions/
+  source_name: Legal page
+  comment: The UK online fashion retailer takes reports through the form named in its contact file.
+
+- name: Memrise
+  url: https://www.memrise.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.memrise.com/.well-known/security.txt
+  source: https://www.memrise.com/terms
+  source_name: Legal page
+  comment: The UK language learning company gives security@memrise.com for security reports.
+
+- name: merchi.ai
+  url: https://merchi.ai
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://merchi.ai/.well-known/security.txt
+  source: https://merchi.ai/terms
+  source_name: Legal page
+  comment: The UK product content software company gives security@merchi.ai for security reports.
+
+- name: Moving Shadow
+  url: https://movingshadow.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://movingshadow.com/.well-known/security.txt
+  source: https://movingshadow.com/terms-of-service/
+  source_name: Legal page
+  comment: The UK record label gives disclosure@movingshadow.com for security reports.
+
+- name: DICE
+  url: https://dice.fm
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://dice.fm/.well-known/security.txt
+  comment: The UK ticketing company gives security@dice.fm for security reports.
+
+- name: Moonpig
+  url: https://www.moonpig.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.moonpig.com/uk/responsible-disclosure
+  rewards: [money]
+  security_txt: https://www.moonpig.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/213800VAYO5KCAXZHK83
+  source_name: LEI register record
+  comment: The UK greeting card retailer takes reports at security@moonpig.com. The contact file has expired. It also runs a private program on Intigriti.
+
+- name: Camden Medicals
+  url: https://camdenmedicals.co.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://camdenmedicals.co.uk/security-policy/
+  rewards: []
+  security_txt: https://camdenmedicals.co.uk/.well-known/security.txt
+  source: https://camdenmedicals.co.uk/terms-and-conditions/
+  source_name: Legal page
+  comment: The UK vitamin and supplement retailer takes reports at security@camdenmedicals.co.uk.
+
+- name: T&C Logistics
+  url: https://tclogistics.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://tclogistics.uk/security
+  rewards: []
+  security_txt: https://tclogistics.uk/.well-known/security.txt
+  source: https://tclogistics.uk/industries/legal
+  source_name: Legal page
+  comment: The UK courier company takes reports at contact@tclogistics.uk.
+
+- name: Total Skills
+  url: https://www.totalskills.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.totalskills.co.uk/.well-known/security.txt
+  source: https://www.totalskills.co.uk/terms
+  source_name: Legal page
+  comment: The UK electrician training company gives security@totalskills.co.uk for security reports.
+
+- name: Institute of Directors
+  url: https://www.iod.com
+  platform: hackerone
+  visibility: public
+  type: rdp
+  program_url: https://www.iod.com/legal/responsible-disclosure/
+  rewards: []
+  security_txt: https://www.iod.com/.well-known/security.txt
+  source: https://www.iod.com/legal/privacy-policy/
+  source_name: Legal page
+  comment: The UK association of company directors takes reports through a form run by HackerOne.
+
+- name: Eye Revolution
+  url: https://www.eyerevolution.co.uk
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.eyerevolution.co.uk/.well-known/security.txt
+  source: https://www.eyerevolution.co.uk/principles/website-usage-terms-conditions/
+  source_name: Legal page
+  comment: The UK virtual tour company gives security@eyerevolution.co.uk for security reports.
+
+- name: Stabilise
+  url: https://stabilise.io
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://stabilise.io/security
+  rewards: []
+  security_txt: https://stabilise.io/.well-known/security.txt
+  source: https://stabilise.io/terms
+  source_name: Legal page
+  comment: The UK IT support company takes reports at security@stabilise.io.
+
+- name: Solvency II Solutions
+  url: https://www.solvencyiisolutions.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.solvencyiisolutions.com/security/
+  rewards: []
+  security_txt: https://solvencyiisolutions.com/.well-known/security.txt
+  source: https://www.solvencyiisolutions.com/legal/
+  source_name: Legal page
+  comment: The UK insurance reporting software company takes reports at security@solvencyiisolutions.com.
+
+- name: Scottish Parliament
+  url: https://www.parliament.scot
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://www.parliament.scot/about/how-parliament-works/policies/vulnerability-reporting
+  rewards: []
+  security_txt: https://www.parliament.scot/.well-known/security.txt
+  comment: The parliament of Scotland takes reports through a form run by HackerOne.
+
+- name: Report URI
+  url: https://report-uri.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://report-uri.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/8945008FMFZ72WP08M32
+  source_name: LEI register record
+  comment: The UK browser security reporting service gives security@report-uri.com for security reports.
+
+- name: Arup
+  url: https://www.arup.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://vulnerability.cyber.arup.com/Vulnerability-Disclosure-Policy.pdf
+  rewards: []
+  security_txt: https://www.arup.com/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/9845006A79BFE7K4PF27
+  source_name: LEI register record
+  comment: The UK engineering consultancy takes reports at vulnerability@arup.com.
+
+- name: Callen-Lenz
+  url: https://www.callenlenz.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.callenlenz.com/.well-known/security.txt
+  comment: The UK unmanned aircraft company gives vulnerability@callenlenz.com for security reports.
+
+- name: Koalr
+  url: https://www.koalr.ai
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.koalr.ai/security
+  rewards: []
+  security_txt: https://www.koalr.ai/.well-known/security.txt
+  source: https://www.koalr.ai/contact
+  source_name: Legal page
+  comment: The UK software company takes reports at security@koalr.ai.
+
+- name: Be Discoverable
+  url: https://bediscoverable.ai
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://bediscoverable.ai/.well-known/security.txt
+  source: https://bediscoverable.ai/legal/dpa
+  source_name: Legal page
+  comment: The UK software company gives security@bediscoverable.ai for security reports.
+
+- name: The Wallace Collection
+  url: https://www.wallacecollection.org
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://www.wallacecollection.org/vulnerability-reporting/
+  rewards: []
+  security_txt: https://www.wallacecollection.org/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/213800RBBXU43Y6RWS20
+  source_name: LEI register record
+  comment: The UK national museum in London takes reports through a form run by HackerOne. The contact file has expired.
+
+- name: Seopa
+  url: https://www.seopa.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.seopa.com/.well-known/security.txt
+  source: https://www.seopa.com/contact/
+  source_name: Legal page
+  comment: The UK insurance comparison company gives security@seopa.com for security reports.
+
+- name: TAPPI Technologies
+  url: https://www.thetappi.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.thetappi.com/trust
+  rewards: []
+  security_txt: https://www.thetappi.com/.well-known/security.txt
+  source: https://www.thetappi.com/legal/dpa
+  source_name: Legal page
+  comment: The UK loyalty app company takes reports at hello@thetappi.com.
+
+- name: Enjoy Development
+  url: https://enjoydevelopment.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://enjoydevelopment.com/.well-known/security.txt
+  source: https://enjoydevelopment.com/privacy
+  source_name: Legal page
+  comment: The UK software and research company gives security@enjoydevelopment.com for security reports.
+
+- name: AO
+  url: https://ao.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ao.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/213800ZKPYNUGBVAOS28
+  source_name: LEI register record
+  comment: The UK online appliance retailer gives infosec@ao.com for security reports.
+
+- name: Marshall Group
+  url: https://marshalladg.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://marshalladg.com/.well-known/security.txt
+  source: https://marshalladg.com/en/legal/cookies
+  source_name: Legal page
+  comment: The UK aerospace and defence company gives cyber.security@marshalladg.com for security reports.
+
+- name: FusedFrames
+  url: https://www.fusedframes.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.fusedframes.com/.well-known/security.txt
+  source: https://www.fusedframes.com/privacy
+  source_name: Legal page
+  comment: The UK security software company gives security@fusedframes.com for security reports.
+
+- name: Usermode
+  url: https://usermode.ai
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://usermode.ai/complaints#security
+  rewards: []
+  security_txt: https://usermode.ai/.well-known/security.txt
+  source: https://usermode.ai/legal
+  source_name: Legal page
+  comment: The UK software company takes reports at security@usermode.ai.
+
+- name: MASS Analytics
+  url: https://mass-analytics.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://mass-analytics.com/.well-known/security.txt
+  source: https://mass-analytics.com/privacy-policy/
+  source_name: Legal page
+  comment: The UK marketing analytics company gives ciso@mass-analytics.com for security reports.
+
+- name: DeCoFi
+  url: https://decofi.xyz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://decofi.xyz/.well-known/security.txt
+  source: https://decofi.xyz/terms
+  source_name: Legal page
+  comment: The UK commodity finance company gives security@decofi.xyz for security reports.
+
+- name: Cloudzyro
+  url: https://cloudzyro.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://cloudzyro.com/security
+  rewards: []
+  security_txt: https://cloudzyro.com/.well-known/security.txt
+  source: https://cloudzyro.com/terms-and-conditions
+  source_name: Legal page
+  comment: The UK cloud hosting company takes reports at security@cloudzyro.com.
+
+- name: Busuu
+  url: https://www.busuu.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.busuu.com/security.txt
+  source: https://www.busuu.com/en/terms
+  source_name: Legal page
+  comment: The UK language learning company gives security@busuu.com for security reports.
+
+- name: Resseti
+  url: https://resseti.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://resseti.com/security/
+  rewards: []
+  security_txt: https://resseti.com/.well-known/security.txt
+  source: https://resseti.com/terms-of-service/
+  source_name: Legal page
+  comment: The UK software company takes reports at security@resseti.com.
+
+- name: Inispo
+  url: https://inispo.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://inispo.com/security
+  rewards: [hall-of-fame]
+  security_txt: https://inispo.com/.well-known/security.txt
+  source: https://inispo.com/referral-terms
+  source_name: Legal page
+  comment: The UK gift card company takes reports at security@inispo.com.
+
+- name: Silktide
+  url: https://silktide.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://silktide.com/.well-known/security.txt
+  source: https://silktide.com/contact/
+  source_name: Contact page
+  comment: The UK website testing software company gives security@silktide.com for security reports.
+
+- name: eCosCentric
+  url: https://ecoscentric.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.ecoscentric.com/security.shtml
+  rewards: [hall-of-fame]
+  security_txt: https://ecoscentric.com/.well-known/security.txt
+  comment: The UK embedded operating system company takes reports at security@ecoscentric.com.
+
+- name: Leonard Cheshire
+  url: https://leonardcheshire.org
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://leonardcheshire.org/.well-known/security.txt
+  source: https://leonardcheshire.org/about-us/terms-and-conditions
+  source_name: Legal page
+  comment: The UK disability charity gives security@leonardcheshire.org for security reports.
+
+- name: London Metal Exchange
+  url: https://lme.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://lme.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/213800NB8G5VRT1DXC91
+  source_name: LEI register record
+  comment: The UK metals exchange gives security@lme.com for security reports.
+
+- name: Winnow
+  url: https://www.winnowsolutions.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.winnowsolutions.com/hubfs/security.txt
+  source: https://www.winnowsolutions.com/terms-conditions
+  source_name: Legal page
+  comment: The UK food waste technology company gives security@winnowsolutions.com for security reports.
+
+- name: Top10VPN
+  url: https://www.top10vpn.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.top10vpn.com/security.txt
+  comment: The UK VPN review site gives site.security@top10vpn.com for security reports.
+
+- name: Full Fact
+  url: https://fullfact.org
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://fullfact.org/.well-known/security.txt
+  source: https://fullfact.org/terms-and-conditions/
+  source_name: Legal page
+  comment: The UK fact checking charity gives webmaster+securitytxt@fullfact.org for security reports.
+
+- name: Nscale
+  url: https://www.nscale.com
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://www.nscale.com/security
+  rewards: []
+  security_txt: https://nscale.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900OXO42KU2FDBO50
+  source_name: LEI register record
+  comment: The UK AI cloud company takes reports through a form run by HackerOne.
+
+- name: Quotient Sciences
+  url: https://www.quotientsciences.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.quotientsciences.com//.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/2138006DERJ6TUXVWI48
+  source_name: LEI register record
+  comment: The UK drug development company gives security@quotientsciences.com for security reports.
+
+- name: Cambridge University Press & Assessment
+  url: https://www.cambridge.org
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.cambridge.org/.well-known/security.txt
+  comment: The UK university publisher gives bugreport@cambridge.org for security reports.
+
+- name: Elementis
+  url: https://www.elementis.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.elementis.com/.well-known/security.txt
+  source: https://www.elementis.com/terms-of-use/
+  source_name: Legal page
+  comment: The UK specialty chemicals company gives security@elementis.com for security reports.
+
+- name: Perlego
+  url: https://www.perlego.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://security.perlego.com/VRP.pdf
+  rewards: []
+  security_txt: https://www.perlego.com/.well-known/security.txt
+  comment: The UK textbook subscription service takes reports at security@perlego.com.
+
+- name: Genie AI
+  url: https://www.genieai.co
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.genieai.co/security
+  rewards: []
+  security_txt: https://www.genieai.co/.well-known/security.txt
+  source: https://www.genieai.co/legal-ai-for/startup
+  source_name: Legal page
+  comment: The UK legal software company takes reports at security@genieai.co.
+
+- name: Oxford Nanopore Technologies
+  url: https://nanoporetech.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://nanoporetech.com/products/analyse/vulnerability-disclosure-guidance
+  rewards: []
+  security_txt: https://nanoporetech.com/.well-known/security.txt
+  source: https://nanoporetech.com/about/terms-conditions-policies
+  source_name: Legal page
+  comment: The UK maker of DNA sequencers takes reports at securitydisclosure@nanoporetech.com.
+
+- name: VEYRNOX
+  url: https://veyrnox.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://veyrnox.com/security
+  rewards: [hall-of-fame]
+  security_txt: https://veyrnox.com/.well-known/security.txt
+  source: https://veyrnox.com/terms/
+  source_name: Legal page
+  comment: The UK crypto wallet company takes reports at security@veyrnox.com.
+
+- name: Plum Guide
+  url: https://www.plumguide.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://plumguide.com/.well-known/security.txt
+  source: https://www.plumguide.com/terms
+  source_name: Legal page
+  comment: The UK holiday rental company gives tech+security@plumguide.com for security reports.
+
+- name: ACCA
+  url: https://www.accaglobal.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.accaglobal.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/549300AAKF3TWEH1W636
+  source_name: LEI register record
+  comment: The UK accountancy body gives Vulnerability@accaglobal.com for security reports.
+
+- name: ESL FACEIT Group
+  url: https://www.faceit.com
+  platform: hackerone
+  visibility: public
+  type: bug-bounty
+  program_url: https://eslfaceitgroup.com/security-and-disclosure/
+  rewards: [money]
+  security_txt: https://eslfaceitgroup.com/.well-known/security.txt
+  comment: The UK esports company takes reports through a form run by HackerOne. The contact file has expired.
+
+- name: Blenheim Palace
+  url: https://www.blenheimpalace.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.blenheimpalace.com/.well-known/security.txt
+  comment: The UK palace and estate gives ITSecurity@blenheimpalace.com for security reports.
+
+- name: Arnold Clark
+  url: https://www.arnoldclark.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.arnoldclark.com/.well-known/security.txt
+  source: https://www.arnoldclark.com/terms
+  source_name: Legal page
+  comment: The UK car dealer gives responsible.disclosure@arnoldclark.com for security reports.
+
+- name: Onky.ai
+  url: https://onky.ai
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://onky.ai/security
+  rewards: []
+  security_txt: https://onky.ai/.well-known/security.txt
+  source: https://onky.ai/legal/privacy
+  source_name: Legal page
+  comment: The UK AI platform company takes reports at security@onky.ai.
+
+- name: Halo eSIM
+  url: https://haloesim.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://haloesim.com/.well-known/security.txt
+  source: https://haloesim.com/legal
+  source_name: Legal page
+  comment: The UK travel eSIM company gives security@haloesim.com for security reports.
+
+- name: Checkatrade
+  url: https://www.checkatrade.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://checkatrade.com/.well-known/security.txt
+  comment: The UK directory of tradespeople gives infosec@checkatrade.com for security reports.
+
+- name: Alfa Financial Software
+  url: https://www.alfasystems.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.alfasystems.com/.well-known/security.txt
+  source: https://www.alfasystems.com/en-us/privacy-policy
+  source_name: Legal page
+  comment: The UK asset finance software company gives security@alfasystems.com for security reports.
+
+- name: Secvura
+  url: https://www.secvura.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.secvura.com/trust
+  rewards: []
+  security_txt: https://www.secvura.com/.well-known/security.txt
+  source: https://www.secvura.com/terms
+  source_name: Legal page
+  comment: The UK application security company takes reports at security@secvura.com.
+
+- name: Lymm High School
+  url: https://lymmhigh.org.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.lymmhigh.org.uk/vulnerability-reporting/
+  rewards: []
+  security_txt: https://lymmhigh.org.uk/.well-known/security.txt
+  comment: The English secondary school takes reports at security@lymmhigh.org.uk.
+
+- name: Air Aware Labs
+  url: https://www.airawarelabs.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.airawarelabs.com/trust
+  rewards: []
+  security_txt: https://airawarelabs.com/.well-known/security.txt
+  source: https://www.airawarelabs.com/contact
+  source_name: Legal page
+  comment: The UK air quality app company takes reports at security@airawarelabs.com.
+
+- name: Confused.com
+  url: https://www.confused.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://confused.com/.well-known/security.txt
+  source: https://www.confused.com/rewards/terms-and-conditions
+  source_name: Legal page
+  comment: The UK price comparison site gives security@confused.com for security reports.
+
+- name: Synamedia
+  url: https://www.synamedia.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.synamedia.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/549300IKQDONP09EPP54
+  source_name: LEI register record
+  comment: The UK video technology company gives security@synamedia.com for security reports.
+
+- name: PZ Cussons
+  url: https://www.pzcussons.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.pzcussons.com/security/disclosure-policy/
+  rewards: []
+  security_txt: https://pzcussons.com/.well-known/security.txt
+  source: https://www.pzcussons.com/terms-and-conditions/
+  source_name: Legal page
+  comment: The UK consumer goods company takes reports at securitydisclosure@pzcussons.com. The contact file has expired. It may send a token of appreciation.
+
+- name: Coats Group
+  url: https://www.coats.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.coats.com/en/security/disclosure/
+  rewards: []
+  security_txt: https://coats.com/.well-known/security.txt
+  source: https://www.coats.com/en/legal/
+  source_name: Legal page
+  comment: The UK thread maker takes reports at vulnerability.disclosure@coats.com.
+
+- name: myPOS
+  url: https://www.mypos.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://mypos.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/21380057WFMSFSGE9982
+  source_name: LEI register record
+  comment: The UK payment company gives security@mypos.com for security reports.
+
+- name: Pegasus Academy Trust
+  url: https://www.pegasusacademytrust.org
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.pegasusacademytrust.org/vulnerability-reporting
+  rewards: []
+  security_txt: https://pegasusacademytrust.org/.well-known/security.txt
+  comment: The English school trust takes reports at security@pegasusacademytrust.org. The contact file has expired.
+
+- name: SyndicateRoom
+  url: https://www.syndicateroom.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.syndicateroom.com/.well-known/security.txt
+  source: https://www.syndicateroom.com/terms-of-website-use
+  source_name: Legal page
+  comment: The UK startup investment manager gives security@syndicateroom.com for security reports.
+
+- name: Certero
+  url: https://www.certero.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.certero.com/legal/vulnerability-disclosure
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/894500X5LGZOOZJBSO26
+  source_name: LEI register record
+  comment: The UK IT asset management company takes reports at security@certero.com.
+
+- name: D·One
+  url: https://www.data.one
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.data.one/vulnerability-disclosure
+  rewards: []
+  source: https://www.data.one/privacy
+  source_name: Legal page
+  comment: The UK open banking company explains on its page how to report a vulnerability.
+
+- name: Historic Environment Scotland
+  url: https://www.historicenvironment.scot
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://www.edinburghcastle.scot/vulnerability-disclosure-policy/
+  rewards: []
+  source: https://www.edinburghcastle.scot/terms-and-conditions/
+  source_name: Legal page
+  comment: The Scottish public body for historic sites takes reports through a form run by HackerOne.
+
+- name: eduMe
+  url: https://www.edume.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.edume.com/vulnerability-disclosure-policy
+  rewards: []
+  source: https://www.edume.com/privacy-policy
+  source_name: Legal page
+  comment: The UK training software company explains on its page how to report a vulnerability.
+
+- name: Kriya
+  url: https://www.kriya.co
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.kriya.co/responsible-disclosure
+  rewards: []
+  source: https://www.kriya.co/terms-and-conditions
+  source_name: Legal page
+  comment: The UK business lender takes reports at disclosure@kriya.co.
+
+- name: Kingfisher
+  url: https://www.kingfisher.com
+  platform: bugcrowd
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.kingfisher.com/responsible-disclosure
+  rewards: [money]
+  source: https://www.kingfisher.com/investors/corporate-governance/terms-of-reference
+  source_name: Legal page
+  comment: The UK home improvement group takes reports through a form run by Bugcrowd.
+
+- name: MOO
+  url: https://www.moo.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.moo.com/us/about/vulnerability-disclosure
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/213800XHD2TXGHNBW510
+  source_name: LEI register record
+  comment: The UK online printing company takes reports at security@moo.com.
+
+- name: Newcastle University
+  url: https://www.ncl.ac.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.ncl.ac.uk/who-we-are/contact/vulnerability-disclosure/
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/254900PIAPT8S3OHDL55
+  source_name: LEI register record
+  comment: The UK university explains on its page how to report a vulnerability.
+
+- name: Halo Service Solutions
+  url: https://www.usehalo.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.usehalo.com/security
+  rewards: []
+  source: https://www.usehalo.com/privacy-policy
+  source_name: Legal page
+  comment: The UK service management software company takes reports at security@imaginehalo.com.
+
+- name: Verisure
+  url: https://www.verisure.com
+  platform: bugcrowd
+  visibility: public
+  type: rdp
+  program_url: https://www.verisure.com/responsible-disclosure-policy
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/636700ZY9PP0NGXTA943
+  source_name: LEI register record
+  comment: The home alarm group takes reports through a form run by Bugcrowd.
+
+- name: Wilton Park
+  url: https://www.wiltonpark.org.uk
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://www.wiltonpark.org.uk/report-a-vulnerability-on-a-wilton-park-system/
+  rewards: []
+  source: https://www.wiltonpark.org.uk/contact-us/
+  source_name: Contact page
+  comment: The UK government discussion forum takes reports through a form run by HackerOne.
+
+- name: Moonpig
+  url: https://www.moonpig.com
+  unit: Buyagift
+  unit_url: https://www.buyagift.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.buyagift.co.uk/responsible-disclosure
+  rewards: []
+  source: https://www.buyagift.co.uk/terms
+  source_name: Legal page
+  comment: The UK experience gift retailer takes reports at security@buyagift.com.
+
+- name: Moonpig
+  url: https://www.moonpig.com
+  unit: Red Letter Days
+  unit_url: https://www.redletterdays.co.uk
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.redletterdays.co.uk/responsible-disclosure
+  rewards: []
+  source: https://www.redletterdays.co.uk/terms
+  source_name: Legal page
+  comment: The UK experience gift retailer takes reports at security@redletterdays.com.
+
+- name: Brandwatch
+  url: https://www.brandwatch.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.brandwatch.com/legal/information-security/
+  rewards: []
+  source: https://www.brandwatch.com/legal/
+  source_name: Legal page
+  comment: The UK social media monitoring company takes reports at security@brandwatch.com. It may pay for a report.
+
+- name: Cogent Technology
+  url: https://cogent-technology.co.uk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://cogent-technology.co.uk/coordinated-vulnerability-disclosure-policy/
+  rewards: [hall-of-fame]
+  comment: The UK electronics manufacturer explains on its page how to report a vulnerability.
+
+- name: DSMN8
+  url: https://dsmn8.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://dsmn8.com/security/
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/254900B3OBDF6DJ76G31
+  source_name: LEI register record
+  comment: The UK employee advocacy software company takes reports at security@dsmn8.com.
+
+- name: Forminit
+  url: https://forminit.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://forminit.com/security/
+  rewards: []
+  source: https://forminit.com/terms-conditions/
+  source_name: Legal page
+  comment: The UK form software company explains on its page how to report a vulnerability.
+
+- name: Horserace Betting Levy Board
+  url: https://hblb.org.uk
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://hblb.org.uk/page/152
+  rewards: []
+  source: https://hblb.org.uk/contact
+  source_name: Contact page
+  comment: The UK public body for horse racing takes reports through a form run by HackerOne.
+
+- name: Health and Safety Executive
+  url: https://www.hse.gov.uk
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://www.hse.gov.uk/help/report-vulnerability.htm
+  rewards: []
+  comment: The UK workplace safety regulator takes reports through a form run by HackerOne.
+
+- name: Lifebit
+  url: https://lifebit.ai
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://lifebit.ai/trust-center/
+  rewards: []
+  source: https://lifebit.ai/privacy-policy/
+  source_name: Legal page
+  comment: The UK biomedical data company takes reports at security@lifebit.ai.
+
+- name: Nasstar
+  url: https://www.nasstar.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.nasstar.com/responsible-disclosure-policy
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/213800U3GGWPM9EGBQ96
+  source_name: LEI register record
+  comment: The UK IT services company explains on its page how to report a vulnerability.
+
+- name: Rolls-Royce
+  url: https://www.rolls-royce.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.rolls-royce.com/~/media/Files/R/Rolls-Royce/documents/contact-us/2023/vulnerability-disclosure-policy-2023.pdf
+  rewards: []
+  source: https://www.rolls-royce.com/site-services/legal-information.aspx
+  source_name: Legal page
+  comment: The UK engine maker explains on its page how to report a vulnerability.
+
+- name: Kingfisher
+  url: https://www.kingfisher.com
+  unit: Screwfix
+  unit_url: https://www.screwfix.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.screwfix.com/help/responsible-disclosure
+  rewards: [money]
+  source: https://www.screwfix.com/help/termsandconditions
+  source_name: Legal page
+  comment: The UK hardware retailer explains on its page how to report a vulnerability.
+
+- name: Unilever
+  url: https://www.unilever.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.unilever.com/vulnerability-disclosure-policy/
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/549300MKFYEKVRWML317
+  source_name: LEI register record
+  comment: The UK consumer goods company takes reports at Cyber.VDP@unilever.com.
+
+- name: Tunstall
+  url: https://www.tunstall.co.uk
+  platform: bugcrowd
+  visibility: public
+  type: vdp
+  program_url: https://www.tunstall.co.uk/vulnerability-disclosure-policy/
+  rewards: []
+  source: https://www.tunstall.co.uk/privacy-policy/
+  source_name: Legal page
+  comment: The UK telecare company takes reports through a form run by Bugcrowd.
+
+- name: Super Entertainment
+  url: https://www.superentertainment.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://superstruct.com/.well-known/security.txt
+  source: https://www.superentertainment.com/legal/terms-and-conditions
+  source_name: Legal page
+  comment: The UK festival company gives security@digital.superstruct.com for security reports.
+
+- name: VerseOne
+  url: https://www.verseone.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.verseone.com/vulnerability-disclosure-policy
+  rewards: []
+  security_txt: https://www.verseone.com/.well-known/security.txt
+  source: https://www.verseone.com/contact
+  source_name: Contact page
+  comment: The UK web software company for healthcare and housing takes reports through its form. The contact file has expired.

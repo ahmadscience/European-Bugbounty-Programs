@@ -3828,3 +3828,47 @@
   source: https://vdp.vfsglobal.com/p/Policy
   source_name: Operator page
   comment: Disclosure portal that runs next to the bug bounty.
+
+- name: StarragTornos
+  url: https://www.starrag.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.starrag.com/.well-known/security.txt
+  source: https://www.starrag.com/en-us/p/imprint-1209.html
+  source_name: Legal page
+  comment: The Swiss machine tool maker gives product-security@starragtornos.com for security reports.
+
+- name: Aebi Schmidt
+  url: https://www.aebi-schmidt.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.aebi-schmidt.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/506700TN58RT735OV464
+  source_name: LEI register record
+  comment: The Swiss maker of snow and road vehicles gives securityincident@aebi-schmidt.com for security reports.
+
+- name: Medair
+  url: https://medair.org
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://medair.org/.well-known/security.txt
+  source: https://medair.org/imprint
+  source_name: Legal page
+  comment: The Swiss humanitarian organization gives security@medair.org for security reports.
+
+- name: Sonova
+  url: https://www.sonova.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.sonova.com/coordinated-vulnerability-disclosure-policy/
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/529900LOBXKDNHDSBL87
+  source_name: LEI register record
+  comment: The Swiss hearing aid maker explains on its page how to report a vulnerability.

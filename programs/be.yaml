@@ -1976,3 +1976,25 @@
   source: https://api.gleif.org/api/v1/lei-records/213800ZAU9LG8CLO1B90
   source_name: LEI register record
   comment: The high-speed train operator has its head office in Brussels.
+
+- name: Studio 100
+  url: https://studio100group.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://studio100group.com/responsible-disclosure-policy
+  rewards: [hall-of-fame]
+  source: https://studio100group.com/terms-conditions
+  source_name: Legal page
+  comment: The Belgian entertainment group explains on its page how to report a vulnerability.
+
+- name: Esko
+  url: https://www.esko.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.esko.com/en/coordinated-vulnerability-disclosure
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/5493000E7PDXH1VUWW09
+  source_name: LEI register record
+  comment: The Belgian packaging software company explains on its page how to report a vulnerability. It may give a token of appreciation.

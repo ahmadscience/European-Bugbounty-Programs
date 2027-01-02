@@ -1656,3 +1656,24 @@
   source: https://www.cve.org/PartnerInformation/ListofPartners/partner/M-Files
   source_name: CVE partner record
   comment: Reports about M-Files and Hubshare go to security@m-files.com. The company aims to confirm receipt within seven days.
+
+- name: iCare
+  url: https://www.icare-world.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.icare-world.com/disclosure-policy.pdf
+  rewards: []
+  security_txt: https://www.icare-world.com/.well-known/security.txt
+  comment: The Finnish maker of eye diagnostics devices takes reports at vulnerability-disclosure@icare-world.com.
+
+- name: Hiab
+  url: https://www.hiabgroup.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.hiabgroup.com/en/about-us/cyber-and-information-security/
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/5493002B0GOVF42KWX33
+  source_name: LEI register record
+  comment: The Finnish load handling equipment maker takes reports at psirt@hiab.com.

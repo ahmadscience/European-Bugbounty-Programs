@@ -734,3 +734,14 @@
   source: https://www.cve.org/PartnerInformation/ListofPartners/partner/HDS
   source_name: CVE partner record
   comment: Reports about products that HDS develops or distributes go to product.security@hds.sk.
+
+- name: Hyperia
+  url: https://www.hyperia.sk
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://docs.google.com/document/d/e/2PACX-1vSFT4LOT6tGGEMvWJy-1_ZHOwjvwpWB9BS8Ax4DaLhxHu--EGwPzBbB8_CCxx8plJk9ILV9RUL2lHAh/pub
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/097900BIDB0000138042
+  source_name: LEI register record
+  comment: The Slovak company behind shopping flyer sites takes reports at security@hyperia.sk.

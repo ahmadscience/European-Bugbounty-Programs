@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Finland: 10 bug bounties, 58 disclosure policies and 78 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Finland: 10 bug bounties, 60 disclosure policies and 78 security contacts, each with a link to its source.
 
-**148 named entries** · 146 active · 2 uncertain · 0 paused
+**150 named entries** · 148 active · 2 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (10) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (59) · [Contact only](#contact-only) (78) · [Hall of Fame](#hall-of-fame) (7)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (10) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (61) · [Contact only](#contact-only) (78) · [Hall of Fame](#hall-of-fame) (7)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -64,6 +64,8 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Glaston](https://glaston.net)|[Policy](https://glaston.net/coordinated-vulnerability-disclosure/)<br>[security.txt](https://glaston.net/.well-known/security.txt)|-|The contact file gives psirt@glaston.net and has no Expires field. The policy covers glass processing machines and services. The company is based in Helsinki.<br>[Finnish business register](https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=1651585-0)|
 |[Gosoft](https://gosoft.fi)|[Policy](https://gosoft.fi/sv/security)<br>[security.txt](https://gosoft.fi/.well-known/security.txt)|-|The contact file gives abuse@gosoft.fi and expires on 2027-10-05. The page names the mailbox for vulnerability reports. The software company is based in Helsinki.<br>[Gosoft company details](https://gosoft.fi/fi)|
 |[Hartela](https://hartela.fi)|[Policy](https://hartela.fi/fi/tietoturvahaavoittuvuuksien-ilmoittaminen)|-|The page takes reports at security@hartela.fi and pays no money. The construction company is based in Helsinki.<br>[Finnish business register](https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=0196430-3)|
+|[Hiab](https://www.hiabgroup.com)|[Policy](https://www.hiabgroup.com/en/about-us/cyber-and-information-security/)|-|The Finnish load handling equipment maker takes reports at psirt@hiab.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/5493002B0GOVF42KWX33)|
+|[iCare](https://www.icare-world.com)|[Policy](https://www.icare-world.com/disclosure-policy.pdf)<br>[security.txt](https://www.icare-world.com/.well-known/security.txt)|-|The Finnish maker of eye diagnostics devices takes reports at vulnerability-disclosure@icare-world.com.|
 |[KONE](https://www.kone.com)|[Policy](https://www.kone.com/global/en/company/cybersecurity/vulnerability.html)<br>[security.txt](https://www.kone.com/.well-known/security.txt)|-|The contact file gives security@kone.com and expires on 2027-12-31. The page describes coordinated disclosure for products and connected services. The lift maker is Finnish.<br>[Finnish business register](https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=1927400-1)|
 |[Logoteknia](https://logoteknia.fi)|[Policy](https://www.lionrapid.com/security)<br>[security.txt](https://www.lionrapid.com/.well-known/security.txt)|-|The contact file gives a contact page and expires on 2027-07-01. The translation company in Kuopio runs the Lionrapid localisation service and practises coordinated disclosure.<br>[Lionrapid contact page](https://www.lionrapid.com/contact)|
 |[Logset](https://logset.fi)|[Policy](https://logset.fi/vulnerability-disclosure/)|-|The Finnish machinery manufacturer's disclosure policy names its product security team.|

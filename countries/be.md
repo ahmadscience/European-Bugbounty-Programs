@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Belgium: 32 bug bounties, 92 disclosure policies and 37 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Belgium: 32 bug bounties, 94 disclosure policies and 37 security contacts, each with a link to its source.
 
-**186 named entries** · 161 active · 8 uncertain · 17 paused
+**188 named entries** · 163 active · 8 uncertain · 17 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (40) · [Private bug bounties](#private-bug-bounties) (6) · [Disclosure policies](#disclosure-policies) (102) · [Contact only](#contact-only) (38) · [Hall of Fame](#hall-of-fame) (13)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (40) · [Private bug bounties](#private-bug-bounties) (6) · [Disclosure policies](#disclosure-policies) (104) · [Contact only](#contact-only) (38) · [Hall of Fame](#hall-of-fame) (14)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -115,6 +115,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Eclipse Foundation](https://www.eclipse.org)|[Policy](https://www.eclipse.org/security)|-|The open source foundation takes reports about its hosted projects at security@eclipse.org.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/eclipse)|
 |[Emmaüs](https://www.emmaus.be)|[Policy](https://www.emmaus.be/responsible-disclosure)|-|The care organization in Mechelen pays no rewards. Its member UPC Duffel publishes the same policy.|
 |[Encode Labs](https://encodelabs.be)|[Policy](https://encodelabs.be/security)<br>[security.txt](https://encodelabs.be/.well-known/security.txt)|-|The policy gives safe harbor and 90 days for coordinated disclosure. There is no paid bounty. Reports go to security@encodelabs.be.|
+|[Esko](https://www.esko.com)|[Policy](https://www.esko.com/en/coordinated-vulnerability-disclosure)|-|The Belgian packaging software company explains on its page how to report a vulnerability. It may give a token of appreciation.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/5493000E7PDXH1VUWW09)|
 |[EURid](https://eurid.eu)|[Policy](https://eurid.eu/en/eurid-responsible-disclosure-policy/)|-|Direct disclosure channel separate from EURid's Intigriti bounty.|
 |[Eurostar](https://www.eurostar.com)|[YesWeHack](https://vdp.eurostar.com/p/Policy)|-|The high-speed train operator has its head office in Brussels.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/213800ZAU9LG8CLO1B90)|
 |[EventPay](https://eventpay.be)|[Policy](https://eventpay.be/en/responsible-disclosure/)|<span title="Hall of Fame">🏆</span>|The event payment company in Merchtem runs no paid bug bounty but names reporters in its hall of fame.|
@@ -159,6 +160,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Smart Energy Control](https://smartenergycontrol.be)|[Policy](https://smartenergycontrol.be/security/)|-|Nimbus2060 BV in Antwerp pays no rewards. Reports go to security@smartenergycontrol.be.|
 |[Sparklink](https://sparklink.be)|[Policy](https://sparklink.be/en/security)|-|The Antwerp data analytics company takes reports about its own and its managed systems at security@sparklink.be.|
 |[Stad Gent](https://stad.gent)|[YesWeHack](https://vdp.stad.gent/p/Policy)|<span title="Hall of Fame">🏆</span>|The city of Ghent and its IT company District09 thank reporters in a hall of fame.|
+|[Studio 100](https://studio100group.com)|[Policy](https://studio100group.com/responsible-disclosure-policy)|<span title="Hall of Fame">🏆</span>|The Belgian entertainment group explains on its page how to report a vulnerability.<br>[Legal page](https://studio100group.com/terms-conditions)|
 |[Telemis](https://www.telemis.com)|[Policy](https://www.telemis.com/contact-us/)<br>[security.txt](https://www.telemis.com/.well-known/security.txt)|-|The medical imaging software maker in Louvain-la-Neuve replies within 5 working days. Leave out patient data. Reports go to security@telemis.com.<br>[Telemis legal details](https://www.telemis.com/disclaimer/)|
 |[Telenet](https://www.telenet.be)|[Policy](https://www2.telenet.be/content/dam/www-telenet-be/assets/Pdf/responsible_disclosure_policy_en.pdf)|-|Telenet may grant a reward at its discretion. See also its Intigriti program.|
 |[Thomas More](https://thomasmore.be)|[Policy](https://security.thomasmore.be)<br>[security.txt](https://thomasmore.be/.well-known/security.txt)|-|The university of applied sciences takes reports at security@thomasmore.be.|
@@ -241,6 +243,7 @@ These programs may credit researchers publicly. Terms vary.
 - [Plopsa](https://www.plopsa.com/en/responsible-disclosure-policy)
 - [RIZIV-INAMI](https://www.inami.fgov.be/.well-known/responsible-disclosure/index.html)
 - [Stad Gent](https://vdp.stad.gent/p/Policy)
+- [Studio 100](https://studio100group.com/responsible-disclosure-policy)
 - [VDAB](https://www.vdab.be/responsible-disclosure)
 - [VRT](https://www.vrtinternational.com/responsible-disclosure)
 

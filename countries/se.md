@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Sweden: 13 bug bounties, 79 disclosure policies and 119 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Sweden: 13 bug bounties, 81 disclosure policies and 120 security contacts, each with a link to its source.
 
-**223 named entries** · 211 active · 8 uncertain · 4 paused
+**226 named entries** · 214 active · 8 uncertain · 4 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (16) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (83) · [Contact only](#contact-only) (123) · [Hall of Fame](#hall-of-fame) (13)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (16) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (85) · [Contact only](#contact-only) (124) · [Hall of Fame](#hall-of-fame) (13)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -78,6 +78,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Farsight Tech Nordic](https://www.farsight.se)|[Policy](https://www.farsight.se/security-policy/)<br>[security.txt](https://farsight.se/.well-known/security.txt)|-|The maker of the ProVide file server covers its products. Reports go to security@farsight.se.|
 |[Fluit](https://fluit.se)|[Policy](https://fluit.se/en/vulnerability-disclosure)<br>[security.txt](https://fluit.se/.well-known/security.txt)|-|The business software company takes reports at info@fluit.se.|
 |[Fluxer](https://fluxer.com)|[Policy](https://fluxer.com/security)|-|No bug bounty. Reports go to security@fluxer.com. The chat app is run by Fluxer Platform AB in Haninge.|
+|[Getinge](https://www.getinge.com)|[Policy](https://www.getinge.com/us/security/)<br>[security.txt](https://www.getinge.com/.well-known/security.txt)|-|The Swedish medical technology company takes reports at cybersecurity@getinge.com.<br>[Legal page](https://www.getinge.com/us/legal-information/privacy-policy/)|
 |[Glesys](https://www.glesys.com)|[Policy](https://docs.glesys.com/security/security-overview/responsible-disclosure-and-vulnerability-reporting)<br>[security.txt](https://www.glesys.com/.well-known/security.txt)|-|No formal bounty or hall of fame; a small discretionary token of appreciation is possible.|
 |[Hexagon](https://hexagon.com)|[HackerOne](https://hackerone.com/hexagon_vdp)|-|-|
 |[HydX](https://www.hydx.se)|[Policy](https://www.hydx.se/en-us/product-cyber-security-incidents-or-vulnerability-reports/)|-|The hydraulics company takes product reports at PCIRT@hydx.se.|
@@ -123,6 +124,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Vattenfall](https://group.vattenfall.com)|[Zerocopter](https://group.vattenfall.com/site-assets/privacy-policy---general)<br>[security.txt](https://www.vattenfall.nl/.well-known/security.txt)|-|The Swedish energy company takes reports through its website. Its Dutch site sends reports to a Zerocopter form.|
 |[Viskan](https://www.viskan.com)|[Policy](https://www.viskan.com/en-eu/responsible-disclosure/)<br>[security.txt](https://www.viskan.com/.well-known/security.txt)|-|The e-commerce system maker in Borås gives safe harbour and a first reply within 48 hours. Reports go to security@viskan.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/549300OCMSWD0LFW9N66)|
 |[Voi](https://www.voi.com)|[Intigriti](https://www.intigriti.com/programs/voi/voivulnerabilitydisclosureprogram/detail)|-|-|
+|[Westermo](https://www.westermo.com)|[Policy](https://www.westermo.com/support/product-security/vulnerability-management)|-|The Swedish industrial network equipment maker explains on its page how to report a vulnerability.<br>[Legal page](https://www.westermo.com/legal-notice)|
 |[Xenit](https://xenit.se)|[Policy](https://xenit.se/vulnerability-disclosure-policy/)<br>[security.txt](https://xenit.se/.well-known/security.txt)|-|The Gothenburg IT services company pays no compensation. Reports go to security@xenit.se.|
 |[Xertified](https://xertified.se)|[Policy](https://xertified.se/foretag/sakerhet/)<br>[security.txt](https://xertified.se/.well-known/security.txt)|-|The security product company tells how to report a flaw. Reports go to security@xertified.com.|
 |[XPD](https://xpd.se)|[Policy](https://xpd.se/security/vulnerability-disclosure-policy/)<br>[security.txt](https://xpd.se/.well-known/security.txt)|-|XPD AB covers its systems and services. Reports go to sirt@xpd.se.|
@@ -229,6 +231,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Rewell](https://rewell.se)|[security.txt](https://rewell.se/.well-known/security.txt)|Rewell Medical AB makes the medical record system. The file gives security@rewell.se.<br>[Rewell site footer](https://rewell.se/)|
 |[Sandvik](https://www.home.sandvik)|[security.txt](https://www.home.sandvik/.well-known/security.txt)|-|
 |[Sävsjö](https://www.savsjo.se)|[security.txt](https://savsjo.se/.well-known/security.txt)|The municipality uses the joint security team of the Höglandet municipalities, soc@hoglandet.se.<br>[Sävsjö website](https://www.savsjo.se/)|
+|[SCA](https://www.sca.com)|[security.txt](https://www.sca.com/.well-known/security.txt)|The Swedish forest products company gives security@sca.com for security reports.|
 |[Sitevision](https://sitevision.se)|[security.txt](https://sitevision.net/.well-known/security.txt)|The contact file of the publishing system in Örebro gives soc@sitevision.se.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900DFOEU1FU7XZ998)|
 |[Skatteverket](https://www.skatteverket.se)|[security.txt](https://www.skatteverket.se/.well-known/security.txt)|Swedish Tax Agency.|
 |[SKF](https://www.skf.com)|[security.txt](https://www.skf.com/.well-known/security.txt)|PSIRT contact.|

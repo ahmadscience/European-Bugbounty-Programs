@@ -1268,3 +1268,180 @@
   source: https://www.weroad.fr/security
   source_name: WeRoad security page
   comment: The group travel company from Milan takes reports at security@weroad.com.
+
+- name: Generali
+  url: https://www.generali.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.generali.com/security.txt
+  source: https://www.generali.com/info/legal-information
+  source_name: Legal page
+  comment: The Italian insurance group gives security@generali.com for security reports.
+
+- name: Cremona Circuit
+  url: https://cremonacircuit.it
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://cremonacircuit.it/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/815600B8327845988549
+  source_name: LEI register record
+  comment: The Italian motor racing circuit gives sec@cremonacircuit.it for security reports.
+
+- name: Fendi
+  url: https://www.fendi.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.fendi.com/.well-known/responsible-disclosure/
+  rewards: []
+  security_txt: https://www.fendi.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/815600E6044228A38F39
+  source_name: LEI register record
+  comment: The Italian fashion house takes reports at security@fendi.com.
+
+- name: Agenzia per la cybersicurezza nazionale
+  url: https://www.acn.gov.it
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://segnalazioni.acn.gov.it/
+  rewards: []
+  comment: The Italian national cybersecurity agency explains on its page how to report a vulnerability.
+
+- name: Daikin Applied Europe
+  url: https://www.daikinapplied.eu
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.daikinapplied.eu/product-security-and-vulnerability-reporting
+  rewards: []
+  source: https://www.daikinapplied.eu/legal-notice
+  source_name: Legal page
+  comment: The Italian maker of cooling systems takes reports at productsecurity@daikinapplied.eu.
+
+- name: Mares
+  url: https://www.mares.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.mares.com/security
+  rewards: [hall-of-fame]
+  source: https://api.gleif.org/api/v1/lei-records/529900FXXOWZQ4FZLR19
+  source_name: LEI register record
+  comment: The Italian maker of diving equipment explains on its page how to report a vulnerability.
+
+- name: Pizzato Elettrica
+  url: https://www.pizzato.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.pizzato.com/en/support/assistance/product-security-psirt
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/8156003C647C2D8A0F81
+  source_name: LEI register record
+  comment: The Italian maker of safety switches explains on its page how to report a vulnerability.
+
+- name: Sisal
+  url: https://www.sisal.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.sisal.com/governance/vulnerability-disclosure-policy
+  rewards: []
+  source: https://www.sisal.com/sostenibilita/privacy-data-ethics
+  source_name: Legal page
+  comment: The Italian betting company explains on its page how to report a vulnerability. It may give a reward.
+
+- name: Smeg
+  url: https://www.smeg.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.smeg.com/cybersecurity
+  rewards: []
+  source: https://www.smeg.com/legal
+  source_name: Legal page
+  comment: The Italian appliance maker takes reports at cybersecurity@smeg.it.
+
+- name: Bonfiglioli
+  url: https://www.bonfiglioli.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.bonfiglioli.com/international/en/cra-page
+  rewards: [hall-of-fame]
+  source: https://api.gleif.org/api/v1/lei-records/81560013C930D43A4673
+  source_name: LEI register record
+  comment: The Italian gearbox maker takes reports at psirt@bonfiglioli.com.
+
+- name: CEIA
+  url: https://www.ceia.net
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.ceia.net/vulnerabilityreport.aspx
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/815600D5A8EFEA515825
+  source_name: LEI register record
+  comment: The Italian metal detector maker explains on its page how to report a vulnerability.
+
+- name: Casappa
+  url: https://www.casappa.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.casappa.com/en/company/company-profile/report-vulnerability/
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/815600BF95A793F7CC06
+  source_name: LEI register record
+  comment: The Italian maker of hydraulic pumps explains on its page how to report a vulnerability.
+
+- name: Clementoni
+  url: https://it.clementoni.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://it.clementoni.com/pages/vulnerability-disclosure-policy
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/815600858736EE7D6192
+  source_name: LEI register record
+  comment: The Italian toy maker explains on its page how to report a vulnerability.
+
+- name: DIVUS
+  url: https://divus.eu
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://divus.eu/de/security
+  rewards: []
+  source: https://divus.eu/de/impressum
+  source_name: Legal page
+  comment: The Italian maker of smart building panels explains on its page how to report a vulnerability.
+
+- name: Linde Material Handling
+  url: https://www.linde-mh.com
+  unit: Linde Material Handling Italia
+  unit_url: https://www.linde-mh.it
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.linde-mh.it/it/Soluzioni/Sicurezza/
+  rewards: []
+  source: https://www.linde-mh.it/it/Note-Legali/Condizioni-Generali-Acquisto/
+  source_name: Legal page
+  comment: The Italian forklift company of the KION Group explains on its page how to report a vulnerability.
+
+- name: Sinergas
+  url: https://www.sinergas.it
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.sinergas.it/vulnerabilita/
+  rewards: []
+  source: https://www.sinergas.it/privacy-e-cookie-policy/
+  source_name: Legal page
+  comment: The Italian energy supplier explains on its page how to report a vulnerability.

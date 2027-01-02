@@ -1274,3 +1274,59 @@ Listed although the contact file has expired, because the site still shows a rep
 - The portal of Amadeus opens as an empty page.
 
 **Link check.** On 2027-01-02 every new address of the portal lookup was opened. All policy pages opened. The home pages of TDC NET, flaconi and PUMA refuse the checker (403), and those of OBI and Springer Nature answer it with 404, so the link job will report these two as dead. obi-group.com is a parked domain and not an address of OBI.
+
+## Wikidata and home-page pass · Germany, the United Kingdom, the Netherlands, Italy and Spain · 2027-01-02
+
+**What was done.** Earlier passes mostly covered country domains such as .de and .co.uk. This pass started from the official websites that Wikidata gives for organizations in the five countries, so it also covers .com, .org and other endings. Sites that an earlier pass had asked were left out.
+
+1. Each site was asked for `/.well-known/security.txt`.
+2. Each home page was read for links to a page about vulnerability reports, and the linked page was opened.
+3. Files that name a supplier or a general mailbox were set aside. The rest were read one by one, and the operator was checked on the legal page of the site or in the LEI register.
+4. Policy pages were read for the reporting address, rewards and naming of reporters.
+
+| Wikidata country | Sites asked | Contact file | No file (404) | Refused (403) | No connection or TLS error |
+|---|---|---|---|---|---|
+| Germany | 48,136 | 2,579 | 28,840 | 3,649 | 7,106 |
+| United Kingdom | 51,707 | 6,514 | 26,005 | 3,453 | 10,862 |
+| Netherlands | 17,777 | 3,214 | 9,230 | 700 | 2,859 |
+| Italy | 28,356 | 156 | 8,854 | 893 | 11,074 |
+| Spain | 20,814 | 221 | 11,718 | 1,499 | 5,033 |
+
+Most of the other sites answered with an ordinary web page instead of a file. 5,104 Italian sites were not asked, because they share a few hosting servers, mainly Aruba and Register, that had already answered without a file many times. 207,249 home pages were read; 145,040 of them opened.
+
+**What was added.** 727 entries: Germany 309, the Netherlands 215, the United Kingdom 128, Spain 40, Italy 16, Austria 4, Switzerland 4, Sweden 3, Belgium 2, Finland 2, and one each for Iceland, Malta, Norway and Slovakia. 248 have a contact file only, 465 publish a policy and 14 say that they pay. Among them are Deutsche Börse, Bayer, Miele, ZEISS, Krones, Voith, Siemens Healthineers, SUSE, RIVM, DigiD, Logius, Liander, Aegon, Fairphone, Unilever, Rolls-Royce, Kingfisher, ASOS, Arup, the Scottish Parliament, the Health and Safety Executive, Generali, Fendi, Smeg, the Italian cybersecurity agency ACN, TECNALIA and the city of Málaga.
+
+**How complete is this?** The pass was tested on entries already in the directory. Of 138 listed contact files on sites it asked again, it found 128. Of 472 listed policy pages on sites whose home page it read, it found only 173. Most of the missed sites do not link the policy from the home page, or build the page with JavaScript. So many companies in these countries still have a policy that is not listed here, and a missing home-page link does not show that there is none.
+
+**One supplier, many sites**
+
+Most contact files in this pass belong to a supplier, not to the site. They were not listed for the customers.
+
+- Juniper Education is named on 3,996 British school sites, Greenhouse School Websites on 1,493 and Futura Learning on 216.
+- KidsKonnect is named on 590 Dutch childcare and school sites, Atruvia on 305 German cooperative banks and NOLIS on 204 German municipal sites.
+- Nameshift, Plate, Mijndomein, Hirsch & Wölfl and Hostingsecure follow with 130 to 190 sites each.
+- NOLIS, ODIN Groep, NC-Websites, Your-webhost and VerseOne were added themselves, because they publish a route on their own site.
+
+**Rejected**
+
+- Operator outside Europe, for example brands that an American or Asian parent answers for.
+- Sole traders, hobby sites and domains for sale.
+- Files that name only a general mailbox, when the site has no reporting section. Examples are Megger and the Institute of Administrative Management.
+- BauWatch: its security page does not ask for vulnerability reports. Tesco Bank: the brand has changed owner and its page refuses the checker.
+
+**Leads left for later**
+
+- The contact file has expired and the site shows no policy: Blacklane, Organox, Sartorius, Jagex, DAZN, Stability AI, Priory Group, Telit, Finn, YouView, bestsecret, EOS, KASTO, Pix4D, cplace, Feyenoord, Stibbe, Nijkerk, EITB, Naga and the Staatstheater Stuttgart.
+- RWE, VITRONIC and MULTIVAC have a contact file without a contact line.
+- Juniper Education and KidsKonnect name a security mailbox on customers' sites, but have no file or policy on their own.
+- Operator not confirmed: Tutorio, Triagen, Tobit, Hostingsecure, DevNomads and vrijescholen.net.
+
+**Recheck soon**
+
+- 2027-01-15: Free Software Foundation Europe.
+- 2027-01-29 to 2027-02-04: INVERS, Weber Food Technology, eCosCentric, NOLIS and HAWE Hydraulik.
+- 2027-02-14: Kowalah.
+
+22 entries of this pass and VerseOne are listed although the contact file has expired, because the site still shows a policy. The comment of each says so.
+
+**Link check.** On 2027-01-02 all 2,146 addresses of this pass were opened. 2,088 answered with 200 and 49 refused the checker (403), among them Bayer, Bürkert, ABUS, ifm, Miele, Unilever and Royal FloraHolland, whose pages had opened when they were read for the first time. Fendi and ASOS did not answer that round. No policy page returned 404.
