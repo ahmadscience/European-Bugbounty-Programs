@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Slovakia: 4 bug bounties, 31 disclosure policies and 28 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Slovakia: 4 bug bounties, 32 disclosure policies and 28 security contacts, each with a link to its source.
 
-**65 named entries** · 63 active · 2 uncertain · 0 paused
+**66 named entries** · 64 active · 2 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (4) · [Disclosure policies](#disclosure-policies) (33) · [Contact only](#contact-only) (28) · [Hall of Fame](#hall-of-fame) (5)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (4) · [Disclosure policies](#disclosure-policies) (34) · [Contact only](#contact-only) (28) · [Hall of Fame](#hall-of-fame) (5)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -37,6 +37,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[ESAT](https://vol.sk) - [Vol.sk](https://vol.sk)|[Policy](https://vol.sk/security-policy)<br>[security.txt](https://vol.sk/.well-known/security.txt)|-|The security page of the caller lookup service Kto Vám volal explains how to report a vulnerability. Its contact file gives security@vol.sk. ESAT in Kežmarok runs the site.<br>[Vol.sk terms](https://vol.sk/podmienky)|
 |[Good Friends](https://renly.sk) - [Renly](https://renly.sk)|[Policy](https://renly.sk/en/trust)<br>[security.txt](https://renly.sk/.well-known/security.txt)|-|The trust page of the Renly platform has a section for reporting vulnerabilities. The company is in Trenčín.|
 |[HDS](https://www.hds.sk)|[Policy](https://www.hds.sk/cybersecurity-policy)|-|Reports about products that HDS develops or distributes go to product.security@hds.sk.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/HDS)|
+|[Hyperia](https://www.hyperia.sk)|[Policy](https://docs.google.com/document/d/e/2PACX-1vSFT4LOT6tGGEMvWJy-1_ZHOwjvwpWB9BS8Ax4DaLhxHu--EGwPzBbB8_CCxx8plJk9ILV9RUL2lHAh/pub)|-|The Slovak company behind shopping flyer sites takes reports at security@hyperia.sk.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/097900BIDB0000138042)|
 |[Industrial Property Office](https://www.indprop.gov.sk)|[Policy](https://www.indprop.gov.sk/en/office/official-board/cyber-security)|-|The office publishes a cyber security page with reporting information.<br>[Industrial Property Office contact page](https://www.indprop.gov.sk/en/contact)|
 |[Inger](https://www.inger.sk)|[Policy](https://www.inger.sk/trust.html)<br>[security.txt](https://www.inger.sk/.well-known/security.txt)|-|The trust page of the web development company in Banská Bystrica has a responsible disclosure section. Its contact file gives security@inger.sk.<br>[Inger website](https://www.inger.sk/)|
 |[instarea](https://dingodot.sk) - [Dingodot](https://dingodot.sk)|[Policy](https://dingodot.sk/docs/data-and-security)<br>[security.txt](https://dingodot.sk/.well-known/security.txt)|-|The security page of the Dingodot service explains how to report a security problem to ahoj@dingodot.sk. The company is in Bratislava.|

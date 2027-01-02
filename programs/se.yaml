@@ -2381,3 +2381,35 @@
   source: https://group.vattenfall.com/site-assets/privacy-policy---general
   source_name: Vattenfall disclosure page
   comment: The Swedish energy company takes reports through its website. Its Dutch site sends reports to a Zerocopter form.
+
+- name: SCA
+  url: https://www.sca.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.sca.com/.well-known/security.txt
+  comment: The Swedish forest products company gives security@sca.com for security reports.
+
+- name: Getinge
+  url: https://www.getinge.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.getinge.com/us/security/
+  rewards: []
+  security_txt: https://www.getinge.com/.well-known/security.txt
+  source: https://www.getinge.com/us/legal-information/privacy-policy/
+  source_name: Legal page
+  comment: The Swedish medical technology company takes reports at cybersecurity@getinge.com.
+
+- name: Westermo
+  url: https://www.westermo.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.westermo.com/support/product-security/vulnerability-management
+  rewards: []
+  source: https://www.westermo.com/legal-notice
+  source_name: Legal page
+  comment: The Swedish industrial network equipment maker explains on its page how to report a vulnerability.

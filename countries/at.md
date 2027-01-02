@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Austria: 7 bug bounties, 54 disclosure policies and 55 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Austria: 7 bug bounties, 56 disclosure policies and 57 security contacts, each with a link to its source.
 
-**116 named entries** · 116 active · 0 uncertain · 0 paused
+**120 named entries** · 120 active · 0 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (54) · [Contact only](#contact-only) (55) · [Hall of Fame](#hall-of-fame) (2)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (7) · [Disclosure policies](#disclosure-policies) (56) · [Contact only](#contact-only) (57) · [Hall of Fame](#hall-of-fame) (2)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -37,6 +37,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[ADMIRAL Sportwetten](https://www.admiral-technologies.at)|[Policy](https://www.admiral-technologies.at/responsible-disclosure/)|-|The betting company in Gumpoldskirchen takes reports at disclosure@admiral.at.<br>[ADMIRAL Technologies imprint](https://www.admiral-technologies.at/imprint/)|
 |[Advanced Engineering](https://www.advanced-engineering.at)|[Policy](https://www.advanced-engineering.at/security)|-|The automation company in Hallein pays no rewards. Reports go to security@advanced-engineering.at.|
 |[Ärztekammer für Kärnten](https://www.aekktn.at)|[Policy](https://www.aekktn.at/security-policy/)<br>[security.txt](https://aekktn.at/.well-known/security.txt)|-|The Carinthian medical chamber runs no bug bounty. Its policy lists the current reporting address, which may change.<br>[Ärztekammer für Kärnten imprint](https://www.aekktn.at/impressum/)|
+|[Audio Tuning](https://musicalfidelity.com)|[Policy](https://www.musicalfidelity.com/about-us/cvd)<br>[security.txt](https://musicalfidelity.com/.well-known/security.txt)|-|The hi-fi brand of Audio Tuning in Austria takes reports at info@musicalfidelity.com.<br>[Contact page](https://musicalfidelity.com)|
 |[bank99](https://bank99.at)|[Policy](https://bank99.at/responsible-disclosure-policy)<br>[security.txt](https://bank99.at/.well-known/security.txt)|-|The Vienna bank, mostly owned by Austrian Post, pays no rewards. Reports go to responsible.disclosure@bank99.at.<br>[bank99 imprint](https://bank99.at/impressum)|
 |[Borealis](https://www.borealisgroup.com)|[Policy](https://www.borealisgroup.com/legal/responsible-disclosure)<br>[security.txt](https://borealisgroup.com/.well-known/security.txt)|-|The plastics maker is based in Vienna and takes reports at infosecurity@borealisgroup.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/549300TAT2TADBW0WR70)|
 |[Casinos Austria](https://www.casinos.at)|[Policy](https://www.casinos.at/responsible-disclosure)|-|The casino and lottery group asks for flaw reports at disclosure@cal.at.|
@@ -78,6 +79,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[SMARTFOX](https://smartfox.at)|[Policy](https://smartfox.at/security/)|-|DAfi GmbH makes the energy managers. The policy covers firmware, apps and the portal. Reports go to security@smartfox.at or through CERT.at.<br>[SMARTFOX imprint](https://smartfox.at/impressum/)|
 |[Studo](https://studo.com)|[Policy](https://studo.com/security)<br>[security.txt](https://studo.com/.well-known/security.txt)|-|Reports go to security@studo.com. The page also mentions a bug bounty program but gives no reward terms. The student app is run from Graz.<br>[Studo imprint](https://studo.com/de/imprint)|
 |[Thomas Schwarz Informatik](https://schwarz-informatik.at)|[Policy](https://schwarz-informatik.at/security-policy.html)<br>[security.txt](https://schwarz-informatik.at/.well-known/security.txt)|-|The IT company in Vorarlberg takes reports at security@schwarz-informatik.at.<br>[Schwarz Informatik imprint](https://schwarz-informatik.at/impressum.html)|
+|[Tributech](https://www.tributech.io)|[Policy](https://www.tributech.io/security)<br>[security.txt](https://www.tributech.io/.well-known/security.txt)|-|The Austrian maker of security software for industrial devices takes reports at security@tributech.io.<br>[Legal page](https://www.tributech.io/imprint)|
 |[trisoft](https://www.trisoft.at)|[Policy](https://www.trisoft.at/sicherheit)<br>[security.txt](https://trisoft.at/.well-known/security.txt)|-|The Graz software company takes reports on all its products and services at security@trisoft.at.<br>[trisoft imprint](https://www.trisoft.at/impressum)|
 |[University of Applied Sciences St. Pölten](https://www.ustp.at)|[Policy](https://www.ustp.at/de/security-disclosure-policy)<br>[security.txt](https://ustp.at/.well-known/security.txt)|-|The university runs no bug bounty and pays no rewards. Reports go to support+disclosure@ustp.at.|
 |[Unwired Networks](https://unwirednetworks.com)|[Policy](https://unwirednetworks.com/en/report-a-vulnerability/)<br>[security.txt](https://unwirednetworks.com/.well-known/security.txt)|-|The public Wi-Fi company takes reports by form or at security@unwirednetworks.com.|
@@ -95,6 +97,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |---|---|---|
 |[AdSimple](https://www.adsimple.at)|[security.txt](https://adsimple.at/.well-known/security.txt)|The contact file gives office@adsimple.at for the Austrian agency.|
 |[AIT Austrian Institute of Technology](https://www.ait.ac.at)|[security.txt](https://www.ait.ac.at/.well-known/security.txt)|Austria's largest applied research institute gives soc@ait.ac.at.|
+|[ams OSRAM](https://ams-osram.com)|[security.txt](https://ams-osram.com/.well-known/security.txt)|The Austrian maker of light and sensor chips gives security@ams-osram.com for security reports.<br>[Legal page](https://ams-osram.com/imprint)|
 |[Anton Bruckner Privatuniversität](https://www.bruckneruni.at)|[security.txt](https://www.bruckneruni.at/.well-known/security.txt)|The Linz music university gives its own CERT mailbox, cert@bruckneruni.at.|
 |[Austrian Post](https://www.post.at)|[security.txt](https://www.post.at/.well-known/security.txt)|The contact file points to the Post CSIRT RFC 2350 page, which gives csirt@post.at.|
 |[Austrian Power Grid](https://www.apg.at)|[security.txt](https://www.apg.at/.well-known/security.txt)|The Austrian electricity grid operator gives securitytxt-atri@apg.at.<br>[APG imprint](https://www.apg.at/impressum)|
@@ -125,6 +128,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Land Niederösterreich](https://www.noe.gv.at)|[security.txt](https://noe.gv.at/.well-known/security.txt)|The provincial government gives post.lad1itsicherheit@noel.gv.at.<br>[Land Niederösterreich imprint](https://www.noe.gv.at/noe/Impressum.html)|
 |[Land Oberösterreich](https://www.land-oberoesterreich.gv.at)|[security.txt](https://www.land-oberoesterreich.gv.at/security.txt)|The provincial government publishes its contact file at a non-standard path and gives Security@ooe.gv.at.|
 |[Land Tirol](https://www.tirol.gv.at)|[security.txt](https://tirol.gv.at/.well-known/security.txt)|The contact file points to the IT service centre of the province for security reports.|
+|[Maptoolkit](https://www.maptoolkit.com)|[security.txt](https://maptoolkit.com/.well-known/security.txt)|The Austrian maps company gives security@maptoolkit.com for security reports.<br>[Legal page](https://www.maptoolkit.com/legal/privacy/)|
 |[Montanuniversität Leoben](https://www.unileoben.ac.at)|[security.txt](https://unileoben.ac.at/.well-known/security.txt)|-|
 |[Multi Cash Automation](https://www.multi-cash.at)|[security.txt](https://multi-cash.at/.well-known/security.txt)|The payment terminal company in Neuhofen gives security@multi-cash.at for software and hardware flaws.<br>[Multi Cash imprint](https://www.multi-cash.at/impressum)|
 |[NÖ Landesgesundheitsagentur](https://www.landesgesundheitsagentur.at)|[security.txt](https://www.noe-lga.at/.well-known/security.txt)|Lower Austria's health agency runs the state's hospitals. The file gives cybersecurity@noe-lga.at and describes its security team.<br>[NÖ LGA imprint](https://www.landesgesundheitsagentur.at/impressum/)|

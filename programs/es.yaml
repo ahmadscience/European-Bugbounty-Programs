@@ -803,3 +803,453 @@
   source: https://www.lifullconnect.com/legal-notice/
   source_name: LIFULL Connect legal notice
   comment: The property search group behind Mitula, Trovit and Nestoria gives bugbounty@lifullconnect.com.
+
+- name: BlueUP
+  url: https://www.blueup.es
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.blueup.es/.well-known/security.txt
+  source: https://www.blueup.es/es/privacidad
+  source_name: Legal page
+  comment: The Spanish network security company gives security@blueup.es for security reports.
+
+- name: Criptan
+  url: https://criptan.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://criptan.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/959800AZN23P7F30C189
+  source_name: LEI register record
+  comment: The Spanish crypto platform gives security@criptan.com for security reports.
+
+- name: Passwork
+  url: https://passwork.pro
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://passwork.pro/security/
+  rewards: [hall-of-fame]
+  security_txt: https://passwork.pro/.well-known/security.txt
+  source: https://passwork.pro/de/impressum/
+  source_name: Legal page
+  comment: The Spanish password manager company takes reports at security@passwork.pro. The contact file has expired.
+
+- name: QMENTA
+  url: https://www.qmenta.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.qmenta.com/security-policy
+  rewards: []
+  security_txt: https://www.qmenta.com/hubfs/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/95980004S7NJWJ9BMN18
+  source_name: LEI register record
+  comment: The Spanish medical imaging software company takes reports at security@qmenta.com.
+
+- name: Ingeteam
+  url: https://www.ingeteam.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.ingeteam.com/vulnerability-disclosure-policy.txt
+  rewards: []
+  security_txt: https://www.ingeteam.com/.well-known/security.txt
+  comment: The Spanish power electronics company takes reports at psirt@ingeteam.com.
+
+- name: UNE
+  url: https://www.une.org
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://une.org/.well-known/security.txt
+  comment: The Spanish standards body gives seguridad.informacion@une.org for security reports.
+
+- name: ISDIN
+  url: https://www.isdin.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.isdin.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/959800ZEDBMQ7CET6F20
+  source_name: LEI register record
+  comment: The Spanish skincare company gives soc@isdin.com for security reports.
+
+- name: Metaloss Intelligence
+  url: https://www.metaloss.es
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://metaloss.es/.well-known/security.txt
+  source: https://www.metaloss.es/aviso-legal
+  source_name: Legal page
+  comment: The Spanish software consultancy gives security@metaloss.es for security reports.
+
+- name: Atrápalo
+  url: https://www.atrapalo.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.atrapalo.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/5299008JTURHGDBSPI40
+  source_name: LEI register record
+  comment: The Spanish travel and leisure booking site gives security@atrapalo.com for security reports.
+
+- name: Circutor
+  url: https://circutor.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://circutor.com/soporte/ciberseguridad/
+  rewards: []
+  security_txt: https://circutor.com/.well-known/security.txt
+  source: https://circutor.com/aviso-legal/
+  source_name: Legal page
+  comment: The Spanish maker of energy meters takes reports at psirt@circutor.com.
+
+- name: FHECOR
+  url: https://fhecor.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://fhecor.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/95980020140005773811
+  source_name: LEI register record
+  comment: The Spanish engineering consultancy gives security@fhecor.es for security reports.
+
+- name: Gluon Lab
+  url: https://asesorio.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://asesorio.com/.well-known/security.txt
+  source: https://asesorio.com/aviso-legal/
+  source_name: Legal page
+  comment: The Spanish company behind the practice software Asesorio gives security@asesorio.com for security reports.
+
+- name: CT Engineering Group
+  url: https://www.ctengineeringgroup.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ctengineeringgroup.com/.well-known/security.txt
+  source: https://www.ctengineeringgroup.com/legal-warning/
+  source_name: Legal page
+  comment: The Spanish engineering company gives informationsecurity@ctengineeringgroup.com for security reports.
+
+- name: Casa Grande de Xanceda
+  url: https://www.casagrandexanceda.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.casagrandexanceda.com/.well-known/security.txt
+  source: https://www.casagrandexanceda.com/aviso-legal/
+  source_name: Legal page
+  comment: The Spanish organic dairy farm gives seguridad@casagrandexanceda.com for security reports.
+
+- name: SIEM Compliance
+  url: https://www.siemcompliance.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.siemcompliance.com/seguridad/
+  rewards: [hall-of-fame]
+  security_txt: https://www.siemcompliance.com/.well-known/security.txt
+  source: https://www.siemcompliance.com/legal/aviso/
+  source_name: Legal page
+  comment: The Spanish security monitoring service run by Nutradelis takes reports at support@siemcompliance.com.
+
+- name: Supa Sailing
+  url: https://supamaritime.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://supamaritime.com/security
+  rewards: []
+  security_txt: https://supamaritime.com/.well-known/security.txt
+  source: https://supamaritime.com/legal
+  source_name: Legal page
+  comment: The Spanish company behind the port software SupaMaritime takes reports at legal@supasailing.com.
+
+- name: AIGiner
+  url: https://www.aiginer.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.aiginer.com/es/trust/
+  rewards: []
+  security_txt: https://aiginer.com/.well-known/security.txt
+  source: https://www.aiginer.com/contact/
+  source_name: Contact page
+  comment: The Spanish AI agency takes reports at security@aiginer.com.
+
+- name: Grupo Amida
+  url: https://www.grupoamida.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.grupoamida.com/.well-known/security.txt
+  source: https://www.grupoamida.com/es/terms/aviso-legal
+  source_name: Legal page
+  comment: The Spanish catering and restaurant group gives legal@grupoamida.com for security reports.
+
+- name: PromoFarma
+  url: https://www.promofarma.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.promofarma.com/security
+  rewards: []
+  security_txt: https://www.promofarma.com/.well-known/security.txt
+  source: https://www.promofarma.com/es/legal/terms
+  source_name: Legal page
+  comment: The Spanish online pharmacy marketplace takes reports at security@promofarma.com.
+
+- name: Palau de la Música de València
+  url: https://palauvalencia.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://palauvalencia.com/.well-known/security.txt
+  source: https://palauvalencia.com/avis-legal/
+  source_name: Legal page
+  comment: The Spanish concert hall gives seguridad@palauvalencia.com for security reports.
+
+- name: Dcycle
+  url: https://dcycle.io
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://dcycle.io/.well-known/security.txt
+  comment: The Spanish sustainability software company gives security@dcycle.io for security reports.
+
+- name: TECNALIA
+  url: https://www.tecnalia.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.tecnalia.com/.well-known/security.txt
+  source: https://www.tecnalia.com/informacion-legal
+  source_name: Legal page
+  comment: The Spanish research center gives infosec@tecnalia.com for security reports.
+
+- name: QCentroid
+  url: https://qcentroid.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://qcentroid.com/security-policy/
+  rewards: [hall-of-fame]
+  security_txt: https://qcentroid.com/.well-known/security.txt
+  source: https://qcentroid.com/privacy-policy/
+  source_name: Legal page
+  comment: The Spanish quantum software company takes reports at info@qcentroid.xyz.
+
+- name: Founderz
+  url: https://founderz.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://founderz.com/.well-known/security.txt
+  source: https://founderz.com/terms-and-conditions/
+  source_name: Legal page
+  comment: The Spanish online business school gives cybersec@founderz.com for security reports.
+
+- name: BMC
+  url: https://bm.consulting
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://bm.consulting/es/ciberseguridad/
+  rewards: []
+  security_txt: https://bm.consulting/.well-known/security.txt
+  source: https://bm.consulting/es/aviso-legal/
+  source_name: Legal page
+  comment: The Spanish tax and legal consultancy takes reports at security@bm.consulting.
+
+- name: Ayuntamiento de Málaga
+  url: https://www.malaga.eu
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.malaga.eu/.well-known/vulnerability-disclosure-policy
+  rewards: [hall-of-fame]
+  security_txt: https://www.malaga.eu/export/sites/malagaeu/.well-known/security.txt
+  comment: The Spanish city takes reports at security@malaga.eu. The contact file has expired.
+
+- name: All Tuner Labs
+  url: https://alltuner.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://alltuner.com/.well-known/security.txt
+  source: https://alltuner.com/privacy/
+  source_name: Legal page
+  comment: The Spanish software company gives security@alltuner.com for security reports.
+
+- name: OpositaTest
+  url: https://www.opositatest.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.opositatest.com/.well-known/security.txt
+  source: https://www.opositatest.com/politica-de-privacidad
+  source_name: Legal page
+  comment: The Spanish exam training company gives security@opositatest.com for security reports.
+
+- name: Dinahosting
+  url: https://dinahosting.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://dinahosting.com/security.txt
+  source: https://dinahosting.com/legal/aviso-legal
+  source_name: Legal page
+  comment: The Spanish hosting company gives security@dinahosting.com for security reports.
+
+- name: Globalia
+  url: https://www.globalia.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.globalia.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/959800J139G2Q2AD0206
+  source_name: LEI register record
+  comment: The Spanish travel group gives security@globalia.com for security reports.
+
+- name: Faable
+  url: https://faable.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://faable.com/docs/platform/security-compliance
+  rewards: []
+  security_txt: https://faable.com/.well-known/security.txt
+  source: https://faable.com/docs/platform/legal-notice
+  source_name: Legal page
+  comment: The Spanish cloud hosting company takes reports at support@faable.com.
+
+- name: Shoppermotion
+  url: https://shoppermotion.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://shoppermotion.com/security/
+  rewards: []
+  security_txt: https://shoppermotion.com/.well-known/security.txt
+  source: https://shoppermotion.com/legal-notice/
+  source_name: Legal page
+  comment: The Spanish retail analytics company takes reports at hello@shoppermotion.com.
+
+- name: Vidext
+  url: https://www.vidext.io
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.vidext.io/en/legal/security
+  rewards: []
+  security_txt: https://www.vidext.io/.well-known/security.txt
+  source: https://www.vidext.io/en/legal/terms
+  source_name: Legal page
+  comment: The Spanish video software company takes reports at infosec-external@vidext.io.
+
+- name: Lapsor Cybersecurity
+  url: https://lapsor.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://lapsor.com/es/divulgacion-de-vulnerabilidades
+  rewards: [hall-of-fame]
+  security_txt: https://lapsor.com/.well-known/security.txt
+  source: https://lapsor.com/es/aviso-legal
+  source_name: Legal page
+  comment: The Spanish penetration testing company takes reports at contacto@lapsor.com.
+
+- name: JOING
+  url: https://joing.io
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://joing.io/PoliticaSeguridad
+  rewards: []
+  security_txt: https://joing.io/.well-known/security.txt
+  source: https://joing.io/AvisoLegal
+  source_name: Legal page
+  comment: The Spanish business software company takes reports at support@joing.io.
+
+- name: Metricool
+  url: https://metricool.com
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://app.intigriti.com/programs/metricool/metricoolvdp
+  rewards: []
+  security_txt: https://metricool.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/959800V0T5071HJPSE55
+  source_name: LEI register record
+  comment: The Spanish social media software company takes reports through a form run by Intigriti.
+
+- name: Fletaro
+  url: https://fletaro.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://fletaro.com/es/seguridad
+  rewards: []
+  security_txt: https://fletaro.com/.well-known/security.txt
+  source: https://fletaro.com/es/aviso-legal
+  source_name: Legal page
+  comment: The Spanish fleet tracking company takes reports at info@fletaro.com.
+
+- name: Fagor Automation
+  url: https://fagorautomation.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://myorbik.com/vdp/fagorautomation
+  rewards: []
+  source: https://fagorautomation.com/en/privacy-policy/
+  source_name: Legal page
+  comment: The Spanish maker of machine tool controls explains on its page how to report a vulnerability.
+
+- name: Nicolás Correa
+  url: https://www.nicolascorrea.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.nicolascorrea.com/en/cybersecurity
+  rewards: []
+  source: https://www.nicolascorrea.com/en/legal-notice
+  source_name: Legal page
+  comment: The Spanish milling machine maker explains on its page how to report a vulnerability.
+
+- name: WebTranslateIt
+  url: https://webtranslateit.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://webtranslateit.com/security
+  rewards: []
+  source: https://webtranslateit.com/contact
+  source_name: Contact page
+  comment: The Spanish translation software company explains on its page how to report a vulnerability.

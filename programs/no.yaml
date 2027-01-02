@@ -2201,3 +2201,14 @@
   source: https://api.gleif.org/api/v1/lei-records/549300PTOBLL508Z5444
   source_name: LEI register record
   comment: The certification and risk management company in Høvik answers within five business days.
+
+- name: Norse Atlantic Airways
+  url: https://flynorse.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://flynorse.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/2549005L89XROAXLSN50
+  source_name: LEI register record
+  comment: The Norwegian airline gives cybersec@flynorse.com for security reports.

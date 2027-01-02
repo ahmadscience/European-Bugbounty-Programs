@@ -10669,3 +10669,2282 @@
   source: https://bizzdesign.com/policies/vulnerability-disclosure-policy
   source_name: Bizzdesign disclosure policy
   comment: The Dutch enterprise architecture software company takes reports at security@bizzdesign.com.
+
+- name: Haskoning
+  url: https://www.haskoning.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.haskoning.com/en/cvd-policy
+  rewards: [hall-of-fame]
+  security_txt: https://www.haskoning.com/-/media/other/cvd/security.txt
+  comment: The Dutch engineering consultancy takes reports at security@haskoning.com. It plants a tree in its Forest of Fame for a first report.
+
+- name: Lely
+  url: https://www.lely.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.lely.com/legal-notice/cvd-policy/
+  rewards: []
+  security_txt: https://www.lely.com/.well-known/security.txt
+  source: https://www.lely.com/legal/privacy/
+  source_name: Legal page
+  comment: The Dutch maker of milking robots takes reports at security@lely.com. The contact file has expired.
+
+- name: Roamler
+  url: https://roamler.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.roamler.com/security/
+  rewards: [money, hall-of-fame]
+  security_txt: https://roamler.com/.well-known/security.txt
+  comment: The Dutch crowd research company takes reports at security@roamler.com. Rewards range from 150 euros for a medium to 1,500 euros for a critical flaw.
+
+- name: Distyra
+  url: https://www.distyra.eu
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.distyra.eu/security
+  rewards: []
+  security_txt: https://www.distyra.eu/.well-known/security.txt
+  source: https://www.distyra.eu/privacy
+  source_name: Legal page
+  comment: The Dutch banking data service takes reports at security@distyra.eu.
+
+- name: Join Us
+  url: https://join-us.nu
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://join-us.nu/.well-known/security.txt
+  source: https://join-us.nu/algemene-voorwaarden
+  source_name: Legal page
+  comment: The Dutch foundation against loneliness among young people gives security@join-us.nu for security reports.
+
+- name: TCX
+  url: https://tcxfund.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://tcxfund.com/.well-known/security.txt
+  comment: The Dutch currency hedging fund gives security@tcxfund.com for security reports.
+
+- name: Firmfact
+  url: https://firmfact.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://firmfact.com/security#vulnerability-disclosure
+  rewards: []
+  security_txt: https://firmfact.com/.well-known/security.txt
+  source: https://firmfact.com/about
+  source_name: Contact page
+  comment: The Dutch company data service takes reports at security@firmfact.com.
+
+- name: CISOfy
+  url: https://cisofy.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://cisofy.com/security/
+  rewards: []
+  security_txt: https://cisofy.com/.well-known/security.txt
+  source: https://cisofy.com/contact/
+  source_name: Contact page
+  comment: The Dutch maker of the audit tool Lynis takes reports at security@cisofy.com.
+
+- name: StartMail
+  url: https://www.startmail.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.startmail.com/.well-known/security.txt
+  source: https://www.startmail.com/terms-of-service
+  source_name: Legal page
+  comment: The Dutch private email service gives security@startmail.com for security reports.
+
+- name: CARE Nederland
+  url: https://www.carenederland.org
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://carenederland.org/.well-known/security.txt
+  comment: The Dutch aid organization gives security@carenederland.org for security reports.
+
+- name: Backbase
+  url: https://www.backbase.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.backbase.com/about/security
+  rewards: []
+  security_txt: https://www.backbase.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/9845007KCB45A7E08A67
+  source_name: LEI register record
+  comment: The Dutch banking software company takes reports at security@backbase.com.
+
+- name: Count-IT
+  url: https://www.count-it.eu
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.count-it.eu/.well-known/security.txt
+  source: https://www.count-it.eu/nl/algemene-voorwaarden
+  source_name: Legal page
+  comment: The Dutch cash register company gives security@count-it.eu for security reports.
+
+- name: Women on Wings
+  url: https://www.womenonwings.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://womenonwings.com/.well-known/security.txt
+  source: https://www.womenonwings.com/contact/
+  source_name: Legal page
+  comment: The Dutch foundation for women entrepreneurs in India gives security@womenonwings.com for security reports.
+
+- name: World Marrow Donor Association
+  url: https://wmda.info
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://share.wmda.info/pages/viewpage.action?pageId=456595133
+  rewards: []
+  security_txt: https://wmda.info/.well-known/security.txt
+  source: https://wmda.info/about-wmda/
+  source_name: Legal page
+  comment: The Dutch-based association of stem cell donor registries takes reports at security@wmda.info.
+
+- name: Zeeland.com
+  url: https://www.zeeland.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.zeeland.com/responsible-disclosure
+  rewards: []
+  security_txt: https://www.zeeland.com/.well-known/security.txt
+  comment: The Dutch holiday booking site for Zeeland explains on its page how to report a vulnerability. The contact file has expired.
+
+- name: Withlocals
+  url: https://www.withlocals.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://withlocals.com/.well-known/security.txt
+  source: https://www.withlocals.com/info/terms-and-conditions/
+  source_name: Legal page
+  comment: The Dutch tour booking site gives security@withlocals.com for security reports.
+
+- name: Den Hartog
+  url: https://www.denhartogbv.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.denhartogbv.com/juridisch/responsible-disclosure/
+  rewards: [hall-of-fame]
+  security_txt: https://denhartogbv.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/72450092ZK0X8W7OGV59
+  source_name: LEI register record
+  comment: The Dutch fuel supplier explains on its page how to report a vulnerability.
+
+- name: Digital Gemology
+  url: https://digitalgemology.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://digitalgemology.com/security
+  rewards: []
+  security_txt: https://digitalgemology.com/.well-known/security.txt
+  source: https://digitalgemology.com/legal/
+  source_name: Legal page
+  comment: The Dutch gem data service takes reports at support@digitalgemology.com.
+
+- name: OrigoVero
+  url: https://www.origovero.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.origovero.com/.well-known/security.txt
+  source: https://www.origovero.com/legal/impressum
+  source_name: Legal page
+  comment: The Dutch product passport platform gives security@origovero.com for security reports.
+
+- name: Bakkerij Paulissen
+  url: https://bakkerijpaulissen.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://bakkerijpaulissen.nl/.well-known/disclosure-policy.txt
+  rewards: []
+  security_txt: https://bakkerijpaulissen.nl/.well-known/security.txt
+  comment: The Dutch bakery takes reports at security@bakkerijpaulissen.nl.
+
+- name: WYKYK
+  url: https://www.wykyk.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.wykyk.com/trust-centre
+  rewards: []
+  security_txt: https://www.wykyk.com/.well-known/security.txt
+  source: https://www.wykyk.com/privacy
+  source_name: Legal page
+  comment: The Dutch IT security company takes reports at security@wykyk.com. It may offer a reward.
+
+- name: PGDrachten
+  url: https://pgdrachten.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://pgdrachten.nl/.well-known/security.txt
+  comment: The Dutch church community in Drachten gives security@pgdrachten.nl for security reports.
+
+- name: Finst
+  url: https://finst.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://finst.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/724500UI8UD7HKGVJX65
+  source_name: LEI register record
+  comment: The Dutch crypto platform gives security@finst.com for security reports.
+
+- name: ClickPatrol
+  url: https://clickpatrol.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://clickpatrol.com/responsible-disclosure/
+  rewards: [hall-of-fame]
+  security_txt: https://clickpatrol.com/.well-known/security.txt
+  source: https://clickpatrol.com/imprint/
+  source_name: Legal page
+  comment: The Dutch click fraud protection company takes reports at hello@clickpatrol.com.
+
+- name: Sympower
+  url: https://sympower.net
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://sympower.net/responsible-disclosure-policy
+  rewards: [hall-of-fame]
+  security_txt: https://sympower.net/hubfs/Legal%20docs/security.txt
+  comment: The Dutch energy trading company takes reports at security@sympower.net. The contact file has expired.
+
+- name: Aalberts
+  url: https://aalberts.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://aalberts.com/vulnerability-disclosure
+  rewards: [hall-of-fame]
+  security_txt: https://aalberts.com/.well-known/security.txt
+  source: https://aalberts.com/privacy-policy
+  source_name: Legal page
+  comment: The Dutch engineering group takes reports at security@aalberts.com.
+
+- name: LendLeap
+  url: https://lendleap.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://lendleap.com/responsible-disclosure
+  rewards: [hall-of-fame]
+  security_txt: https://lendleap.com/.well-known/security.txt
+  source: https://lendleap.com/privacy
+  source_name: Legal page
+  comment: The Dutch mortgage software company takes reports at info@lendleap.com.
+
+- name: The Quantum Club
+  url: https://thequantumclub.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://docs.thequantumclub.com/platform/security/vulnerability-disclosure
+  rewards: [hall-of-fame]
+  security_txt: https://thequantumclub.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/724500FBZ9RNY3ES2J13
+  source_name: LEI register record
+  comment: The Dutch recruitment company takes reports at security@thequantumclub.com.
+
+- name: Aegon
+  url: https://aegon.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.aegon.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/213800RDXSD9H9HZV671
+  source_name: LEI register record
+  comment: The Dutch-based insurance group gives responsible-disclosure@aegon.com for security reports.
+
+- name: NovaMX
+  url: https://novamx.eu
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://novamx.eu/.well-known/security.txt
+  source: https://novamx.eu/contact.html
+  source_name: Legal page
+  comment: The Dutch email security company gives security@novamx.eu for security reports.
+
+- name: Atscholen
+  url: https://www.atscholen.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.atscholen.nl/.well-known/security.txt
+  source: https://www.atscholen.nl
+  source_name: Contact page
+  comment: The Dutch school foundation gives soc@atscholen.nl for security reports.
+
+- name: Groeisaam
+  url: https://groeisaampo.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://groeisaampo.nl/kwetsbaarheid-melden/
+  rewards: []
+  security_txt: https://groeisaampo.nl/.well-known/security.txt
+  comment: The Dutch school foundation explains on its page how to report a vulnerability.
+
+- name: COVS
+  url: https://www.covs.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.covs.nl/.well-known/security.txt
+  comment: The Dutch association of football referees gives security@covs.nl for security reports.
+
+- name: Brainial
+  url: https://brainial.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://brainial.com/security/
+  rewards: []
+  security_txt: https://brainial.com/.well-known/security.txt
+  source: https://brainial.com/impressum/
+  source_name: Legal page
+  comment: The Dutch tender software company takes reports at security@brainial.com.
+
+- name: Sioux Technologies
+  url: https://www.siouxtechnologies.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.sioux.eu/policy
+  rewards: []
+  security_txt: https://sioux.eu/.well-known/security.txt
+  source: https://www.siouxtechnologies.com/general-terms-conditions/
+  source_name: Legal page
+  comment: The Dutch engineering company takes reports at security@sioux.eu. The contact file has expired.
+
+- name: EdgeTech
+  url: https://edgetech.eu
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://edgetech.eu/support/security
+  rewards: [hall-of-fame]
+  security_txt: https://edgetech.eu/.well-known/security.txt
+  source: https://edgetech.eu/imprint
+  source_name: Legal page
+  comment: The Dutch energy technology company takes reports at security@edgetech.eu.
+
+- name: Narrate
+  url: https://narrate.works
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://narrate.works/over/juridisch/beveiliging
+  rewards: []
+  security_txt: https://narrate.works/.well-known/security.txt
+  source: https://narrate.works/over/juridisch/voorwaarden
+  source_name: Legal page
+  comment: The Dutch impact software company takes reports at impact@narrate.works.
+
+- name: Finom
+  url: https://finom.co
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://app.intigriti.com/programs/finom/finom-vdp/detail
+  rewards: []
+  security_txt: https://finom.co/.well-known/security.txt
+  source: https://finom.co/en-de/imprint/
+  source_name: Legal page
+  comment: The Dutch business account provider takes reports through a form run by Intigriti.
+
+- name: AgXeed
+  url: https://www.agxeed.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.agxeed.com/.well-known/security.txt
+  source: https://www.agxeed.com/contact/
+  source_name: Legal page
+  comment: The Dutch maker of autonomous tractors gives security@agxeed.com for security reports.
+
+- name: UNPO
+  url: https://unpo.org
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://unpo.org/.well-known/security.txt
+  comment: The organization for unrepresented nations and peoples, based in the Netherlands, gives security@unpo.org for security reports.
+
+- name: GameTailors
+  url: https://www.gametailors.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.gametailors.com/.well-known/security.txt
+  source: https://www.gametailors.com/praktisch/algemene-voorwaarden
+  source_name: Legal page
+  comment: The Dutch maker of serious games gives security@gametailors.com for security reports.
+
+- name: Stippl
+  url: https://www.stippl.io
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.stippl.io/.well-known/security.txt
+  source: https://www.stippl.io/terms
+  source_name: Legal page
+  comment: The Dutch travel planning app gives security@stippl.io for security reports.
+
+- name: UpMarket
+  url: https://upmarket.cloud
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://upmarket.cloud/security
+  rewards: []
+  security_txt: https://upmarket.cloud/.well-known/security.txt
+  source: https://upmarket.cloud/privacy-policy
+  source_name: Legal page
+  comment: The Dutch hotel software company takes reports at security@upmarket.cloud.
+
+- name: Pineapple Club
+  url: https://www.pineappleclub.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.pineappleclub.nl/responsible-disclosure-policy/
+  rewards: [hall-of-fame]
+  security_txt: https://www.pineappleclub.nl/.well-known/security.txt
+  source: https://www.pineappleclub.nl/algemene-voorwaarden/
+  source_name: Legal page
+  comment: The Dutch community platform run by Onesec takes reports at contact@pineappleclub.nl.
+
+- name: TechRebels
+  url: https://techrebels.ai
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://techrebels.ai/legal/security
+  rewards: []
+  security_txt: https://techrebels.ai/.well-known/security.txt
+  source: https://techrebels.ai/legal
+  source_name: Legal page
+  comment: The Dutch software agency takes reports at security@techrebels.ai.
+
+- name: Sif Group
+  url: https://sif-group.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://sif-group.com/.well-known/security.txt
+  source: https://sif-group.com/contact
+  source_name: Legal page
+  comment: The Dutch maker of wind turbine foundations gives security@sif-group.com for security reports.
+
+- name: MeanderGroep
+  url: https://www.meandergroep.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.meandergroep.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/7245006CDOUX8CR3S714
+  source_name: LEI register record
+  comment: The Dutch care provider gives security@meandergroep.com for security reports.
+
+- name: Offensive360
+  url: https://offensive360.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://offensive360.com/security/
+  rewards: []
+  security_txt: https://offensive360.com/.well-known/security.txt
+  source: https://offensive360.com/terms/
+  source_name: Legal page
+  comment: The Dutch code security company takes reports at info@offensive360.com.
+
+- name: Fairphone
+  url: https://www.fairphone.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.fairphone.com/.well-known/security.txt
+  source: https://www.fairphone.com/nl/legal/impressum
+  source_name: Legal page
+  comment: The Dutch phone maker gives web.security@fairphone.com for security reports.
+
+- name: PixelUnion
+  url: https://pixelunion.eu
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://pixelunion.eu/legal/responsible-disclosure/
+  rewards: [hall-of-fame]
+  security_txt: https://pixelunion.eu/.well-known/security.txt
+  source: https://pixelunion.eu/legal/privacy-policy/
+  source_name: Legal page
+  comment: The Dutch photo storage service takes reports at support@pixelunion.eu.
+
+- name: Eurosky
+  url: https://eurosky.tech
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://eurosky.tech/security/
+  rewards: [hall-of-fame]
+  security_txt: https://eurosky.tech/.well-known/security.txt
+  source: https://eurosky.tech/accounts/terms/
+  source_name: Legal page
+  comment: The Dutch foundation project for European social media takes reports at security@eurosky.tech.
+
+- name: Kramp
+  url: https://www.kramp.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.kramp.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/7245009PH6M9Z8DZQ460
+  source_name: LEI register record
+  comment: The Dutch wholesaler of farm machinery parts gives security@kramp.com for security reports.
+
+- name: LEK en Linge
+  url: https://www.lekenlinge.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://lekenlinge.nl/.well-known/security.txt
+  comment: The Dutch secondary school group gives informatiebeveiliging@lekenlinge.nl for security reports.
+
+- name: De Betaalfabriek
+  url: https://www.debetaalfabriek.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.debetaalfabriek.nl/ict-vragen.php#kwetsbaarheden
+  rewards: []
+  security_txt: https://www.debetaalfabriek.nl/.well-known/security.txt
+  source: https://www.debetaalfabriek.nl/algemene-voorwaarden.php
+  source_name: Legal page
+  comment: The Dutch payment software company takes reports at security@debetaalfabriek.nl.
+
+- name: Magnet.me
+  url: https://magnet.me
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://magnet.me/.well-known/security.txt
+  source: https://magnet.me/legal/privacy-policy.html
+  source_name: Legal page
+  comment: The Dutch job platform gives security@magnet.me for security reports.
+
+- name: Allego
+  url: https://www.allego.eu
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.allego.eu/.well-known/security.txt
+  source: https://www.allego.eu/terms-of-use/
+  source_name: Legal page
+  comment: The Dutch charging network gives it-security@allego.eu for security reports.
+
+- name: Space Leiden
+  url: https://spaceleiden.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://spaceleiden.nl/responsible-disclosure
+  rewards: [hall-of-fame]
+  security_txt: https://spaceleiden.nl/.well-known/security.txt
+  source: https://spaceleiden.nl/privacy-policy
+  source_name: Legal page
+  comment: The Dutch hackerspace takes reports at security@spaceleiden.nl. It offers a reward for a first report.
+
+- name: Zanders
+  url: https://zandersgroup.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://zandersgroup.com/en/coordinated-vulnerability-disclosure/
+  rewards: []
+  security_txt: https://zandersgroup.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/984500CDB9C42A68DD77
+  source_name: LEI register record
+  comment: The Dutch treasury consultancy takes reports at security@zandersgroup.com. The contact file has expired. It offers a reward for a first report.
+
+- name: Castor
+  url: https://www.castoredc.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.castoredc.com/responsible-disclosure-policy
+  rewards: []
+  security_txt: https://castoredc.github.io/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/724500NCBKASPAQM3454
+  source_name: LEI register record
+  comment: The Dutch clinical trial software company takes reports at responsible-disclosure@castoredc.com. It may send a token of appreciation.
+
+- name: SALT
+  url: https://www.salt.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.salt.nl/responsible-disclosure/
+  rewards: []
+  security_txt: https://salt.nl/.well-known/security.txt
+  comment: The Dutch medical laboratory takes reports at security@salt.nl. The contact file has expired.
+
+- name: Extralingo
+  url: https://www.extralingo.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.extralingo.com/.well-known/security.txt
+  source: https://www.extralingo.com/en/terms-and-conditions
+  source_name: Legal page
+  comment: The Dutch language travel agency gives security@extralingo.com for security reports.
+
+- name: Priva
+  url: https://www.priva.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.priva.com/compliance/report-a-vulnerability/Responsible_Disclosure_EXT
+  rewards: []
+  security_txt: https://www.priva.com/.well-known/security.txt
+  comment: The Dutch greenhouse technology company explains on its page how to report a vulnerability.
+
+- name: Damen
+  url: https://www.damen.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.damen.com/.well-known/security.txt
+  comment: The Dutch shipbuilder gives security@damen.com for security reports.
+
+- name: CVD Portal
+  url: https://cvdportal.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://cvdportal.com/coordinated-vulnerability-disclosure
+  rewards: [hall-of-fame]
+  security_txt: https://cvdportal.com/.well-known/security.txt
+  source: https://cvdportal.com/imprint
+  source_name: Legal page
+  comment: The Dutch compliance software company takes reports at security@cvdportal.com.
+
+- name: Altrady
+  url: https://www.altrady.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.altrady.com/security
+  rewards: []
+  security_txt: https://www.altrady.com/.well-known/security.txt
+  source: https://www.altrady.com/privacy
+  source_name: Legal page
+  comment: The Dutch crypto trading software company explains on its page how to report a vulnerability.
+
+- name: Toloka
+  url: https://toloka.ai
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://toloka.ai/security
+  rewards: []
+  security_txt: https://toloka.ai/.well-known/security.txt
+  source: https://toloka.ai/security
+  source_name: Contact page
+  comment: The Dutch-based AI training data company takes reports at security@toloka.ai.
+
+- name: Bronkhorst
+  url: https://www.bronkhorst.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://bronkhorst.com/.well-known/security.txt
+  source: https://www.bronkhorst.com/colofon/
+  source_name: Legal page
+  comment: The Dutch maker of flow meters gives security@bronkhorst.com for security reports.
+
+- name: Bitmymoney
+  url: https://www.bitmymoney.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.bitmymoney.com/whitehat/
+  rewards: [money, hall-of-fame]
+  security_txt: https://www.bitmymoney.com/.well-known/security.txt
+  source: https://www.bitmymoney.com/support/bitcoinaccount/user_terms/
+  source_name: Legal page
+  comment: The Dutch bitcoin broker takes reports at support@bitmymoney.com. The lowest reward is 50 euros.
+
+- name: Gomarus Scholengemeenschap
+  url: https://gomarus.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://gomarus.nl/.well-known/security.txt
+  source: https://gomarus.nl/contact
+  source_name: Legal page
+  comment: The Dutch secondary school gives security@gomarus.nl for security reports.
+
+- name: PauseAI
+  url: https://pauseai.info
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://pauseai.info/cybersecurity-risks
+  rewards: []
+  security_txt: https://pauseai.info/.well-known/security.txt
+  source: https://pauseai.info/legal
+  source_name: Legal page
+  comment: The Dutch-based campaign for a pause in AI development takes reports at security@pauseai.info.
+
+- name: DEFION Security
+  url: https://defion.security
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://defion.security/en/responsible-disclosure/
+  rewards: []
+  security_txt: https://defion.security/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/7245005UZNEHAW4LDX51
+  source_name: LEI register record
+  comment: The Dutch IT security company takes reports at security@defion.security.
+
+- name: GreenFlux
+  url: https://www.greenflux.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.greenflux.com/coordinated-vulnerability-disclosure/
+  rewards: []
+  security_txt: https://greenflux.com/.well-known/security.txt
+  source: https://www.greenflux.com/imprint/
+  source_name: Legal page
+  comment: The Dutch charging software company takes reports at security@greenflux.com.
+
+- name: i3D.net
+  url: https://www.i3d.net
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://i3d.net/.well-known/security.txt
+  comment: The Dutch hosting company gives security@i3d.net for security reports.
+
+- name: Yoast
+  url: https://yoast.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  status: paused
+  program_url: https://yoast.com/security-program/
+  rewards: [money]
+  security_txt: https://yoast.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/72450089OGC9Y0CO4X17
+  source_name: LEI register record
+  comment: The Dutch maker of a search plugin for WordPress takes reports at security@yoast.com. Rewards have been paused since 12 October 2026.
+
+- name: Buha
+  url: https://www.buha.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.buha.nl/digitale-kwetsbaarheid-melden
+  rewards: []
+  security_txt: https://www.buha.nl/.well-known/security.txt
+  source: https://www.buha.nl/contact
+  source_name: Legal page
+  comment: The Dutch waste collection company takes reports at cvd@buha.nl. It offers a fitting reward for serious flaws.
+
+- name: Rewilding Europe
+  url: https://rewildingeurope.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://rewildingeurope.com/.well-known/security.txt
+  comment: The Dutch nature foundation gives disclosure@rewildingeurope.com for security reports.
+
+- name: Prudai
+  url: https://prudai.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://trust.prudai.com/
+  rewards: []
+  security_txt: https://prudai.com/.well-known/security.txt
+  source: https://legal.prudai.com/
+  source_name: Legal page
+  comment: The Dutch AI platform company takes reports at security@prudai.com.
+
+- name: The Ocean Cleanup
+  url: https://theoceancleanup.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://theoceancleanup.com/.well-known/security.txt
+  source: https://theoceancleanup.com/contact/
+  source_name: Contact page
+  comment: The Dutch foundation that removes plastic from the sea gives security@theoceancleanup.com for security reports.
+
+- name: Libertaire Partij
+  url: https://stemlp.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://stemlp.nl/beveiligingslek-melden/
+  rewards: []
+  security_txt: https://stemlp.nl/.well-known/security.txt
+  comment: The Dutch political party takes reports at security@stemlp.nl. The contact file has expired.
+
+- name: Avantes
+  url: https://www.avantes.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.avantes.com/cyber-vulnerability-risk-report/
+  rewards: []
+  comment: The Dutch maker of spectrometers explains on its page how to report a vulnerability.
+
+- name: Gemeente Aa en Hunze
+  url: https://www.aaenhunze.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.aaenhunze.nl/Contact/Hulp_bij_deze_website/Responsible_disclosure_gemeente_Aa_en_Hunze
+  rewards: []
+  comment: The Dutch municipality takes reports at ciso@aaenhunze.nl.
+
+- name: DBNL
+  url: https://www.dbnl.org
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.dbnl.org/overdbnl/responsible-disclosure.php
+  rewards: []
+  source: https://www.dbnl.org/overdbnl/privacyverklaring.php
+  source_name: Legal page
+  comment: The digital library of Dutch literature explains on its page how to report a vulnerability.
+
+- name: Digital Container Shipping Association
+  url: https://dcsa.org
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://dcsa.org/responsible-disclosure-policy
+  rewards: [money]
+  source: https://dcsa.org/privacy-policy
+  source_name: Legal page
+  comment: The Dutch-based association for container shipping standards explains on its page how to report a vulnerability. It offers limited bounties because it is a non-profit.
+
+- name: Etos
+  url: https://www.etos.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.etos.nl/kwetsbaarheid-melden/
+  rewards: [swag]
+  source: https://www.etos.nl/algemene-voorwaarden.html
+  source_name: Legal page
+  comment: The Dutch drugstore chain explains on its page how to report a vulnerability.
+
+- name: Dijklander Ziekenhuis
+  url: https://www.dijklander.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.dijklander.nl/responsible-disclosure
+  rewards: [hall-of-fame]
+  source: https://api.gleif.org/api/v1/lei-records/724500AAWQVM054GAO21
+  source_name: LEI register record
+  comment: The Dutch hospital takes reports at cyber@dijklander.nl.
+
+- name: DICTU
+  url: https://www.dictu.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.dictu.nl/responsible-disclosure
+  rewards: []
+  comment: The IT service of the Dutch government explains on its page how to report a vulnerability.
+
+- name: Frisius MC
+  url: https://www.frisiusmc.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.frisiusmc.nl/responsible-disclosure
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/724500PQ7I9HO84ZMO94
+  source_name: LEI register record
+  comment: The Dutch hospital group explains on its page how to report a vulnerability.
+
+- name: Giffy
+  url: https://www.getgiffy.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.getgiffy.com/responsibledisclosure
+  rewards: [money, swag]
+  source: https://www.getgiffy.com/contact
+  source_name: Contact page
+  comment: The Dutch gift platform takes reports at responsibledisclosure@getgiffy.com.
+
+- name: Gemeente Maastricht
+  url: https://www.gemeentemaastricht.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.gemeentemaastricht.nl/veiligheid/coordinated-vulnerability-disclosure
+  rewards: [hall-of-fame]
+  comment: The Dutch municipality explains on its page how to report a vulnerability.
+
+- name: Gemeente Geldrop-Mierlo
+  url: https://www.geldrop-mierlo.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.geldrop-mierlo.nl/responsible-disclosure
+  rewards: [hall-of-fame]
+  comment: The Dutch municipality takes reports at web_incident@geldrop-mierlo.nl.
+
+- name: Huisman
+  url: https://www.huismanequipment.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.huismanequipment.com/en/statement-responsible-disclosure
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/724500LPB63726GVIM90
+  source_name: LEI register record
+  comment: The Dutch maker of heavy lifting equipment takes reports at it-security@huisman-nl.com.
+
+- name: Gemeente Sluis
+  url: https://www.gemeentesluis.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.gemeentesluis.nl/responsible-disclosure/
+  rewards: []
+  comment: The Dutch municipality takes reports at informatieveiligheid@gemeentesluis.nl.
+
+- name: Hanab
+  url: https://www.hanab.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.hanab.nl/nl/responsible-disclosure
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/724500RQROSFJVP36P36
+  source_name: LEI register record
+  comment: The Dutch infrastructure company explains on its page how to report a vulnerability.
+
+- name: OTT HydroMet
+  url: https://www.ott.com
+  unit: Kipp & Zonen
+  unit_url: https://www.kippzonen.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.kippzonen.com/product-security-cvd
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/724500JR2BPQKXF6KX20
+  source_name: LEI register record
+  comment: The Dutch maker of solar radiation sensors takes reports at productsecurity@kippzonen.com.
+
+- name: KJ Software
+  url: https://www.kjsoftware.nl
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.kjsoftware.nl/responsible-disclosure
+  rewards: [money, swag]
+  source: https://www.kjsoftware.nl/contact
+  source_name: Contact page
+  comment: The Dutch software company takes reports at beveiliging@kjsoftware.nl.
+
+- name: Liander
+  url: https://www.liander.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.liander.nl/over-ons/coordinated-vulnerability-disclosure
+  rewards: [swag]
+  comment: The Dutch grid operator explains on its page how to report a vulnerability. A reward can be its security hoodie.
+
+- name: Natura 2000
+  url: https://www.natura2000.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.natura2000.nl/over-deze-site/kwetsbaarheid-op-website
+  rewards: []
+  comment: The Dutch government website on nature areas explains on its page how to report a vulnerability.
+
+- name: Pantein
+  url: https://www.pantein.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.pantein.nl/beveiligingskwetsbaarheid-melden-cvd/
+  rewards: []
+  source: https://www.pantein.nl/privacy
+  source_name: Legal page
+  comment: The Dutch hospital and care group explains on its page how to report a vulnerability.
+
+- name: Montessorischool Jan Vermeer
+  url: https://jan-vermeer.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://jan-vermeer.nl/responsible-disclosure
+  rewards: []
+  comment: The Dutch primary school explains on its page how to report a vulnerability.
+
+- name: Gemeente Nuenen
+  url: https://www.nuenen.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.nuenen.nl/responsible-disclosure
+  rewards: [hall-of-fame]
+  comment: The Dutch municipality takes reports at web_incident@nuenen.nl.
+
+- name: De Opbouw
+  url: https://www.opbouw.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.opbouw.nl/responsible-disclosure/
+  rewards: [hall-of-fame]
+  source: https://api.gleif.org/api/v1/lei-records/72450047XBTU4NFIQG92
+  source_name: LEI register record
+  comment: The Dutch care group takes reports through Z-CERT, the security team for Dutch healthcare.
+
+- name: Gemeente Papendrecht
+  url: https://www.papendrecht.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.papendrecht.nl/Over_deze_website/Zwakke_plek_in_onze_systemen_Coordinated_Vulnerability_Disclosure
+  rewards: []
+  source: https://www.papendrecht.nl/Over_deze_website/Privacyverklaring_Gemeente_Papendrecht
+  source_name: Legal page
+  comment: The Dutch municipality explains on its page how to report a vulnerability.
+
+- name: Logius
+  url: https://www.logius.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.logius.nl/kwetsbaarheden-problemen-melden
+  rewards: []
+  comment: The digital service of the Dutch government explains on its page how to report a vulnerability.
+
+- name: Rathenau Instituut
+  url: https://www.rathenau.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.rathenau.nl/nl/responsible-disclosure
+  rewards: [hall-of-fame]
+  source: https://www.rathenau.nl/nl/over-ons/contact
+  source_name: Legal page
+  comment: The Dutch research institute takes reports at CSIRT@knaw.nl. It may give a reward.
+
+- name: SKOD
+  url: https://www.skod.org
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.skod.org/responsible-disclosure/
+  rewards: []
+  comment: The Dutch school foundation explains on its page how to report a vulnerability.
+
+- name: Dott
+  url: https://ridedott.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://ridedott.com/security/
+  rewards: []
+  source: https://ridedott.com/website-terms/
+  source_name: Legal page
+  comment: The Dutch scooter sharing company takes reports at security@ridedott.com.
+
+- name: Gemeente Molenlanden
+  url: https://www.molenlanden.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.molenlanden.nl/kwetsbaarheid-melden-coordinated-vulnerability-disclosure
+  rewards: []
+  comment: The Dutch municipality takes reports at cert@jouwgemeente.nl.
+
+- name: RIVM
+  url: https://www.rivm.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.rivm.nl/en/contact/coordinated-vulnerability-disclosure
+  rewards: []
+  comment: The Dutch national institute for public health explains on its page how to report a vulnerability.
+
+- name: Stichting Afasie Nederland
+  url: https://stichtingafasienederland.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://stichtingafasienederland.nl/over-ons/responsible-disclosure/
+  rewards: []
+  source: https://stichtingafasienederland.nl/over-ons/privacy/
+  source_name: Legal page
+  comment: The Dutch foundation for people with aphasia explains on its page how to report a vulnerability.
+
+- name: Ministerie van Defensie
+  url: https://werkenbijdefensie.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://werkenbijdefensie.nl/responsible-disclosure
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/724500NDD2AJC7CP3I02
+  source_name: LEI register record
+  comment: The Dutch ministry of defence takes reports at responsible-disclosure@werkenbijdefensie.nl.
+
+- name: Valk Exclusief
+  url: https://www.valkexclusief.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.valkexclusief.nl/communicatie/beveiligingskwetsbaarheid/
+  rewards: []
+  comment: The Dutch hotel chain takes reports at cert@valkexclusief.nl.
+
+- name: VolkerWessels
+  url: https://www.volkerwessels.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.volkerwessels.com/nl/responsible-disclosure
+  rewards: [hall-of-fame]
+  comment: The Dutch construction group explains on its page how to report a vulnerability.
+
+- name: Wikibase Solutions
+  url: https://wikibase-solutions.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://wikibase-solutions.com/Responsible-disclosure
+  rewards: []
+  source: https://wikibase-solutions.com/Privacy-statement
+  source_name: Legal page
+  comment: The Dutch wiki software company takes reports at security@wikibase.nl.
+
+- name: Adviescollege Openbaarheid en Informatiehuishouding
+  url: https://www.acoi.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.acoi.nl/kwetsbaarheid-melden/
+  rewards: []
+  comment: The Dutch advisory board on public access to information explains on its page how to report a vulnerability.
+
+- name: ACT Group
+  url: https://www.actgroup.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.actgroup.com/policies/responsible-disclosure-policy
+  rewards: []
+  source: https://www.actgroup.com/policies/security-privacy-policy
+  source_name: Legal page
+  comment: The Dutch environmental markets company takes reports at security@actcommodities.com.
+
+- name: Gemeente Alblasserdam
+  url: https://alblasserdam.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://alblasserdam.nl/Configuratie/Footer/Over_de_website/Responsible_Disclosure
+  rewards: []
+  source: https://alblasserdam.nl/Inwoners/Alle_onderwerpen/Contact
+  source_name: Legal page
+  comment: The Dutch municipality takes reports at responsibledisclosure@drechtsteden.nl.
+
+- name: Accare
+  url: https://www.accare.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.accare.nl/responsible-disclosure
+  rewards: []
+  source: https://www.accare.nl/privacy-bij-accare
+  source_name: Legal page
+  comment: The Dutch child psychiatry provider explains on its page how to report a vulnerability.
+
+- name: Adrz
+  url: https://www.adrz.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.adrz.nl/disclaimer/
+  rewards: []
+  source: https://www.adrz.nl/colofon/
+  source_name: Legal page
+  comment: The Dutch hospital takes reports at informatiebeveiliging@adrz.nl. It may offer a reward.
+
+- name: Gemeente Albrandswaard
+  url: https://www.albrandswaard.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.albrandswaard.nl/responsible-disclosure/
+  rewards: []
+  comment: The Dutch municipality takes reports at kwetsbaarheid-melden@albrandswaard.nl.
+
+- name: Anna Zorggroep
+  url: https://www.annazorggroep.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.annazorggroep.nl/coordinated-vulnerability-disclosure/
+  rewards: [hall-of-fame]
+  comment: The Dutch hospital group explains on its page how to report a vulnerability. It offers a reward for a first report.
+
+- name: ABN AMRO
+  url: https://www.abnamro.nl
+  unit: BUX
+  unit_url: https://bux.com
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://bux.com/bux-security/
+  rewards: []
+  source: https://bux.com/legal/
+  source_name: Legal page
+  comment: The Dutch investing app points to the program of its owner ABN AMRO on HackerOne.
+
+- name: Bas van de Goor Foundation
+  url: https://www.bvdgf.org
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.bvdgf.org/responsible-disclosure/
+  rewards: []
+  source: https://www.bvdgf.org/algemene-voorwaarden/
+  source_name: Legal page
+  comment: The Dutch foundation for sport with diabetes explains on its page how to report a vulnerability.
+
+- name: Binnenste Buiten
+  url: https://binnenstebuiten-kindcentrum.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://binnenstebuiten-kindcentrum.nl/responsible-disclosure/
+  rewards: [hall-of-fame]
+  source: https://binnenstebuiten-kindcentrum.nl
+  source_name: Contact page
+  comment: The Dutch school and childcare group explains on its page how to report a vulnerability.
+
+- name: COA
+  url: https://www.coa.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.coa.nl/nl/coordinated-vulnerability-disclosure
+  rewards: []
+  source: https://www.coa.nl/nl/privacyverklaring-voor-bewoners-van-opvanglocaties
+  source_name: Legal page
+  comment: The Dutch agency for the reception of asylum seekers explains on its page how to report a vulnerability. It offers a reward.
+
+- name: Ctac
+  url: https://www.ctac.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.ctac.nl/responsibledisclosure
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/724500BGF3XIKX9EST18
+  source_name: LEI register record
+  comment: The Dutch IT company takes reports at security@ctac.nl. It may give a reward for critical flaws.
+
+- name: DigiD
+  url: https://www.digid.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.digid.nl/veiligheid/kwetsbaarheid-melden
+  rewards: []
+  comment: The login service of the Dutch government explains on its page how to report a vulnerability.
+
+- name: Dialyse Centrum Groningen
+  url: https://www.dcg.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.dcg.nl/over-dcg/beleid-kwaliteit-en-informatieveiligheid/responsible-disclosure-melden
+  rewards: [swag, hall-of-fame]
+  source: https://api.gleif.org/api/v1/lei-records/7245000A79Z42BT28D69
+  source_name: LEI register record
+  comment: The Dutch dialysis center takes reports at security@dcg.nl. It sends a small gift such as a voucher for a first report.
+
+- name: Douane
+  url: https://www.douane.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.douane.nl/kwetsbaarheid-melden/
+  rewards: []
+  source: https://www.douane.nl/privacy/
+  source_name: Legal page
+  comment: The Dutch customs service explains on its page how to report a vulnerability.
+
+- name: Gemeente De Wolden
+  url: https://www.dewolden.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.dewolden.nl/meld-een-beveiligingslek-cvd/
+  rewards: [hall-of-fame]
+  source: https://www.dewolden.nl/contact/
+  source_name: Legal page
+  comment: The Dutch municipality explains on its page how to report a vulnerability.
+
+- name: OBS de Dongeschool
+  url: https://dongeschool.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://dongeschool.nl/responsible-disclosure
+  rewards: [hall-of-fame]
+  source: https://dongeschool.nl/donge-ouders/contactpersoon
+  source_name: Contact page
+  comment: The Dutch primary school explains on its page how to report a vulnerability.
+
+- name: Gemeente Edam-Volendam
+  url: https://www.edam-volendam.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.edam-volendam.nl/security
+  rewards: [hall-of-fame]
+  source: https://www.edam-volendam.nl/contact-0
+  source_name: Legal page
+  comment: The Dutch municipality explains on its page how to report a vulnerability.
+
+- name: Vereniging Eigen Huis
+  url: https://www.eigenhuis.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.eigenhuis.nl/responsible-disclosure
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/724500OFQAVY24DZKU88
+  source_name: LEI register record
+  comment: The Dutch homeowners association takes reports at security@eigenhuis.nl.
+
+- name: Forum Standaardisatie
+  url: https://www.forumstandaardisatie.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.forumstandaardisatie.nl/kwetsbaarheid-melden
+  rewards: []
+  comment: The Dutch government body for open standards explains on its page how to report a vulnerability.
+
+- name: Gasunie Transport Services
+  url: https://www.gasunietransportservices.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.gasunietransportservices.nl/over-gts/klachten-incidenten-en-calamiteiten/responsible-disclosure
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/7245001KINS3KXX6J416
+  source_name: LEI register record
+  comment: The Dutch gas network operator explains on its page how to report a vulnerability.
+
+- name: Nederlands Forensisch Instituut
+  url: https://www.forensischinstituut.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.forensischinstituut.nl/en/report-vulnerabilities
+  rewards: []
+  source: https://www.forensischinstituut.nl/en/contact
+  source_name: Legal page
+  comment: The Dutch forensic institute explains on its page how to report a vulnerability.
+
+- name: NTFU
+  url: https://www.fietssport.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.fietssport.nl/informatie/responsible-disclosure
+  rewards: [swag]
+  comment: The Dutch cycling association explains on its page how to report a vulnerability. The lowest reward is a 50 euro voucher.
+
+- name: Gall & Gall
+  url: https://www.gall.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.gall.nl/over/kwetsbaarheid-melden/
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/724500SC67XLZO65O839
+  source_name: LEI register record
+  comment: The Dutch wine and liquor store chain explains on its page how to report a vulnerability.
+
+- name: Omroep Gelderland
+  url: https://www.gld.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.gld.nl/responsible-disclosure
+  rewards: [hall-of-fame]
+  source: https://www.gld.nl/contact
+  source_name: Contact page
+  comment: The Dutch regional broadcaster explains on its page how to report a vulnerability.
+
+- name: Get.Noticed
+  url: https://www.getnoticed.nl
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.getnoticed.nl/responsible-disclosure
+  rewards: [money, hall-of-fame]
+  source: https://api.gleif.org/api/v1/lei-records/8945009HT45LEAJ2IE78
+  source_name: LEI register record
+  comment: The Dutch recruitment website agency explains on its page how to report a vulnerability. It pays only for serious flaws.
+
+- name: Gemeente Hulst
+  url: https://gemeentehulst.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://gemeentehulst.nl/Over_deze_site/Kwetsbaarheid_gemeentelijke_systemen_melden
+  rewards: []
+  comment: The Dutch municipality explains on its page how to report a vulnerability.
+
+- name: Gemeente Maashorst
+  url: https://www.gemeentemaashorst.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.gemeentemaashorst.nl/inwoners/meldingen-en-klachten/veiligheid-van-onze-ict-systemen
+  rewards: []
+  comment: The Dutch municipality explains on its page how to report a vulnerability.
+
+- name: Gymnasium Haganum
+  url: https://www.haganum.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.haganum.nl/responsible-disclosure/
+  rewards: []
+  source: https://www.haganum.nl/contact/
+  source_name: Legal page
+  comment: The Dutch secondary school explains on its page how to report a vulnerability.
+
+- name: Graafschap College
+  url: https://www.graafschapcollege.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.graafschapcollege.nl/coordinated-vulnerability-disclosure
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/724500IP9SGV1O0X2O04
+  source_name: LEI register record
+  comment: The Dutch vocational college takes reports at cvd@graafschapcollege.nl. It may give a reward.
+
+- name: Hersenstichting
+  url: https://www.hersenstichting.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.hersenstichting.nl/responsible-disclosure/
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/7245005KUXLEQEU5MH38
+  source_name: LEI register record
+  comment: The Dutch brain research charity explains on its page how to report a vulnerability.
+
+- name: GeenStijl
+  url: https://www.geenstijl.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.geenstijl.nl/responsible_disclosure
+  rewards: [hall-of-fame]
+  comment: The Dutch news blog explains on its page how to report a vulnerability.
+
+- name: Gemeente Hattem
+  url: https://www.hattem.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.hattem.nl/Contact/Over_deze_website/Coordinated_Vulnerability_Disclosure_beleid
+  rewards: []
+  comment: The Dutch municipality takes reports at CVD@i-dienst.nl.
+
+- name: HKN Huisartsen
+  url: https://hknhuisartsen.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://hknhuisartsen.nl/meldpunt-kwetsbaarheden/
+  rewards: [hall-of-fame]
+  source: https://hknhuisartsen.nl/algemene-voorwaarden/
+  source_name: Legal page
+  comment: The Dutch general practitioners group takes reports through Z-CERT, the security team for Dutch healthcare. It also offers a reward for reports in scope.
+
+- name: Gemeente Heerde
+  url: https://www.heerde.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.heerde.nl/Inwoners/Contact/Over_deze_website/Coordinated_Vulnerability_Disclosure
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/724500XCC51GXUN2FB15
+  source_name: LEI register record
+  comment: The Dutch municipality takes reports at CVD@i-dienst.nl.
+
+- name: Huisartsenspoedpost De Limes
+  url: https://huisartsenspoedpostdelimes.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://huisartsenspoedpostdelimes.nl/coordinated-vulnerability-disclosure/
+  rewards: [hall-of-fame]
+  source: https://huisartsenspoedpostdelimes.nl/gebruiksvoorwaarden/
+  source_name: Legal page
+  comment: The Dutch after-hours doctors service explains on its page how to report a vulnerability.
+
+- name: Gemeente Helmond
+  url: https://www.helmond.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.helmond.nl/kwetsbaarheid-melden
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/7245007LMAO3Z2MQ7010
+  source_name: LEI register record
+  comment: The Dutch municipality explains on its page how to report a vulnerability.
+
+- name: Gemeente Hoogeveen
+  url: https://www.hoogeveen.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.hoogeveen.nl/meld-een-beveiligingslek-cvd/
+  rewards: [hall-of-fame]
+  source: https://www.hoogeveen.nl/contact/
+  source_name: Legal page
+  comment: The Dutch municipality explains on its page how to report a vulnerability.
+
+- name: Joulz
+  url: https://joulz.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://joulz.nl/nl/responsible-disclosure
+  rewards: [hall-of-fame]
+  source: https://joulz.nl/nl/contact
+  source_name: Contact page
+  comment: The Dutch energy infrastructure company explains on its page how to report a vulnerability.
+
+- name: Justis
+  url: https://www.justis.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.justis.nl/kwetsbaarheid-melden
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/724500NVIEUC96FIID19
+  source_name: LEI register record
+  comment: The Dutch government screening authority explains on its page how to report a vulnerability.
+
+- name: Health-RI
+  url: https://www.health-ri.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.health-ri.nl/en/coordinated-vulnerability-disclosure
+  rewards: [hall-of-fame]
+  source: https://www.health-ri.nl/en/terms-and-conditions
+  source_name: Legal page
+  comment: The Dutch health data foundation explains on its page how to report a vulnerability.
+
+- name: KB nationale bibliotheek
+  url: https://www.kb.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.kb.nl/over-deze-site/responsible-disclosure
+  rewards: []
+  comment: The national library of the Netherlands explains on its page how to report a vulnerability.
+
+- name: Klaverblad Verzekeringen
+  url: https://www.klaverblad.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.klaverblad.nl/veiligheid
+  rewards: [hall-of-fame]
+  source: https://www.klaverblad.nl/privacy
+  source_name: Legal page
+  comment: The Dutch insurer takes reports at responsibledisclosure@klaverblad.nl.
+
+- name: KNMG
+  url: https://www.knmg.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.knmg.nl/responsible-disclosure-1
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/7245005KECCEUCTM5X91
+  source_name: LEI register record
+  comment: The Dutch federation of doctors explains on its page how to report a vulnerability.
+
+- name: Lalaaji
+  url: https://www.lalaaji.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.lalaaji.com/responsible-disclosure
+  rewards: []
+  source: https://www.lalaaji.com/terms-of-services
+  source_name: Legal page
+  comment: The Dutch textile marketplace takes reports at security@lalaaji.com. It may offer recognition or a reward.
+
+- name: Kenter Jeugdhulp
+  url: https://kenterjeugdhulp.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://kenterjeugdhulp.nl/responsible-disclosure/
+  rewards: []
+  source: https://kenterjeugdhulp.nl/privacy/
+  source_name: Legal page
+  comment: The Dutch youth care provider explains on its page how to report a vulnerability. It offers a reward for a first report.
+
+- name: Librijn
+  url: https://www.librijn.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://librijn.nl/contact/responsible-disclosure
+  rewards: []
+  comment: The Dutch school foundation explains on its page how to report a vulnerability.
+
+- name: Itho Daalderop
+  url: https://www.ithodaalderop.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.ithodaalderop.nl/responsible-disclosure
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/7245007JEV3BLGX2F715
+  source_name: LEI register record
+  comment: The Dutch ventilation and heating company explains on its page how to report a vulnerability.
+
+- name: Hoogheemraadschap van Delfland
+  url: https://www.hhdelfland.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.hhdelfland.nl/kwetsbaarheid-melden/
+  rewards: []
+  comment: The Dutch water authority explains on its page how to report a vulnerability.
+
+- name: Malmberg
+  url: https://malmberg.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://malmberg.nl/responsible-disclosure-statement
+  rewards: []
+  source: https://malmberg.nl/voorwaarden
+  source_name: Legal page
+  comment: The Dutch educational publisher takes reports at cert@sanoma.com.
+
+- name: Meerkring
+  url: https://www.meerkring.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.meerkring.nl/Meerkring/Privacy/Responsible-Disclosure
+  rewards: [hall-of-fame]
+  source: https://www.meerkring.nl/Contact
+  source_name: Contact page
+  comment: The Dutch school foundation explains on its page how to report a vulnerability.
+
+- name: Gemeente Midden-Delfland
+  url: https://www.middendelfland.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.middendelfland.nl/zwakke-plek-ict-systeem-melden
+  rewards: [hall-of-fame]
+  source: https://www.middendelfland.nl/contactgegevens-gemeente
+  source_name: Legal page
+  comment: The Dutch municipality takes reports at CVD@middendelfland.nl.
+
+- name: Movisie
+  url: https://www.movisie.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.movisie.nl/kwetsbaarheid-melden
+  rewards: []
+  source: https://www.movisie.nl/colofon
+  source_name: Legal page
+  comment: The Dutch institute for social issues explains on its page how to report a vulnerability.
+
+- name: Mijn IBP
+  url: https://www.mijn-ibp.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.mijn-ibp.nl/kwetsbaarheden-melden/
+  rewards: []
+  source: https://www.mijn-ibp.nl/contact/?onderwerp=voorwaarden
+  source_name: Legal page
+  comment: The Dutch compliance software company explains on its page how to report a vulnerability.
+
+- name: myTomorrows
+  url: https://mytomorrows.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://mytomorrows.com/security-vulnerability-reporting/
+  rewards: []
+  source: https://mytomorrows.com/terms-of-use/
+  source_name: Legal page
+  comment: The Dutch platform for treatments in development takes reports at security@mytomorrows.com.
+
+- name: Informatiepunt Leefomgeving
+  url: https://iplo.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://iplo.nl/kwetsbaarheid-melden/
+  rewards: []
+  comment: The Dutch government information point on environmental law explains on its page how to report a vulnerability.
+
+- name: Nationaal Archief
+  url: https://nationaalarchief.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://nationaalarchief.nl/kwetsbaarheid-melden
+  rewards: []
+  source: https://nationaalarchief.nl/algemene-voorwaarden
+  source_name: Legal page
+  comment: The Dutch national archive explains on its page how to report a vulnerability.
+
+- name: Nij Smellinghe
+  url: https://www.nijsmellinghe.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.nijsmellinghe.nl/responsible-disclosure-en-privacy
+  rewards: []
+  comment: The Dutch hospital explains on its page how to report a vulnerability.
+
+- name: Nevobo
+  url: https://www.nevobo.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.nevobo.nl/security/
+  rewards: [hall-of-fame]
+  comment: The Dutch volleyball association takes reports at security@nevobo.nl.
+
+- name: Ommelander Ziekenhuis
+  url: https://www.ommelanderziekenhuis.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.ommelanderziekenhuis.nl/responsible-disclosure
+  rewards: []
+  comment: The Dutch hospital takes reports through Z-CERT, the security team for Dutch healthcare. It may give a gift.
+
+- name: Netherlands Space Agency
+  url: https://www.nlsa.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.nlsa.nl/kwetsbaarheid-melden/
+  rewards: []
+  comment: The Dutch space agency explains on its page how to report a vulnerability.
+
+- name: Gemeente Oldebroek
+  url: https://www.oldebroek.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.oldebroek.nl/Bestuur_en_organisatie/Privacy_en_beveiliging/Coordinated_Vulnerability_Disclosure_beleid
+  rewards: []
+  comment: The Dutch municipality takes reports at CVD@i-dienst.nl.
+
+- name: ONE Conference
+  url: https://one-conference.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://one-conference.nl/responsible-disclosure/
+  rewards: []
+  source: https://one-conference.nl/privacy-policy/
+  source_name: Legal page
+  comment: The Dutch cybersecurity conference explains on its page how to report a vulnerability.
+
+- name: Noordwest Ziekenhuisgroep
+  url: https://www.nwz.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.nwz.nl/responsible-disclosure
+  rewards: [hall-of-fame]
+  comment: The Dutch hospital group explains on its page how to report a vulnerability.
+
+- name: Ontwerpwerk
+  url: https://www.ontwerpwerk.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.ontwerpwerk.nl/responsible-disclosure
+  rewards: [hall-of-fame]
+  source: https://www.ontwerpwerk.nl/over-ons
+  source_name: Contact page
+  comment: The Dutch digital agency explains on its page how to report a vulnerability.
+
+- name: Gemeente Olst-Wijhe
+  url: https://www.olst-wijhe.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.olst-wijhe.nl/responsibledisclosure
+  rewards: [hall-of-fame]
+  comment: The Dutch municipality takes reports at ciso@dowr.nl.
+
+- name: Qblox
+  url: https://qblox.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://qblox.com/company/product-security
+  rewards: []
+  source: https://qblox.com/contact
+  source_name: Legal page
+  comment: The Dutch maker of quantum control hardware takes reports at security@qblox.com.
+
+- name: PFZW
+  url: https://www.pfzw.nl
+  platform: zerocopter
+  visibility: public
+  type: rdp
+  program_url: https://www.pfzw.nl/over-pfzw/responsible-disclosure.html
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/2138008QO7GT9FDSKS19
+  source_name: LEI register record
+  comment: The Dutch pension fund for health and welfare takes reports through a form run by Zerocopter.
+
+- name: Pro Persona
+  url: https://propersona.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://propersona.nl/coordinated-vulnerability-disclosure/
+  rewards: [hall-of-fame]
+  source: https://propersona.nl/over-pro-persona/bedrijfsinformatie/leveringsvoorwaarden/
+  source_name: Legal page
+  comment: The Dutch mental health provider explains on its page how to report a vulnerability.
+
+- name: Provincie Utrecht
+  url: https://www.provincie-utrecht.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.provincie-utrecht.nl/responsible-disclosure
+  rewards: [hall-of-fame]
+  source: https://www.provincie-utrecht.nl/privacy
+  source_name: Legal page
+  comment: The Dutch province takes reports at cvd@provincie-utrecht.nl.
+
+- name: PIANOo
+  url: https://www.pianoo.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.pianoo.nl/nl/kwetsbaarheid-op-website
+  rewards: []
+  comment: The Dutch government center for public procurement explains on its page how to report a vulnerability.
+
+- name: Parcival College
+  url: https://www.parcivalcollege.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.parcivalcollege.nl/responsible-disclosure
+  rewards: []
+  comment: The Dutch secondary school explains on its page how to report a vulnerability.
+
+- name: Rijnmond
+  url: https://www.rijnmond.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.rijnmond.nl/coordinated-vulnerability-disclosure
+  rewards: [hall-of-fame]
+  source: https://www.rijnmond.nl/actievoorwaarden
+  source_name: Legal page
+  comment: The Dutch regional broadcaster takes reports at rcsirt@rijnmond.nl.
+
+- name: RvIG
+  url: https://rvig.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://rvig.nl/kwetsbaarheid-melden
+  rewards: []
+  comment: The Dutch agency for identity data explains on its page how to report a vulnerability.
+
+- name: Rijksvaccinatieprogramma
+  url: https://rijksvaccinatieprogramma.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://rijksvaccinatieprogramma.nl/responsible-disclosure
+  rewards: []
+  comment: The Dutch national vaccination program explains on its page how to report a vulnerability.
+
+- name: Royal FloraHolland
+  url: https://www.royalfloraholland.com
+  platform: zerocopter
+  visibility: public
+  type: vdp
+  program_url: https://www.royalfloraholland.com/coordinated-vulnerability-disclosure
+  rewards: []
+  security_txt: https://www.royalfloraholland.com/.well-known/security.txt
+  source: https://www.royalfloraholland.com/privacyverklaring
+  source_name: Legal page
+  comment: The Dutch flower auction takes reports through a form run by Zerocopter.
+
+- name: Raben Group
+  url: https://www.raben-group.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://www.raben-group.com/responsible-disclosure
+  rewards: [money]
+  source: https://api.gleif.org/api/v1/lei-records/259400J49YF4V7ELER71
+  source_name: LEI register record
+  comment: The logistics group registered in the Netherlands takes reports at security@raben-group.com.
+
+- name: RTV Noord
+  url: https://www.rtvnoord.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.rtvnoord.nl/responsible-disclosure
+  rewards: [hall-of-fame]
+  source: https://www.rtvnoord.nl/contact
+  source_name: Contact page
+  comment: The Dutch regional broadcaster explains on its page how to report a vulnerability.
+
+- name: Qwoater
+  url: https://www.qwoater.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.qwoater.nl/responsible-disclosure-policy/
+  rewards: []
+  source: https://www.qwoater.nl
+  source_name: Contact page
+  comment: The Dutch software company explains on its page how to report a vulnerability. It offers a reward for a first report.
+
+- name: Prime Vision
+  url: https://primevision.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://primevision.com/wp-content/uploads/2026/11/ISMS-Vulnerability-Disclosure-Policy.pdf
+  rewards: []
+  source: https://primevision.com/general-terms-and-conditions/
+  source_name: Legal page
+  comment: The Dutch parcel sorting technology company takes reports at securityofficer@primevision.com.
+
+- name: Schouwburg Ogterop
+  url: https://www.schouwburgogterop.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.schouwburgogterop.nl/je-bezoek/coordinated-vulnerability-disclosure
+  rewards: [hall-of-fame]
+  source: https://www.schouwburgogterop.nl/contact
+  source_name: Contact page
+  comment: The Dutch theater explains on its page how to report a vulnerability.
+
+- name: Sanquin
+  url: https://www.sanquin.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.sanquin.nl/coordinated-vulnerability-disclosure
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/724500F27GX8KUKMEQ98
+  source_name: LEI register record
+  comment: The Dutch blood bank explains on its page how to report a vulnerability.
+
+- name: "'s Heeren Loo"
+  url: https://www.sheerenloo.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.sheerenloo.nl/over-de-website/coordinated-vulnerability-disclosure
+  rewards: [hall-of-fame]
+  source: https://api.gleif.org/api/v1/lei-records/724500BOSU3WJHWKV518
+  source_name: LEI register record
+  comment: The Dutch disability care provider explains on its page how to report a vulnerability.
+
+- name: Gemeente Son en Breugel
+  url: https://www.sonenbreugel.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.sonenbreugel.nl/responsible-disclosure
+  rewards: [hall-of-fame]
+  comment: The Dutch municipality takes reports at web_incident@sonenbreugel.nl.
+
+- name: Gemeente Smallingerland
+  url: https://smallingerland.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://smallingerland.nl/Over_de_site/Responsible_Disclosure
+  rewards: []
+  comment: The Dutch municipality takes reports at incidenten@smallingerland.nl.
+
+- name: SJG Weert
+  url: https://sjgweert.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://sjgweert.nl/responsible-disclosure
+  rewards: [hall-of-fame]
+  comment: The Dutch secondary school takes reports at CERT@sjgweert.nl.
+
+- name: UMCG
+  url: https://umcgresearch.org
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://umcgresearch.org/w/coordinated-vulnerability-disclosure
+  rewards: []
+  comment: The Dutch university hospital in Groningen explains on its page how to report a vulnerability.
+
+- name: Versuni
+  url: https://www.versuni.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.versuni.com/security/
+  rewards: [hall-of-fame]
+  source: https://www.versuni.com/legal/
+  source_name: Legal page
+  comment: The Dutch maker of Philips home appliances takes reports at cybersecurity@versuni.com.
+
+- name: Waterschap Vechtstromen
+  url: https://www.vechtstromen.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.vechtstromen.nl/vaste-onderdelen/coordinated-vulnerability-disclosure/
+  rewards: []
+  comment: The Dutch water authority explains on its page how to report a vulnerability.
+
+- name: Treant
+  url: https://www.treant.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.treant.nl/responsible-disclosure
+  rewards: []
+  comment: The Dutch hospital group explains on its page how to report a vulnerability.
+
+- name: Waterschap Rivierenland
+  url: https://www.waterschaprivierenland.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.waterschaprivierenland.nl/coordinated-vulnerability-disclosure
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/98450005139960D55M02
+  source_name: LEI register record
+  comment: The Dutch water authority explains on its page how to report a vulnerability.
+
+- name: Webfleet
+  url: https://www.webfleet.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.webfleet.com/en_us/webfleet/legal/vulnurability-management/
+  rewards: []
+  comment: The Dutch fleet management company explains on its page how to report a vulnerability.
+
+- name: Zolder
+  url: https://zolder.io
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://zolder.io/responsible-disclosure/
+  rewards: []
+  source: https://zolder.io/voorwaarden/
+  source_name: Legal page
+  comment: The Dutch offensive security company explains on its page how to report a vulnerability. It offers a reward for a first report.
+
+- name: Scholengroep Wijzer
+  url: https://wijzerscholen.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://wijzerscholen.nl/responsible-disclosure/
+  rewards: []
+  source: https://wijzerscholen.nl/contact/
+  source_name: Contact page
+  comment: The Dutch school foundation explains on its page how to report a vulnerability.
+
+- name: Walibi Holland
+  url: https://www.walibi.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.walibi.nl/nl/vdp
+  rewards: []
+  source: https://www.walibi.nl/nl/contact
+  source_name: Contact page
+  comment: The Dutch theme park explains on its page how to report a vulnerability.
+
+- name: Zorg voor innoveren
+  url: https://zorgvoorinnoveren.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.zorgvoorinnoveren.nl/kwetsbaarheid-melden/
+  rewards: []
+  comment: The Dutch government website on health innovation explains on its page how to report a vulnerability.
+
+- name: Gemeente Zuidplas
+  url: https://www.zuidplas.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.zuidplas.nl/kwetsbaarheid-informatiebeveiliging-melden
+  rewards: [hall-of-fame]
+  comment: The Dutch municipality explains on its page how to report a vulnerability.
+
+- name: Waarstaatjegemeente.nl
+  url: https://www.waarstaatjegemeente.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.waarstaatjegemeente.nl/content/kwetsbaarheid-melden
+  rewards: [hall-of-fame]
+  comment: The Dutch statistics website of the association of municipalities explains on its page how to report a vulnerability.
+
+- name: Waterlands Archief
+  url: https://waterlandsarchief.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://waterlandsarchief.nl/kwetsbaarheid-melden
+  rewards: []
+  comment: The Dutch regional archive explains on its page how to report a vulnerability.
+
+- name: ODIN Groep
+  url: https://odin-groep.nl
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://odin-groep.nl/responsible-disclosure
+  rewards: []
+  security_txt: https://odin-groep.nl/.well-known/security.txt
+  source: https://odin-groep.nl/contact
+  source_name: Contact page
+  comment: The Dutch IT group takes reports at responsible-disclosure@odin-groep.nl.
+
+- name: NC-Websites
+  url: https://www.nc-websites.nl
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.nc-websites.nl/.well-known/security.txt
+  source: https://www.nc-websites.nl/contact/
+  source_name: Contact page
+  comment: The Dutch web agency gives security@nc-websites.nl for security reports.
+
+- name: Your-webhost
+  url: https://www.your-webhost.nl
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.your-webhost.nl/beveiligingslek-melden.html
+  rewards: []
+  source: https://www.your-webhost.nl/
+  source_name: Contact page
+  comment: The Dutch hosting company explains on its page how to report a vulnerability.

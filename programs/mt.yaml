@@ -190,3 +190,14 @@
   source: https://intellias.com/impressum/
   source_name: Intellias imprint
   comment: The contact file gives soc@intellias.com and expires on 2027-01-31. The imprint names a company in Sliema, Malta, for the software group with Ukrainian roots.
+
+- name: MrQ
+  url: https://mrq.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://mrq.com/.well-known/security.txt
+  source: https://mrq.com/privacy-policy
+  source_name: Legal page
+  comment: The online casino and bingo site run from Malta gives security@mrq.com for security reports.

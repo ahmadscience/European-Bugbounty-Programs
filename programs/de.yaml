@@ -12059,3 +12059,3479 @@
   source: https://vdp.mediamarktsaturn.com/p/Startpage
   source_name: Operator page
   comment: Disclosure portal that runs next to the bug bounty.
+
+- name: Cambrion
+  url: https://www.cambrion.ai
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.cambrion.ai/.well-known/security.txt
+  source: https://www.cambrion.ai/imprint
+  source_name: Legal page
+  comment: The German document processing company gives security@cambrion.ai for security reports.
+
+- name: heger.IT
+  url: https://www.heger.it
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.heger.it/.well-known/security.txt
+  source: https://www.heger.it/impressum
+  source_name: Legal page
+  comment: The German IT provider for medical practices gives security-incidents@heger.it for security reports.
+
+- name: MBRAUN
+  url: https://www.mbraun.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.mbraun.com/.well-known/security.txt
+  source: https://www.mbraun.com/en/imprint.html
+  source_name: Legal page
+  comment: The German maker of glove boxes gives productcert@mbraun.de for security reports.
+
+- name: e-netz Südhessen
+  url: https://www.e-netz-suedhessen.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.e-netz-suedhessen.de/security.txt
+  source: https://www.e-netz-suedhessen.de/impressum
+  source_name: Legal page
+  comment: The German grid operator in Darmstadt gives security@e-netz-suedhessen.de for security reports.
+
+- name: Stercom Power Solutions
+  url: https://www.stercom.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.stercom.de/en/security.html
+  rewards: []
+  security_txt: https://stercom.de/.well-known/security.txt
+  source: https://www.stercom.de/en/impressum.html
+  source_name: Legal page
+  comment: The German maker of power electronics takes reports at security@stercom.de.
+
+- name: KaitoSec
+  url: https://kaitosec.app
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://kaitosec.app/en/security
+  rewards: []
+  security_txt: https://kaitosec.app/.well-known/security.txt
+  source: https://kaitosec.app/en/imprint
+  source_name: Legal page
+  comment: The German compliance software company takes reports at contact@kaitosec.app.
+
+- name: Elementar Analysensysteme
+  url: https://www.elementar.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.elementar.com/en/cvd-policy
+  rewards: [hall-of-fame]
+  security_txt: https://elementar.de/.well-known/security.txt
+  source: https://www.elementar.com/de/impressum
+  source_name: Legal page
+  comment: The German maker of elemental analyzers takes reports at cyber.security@elementar.com.
+
+- name: Edelmann
+  url: https://www.edelmann-group.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.edelmann-group.com/.well-known/security.txt
+  source: https://www.edelmann-group.com/en/more/contact/
+  source_name: Legal page
+  comment: The German packaging company gives vulnerability@edelmann-group.com for security reports.
+
+- name: Mahr
+  url: https://www.mahr.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.mahr.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/3912003L2WSF8J6LTL41
+  source_name: LEI register record
+  comment: The German maker of measuring instruments gives productsecurity@mahr.com for security reports.
+
+- name: kiolo
+  url: https://kiolo.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://kiolo.com/en/legal/vulnerability-disclosure/
+  rewards: [hall-of-fame]
+  security_txt: https://kiolo.com/.well-known/security.txt
+  source: https://kiolo.com/en/legal/imprint/
+  source_name: Legal page
+  comment: The German maker of an AI voice recorder takes reports at security@kiolo.com.
+
+- name: ProMinent
+  url: https://www.prominent.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.prominent.com/.well-known/security.txt
+  source: https://www.prominent.com/en/Footer/Imprint/Imprint.html
+  source_name: Legal page
+  comment: The German maker of metering pumps gives it-security@prominent.com for security reports.
+
+- name: ZEISS
+  url: https://www.zeiss.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.zeiss.com/vulnerability-disclosure-policy
+  rewards: []
+  security_txt: https://www.zeiss.com/.well-known/security.txt
+  source: https://www.zeiss.com/corporate/en/legal-information/publisher.html
+  source_name: Legal page
+  comment: The German optics company takes reports at PSIRT@zeiss.com.
+
+- name: Steady
+  url: https://www.steady.page
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://steady.page/.well-known/security.txt
+  comment: The German membership platform for publishers gives security@steadyhq.com for security reports.
+
+- name: upjers
+  url: https://en.upjers.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://de.upjers.com/.well-known/security.txt
+  source: https://en.upjers.com/imprint
+  source_name: Legal page
+  comment: The German browser games company names a security contact page in its contact file.
+
+- name: Mutares
+  url: https://mutares.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://mutares.com/.well-known/security.txt
+  source: https://mutares.com/impressum/
+  source_name: Legal page
+  comment: The German investment holding gives it+websecurity@mutares.com for security reports.
+
+- name: WIESHEU
+  url: https://www.wiesheu.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.wiesheu.de/.well-known/security.txt
+  source: https://www.wiesheu.de/impressum
+  source_name: Legal page
+  comment: The German maker of baking ovens gives security@wiesheu-group.com for security reports.
+
+- name: Cleverbridge
+  url: https://grow.cleverbridge.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://cleverbridge.com/.well-known/security.txt
+  source: https://grow.cleverbridge.com/legal-info
+  source_name: Legal page
+  comment: The German e-commerce service company gives security@cleverbridge.com for security reports.
+
+- name: DRÄXLMAIER Group
+  url: https://www.draexlmaier.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.draexlmaier.com/fileadmin/Corporate/Home/01_Company/2024_Kontakt_Cybersecurity_EN.pdf
+  rewards: []
+  security_txt: https://www.draexlmaier.com/.well-known/security.txt
+  source: https://www.draexlmaier.com/de/impressum
+  source_name: Legal page
+  comment: The German car parts supplier takes reports at cert@draexlmaier.com.
+
+- name: aiomatic
+  url: https://www.ai-omatic.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.ai-omatic.com/security
+  rewards: []
+  security_txt: https://cdn.prod.website-files.com/66e04fa6fdde4550e8f65970/6a44be65640214868b6de0ae_security.txt
+  source: https://www.ai-omatic.com/impressum
+  source_name: Legal page
+  comment: The German predictive maintenance company takes reports at security@ai-omatic.com.
+
+- name: ATRON
+  url: https://www.atron.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.atron.com/security
+  rewards: []
+  security_txt: https://www.atron.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900O5VBNLDMGRX472
+  source_name: LEI register record
+  comment: The German ticketing systems company takes reports at psirt@atron.com.
+
+- name: LPKF
+  url: https://www.lpkf.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.lpkf.com/.well-known/security.txt
+  source: https://www.lpkf.com/en/legal-notices
+  source_name: Legal page
+  comment: The German maker of laser systems gives psirt@lpkf.com for security reports.
+
+- name: hepster
+  url: https://hepster.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://hepster.com/.well-known/security.txt
+  source: https://hepster.com/de-de/impressum
+  source_name: Legal page
+  comment: The German insurance broker run by MOINsure gives sec@hepster.com for security reports.
+
+- name: Stadtwerke Deggendorf
+  url: https://stadtwerke-deggendorf.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://stadtwerke-deggendorf.de/sicherheitsl%C3%BCcken-melden
+  rewards: []
+  security_txt: https://stadtwerke-deggendorf.de/.well-known/security.txt
+  source: https://stadtwerke-deggendorf.de/impressum
+  source_name: Legal page
+  comment: The German municipal utility takes reports at isb@stadtwerke-deggendorf.de.
+
+- name: WSW Netz
+  url: https://www.wsw-netz.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.wsw-netz.de/.well-known/security.txt
+  source: https://www.wsw-netz.de/impressum/
+  source_name: Legal page
+  comment: The German grid operator in Wuppertal gives it-sicherheit-netz@wsw-netz.de for security reports.
+
+- name: KRÜSS
+  url: https://www.kruss-scientific.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.kruss-scientific.com/en/security
+  rewards: []
+  security_txt: https://www.kruss-scientific.com/.well-known/security.txt
+  source: https://www.kruss-scientific.com/en/imprint
+  source_name: Legal page
+  comment: The German maker of surface analysis instruments takes reports at security@kruss.de.
+
+- name: Piller
+  url: https://www.piller.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.piller.com/contact/product-security-vulnerability-management/
+  rewards: [hall-of-fame]
+  security_txt: https://www.piller.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900D6RTHJBE80MV10
+  source_name: LEI register record
+  comment: The German maker of power supply systems takes reports at psirt@piller.com.
+
+- name: SAR Group
+  url: https://sar.biz
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://sar.biz/.well-known/security.txt
+  source: https://sar.biz/impressum/
+  source_name: Legal page
+  comment: The German automation company gives cybersecurity@sar.biz for security reports.
+
+- name: aiomics
+  url: https://www.aiomics.io
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.aiomics.io/en/security/vulnerability-disclosure
+  rewards: [hall-of-fame]
+  security_txt: https://www.aiomics.io/.well-known/security.txt
+  source: https://www.aiomics.io/en/legal-notice
+  source_name: Legal page
+  comment: The German hospital software company takes reports at security@aiomics.io.
+
+- name: VAHLE
+  url: https://www.vahle.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.vahle.com/en/cert/vulnerability-disclosure-policy
+  rewards: []
+  security_txt: https://www.vahle.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900HOQHB0GSAZJD64
+  source_name: LEI register record
+  comment: The German maker of power rail systems takes reports at cert@vahle.com.
+
+- name: RSG Group
+  url: https://rsggroup.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://rsggroup.com/.well-known/security.txt
+  source: https://rsggroup.com/en/legal-notice/
+  source_name: Legal page
+  comment: The German fitness group gives it-security@rsggroup.com for security reports.
+
+- name: Voith
+  url: https://www.voith.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.voith.com/corp-en/footer/coordinated-disclosure.html
+  rewards: []
+  security_txt: https://www.voith.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900PV735A8ZS3ZG31
+  source_name: LEI register record
+  comment: The German engineering company takes reports at security@voith.com.
+
+- name: ESSERT
+  url: https://essert.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://csaf.essert.com/.well-known/security.txt
+  source: https://essert.com/imprint
+  source_name: Legal page
+  comment: The German maker of pharma robots gives security@essert.com for security reports.
+
+- name: TUXEDO Computers
+  url: https://www.tuxedocomputers.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.tuxedocomputers.com/.well-known/security.txt
+  source: https://www.tuxedocomputers.com/en/Imprint.tuxedo
+  source_name: Legal page
+  comment: The German maker of Linux computers gives security@tuxedocomputers.com for security reports.
+
+- name: citiworks
+  url: https://www.citiworks.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.citiworks.de/security.txt
+  source: https://www.citiworks.de/impressum/
+  source_name: Legal page
+  comment: The German energy trading company gives security@citiworks.de for security reports.
+
+- name: nemox
+  url: https://nemox.ai
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://nemox.ai/.well-known/security.txt
+  source: https://nemox.ai/imprint
+  source_name: Legal page
+  comment: The German logistics software company gives security@nemox.ai for security reports.
+
+- name: demi Technologies
+  url: https://godemi.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://godemi.com/en-us/trust
+  rewards: []
+  security_txt: https://godemi.com/.well-known/security.txt
+  source: https://godemi.com/en/imprint
+  source_name: Legal page
+  comment: The German software company takes reports at security@godemi.com.
+
+- name: HAWE Hydraulik
+  url: https://www.hawe.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.hawe.com/psirt/
+  rewards: []
+  security_txt: https://www.hawe.com/.well-known/security.txt
+  source: https://www.hawe.com/imprint/
+  source_name: Legal page
+  comment: The German maker of hydraulics takes reports at cert@hawe.com.
+
+- name: Focke & Co.
+  url: https://www.focke.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.focke.com/.well-known/security.txt
+  source: https://www.focke.com/imprint/
+  source_name: Legal page
+  comment: The German maker of packaging machines gives psirt@focke.de for security reports.
+
+- name: GEA
+  url: https://www.gea.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.gea.com/de/company/about-us/information-security/products/responsible-disclosure-of-security-issues
+  rewards: [hall-of-fame]
+  security_txt: https://www.gea.com/.well-known/security.txt
+  source: https://www.gea.com/de/legal/imprint-and-website-terms-of-use/
+  source_name: Legal page
+  comment: The German maker of food processing machines takes reports at security@gea.com.
+
+- name: Alte Oldenburger Krankenversicherung
+  url: https://alte-oldenburger.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://alte-oldenburger.de/.well-known/security.txt
+  source: https://alte-oldenburger.de/impressum
+  source_name: Legal page
+  comment: The German private health insurer gives informationssicherheit@alte-oldenburger.de for security reports.
+
+- name: MANN+HUMMEL
+  url: https://www.mann-hummel.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://mann-hummel.com/.well-known/security.txt
+  source: https://www.mann-hummel.com/en/imprint.html
+  source_name: Legal page
+  comment: The German maker of filters gives security@mann-hummel.com for security reports.
+
+- name: Glasfaser Nordwest
+  url: https://glasfaser-nordwest.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://glasfaser-nordwest.de/.well-known/security.txt
+  source: https://glasfaser-nordwest.de/impressum/
+  source_name: Legal page
+  comment: The German fiber network company gives soc@glasfaser-nordwest.de for security reports.
+
+- name: KHD Humboldt Wedag
+  url: https://www.khd.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.khd.com/.well-known/security.txt
+  source: https://www.khd.com/imprint/
+  source_name: Legal page
+  comment: The German cement plant builder gives cybersecurity@khd.com for security reports.
+
+- name: Bertrandt
+  url: https://www.bertrandt.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.bertrandt.com/.well-known/security.txt
+  source: https://www.bertrandt.com/impressum
+  source_name: Legal page
+  comment: The German car engineering company gives it-security@bertrandt.com for security reports.
+
+- name: Akademischer Verein Hütte
+  url: https://av-huette.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://av-huette.de/security.txt
+  source: https://av-huette.de/impressum/
+  source_name: Legal page
+  comment: The German student engineering association gives security@av-huette.de for security reports.
+
+- name: SURAGUS
+  url: https://suragus.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://suragus.com/.well-known/security.txt
+  source: https://suragus.com/imprint-and-privacy/
+  source_name: Legal page
+  comment: The German maker of measuring systems gives security@suragus.com for security reports.
+
+- name: IAV
+  url: https://www.iav.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.iav.com/.well-known/security.txt
+  source: https://www.iav.com/imprint/
+  source_name: Legal page
+  comment: The German car engineering company gives soc@iav.de for security reports.
+
+- name: Camsol Services
+  url: https://camsol.io
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://camsol.io/.well-known/security.txt
+  source: https://camsol.io/impressum/
+  source_name: Legal page
+  comment: The German software company gives security@camsol.io for security reports.
+
+- name: Welotec
+  url: https://welotec.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://welotec.com/en-us/pages/coordinated-vulnerability-disclosure-policy
+  rewards: []
+  security_txt: https://cdn.shopify.com/s/files/1/0594/4980/2833/files/security.txt?v=1724862780
+  source: https://api.gleif.org/api/v1/lei-records/529900LMNC6SNTGG5K82
+  source_name: LEI register record
+  comment: The German maker of industrial routers takes reports at psirt@welotec.com. The contact file has expired.
+
+- name: TQ-Group
+  url: https://www.tq-group.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.tq-group.com/.well-known/security.txt
+  source: https://www.tq-group.com/en/imprint/
+  source_name: Legal page
+  comment: The German electronics manufacturer gives informationsecurity@tq-group.com for security reports.
+
+- name: DMG MORI
+  url: https://en.dmgmori.com
+  unit: DMG MORI EMEA
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://en.dmgmori.com/products/digitization/product-security
+  rewards: []
+  security_txt: https://dmgmori.com/.well-known/security.txt
+  source: https://us.dmgmori.com/legal-notice
+  source_name: Legal page
+  comment: The machine tool maker's European holding in Munich takes reports at psirt@dmgmori.com.
+
+- name: BITBW
+  url: https://bitbw.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://bitbw.de/.well-known/security.txt
+  source: https://bitbw.de/impressum/
+  source_name: Legal page
+  comment: The IT agency of the state of Baden-Württemberg gives soc@bitbw.bwl.de for security reports.
+
+- name: Sennheiser
+  url: https://www.sennheiser.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.sennheiser.com/en-de/product-security#Vulnerability%20Handling%20Policy
+  rewards: []
+  security_txt: https://assets.sennheiser.com/.well-known/security.txt
+  source: https://www.sennheiser.com/en-us/imprint
+  source_name: Legal page
+  comment: The German audio equipment maker takes reports at psirt@sennheiser.com.
+
+- name: Waldmann
+  url: https://www.waldmann.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.waldmann.com/cyber-security/report-a-vulnerability.en.html
+  rewards: []
+  security_txt: https://www.waldmann.com/.well-known/security.txt
+  source: https://www.waldmann.com/imprint.68f.en.html
+  source_name: Legal page
+  comment: The German lighting manufacturer takes reports at vulnerabilities@waldmann.com.
+
+- name: DocuWare
+  url: https://start.docuware.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://start.docuware.com/security
+  rewards: []
+  security_txt: https://docuware.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/391200URLHFSNGVQ7O97
+  source_name: LEI register record
+  comment: The German document management company takes reports at psirt@docuware.com.
+
+- name: VEGA
+  url: https://www.vega.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.vega.com/de-de/unternehmen/rechtliche-hinweise/informationen-zur-cyber-security
+  rewards: []
+  security_txt: https://www.vega.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/391200EWAX6Q93OPP713
+  source_name: LEI register record
+  comment: The German maker of level sensors takes reports at psirt@vega.com.
+
+- name: Telesherpa
+  url: https://www.telesherpa.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.telesherpa.com/de/sicherheit
+  rewards: [hall-of-fame]
+  security_txt: https://www.telesherpa.com/.well-known/security.txt
+  source: https://www.telesherpa.com/de/impressum
+  source_name: Legal page
+  comment: The German software company in Bonn takes reports at service@telesherpa.com.
+
+- name: DE-CIX
+  url: https://www.de-cix.net
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.de-cix.net/.well-known/security.txt
+  source: https://www.de-cix.net/en/imprint
+  source_name: Legal page
+  comment: The German internet exchange operator gives security@de-cix.net for security reports.
+
+- name: Stadtwerke Emden
+  url: https://stadtwerke-emden.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://stadtwerke-emden.de/.well-known/security.txt
+  source: https://stadtwerke-emden.de/impressum
+  source_name: Legal page
+  comment: The German municipal utility gives informationssicherheit@stadtwerke-emden.de for security reports.
+
+- name: USU
+  url: https://www.usu.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.usu.com/.well-known/security.txt
+  source: https://www.usu.com/en/legal-notice
+  source_name: Legal page
+  comment: The German IT management software company gives security@usu.com for security reports.
+
+- name: SCHUNK SE
+  url: https://schunk.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://schunk.com/.well-known/security.txt
+  source: https://schunk.com/us/en/global/legal-notice
+  source_name: Legal page
+  comment: The German maker of gripping systems gives informationssicherheit@de.schunk.com for security reports.
+
+- name: Schunk Group
+  url: https://www.schunk-group.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.schunk-group.com/de/legal/sicherheitsluecken-melden
+  rewards: []
+  security_txt: https://www.schunk-group.com/.well-known/security.txt
+  comment: The German carbon technology group takes reports at digital-security@schunk-group.com.
+
+- name: Acaluna
+  url: https://acaluna.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://portal.acaluna.com/.well-known/security-policy.txt
+  rewards: []
+  security_txt: https://acaluna.com/.well-known/security.txt
+  source: https://acaluna.com/impressum
+  source_name: Legal page
+  comment: The German training placement company takes reports at info@acaluna.com.
+
+- name: INVERS
+  url: https://invers.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://invers.com/.well-known/security.txt
+  source: https://invers.com/en/legal-notice/
+  source_name: Legal page
+  comment: The German car sharing technology company gives psirt@invers.com for security reports.
+
+- name: Magnet-Schultz
+  url: https://www.magnet-schultz.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.magnet-schultz.com/.well-known/security.txt
+  source: https://www.magnet-schultz.com/service/impressum
+  source_name: Legal page
+  comment: The German maker of electromagnets gives product.security@magnet-schultz.de for security reports.
+
+- name: Free Software Foundation Europe
+  url: https://fsfe.org
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://fsfe.org/.well-known/security.txt
+  source: https://fsfe.org/about/legal/imprint.en.html
+  source_name: Legal page
+  comment: The German association for free software gives security@fsfe.org for security reports.
+
+- name: ModuleWorks
+  url: https://www.moduleworks.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://moduleworks.com/security/cvd-policy
+  rewards: []
+  security_txt: https://www.moduleworks.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900OF1DD30EQHJH50
+  source_name: LEI register record
+  comment: The German maker of CAD components takes reports at security@moduleworks.com.
+
+- name: Breuninger
+  url: https://www.breuninger.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://breuninger.com/.well-known/bugbounty.txt
+  rewards: []
+  security_txt: https://www.breuninger.com/.well-known/security.txt
+  source: https://www.breuninger.com/de/service/imprint/
+  source_name: Legal page
+  comment: The German department store chain takes reports at bugbounty@breuninger.de.
+
+- name: Perinet
+  url: https://www.perinet.io
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.perinet.io/en/security
+  rewards: []
+  security_txt: https://www.perinet.io/.well-known/security.txt
+  source: https://www.perinet.io/en/legal-notice
+  source_name: Legal page
+  comment: The German industrial ethernet company takes reports at security@perinet.io.
+
+- name: BMZ Group
+  url: https://bmz-battery.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.bmz-battery.com/security-policy.html
+  rewards: []
+  security_txt: https://bmz-battery.com/.well-known/security.txt
+  source: https://bmz-battery.com/index.php/en/imprint
+  source_name: Legal page
+  comment: The German battery maker takes reports at web.cra@bmz-battery.com.
+
+- name: Krones
+  url: https://www.krones.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.krones.com/media/downloads/krones-vulnerability-disclosure-policy.pdf
+  rewards: []
+  security_txt: https://krones.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900NY2GSZWWUBW049
+  source_name: LEI register record
+  comment: The German maker of bottling lines takes reports at cyber.security@krones.com.
+
+- name: RENK
+  url: https://www.renk.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.renk.com/.well-known/security.txt
+  source: https://www.renk.com/en/imprint
+  source_name: Legal page
+  comment: The German gearbox maker gives cert@renk.com for security reports.
+
+- name: Bucher Automation
+  url: https://www.bucherautomation.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.bucherautomation.com/kontakt/psirt-security-hinweise/
+  rewards: []
+  security_txt: https://www.bucherautomation.com/.well-known/security.txt
+  source: https://www.bucherautomation.com/impressum/
+  source_name: Legal page
+  comment: The German industrial automation company takes reports at psirt@bucherautomation.com.
+
+- name: Implisense
+  url: https://implisense.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://implisense.com/.well-known/security.txt
+  source: https://implisense.com/en/imprint
+  source_name: Legal page
+  comment: The German company data service gives security@implisense.com for security reports.
+
+- name: Miele
+  url: https://www.miele.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.miele.com/en/cs/legal/cybersecurity-5047
+  rewards: [hall-of-fame]
+  security_txt: https://www.miele.com/.well-known/security.txt
+  source: https://www.miele.com/en/cs/legal/terms-of-use-4703
+  source_name: Legal page
+  comment: The German appliance maker takes reports at psirt@miele.com.
+
+- name: BHS Corrugated
+  url: https://www.bhs-world.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.bhs-world.com/.well-known/security.txt
+  source: https://www.bhs-world.com/impressum
+  source_name: Legal page
+  comment: The German maker of corrugated board machines gives security@bhs-world.com for security reports.
+
+- name: Harro Höfliger
+  url: https://hoefliger.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://hoefliger.com/.well-known/security.txt
+  source: https://hoefliger.com/impressum
+  source_name: Legal page
+  comment: The German packaging machine maker gives psirt@hoefliger.de for security reports.
+
+- name: Kässbohrer Geländefahrzeug
+  url: https://www.kaessbohrerag.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.kaessbohrerag.com/cybersecurity
+  rewards: []
+  security_txt: https://www.kaessbohrerag.com/.well-known/security.txt
+  source: https://www.kaessbohrerag.com/impressum
+  source_name: Legal page
+  comment: The German maker of snow groomers takes reports at cybersecurity@kaessbohrerag.com.
+
+- name: Syneco
+  url: https://www.syneco.net
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://syneco.net/.well-known/security.txt
+  source: https://www.syneco.net/impressum
+  source_name: Legal page
+  comment: The German energy trading company gives cert@syneco.net for security reports.
+
+- name: Instrument Systems
+  url: https://www.instrumentsystems.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.instrumentsystems.com/de/vulnerability-reporting
+  rewards: []
+  security_txt: https://www.instrumentsystems.de/.well-known/security.txt
+  source: https://www.instrumentsystems.com/de/impressum
+  source_name: Legal page
+  comment: The German maker of light measurement systems takes reports at vulnerability@instrumentsystems.com.
+
+- name: Asklepios
+  url: https://www.asklepios.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.asklepios.com/.well-known/security.txt
+  source: https://www.asklepios.com/konzern/impressum
+  source_name: Legal page
+  comment: The German hospital group gives security@asklepios.com for security reports.
+
+- name: Richard Wolf
+  url: https://www.richard-wolf.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.richard-wolf.com/.well-known/Vulnerability_Disclosure_Policy.pdf
+  rewards: []
+  security_txt: https://www.richard-wolf.com/.well-known/security.txt
+  source: https://www.richard-wolf.com/de/impressum
+  source_name: Legal page
+  comment: The German maker of endoscopes takes reports at PSIRT@richard-wolf.com.
+
+- name: Bausch+Ströbel
+  url: https://www.bausch-stroebel.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.bausch-stroebel.com/de/unternehmen/verantwortung/security-advisories-psirt-/
+  rewards: []
+  security_txt: https://www.bausch-stroebel.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900MV9ZC98KUFZH54
+  source_name: LEI register record
+  comment: The German maker of pharma packaging machines takes reports at psirt@bausch-stroebel.com.
+
+- name: Beurer
+  url: https://www.beurer.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.beurer.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/52990053KCXQ6UX03487
+  source_name: LEI register record
+  comment: The German maker of health devices gives vulnerabilities@support.beurer.de for security reports.
+
+- name: Bayescase
+  url: https://www.bayescase.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.bayescase.com/en/security/
+  rewards: [hall-of-fame]
+  security_txt: https://www.bayescase.com/.well-known/security.txt
+  source: https://www.bayescase.com/en/privacy/
+  source_name: Legal page
+  comment: The German software company in Mannheim takes reports at security@bayescase.com.
+
+- name: dataso
+  url: https://dataso.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://dataso.de/.well-known/security.txt
+  source: https://dataso.de/imprint
+  source_name: Legal page
+  comment: The German software company gives security@dataso.de for security reports.
+
+- name: n3tz
+  url: https://n3tz.ai
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://n3tz.ai/.well-known/security.txt
+  source: https://n3tz.ai/impressum/
+  source_name: Legal page
+  comment: The German software company gives security@n3tz.ai for security reports.
+
+- name: IndiScale
+  url: https://www.indiscale.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://indiscale.com/.well-known/security.txt
+  source: https://www.indiscale.com/imprint/
+  source_name: Legal page
+  comment: The German research data software company gives security@indiscale.com for security reports.
+
+- name: Vetter Pharma
+  url: https://www.vetter-pharma.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.vetter-pharma.com/en/contact/vulnerability
+  rewards: []
+  security_txt: https://www.vetter-pharma.com/.well-known/security.txt
+  source: https://www.vetter-pharma.com/en/imprint/
+  source_name: Legal page
+  comment: The German pharma service company explains on its page how to report a vulnerability.
+
+- name: Bayer
+  url: https://www.bayer.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.bayer.com/en/bayer-coordinated-vulnerability-disclosure-statement
+  rewards: [hall-of-fame]
+  security_txt: https://www.bayer.com/.well-known/security.txt
+  source: https://www.bayer.com/en/legal-notices/imprint
+  source_name: Legal page
+  comment: The German pharma and agriculture company takes reports at cvd@bayer.com.
+
+- name: NeuroNation
+  url: https://www.neuronation.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.neuronation.com/.well-known/security.txt
+  comment: The German brain training app company gives security@neuronation.com for security reports.
+
+- name: Magazino
+  url: https://www.magazino.eu
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://magazino.eu/.well-known/security.txt
+  source: https://www.magazino.eu/en/imprint/
+  source_name: Legal page
+  comment: The German warehouse robot company gives infosec@magazino.eu for security reports.
+
+- name: SSI SCHAEFER
+  url: https://www.ssi-schaefer.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.ssi-schaefer.com/.well-known/security.txt
+  source: https://www.ssi-schaefer.com/en-us/privacy
+  source_name: Legal page
+  comment: The German maker of warehouse systems gives security.support@ssi-schaefer.com for security reports.
+
+- name: FRS
+  url: https://www.frs.world
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://frs.world/.well-known/security.txt
+  source: https://www.frs.world/legal-notice
+  source_name: Legal page
+  comment: The German ferry operator gives security@frs-systems.de for security reports.
+
+- name: Rugbloom
+  url: https://rugbloom.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://rugbloom.com/en/policy
+  rewards: []
+  security_txt: https://rugbloom.com/.well-known/security.txt
+  source: https://rugbloom.com/en/about/legal-mentions
+  source_name: Legal page
+  comment: The German carpet retailer takes reports at security@rugbloom.com.
+
+- name: Groz-Beckert
+  url: https://www.groz-beckert.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.groz-beckert.com/de/microsites/it-services/schwachstellenmeldung/index.jsp
+  rewards: []
+  security_txt: https://www.groz-beckert.com/security.txt
+  source: https://www.groz-beckert.com/en/imprint.html
+  source_name: Legal page
+  comment: The German maker of industrial needles takes reports at bugs@groz-beckert.com.
+
+- name: Ververica
+  url: https://www.ververica.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ververica.com/.well-known/security.txt
+  source: https://www.ververica.com/imprint
+  source_name: Legal page
+  comment: The German stream processing company gives it-security@ververica.com for security reports.
+
+- name: WIKA
+  url: https://www.wika.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.wika.com/media/Others/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/9845002AR9495770FE96
+  source_name: LEI register record
+  comment: The German maker of pressure gauges gives PSIRT@wika.com for security reports.
+
+- name: EMAG
+  url: https://www.emag.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.emag.com/.well-known/security.txt
+  source: https://www.emag.com/imprint/
+  source_name: Legal page
+  comment: The German machine tool maker gives product.security@emag.com for security reports.
+
+- name: Ordio
+  url: https://www.ordio.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.ordio.com/.well-known/security.txt
+  source: https://www.ordio.com/impressum
+  source_name: Legal page
+  comment: The German shift planning software company gives security@ordio.com for security reports.
+
+- name: Steuerbot
+  url: https://www.steuerbot.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.steuerbot.com/.well-known/security.txt
+  source: https://www.steuerbot.com/impressum
+  source_name: Legal page
+  comment: The German tax app company gives security@steuerbot.com for security reports.
+
+- name: FAULHABER
+  url: https://www.faulhaber.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.faulhaber.com/en/support/cyber-security/
+  rewards: []
+  security_txt: https://www.faulhaber.com/.well-known/security.txt
+  comment: The German maker of miniature motors takes reports at psirt@faulhaber.com.
+
+- name: Michael Wiesner GmbH
+  url: https://wiesner.eu
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://wiesner.eu/.well-known/security.txt
+  source: https://wiesner.eu/impressum
+  source_name: Legal page
+  comment: The German IT security consultancy gives security@wiesner.eu for security reports.
+
+- name: Hypatos
+  url: https://www.hypatos.ai
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.hypatos.ai/security
+  rewards: []
+  security_txt: https://hypatos.ai/.well-known/security.txt
+  source: https://www.hypatos.ai/imprint
+  source_name: Legal page
+  comment: The German document automation company takes reports at security@hypatos.ai.
+
+- name: BBS Automation
+  url: https://www.bbsautomation.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.bbsautomation.com/en/duerr-group-cybersecurity-incident-management
+  rewards: []
+  security_txt: https://bbsautomation.com/.well-known/security.txt
+  source: https://www.bbsautomation.com/en/imprint
+  source_name: Legal page
+  comment: The German maker of assembly systems takes reports at psirt@bbsautomation.com.
+
+- name: Rutronik
+  url: https://www.rutronik.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.rutronik.com/.well-known/security.txt
+  source: https://www.rutronik.com/legal
+  source_name: Legal page
+  comment: The German electronics distributor gives psirt@rutronik.com for security reports.
+
+- name: Looks
+  url: https://looksgoods.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://looksgoods.de/.well-known/security-policy.txt
+  rewards: [hall-of-fame]
+  security_txt: https://looksgoods.de/.well-known/security.txt
+  source: https://looksgoods.de/impressum/
+  source_name: Legal page
+  comment: The German retail purchasing company takes reports at looks@looksgoods.de.
+
+- name: Windmöller & Hölscher
+  url: https://www.wh.group
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.wuh-group.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900VAUXMKBBDVK763
+  source_name: LEI register record
+  comment: The German packaging machine maker gives csirt@wuh-group.com for security reports.
+
+- name: Maltego
+  url: https://www.maltego.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.maltego.com/responsible-disclosure/
+  rewards: []
+  security_txt: https://www.maltego.com/.well-known/security.txt
+  source: https://www.maltego.com/legal-notice/
+  source_name: Legal page
+  comment: The German investigation software company takes reports at security@maltego.com.
+
+- name: Harz Energie
+  url: https://www.harzenergie.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.harzenergie.de/security
+  rewards: []
+  security_txt: https://www.harzenergie.de/.well-known/security.txt
+  source: https://www.harzenergie.de/impressum
+  source_name: Legal page
+  comment: The German energy supplier takes reports at security@harzenergie-netz.de.
+
+- name: meteocontrol
+  url: https://www.meteocontrol.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.meteocontrol.com/.well-known/security.txt
+  source: https://www.meteocontrol.com/us/imprint
+  source_name: Legal page
+  comment: The German solar monitoring company gives security@meteocontrol.com for security reports.
+
+- name: Putzmeister
+  url: https://www.putzmeister.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.putzmeister.com/.well-known/security.txt
+  source: https://www.putzmeister.com/web/northamerica/imprint
+  source_name: Legal page
+  comment: The German maker of concrete pumps gives security@putzmeister.com for security reports.
+
+- name: KAPP NILES
+  url: https://www.kapp-niles.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.kapp-niles.com/.well-known/security.txt
+  source: https://www.kapp-niles.com/de/impressum
+  source_name: Legal page
+  comment: The German gear grinding machine maker gives psirt@kapp-niles.com for security reports.
+
+- name: Institut Dr. Foerster
+  url: https://www.foerstergroup.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.foerstergroup.com/.well-known/security.txt
+  source: https://www.foerstergroup.com/en/legal/imprint
+  source_name: Legal page
+  comment: The German maker of materials testing devices names a security page in its contact file.
+
+- name: Förderverein Gentoo
+  url: https://gentoo-ev.org
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://gentoo-ev.org/.well-known/security.txt
+  source: https://gentoo-ev.org/kontakt/
+  source_name: Legal page
+  comment: The German association that supports Gentoo Linux gives security@gentoo-ev.org for security reports.
+
+- name: Arvato
+  url: https://arvato.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://arvato.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/5299001L2BKI8L39E720
+  source_name: LEI register record
+  comment: The German logistics company gives security@arvato.com for security reports.
+
+- name: Comet
+  url: https://comet.rocks
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://comet.rocks/security
+  rewards: []
+  security_txt: https://comet.rocks/.well-known/security.txt
+  source: https://comet.rocks/legal-notice
+  source_name: Legal page
+  comment: The German checkout software company takes reports at security@comet.rocks.
+
+- name: Stadtwerke Riesa
+  url: https://www.stw-riesa.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.stw-riesa.de/.well-known/security.txt
+  source: https://www.stw-riesa.de/impressum/
+  source_name: Legal page
+  comment: The German municipal utility gives it-sicherheit@stw-riesa.de for security reports.
+
+- name: "1KOMMA5°"
+  url: https://1komma5.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://1komma5.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/391200CYHC818S3OB752
+  source_name: LEI register record
+  comment: The German heat pump and solar company gives security@1komma5grad.com for security reports.
+
+- name: Private Packagist
+  url: https://packagist.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://packagist.com/about/security
+  rewards: [money, hall-of-fame]
+  security_txt: https://packagist.com/.well-known/security.txt
+  source: https://packagist.com/about/imprint
+  source_name: Legal page
+  comment: The German host of private Composer packages takes reports at security@packagist.com.
+
+- name: SE-Elektronic
+  url: https://www.se-elektronic.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.se-elektronic.com/psirt-cybersecurity/
+  rewards: []
+  security_txt: https://www.se-elektronic.com/.well-known/security.txt
+  comment: The German building automation company takes reports at psirt@se-elektronic.com.
+
+- name: Awin
+  url: https://www.awin.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.awin.com/us/legal/information-security
+  rewards: []
+  security_txt: https://www.awin.com/.well-known/security.txt
+  comment: The German affiliate marketing network takes reports at security-bugs@awin.com.
+
+- name: Ashampoo
+  url: https://www.ashampoo.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.ashampoo.com/en-us/security
+  rewards: []
+  security_txt: https://www.ashampoo.com/.well-known/security.txt
+  comment: The German software company takes reports at security@ashampoo.com.
+
+- name: HiSolutions
+  url: https://www.hisolutions.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.hisolutions.com/.well-known/cvd.txt
+  rewards: []
+  security_txt: https://www.hisolutions.com/.well-known/security.txt
+  source: https://www.hisolutions.com/impressum
+  source_name: Legal page
+  comment: The German IT security consultancy takes reports at informationssicherheit@hisolutions.com.
+
+- name: BMG
+  url: https://www.bmg.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.bmg.com/.well-known/security.txt
+  source: https://www.bmg.com/imprint
+  source_name: Legal page
+  comment: The German music publisher gives vulnerability-report@security.bmg.com for security reports.
+
+- name: synetra
+  url: https://synetra.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://synetra.de/.well-known/security.txt
+  source: https://synetra.de/impressum
+  source_name: Legal page
+  comment: The German logistics software company gives security@synetra.de for security reports.
+
+- name: Jugendinitiative Grafing
+  url: https://jig-grafing.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://jig-grafing.de/.well-known/security.txt
+  source: https://jig-grafing.de/impressum/
+  source_name: Legal page
+  comment: The German youth association gives security@jig-grafing.de for security reports.
+
+- name: Symrise
+  url: https://www.symrise.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://symrise.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900D82I6R9601CF26
+  source_name: LEI register record
+  comment: The German fragrance and flavor maker gives it-security@symrise.com for security reports.
+
+- name: itemis
+  url: https://www.itemis.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.itemis.com/.well-known/security.txt
+  source: https://www.itemis.com/en/imprint/
+  source_name: Legal page
+  comment: The German software engineering company gives security@itemis.com for security reports.
+
+- name: ifm
+  url: https://www.ifm.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.ifm.com/.well-known/security.txt
+  comment: The German sensor maker gives security@ifm.com for security reports.
+
+- name: Mesutronic
+  url: https://www.mesutronic.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.mesutronic.de/informationssicherheit-bei-mesutronic/
+  rewards: []
+  security_txt: https://mesutronic.de/.well-known/security.txt
+  source: https://www.mesutronic.de/impressum/
+  source_name: Legal page
+  comment: The German maker of metal detectors takes reports at psirt@mesutronic.de.
+
+- name: Deutsches Schifffahrtsmuseum
+  url: https://www.dsm.museum
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.dsm.museum//.well-known/security.txt
+  comment: The German maritime museum gives security@dsm.museum for security reports.
+
+- name: STACKIT
+  url: https://stackit.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://stackit.com/.well-known/security.txt
+  source: https://stackit.com/de/impressum
+  source_name: Legal page
+  comment: The German cloud provider of the Schwarz Group gives cybersecurity@stackit.cloud for security reports.
+
+- name: CORTEX Biophysik
+  url: https://cortex-medical.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://cortex-medical.com/impressum/#sicherheit
+  rewards: []
+  security_txt: https://cortex-medical.com/.well-known/security.txt
+  source: https://cortex-medical.com/impressum/
+  source_name: Legal page
+  comment: The German maker of lung function devices takes reports at reporting.incidents@cortex-medical.com.
+
+- name: BEHRINGER
+  url: https://www.behringer.net
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.behringer.net/security.html
+  rewards: []
+  security_txt: https://www.behringer.net/.well-known/security.txt
+  source: https://www.behringer.net/en/legal-information.html
+  source_name: Legal page
+  comment: The German sawing machine maker takes reports at productsecurity@behringer.net.
+
+- name: KraussMaffei
+  url: https://kraussmaffei.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://kraussmaffei.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900OU5N1XLRVJDL68
+  source_name: LEI register record
+  comment: The German maker of plastics machines gives cert@kraussmaffei.com for security reports.
+
+- name: KSG Hannover
+  url: https://www.ksg-hannover.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.ksg-hannover.de/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/5299002PV09ODQDMZD25
+  source_name: LEI register record
+  comment: The German housing company gives security@ksg-hannover.de for security reports.
+
+- name: Druckerei Heenemann
+  url: https://heenemann-druck.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://heenemann-druck.de/.well-known/security.txt
+  source: https://heenemann-druck.de/impressum
+  source_name: Legal page
+  comment: The German printing company gives security@heenemann-druck.de for security reports.
+
+- name: Thomas Magnete
+  url: https://www.thomas-group.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.thomas-group.com/wp-content/uploads/cvd/THOMAS_DE_Coordinated_Vulnerability_Disclosure.pdf
+  rewards: []
+  security_txt: https://www.thomas-group.com/.well-known/security.txt
+  source: https://www.thomas-group.com/de/impressum/
+  source_name: Legal page
+  comment: The German maker of electromagnets takes reports at csirt@thomas-group.com.
+
+- name: SCHMID Group
+  url: https://schmid-group.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://schmid-group.com/schmid-group/psirt/
+  rewards: []
+  security_txt: https://schmid-group.com/.well-known/security.txt
+  source: https://schmid-group.com/imprint/
+  source_name: Legal page
+  comment: The German maker of production equipment takes reports at psirt@schmid-group.com.
+
+- name: KARL MAYER
+  url: https://www.karlmayer.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.karlmayer.com/.well-known/security.txt
+  source: https://www.karlmayer.com/en/legal-notice/
+  source_name: Legal page
+  comment: The German textile machine maker gives cert-product@karlmayer.com for security reports.
+
+- name: Intrexx
+  url: https://www.intrexx.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.intrexx.com/en/security-policy/
+  rewards: []
+  security_txt: https://www.intrexx.com/.well-known/security.txt
+  source: https://www.intrexx.com/en/imprint/
+  source_name: Legal page
+  comment: The German low-code software company takes reports at security@intrexx.com. The contact file has expired.
+
+- name: MEILLER
+  url: https://www.meiller.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.meiller.com/media/meta/security.txt
+  source: https://www.meiller.com/en/imprint/
+  source_name: Legal page
+  comment: The German maker of tipper bodies gives it-security@meiller.com for security reports.
+
+- name: OpenCage
+  url: https://opencagedata.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://opencagedata.com/security-policy
+  rewards: []
+  security_txt: https://opencagedata.com/.well-known/security.txt
+  source: https://opencagedata.com/terms
+  source_name: Legal page
+  comment: The German geocoding company takes reports at security@opencagedata.com.
+
+- name: NetAachen
+  url: https://www.netaachen.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.netaachen.de/.well-known/security.txt
+  source: https://www.netaachen.de/impressum/
+  source_name: Legal page
+  comment: The German internet provider in Aachen gives websecurity@netaachen.com for security reports.
+
+- name: Düsseldorf Airport
+  url: https://www.dus.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.dus.com/de-de/sicherheitsl%C3%BCcken-melden
+  rewards: []
+  security_txt: https://www.dus.com/.well-known/security.txt
+  source: https://www.dus.com/de-de/impressum
+  source_name: Legal page
+  comment: The German airport takes reports at it-security@dus.com.
+
+- name: HEAD acoustics
+  url: https://www.head-acoustics.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.head-acoustics.com/quick-start/security/
+  rewards: []
+  security_txt: https://www.head-acoustics.com/.well-known/security.txt
+  source: https://www.head-acoustics.com/legal/
+  source_name: Legal page
+  comment: The German acoustics company takes reports at security@head-acoustics.com.
+
+- name: Regionetz
+  url: https://www.regionetz.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://regionetz.de/.well-known/security.txt
+  source: https://www.regionetz.de/impressum
+  source_name: Legal page
+  comment: The German grid operator in Aachen gives sicherheitsvorfall@regionetz.de for security reports.
+
+- name: Koenig & Bauer
+  url: https://www.koenig-bauer.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.koenig-bauer.com/assets/site/koenig-bauer/service/cyber-resilience-act/security.txt
+  source: https://www.koenig-bauer.com/en/imprint
+  source_name: Legal page
+  comment: The German printing press maker gives vulnerability@koenig-bauer.com for security reports.
+
+- name: CES
+  url: https://www.ces.eu
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.ces.eu/en-ae/vulnerability-reporting-and-disclosure-policy
+  rewards: []
+  security_txt: https://ces.eu/.well-known/security.txt
+  comment: The German maker of locking systems takes reports at cybersecurity@ces.eu.
+
+- name: F. Zimmermann
+  url: https://www.f-zimmermann.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.f-zimmermann.com/maschinensicherheit/
+  rewards: []
+  security_txt: https://www.f-zimmermann.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/5299009YHTZLO9NI0Q55
+  source_name: LEI register record
+  comment: The German milling machine maker takes reports at psirt@f-zimmermann.com.
+
+- name: Nord-West Oelleitung
+  url: https://nwowhv.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://nwowhv.de/.well-known/security.txt
+  source: https://nwowhv.de/impressum/
+  source_name: Legal page
+  comment: The German oil pipeline operator gives cert@nwowhv.de for security reports.
+
+- name: Lawo
+  url: https://lawo.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://docs.lawo.com/lawo-products-and-documentation/security-advisories/vulnerability-management-process-and-best-practice-guidelines
+  rewards: []
+  security_txt: https://lawo.com/.well-known/security.txt
+  source: https://lawo.com/imprint/
+  source_name: Legal page
+  comment: The German broadcast equipment maker takes reports at psirt@lawo.com.
+
+- name: INFORM
+  url: https://www.inform-software.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.inform-software.com/en/security
+  rewards: []
+  security_txt: https://www.inform-software.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900879W547OFNHV53
+  source_name: LEI register record
+  comment: The German optimization software company takes reports at security-reports@inform-software.com.
+
+- name: ista
+  url: https://www.ista.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.ista.com/corporate/cvdp/
+  rewards: [hall-of-fame]
+  security_txt: https://www.ista.com/fileadmin/media_ista/corporate_com/files/CVDP/security.txt
+  source: https://www.ista.com/corporate/imprint/
+  source_name: Legal page
+  comment: The German energy metering company explains on its page how to report a vulnerability.
+
+- name: BLEICHERT Automation
+  url: https://www.bleichert.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.bleichert.de/security
+  rewards: []
+  security_txt: https://bleichert.de/.well-known/security.txt
+  source: https://www.bleichert.de/impressum/
+  source_name: Legal page
+  comment: The German conveyor maker takes reports at security@bleichert.de.
+
+- name: One Data
+  url: https://onedata.ai
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://onedata.ai/cvd-policy
+  rewards: []
+  security_txt: https://onedata.ai/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/3912000LAM30ACCS8H44
+  source_name: LEI register record
+  comment: The German data platform company takes reports at security@onedata.ai.
+
+- name: TNG Technology Consulting
+  url: https://www.tngtech.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.tngtech.com/.well-known/security.txt
+  source: https://www.tngtech.com/impressum/
+  source_name: Legal page
+  comment: The German IT consultancy gives security@tngtech.com for security reports.
+
+- name: anqer
+  url: https://www.anqer.ai
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.anqer.ai/sicherheitshinweise
+  rewards: []
+  security_txt: https://www.anqer.ai/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/391200PR6J95FT6SBO31
+  source_name: LEI register record
+  comment: The German tender search service takes reports at security@anqer.ai.
+
+- name: Wacker Chemie
+  url: https://www.wacker.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.wacker.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/0NURKC5Q3CJYZPPK5046
+  source_name: LEI register record
+  comment: The German chemical company gives it-security@wacker.com for security reports.
+
+- name: Eickhoff
+  url: https://www.eickhoff-bochum.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.eickhoff-bochum.de/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/984500BE927BCN9C6580
+  source_name: LEI register record
+  comment: The German mining machine maker gives Security@Eickhoff-Bochum.de for security reports.
+
+- name: Herrenknecht
+  url: https://www.herrenknecht.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.herrenknecht.com/.well-known/security.txt
+  source: https://www.herrenknecht.com/de/footer/impressum/
+  source_name: Legal page
+  comment: The German tunnel boring machine maker gives psirt@herrenknecht.com for security reports.
+
+- name: Snom
+  url: https://www.snom.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.snom.com/en/security/security-center/
+  rewards: []
+  security_txt: https://www.snom.com/.well-known/security.txt
+  source: https://www.snom.com/en/footer/discover-snom/imprint/
+  source_name: Legal page
+  comment: The German maker of office phones takes reports at security@snom.com.
+
+- name: betterplace.org
+  url: https://www.betterplace.org
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.betterplace.org/.well-known/security.txt
+  source: https://www.betterplace.org/c/kontakt
+  source_name: Legal page
+  comment: The German donation platform gives security@betterplace.org for security reports.
+
+- name: Pepperl+Fuchs
+  url: https://www.pepperl-fuchs.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.pepperl-fuchs.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900ZRDWV9V3RJ9J91
+  source_name: LEI register record
+  comment: The German sensor maker gives cert@pepperl-fuchs.com for security reports.
+
+- name: DeepL
+  url: https://www.deepl.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://deepl.safebase.us/
+  rewards: []
+  security_txt: https://www.deepl.com/.well-known/security.txt
+  source: https://www.deepl.com/en/privacy
+  source_name: Legal page
+  comment: The German translation software company takes reports at security@deepl.com.
+
+- name: fortrabbit
+  url: https://www.fortrabbit.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.fortrabbit.com/contact/vulnerability
+  rewards: [hall-of-fame]
+  security_txt: https://www.fortrabbit.com/.well-known/security.txt
+  source: https://www.fortrabbit.com/legal/data-protection/privacy-statement
+  source_name: Legal page
+  comment: The German web hosting company takes reports at security@fortrabbit.com.
+
+- name: Floricore
+  url: https://floricore.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://floricore.de/sicherheitsluecke-melden/
+  rewards: [hall-of-fame]
+  security_txt: https://floricore.de/.well-known/security.txt
+  source: https://floricore.de/impressum/
+  source_name: Legal page
+  comment: The German software company takes reports at security@floricore.de.
+
+- name: Heidelberg Instruments
+  url: https://heidelberg-instruments.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://heidelberg-instruments.com/psirt/
+  rewards: []
+  security_txt: https://heidelberg-instruments.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900WXVNN8NHX9I809
+  source_name: LEI register record
+  comment: The German maker of lithography systems takes reports at psirt_himt@heidelberg-instruments.com.
+
+- name: Doxis
+  url: https://www.doxis.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.doxis.com/en/security/vulnerability-disclosure
+  rewards: []
+  security_txt: https://doxis.com/.well-known/security.txt
+  source: https://www.doxis.com/en/legal-notice
+  source_name: Legal page
+  comment: The German document management company explains on its page how to report a vulnerability.
+
+- name: Berufsverband Kinematografie
+  url: https://kinematografie.org
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://my.bvk.camera/.well-known/security.txt
+  source: https://kinematografie.org/impressum/
+  source_name: Legal page
+  comment: The German association of cinematographers names a page for security reports in its contact file.
+
+- name: Ace
+  url: https://www.playace.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.playace.de/sicherheit
+  rewards: []
+  security_txt: https://playace.de/.well-known/security.txt
+  source: https://www.playace.de/legal-notice
+  source_name: Legal page
+  comment: The German maker of a tennis club app takes reports at security@playace.de.
+
+- name: REALTECH
+  url: https://www.realtech.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.realtech.com/.well-known/security.txt
+  source: https://www.realtech.com/impressum/
+  source_name: Legal page
+  comment: The German SAP software company gives isb@realtech.com for security reports.
+
+- name: Nanotec
+  url: https://www.nanotec.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.nanotec.com/eu/de/nanotec-vulnerability-disclosure-policy
+  rewards: []
+  security_txt: https://www.nanotec.com/.well-known/security.txt
+  source: https://www.nanotec.com/eu/en/legal-details
+  source_name: Legal page
+  comment: The German motor maker explains on its page how to report a vulnerability.
+
+- name: Kiesel
+  url: https://www.kiesel.net
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.kiesel.net/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900GY5803D15MTX69
+  source_name: LEI register record
+  comment: The German construction machine dealer gives disclosure@kiesel.net for security reports.
+
+- name: yoummday
+  url: https://www.yoummday.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.yoummday.com/trust-center/
+  rewards: []
+  security_txt: https://yoummday.com/.well-known/security.txt
+  source: https://www.yoummday.com/imprint/
+  source_name: Legal page
+  comment: The German customer service platform takes reports at security@yoummday.com. The contact file has expired.
+
+- name: Hemmersbach
+  url: https://www.hemmersbach.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.hemmersbach.com/.well-known/security.txt
+  source: https://www.hemmersbach.com/en/informations/imprint
+  source_name: Legal page
+  comment: The German IT services company gives informationsecurity.mngt@hemmersbach.com for security reports.
+
+- name: HOLZER Firmengruppe
+  url: https://holzer-gruppe.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://holzer-gruppe.com/impressum/#sicherheitsmeldungen
+  rewards: []
+  security_txt: https://holzer-gruppe.com/.well-known/security.txt
+  source: https://holzer-gruppe.com/impressum/
+  source_name: Legal page
+  comment: The German car parts supplier takes reports at edv@holzer-gruppe.com.
+
+- name: Bürkert
+  url: https://www.burkert.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.burkert.com/cvd-policy
+  rewards: [hall-of-fame]
+  security_txt: https://www.burkert.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/391200H1WYWQ2FIJEL20
+  source_name: LEI register record
+  comment: The German maker of fluid control systems takes reports at information-security@burkert.com.
+
+- name: Digitale Kultur
+  url: https://www.digitalekultur.org
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.digitalekultur.org/security.txt
+  comment: The German association for the demoscene gives security@digitalekultur.org for security reports.
+
+- name: Weber Food Technology
+  url: https://us.weberweb.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.weberweb.com/reporting-security-vulnerabilities/
+  rewards: []
+  security_txt: https://www.weberweb.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900YUYARBEFTGNB52
+  source_name: LEI register record
+  comment: The German maker of food slicing machines takes reports at ot-security@weberweb.com.
+
+- name: Zweckverband Müllverwertung Schwandorf
+  url: https://www.z-m-s.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.z-m-s.de/.well-known/security.txt
+  source: https://www.z-m-s.de/impressum.html
+  source_name: Legal page
+  comment: The German waste incineration association gives isb@z-m-s.de for security reports.
+
+- name: SYSGO
+  url: https://www.sysgo.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.sysgo.com/vulnerability-report
+  rewards: []
+  security_txt: https://www.sysgo.com/.well-known/security.txt
+  source: https://www.sysgo.com/imprint
+  source_name: Legal page
+  comment: The German maker of embedded operating systems takes reports at psirt@sysgo.com.
+
+- name: Giant Swarm
+  url: https://www.giantswarm.io
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.giantswarm.io/responsible-disclosure
+  rewards: [hall-of-fame, swag]
+  security_txt: https://www.giantswarm.io/.well-known/security.txt
+  source: https://www.giantswarm.io/privacy-policy
+  source_name: Legal page
+  comment: The German Kubernetes platform company takes reports at security@giantswarm.io.
+
+- name: Syntegon
+  url: https://www.syntegon.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.syntegon.com/services/product-security/vulnerability-disclosure-policy
+  rewards: []
+  security_txt: https://www.syntegon.com/.well-known/security.txt
+  source: https://www.syntegon.com/imprint/
+  source_name: Legal page
+  comment: The German packaging machine maker takes reports at psirt@syntegon.com.
+
+- name: MOIA
+  url: https://moia.io
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://moia.io/.well-known/security.txt
+  source: https://www.moia.io/en/legal
+  source_name: Legal page
+  comment: The German ride pooling company of Volkswagen gives security@moia.io for security reports.
+
+- name: Possehl
+  url: https://www.possehl.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://possehl.de/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900K3DOSMG0PA5Q45
+  source_name: LEI register record
+  comment: The German industrial holding gives itsec@possehl.de for security reports.
+
+- name: BrandUp Factory
+  url: https://www.brandupfactory.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.brandupfactory.com/security
+  rewards: []
+  security_txt: https://www.brandupfactory.com/.well-known/security.txt
+  source: https://www.brandupfactory.com/impressum
+  source_name: Legal page
+  comment: The German technology company takes reports at info@brandupfactory.com.
+
+- name: Innomotics
+  url: https://www.innomotics.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.innomotics.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/5493000KA6OV1JNUZ204
+  source_name: LEI register record
+  comment: The German electric motor maker gives cert@innomotics.com for security reports.
+
+- name: Hirschvogel
+  url: https://www.hirschvogel.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.hirschvogel.com/.well-known/security.txt
+  source: https://www.hirschvogel.com/impressum/
+  source_name: Legal page
+  comment: The German car parts supplier gives it-security@hirschvogel.com for security reports.
+
+- name: d-fine
+  url: https://www.d-fine.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.d-fine.com/.well-known/security.txt
+  source: https://www.d-fine.com/impressum/
+  source_name: Legal page
+  comment: The German consultancy gives security-report@d-fine.com for security reports.
+
+- name: adebar
+  url: https://www.adebar.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.adebar.de/sicherheit/
+  rewards: []
+  security_txt: https://www.adebar.de/.well-known/security.txt
+  source: https://www.adebar.de/impressum/
+  source_name: Legal page
+  comment: The German event agency explains on its page how to report a vulnerability.
+
+- name: Faltrix-Solutions
+  url: https://vendtrix.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://vendtrix.de/sicherheit
+  rewards: []
+  security_txt: https://vendtrix.de/.well-known/security.txt
+  source: https://vendtrix.de/impressum
+  source_name: Legal page
+  comment: The German maker of vending machine software takes reports at support@vendtrix.de.
+
+- name: ARBURG
+  url: https://www.arburg.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.arburg.com/en/product-security-incident-response-team-psirt/
+  rewards: []
+  security_txt: https://www.arburg.com/.well-known/security.txt
+  source: https://www.arburg.com/en/imprint/
+  source_name: Legal page
+  comment: The German maker of injection molding machines takes reports at security@arburg.com.
+
+- name: Rösler
+  url: https://www.rosler.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://rosler.com/.well-known/security.txt
+  source: https://www.rosler.com/en/about-us/imprint
+  source_name: Legal page
+  comment: The German maker of surface finishing machines gives product-security@rosler.com for security reports.
+
+- name: Relution
+  url: https://relution.io
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://hub.relution.io/en/docs/product-info/disclosure/
+  rewards: []
+  security_txt: https://relution.io/.well-known/security.txt
+  source: https://relution.io/en/imprint/
+  source_name: Legal page
+  comment: The German device management software company takes reports at security@relution.io.
+
+- name: NORD Drivesystems
+  url: https://www.nord.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.nord.com/en/global/cyber-security/cyber-security.jsp
+  rewards: []
+  security_txt: https://nord.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/9845001066498463B816
+  source_name: LEI register record
+  comment: The German gear motor maker takes reports at security@nord.com.
+
+- name: katew
+  url: https://www.katew.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.katew.de/.well-known/security.txt
+  source: https://www.katew.de/rechtliches/impressum
+  source_name: Legal page
+  comment: The German patient transport booking service gives security@katew.de for security reports.
+
+- name: prefix.dev
+  url: https://prefix.dev
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://prefix.dev/security
+  rewards: []
+  security_txt: https://prefix.dev/.well-known/security.txt
+  comment: The German package management company takes reports at security@prefix.dev.
+
+- name: SecureCloud
+  url: https://www.securecloud.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://support.securecloud.de/docs/umgang-mit-sicherheitsvorfaellen-und-melden-von-schwachstellen
+  rewards: []
+  security_txt: https://securecloud.de/.well-known/security.txt
+  source: https://www.securecloud.de/en/imprint
+  source_name: Legal page
+  comment: The German cloud storage company takes reports at security@securecloud.de.
+
+- name: SUSS MicroTec
+  url: https://www.suss.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.suss.com/security.txt
+  source: https://www.suss.com/en/contact
+  source_name: Legal page
+  comment: The German semiconductor equipment maker gives security@suss.com for security reports.
+
+- name: KONUX
+  url: https://konux.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://konux.com/.well-known/security.txt
+  source: https://konux.com/imprint/
+  source_name: Legal page
+  comment: The German railway analytics company gives security@konux.com for security reports.
+
+- name: Rohde & Schwarz
+  url: https://www.rohde-schwarz.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.rohde-schwarz.com/.well-known/security.txt
+  source: https://www.rohde-schwarz.com/us/general-information/imprint_101514.html
+  source_name: Legal page
+  comment: The German electronics company gives an address at Bugcrowd for security reports.
+
+- name: NETZSCH
+  url: https://www.netzsch.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.netzsch.com/en/what-drives-us/information-security
+  rewards: []
+  security_txt: https://www.netzsch.com/.well-known/security.txt
+  source: https://www.netzsch.com/en/meta-nav/imprint
+  source_name: Legal page
+  comment: The German machine and instrument maker takes reports at Information-security@netzsch.com.
+
+- name: GAIA
+  url: https://gaia-group.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://gaia-group.com/.well-known/security.txt
+  source: https://gaia-group.com/en/imprint/
+  source_name: Legal page
+  comment: The German digital therapy company gives security@gaia-group.com for security reports.
+
+- name: htp
+  url: https://www.htp.net
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.htp.net/.well-known/security.txt
+  source: https://www.htp.net/impressum
+  source_name: Legal page
+  comment: The German internet provider in Hanover gives it-security@htp.net for security reports.
+
+- name: J. Wagner
+  url: https://www.wagner-group.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.wagner-group.com/.well-known/security.txt
+  source: https://www.wagner-group.com/en/legal-notice/
+  source_name: Legal page
+  comment: The German paint sprayer maker gives security@wagner-group.com for security reports.
+
+- name: Inova Semiconductors
+  url: https://inova-semiconductors.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://inova-semiconductors.de/.well-known/security.txt
+  source: https://inova-semiconductors.de/impressum
+  source_name: Legal page
+  comment: The German chip maker gives security@inova-semiconductors.de for security reports.
+
+- name: Aareon
+  url: https://www.aareon.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://aareon.com/hubfs/.well-known/security.txt
+  source: https://www.aareon.com/legal-notice
+  source_name: Legal page
+  comment: The German property management software company gives ciso@aareon.com for security reports.
+
+- name: artaxo
+  url: https://artaxo.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://artaxo.com/.well-known/security.txt
+  source: https://artaxo.com/impressum/
+  source_name: Legal page
+  comment: The German online marketing agency gives security@artaxo.com for security reports.
+
+- name: ioki
+  url: https://ioki.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://ioki.com/.well-known/security.txt
+  source: https://ioki.com/en/legal-notice/
+  source_name: Legal page
+  comment: The German ride pooling software company of Deutsche Bahn gives security@ioki.com for security reports.
+
+- name: TIB
+  url: https://www.tib.eu
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://tib.eu/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/8755003WY8ADLPNH6V70
+  source_name: LEI register record
+  comment: The German national library of science and technology gives infosec@tib.eu for security reports.
+
+- name: OPTIMA packaging group
+  url: https://www.optima-packaging.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.optima-packaging.com/en/security-advisories
+  rewards: []
+  security_txt: https://www.optima-packaging.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900W8BIVFLILIDH51
+  source_name: LEI register record
+  comment: The German packaging machine maker takes reports at data-security@optima-packaging.com.
+
+- name: Handelsblatt Media Group
+  url: https://www.handelsblatt.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.handelsblatt.com/.well-known/security.txt
+  comment: The German business newspaper publisher gives security@handelsblattgroup.com for security reports.
+
+- name: intcube
+  url: https://www.intcube.io
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.intcube.io/.well-known/security.txt
+  source: https://www.intcube.io/impressum
+  source_name: Legal page
+  comment: The German IT security consultancy gives security@intcube.io for security reports.
+
+- name: Elli
+  url: https://www.elli.eco
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.elli.eco/en/contact#security
+  rewards: []
+  security_txt: https://www.elli.eco/security.txt
+  comment: The German charging company of Volkswagen takes reports at website.infosec@elli.eco.
+
+- name: Haver & Boecker
+  url: https://www.haverboecker.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.haverboecker.com/de/unternehmen/haver-boecker-ohg/ueber-uns/cybersicherheit/
+  rewards: []
+  security_txt: https://www.haverboecker.com/.well-known/security.txt
+  source: https://www.haverboecker.com/de/legal/impressum/
+  source_name: Legal page
+  comment: The German filling machine and wire weaving company takes reports at psirt@haverboecker.com.
+
+- name: MaxSolar
+  url: https://www.maxsolar.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.maxsolar.com/.well-known/security.txt
+  source: https://www.maxsolar.com/impressum
+  source_name: Legal page
+  comment: The German solar park developer gives information-security@maxsolar.de for security reports.
+
+- name: VDMA
+  url: https://www.vdma.eu
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.vdma.eu/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/391200XKBZF2LDUI3041
+  source_name: LEI register record
+  comment: The German engineering industry association gives informationssicherheit@vdma.eu for security reports.
+
+- name: SAACKE
+  url: https://www.saacke.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.saacke.com/kontakt/eine-sicherheitsluecke-melden/
+  rewards: []
+  security_txt: https://www.saacke.com/.well-known/security.txt
+  source: https://www.saacke.com/impressum
+  source_name: Legal page
+  comment: The German burner maker takes reports at cert@saacke.com.
+
+- name: Vector Informatik
+  url: https://www.vector.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.vector.com/.well-known/security.txt
+  source: https://www.vector.com/en/company/legal-notice/
+  source_name: Legal page
+  comment: The German car software company gives vgciso@vector.com for security reports.
+
+- name: DACHSER
+  url: https://www.dachser.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.dachser.com/.well-known/security.txt
+  source: https://www.dachser.com/en/legal/imprint
+  source_name: Legal page
+  comment: The German logistics company gives information-security.kempten@dachser.com for security reports.
+
+- name: WestLotto
+  url: https://www.westlotto.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.westlotto.com/.well-known/security.txt
+  source: https://www.westlotto.de/footer/impressum.html
+  source_name: Legal page
+  comment: The German state lottery of North Rhine-Westphalia gives security@westlotto.com for security reports.
+
+- name: HIMA
+  url: https://hima.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://hima.com/functional-safety/certifications-quality-management#Product-Security
+  rewards: []
+  security_txt: https://hima.com/hubfs/.well-known/security.txt
+  source: https://hima.com/legal-notice
+  source_name: Legal page
+  comment: The German maker of industrial safety systems takes reports at psirt@hima.com.
+
+- name: Heinrich Kopp
+  url: https://www.kopp.eu
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.kopp.eu/sicherheitsluecke-melden/
+  rewards: []
+  security_txt: https://kopp.eu/.well-known/security.txt
+  source: https://www.kopp.eu/impressum/
+  source_name: Legal page
+  comment: The German electrical goods maker takes reports at security@kopp.eu.
+
+- name: TAG Immobilien
+  url: https://www.tag-ag.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.tag-ag.com/.well-known/security-policy.txt
+  rewards: []
+  security_txt: https://www.tag-ag.com/.well-known/security.txt
+  source: https://www.tag-ag.com/impressum
+  source_name: Legal page
+  comment: The German housing company explains on its page how to report a vulnerability.
+
+- name: KOSTAL
+  url: https://www.kostal.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.kostal.com/de/verantwortung/informationssicherheit/
+  rewards: []
+  security_txt: https://www.kostal.com/.well-known/security.txt
+  source: https://www.kostal.com/de/impressum/
+  source_name: Legal page
+  comment: The German electronics maker takes reports at security@kostal.com.
+
+- name: Ceyoniq Technology
+  url: https://ceyoniq.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://ceyoniq.com/meldeformular/
+  rewards: []
+  security_txt: https://ceyoniq.com/.well-known/security.txt
+  source: https://ceyoniq.com/impressum/
+  source_name: Legal page
+  comment: The German document management company takes reports at PSIRT@ceyoniq.com.
+
+- name: KARL STORZ
+  url: https://www.karlstorz.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.karlstorz.com/de/en/security.htm
+  rewards: []
+  security_txt: https://www.karlstorz.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/5299001M5GC4TA6OGL63
+  source_name: LEI register record
+  comment: The German endoscope maker explains on its page how to report a vulnerability. The contact file has expired.
+
+- name: FLYERALARM
+  url: https://www.flyeralarm.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.flyeralarm.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900R3S4CEP4DKXK49
+  source_name: LEI register record
+  comment: The German online printer gives security@flyeralarm.com for security reports.
+
+- name: Felss
+  url: https://felss.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://felss.com/product-security/
+  rewards: []
+  security_txt: https://felss.com/.well-known/security.txt
+  source: https://felss.com/impressum/
+  source_name: Legal page
+  comment: The German metal forming machine maker takes reports at psirt@felss.com.
+
+- name: ARI-Armaturen
+  url: https://www.ari-armaturen.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.ari-armaturen.com/en/company/ari-product-security-incident-response-team-psirt
+  rewards: []
+  security_txt: https://www.ari-armaturen.com/.well-known/security.txt
+  source: https://www.ari-armaturen.com/en/imprint
+  source_name: Legal page
+  comment: The German valve maker takes reports at psirt@ari-armaturen.com.
+
+- name: SARIA
+  url: https://www.saria.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.saria.com/de/informationen-zur-it-sicherheit/
+  rewards: []
+  security_txt: https://saria.de/.well-known/security.txt
+  comment: The German food waste recycling company explains on its page how to report a vulnerability. The contact file has expired.
+
+- name: Surface Concept
+  url: https://www.surface-concept.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.surface-concept.com/coordinated-vulnerability-disclosure-policy/
+  rewards: []
+  security_txt: https://surface-concept.com/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/39120042HFCF7V4F1955
+  source_name: LEI register record
+  comment: The German detector maker takes reports at security@surface-concept.com.
+
+- name: HYDAC
+  url: https://www.hydac.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.hydac.com/en/service/service-portfolio/psirt/
+  rewards: []
+  security_txt: https://www.hydac.com/.well-known/security.txt
+  source: https://www.hydac.com/en-us/imprint/
+  source_name: Legal page
+  comment: The German fluid technology company takes reports at csirt@hydac.com.
+
+- name: Vaillant Group
+  url: https://www.vaillant-group.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.vaillant-group.com/our-company/coordinated-vulnerability-disclosure.html
+  rewards: []
+  security_txt: https://www.vaillant-group.com/.well-known/security.txt
+  source: https://www.vaillant-group.com/meta-navigation/impressum.html
+  source_name: Legal page
+  comment: The German heating technology company takes reports at vulnerability@vaillant-group.com.
+
+- name: Main-Taunus-Kreis
+  url: https://www.mtk.org
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.mtk.org/.well-known/security.txt
+  source: https://api.gleif.org/api/v1/lei-records/529900LCKLP07KOQG051
+  source_name: LEI register record
+  comment: The German district in Hesse gives security@mtk.org for security reports.
+
+- name: Stadt Schönewalde
+  url: https://www.schoenewalde.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.schoenewalde.de/.well-known/security.txt
+  source: https://www.schoenewalde.de/impressum/index.php
+  source_name: Legal page
+  comment: The German town in Brandenburg gives security@schoenewalde.de for security reports.
+
+- name: MB Energy
+  url: https://www.mbenergy.com
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.mbenergy.com/.well-known/security.txt
+  source: https://www.mbenergy.com/impressum
+  source_name: Legal page
+  comment: The German energy trading company gives infosec@mbenergy.com for security reports.
+
+- name: Deutsche Börse
+  url: https://www.deutsche-boerse.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.deutsche-boerse.com/dbg-de/ueber-uns/kontakt/meldung-von-schwachstellen
+  rewards: []
+  security_txt: https://deutsche-boerse.com/.well-known/security.txt
+  source: https://www.deutsche-boerse.com/dbg-de/meta/impressum
+  source_name: Legal page
+  comment: The German stock exchange operator takes reports at vulnerabilitydisclosure@deutsche-boerse.com. The contact file has expired.
+
+- name: flair
+  url: https://flair.hr
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://flair.hr/en/vulnerability-reporting
+  rewards: []
+  source: https://flair.hr/en/legal/imprint
+  source_name: Legal page
+  comment: The German HR software company explains on its page how to report a vulnerability.
+
+- name: FLEX
+  url: https://www.flex-tools.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.flex-tools.com/en/vulnerability-disclosure-policy
+  rewards: []
+  source: https://www.flex-tools.com/en/imprint
+  source_name: Legal page
+  comment: The German power tool maker takes reports at psirt@flex-tools.com.
+
+- name: Spirax Group
+  url: https://www.spiraxgroup.com
+  unit: GESTRA
+  unit_url: https://www.gestra.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.gestra.com/report-a-cybersecurity-vulnerability
+  rewards: []
+  comment: The German steam valve maker takes reports at productsecurity@uk.spiraxsarco.com.
+
+- name: imovis
+  url: https://imovis.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://imovis.de/cyber-security
+  rewards: []
+  source: https://imovis.de/impressum
+  source_name: Legal page
+  comment: The German building services company takes reports at cyberresilience@imovis.de.
+
+- name: MAHLE
+  url: https://www.mahle.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.mahle.com/en/report-vulnerability/
+  rewards: []
+  source: https://www.mahle.com/en/imprint/
+  source_name: Legal page
+  comment: The German car parts supplier takes reports at product.security@mahle.com.
+
+- name: Paragon Software
+  url: https://www.paragon-software.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.paragon-software.com/report-active-exploitation-or-a-severe-incident/
+  rewards: []
+  source: https://www.paragon-software.com/impressum/
+  source_name: Legal page
+  comment: The German disk software company explains on its page how to report a vulnerability.
+
+- name: Remerge
+  url: https://www.remerge.io
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.remerge.io/remerge-vulnerability-disclosure-policy
+  rewards: []
+  source: https://www.remerge.io/imprint
+  source_name: Legal page
+  comment: The German mobile advertising company takes reports at security@remerge.io.
+
+- name: LOTTO Rheinland-Pfalz
+  url: https://www.lotto-rlp.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.lotto-rlp.de/ueber-uns/responsibledisclosure?gbn=6
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/529900DXWUXOOESOLK08
+  source_name: LEI register record
+  comment: The German state lottery explains on its page how to report a vulnerability.
+
+- name: noventic
+  url: https://noventic.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://noventic.com/cyber-security
+  rewards: []
+  source: https://noventic.com/impressum
+  source_name: Legal page
+  comment: The German energy metering group explains on its page how to report a vulnerability.
+
+- name: tado
+  url: https://www.tado.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.tado.com/en/legal/information-security
+  rewards: []
+  source: https://www.tado.com/en/legal/imprint
+  source_name: Legal page
+  comment: The German smart thermostat company takes reports at security@tado.com.
+
+- name: Software AG
+  url: https://www.softwareag.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.softwareag.com/en/disclosure-policy/
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/391200KSYZV85LKP1L45
+  source_name: LEI register record
+  comment: The German software company takes reports at csirt@softwareag.com.
+
+- name: WEILER
+  url: https://www.weiler.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.weiler.de/psirt/
+  rewards: []
+  source: https://www.weiler.de/impressum/
+  source_name: Legal page
+  comment: The German lathe maker explains on its page how to report a vulnerability.
+
+- name: WEINMANN Emergency
+  url: https://www.weinmann-emergency.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.weinmann-emergency.com/de/vulnerability-disclosure-policy
+  rewards: []
+  source: https://www.weinmann-emergency.com/de/impressum
+  source_name: Legal page
+  comment: The German maker of emergency ventilators explains on its page how to report a vulnerability.
+
+- name: WAGNER Group
+  url: https://www.wagnergroup.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.wagnergroup.com/global/en/report-security-vulnerability
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/529900S6Z9KEZA8AD438
+  source_name: LEI register record
+  comment: The German fire protection company explains on its page how to report a vulnerability.
+
+- name: ABUS
+  url: https://www.abus.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.abus.com/int/Legal/Responsible-Disclosure
+  rewards: []
+  source: https://www.abus.com/usa/Legal/Imprint
+  source_name: Legal page
+  comment: The German lock maker explains on its page how to report a vulnerability.
+
+- name: ARRI
+  url: https://www.arri.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.arri.com/en/report-a-security-vulnerability
+  rewards: []
+  comment: The German film camera maker takes reports at psirt@arri.de.
+
+- name: ASMPT
+  url: https://www.asmpt.com
+  unit: SMT Solutions
+  unit_url: https://smt.asmpt.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://smt.asmpt.com/de/kontakt/coordinated-vulnerability-disclosure-policy/
+  rewards: []
+  source: https://smt.asmpt.com/de/impressum/
+  source_name: Legal page
+  comment: The German unit that builds electronics assembly machines explains on its page how to report a vulnerability.
+
+- name: BELANTIS
+  url: https://www.belantis.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.belantis.de/de/impressum/vulnerability-disclosure-policy
+  rewards: []
+  source: https://www.belantis.de/de/impressum
+  source_name: Legal page
+  comment: The German theme park explains on its page how to report a vulnerability.
+
+- name: congatec
+  url: https://www.congatec.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.congatec.com/en/congatec/corporate-responsibility/information-security/
+  rewards: []
+  source: https://www.congatec.com/en/congatec/legal-notice/
+  source_name: Legal page
+  comment: The German maker of computer modules explains on its page how to report a vulnerability.
+
+- name: Otto Christ
+  url: https://www.christ-ag.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.christ-ag.com/sicherheit/psirt/
+  rewards: []
+  source: https://www.christ-ag.com/impressum/
+  source_name: Legal page
+  comment: The German car wash maker explains on its page how to report a vulnerability.
+
+- name: DeutschlandGPT
+  url: https://www.deutschlandgpt.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.deutschlandgpt.de/responsible-disclosure
+  rewards: [hall-of-fame, swag]
+  source: https://www.deutschlandgpt.de/impressum
+  source_name: Legal page
+  comment: The German AI platform company takes reports at security@deutschlandgpt.de.
+
+- name: EQS Group
+  url: https://www.eqs.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.eqs.com/company/trust-security/report-a-vulnerability
+  rewards: []
+  source: https://www.eqs.com/legal/legal-notice
+  source_name: Legal page
+  comment: The German compliance software company takes reports at security-vulnerability@eqs.com.
+
+- name: Elektrobit
+  url: https://www.elektrobit.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.elektrobit.com/about/psirt/
+  rewards: []
+  comment: The German car software company takes reports at psirt@elektrobit.com.
+
+- name: DURAG GROUP
+  url: https://www.durag.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.durag.com/en/durag-psirt-4168.htm
+  rewards: []
+  source: https://www.durag.com/en/imprint-2240.htm
+  source_name: Legal page
+  comment: The German environmental measurement group takes reports at psirt@durag.com.
+
+- name: eyeo
+  url: https://eyeo.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://eyeo.com/security/
+  rewards: [hall-of-fame]
+  source: https://eyeo.com/imprint/
+  source_name: Legal page
+  comment: The German ad filtering company takes reports at security@eyeo.com. It may offer recognition or a reward for critical flaws.
+
+- name: Eve Systems
+  url: https://www.evehome.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.evehome.com/en/security
+  rewards: []
+  source: https://www.evehome.com/en/imprint
+  source_name: Legal page
+  comment: The German smart home device maker takes reports at security@evehome.com.
+
+- name: ETL Prüftechnik
+  url: https://www.etl-prueftechnik.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.etl-prueftechnik.de/cybersicherheit
+  rewards: []
+  source: https://www.etl-prueftechnik.de/impressum
+  source_name: Legal page
+  comment: The German maker of electrical test equipment takes reports at security@etl-prueftechnik.de.
+
+- name: FläktGroup
+  url: https://www.flaktgroup.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.flaktgroup.com/en/support/cyber-vulnerability-disclosure/
+  rewards: [hall-of-fame]
+  source: https://www.flaktgroup.com/en/flaktgroup-digital-services/imprint/
+  source_name: Legal page
+  comment: The German ventilation equipment maker takes reports at psirt@flaktgroup.com.
+
+- name: gematik
+  url: https://www.gematik.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.gematik.de/datensicherheit
+  rewards: []
+  source: https://www.gematik.de/impressum
+  source_name: Legal page
+  comment: The German agency for digital medicine takes reports at cert@gematik.de.
+
+- name: FTAPI
+  url: https://www.ftapi.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.ftapi.com/responsible-disclosure
+  rewards: []
+  source: https://www.ftapi.com/impressum
+  source_name: Legal page
+  comment: The German data exchange software company takes reports at security@ftapi.com.
+
+- name: GRIMME
+  url: https://grimme.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://grimme.com/en/psirt
+  rewards: []
+  source: https://grimme.com/en/imprint
+  source_name: Legal page
+  comment: The German farm machinery maker explains on its page how to report a vulnerability.
+
+- name: Hochschule Karlsruhe
+  url: https://www.h-ka.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.h-ka.de/fileadmin/Hochschule_Karlsruhe_HKA/Informationsmaterialien/security.txt
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/391200VODQVFINYH4N56
+  source_name: LEI register record
+  comment: The German university of applied sciences takes reports at ciso@h-ka.de.
+
+- name: IMST
+  url: https://imst.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://imst.com/vulnerabilities.html
+  rewards: []
+  source: https://imst.com/legal-notices/
+  source_name: Legal page
+  comment: The German wireless technology company explains on its page how to report a vulnerability.
+
+- name: IVU Traffic Technologies
+  url: https://www.ivu.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.ivu.com/de/cvd-policy
+  rewards: [hall-of-fame]
+  source: https://www.ivu.com/de/impressum
+  source_name: Legal page
+  comment: The German transport software company takes reports at psirt@ivu.com.
+
+- name: ISRA VISION
+  url: https://www.isravision.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.isravision.com/en-en/product-security-vulnerability-reporting
+  rewards: []
+  source: https://www.isravision.com/en-en/imprint
+  source_name: Legal page
+  comment: The German machine vision company explains on its page how to report a vulnerability.
+
+- name: KALORIMETA
+  url: https://www.kalo.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.kalo.de/cyber-security/
+  rewards: []
+  source: https://www.kalo.de/rechtliches/impressum/
+  source_name: Legal page
+  comment: The German energy metering company takes reports at cyber-security@kalo.de.
+
+- name: Kleinanzeigen
+  url: https://www.kleinanzeigen.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://themen.kleinanzeigen.de/sicherheitsluecken/
+  rewards: []
+  source: https://www.kleinanzeigen.de/impressum.html
+  source_name: Legal page
+  comment: The German classifieds site explains on its page how to report a vulnerability.
+
+- name: KEB Automation
+  url: https://www.keb-automation.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.keb-automation.com/company/quality-standards/psirt
+  rewards: []
+  source: https://www.keb-automation.com/imprint
+  source_name: Legal page
+  comment: The German drive technology company takes reports at psirt@keb.de.
+
+- name: KIEFEL
+  url: https://www.kiefel.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.kiefel.com/en/product-security
+  rewards: []
+  source: https://www.kiefel.com/en/imprint
+  source_name: Legal page
+  comment: The German plastics machine maker takes reports at psirt@kiefel.com.
+
+- name: LOTTO Thüringen
+  url: https://www.lotto-thueringen.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.lotto-thueringen.de/ueber-uns/sicherheit/responsible-disclosure/responsible_disclosure.html
+  rewards: []
+  source: https://www.lotto-thueringen.de/impressum/impressum.html
+  source_name: Legal page
+  comment: The German state lottery explains on its page how to report a vulnerability.
+
+- name: OTT HydroMet
+  url: https://www.ott.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.ott.com/product-security
+  rewards: []
+  comment: The German maker of water measurement instruments takes reports at productsecurity@ott.com.
+
+- name: osapiens
+  url: https://osapiens.com
+  platform: none
+  visibility: public
+  type: bug-bounty
+  program_url: https://osapiens.com/en/bug-bounty
+  rewards: [money]
+  source: https://osapiens.com/en/imprint
+  source_name: Legal page
+  comment: The German supply chain software company takes reports at bugs@osapiens.com.
+
+- name: Polytec
+  url: https://www.polytec.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.polytec.com/en/vulnerability-disclosure-report
+  rewards: []
+  source: https://www.polytec.com/en/legal-notice
+  source_name: Legal page
+  comment: The German maker of laser measurement systems explains on its page how to report a vulnerability.
+
+- name: operational services
+  url: https://www.operational-services.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.operational-services.de/de/portfolio/security/vulnerability-management
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/213800PE25VMIIOZSQ41
+  source_name: LEI register record
+  comment: The German IT services company takes reports at it-security@o-s.de.
+
+- name: HQS Quantum Simulations
+  url: https://quantumsimulations.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://quantumsimulations.de/security
+  rewards: []
+  source: https://quantumsimulations.de/imprint
+  source_name: Legal page
+  comment: The German quantum software company takes reports at security@quantumsimulations.de.
+
+- name: RhodeCode
+  url: https://rhodecode.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://rhodecode.com/security/
+  rewards: []
+  comment: The German code management software company takes reports at security@rhodecode.com.
+
+- name: RENA Technologies
+  url: https://www.rena.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.rena.com/en/contact/vulnerability-reporting-form
+  rewards: []
+  source: https://www.rena.com/en/legal-disclosure
+  source_name: Legal page
+  comment: The German maker of wet processing machines explains on its page how to report a vulnerability.
+
+- name: RAUCH
+  url: https://rauch.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://rauch.de/report-vulnerability.html
+  rewards: []
+  source: https://rauch.de/impressum.html
+  source_name: Legal page
+  comment: The German maker of fertilizer spreaders takes reports at Report-vulnerability@rauch.de.
+
+- name: RIB Software
+  url: https://www.rib-software.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.rib-software.com/en/security-vulnerabilities
+  rewards: []
+  source: https://www.rib-software.com/en/imprint
+  source_name: Legal page
+  comment: The German construction software company takes reports at CPCERT@rib-software.com.
+
+- name: RETSCH
+  url: https://www.retsch.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.retsch.com/siteservice/product-security/
+  rewards: []
+  source: https://www.retsch.com/siteservice/imprint/
+  source_name: Legal page
+  comment: The German laboratory mill maker takes reports at product-security@retsch.com.
+
+- name: Saartoto
+  url: https://www.saartoto.de
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.saartoto.de/ueber-uns/responsible_disclosure?gbn=12
+  rewards: []
+  source: https://www.saartoto.de/impressum?gbn=12
+  source_name: Legal page
+  comment: The German state lottery takes reports at responsible-disclosure@saartoto.de.
+
+- name: SandenVendo
+  url: https://www.sandenvendo.it
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.sandenvendo.it/it/cra-security/
+  rewards: []
+  source: https://www.sandenvendo.it/it/
+  source_name: Contact page
+  comment: The German vending machine maker takes reports at security@sandenvendo.it.
+
+- name: Siemens Healthineers
+  url: https://www.siemens-healthineers.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.siemens-healthineers.com/support-documentation/cybersecurity
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/529900QBVWXMWANH7H45
+  source_name: LEI register record
+  comment: The German medical technology company takes reports at csirt@siemens-healthineers.com.
+
+- name: Rosenberg Ventilatoren
+  url: https://www.rosenberg-gmbh.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.rosenberg-gmbh.com/kontakt-psirt/
+  rewards: []
+  source: https://www.rosenberg-gmbh.com/impressum/
+  source_name: Legal page
+  comment: The German fan maker takes reports at psirt@rosenberg-gmbh.com.
+
+- name: SERRA Maschinenbau
+  url: https://www.serra-sawmills.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.serra-sawmills.com/de/sicherheitsrisiko-psirt
+  rewards: []
+  source: https://www.serra-sawmills.com/de/impressum
+  source_name: Legal page
+  comment: The German sawmill maker explains on its page how to report a vulnerability.
+
+- name: sonnen
+  url: https://www.sonnen.de
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://sonnengroup.com/cybersecurity/
+  rewards: [hall-of-fame]
+  source: https://www.sonnen.de/impressum
+  source_name: Legal page
+  comment: The German home battery maker takes reports at cybersecurity@sonnen.de.
+
+- name: SUSE
+  url: https://www.suse.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.suse.com/support/security/
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/391200R5HVLG21ZR3271
+  source_name: LEI register record
+  comment: The German Linux company explains on its page how to report a vulnerability.
+
+- name: SENTECH Instruments
+  url: https://sentech.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://sentech.com/cyber-security/
+  rewards: []
+  source: https://sentech.com/legal-notice/
+  source_name: Legal page
+  comment: The German maker of thin film instruments explains on its page how to report a vulnerability.
+
+- name: Sensor-Technik Wiedemann
+  url: https://www.stw-mobile-machines.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.stw-mobile-machines.com/psirt/
+  rewards: []
+  source: https://www.stw-mobile-machines.com/impressum/
+  source_name: Legal page
+  comment: The German maker of controllers for mobile machines takes reports at psirt@wiedemann-group.com.
+
+- name: Stromnetz Berlin
+  url: https://www.stromnetz.berlin
+  platform: zerocopter
+  visibility: public
+  type: rdp
+  program_url: https://www.stromnetz.berlin/responsible-disclosure/
+  rewards: []
+  source: https://www.stromnetz.berlin/impressum/
+  source_name: Legal page
+  comment: The Berlin grid operator takes reports through a form run by Zerocopter.
+
+- name: Teamwire
+  url: https://teamwire.eu
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://teamwire.eu/bounty-hunter-vulnerabilities/
+  rewards: [hall-of-fame]
+  source: https://teamwire.eu/impressum/
+  source_name: Legal page
+  comment: The German business messenger company explains on its page how to report a vulnerability.
+
+- name: Think Ahead Technologies
+  url: https://think-ahead.tech
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://think-ahead.tech/security
+  rewards: []
+  source: https://think-ahead.tech/impressum
+  source_name: Legal page
+  comment: The German IT consultancy takes reports at security@think-ahead.tech.
+
+- name: Techem
+  url: https://www.techem.com
+  platform: intigriti
+  visibility: public
+  type: vdp
+  program_url: https://www.techem.com/corp/en/security
+  rewards: []
+  source: https://www.techem.com/corp/en/legal
+  source_name: Legal page
+  comment: The German energy metering company takes reports through a form run by Intigriti.
+
+- name: Wieland Electric
+  url: https://www.wieland-electric.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.wieland-electric.com/en/support/product-security/
+  rewards: []
+  source: https://www.wieland-electric.com/en/imprint/
+  source_name: Legal page
+  comment: The German electrical connector maker explains on its page how to report a vulnerability.
+
+- name: Truma
+  url: https://www.truma.com
+  platform: none
+  visibility: public
+  type: rdp
+  program_url: https://www.truma.com/responsible-disclosure-policy/
+  rewards: []
+  source: https://www.truma.com/legal-notice/
+  source_name: Legal page
+  comment: The German caravan heating maker takes reports at security@truma.com.
+
+- name: ZAHORANSKY
+  url: https://zahoransky.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://zahoransky.com/cybersecurity
+  rewards: [hall-of-fame]
+  source: https://zahoransky.com/imprint
+  source_name: Legal page
+  comment: The German brush machine maker takes reports at psirt@zahoransky.com.
+
+- name: Ziehm Imaging
+  url: https://www.ziehm.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.ziehm.com/en/us/about-us/cybersecurity/
+  rewards: []
+  source: https://www.ziehm.com/en/us/legal-notice/
+  source_name: Legal page
+  comment: The German maker of mobile X-ray devices takes reports at cybersecurity-mailing@ziehm.com.
+
+- name: Würth Industrie Service
+  url: https://www.wuerth-industrie.com
+  platform: none
+  visibility: public
+  type: vdp
+  program_url: https://www.wuerth-industrie.com/web/de/wuerthindustrie/ueberuns/meldeportal_product_security/schwachstellen_melden.php
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/5299001VYII79P6TTE38
+  source_name: LEI register record
+  comment: The German industrial parts supplier explains on its page how to report a vulnerability.
+
+- name: NOLIS
+  url: https://www.nolis.de
+  platform: none
+  visibility: public
+  type: contact-only
+  rewards: []
+  security_txt: https://www.nolis.de/.well-known/security.txt
+  source: https://www.nolis.de/impressum
+  source_name: Legal page
+  comment: The German software company for municipalities gives security@nol-is.de for security reports. The contact files of more than 200 municipal sites name it too.

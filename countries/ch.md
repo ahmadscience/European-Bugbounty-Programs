@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Switzerland: 39 bug bounties, 142 disclosure policies and 165 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Switzerland: 39 bug bounties, 143 disclosure policies and 168 security contacts, each with a link to its source.
 
-**358 named entries** · 346 active · 9 uncertain · 3 paused
+**362 named entries** · 350 active · 9 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (42) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (146) · [Contact only](#contact-only) (169) · [Hall of Fame](#hall-of-fame) (7)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (42) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (147) · [Contact only](#contact-only) (172) · [Hall of Fame](#hall-of-fame) (7)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -183,6 +183,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Sisag](https://sisag.ch)|[Policy](https://sisag.ch/security)<br>[security.txt](https://sisag.ch/.well-known/security.txt)|-|The control systems group covers its products, systems and online services. Reports go to security@sisag.ch.|
 |[Skribble](https://www.skribble.com)|[Policy](https://www.skribble.com/security/disclosure)<br>[security.txt](https://skribble.com/.well-known/security.txt)|-|Monetary rewards are not usual. Reports go to security@skribble.com. The e-signature company is registered in Zurich.<br>[Skribble imprint](https://www.skribble.com/en-eu/imprint/)|
 |[SonarSource](https://www.sonarsource.com)|[Policy](https://community.sonarsource.com/t/responsible-vulnerability-disclosure/9317)<br>[security.txt](https://www.sonarsource.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
+|[Sonova](https://www.sonova.com)|[Policy](https://www.sonova.com/coordinated-vulnerability-disclosure-policy/)|-|The Swiss hearing aid maker explains on its page how to report a vulnerability.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/529900LOBXKDNHDSBL87)|
 |[Sontex](https://sontex.com)|[Policy](https://sontex.com/coordinated-vulnerability-disclosure/)<br>[security.txt](https://sontex.com/.well-known/security.txt)|-|The maker of heat and water meters covers its group and products. Reports go to security@sontex.ch.|
 |[St. Gallisch-Appenzellische Kraftwerke](https://www.sak.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/1a3bae31-f20f-43fe-a3ce-ff4f59595076)|-|Launched Mar 2025|
 |[Stadler Rail](https://www.stadlerrail.com)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/815cf11b-5835-4f8c-94f7-1cfb11f9943f)<br>[security.txt](https://www.stadlerrail.com/.well-known/security.txt)|-|Launched Jun 2026|
@@ -232,6 +233,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[a&f systems](https://www.a-f.ch)|[security.txt](https://a-f.ch/.well-known/security.txt)|The publishing software company gives alert.security@a-f.ch.<br>[a&f systems imprint](https://www.a-f.ch/impressum)|
 |[aarReha Schinznach](https://www.aarreha.ch)|[security.txt](https://aarreha.ch/.well-known/security.txt)|The rehabilitation clinic asks for vulnerability reports at security@aarreha.ch.<br>[aarReha website](https://www.aarreha.ch/)|
 |[Actra](https://www.actra.ch)|[security.txt](https://actra.ch/.well-known/security.txt)|The web agency in Embrach gives security@actra.ch.<br>[Actra contact page](https://www.actra.ch/kontakt.html)|
+|[Aebi Schmidt](https://www.aebi-schmidt.com)|[security.txt](https://www.aebi-schmidt.com/.well-known/security.txt)|The Swiss maker of snow and road vehicles gives securityincident@aebi-schmidt.com for security reports.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/506700TN58RT735OV464)|
 |[ALFA Klebstoffe](https://alfa.swiss)|[security.txt](https://alfa.swiss/.well-known/security.txt)|The adhesive maker in Rafz gives security@alfa.swiss.<br>[ALFA Klebstoffe site footer](https://alfa.swiss)|
 |[ALPEIN Software](https://alpeinsoft.ch)|[security.txt](https://alpeinsoft.ch/.well-known/security.txt)|ALPEIN Software SWISS AG gives security@alpeinsoft.ch.<br>[ALPEIN Software website](https://alpeinsoft.ch)|
 |[Alpiq](https://www.alpiq.com)|[security.txt](https://www.alpiq.com/.well-known/security.txt)|The contact file of the Lausanne energy group gives vulnerabilities@alpiq.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/5299006COKGB66PUHW42)|
@@ -316,6 +318,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Kraftwerke Oberhasli](https://www.grimselstrom.ch)|[security.txt](https://www.grimselstrom.ch/.well-known/security.txt)|The hydropower company at the Grimsel gives found_incident@kwo.ch.|
 |[Lindenhofgruppe](https://www.lindenhofgruppe.ch)|[security.txt](https://lindenhofgruppe.ch/.well-known/security.txt)|The Bern hospital group gives security@lindenhofgruppe.ch.<br>[Lindenhofgruppe website](https://www.lindenhofgruppe.ch)|
 |[Management Digital Data](https://www.mdd.ch)|[security.txt](https://www.mdd.ch/hubfs/.well-known/security.txt)|The reporting software company gives incidents@mdd.ch.<br>[MDD website](https://www.mdd.ch)|
+|[Medair](https://medair.org)|[security.txt](https://medair.org/.well-known/security.txt)|The Swiss humanitarian organization gives security@medair.org for security reports.<br>[Legal page](https://medair.org/imprint)|
 |[Meeting.com](https://meeting-com.ch)|[security.txt](https://meeting-com.ch/.well-known/security.txt)|The company in Cheseaux gives securite@meeting-com.ch.<br>[Meeting.com site footer](https://meeting-com.ch/)|
 |[Merisa](https://www.merisa.ch)|[security.txt](https://www.merisa.ch/.well-known/security.txt)|The cleaning products company gives security@merisa.ch.<br>[Merisa website](https://www.merisa.ch)|
 |[Meteotest](https://meteotest.ch)|[security.txt](https://meteotest.ch/.well-known/security.txt)|The weather and climate company in Bern gives security@meteotest.ch.|
@@ -351,6 +354,7 @@ Only a reporting channel is documented, such as a `security.txt`.
 |[Solnet](https://www.solnet.ch)|[security.txt](https://solnet.ch/.well-known/security.txt)|BSE Software GmbH in Solothurn runs the internet provider. The file gives soc@solnet.ch.<br>[Solnet site footer](https://www.solnet.ch)|
 |[Spital Uster](https://spitaluster.ch)|[security.txt](https://spitaluster.ch/.well-known/security.txt)|The hospital gives security@spitaluster.ch.<br>[Spital Uster site footer](https://spitaluster.ch)|
 |[St.Galler Kantonalbank](https://www.sgkb.ch)|[security.txt](https://www.sgkb.ch/.well-known/security.txt)|The cantonal bank gives bugs@sgkb.ch.<br>[St.Galler Kantonalbank website](https://www.sgkb.ch)|
+|[StarragTornos](https://www.starrag.com)|[security.txt](https://www.starrag.com/.well-known/security.txt)|The Swiss machine tool maker gives product-security@starragtornos.com for security reports.<br>[Legal page](https://www.starrag.com/en-us/p/imprint-1209.html)|
 |[Stiftung Wendepunkt](https://wende.ch)|[security.txt](https://wende.ch/.well-known/security.txt)|The foundation gives web.security@wende.ch.<br>[Stiftung Wendepunkt site footer](https://wende.ch/)|
 |[Submira](https://submira.ch)|[security.txt](https://submira.ch/.well-known/security.txt)|Innopulse Consulting GmbH in Zug runs the service. The file gives security@submira.ch.<br>[Submira trust page, CHE-219.727.921](https://submira.ch/en/trust)|
 |[Swiss Post](https://www.post.ch) - [Swiss Post Cybersecurity](https://www.swisspost-cybersecurity.ch)|[security.txt](https://swisspost-cybersecurity.ch/.well-known/security.txt)|The security company of Swiss Post gives csirt@swisspost-cybersecurity.ch.|
