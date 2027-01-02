@@ -158,7 +158,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Bundesdruckerei](https://www.bundesdruckerei.de/de)|[Policy](https://www.bundesdruckerei.de/en/vulnerability-policy)<br>[security.txt](https://www.bundesdruckerei.de/.well-known/security.txt)|-|The German federal printing and identity company takes reports at security@bdr.de.|
 |[BundesMessenger](https://bundesmessenger.de)|[Policy](https://bundesmessenger.de/en/security)|-|The secure messenger of the German public sector, run by BWI, takes reports at bundesmessenger@bwi.de.|
 |[Bundeswehr](https://www.bundeswehr.de)|[Policy](https://www.bundeswehr.de/de/security-policy)<br>[security.txt](https://www.bundeswehr.de/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The German armed forces take reports at security@bundeswehr.org.|
-|[Bürkert](https://www.burkert.com)|[Policy](https://www.burkert.com/en/more-about/information-and-cyber-security)<br>[security.txt](https://www.burkert.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The German maker of fluid control systems takes reports at information-security@burkert.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/391200H1WYWQ2FIJEL20)|
+|[Bürkert](https://www.burkert.com)|[Policy](https://www.burkert.com/cvd-policy)<br>[security.txt](https://www.burkert.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|The German maker of fluid control systems takes reports at information-security@burkert.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/391200H1WYWQ2FIJEL20)|
 |[BURKHARDT+WEBER](https://burkhardt-weber.de)|[Policy](https://burkhardt-weber.de/en/services/general-product-safety-vulnerability-disclosure-psirt/)|-|The German maker of machining centres takes reports at security@burkhardt-weber.de.|
 |[Camtek](https://www.camtek.de)|[Policy](https://www.camtek.de/sicherheit.html)<br>[security.txt](https://camtek.de/.well-known/security.txt)|-|The German maker of CAM software takes reports at security@camtek.de.|
 |[cantamen](https://www.cantamen.de)|[Policy](https://cantamen.de/security-policy/)<br>[security.txt](https://cantamen.de/.well-known/security.txt)|-|The German car sharing software company takes reports at security-info@cantamen.de.|
@@ -1440,7 +1440,7 @@ These programs may credit researchers publicly. Terms vary.
 - [BMW Group / Automotive](https://app.intigriti.com/programs/bmw/bmwgroup-automotive/detail)
 - [Bundesamt für Sicherheit in der Informationstechnik](https://www.bsi.bund.de/DE/IT-Sicherheitsvorfall/IT-Schwachstellen/it-schwachstellen_node.html)
 - [Bundeswehr](https://www.bundeswehr.de/de/security-policy)
-- [Bürkert](https://www.burkert.com/en/more-about/information-and-cyber-security)
+- [Bürkert](https://www.burkert.com/cvd-policy)
 - [Commerzbank](https://www.commerzbank.com/security-policy.html)
 - [DENIC](https://www.denic.de/reporting-a-vulnerability/)
 - [Deutsche Telekom](https://www.telekom.com/bug-bounty-program)

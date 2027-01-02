@@ -14085,7 +14085,7 @@
   platform: none
   visibility: public
   type: vdp
-  program_url: https://www.burkert.com/en/more-about/information-and-cyber-security
+  program_url: https://www.burkert.com/cvd-policy
   rewards: [hall-of-fame]
   security_txt: https://www.burkert.com/.well-known/security.txt
   source: https://api.gleif.org/api/v1/lei-records/391200H1WYWQ2FIJEL20

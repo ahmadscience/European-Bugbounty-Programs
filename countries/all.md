@@ -902,7 +902,7 @@ Every organization in this directory with a published way to report a security v
 |**Bureau 4276**|🇷🇺 [Russia](ru.md)|Contact|[security.txt](https://4276.ru/.well-known/security.txt)|
 |**Bureau Veritas**|🇫🇷 [France](fr.md)|Contact|[security.txt](https://group.bureauveritas.com/.well-known/security.txt)|
 |**Burger King France**|🇫🇷 [France](fr.md)|Contact|[security.txt](https://www.burgerking.fr/.well-known/security.txt)|
-|**Bürkert**|🇩🇪 [Germany](de.md)|Policy|[Policy](https://www.burkert.com/en/more-about/information-and-cyber-security)|
+|**Bürkert**|🇩🇪 [Germany](de.md)|Policy|[Policy](https://www.burkert.com/cvd-policy)|
 |**BURKHARDT+WEBER**|🇩🇪 [Germany](de.md)|Policy|[Policy](https://burkhardt-weber.de/en/services/general-product-safety-vulnerability-disclosure-psirt/)|
 |**Busibee**|🇧🇪 [Belgium](be.md)|Contact|[security.txt](https://busibee.be/.well-known/security.txt)|
 |**Business Academy Network**|🇨🇿 [Czechia](cz.md)|Contact|[security.txt](https://www.banl.cz/.well-known/security.txt)|
