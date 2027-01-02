@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Switzerland: 39 bug bounties, 141 disclosure policies and 165 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Switzerland: 39 bug bounties, 142 disclosure policies and 165 security contacts, each with a link to its source.
 
-**357 named entries** · 345 active · 9 uncertain · 3 paused
+**358 named entries** · 346 active · 9 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (42) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (145) · [Contact only](#contact-only) (169) · [Hall of Fame](#hall-of-fame) (7)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (42) · [Private bug bounties](#private-bug-bounties) (1) · [Disclosure policies](#disclosure-policies) (146) · [Contact only](#contact-only) (169) · [Hall of Fame](#hall-of-fame) (7)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -206,6 +206,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[univote](https://univote.ch)|[Policy](https://app.gobugfree.com/public/engagements/univote/univote-vdp)|-|Hosted on GObugfree, a Swiss bug bounty platform.|
 |[Vademe](https://vademe.ch)|[Policy](https://vademe.ch/security)<br>[security.txt](https://vademe.ch/.well-known/security.txt)|-|Gaiser Partners GmbH in Zug runs the service and promises safe harbor for reports in good faith.<br>[Vademe imprint, CHE-350.756.202](https://vademe.ch/impressum)|
 |[Valiant Bank](https://www.valiant.ch)|[Bug Bounty Switzerland](https://app.signalfisher.com/public/engagement/details/26ed354b-a1b8-4180-9668-71c58f419812)<br>[security.txt](https://www.valiant.ch/.well-known/security.txt)|-|Launched Jul 2024|
+|[VFS Global](https://www.vfsglobal.com)|[YesWeHack](https://vdp.vfsglobal.com/p/Policy)|-|Disclosure portal that runs next to the bug bounty.|
 |[Viseca](https://www.viseca-payment.ch)|[Policy](https://www.viseca-payment.ch/vulnerability-disclosure)<br>[security.txt](https://viseca-payment.ch/.well-known/security.txt)|-|The credit card company takes reports by form, promises safe harbor and pays no rewards.|
 |[Vision Group](https://visiongroup.io)|[Policy](https://visiongroup.io/responsible-disclosure/)<br>[security.txt](https://visiongroup.io/.well-known/security.txt)|-|The policy of the Dietlikon holding covers its subsidiaries too. It usually offers no reward. Reports go to security@visiongroup.io.|
 |[Wetrok](https://www.wetrok.com)|[Policy](https://wetrok.pl/pl_en/vulnerability-disclosure-policy)|-|The cleaning machine maker in Kloten takes reports through a form or at productsecurity@wetrok.com.<br>[Wetrok page footer](https://wetrok.com/impressum)|

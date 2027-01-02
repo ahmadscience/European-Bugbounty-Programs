@@ -4911,3 +4911,47 @@
   source: https://vdp.mairie-marseille.fr/p/Policy
   source_name: Ville de Marseille disclosure policy
   comment: The city of Marseille runs its own disclosure portal.
+
+- name: Stormshield
+  url: https://www.stormshield.com
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.stormshield.eu/p/Policy
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/213800LU55MSR8UN2161
+  source_name: LEI register record
+  comment: The French maker of firewalls and endpoint security.
+
+- name: Yubo
+  url: https://www.yubo.live
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.yubo.live/p/Policy
+  rewards: []
+  source: https://vdp.yubo.live/p/Policy
+  source_name: Operator page
+  comment: The French social app is run by Twelve-App SAS.
+
+- name: iAdvize
+  url: https://www.iadvize.com
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.iadvize.com/p/Policy
+  rewards: []
+  source: https://vdp.iadvize.com/p/Policy
+  source_name: Operator page
+  comment: The French chat and shopping assistant software company.
+
+- name: UNOFI
+  url: https://www.unofi.fr
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.unofi.fr/p/Signaler-une-vulnerabilite
+  rewards: []
+  source: https://vdp.unofi.fr/p/Signaler-une-vulnerabilite
+  source_name: Operator page
+  comment: The French wealth management group of the notaries takes reports through its form.

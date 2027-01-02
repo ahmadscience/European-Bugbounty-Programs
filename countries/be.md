@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Belgium: 32 bug bounties, 91 disclosure policies and 37 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Belgium: 32 bug bounties, 92 disclosure policies and 37 security contacts, each with a link to its source.
 
-**186 named entries** · 160 active · 9 uncertain · 17 paused
+**186 named entries** · 161 active · 8 uncertain · 17 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (40) · [Private bug bounties](#private-bug-bounties) (6) · [Disclosure policies](#disclosure-policies) (102) · [Contact only](#contact-only) (38) · [Hall of Fame](#hall-of-fame) (12)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (40) · [Private bug bounties](#private-bug-bounties) (6) · [Disclosure policies](#disclosure-policies) (102) · [Contact only](#contact-only) (38) · [Hall of Fame](#hall-of-fame) (13)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -158,6 +158,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Showpad](https://www.showpad.com)|[Intigriti](https://www.intigriti.com/programs/showpad/vdp/detail)|-|Showpad has dual headquarters in Ghent and Chicago.|
 |[Smart Energy Control](https://smartenergycontrol.be)|[Policy](https://smartenergycontrol.be/security/)|-|Nimbus2060 BV in Antwerp pays no rewards. Reports go to security@smartenergycontrol.be.|
 |[Sparklink](https://sparklink.be)|[Policy](https://sparklink.be/en/security)|-|The Antwerp data analytics company takes reports about its own and its managed systems at security@sparklink.be.|
+|[Stad Gent](https://stad.gent)|[YesWeHack](https://vdp.stad.gent/p/Policy)|<span title="Hall of Fame">🏆</span>|The city of Ghent and its IT company District09 thank reporters in a hall of fame.|
 |[Telemis](https://www.telemis.com)|[Policy](https://www.telemis.com/contact-us/)<br>[security.txt](https://www.telemis.com/.well-known/security.txt)|-|The medical imaging software maker in Louvain-la-Neuve replies within 5 working days. Leave out patient data. Reports go to security@telemis.com.<br>[Telemis legal details](https://www.telemis.com/disclaimer/)|
 |[Telenet](https://www.telenet.be)|[Policy](https://www2.telenet.be/content/dam/www-telenet-be/assets/Pdf/responsible_disclosure_policy_en.pdf)|-|Telenet may grant a reward at its discretion. See also its Intigriti program.|
 |[Thomas More](https://thomasmore.be)|[Policy](https://security.thomasmore.be)<br>[security.txt](https://thomasmore.be/.well-known/security.txt)|-|The university of applied sciences takes reports at security@thomasmore.be.|
@@ -176,7 +177,6 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Cyber Security Coalition](https://www.cybersecuritycoalition.be) <span title="Paused">⏸️</span>|[Intigriti](https://www.intigriti.com/programs/cybersecuritycoalition/cybersecuritycoalition/detail)|-|Covers cybersecuritycoalition.be and safeonweb.be. Intigriti showed the program as suspended on 2026-12-27.|
 |[Partena Professional](https://www.partena-professional.be) <span title="Paused">⏸️</span>|[Intigriti](https://www.intigriti.com/programs/partenaprofessional/partenaprofessionalvdp/detail)|-|Intigriti showed the program as suspended on 2026-12-27.|
 |[Proximus](https://www.proximus.be) <span title="Uncertain status">⚠️</span>|[Policy](https://www.proximus.com/compliance/reporting-vulnerabilities.html)|-|The page timed out on check; found via search on proximus.com.|
-|[Stad Gent](https://stad.gent) <span title="Uncertain status">⚠️</span>|[Policy](https://stad.gent/en/responsible-disclosure)|-|City of Ghent. The page blocked automated checks.|
 |[SWIFT](https://www.swift.com) <span title="Uncertain status">⚠️</span>|[Policy](https://www.swift.com/contact-us/security-issue-vulnerability)|-|Reports go to security.alert at swift.com per the page. The site blocked automated checks.|
 |[UCB](https://www.ucb.com) <span title="Uncertain status">⚠️</span>|[Intigriti](https://app.intigriti.com/programs/ucb/ucbvdp/detail)|-|The platform page is readable. Current participation terms could not be confirmed.|
 |[VOO](https://www.voo.be) <span title="Uncertain status">⚠️</span>|[Policy](https://www.voo.be/en/responsible-divulgation)|-|The page blocked automated checks; found via search on voo.be.|
@@ -240,6 +240,7 @@ These programs may credit researchers publicly. Terms vary.
 - [Odoo](https://www.odoo.com/security-report)
 - [Plopsa](https://www.plopsa.com/en/responsible-disclosure-policy)
 - [RIZIV-INAMI](https://www.inami.fgov.be/.well-known/responsible-disclosure/index.html)
+- [Stad Gent](https://vdp.stad.gent/p/Policy)
 - [VDAB](https://www.vdab.be/responsible-disclosure)
 - [VRT](https://www.vrtinternational.com/responsible-disclosure)
 

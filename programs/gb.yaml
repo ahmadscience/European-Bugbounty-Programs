@@ -4731,3 +4731,58 @@
   source: https://vdp.ig.com/p/Policy
   source_name: IG disclosure portal
   comment: The British trading company also covers tastytrade. Reports go through its portal at vdp.ig.com.
+
+- name: PayPoint
+  url: https://www.paypoint.com
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.paypoint.com/p/Policy
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/5493004YKWI8U0GDD138
+  source_name: LEI register record
+  comment: The payment company in Welwyn Garden City.
+
+- name: Exclaimer
+  url: https://exclaimer.com
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.exclaimer.com/p/Welcome
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/2138008VN1M614MYVS90
+  source_name: LEI register record
+  comment: The email signature software company in Farnborough.
+
+- name: Water Plus
+  url: https://www.water-plus.co.uk
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.water-plus.co.uk/p/Policy
+  rewards: []
+  source: https://vdp.water-plus.co.uk/p/Policy
+  source_name: Operator page
+  comment: The British water retailer for businesses.
+
+- name: Holland & Barrett
+  url: https://www.hollandandbarrett.com
+  platform: bugcrowd
+  visibility: public
+  type: vdp
+  program_url: https://vdp.hollandandbarrett.com
+  rewards: []
+  source: https://vdp.hollandandbarrett.com
+  source_name: Operator page
+  comment: The British health food chain takes reports through a form run by Bugcrowd.
+
+- name: Department for Education
+  url: https://www.gov.uk/government/organisations/department-for-education
+  platform: hackerone
+  visibility: public
+  type: vdp
+  program_url: https://www.gov.uk/guidance/report-a-vulnerability-on-a-department-for-education-system
+  rewards: [hall-of-fame]
+  source: https://vdp.security.education.gov.uk/.well-known/security.txt
+  source_name: Operator page
+  comment: The ministry of education for England takes reports through HackerOne and thanks reporters on its page.

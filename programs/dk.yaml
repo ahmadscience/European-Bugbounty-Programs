@@ -1087,3 +1087,14 @@
   source: https://invisio.com/contact/
   source_name: INVISIO contact page
   comment: The Danish maker of tactical headsets gives product-security@invisio.com.
+
+- name: TDC NET
+  url: https://tdcnet.dk
+  platform: yeswehack
+  visibility: public
+  type: vdp
+  program_url: https://vdp.tdcnet.dk/p/Policy
+  rewards: []
+  source: https://api.gleif.org/api/v1/lei-records/549300SH2G3R15Y3FX20
+  source_name: LEI register record
+  comment: The Danish telecom network operator in Copenhagen.

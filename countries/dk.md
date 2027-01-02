@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Denmark: 3 bug bounties, 44 disclosure policies and 50 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Denmark: 3 bug bounties, 45 disclosure policies and 50 security contacts, each with a link to its source.
 
-**102 named entries** · 97 active · 5 uncertain · 0 paused
+**103 named entries** · 98 active · 5 uncertain · 0 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (3) · [Disclosure policies](#disclosure-policies) (46) · [Contact only](#contact-only) (53) · [Hall of Fame](#hall-of-fame) (3)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (3) · [Disclosure policies](#disclosure-policies) (47) · [Contact only](#contact-only) (53) · [Hall of Fame](#hall-of-fame) (3)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -64,6 +64,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[SnapKey](https://www.snapkey.dk)|[Policy](https://www.snapkey.dk/sv/trust)|-|The digital key company takes vulnerability reports at security@snapkey.dk.|
 |[SOUNDBOKS](https://soundboks.com)|[Policy](https://soundboks.com/policies/vulnerability-disclosure-policy)<br>[security.txt](https://soundboks.com/.well-known/security.txt)|-|The Copenhagen speaker maker takes reports at security@soundboks.com.<br>[SOUNDBOKS legal notice](https://soundboks.com/policies/legal-notice)|
 |[SoundEar](https://soundear.com)|[Policy](https://cloud.soundear.dk/security/)<br>[security.txt](https://www.soundear.com/.well-known/security.txt)|-|The noise meter maker fixes confirmed flaws free of charge and publishes what it fixed. Reports go to security@soundear.com.<br>[SoundEar website](https://soundear.com/)|
+|[TDC NET](https://tdcnet.dk)|[YesWeHack](https://vdp.tdcnet.dk/p/Policy)|-|The Danish telecom network operator in Copenhagen.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/549300SH2G3R15Y3FX20)|
 |[Teradyne](https://www.teradyne.com) - [Teradyne Robotics](https://www.universal-robots.com)|[Policy](https://www.universal-robots.com/articles/coordinated-disclosure/)|-|The policy covers Universal Robots and MiR products. It gives full attribution but no reward. Reports go to productsecurity@teradyne-robotics.com.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/TRO)|
 |[Tryg](https://tryg.com)|[Policy](https://tryg.com/en/responsible-disclosure/)|-|-|
 |[Umbraco](https://umbraco.com)|[Policy](https://umbraco.com/trust-center/security-and-umbraco/how-to-report-a-vulnerability-in-umbraco/)<br>[security.txt](https://umbraco.com/.well-known/security.txt)|-|Reports go to security@umbraco.com. The content management company is based in Odense.<br>[Umbraco contact page](https://umbraco.com/contact-us/)|

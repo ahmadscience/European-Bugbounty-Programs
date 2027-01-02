@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in France: 32 bug bounties, 217 disclosure policies and 191 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in France: 32 bug bounties, 221 disclosure policies and 191 security contacts, each with a link to its source.
 
-**451 named entries** · 440 active · 9 uncertain · 2 paused
+**455 named entries** · 444 active · 9 uncertain · 2 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (34) · [Private bug bounties](#private-bug-bounties) (5) · [Disclosure policies](#disclosure-policies) (219) · [Contact only](#contact-only) (193) · [Hall of Fame](#hall-of-fame) (26)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (34) · [Private bug bounties](#private-bug-bounties) (5) · [Disclosure policies](#disclosure-policies) (223) · [Contact only](#contact-only) (193) · [Hall of Fame](#hall-of-fame) (26)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -177,6 +177,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Heetch](https://www.heetch.com)|[Policy](https://www.heetch.com/security)|-|The French ride service takes reports at security@heetch.com. It pays no rewards but may thank reporters in public.|
 |[Hermès](https://www.hermes.com)|[YesWeHack](https://vdp.hermes.com/)<br>[security.txt](https://www.hermes.com/.well-known/security.txt)|-|-|
 |[Huwise](https://www.huwise.com)|[Policy](https://www.huwise.com/en/security/)|-|The French data platform, formerly Opendatasoft, takes reports at security@huwise.com.|
+|[iAdvize](https://www.iadvize.com)|[YesWeHack](https://vdp.iadvize.com/p/Policy)|-|The French chat and shopping assistant software company.|
 |[IDEMIA Public Security](https://www.idemia.com)|[Policy](https://www.idemia.com/idemia-product-security-incident-response-team-psirt)|-|Product reports go to psirt@ps-idemia.com.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/IDEMIA)|
 |[Idun Group](https://idun-group.com)|[Policy](https://idun-group.com/fr/trust-center)|-|The French AI software company takes reports at dpo@idun-group.com.|
 |[Iliad](https://www.iliad.fr) - [Free](https://www.free.fr)|[YesWeHack](https://vdp.iliad-free.fr/p/Policy)<br>[security.txt](https://free.fr/.well-known/security.txt)|-|-|
@@ -251,6 +252,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Spartoo](https://spartoo.com)|[Policy](https://app.yogosha.com/cvd/spartoo/uedVNZEL1nDEaFOlTWY7g)<br>[security.txt](https://spartoo.com/.well-known/security.txt)|-|The online shoe shop in Grenoble takes reports through Yogosha, which needs an account, or at security@spartoo.com.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/969500CHE47COB873G22)|
 |[SpecStream](https://specstream.ai)|[Policy](https://specstream.ai/security)<br>[security.txt](https://specstream.ai/.well-known/security.txt)|-|The French web data company takes reports at support@specstream.ai and pays no rewards.|
 |[Stago](https://www.stago.com)|[Policy](https://vdp.stago.com/p/vulnerability-disclosure-policy)<br>[security.txt](https://www.stago.com/.well-known/security.txt)|-|A web form takes reports on the products, services and websites of the diagnostics maker.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/9695009KTWSSYPY4O665)|
+|[Stormshield](https://www.stormshield.com)|[YesWeHack](https://vdp.stormshield.eu/p/Policy)|-|The French maker of firewalls and endpoint security.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/213800LU55MSR8UN2161)|
 |[Swile](https://www.swile.co)|[Policy](https://swile.co/security/disclosure-policy.txt)<br>[security.txt](https://www.swile.co/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
 |[Swily](https://swily.io)|[Policy](https://swily.io/securite)<br>[security.txt](https://swily.io/.well-known/security.txt)|-|The French software for home nurses takes reports at contact@swily.io.|
 |[Symétrie](https://symetrie.fr)|[Policy](https://symetrie.fr/coordinated-vulnerability-disclosure-policy/)|-|The French hexapod and motion system maker takes reports at security@symetrie.fr.|
@@ -265,6 +267,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[Ubisoft](https://www.ubisoft.com)|[Intigriti](https://www.intigriti.com/programs/ubisoft/ubisoftvdp/detail)|-|-|
 |[United Heroes](https://www.united-heroes.com)|[Policy](https://www.united-heroes.com/security)|-|The French wellbeing app for companies links its disclosure policy from this page.|
 |[University of Strasbourg](https://www.unistra.fr)|[Policy](https://unistra.fr/.well-known/policy.txt)<br>[security.txt](https://www.unistra.fr/.well-known/security.txt)|<span title="Hall of Fame">🏆</span>|-|
+|[UNOFI](https://www.unofi.fr)|[YesWeHack](https://vdp.unofi.fr/p/Signaler-une-vulnerabilite)|-|The French wealth management group of the notaries takes reports through its form.|
 |[UnumKey](https://www.unumkey.fr)|[Policy](https://www.unumkey.fr/.well-known/politique-de-divulgation.txt)<br>[security.txt](https://www.unumkey.fr/.well-known/security.txt)|-|The cyber security company from Reims takes reports at contact@unumkey.fr. It pays no reward.|
 |[Upsun](https://upsun.com)|[Policy](https://upsun.com/trust-center/security/responsible-disclosure/)<br>[security.txt](https://upsun.com/.well-known/security.txt)|-|The French cloud platform, formerly Platform.sh, takes reports at security@upsun.com. Good reports can lead to an invitation to its private bug bounty.|
 |[Urna](https://geturna.com)|[Policy](https://geturna.com/security)|-|The French render service for Blender takes reports at security@geturna.com.|
@@ -288,6 +291,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[YesWeHack](https://www.yeswehack.com) - [Dojo](https://dojo-yeswehack.com)|[YesWeHack](https://yeswehack.com/programs/dojo)|<span title="Hall of Fame">🏆</span>|Program for the Dojo training platform, without bounties.|
 |[Ygreky](https://ygreky.com)|[Policy](https://ygreky.com/disclosure-policy/)|-|The policy covers the company's own products and infrastructure. Reports go to vulns@ygreky.com.<br>[CVE partner record](https://www.cve.org/PartnerInformation/ListofPartners/partner/Ygreky)|
 |[Youtrust](https://youtrust.com)|[Policy](https://youtrust.com/security)<br>[security.txt](https://youtrust.com/.well-known/security.txt)|-|The French electronic signature company, formerly Yousign, takes reports at security@youtrust.com. The page mentions a bug bounty but gives no terms.|
+|[Yubo](https://www.yubo.live)|[YesWeHack](https://vdp.yubo.live/p/Policy)|-|The French social app is run by Twelve-App SAS.|
 |[Legrand](https://www.legrand.com) <span title="Uncertain status">⚠️</span>|[Policy](https://www.legrand.com/cybersecurity/en/cvd-policy)<br>[security.txt](https://www.legrand.com/.well-known/security.txt)|<span title="Hall of Fame">🏆</span> ?|The signed security.txt is valid and links policy and wall of thanks, but those pages block automated requests.|
 |[Veolia](https://www.veolia.com) <span title="Uncertain status">⚠️</span>|[Policy](https://www.veolia.com/fr/formulaire-signalement-vulnerabilite)|-|Vulnerability report form found via search; the page blocks automated requests.|
 

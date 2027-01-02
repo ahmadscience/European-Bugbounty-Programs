@@ -2,11 +2,11 @@
 
 [← All countries](../README.md#countries) · [All organizations A to Z](all.md) · [Add or correct an entry](../CONTRIBUTING.md)
 
-Where to report a security vulnerability to organizations based in Norway: 20 bug bounties, 81 disclosure policies and 85 security contacts, each with a link to its source.
+Where to report a security vulnerability to organizations based in Norway: 20 bug bounties, 82 disclosure policies and 85 security contacts, each with a link to its source.
 
-**205 named entries** · 186 active · 16 uncertain · 3 paused
+**206 named entries** · 187 active · 16 uncertain · 3 paused
 
-**Jump to:** [Public bug bounties](#public-bug-bounties) (10) · [Private bug bounties](#private-bug-bounties) (13) · [Disclosure policies](#disclosure-policies) (92) · [Contact only](#contact-only) (90) · [Hall of Fame](#hall-of-fame) (24)
+**Jump to:** [Public bug bounties](#public-bug-bounties) (10) · [Private bug bounties](#private-bug-bounties) (13) · [Disclosure policies](#disclosure-policies) (93) · [Contact only](#contact-only) (90) · [Hall of Fame](#hall-of-fame) (24)
 
 💰 Money · 🏆 Public credit · 👕 Merchandise · ⚠️ Uncertain status · ⏸️ Paused · 🔴 Closed
 
@@ -68,6 +68,7 @@ Published rules for reporting vulnerabilities (VDP and responsible disclosure).
 |[CalWin](https://www.calwin.no)|[Policy](https://www.calwin.no/coordinated-vulnerability-disclosure-policy)<br>[security.txt](https://www.calwin.no/.well-known/security.txt)|-|The maker of software for window and door manufacturers takes product reports at security@calwin.no.|
 |[Clevo](https://clevo.no)|[Policy](https://clevo.no/ansvarlig-varsling)|-|Public credit available on request.|
 |[Cognite](https://www.cognite.com)|[Policy](https://docs.cognite.com/cdf/trust/vulnerability-disclosure-policy)<br>[security.txt](https://www.cognite.com/.well-known/security.txt)|-|-|
+|[DNV](https://www.dnv.com)|[YesWeHack](https://vdp.dnv.com/p/Policy)|-|The certification and risk management company in Høvik answers within five business days.<br>[LEI register record](https://api.gleif.org/api/v1/lei-records/549300PTOBLL508Z5444)|
 |[Dolphin Interconnect Solutions](https://dolphinics.no)|[Policy](https://dolphinics.no/company/product_security.html)|-|The maker of PCI Express network hardware takes product reports at security@dolphinics.com.|
 |[Eirskrift](https://skrift.md) - [Skrift](https://skrift.md)|[Policy](https://skrift.md/security)<br>[security.txt](https://skrift.md/.well-known/security.txt)|-|The security page explains how to report and promises an answer when the flaw is fixed. The Norwegian company makes the medical notes service.<br>[Skrift site](https://skrift.md/)|
 |[enkeltas](https://www.enkeltas.no)|[Policy](https://www.enkeltas.no/security)<br>[security.txt](https://enkeltas.no/.well-known/security.txt)|-|HODLON AS runs the accounting service. The policy covers all its products. Reports go to security@enkeltas.no.|
